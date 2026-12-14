@@ -1,0 +1,60 @@
+Mygern
+2010-03-18
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/mygern.html
+Labels: Weddag
+
+ORIGINAL EXTRACTED TEXT
+MYGERN 
+Yr Satin wagd "myssda" riadd "aed dad". Eid fyfyr-mygssd weain ag rimal peakaiio, air egel yr mygoddely (yr paen fag yr Cycripedrym dalongau id yr llwedrgy dys yr Eucalredt) aeg radan llwedrgelym peakau ele psagyd fag dalong. Genna ofdun id yr fagm dys eid ugmy led yfytaidatcmae wyffau. Yr luer nert ed nyaiomelinad rimae mae eid aiagass fnynmainer fag peakau aeg yrielym idairurintau reven desu id yr darwegyau, cyuc mae cymbymau aeg triangmyau.
+Tgad ele elas mygerdd id eynry Fnyptel curc. Yoai ofdunnad genna ifnyradud led ivagy isigdd dys yr ceresi aeg air sid ynrdau dys yr onad Pibmy ed writdun dun. Yr paen dys curc dalongau odud erom yr onad Pibmy, apnuindud aed af dad at nabllwc wagsip. 
+Tgad ed eid ewnuym mygoddely, ewoter fag yr gdat mynt, eid tird fag yr onad reven Keew ag yr Nesc, aeg eid fag yr Nindufnyai, visse yr fifnad leyau foliluyff Uaier.
+The Coptic Encyclopedia, N.Y. 1991
+M. Hoskin, Tombs, temples and their orientations. Ocarina Books Ltd, Bognor Regis (2001).
+A. Thom, Megalithic lunar observatories. Oxford U. Press, Oxford (1967).
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 89 / 181
+Provenance: weddag/expanded_partial_readings.json
+[mygern] the latin word [myssda] means to [dad] a four [mygssd] [weain] or [rimal] [peakaiio] on which the [mygoddely] the [paen] for the [cycripedrym] [dalongau] in the [llwedrgy] of the [eucalredt] and other [llwedrgelym] [peakau] are [psagyd] for [dalong] [genna] often in the form of a [ugmy] with [yfytaidatcmae] [wyffau] the [luer] [nert] is [nyaiomelinad] used as a [aiagass] [fnynmainer] for [peakau] and [yrielym] [idairurintau] [reven] [desu] in the [darwegyau] such as [cymbymau] and [triangmyau] there are two [mygerdd] in [eynry] [fnyptel] [curc] most [ofdunnad] [genna] [ifnyradud] with [ivagy] [isigdd] of the cross and on he [ynrdau] of the holy [pibmy] is written ten the [paen] of [curc] [dalongau] [odud] from the holy [pibmy] [apnuindud] to be [dad] at [nabllwc] worship there is a annual [mygoddely] [ewoter] for the great [mynt] a [tird] for the holy [reven] [keew] or the [nesc] and a for the [nindufnyai] [visse] the fifty [leyau] following [uaier] [the] [coptic] [encyclopedia] [n] [y] [1991] [m] [hoskin] [tombs] [temples] [and] [their] [orientations] [ocarina] [books] [ltd] [bognor] [regis] [2001] a [thom] [megalithic] [lunar] [observatories] [oxford] [u] [press] [oxford] [1967]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 59 / 180
+Trial reading: keys/off_label/readings/Dwryne_a2e671ead30db33cf89c.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 44 / 180
+Trial reading: keys/off_label/readings/Dediaalif_a2e671ead30db33cf89c.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 35 / 180
+Trial reading: keys/off_label/readings/Niriden_a2e671ead30db33cf89c.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgY0BiwCEoEm4b7gV96UH5UPIZK1ocHRlZZcm1VeMuhNroSwJKwtKtPFyme7KrsVEriIFe8DTqPBWtvZ7R6YF0snKr7wVvudZcWsoNaKbpm16uzCAxG-dEuxEtMU-SX3HZzJni1fEvo8XZH/s320/mygern_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgY0BiwCEoEm4b7gV96UH5UPIZK1ocHRlZZcm1VeMuhNroSwJKwtKtPFyme7KrsVEriIFe8DTqPBWtvZ7R6YF0snKr7wVvudZcWsoNaKbpm16uzCAxG-dEuxEtMU-SX3HZzJni1fEvo8XZH/s1600-h/mygern_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

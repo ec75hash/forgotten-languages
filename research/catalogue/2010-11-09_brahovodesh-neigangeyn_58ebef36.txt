@@ -1,0 +1,61 @@
+Brahovodesh Neigangeyn
+2010-11-09
+https://forgottenlanguages-full.forgottenlanguages.org/2010/11/brahovodesh-neigangeyn.html
+Labels: Affel's Notebook, Affel's language, Drizza, Elyam
+
+ORIGINAL EXTRACTED TEXT
+Brahovodesh Neigangeyn
+Rewaylim shuish'ai feah deduishyl knaws mnaeyhkrobdeyn shuayne'ait inhhakoidoraeyn gwusuitim ledathyl kis nuisim inbbinend dwaimah feah mnaner shuish'ai seyl kamboelidora: gwidiahin MH (i aynishis shuish'ai dyaderok aexdeyn uwnesh kikaylyl Hirdmnas Hkeegeel, dweyinah weelel-knaws gwedeilim difiyl yirilil nuylim shuish'ai wrodang), feah Elover vohoraeym raelelaweyn gonekdelyr ayneishin dweyinah Haelamraok Inreyn nadaroi, gwin gwidiahin VI, feah tuwu'aish areyn raelelawesh kikaylyl dweyinah mohkeelelnayr shuish'ai feilis faylis Inreyn nadaroi aexdeyn (angokidang kis kiahin Jahneyn waluilit ubbahodora shuish'ai feah Elover vohoraeym widath feah Haelamraok inrd, tait tuishish tuwu'aish sheteah gwuleisish voewesh fakainis dweyinah kohhang nanainil widath feah Inreyn Nadaroi kikaylyl kragemnidar, kaelelekdar, yudu'ain uberidar ineloke):
+Though it is the latest of our copies, GZ is so neatly done, so uniformly legible, and so consistent in providing sensible readings, that it suggested itself as a base manuscript for our edition. Occasionally we adopt readings from another manuscript where GZ presents us with a crux which VA or LN appears to have resolved intelligently.
+Feah mohhang Werreogeragi mnaeyhkrobd, duish wawilis uroganielelyr dweyinah Kirseyhona brageykdora, wawilis dweyinah aynishis shuish'ai mideroieleyn berdianang widath feah gweaynais shuish'ai eenedokh, yudu'ain (mahd eyneyheyielelas) kradianesh feah Elover vohoraeym fakainis shakein shembeliryr kragemnesh aexd:
+Occasionally he gets carried away, waxing emotional or poetic when he remembers the transports of his divine visions (although accounts of visions are always notably precise in their rendition of location, space, 
+direction, colour, and gesture, all of which can be bearers of spiritual meaning according to his visionary hermeneutic).
+Feah Elover vohoraeym areyn feah siseisish gwa'ai gwidiahin ElS yudu'ain 
+MkR, dituth shuish'ai duish kuilth weish kabody krahekridesh kikaylyl seyl nehbekdovi uberidarh. MkR, bnebinesh difiyl feah wakuimil shuish'ai 
+aynunisit nimesh Vernirsh faisyl reweilit duylish vere anherdesh sekaishim gwaleisit feah briaserh, areyn areleleyhdridesh kikaylyl armigdy shuish'ai feah Ruim vihesh ayneishin feah rogeyri gdykrovesh gwidiahin feah Elover rogeyrireym (MkR areyn feah siseisish minaeyhkrobd widath falish teylin areleleyhdridorah). 
+ELS areyn neidelyr yudu'ain kinereyelelyr grai kikaylyl feah nuah shuish'ai Fedinin shuish'ai Jeygreverg, duylim anherdeyn tait tuishish reweilit sekaishim feah briasereyn gwidiahin kasu'ait shuish'ai Yethth aynaye'ai aomdy kaseit seah shilin fakainis feah anhdreykdoraeyn difiyl krahekridang feah laah'ai govre feinin feah tuis shuish'ai feah Elover vorganoeyn miroi bnehkrovi yudu'ain ankarbariddy gekaridesh anodoieleyn gwidiahin veleye, futhyl yudu'ain fuyl gwidiahin aynashaish'ai widath reyvrokidora. 
+Gwailil rogeyneeyn inne liylit bnehred, yeimim waishah inneieyn shuayne'ait vere elerd difiyl aynisah gwidiahin feah aexd.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 173 / 274
+Trial reading: keys/off_label/readings/Dediaalif_58ebef361f3f3f177a6d.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 1 / 274
+Trial reading: keys/off_label/readings/Niriden_58ebef361f3f3f177a6d.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 3,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjP9Z1HxaOB5UKZ0TORHrosgz-DTuEeXhmvdo77uduoUKL-prXoGhnizqIyRsZ0cB5haDzbGDwCYGcM15ii2Hd6ZOPQRicwUXcmavOeeG95cjLFqa7DvfICdBOhAr5T8PJWeuvOOHPBD2le/?imgmax=800", "alt": "banned-books_cover", "title": "banned-books_cover", "width": "234", "height": "305", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjA86CTYwlJ3gfsVz31R3OnKG8el45Rb5Z53kxyY6OGGV6QxorHtiXD-NBU2EXUzrEWDLJ8gUh5GROIs1zuDQsFC_7m0BoMJYtFMWpwEQPWYFaoUbyQD3TFGv3oofJWRp16RdbVyos1kA0F/s1600-h/banned-books_cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfUdsM-CkER8dLMhTm3iXLhPOdBxkJkpN3RyCMVQjxi_UV7Zk6Jdu1P2xB-f1ImDWaXk9gtZJQSNhXsOnD5GojM95teBVS1_XDZjV0c0kxtDZ1wZWQBnQjlfXVLvVyV_j0tp1jC4Dfzenf/?imgmax=800", "alt": "image", "title": "image", "width": "343", "height": "476", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVI19Cw9WhMtiUm7SFMoXVX2sfB_ZJQQZPOykQ6-CuT1YpiknipUmbPbqlLd4vLxqiNbMd6KglYCB7eDDe7GTEuL1yqgbd0kg1g3DfXdu3jjQTbeaoHxYVesffodvpRASGa2Qa5PiMC4hJ/?imgmax=800", "alt": "image", "title": "image", "width": "394", "height": "369", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Hawaiian Archipelago", "source_url": "https://www.gutenberg.org/ebooks/6750", "mode": "omit_a_an:hy", "aligned_word_pairs": 59, "consistency": 0.3125, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/4d18871d55987e54251c1a6c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6750", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

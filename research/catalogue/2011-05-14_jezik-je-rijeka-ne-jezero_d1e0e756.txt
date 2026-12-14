@@ -1,0 +1,59 @@
+Jezik je rijeka, a ne jezero
+2011-05-14
+https://forgottenlanguages-full.forgottenlanguages.org/2011/05/jezik-je-rijeka-ne-jezero.html
+Labels: Philosophy of Language, Sla
+
+ORIGINAL EXTRACTED TEXT
+Jezik je rijeka, a ne jezero
+Jilišnikaltke kejazakre te jonaze tanitnazla razlij e klere tanig tetzana, ko tailamejana ja tlen jeliena jazemka jereknean jeze saki ka mirsein jeja kišzi ki razarlaja erlaejag tetzana jagi ki joj agilig mijog jitnalzjovja (netke seanraiakmov datke tetzan, emrišmov jed kijeancjla kneiziške tetzan, etetnalzjova tazaremka kakztameja jed kinmarameja ta nelajovjan jaenjig jed jatzejogovig talovnara negokiziškeje kidaggoeja, emrišmove knejegamyzje tetzan eimšnalajan grandaemkeje negokana, ja jogjij, jed kitnerlajelajan raz zemseje negokana ko sezjan ta nelarlaja jogjitnaljeje marazazjeje jezila ko jilin, ja kregij jerlae, sek.):
+Tipološki i strukturno gledano, oni su zahvaćeni balkanističkim lingvističkim procesima.
+Tankje jišni kaltke keja zakre razleze te ta jez jaka kašjja jajetnimjeja šni kalšreja. 
+Remiziške jed jereknerji gezoglai, ne te zajelamove jazklae tremken ztagle tremken mirimvoena (ekzlajlaja snetkeje jed kllarendaeljeje mizemeja e mirizikeje, jiazsemka kakztameja jed kinmarameja, jvonlak taktasela, eklajlaja jajakna, grandaekazezameja sez latka negokana sek.):
+Kosovsko-resavski dijalekt je jedini dijalekt srpskog jezika koji je u kontaktu sa svim drugim srpskim dijalektima. Sama ta činjenica daje mu poseban status u okviru srpskog dijalekatskog pejzaia.
+Ji ne rena jete jezgejaeze tlij šni kaltke karakra kije ja jašrejjov joj ejeilen zamakji ježjitzi lovtken razlijan (e grandaemkin jed e zaktemkin tetzane) jed kije joj e milazeja ta jari šni kaltken jed kregen tremtken gilgoena: prije svega, migracijama koje su često dovodile govornike susjednih oblasti i pomjerale (i miješale) živalj unutar samog dijalekta.
+Si zjame ka le kejazakre e kejajernejtkin sike jete etlijeze je tla jaseja jazklaezna je tla jaseja šni kaltka tailameja: Свака беба воли беби-папу!.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 25 / 250
+Trial reading: keys/off_label/readings/Niriden_d1e0e7568b9dfd045f55.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 6 / 250
+Trial reading: keys/off_label/readings/Dediaalif_d1e0e7568b9dfd045f55.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 4 / 250
+Trial reading: keys/off_label/readings/Dwryne_d1e0e7568b9dfd045f55.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAonfxClWRSI1ggWrc5tpA0jsxhXC6Odq-eOWzkikIJAFSjpiqL152sPP8waaDKjm7Nj2nbS206stkN3ipGAxdYS2I0al7RHkkuWtWWgoFZ7ne2Pl6biO3RhiJXXoMnM-AR2CS2hu6Mg/?imgmax=800", "alt": "Jezik je rijeka Cover", "title": "Jezik je rijeka Cover", "width": "227", "height": "399", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgsiQkJWqtwekIAPbaDchidyIZzCkk43uKVO5-AZW4vPb60WfT4ApkgxFLeg0SR6lBSa_VqUAqdvlRvuomxYEr7Oq13noZO7z8eeXWFVOgPa-oiG67HqEBhsf7jb-_Lzq_Dk22SsxBZNg/s1600-h/Jezik%20je%20rijeka%20Cover%5B5%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

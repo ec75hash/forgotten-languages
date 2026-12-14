@@ -1,0 +1,67 @@
+Belas Pg92A – Belas Pg92B
+2010-06-10
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/belas-pg92a-belas-pg92b.html
+Labels: Belas, Pre-Indoeuropean
+
+ORIGINAL EXTRACTED TEXT
+.KEPSINDTI.
+.
+.kepsindti.ass.ispba..
+.ut.niass.keu.ti.eikuris.kemkompisnsiklemadbi..
+.ue.ut.epkiepue.
+.keu.katiai.eipisnnis.ai.seend.
+..kemkompisnsiklemadbi..
+.
+.karlor.tainlor.
+.bi.eikrat.belas.sumindkar.kev.bendsumet.
+.keu.kumokendre.mepepa..
+.
+.ass.bi.keptilar.
+.eikurrukepfubi.
+.ad.ut.rinkum.
+.bimiadfu.musir.
+.
+.kepsindti.ass.ispba..
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 5 / 42
+Trial reading: keys/off_label/readings/Niriden_170614e44527456e06cc.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 2 / 42
+Trial reading: keys/off_label/readings/Dwryne_170614e44527456e06cc.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": true,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhX0Gs8yH0-P_aQNpl4x2m4RgB7eCQX1VjHBJ3HsOqSuSlhPcdrjeDpZdkVrcWA-S6OkkIiq8WQoQwa932yx3-mvM1GwUbGlcwaD_cqqVtwpGEW2c3V43UiAi-d9L86r9KeoNPZ53Jjko4/?imgmax=800", "alt": "belas_PG92A", "title": "belas_PG92A", "width": "347", "height": "172", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJ6vqNCv3dbRvcabndDoHVCY1peFxom-rAWjBx5OOW_RPEDuSJDFYvusz2qrG1S1dnK8hdYEb9VgJRffDBiZ-eHO8VtzWcWLEb_aOx46IW7UXOOCyI6U4UDWy9_Z845VVGbK1seTsxcOI/s1600-h/belas_PG92A%5B6%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsFc3TYsINS5JEsyX7Pi-p8scBAhjiYppR6JyLxHDLJ7O6LN4oOPHcEO7eMTp91384OG8nWnmSasKmmzowkckw9YgBm-vAYzaD9EisG3zMTC_1iquLBMZ5SIIL9XHMqoIcRnshlBcmODw/?imgmax=800", "alt": "belas_PG92B", "title": "belas_PG92B", "width": "337", "height": "163", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinT0BWADgkeQHg_jvbJ0x1gQjE_acdp0IYOb4GbWPQ_hESe0fh-asJZ4o-bG94stxwbCK-8gdVqmQ3HT6uTDISp5Rnbbw6eNoURBZtgaObL2R_nMpxGu78sFhLTbPt1Ndw4UD0ofRaxhI/s1600-h/belas_PG92B%5B5%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

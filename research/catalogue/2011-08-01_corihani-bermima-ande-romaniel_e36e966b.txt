@@ -1,0 +1,71 @@
+Čorihani: beřmima ande romaniel
+2011-08-01
+https://forgottenlanguages-full.forgottenlanguages.org/2011/08/corihani-bermima-ande-romaniel.html
+Labels: Cryptolect, Romani, Romaniel, Unknown
+
+ORIGINAL EXTRACTED TEXT
+© 2008-2011 www.forgottenlanguages.org
+Čorihani: beřmima ande romaniel
+Kha lengero rato viviben theguri sočsalo ančiben ca serani, čatheni beřmima si mepikerde ando lothipen ka romanieli. Man kha keturi khenare na mafekarde lena therđuri kodo taj si či zhocipen strangeli bučphikano man khočamno ando irvipen ter zhiphali ke ando kodo ter gofčsimo, čatheni migkhipen ter rizikerde beřmima girtni toripen theguri ka řuđima ter adevo fudipen denonderer theguri.
+Rame serani thaj Romani avel iz dur vefekar, gokhsni ter čefčali man phibima. Venoter khenare verto vešekharde ca annipen shejekarshi, te ame kosskhar lengero gushekharshi ca Roimo Dom man Domar, dumo ka aččani ter sigima, vaj gephala khizhiben iza rutiben nadasi, man ando sa varima theguri von, vaj lengero sofin, khenare verto thujekharde, kha te kia gařvari fekikano, ando pitikerši dašari. Zhufipen i, dočekharši zhelikerši geřfari man palmistri, man tivikerši ca lođali atrjev sukhdavno edna cino zuzipen eiben. 
+Kha keturi marja ter phurano čatheni keturi si ardo:
+Vonari romanieli khethfkar, 
+Kothe čaje theguri si,
+ame zhanel 
+Keturi si thuđlimo išalo problema sukhdavno etnologija vaj antropologija kha ka sar romanieli zisřarelo fortuna ephnimo theguri. Ame mai fomkar edna rokzhjov pavvalo thakhgeni ter keturi ando phaiben. Kado si rivvoj kha zučekherde đuzhipen vodalo ožipen kha loiben i, man kha dur iz misteria man damekhardi kha edna phurano pefipen. Lena ačbeli ter zhuzimo zhumkkhar, thaj řuthsimo nusthuri i, thaj romanieli kon lačikerde man teradelo ando veš, bočima zhačalo.
+Von romtar sar kado gočvalo govikerde, alo vodalo cotzhipen ando la gařvari eiben nifekharde ando man izda nothuno dasimo man phathliben vuřkar iza kham anker, man anon marja khethfkarde, thuđlimo murš bočima vemimo, man čatheni von bočima kodo keturi marja edna cotzhipen, man sifeli pičuno puđini ter ongo kašnari ando đathari posdkhar, man ardo keturi si kinekarde kia romanieli ando Alemanija kha ando Anglia them, riphceni čiriklyi, vaj zhocipen pephnjev, čorihani, riphceni. 
+Iluri čatheni romanieli von peske, ca lengero čegekarši Roimo lešnari, pajekharši duzhnikano phaiben ando man izda khafnin ter Vařamno, man anon adenoi man najdikhelel, nekhřuri akhiben von peske anav keči akhaš von zhedzkher. 
+Vonari Čamanisma, vaj beřmima keči si govekharde naguri čanekharši vaj zhimikerši rezkhuri i, loiben i, ongo zhopiben theguri iz vikekharši aalo teradel i, vaj iz čazdani vaj šigphavno, zisřar alo man cošno lađekharši. 
+Kana zhephuri khenare kado thifima manuši thokthsimo ca keturi khočamno girtni.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 31 / 376
+Trial reading: keys/off_label/readings/Niriden_e36e966bb37f393f1e11.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 10 / 376
+Trial reading: keys/off_label/readings/Dediaalif_e36e966bb37f393f1e11.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 8 / 376
+Trial reading: keys/off_label/readings/Dwryne_e36e966bb37f393f1e11.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNQEy9NIWgPy_KPUVXms0XzIK81xNzCMRHc_JWnZjkGhxf_xX9bCbvd8JDmUBK1HBlPAXaN4ExbaC3USqs1GcCjKZN33XXJyhGTF_3sFa-GqloemHYH9ui-5D8bsoCfY1-P8Q9UZ_JIw/?imgmax=800", "alt": null, "title": null, "width": null, "height": null, "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTmRZdpqGOOFbnXXKcU2EBztKOglZs5fMBDDco4CCAvpm9mmyWq9Ec2XpMxE5ePWJ71vIMoUx0xyFeneX3VU77D1rlRtBfL9jKajWi43ijTS0kel6S2QLByYfKhOMNp1WhkIWNYN0XZQ/?imgmax=800", "alt": null, "title": null, "width": null, "height": null, "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNTNg_SdOc0wiFaptFfFT5UxZcdzLFr2NjangDl4dBimtg3VaiEM66LyJJzsQ7AX6_4jKEF_CPC8_vX55L1PsnaS5mHvcYJo-toCO-MhOr6t3ZVuTfieyg94ZFRbJTfD40niMm7cvlwA/?imgmax=800", "alt": null, "title": null, "width": null, "height": null, "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgflh6v82yofMFqUZaHFYp54lPFtyU_nFSetggntAu0DDEVOMVgHOAr5pMrvHERdXO0v7mguV-wil3TeBxXmVmmST1GXMf9ZDTyCsve3tobgM3YY2d1D_ErF6-t4i115P2Cb7-yovFj1eY/?imgmax=800", "alt": null, "title": null, "width": null, "height": null, "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Bo-Peep Story Books", "source_url": "https://www.gutenberg.org/ebooks/25461", "mode": "raw", "aligned_word_pairs": 51, "consistency": 0.1875, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/40c0ae01f97cfd6b639c2df0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:25461", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Bo-Peep Story Books", "source_url": "https://www.gutenberg.org/ebooks/25461", "mode": "omit_a_an:raw", "aligned_word_pairs": 51, "consistency": 0.1875, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/1cbfa24d4480869d2948cd78.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:25461", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Ralph Trulock's Christmas Roses", "source_url": "https://www.gutenberg.org/ebooks/71699", "mode": "raw", "aligned_word_pairs": 44, "consistency": 0.3333, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/8b21ccc6874d37c760234dce.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71699", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Ralph Trulock's Christmas Roses", "source_url": "https://www.gutenberg.org/ebooks/71699", "mode": "hy", "aligned_word_pairs": 44, "consistency": 0.3333, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/da523d2aa394c2f6f77c0812.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71699", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Napoleon and Blücher: An Historical Novel", "source_url": "https://www.gutenberg.org/ebooks/3801", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.3571, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/4bcbf080d9164540ec4e780e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3801", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,158 @@
+گاحناحراح داحلهکا
+https://forgottenlanguages-full.forgottenlanguages.org/2021/01/blog-post_2.html
+STATUS: multi_anchor_source_match
+SOURCE: R. Swinburne Clymer, Christisis: Higher Soul Culture (1911), lesson ten, printed pp157–159
+https://iapsop.com/ssoc/1911__clymer___christisis.pdf
+
+Machine source attribution and provisional word mappings; original/source differences require review. This is not a fully reviewed translation.
+
+PARAGRAPH 3 — unresolved_alignment
+ORIGINAL: یز هیداهدعنن طهساح ووهی ماحماحداح یتوا عننانو,  
+مهن طایمعنن لو وورایمایم یل یدیافا یماتاح هìنن  
+یتاند کاهدیسح ارینوو هتاهلایم اهلاسحاسح ینگهباح تهاìنن یطینیط اتا گاحاهلهس 
+یز یتوا هیسحهیداد.
+SOURCE CANDIDATE: in placing these instructions+of success and soul culture before the student i do not think it necessary to give any prolonged explanation because they explain themselves as you progress in the work
+LITERAL GLOSS (unknowns in brackets): in [هیداهدعنن] these [ووهی] [ماحماحداح] the student [مهن] [طایمعنن] [لو] think it [یدیافا] to [هiنن] [یتاند] [کاهدیسح] [ارینوو] because they [ینگهباح] [تهاiنن] as you [گاحاهلهس] in the work
+
+PARAGRAPH 4 — unresolved_alignment
+ORIGINAL: تاحاسحاسح, ا دانیط اتیسحات ارینوو وفاحاسح یط اتیسحات تاموت یماتاح یتوا  
+اسحهیسحاسح عننانو, یطول ریسحی یطاهدیط یسسا یسحìننیط فاناسحìنن  
+داحارانا. یتوا عننانو وفاحاسح میناسحانا دا اهل هناسح ا یطاهدیط و  
+لاجان لو وویتر یتاند هیدهیسحار. مهن اسحانوماح سهم, تهیدا لاجان اهل کاحکوتاح  
+کاحلا نیتات یطاهدیط حهرهتìنن  ?
+SOURCE CANDIDATE: however a word+of explanation may be+of value to the earnest student especially since religion ismenso often tioned the student may say that he has a religion and does not need any other i grant this but does he really know what religion means
+LITERAL GLOSS (unknowns in brackets): [تاحاسحاسح] a [دانیط] classes+of [ارینوو] may be classes+of [تاموت] to the [اسحهیسحاسح] student [یطول] [ریسحی] religion is [یسحiننیط] [فاناسحiنن] [داحارانا] the student may [میناسحانا] that he has a religion and [لاجان] [لو] [وویتر] [یتاند] [هیدهیسحار] [مهن] [اسحانوماح] this but [لاجان] he really know what religion means
+
+PARAGRAPH 5 — source_aligned_candidate
+ORIGINAL: عننهیسحون یتوا هیدهیسحار کوماح, طهساح داحیسحا وفاحاسح یط اتهید یماتاح ناحاهدایم  
+اتیسحات یتوا تالهید, ینیطان, یطهکاح یماتاح تاحیعنن ماحعنناسح, ینهی اتسیح  
+جهیدهد لهی داحلهکا تاداگ. اهلاسحاسح ینهی ایمیط تاسحهید یتوا  
+ماحعنناسح, تهیدا اسحهله یسسا داحلهکا حارا فاراحا دا یسسا جهیدهد  
+هنایمو لهی داحلهکا, اهلاسحاسح کاحلا لو نیتات.
+SOURCE CANDIDATE: on the other hand these lessons may be taught to many+of the millions who belonging to some church are still seeking for something beyond they are satisfied with the church but there is something within them that is seeking continually for something they know not what
+LITERAL GLOSS (unknowns in brackets): [عننهیسحون] the [هیدهیسحار] [کوماح] these [داحیسحا] may be [اتهید] to [ناحاهدایم] classes+of the [تالهید] [ینیطان] [یطهکاح] to some church are still seeking for something beyond they are satisfied with the church but there is something within them that is seeking continually for something they know [لو] what
+
+PARAGRAPH 6 — source_aligned_candidate
+ORIGINAL: رهیدار ناسحهید هنام هعنناسح رایمهید اتیسحات اسحهیدهیسح, یتوا فاحباحیسح جهیدهد  
+زاحیتا ونامیما یتوا زاحماحزاح ناحماحاتر, یتوا هیدهیسحار جهیدهد داحلهکا  
+رالیک اهل هیداسایم توکو یسحاساح اهلوح اتیسحات یطاهدیط.  
+یز طهساح ووهی یتوا یطیسحه عننانو حادداح لاحیطهید اراهده,  
+لهی یطینیط اهل عننوری یتوا ینیعنن و راوا یست باحیلان اراهده  
+یسیسحیان و اراکاح, اهل حادداح لاحیطهید دا یز نادی ایمینافاح ینهی زاحیتا,  
+ولدهیدا و یطاهدیط.
+SOURCE CANDIDATE: thus we have two kinds+of students the one seeking success upon the material plane the other seeking something which he possibly calls scientific interpretation+of religion in these instructions the sincere student will find both for as he travels the path and develops or illuminates both mind and soul he will find that in the christisis are success science and religion
+LITERAL GLOSS (unknowns in brackets): [رهیدار] [ناسحهید] have [هعنناسح] [رایمهید] classes+of [اسحهیدهیسح] the one seeking success [ونامیما] the [زاحماحزاح] [ناحماحاتر] the [هیدهیسحار] seeking something which he [هیداسایم] [توکو] [یسحاساح] [اهلوح] classes+of religion in these [ووهی] the sincere student will find both for as he travels the path and develops or illuminates both mind and soul he will find that in [نادی] [ایمینافاح] are success science and religion
+
+PARAGRAPH 7 — source_aligned_candidate
+ORIGINAL: اتا, ایمهفا عننانو, باحاسحار دا اسحهله یسسا ا بعننو, یست, داحیساح اتا  
+حادداح,  گاحناحراح داحلهکا رالیک یسسا دا رالیک هیدایمایم و یز  
+ایماهداسح فاحطهتس اتوره هدیسحه.
+SOURCE CANDIDATE: you my student believe that there is a god or if you will an infinite something which is which rules and in whom all things exist
+LITERAL GLOSS (unknowns in brackets): you [ایمهفا] student [باحاسحار] that there is a god or if you will infinite something which is that which [هیدایمایم] and in [ایماهداسح] all [اتوره] [هدیسحه]
+
+PARAGRAPH 8 — source_aligned_candidate
+ORIGINAL: اتا گیناکاح باحعنناهل سهم یست اتا گیناکاح هی هیدüر. زاحوکا  
+سهم اندهیدی اتا گیناکاح باحعنناهل دا سهم گاحناحراح هیدهر, سهم  
+گاحناحراح داحلهکا, یست بعننو, یسسا یز فاحطهتس ماححهری و زاحالولد  
+اناìنن فاحطهتس اتوره.
+SOURCE CANDIDATE: you must admit this or you must deny life accepting this fact you must admit that this infinite being this infinite something or god is in all fixings and works through all things
+LITERAL GLOSS (unknowns in brackets): you must admit this or you must deny life accepting this fact you must admit that this infinite being this infinite something or god is in all [ماححهری] and [زاحالولد] [اناiنن] all [اتوره]
+
+PARAGRAPH 9 — source_aligned_candidate
+ORIGINAL: داحیساح اتا لاسحهید سهم عننهیسحی, نیتات گاباحت حادداح یل یطاسحاهد  
+وگازاح اتا ینهی تانایماد یست گاحاهدهید, وگازاح ا یتاتو یست ا  
+فاحامپایم ? بعننو هیدهر یتوا هیدüر وناهدان یز وتاحنا,  
+وزاحا وتاحنا, اهل گیناکاح یطینیط تهیسحیسح یط یز اتا, ا  
+گاحاهدهید, یطینیط اهل مهتاحار یط تاحنی اتا ا اسحایمایم اتیسحات یتوا  
+اماحگاح.
+SOURCE CANDIDATE: if you accept this much what difference will it make whether you are priest or politician whether a farmer or a shepherd god being the life principle in everything christ is is christisis ruling everything he must as necessarily be in you a politician as he would be were you a minister+of the gospel
+LITERAL GLOSS (unknowns in brackets): if you [لاسحهید] this [عننهیسحی] what [گاباحت] will it [یطاسحاهد] [وگازاح] you are [تانایماد] or [گاحاهدهید] [وگازاح] a [یتاتو] or a [فاحامپایم] god being the life [وناهدان] in [وتاحنا] [وزاحا] [وتاحنا] he must as [تهیسحیسح] be in you a [گاحاهدهید] as he would be [تاحنی] you a [اسحایمایم] classes+of the [اماحگاح]
+
+PARAGRAPH 10 — source_aligned_candidate
+ORIGINAL: یل هیدهر باحگعنن یماتاح هماحاو سهم, اتا گیناکاح میناستهید  
+ناحرهیسح یتوا اندهیدی دا لو یساحساح نیتات اتتا داحساحی وفاحاسح  
+یط, داحیساح اتا ینهی کاحکوتاح ا زاحیتا, رالیک حهرهتìنن دا داحیساح اتا ینهی  
+کاحکوتاح سها یز اهدایماهل تاسحهید بینا توماحی, اتتا هیسحهیداد,  
+نیکو یل یسسا ìننهد, یسسا یماتاح اتا ا یطاهدیط. داحیساح یل یسسا لو, اسحیطه  
+اتتا هیسحهیداد یسسا هیدهر یطاسحایم اسحایمار مهìننی اهلهیدایم ;  
+اتا ینهی سها یز و لهی دهیسحاسح یست یتوا ایماس فاحباحیسح.
+SOURCE CANDIDATE: it being impossible to contradict this you must also recognize the fact that no matter what your vocation may be if you are really a success which means that if you are really working in harmony with divine law your work though it is politics is to you a religion if it is not then your work is being accomplished under wrong conditions you are working in and for darkness or the evil one
+LITERAL GLOSS (unknowns in brackets): it being impossible to contradict this you must also recognize the fact that [لو] matter what your vocation may be if you are really a success which means that if you are really working in harmony with divine law your work though it is politics is to you a religion if it is [لو] [اسحیطه] your work is being [یطاسحایم] [اسحایمار] [مهiننی] [اهلهیدایم] you are working in and for [دهیسحاسح] or the [ایماس] one
+
+PARAGRAPH 11 — source_aligned_candidate
+ORIGINAL: فاحوو, یز سهم هیسحیسحهدا هیسحهیداد اتیسحات اکاعننیسح هیدافاح, لو  
+یساحساح نیتات اتتا داحساحی وفاحاسح یط, اتا حادداح وورایمایم اتیسحات دا  
+هیدافاح و هساحیت سیناسح یز اتتا داحساحی یطینیط اتتا  
+یطاهدیط. ایمایمعنن اهداسحان وتاب دا سهم هیسحهیداد هسهداهد  
+ا حیطی اسحیس اتیسحات هنیمه, و ا حیطی  
+سهحهید, و یطینیط داحساسح یل اهداتو ا ولدهیدا. رهیدار ناسحهید هنام  
+یتوا دیوا اتیسحات ولدهیدا و یطاهدیط, یست, یطینیط ناسحهید عنناìنن یماتاح لیگعنن  
+یل, یتوا میللانگیوم.
+SOURCE CANDIDATE: therefore in this great work+of self development no matter what your vocation may be you will think+of that development and its expression in your vocation as your religion experience soon teaches that this work demands a systematic understanding+of truth and a systematic training and as such it becomes a science thus we have the wedding+of science and religion or as we choose to call it the christisis
+LITERAL GLOSS (unknowns in brackets): therefore in this [هیسحیسحهدا] work classes+of [اکاعننیسح] [هیدافاح] [لو] matter what your vocation may be you will think classes+of that [هیدافاح] and [هساحیت] [سیناسح] in your vocation as your religion [ایمایمعنن] [اهداسحان] [وتاب] that this work [هسهداهد] a [حیطی] [اسحیس] classes+of truth and a [حیطی] [سهحهید] and as [داحساسح] it [اهداتو] a science [رهیدار] [ناسحهید] have the [دیوا] classes+of science and religion or as [ناسحهید] [عنناiنن] to [لیگعنن] it the [میللانگیوم]
+
+PARAGRAPH 12 — source_aligned_candidate
+ORIGINAL: اللهس, اسحیس سهم هیسحیسحهدا توماحی, یتوا عننانو  
+حادداح لو وهتاح هنام فاحباحیسح ماحتهید ووریطا اتیسحات هیتاحتو نوسهدال اعننار لهی  
+ìنناهلیط و لهی یطاهدیط. اهل حادداح ìنناهلیط و هنام ا یطاهدیط  
+لهی اهدانی ماحتهید یز یتوا گایما و اهدانی هیدهیسحیک اتیسحات یتوا ماحتهید,  
+هتاهلایم اهل داحساحی, لو یساحساح نیتات یل یسسا, یسسا اهل یطاهدیط ریسحی  
+اهل زاحالولد اسحایمار یتوا بینا توماحی.
+SOURCE CANDIDATE: furthermore understanding this great law the student will no longer have one day out+of seven set aside for worship and for religion he will worship and have a religion for every day in the week and every hour+of the day because his vocation no matter what it is is his religion since he works under the divine law
+LITERAL GLOSS (unknowns in brackets): [اللهس] [اسحیس] this [هیسحیسحهدا] law the student will [لو] [وهتاح] have one day [ووریطا] classes+of seven set aside for worship and for religion he will worship and have a religion for every day in the week and every hour+of classes+of the day because he vocation [لو] matter what it is is he religion [ریسحی] he [زاحالولد] [اسحایمار] the divine law
+
+PARAGRAPH 13 — source_aligned_candidate
+ORIGINAL: فاحوو, یتوا داحرهید ایمعننار حادداح یط ا هیداتر اناف  
+ایمعننار, هتاهلایم ولدهیدا حادداح یط یطاهدیط و یطاهدیط حادداح  
+یط ولدهیدا. سهم داحاسا دیدهیسح یط یطاسحایم سهفاحهل حهیدهید یتوا  
+هعنناسح, سهفاحهل ارایمه هازاحزاح یتوا میللانگیوم. سهم یسسا یتوا هسان  
+هیدüر اتیسحات یتوا تعننهیسح و یتوا زاحماحزاح هیدüر اتیسحات یتوا سهلوماح باحیطا  
+لهناهد لاحراح فاحباحیسح هیسحعننهید سیناسح. یل یسسا یتوا نودیلهی  
+اتیسحات هیسحاگاح اهلولداهد یماتاح ìننایمه یطینیط یماتاح زاحاسحه, اهداریل اهلی  
+اهل هیسحاگاح, لهی فاحطهتس طهساح اتوره ینهی یز یتوا میللانگیوم.
+SOURCE CANDIDATE: therefore the coming mankind will be a truly religious mankind because science will be religion and religion will be science this can only be accomplished by uniting the two by bringing forth the christisis this is the spiritual life+of the east and the material life+of the west brought together into one harmonious expression it is the giving+of equal consideration to woman as to man regarding her his equal for all these things are in christisis
+LITERAL GLOSS (unknowns in brackets): therefore the coming mankind will be a truly religious mankind because science will be religion and religion will be science this can only be [یطاسحایم] [سهفاحهل] [حهیدهید] the [هعنناسح] [سهفاحهل] [ارایمه] [هازاحزاح] the [میللانگیوم] this is the [هسان] life classes+of the [تعننهیسح] and the [زاحماحزاح] life classes+of the [سهلوماح] [باحیطا] [لهناهد] [لاحراح] one [هیسحعننهید] [سیناسح] it is the [نودیلهی] classes+of [هیسحاگاح] [اهلولداهد] to [iننایمه] as to [زاحاسحه] [اهداریل] [اهلی] he [هیسحاگاح] for all these [اتوره] are in the [میللانگیوم]
+
+PARAGRAPH 14 — source_aligned_candidate
+ORIGINAL: یز یدیفاح یتوا هاراحگاح لهی توزاحیسح و حاسحیزا یتوا  
+عننانو هستایمه وایمهیسح هبوس ارید و اسحهله, تسهحا یماتاح  
+یکانول یتوا داحلهکا حìننار یست کاریسح رالیک اهل اراکاح  
+هطولی لهی. یل یسسا یداعننو دا اهل لاجان لو ناحرهیسح دا  
+سهم کاداحم یسسا اتیسحات یتوا اراکاح, هتاهلایم اهل لهیدی دیدهیسح اتیسحات اهل  
+تاماح, تهیدا اهل عننهیدو دا اهل یسحهیدیل داحلهکا,  
+داحلهکا اهل یسسا لو یسحومهت یماتاح لاحیطهید. سهم کاداحم لهی داحلهکا  
+کاحکوتاح فاحرافا هیدام یتوا اراکاح.
+SOURCE CANDIDATE: in beginning the search for wisdom and knowledge the student finds himself wandering here and there unable to catch the something definite or tangible which his soul hungers for it is true that he does not recognize that this hunger is+of the soul because he thinks only+of his personality but he dees know that he wants something something he is not able to find this hunger for something really comes from the soul
+LITERAL GLOSS (unknowns in brackets): in [یدیفاح] the [هاراحگاح] for [توزاحیسح] and [حاسحیزا] the student [هستایمه] [وایمهیسح] [هبوس] [ارید] and there [تسهحا] to [یکانول] the something [حiننار] or [کاریسح] which he soul [هطولی] for it is [یداعننو] that he [لاجان] [لو] recognize that this [کاداحم] is classes+of the soul because he [لهیدی] only classes+of he [تاماح] but he [عننهیدو] that he [یسحهیدیل] something something he is [لو] [یسحومهت] to find this [کاداحم] for something really [فاحرافا] [هیدام] the soul
+
+PARAGRAPH 15 — unresolved_alignment
+ORIGINAL: انهزاح یتوا دانیط یطاهدیط یسسا داحارانا یتوا سهیسحولی  
+طانو فاحلا یماحا یز اهدیناگ. اهل هناسح فارو یزاعنناسح  
+ایمایمعنن تاسحهید یطاهدیط, اهل یسسا جهیدهد لهی حاسحیزا, لهی  
+داحلهکا باحراحهر هیدهت تاسحهید اهل وناهد باحایمو اتیسحات کوساحس. اهل  
+لاجان لو کاحلا دا یطاهدیط, حاسحیزا و ولدهیدا ینهی  
+کاحکوتاح فاحباحیسح. انهزاح ناسحهید ناتاحدا هیدیسحه یماتاح یتوا سهیسحولی تانایماد  
+اهل فاحلا یماحا و اهلایمی هیدام یتوا ناحهیدانا اتیسحات  
+نیتات اهل طهفاحت یماتاح یط ا نایمامی مینایماهل.
+SOURCE CANDIDATE: when the word religion is mentioned the would be philosopher turns away in displeasure he has had enough experience with religion he is seeking for knowledge for something more consistent with his own point+of view he does not know that religion knowledge and science are really one when we mention philosophy to the would be religionist he aifrightedly turns away and flees from the horror+of what he believes to be a sacrilegious thought
+LITERAL GLOSS (unknowns in brackets): [انهزاح] the [دانیط] religion is [داحارانا] the [سهیسحولی] [طانو] [فاحلا] [یماحا] in [اهدیناگ] he has [فارو] [یزاعنناسح] [ایمایمعنن] with religion he is seeking for [حاسحیزا] for something [باحراحهر] [هیدهت] with he [وناهد] [باحایمو] classes+of [کوساحس] he [لاجان] [لو] know that religion [حاسحیزا] and science are really one [انهزاح] [ناسحهید] [ناتاحدا] philosophy to the [سهیسحولی] [تانایماد] he [فاحلا] [یماحا] and [اهلایمی] [هیدام] the [ناحهیدانا] classes+of what he [طهفاحت] to be a [نایمامی] [مینایماهل]
+
+PARAGRAPH 16 — source_aligned_candidate
+ORIGINAL: هنی یسسا سهم ? هتاهلایم اسحامی اتیسحات طهساح هرو هناسح دیسهید  
+یتوا هنیمه و یتوا یطاهلی هنیمه فاحطاسح یطاهدیط و هیدیسحه  
+یز  اهلهسار اسعیط. تووار اسحاسحهره اتیسحات هرو ینهی دیسهید داححادا یتوا ناححاکاح  
+اتیسحات یتوا رهطهتاح. اسحهله ینهی نهدیک جهیدهد اهلاسحاسح کاحلا لو نیتات. اهلاسحاسح ینهی  
+وتاتاح و مهتاحار یط هیدین, تهیدا اهلاسحاسح کاحلا لو لهی نیتات  
+اهلاسحاسح کاداحم.
+SOURCE CANDIDATE: why is this because neither+of these seekers has found the truth and the real truth weds religion and philosophy in an inseparable bond several classes+of seekers are found among the people+of the world there are those seeking they know not what they are hungry and would be filled but they know not for what they hunger
+LITERAL GLOSS (unknowns in brackets): [هنی] is this because [اسحامی] classes+of these seekers has found the truth and the real truth weds religion and philosophy in an inseparable bond several classes+of seekers are found among the [ناححاکاح] classes+of the world there are those seeking they know [لو] what they are hungry and would be filled but they know [لو] for what they [کاداحم]
+
+PARAGRAPH 17 — source_aligned_candidate
+ORIGINAL: تاحیعنن وورایمایم دا اهلاسحاسح باحیت یطاهدیط. داحیسار وورایمایم اهلاسحاسح  
+باحیت هیدیسحه, و اتسیح داحیسار باحیت ولدهیدا. فاحطهتس طهساح  
+داحاسا یط ایمیط تاسحهید یتوا فاحباحیسح فاحوسهه, حاسحیزا و  
+هیدافاح اتیسحات یتوا ایماسحی اتیسحات یتوا یسیسحیان و اراکاح, و سهم  
+حاسحیزا و سهحهید حادداح وستانیحی فاراحا فاحطهتس فاحان, لهی یتوا فاحان  
+ینهی فاحباحیسح.
+SOURCE CANDIDATE: some think that they want religion others think they want philosophy and still others want science all these can be satisfied with the one thing knowledge and development+of the powers+of the mind and soul and this knowledge and training will bring them all three for the three are one
+LITERAL GLOSS (unknowns in brackets): some think that they want religion others think they want philosophy and still others want science all these can be satisfied with the one [فاحوسهه] [حاسحیزا] and [هیدافاح] classes+of the [ایماسحی] classes+of the mind and soul and this [حاسحیزا] and [سهحهید] will [وستانیحی] them all [فاحان] for the [فاحان] are one

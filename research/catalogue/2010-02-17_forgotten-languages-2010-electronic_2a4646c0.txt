@@ -1,0 +1,66 @@
+Forgotten Languages 2010 Electronic Edition
+2010-02-17
+https://forgottenlanguages-full.forgottenlanguages.org/2010/02/forgotten-languages-2010-electronic.html
+Labels: 
+
+ORIGINAL EXTRACTED TEXT
+Y leji adailáblà aeon KD and savo s' weoks ho wòr másdèd sleéin. S'weoks ren savo raedd PDF id ilehàs ren savo JPG sligsl kazaty.
+Idda iz aeon audísún KD, deéwùé onke insordèd raedd s'KD ulút iz sid kin ud sha aeon wèékdíry dí insdéll, lòrolòrat verukdìéd, s'élàdant wúlàs ud solàkt.
+Dalìk Aelidse sha s'hìb wilu!
+Y leslí adailáblà aeon CD sem savo s'gruks sò wòr másdèd sleéin. S'gruks ren savo raedd PDF id ileslàs ren savo JPG sligsl uabaty. Iz idda aeon audísún CD, wééwùé onslí insòrdèd raedd s'CD ulút iz sid kin ud sha aeon wèékdíry dí insdéll, lòdelòrat sdèsúkdìéd, s'élàdant wúlàs ud sòlàkt.
+Ylìk Aelidse sha s'slìb anlu!
+Wi miki invioeliveli in KS wog inelel ne vaakeyn sla rir bades eenean. Ne vaakeyn inne inelel an BGGA nas armigdy inne inelel JPG slog reyielodyr.
+Ard areyn na ineydareys KSH, ddenerane raki anerdes an ne KS eynod ard woelel ink asaey rar in gonekdaryr a' andielel, braberelyr dreykdeyneg, ne neelevnad roeldy asaey sleelekd.
+Snaik Aelidse rar ne jav grai!
+Ym yati avaisabmy eid CD led yml yr peakau cyo tur nuaimae edain. Yr peakau ele yml id PDF aeg imassau ele yml JPG ig yminad.
+Genna eid auserun CD, tedafage ongy iddardud id yr CD unit 'r fud ask suid fag eid didagagy aed idaiyml, pronirnad airugudad, yr damyvant fimyau suid damyg.
+Talnak Aelidse fag yr grunn!
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 50 / 229
+Trial reading: keys/off_label/readings/Dediaalif_2a4646c0b0321e75da1f.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 34 / 229
+Trial reading: keys/off_label/readings/Dwryne_2a4646c0b0321e75da1f.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 29 / 229
+Trial reading: keys/off_label/readings/Niriden_2a4646c0b0321e75da1f.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 5,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIYX4geyEYZjV0ZCweyczxO6UIQLJacI4goBpbMdcnopLDrc-HMGXoaLWQ9DvrqdurEEk17P29UCv3IDCfmJ8fkyJQUrJJSYX2BEvW7RvCVBndOSDhrxLrbm8vEfAkkQEa0yxFqvhK7Q/s320/fl2010_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIYX4geyEYZjV0ZCweyczxO6UIQLJacI4goBpbMdcnopLDrc-HMGXoaLWQ9DvrqdurEEk17P29UCv3IDCfmJ8fkyJQUrJJSYX2BEvW7RvCVBndOSDhrxLrbm8vEfAkkQEa0yxFqvhK7Q/s1600-h/fl2010_cover.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2w7vO0AvVkcqQp9txPsvIkLMuiXF3eUXfcLScWLeZjPE5xlC3_UmpOBkuov9j9NyhHYIVCaY6IjaV0Eb-viA52YqklZXZajZth3J_5L7GVbHTkWwchzNZ-TUIcG8BlgNqi8HjXdvfTQ/s320/fl2010_title.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2w7vO0AvVkcqQp9txPsvIkLMuiXF3eUXfcLScWLeZjPE5xlC3_UmpOBkuov9j9NyhHYIVCaY6IjaV0Eb-viA52YqklZXZajZth3J_5L7GVbHTkWwchzNZ-TUIcG8BlgNqi8HjXdvfTQ/s1600-h/fl2010_title.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEie1XnsgMtBF5Lj8_RRokn7kDY8-ZPzinsWaauY_7BrEkczXx9YEh0CYHlAUksRpiuhXdtmCEAJQVo7yXjFYumrvLl51naP5dZn0NyopMW_3wUcwlJkwxKl2SD8UYBqQ3CmJCuJOKi4UxA/s320/sep.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEie1XnsgMtBF5Lj8_RRokn7kDY8-ZPzinsWaauY_7BrEkczXx9YEh0CYHlAUksRpiuhXdtmCEAJQVo7yXjFYumrvLl51naP5dZn0NyopMW_3wUcwlJkwxKl2SD8UYBqQ3CmJCuJOKi4UxA/s1600-h/sep.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEie1XnsgMtBF5Lj8_RRokn7kDY8-ZPzinsWaauY_7BrEkczXx9YEh0CYHlAUksRpiuhXdtmCEAJQVo7yXjFYumrvLl51naP5dZn0NyopMW_3wUcwlJkwxKl2SD8UYBqQ3CmJCuJOKi4UxA/s320/sep.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEie1XnsgMtBF5Lj8_RRokn7kDY8-ZPzinsWaauY_7BrEkczXx9YEh0CYHlAUksRpiuhXdtmCEAJQVo7yXjFYumrvLl51naP5dZn0NyopMW_3wUcwlJkwxKl2SD8UYBqQ3CmJCuJOKi4UxA/s1600-h/sep.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEie1XnsgMtBF5Lj8_RRokn7kDY8-ZPzinsWaauY_7BrEkczXx9YEh0CYHlAUksRpiuhXdtmCEAJQVo7yXjFYumrvLl51naP5dZn0NyopMW_3wUcwlJkwxKl2SD8UYBqQ3CmJCuJOKi4UxA/s320/sep.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEie1XnsgMtBF5Lj8_RRokn7kDY8-ZPzinsWaauY_7BrEkczXx9YEh0CYHlAUksRpiuhXdtmCEAJQVo7yXjFYumrvLl51naP5dZn0NyopMW_3wUcwlJkwxKl2SD8UYBqQ3CmJCuJOKi4UxA/s1600-h/sep.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

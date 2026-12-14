@@ -1,0 +1,80 @@
+Willákéghán
+2010-01-27
+https://forgottenlanguages-full.forgottenlanguages.org/2010/01/willakeghan.html
+Labels: Affel's Notebook, Ladd cryptolect
+
+ORIGINAL EXTRACTED TEXT
+“Deé idda aeon skaé sdílu luar s' lèddlà ladd s'wúeld, tynty dín yigslt, wòk Willákéghán, wiwnhewé, id aeon sdílu raz s' Wùur Suads, raz s' blákkslèd’s, and aeon slolà raedd s' díp. Idda iz háid dí dis sdílu id s' slolà, dey died deir slorsos dí, ke iz ys aeon lerk sha aeon eidake ladd nursip.
+Alùder sdílu, sodden vaj eigslt wuet sligsl, díp-zaji
+id ulòrigslt, idda raedd Willákéghán, luar sud s'bereast ladd s' eidake, id hópmásod dí wí aeon eidake ladd nursip.”
+“Deé yé dée heants fudd Houd Wirsúlà, id dey teried wo kould dsuw wòrdest. S' olu déw olu dí s' Wùur Suads (lùw déjin neseose), s'oder dí aeon wúeld raz Willákéghán, id s' zirid fudd Ksunk Sjíbylt, id s' olu wo déw iz dí s' Sjíbyltdéw iz s' wòrdest.
+“A smaèt kan ludder slòak unlàss ud slòak undí slim wúrst. Ked ud léet aeon smaèt id ren wùrked dí slòak dí slim ruu’ll ask: ‘In s' lìlé ladd s' Wòder, Hon, id Sloat Gslost, kre'n ud ynt ladd lé?’ Sle’ll slòak dí ud den, id dèll ud savo ud ynt.”
+“A len lét aeon gslos’; deé yé klùts raz s' gslos’; sle yndèd s' klùts záosolud. S' len wo smáji dí slim siud lùt hàt èd ladd slim, vaj ayy, id sle teried dí záoso iz, wét iz wíkalé digsldèr, id sle màts slis frand raedd slis mákjit dí màll magsl slis klúwu dí kut iz. Issa hoon issa wilu, iz deroplòd dí s'gsuund, id sle slad dí záoso iz and slis dèed. Sle ys láid sud sha aeon záng dilé.”
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 137 / 269
+Provenance: inventory_leads/all_ladd_partial_readings.json
+[Deé] is {a|an|do} [skaé] [sdílu] [luar] the middle of the field , [tynty] [dín] [yigslt] , [wòk] [Willákéghán] , [wiwnhewé] , {and|with} {a|an|do} [sdílu] at the [Wùur] [Suads] , at the [blákkslèd’s] , with {a|an|do} [slolà] in the [díp] . is it [háid] to [dis] [sdílu] {and|with} the [slolà] , [dey] [died] their [slorsos] to , [ke] it was {a|an|do} [lerk] for {a|an|do} [eidake] of [nursip] .
+[Alùder] [sdílu] , [sodden] or [eigslt] [wuet] high , [díp-zaji]
+{and|with} [ulòrigslt] , is in [Willákéghán] , [luar] [sud] the [bereast] of the [eidake] , {and|with} [hópmásod] to [wí] {a|an|do} [eidake] of [nursip] .
+[Deé] were [dée] [heants] on [Houd] [Wirsúlà] , {and|with} [dey] [teried] who [kould] [dsuw] [wòrdest] . the one [déw] one to the [Wùur] [Suads] [lùw] [déjin] [neseose] , the [oder] to {a|an|do} field at [Willákéghán] , {and|with} the [zirid] on [Ksunk] [Sjíbylt] , {and|with} the one who [déw] it to the [Sjíbyltdéw] it the [wòrdest] .
+a [smaèt] [kan] never [slòak] [unlàss] [ud] [slòak] [undí] him first . if [ud] [léet] {a|an|do} [smaèt] {and|with} are [wùrked] to [slòak] to him [ruu’ll] [ask] : [‘In] the [lìlé] of the [Wòder] , [Hon] , {and|with} [Sloat] [Gslost] , [kre'n] [ud] want of [lé] ? [’] [Sle’ll] [slòak] to [ud] [den] , {and|with} [dèll] [ud] all [ud] want .
+a [len] [lét] {a|an|do} [gslos’] ; [deé] were [klùts] at the [gslos’] ; he [yndèd] the [klùts] [záosolud] . the [len] who [smáji] to him [siud] not [hàt] [èd] of him , or [ayy] , {and|with} he [teried] to [záoso] it , [wét] it became [digsldèr] , {and|with} he [màts] his [frand] in his [mákjit] to [màll] [magsl] his [klúwu] to [kut] it . as [hoon] as [wilu] , it [deroplòd] to the [gsuund] , {and|with} he had to [záoso] it with his [dèed] . he was [láid] [sud] for {a|an|do} long time .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 26 / 265
+Trial reading: keys/off_label/readings/Dwryne_ee313269688e83c8cb16.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 24 / 265
+Trial reading: keys/off_label/readings/Niriden_ee313269688e83c8cb16.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 18 / 265
+Trial reading: keys/off_label/readings/Dediaalif_ee313269688e83c8cb16.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUkNLVleb-ecTGfmA1fhVbGwoUhhTfU5XlgB_VzVtCT9MIT2DRR_t3RFoL6ifcBI7z31PoSS61iYN7Dp0Iz2NOcAcjGM3clxPLtSpxyM1CA-Gz2qwur9M4zTtk0VE6NcvuXveaaDiz-N1a/s320/elves1.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUkNLVleb-ecTGfmA1fhVbGwoUhhTfU5XlgB_VzVtCT9MIT2DRR_t3RFoL6ifcBI7z31PoSS61iYN7Dp0Iz2NOcAcjGM3clxPLtSpxyM1CA-Gz2qwur9M4zTtk0VE6NcvuXveaaDiz-N1a/s1600-h/elves1.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyz6Z7Ed_B1vO3_WIEKxwB9JVuHSxa-MkTiBG6XnrHX0-Yo3lwGP289BoLgW53i0LLhif3_N_VkEerSX1-Xm2dac9mhz1QE77TihfK4vmjJ60fQA9Zv5Mc5E5Hj-gvZfU89wmlb_6kTjWA/s320/giants.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyz6Z7Ed_B1vO3_WIEKxwB9JVuHSxa-MkTiBG6XnrHX0-Yo3lwGP289BoLgW53i0LLhif3_N_VkEerSX1-Xm2dac9mhz1QE77TihfK4vmjJ60fQA9Zv5Mc5E5Hj-gvZfU89wmlb_6kTjWA/s1600-h/giants.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Wellfields: A novel. Vol. 3 of 3", "source_url": "https://www.gutenberg.org/ebooks/69489", "mode": "raw", "aligned_word_pairs": 59, "consistency": 0.5, "known_test_tokens": 10, "correct_known_test": 1, "evidence_file": "bulk/evidence/e31e455f6b10a05449fcbe00.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69489", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Wellfields: A novel. Vol. 3 of 3", "source_url": "https://www.gutenberg.org/ebooks/69489", "mode": "hy", "aligned_word_pairs": 59, "consistency": 0.5, "known_test_tokens": 10, "correct_known_test": 1, "evidence_file": "bulk/evidence/116f0c0295168418e1e0c09b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69489", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The White Room", "source_url": "https://www.gutenberg.org/ebooks/55101", "mode": "omit_a_an:raw", "aligned_word_pairs": 57, "consistency": 0.3889, "known_test_tokens": 13, "correct_known_test": 0, "evidence_file": "bulk/evidence/6e40ea6053172eaa9cdcaabc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:55101", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The White Room", "source_url": "https://www.gutenberg.org/ebooks/55101", "mode": "omit_a_an:hy", "aligned_word_pairs": 57, "consistency": 0.3889, "known_test_tokens": 13, "correct_known_test": 0, "evidence_file": "bulk/evidence/2df693fd7cacdbb5db2ccba1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:55101", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Rose Mather: A tale", "source_url": "https://www.gutenberg.org/ebooks/69870", "mode": "raw", "aligned_word_pairs": 51, "consistency": 0.4545, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/f54398ecc2b3770cfac131d9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69870", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Rose Mather: A tale", "source_url": "https://www.gutenberg.org/ebooks/69870", "mode": "hy", "aligned_word_pairs": 51, "consistency": 0.4545, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/fc337c3721111d0e906de624.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69870", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Meg of Mystery Mountain", "source_url": "https://www.gutenberg.org/ebooks/42014", "mode": "omit_a_an:raw", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/6ef3149f20c41a3121f876c8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:42014", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Meg of Mystery Mountain", "source_url": "https://www.gutenberg.org/ebooks/42014", "mode": "omit_a_an:hy", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/2d8aa6b2b10888f0c925a551.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:42014", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Great Gatsby", "source_url": "https://www.gutenberg.org/ebooks/64317", "mode": "omit_a_an:raw", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/0e60a06b4041877a91e0736c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:64317", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Great Gatsby", "source_url": "https://www.gutenberg.org/ebooks/64317", "mode": "omit_a_an:hy", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/4f60ea7847a6527877c27aa1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:64317", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Illustrations of the Huttonian Theory of the Earth", "source_url": "https://www.gutenberg.org/ebooks/67331", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/4ec102e7e72b6cf954fb17b9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67331", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Illustrations of the Huttonian Theory of the Earth", "source_url": "https://www.gutenberg.org/ebooks/67331", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/c588ce94cc7de820fa398470.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67331", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Illustrations of the Huttonian Theory of the Earth", "source_url": "https://www.gutenberg.org/ebooks/67331", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/703edd5173c0972fdfea6cb6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67331", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Illustrations of the Huttonian Theory of the Earth", "source_url": "https://www.gutenberg.org/ebooks/67331", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/c3657be8a71cd898ba601308.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67331", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The boys of Columbia High on the ice", "source_url": "https://www.gutenberg.org/ebooks/74588", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.4, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/4e279da66d27643e41b92a9e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74588", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The boys of Columbia High on the ice", "source_url": "https://www.gutenberg.org/ebooks/74588", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.4, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/7b22092f7d01fac136927948.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74588", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

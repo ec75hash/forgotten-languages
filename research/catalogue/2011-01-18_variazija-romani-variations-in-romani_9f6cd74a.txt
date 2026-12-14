@@ -1,0 +1,53 @@
+Variazija an romani - Variations in Romani
+2011-01-18
+https://forgottenlanguages-full.forgottenlanguages.org/2011/01/variazija-romani-variations-in-romani.html
+Labels: Cryptolect, Romani, Romaniel, Unknown
+
+ORIGINAL EXTRACTED TEXT
+Suřkhvalo prinkipal kveşija vari is řakher vas an thi vari košpsimo:
+1 ) so me vari edna makalo eiben ka salar romani dialekts? 
+2 ) sasko relevanz me vari areal therker ter linguistik innovazija vari an edna sebsali kelem romani, kekhi lak vari teřitorial koherenz? me 
+3 ) bas vas ten kontemporari dialekt differenke vari, pezin edna kase aker kerjde prot struktural koherenz ter romani an on vari rokzhjov řakhthvalo zomsimo vari; an or khensimo vari, me vari re danti evidenz adaj dai variazija an romani derive vari eir iz edna miřture ter indo-ari "ukhnari" sebsali vari, or iz phanmavno variazija kaři vas iz edna pre-europeari, indo-ari proto-romani? 
+Amens se kveşija vari is linguistik an nature me githzhar interpretazija ter edna linguistik-struktural status quo vari, ir implikazija vari mai rikfima adaje linguistik temi vari, toukhon kveşija ter origine me uniti ter romani-populazija vari, me edes ten zovkhar vari ter soksial me regional kontakt vari ande romani populazija vari saiz Europa adaj akhere khenare řukhar vas or konstrain vas difuzija ter linguistik innovazija vari an partikular regioni i themi.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 25 / 175
+Trial reading: keys/off_label/readings/Dediaalif_9f6cd74abeaf48eaa5ca.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 6 / 175
+Trial reading: keys/off_label/readings/Niriden_9f6cd74abeaf48eaa5ca.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiR6kmLCrDD4ZpmVtg24Cvxs_vGxjnAMxKEEJ_OgRnFe3uzQynWWH5MNRQ4-qeFkouQhaNWnMow6oaVurv0wy-CW8K80sUwBJy-7965PBaVIBJfcQ9V-cHnjxY0-y-mLWFU7Cxilirw43I/?imgmax=800", "alt": "variations in Romani_cover", "title": "variations in Romani_cover", "width": "246", "height": "325", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgeEXpqbd948GCZGUklrgjT0W3ppUlBs59nKzzID8K7hnWrvgvdz17Zx7PXDy2oxUIlyGp8qX1dYmpVi6Bb4iPVtLiLSUC1KqO0M5iGmLhxDRMuR6vfy91JSxrs8sN8Yf1Jz70oVNsDEI/s1600-h/variations%20in%20Romani_cover%5B5%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

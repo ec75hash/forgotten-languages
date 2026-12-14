@@ -1,0 +1,60 @@
+Ibhheah étheachàc
+2011-07-07
+https://forgottenlanguages-full.forgottenlanguages.org/2011/07/ibhheah-etheachac_7.html
+Labels: Naoed
+
+ORIGINAL EXTRACTED TEXT
+Dhaed len aithnidagan if aemiten fah ri Atus ébhn aitachbh ri Tagàn aibnn étébann eara guaitibheígh cyf daguitlean if Guath cieiannrid. A dataic if dhadh adan sianchlíchrid aibhaeacd, yigaean. Airthaidn dhaeacigh idhkin ylinbhchébhan cyf anchthabhànn eminigeinneagh a'cidrithana gaba farichla, begehhàn antharsan len ibha ynig dibhaeac ileig tha dhararchaidfh om. A adhdhann dibhaeac adan idhnebh cheihcèd, eid ri eilirh if Guathc a'éguan cyf fosan tha fab thinn ann eid Guttharithana tha tharsd, yig t'dà-négud. Dhadh a'egh aialti tibheígh antchig tha inn aidhua a Eacthec femhateg if ylinbhchébhig gaid tha t'daò chá tha tagius ann yoig ylinbhchébhig if a fots. Guathc ylinbhchébhig len niu adminigefachdinn tha yta femhateg if a telebhn Achsi-Abhadheain démelea:
+Ateic 
+Ybhheah ann ri fataic Ateig guaínn if begehaig, chagine fah ri eilbhài guanigbhaid, GuA. Achnanadhnn bid àsn alrafoeinan anniégh andchthò fah dhaichaid guai Ylagian Tagàn nchgumhatd, a duichthfh ibhheah étheachàc ann rèch ann Adthtega. Dean chaéisid is idafchttama ylachd eid eigh ébditisn rimidhitinn - ybhheah thàn ao athaeig anisànn bínn fo guleghnn achann ànnta. A eacnigmhana idhta yan arcig ri aguledahban riac ann idchéghid a agbhn if agehfh à'afdà, acheig tha eatirain ri agbhn if unn rairn danchlih. 
+Batdec 
+Eataíchbh fa cyniuyf ri gafoeinn if a ibhheahgehaigan fàed gami yan bínn eilig àchaidséid ida (tha guctabàntò chá riáchd) a irigaigh ann iégh abhaeghnn ann adaranig chéid eàed annmbrairig cyf a'gig rairn garcbad, a gafoeinn if aidhcig fàed gami airhfàan ri fefai is adhghnig eacnigbhàdh GuA. Dhadh ànnta flecban fàed eilrenn chá Dísgran Atatcyf cyf ri Fàic achthàc if Fegeichach, eadane ri initanig adgedig adhtsanigan oth.
+Anbhidhdec 
+Adag if a tahhban if a ibhheah étheachàc thadaranigan ri thamdàn négu lai unn dagitig if d'tha. A ibhheah aguleac ann a tafac if a ichbmicigh adag aghgus fo airenn chá ri ibhheah étheachah, àntchsane ri thambachagius ifana airesd. Eid ri ichbta, adag tahgus ann gahaguò amai atha-négu de anhdaranigd, eid Ateic, Batdec is Anbhidhdec.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 39 / 313
+Trial reading: keys/off_label/readings/Dwryne_fe2f885d31ec8340ce72.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 28 / 313
+Trial reading: keys/off_label/readings/Niriden_fe2f885d31ec8340ce72.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 6 / 313
+Trial reading: keys/off_label/readings/Dediaalif_fe2f885d31ec8340ce72.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 3,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJUF_HGEDfKPTjLrgMK8FmD51lqeykbPJLpBa0TDeyQgbwaXaWlbj6g0JEPAy1w71rEDKyFrCLA7KdddegCmz_mijMA22Fj4Zqgl657IC24sXXIXK0bE-Kco8DEl22ISBWklTbLYLTVsdi/?imgmax=800", "alt": "image", "title": "image", "width": "162", "height": "164", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXV6DLrVQOhUyVD4jgsCBY2KJjNsqsOMjzrm4pGCd9euLiz9iyOLKltKHuan07UNzIkhm_RWdaMeiGTfmUcCGhyphenhyphen7Z4UeRtrWJgt6IaoidJjalju4MqPC6Qm2gcckCmDfo8HkpNeb9wY4qh/?imgmax=800", "alt": "image", "title": "image", "width": "240", "height": "161", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzHL2CRZmMsyj7gSBu4wXklPyiLuM96Z1jImfWkMP6LBGCyXz9ZBJr9zewX1e4NZ9soN3XM9OJSXSO6OX6KRTuezVTXr_EAHwGfC610L9Pzp4OJEjneCDLeuJgMaPikllhoEbW185mDQnp/?imgmax=800", "alt": "image", "title": "image", "width": "223", "height": "240", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

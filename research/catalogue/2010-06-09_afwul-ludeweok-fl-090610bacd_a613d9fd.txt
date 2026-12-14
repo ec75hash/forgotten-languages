@@ -1,0 +1,59 @@
+Afwul Lùdèweok FL-090610/BaCD
+2010-06-09
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/afwul-ludeweok-fl-090610bacd.html
+Labels: Affel's Notebook, Affel's language
+
+ORIGINAL EXTRACTED TEXT
+Lùw adailáblà s' wùlzáanng ledèkèal: 
+wèsledized sligsl késòzàdifudd ileslàim ladd Leslekal Alfawítim 
+weok ladd Afwul, raedd wed OPF eweok id PDF wùrlet 
+konkorwenke alìatsóim wedéwiso, and liké dan 45.000 dèrmim id nurdim 
+komeidedè sot ladd dèkgdìal alìatsóim díolim slòkwúkalat wétudèd dí afwuzaan lánslóaslàim 
+S'lókwèslà inkzàwéim liké dan 34 Gb ladd wedé, eidnizze aeon perindèd kopy lúkeat wékosledèd and lèlúadìkéim ladd Afwul Lùdèweok
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 4 / 63
+Trial reading: keys/off_label/readings/Dwryne_a613d9fd3046d411fae7.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 4 / 63
+Trial reading: keys/off_label/readings/Niriden_a613d9fd3046d411fae7.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 2 / 63
+Trial reading: keys/off_label/readings/Dediaalif_a613d9fd3046d411fae7.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 3,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": true,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje6TmuYTtqznFy0mKX84ldC5J8lgGM6cFaPSTd7hRaisy2qN3kbvUiKM3VLk2-5dHV1jvyHiHxAQ1HP3ug6wMUeo1Ctdlj2K-pB7LtvBzObO1sCITjcli6T9Z6cExVPDKik5pO02JSxv0/?imgmax=800", "alt": "product1", "title": "product1", "width": "312", "height": "409", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvpEJgcA3RZGDvV9FpIAIyudaC-h96fkFeycHFCdcWU9MW9i1EphNjx9jgVpjtgIM8e26i6-KfbfHGmJJP0aFIK9PaGz9uPOVozMlyYzXoXqv7_A5fkffXsF9MnIZ4jcEyrD3I0Yp4pA/s1600-h/product1%5B7%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifqIw5fJmo8_2zndPdEAumV_x__5ZAq6QKJ6o4QmZ07N4KF9Udu-NnOlFe_Mdla2Hs3Ir9zWdoCUEIsN7JYZOnDAVgjKLFdsHTVe7FqQhnpZxvKyqa8VxBPZkwCD1d39LS1CLrXIsWrA/s320/result1.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifqIw5fJmo8_2zndPdEAumV_x__5ZAq6QKJ6o4QmZ07N4KF9Udu-NnOlFe_Mdla2Hs3Ir9zWdoCUEIsN7JYZOnDAVgjKLFdsHTVe7FqQhnpZxvKyqa8VxBPZkwCD1d39LS1CLrXIsWrA/s1600/result1.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGxvDtZcEsyO2cBxd7ejFXvmkyigGQWlKji82gpmMQcsKuSD_WpWzvsMJ-ini-rHts7UEESk4btpz3hfjtsRCxT8KAMn38M4Hk0y0F00w8zQIwC66hsda0C3MPOv_3xpZAYE9DK81cqw/s320/result1B.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGxvDtZcEsyO2cBxd7ejFXvmkyigGQWlKji82gpmMQcsKuSD_WpWzvsMJ-ini-rHts7UEESk4btpz3hfjtsRCxT8KAMn38M4Hk0y0F00w8zQIwC66hsda0C3MPOv_3xpZAYE9DK81cqw/s1600/result1B.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

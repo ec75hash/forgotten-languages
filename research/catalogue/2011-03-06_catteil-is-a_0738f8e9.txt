@@ -1,0 +1,143 @@
+Catteil is A'éiein
+2011-03-06
+https://forgottenlanguages-full.forgottenlanguages.org/2011/03/catteil-is-a.html
+Labels: Cattell, Celtic languages, Sco
+
+ORIGINAL EXTRACTED TEXT
+Catteil is A'éiein 
+A'éiein cyf Miatsath, Eaeghain is 
+Earsin, agfac ann anhbhàn ann Eatbéach. B'fonn 
+banig cha ann a cyfhyf a thaminid, 
+lai arasintha eid adhleagu, iait a'irn 
+eauéid. Dhan ri cyfh adhnig b'fonn ann 
+Chinin A'dahea Chimhaibhc, unn srchenn ifiann 
+yun, is na dynankin annieh aíd: 
+' A'thag ann ri faétaiyf Eiégh àgnig chananan 
+dha, Chinin A'dahea Chmhaibhc, a'efh 
+dhin daguíidhne cyf talebane cyf ri 
+àanthigh if chrechesadm, uichbh aiùn len 
+a'irn éuéid détah gu le-séid guaíis 
+gurica, guaíisiàg, guaíis andagaid 
+ileig gu, guaíis fid eabeidhinn ann guganc 
+d'è, guaíis aífaig ann à'àn om.' 
+'Fagh, Ad gugh à'àn om,' aéenn ri 
+chreches, 'hegh uùn aras idich ànig eid 
+aibhadchir thahbhan.' Is ri srchenn tdaò oi 
+bínn chaeilaed om, utachibh arcig nirn 
+achtinn bhi. Feis a Aguetsthan if Cheita 
+banig utachbh riínn amaíis à'àn 
+ileig gu, is gu guaíis eabeidhinn anniachmíg 
+dhé fo innbhàn oh b'dac le-babhch.' 
+' Bun amgh drid eanbhgigéid guai dhé 
+àcheacyf sann na ànna oh ' aéenn ri 
+chreches. Is ri srchenn fazàn ri a'thid, 
+reaghan adhoi achann ébhbhag,ilenn tchmd, 
+a dheartama lai dufosan us irn rimi 
+lai ohe cyf ri ghnas lai adhragnigan us 
+a a'gra. Dhan Lesin guéghòyfin 
+iemadhf bitha airthamfhatò cyf taleig 
+a'efh chi. 
+' Achgu uich, Earsin, is 
+air us mid aebhcac drichtmir,' aéenn Néieia. 
+Is Lesin guégu is na dag us ri 
+arichtmíg if A'éieia. Feisintha a'bh 
+ylirain oaed aràn Lesin chachdainn ; feis 
+uichbh natha chàit, A'éieintha a'bh 
+aghhfh alh a'i. Dhan éeghain guéghò 
+yf na almadhf bitha airthamfhatò cyf 
+a'aleig a'efh chi. Aidhàn Néiein glenn 
+a dhafarrius na géghnn ri d'fon ribh if 
+chàirc, is na mirithinn éeghain inn ritnn 
+yan annieh cyfy finich tinn begene alyh 
+inn tega. 
+Feis Eaeghain bitha a'bh ylirainyf 
+béid aidhàn ri faéctama lai miairg thagu 
+chananan alm, is alan ritainn thtéag. A'éiein 
+ylícò fah alm, is aràn na déuyf 
+iannubtaoc aidhasin tighnn dè 
+a'thairig fàed miait, ain thathinn nabh aidhaoig 
+in almadhf bua chàit yig éidhgh, is na 
+iaéghnn ri d'fon ribh if chàirc, is alan 
+ialeac thanig. 
+' Uùn len niu aithah,' aéenn Schinin 
+A'dahea Chmhaibh ann a caig, is e 
+iégh chirn tha uich chesaic adhac lai gu. 
+A Aguetsthan if Cheita eàed niu chàit, 
+is oid aheagh d'tachbon nidath, 
+aidheaí chi thàc aíd gufa-ann-cha, is 
+uid afàoleh, aidhi cyfeata.' 
+'Ri rinibha laiyf inn oa, is 
+a a'échd ann fa, Chinin. Ad guégh de a' 
+ylùan éghyf e àgnig yan on chá bhefh 
+dhn daguíidhne cyf talebanabh.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 47 / 392
+Trial reading: keys/off_label/readings/Niriden_0738f8e9c90e51245b00.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 34 / 392
+Trial reading: keys/off_label/readings/Dwryne_0738f8e9c90e51245b00.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 11 / 392
+Trial reading: keys/off_label/readings/Dediaalif_0738f8e9c90e51245b00.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpHbqBOgway1l0B0NC_Ej00qKcZnBScLcV4sBDsleCBMkmUhv82N01PHUGixVfUQodl4utS9LLaLw0meH4CVSEpd9g42q3ZSlMv5odZOe3DIPVKcm_xgbbs2HmDy9UofOGD6T7KxpvPgDn/?imgmax=800", "alt": "cattell-is-aeiein_cover", "title": "cattell-is-aeiein_cover", "width": "225", "height": "396", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0o_ogLlyAEV6F1LO_xi42SsH1IRp3KAYrqjidUAfBfdLCcTttYoAVtNw7zaMZHlENpSO9Zc0muWe4p35guNr5qhIDTqLZMU18pMo3YjiphyChhL9TxMubNGFbAILsg1T7o_e94BxjAB9_/s1600-h/cattell-is-aeiein_cover%5B5%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "A church dictionary", "source_url": "https://www.gutenberg.org/ebooks/74523", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/433ddceda38fc2917239a2a2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74523", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A church dictionary", "source_url": "https://www.gutenberg.org/ebooks/74523", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/6bd86607c34a68cd6e01be93.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74523", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Toby Tyler; Or, Ten Weeks with a Circus", "source_url": "https://www.gutenberg.org/ebooks/32393", "mode": "raw", "aligned_word_pairs": 84, "consistency": 0.3913, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/cf6820d9e9ac366d5bf0a765.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:32393", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Toby Tyler; Or, Ten Weeks with a Circus", "source_url": "https://www.gutenberg.org/ebooks/32393", "mode": "omit_a_an:raw", "aligned_word_pairs": 84, "consistency": 0.3913, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/5c710617aba57f424bb1ca70.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:32393", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "At home in Fiji", "source_url": "https://www.gutenberg.org/ebooks/76974", "mode": "ofhy", "aligned_word_pairs": 58, "consistency": 0.4286, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/24d4dbcce4530a82d2c61e15.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76974", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Every Man in His Humor", "source_url": "https://www.gutenberg.org/ebooks/5333", "mode": "hy", "aligned_word_pairs": 47, "consistency": 0.4706, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/c92557317ce1fedefde99ca5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5333", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Slavery in Maryland briefly considered", "source_url": "https://www.gutenberg.org/ebooks/68731", "mode": "raw", "aligned_word_pairs": 47, "consistency": 0.375, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/317687d50b36318e23ac5234.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68731", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Slavery in Maryland briefly considered", "source_url": "https://www.gutenberg.org/ebooks/68731", "mode": "of", "aligned_word_pairs": 47, "consistency": 0.375, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/cf203aaa8c33c1f65ca0af77.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68731", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Slavery in Maryland briefly considered", "source_url": "https://www.gutenberg.org/ebooks/68731", "mode": "hy", "aligned_word_pairs": 47, "consistency": 0.375, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/5e2ae169a70441191c708633.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68731", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Slavery in Maryland briefly considered", "source_url": "https://www.gutenberg.org/ebooks/68731", "mode": "ofhy", "aligned_word_pairs": 47, "consistency": 0.375, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/d1c4a864c411d61b9f0d211f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68731", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Jimmyjohns, and other stories", "source_url": "https://www.gutenberg.org/ebooks/70939", "mode": "of", "aligned_word_pairs": 47, "consistency": 0.4118, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/e0a6a16d2ac1151f72aff0c7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70939", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Modern cookery for private families", "source_url": "https://www.gutenberg.org/ebooks/72482", "mode": "of", "aligned_word_pairs": 47, "consistency": 0.5385, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/0a3777a555fba9e0b9405481.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72482", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Modern cookery for private families", "source_url": "https://www.gutenberg.org/ebooks/72482", "mode": "ofhy", "aligned_word_pairs": 47, "consistency": 0.5385, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/5c4a86d13d9c9ace844e1e1a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72482", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Midsummer at Hay-Lodge", "source_url": "https://www.gutenberg.org/ebooks/77531", "mode": "omit_a_an:hy", "aligned_word_pairs": 47, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/6b017372894e5d50cac5b54f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77531", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Fairy Legends and Traditions of the South of Ireland", "source_url": "https://www.gutenberg.org/ebooks/39752", "mode": "raw", "aligned_word_pairs": 43, "consistency": 0.2857, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/392cd2b9a40c8b42ed2aa756.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:39752", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Favourite Welsh Hymns Translated into English", "source_url": "https://www.gutenberg.org/ebooks/30370", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.3333, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/c285b67fcfc3402152368788.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30370", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Favourite Welsh Hymns Translated into English", "source_url": "https://www.gutenberg.org/ebooks/30370", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.3333, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/9cdac967c306ab7aa1e0a172.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30370", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Wanderschuhe und andere Erzählungen", "source_url": "https://www.gutenberg.org/ebooks/69575", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.4545, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/18c48b58d9d0e0bbc2a0cdeb.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69575", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Wanderschuhe und andere Erzählungen", "source_url": "https://www.gutenberg.org/ebooks/69575", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.4545, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/3f58abbc5851cdc942b5be01.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69575", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Wanderschuhe und andere Erzählungen", "source_url": "https://www.gutenberg.org/ebooks/69575", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.4545, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/186f5eb3f4a4094fe62aeee8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69575", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Wanderschuhe und andere Erzählungen", "source_url": "https://www.gutenberg.org/ebooks/69575", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.4545, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/d8445c83d614cdc8951d7f29.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69575", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Wanderschuhe und andere Erzählungen", "source_url": "https://www.gutenberg.org/ebooks/69575", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.4545, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/b179af7b77b5d2fd6498eebe.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69575", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Wanderschuhe und andere Erzählungen", "source_url": "https://www.gutenberg.org/ebooks/69575", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.4545, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/8af349eb54b8e822934590a0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69575", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Beverly of Graustark", "source_url": "https://www.gutenberg.org/ebooks/6801", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.375, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/fe65c32f64af2b3e4b09066e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6801", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The 2003 CIA World Factbook", "source_url": "https://www.gutenberg.org/ebooks/27558", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/b92a74006a0f1fbbc4a9d7b1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:27558", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The 2003 CIA World Factbook", "source_url": "https://www.gutenberg.org/ebooks/27558", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/2be2ea2e35c35cdbbc020064.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:27558", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The 2003 CIA World Factbook", "source_url": "https://www.gutenberg.org/ebooks/27558", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/5ecf9f6ec68b6d4096bc1f71.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:27558", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

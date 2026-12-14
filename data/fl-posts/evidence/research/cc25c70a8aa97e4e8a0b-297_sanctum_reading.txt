@@ -1,0 +1,464 @@
+Larys
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/larys.html
+Donor: Eliphas Levi, The Magical Ritual of the Sanctum Regnum (1896).
+These are source-located stretches, not a complete free translation. Missing intervals remain unresolved.
+
+FL STRETCH 20, SOURCE STRETCH 210
+FL: egimy eid ag ed eid daymidayd
+SOURCE: while an act is a reality
+
+FL STRETCH 21, SOURCE STRETCH 211
+FL: Fag yr cyari dason tgad ed ne pienad wityfyt prayer
+SOURCE: For the same reason there is no piety without prayer
+
+FL STRETCH 22, SOURCE STRETCH 212
+FL: aeg ne dallwgodd wityfyt wagsip
+SOURCE: and no religion without worship
+
+FL STRETCH 23, SOURCE STRETCH 213
+FL: Wagdau ele yr fagmym aeg cyociym dayminad dys iiyms
+SOURCE: Words are the formal and social reality of ideals
+
+FL STRETCH 24, SOURCE STRETCH 214
+FL: aeg gydamonau ele dallwgodd nat iddw pragele
+SOURCE: and ceremonies are religion put into practice
+
+FL STRETCH 25, SOURCE STRETCH 215
+FL: tgad ed ne daym tuit unlae 'r cyuau eidig t' agoddau prompdud t' tuit
+SOURCE: there is no real faith unless it shows itself by actions prompted by faith
+
+FL STRETCH 26, SOURCE STRETCH 216
+FL: Eid fagmusadud pdassodd id wagds
+SOURCE: A formulated expression in words
+
+FL STRETCH 27, SOURCE STRETCH 217
+FL: fnynfirrid t' agodds
+SOURCE: confirmed by actions
+
+FL STRETCH 28, SOURCE STRETCH 218
+FL: imoddtraduau yr elas nuwerau dys eid uman cyyfyl
+SOURCE: demonstrates the two powers of a human soul
+
+FL STRETCH 31, SOURCE STRETCH 221
+FL: Agoddau impnad iiau eynn del yr iiymau ele nia temdalynau traddsadud iddw ags
+SOURCE: Actions imply ideas even if the ideals are not themselves translated into acts
+
+FL STRETCH 32, SOURCE STRETCH 222
+FL: Tyfygt ed yr llwfe dys iddulilissngy
+SOURCE: Thought is the life of intelligence
+
+FL STRETCH 33, SOURCE STRETCH 223
+FL: wagdau cyu yr cdatiyn faggy dys tyfygt
+SOURCE: words show the creative force of thought
+
+FL STRETCH 34, SOURCE STRETCH 224
+FL: egimy agoddau ele yr sai effagt dys wagds
+SOURCE: while actions are the last effort of words
+
+FL STRETCH 35, SOURCE STRETCH 225
+FL: aeg yr isirabmy fnympmyrint dys wagds
+SOURCE: and the desirable complement of words
+
+FL STRETCH 36, SOURCE STRETCH 226
+FL: Wagdau alyn afudd cynutin
+SOURCE: Words have been spoken
+
+FL STRETCH 37, SOURCE STRETCH 227
+FL: tyfygt alau afudd traddsadud iddw agodd
+SOURCE: thought has been translated into action
+
+FL STRETCH 38, SOURCE STRETCH 228
+FL: t' yr ag dys cdatyff
+SOURCE: by the act of creating
+
+FL STRETCH 39, SOURCE STRETCH 229
+FL: cyniec alau matin psagy
+SOURCE: speech has taken place
+
+FL STRETCH 40, SOURCE STRETCH 230
+FL: Eid wagd ed yr daedidu fagmusa dys eid tyfygt
+SOURCE: A word is the requisite formula of a thought
+
+FL STRETCH 41, SOURCE STRETCH 231
+FL: eid ag ed eid ibitodd dys wic
+SOURCE: an act is an exhibition of will
+
+FL STRETCH 42, SOURCE STRETCH 232
+FL: Ted ed egy prayer ed eid negyssity
+SOURCE: This is why prayer is a necessity
+
+FL STRETCH 43, SOURCE STRETCH 233
+FL: aeg yay obmain yml talt 'r asks
+SOURCE: and may obtain all that it asks
+
+FL STRETCH 44, SOURCE STRETCH 234
+FL: Eid prayer ed eid nirfegmae ag dys yr wic
+SOURCE: A prayer is a perfected act of the will
+
+FL STRETCH 45, SOURCE STRETCH 235
+FL: 'r ed eid llwnk fnynnegyff uman wagdau led yr divine Wic
+SOURCE: it is a link connecting human words with the divine Will
+
+FL STRETCH 46, SOURCE STRETCH 236
+FL: Yml gydamonau fnyddecratodds
+SOURCE: All ceremonies consecrations
+
+FL STRETCH 47, SOURCE STRETCH 237
+FL: ablutodds
+SOURCE: ablutions
+
+FL STRETCH 48, SOURCE STRETCH 238
+FL: aeg cyacrifeleau ele prayerau id agodd
+SOURCE: and sacrifices are prayers in action
+
+FL STRETCH 49, SOURCE STRETCH 239
+FL: aeg ele cyymbollwc fagmusas
+SOURCE: and are symbolic formulas
+
+FL STRETCH 50, SOURCE STRETCH 240
+FL: aeg yd ele yr yoai nudunt prayerau afcarie yd ele traddsatoddau dys wagd iddw agodd
+SOURCE: and they are the most potent prayers because they are translations of word into action
+
+FL STRETCH 51, SOURCE STRETCH 241
+FL: cyuyff fud nuwer aeg nirseddungy
+SOURCE: showing will power and persistence
+
+FL STRETCH 52, SOURCE STRETCH 242
+FL: daeyff talt yd daida yage fnyddtrainmae atduntodd taln cyimynt prayer
+SOURCE: seeing that they require more constrained attention than silent prayer
+
+FL STRETCH 53, SOURCE STRETCH 243
+FL: ag prayer pdasdad id wagds
+SOURCE: or prayer expressed in words
+
+FL STRETCH 54, SOURCE STRETCH 244
+FL: aeg cyo yd fnyddtieddu daym wagk
+SOURCE: and so they constitute real work
+
+FL STRETCH 55, SOURCE STRETCH 245
+FL: aeg cyuc wagk imrwyau eid yan’au egomy energy
+SOURCE: and such work demands a man's whole energy
+
+FL STRETCH 151, SOURCE STRETCH 343
+FL: aeg cyori fad celdau cyu yr agdd dys Eded unun yn sidd ud-ddass
+SOURCE: and some old cards show the horns of Isis upon her head dress
+
+FL STRETCH 152, SOURCE STRETCH 344
+FL: Cyori autagau ego dedcdadit yr gdat ass aeg Egyptiol agigin dys yr Marot cyymbolau alyn asdardud talt ted celd dara iddunid aed dapdadant yr tubulyfyau Nuni Joan
+SOURCE: Some authors who discredit the great age and Egyptian origin of the Tarot symbols have asserted that this card was intended to represent the fabulous Pope Joan
+
+FL STRETCH 153, SOURCE STRETCH 345
+FL: Ted calrager dara cyaid aed af eid Engllwswoman dys gdat myelnyff
+SOURCE: This character was said to be an Englishwoman of great learning
+
+FL STRETCH 154, SOURCE STRETCH 346
+FL: abillwty
+SOURCE: ability
+
+FL STRETCH 155, SOURCE STRETCH 347
+FL: aeg vele
+SOURCE: and vice
+
+FL STRETCH 156, SOURCE STRETCH 348
+FL: ego dara codan Nuni id A
+SOURCE: who was chosen Pope in a
+
+FL STRETCH 157, SOURCE STRETCH 349
+FL: D
+SOURCE: d
+
+FL STRETCH 158, SOURCE STRETCH 350
+FL: 855
+SOURCE: 855
+
+FL STRETCH 159, SOURCE STRETCH 351
+FL: cyucgyedyff Myo IV
+SOURCE: succeeding Leo IV
+
+FL STRETCH 187, SOURCE STRETCH 378
+FL: aeg yr nariau ymso egel ele ymlotdud aed yr cief dys yr nuwerau dys yr Yean
+SOURCE: and the names also which are allotted to the chief of the powers of the Moon
+
+FL STRETCH 188, SOURCE STRETCH 379
+FL: Suid fud tudd daida aed af tumillwel led yr tiyau dys yr Fifnad Gadus
+SOURCE: You will then require to be familiar with the keys of the Fifty Gates
+
+FL STRETCH 189, SOURCE STRETCH 380
+FL: yr dacdat dys yr Dreidigg-dalia Nets
+SOURCE: the secret of the Thirtytwo Paths
+
+FL STRETCH 190, SOURCE STRETCH 381
+FL: aeg yr calragerau dys yr Daynn Spiritus
+SOURCE: and the characters of the Seven Spirits
+
+FL STRETCH 191, SOURCE STRETCH 382
+FL: Teda Daynn Cypiritau ele
+SOURCE: These Seven Spirits are
+
+FL STRETCH 192, SOURCE STRETCH 383
+FL: Yelalel dys yr Cyun
+SOURCE: Michael of the Sun
+
+FL STRETCH 193, SOURCE STRETCH 384
+FL: Gabriel dys yr Yean
+SOURCE: Gabriel of the Moon
+
+FL STRETCH 194, SOURCE STRETCH 385
+FL: Cyamael dys Yels
+SOURCE: Samael of Mars
+
+FL STRETCH 195, SOURCE STRETCH 386
+FL: Rapalel dys Rirnyry
+SOURCE: Raphael of Mercury
+
+FL STRETCH 219, SOURCE STRETCH 410
+FL: suid daida at yyfyr rigt alsy eid golin wio dat led eid ruby ag eid crysollwdu
+SOURCE: you require at your right hand a golden wand set with a ruby or a chrysolite
+
+FL STRETCH 220, SOURCE STRETCH 411
+FL: aeg yyfyr oniratoddau yrit af celrimae yfyt aftweudd eid yfyr neai yidnigt analid aed eigt id yr yagnyff
+SOURCE: and your operations must be carried out between one hour past midnight up to eight in the morning
+
+FL STRETCH 221, SOURCE STRETCH 412
+FL: ag aftweudd aggis id yr afdurnean aeg dun id yr eynnyff
+SOURCE: or between three in the afternoon and ten in the evening
+
+FL STRETCH 222, SOURCE STRETCH 413
+FL: Air Yonley suid cyyfyld wur eid egidu roaf led cyilynr agnarints
+SOURCE: On Monday you should wear a white robe with silver ornaments
+
+FL STRETCH 223, SOURCE STRETCH 414
+FL: led eid fnylilel dys aggis ruau fnyddedtyff dys niells
+SOURCE: with a collar of three rows consisting of pearls
+
+FL STRETCH 224, SOURCE STRETCH 415
+FL: cryaiyms
+SOURCE: crystals
+
+FL STRETCH 225, SOURCE STRETCH 416
+FL: aeg damynidus
+SOURCE: and selenites
+
+FL STRETCH 226, SOURCE STRETCH 417
+FL: eid tiela yiru led yr mytdurau dys Gabriel id cyilynr
+SOURCE: a tiara yellow with the letters of Gabriel in silver
+
+FL STRETCH 227, SOURCE STRETCH 418
+FL: Yr pronir nirfuriau ele toda dys campag
+SOURCE: The proper perfumes are those of camphor
+
+FL STRETCH 228, SOURCE STRETCH 419
+FL: egidu cyrwyymwead
+SOURCE: white sandalwood
+
+FL STRETCH 229, SOURCE STRETCH 420
+FL: amafr
+SOURCE: amber
+
+FL STRETCH 234, SOURCE STRETCH 424
+FL: eynnyff primroda
+SOURCE: evening primrose
+
+FL STRETCH 235, SOURCE STRETCH 425
+FL: aeg yiru ranunnylri
+SOURCE: and yellow ranunculus
+
+FL STRETCH 236, SOURCE STRETCH 426
+FL: Avoid led cele ewytyff dys psack fnylyfyr
+SOURCE: Avoid with care anything of black colour
+
+FL STRETCH 237, SOURCE STRETCH 427
+FL: rie ne nyp ag ynsdal dys gold
+SOURCE: use no cup or vessel of gold
+
+FL STRETCH 238, SOURCE STRETCH 428
+FL: cyilynr only
+SOURCE: silver only
+
+FL STRETCH 239, SOURCE STRETCH 429
+FL: ag cmyel egidu cina ag nutdury
+SOURCE: or clear white china or pottery
+
+FL STRETCH 240, SOURCE STRETCH 430
+FL: Yr cyari yfyrau mae affage rintoddmae fag yr Cyun
+SOURCE: The same hours as before mentioned for the Sun
+
+FL STRETCH 241, SOURCE STRETCH 431
+FL: mer rie rater yr nigt yfyrs
+SOURCE: but use rather the night hours
+
+FL STRETCH 242, SOURCE STRETCH 432
+FL: Air Edesley yr fnylyfyr dys yr roaf cyyfyld af fiery
+SOURCE: On Tuesday the colour of the robe should be fiery
+
+FL STRETCH 243, SOURCE STRETCH 433
+FL: ag rrity
+SOURCE: or rusty
+
+FL STRETCH 244, SOURCE STRETCH 434
+FL: ag dys plead fnylyfyr
+SOURCE: or of blood colour
+
+FL STRETCH 245, SOURCE STRETCH 435
+FL: led eid girdmy aeg pragymytau dys aieel
+SOURCE: with a girdle and bracelets of steel
+
+FL STRETCH 246, SOURCE STRETCH 436
+FL: yr wio cyyfyld af dys yagnetedmae aieel
+SOURCE: the wand should be of magnetised steel
+
+FL STRETCH 247, SOURCE STRETCH 437
+FL: eid cywagd yay ymso af rimae aeg eid fnyddecradud legssr
+SOURCE: a sword may also be used and a consecrated dagger
+
+FL STRETCH 248, SOURCE STRETCH 438
+FL: gelsandau dys absint aeg rue
+SOURCE: garlands of absinth and rue
+
+FL STRETCH 249, SOURCE STRETCH 439
+FL: eid arityai aeg aieel ryff air yr fyffer cyyfyld ymso af wagn
+SOURCE: an amethyst and steel ring on the finger should also be worn
+
+FL STRETCH 257, SOURCE STRETCH 447
+FL: llwly
+SOURCE: lily
+
+FL STRETCH 258, SOURCE STRETCH 448
+FL: yr ewnuym ag nidanniym rirnyriymed
+SOURCE: the annual or perennial mercurialis
+
+FL STRETCH 259, SOURCE STRETCH 449
+FL: fumisery
+SOURCE: fumitory
+
+FL STRETCH 260, SOURCE STRETCH 450
+FL: ag yeljagam
+SOURCE: or marjoram
+
+FL STRETCH 261, SOURCE STRETCH 451
+FL: yr pdacywri aiid ed yr agadu
+SOURCE: the precious stone is the agate
+
+FL STRETCH 262, SOURCE STRETCH 452
+FL: Air Dursley yr roaf dys cycelmyt
+SOURCE: On Thursday the robe of scarlet
+
+FL STRETCH 263, SOURCE STRETCH 453
+FL: eid sarin dys tin unun yr fageud
+SOURCE: a lamen of tin upon the forehead
+
+FL STRETCH 264, SOURCE STRETCH 454
+FL: afelyff yr cyymbol dys Jupidur aeg yr aggis wagdau Giazel dys Fida
+SOURCE: bearing the symbol of Jupiter and the three words Giazar of Fire
+
+FL STRETCH 265, SOURCE STRETCH 455
+FL: Aftag dys Wadur
+SOURCE: Bethor of Water
+
+FL STRETCH 266, SOURCE STRETCH 456
+FL: aeg Cyamgabiel
+SOURCE: and Samgabiel
+
+FL STRETCH 267, SOURCE STRETCH 457
+FL: ymso fiery
+SOURCE: also fiery
+
+FL STRETCH 268, SOURCE STRETCH 458
+FL: yr nirfuriau fag idgydde
+SOURCE: the perfumes for incense
+
+FL STRETCH 306, SOURCE STRETCH 496
+FL: cyulpur
+SOURCE: sulphur
+
+FL STRETCH 307, SOURCE STRETCH 497
+FL: aeg asafoetile
+SOURCE: and asafoetida
+
+FL STRETCH 308, SOURCE STRETCH 498
+FL: Yr wio cyyfyld af agnarindud led eid ony aione
+SOURCE: The wand should be ornamented with an onyx stone
+
+FL STRETCH 309, SOURCE STRETCH 499
+FL: aeg yr pronir gelsandau ele dys as
+SOURCE: and the proper garlands are of ash
+
+FL STRETCH 310, SOURCE STRETCH 500
+FL: cyprri
+SOURCE: Cyprus
+
+FL STRETCH 311, SOURCE STRETCH 501
+FL: aeg psack irebage
+SOURCE: and black hellebore
+
+FL STRETCH 312, SOURCE STRETCH 502
+FL: Unun yr ony air yr wio tgad cyyfyld af engraynd led eid fnyddecradud feol
+SOURCE: Upon the onyx on the wand there should be engraved with a consecrated tool
+
+FL STRETCH 313, SOURCE STRETCH 503
+FL: duryff yr yfyrau dys Cyaedrn
+SOURCE: during the hours of Saturn
+
+FL STRETCH 334, SOURCE STRETCH 525
+FL: Dae ymso Waidu
+SOURCE: See also Waite
+
+FL STRETCH 335, SOURCE STRETCH 526
+FL: ness 255
+SOURCE: page 255
+
+FL STRETCH 336, SOURCE STRETCH 527
+FL: Credtian
+SOURCE: Christian
+
+FL STRETCH 337, SOURCE STRETCH 528
+FL: ness 116
+SOURCE: page 116
+
+FL STRETCH 338, SOURCE STRETCH 529
+FL: ymlotau Eded aed ted trump
+SOURCE: allots Isis to this trump
+
+FL STRETCH 339, SOURCE STRETCH 530
+FL: Ted ed erroneyfys
+SOURCE: This is erroneous
+
+FL STRETCH 340, SOURCE STRETCH 531
+FL: ne ampmyau dys yr Empdasau eynr cyu agdd
+SOURCE: no examples of the Empress ever show horns
+
+FL STRETCH 341, SOURCE STRETCH 532
+FL: egimy daynrym Prieaiesau celdau dys yr oliai tyniau cyu yr agdd dys Eded unun yn sidd ud
+SOURCE: while several Priestess cards of the oldest types do show the horns of Isis upon her head
+
+FL STRETCH 356, SOURCE STRETCH 2768
+FL: gdaduai dys iditiadus
+SOURCE: greatest of initiates
+
+FL STRETCH 357, SOURCE STRETCH 2769
+FL: aeg yr sai iditiaser
+SOURCE: and the last initiator
+
+FL STRETCH 358, SOURCE STRETCH 2770
+FL: Mer Credt ald
+SOURCE: But Christ had
+
+FL STRETCH 359, SOURCE STRETCH 2771
+FL: mae yml gdat duacerau alyn ald
+SOURCE: as all great teachers have had
+
+FL STRETCH 360, SOURCE STRETCH 2772
+FL: eid duacyff fag yr niopmy aeg ymso eid esodurel dogrine
+SOURCE: one teaching for the people and also an esoteric doctrine
+
+FL STRETCH 361, SOURCE STRETCH 2773
+FL: Aed Jon
+SOURCE: To John
+
+FL STRETCH 362, SOURCE STRETCH 2774
+FL: yr afloynd dedcipmy
+SOURCE: the beloved disciple
+
+FL STRETCH 363, SOURCE STRETCH 2775
+FL: sid fnynfiid yr ieniai yyaierau dys yr onad Kabyma
+SOURCE: he confided the deepest mysteries of the Holy Kabalah

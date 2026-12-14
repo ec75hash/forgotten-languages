@@ -1,0 +1,83 @@
+Slàéek Gwíslenlúngs
+2009-11-30
+https://forgottenlanguages-full.forgottenlanguages.org/2009/11/slaeek-gwislenlungs.html
+Labels: Ladd cryptolect
+
+ORIGINAL EXTRACTED TEXT
+Normal 0 21 
+ Slàéek Gwíslenlúngs 
+ Baslí sò leny owér elàlénts ladd ysdèrn yldìé, s' wùrlel sdìdy ladd slàemler gwíslán raedd anjíent slàéeslí, lòdeganbat raedd s' ládè 6d slíndìry bk, yn aeon lomgwír ladd wòkdírs jìmgwìlud dí lididadè s' slàéeks dí exalèlu s' sdèsúkdìé ladd wéir lánslóaslà. sloydder, s' elérslànslí ladd slàemler sdìdy ley lùt raen okyréd ked s' anjíent slàéeks slad lùt aléady pláslíd aeon sligsl dazàe fudd lánslóaslà. slolér's ibaad id odyssòy, màt indí yètdèn wùrm gwítgadn 900 id 800 bk, lòdejewé sòlé insógslt indí s' lìdìé ladd slàéek ewígwèdion gwíwùé s' 6d slíndìry. raedd s' ibaad, y wúnd yt s' slede akslillàs ys dìdíéd issa aeon ruud dí gwí "a slòaslír ladd nrds id aeon aner ladd wéeds" (9.454–455), id s' nrk inkzàwés lolédeus slòeksles yt ilzàsdèedè s' immárdénslí ladd slòajíng yll. issa gadzákk (1974) lùdèd, "savo wès wùésùanws s' jìnsmaruus pláslí ladd …"
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+James D. Williams, The Teacher's Grammar Book, second edition (2005) — 
+Status: source_identified_word_checked_partial_reading
+Source: https://api.pageplace.de/preview/DT0400.9781135606503_A24665497/preview-9781135606503_A24665497.pdf
+Evidence: inventory_leads/donor_evidence/97dfdff2e37fa399fda3fce3.json
+Reading: None
+
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 136 / 147
+Provenance: inventory_leads/all_ladd_partial_readings.json
+[Normal] [0] [21]
+greek [Gwíslenlúngs]
+like so many other [elàlénts] of [ysdèrn] [yldìé] , the formal study of grammar began in ancient greece , probably in the late 6th century bc , {when|than} {a|an|do} number of factors combined to motivate the greeks to examine the structure of their language . however , the emergence of grammar study may not have occurred if the ancient greeks had not already placed {a|an|do} high value on language . homer's iliad {and|with} odyssey , put into written form between 900 {and|with} 800 bc , provide some insight into the nature of greek education before the 6th century . in the iliad , we find {that|what} the hero achilles was tutored as {a|an|do} youth to be a speaker of words {and|with} {a|an|do} doer of deeds 9 . 454–455 , {and|with} the work includes numerous speeches {that|what} illustrate the importance of speaking well . as wheelock 1974 noted , all this [wùésùanws] the [jìnsmaruus] [pláslí] of […]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 11 / 147
+Trial reading: keys/off_label/readings/Dwryne_0b6ff775237729ae7a86.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 6 / 147
+Trial reading: keys/off_label/readings/Niriden_0b6ff775237729ae7a86.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 5 / 147
+Trial reading: keys/off_label/readings/Dediaalif_0b6ff775237729ae7a86.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 11,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/11/slaeek-gwislenlungs.html",
+      "title": "Slàéek Gwíslenlúngs",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDLney5M1uLFasDd87drzWgDVML65w1xDZuTXeQRLS7kJUtYcHbfEXsn3cnrPZqidPt3j-dwOcFVI2Bv4VCzGokT4uKoPESBLTdjhbn6lDZt2nCe6JijqtIrqfZDVZvvPIZEUG1trIu6w/s400/abkar1.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDLney5M1uLFasDd87drzWgDVML65w1xDZuTXeQRLS7kJUtYcHbfEXsn3cnrPZqidPt3j-dwOcFVI2Bv4VCzGokT4uKoPESBLTdjhbn6lDZt2nCe6JijqtIrqfZDVZvvPIZEUG1trIu6w/s1600/abkar1.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDLney5M1uLFasDd87drzWgDVML65w1xDZuTXeQRLS7kJUtYcHbfEXsn3cnrPZqidPt3j-dwOcFVI2Bv4VCzGokT4uKoPESBLTdjhbn6lDZt2nCe6JijqtIrqfZDVZvvPIZEUG1trIu6w/s1600/abkar1.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDLney5M1uLFasDd87drzWgDVML65w1xDZuTXeQRLS7kJUtYcHbfEXsn3cnrPZqidPt3j-dwOcFVI2Bv4VCzGokT4uKoPESBLTdjhbn6lDZt2nCe6JijqtIrqfZDVZvvPIZEUG1trIu6w/s1600/abkar1.jpg",
+      "path": "inventory_leads/all_2009_images/11_00.jpg",
+      "sha256": "6a5f5eb13cc61537de6735774e2012f8855f2fe66f8e5eeb53c9a2f773af034f",
+      "bytes": 24292,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/11_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDLney5M1uLFasDd87drzWgDVML65w1xDZuTXeQRLS7kJUtYcHbfEXsn3cnrPZqidPt3j-dwOcFVI2Bv4VCzGokT4uKoPESBLTdjhbn6lDZt2nCe6JijqtIrqfZDVZvvPIZEUG1trIu6w/s400/abkar1.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDLney5M1uLFasDd87drzWgDVML65w1xDZuTXeQRLS7kJUtYcHbfEXsn3cnrPZqidPt3j-dwOcFVI2Bv4VCzGokT4uKoPESBLTdjhbn6lDZt2nCe6JijqtIrqfZDVZvvPIZEUG1trIu6w/s1600/abkar1.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "williams", "source_url": "https://api.pageplace.de/preview/DT0400.9781135606503_A24665497/preview-9781135606503_A24665497.pdf", "mode": "raw", "aligned_word_pairs": 126, "consistency": 0.9836, "known_test_tokens": 21, "correct_known_test": 21, "evidence_file": "inventory_leads/donor_evidence/97dfdff2e37fa399fda3fce3.json", "candidate_file": "inventory_leads/new_donor_candidates.json", "record_id": "williams", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "williams", "source_url": "https://api.pageplace.de/preview/DT0400.9781135606503_A24665497/preview-9781135606503_A24665497.pdf", "mode": "hy", "aligned_word_pairs": 126, "consistency": 0.9836, "known_test_tokens": 21, "correct_known_test": 21, "evidence_file": "inventory_leads/donor_evidence/ff272a0bdb17307c4099931f.json", "candidate_file": "inventory_leads/new_donor_candidates.json", "record_id": "williams", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.
+Check omissions, substitutions and boundaries between donor prose and added material; source connection is not a complete free translation.

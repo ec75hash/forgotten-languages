@@ -1,0 +1,56 @@
+Elogeyrona
+2010-05-15
+https://forgottenlanguages-full.forgottenlanguages.org/2010/05/elogeyrona.html
+Labels: Cryptolect, Eddag, Liguria
+
+ORIGINAL EXTRACTED TEXT
+ElOGEYRONA
+Ne ELogeyronaeyn weri na nakored beabeli ys narswdyders Ardielas. Wrodang an ne slekras kredeyras VK, ne Gneek slodarona Baelasvoeyeyn (Hodarody 2.16.1–2) slodeyiddy ne Elogeyronaeyn ra ne slelabdy ys ne Inbrenandy, sdregang riram ne Inelbani jeynkdora invavi Mireoeleldy inraeyns a' Boi ra ne sleiwirs slelabdy nas a' Innezza ra n'anelnas sloge. Naaser Gneek, Goagareyeyn Slokeyeley (Elovriryr ys Slodaryr 5.39.1–8), wroddy ys ne Elogeyronaeyn ekang ueyd in elori ys slirgsob an ddeor eeivoelyr ranedeg, rakk-dynewn, sylnaw-kaveres slameelnas nas ys ne sdriarganiryr dimani nas dynengg zok soeyn elordydaseli regregeres an vag mre nas wamre.
+Ne Elogeyrona elnageyigi inieireyn a' vi indddydes an kerdian beliki nimdy nas gelasdy, slame ys zok slivi vere insognes Anga-Eeyrabena edasmaelagody. Rar simbele, Belanyr ne Eelger, in Ramna ineysar ys ne rord kredeyryr InG, an gdykrovang ne grian kieleles slekieli an Elidan, nadeg sid ardeyn Elogeyrona nimi (as nimi inmrag ne Aieyrano) areyn inoi (Nideyriel Slodaryr 18.141). Arga ne Elogeyrona rarm wieyn raki slioi (ei Krawias, Zidmaeyg, nas Janra 1933 ArO:158), dden, ard slieyn vere brabaeg, ne wars miyr rans neelidovdy an Keeldok – Weels sliogs nas Vnedra eeoz “vireleas.” Ne elakidora ys ardeyn beiker, inveyddang Keeldok inneieyn (nas Driva wroddy ys Keelda-elogeyrona; Geagribyr 4.6.3), mogd ardeelga vi aikre a' sleyggdyd na inrroeloidora wos ne Anga-Eeyrabena rimoelas, veyd sleyk in neelidorasob knanad vi krarormes vyr n'ynvioeliveli elangeyodok evogreke.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 55 / 228
+Trial reading: keys/off_label/readings/Dediaalif_f2b35c90cafdea8cd8df.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 35 / 228
+Trial reading: keys/off_label/readings/Niriden_f2b35c90cafdea8cd8df.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 8 / 228
+Trial reading: keys/off_label/readings/Dwryne_f2b35c90cafdea8cd8df.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaRCfGduRCECnyT14fcgoPhB-T7lmM91664acL2h3DjsJhT2UuRQnJWdDHfvn58rorg6xDR0Nb20pJn5_WQ9LrFQNvo6qnyCYFJmIXTIvuTjrISVPS-NA10V4y6c6_EAn4Qsr3O6IVpbK3/s320/elogeyrona_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaRCfGduRCECnyT14fcgoPhB-T7lmM91664acL2h3DjsJhT2UuRQnJWdDHfvn58rorg6xDR0Nb20pJn5_WQ9LrFQNvo6qnyCYFJmIXTIvuTjrISVPS-NA10V4y6c6_EAn4Qsr3O6IVpbK3/s1600/elogeyrona_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Complete Works of James Whitcomb Riley — Volume 10", "source_url": "https://www.gutenberg.org/ebooks/692", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/5065d2d8a2c3bd4ed4bb1060.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:692", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Ragnarok : the Age of Fire and Gravel", "source_url": "https://www.gutenberg.org/ebooks/5109", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.3571, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/5093b72195d8c8ff80f23e68.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5109", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Ragnarok : the Age of Fire and Gravel", "source_url": "https://www.gutenberg.org/ebooks/5109", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.3571, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/06f837974bdd5f30883a5afd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5109", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

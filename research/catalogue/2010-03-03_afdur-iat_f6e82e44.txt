@@ -1,0 +1,64 @@
+Afdur Iat
+2010-03-03
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/afdur-iat.html
+Labels: Passat, Theosophy, Transit
+
+ORIGINAL EXTRACTED TEXT
+AFDUR IAT
+Iat ed yr sayyff asii dys yr pyselym pody; mer 'r yatiau ne yage loffedangy aed yr ego taln yr sayyff asii dys eid oynrfnyat aed yr pyselym yan. Alweng nat off yn sid pyselym pody, yr ego fnyntinueau aed llwyn id yn sid airym pody ne telad yr faggy alau affnyri alridud egel alau afudd ssneradud t' cyuc emotoddau aeg nessoddau mae sid alau ymlumae imdalf aed feel duryff urt-llwfe.
+Egudd talt alau alpninmae, yr dafnysy iat matiau psagy; yr airym pody ymso tulilau avid erom yn sid, aeg sid findau imdalf llwweng id yr rinmal pody aeg id yr luer rinmal wagld. Id talt fnynlotodd sid damaidd ne telad yr tyfygt-faggyau ssneradud duryff yn sid pyselym aeg airym llwynau alyn wagn temdalynau yfyt; tudd sid dropau yr tird ynelmy id seyr edrn aeg damaidd ongy yage eid ego id yn sid eidig wagld, idalbityff yn sid cariym pody.
+A Textbook of Theosophy,
+C.W. Leadbeater, 1912
+Austin, C. and Olson, S. D. (2004) (eds.), Aristophanes Thesmophoriazusae (Oxford).
+Björck, G. (1950), Das Alpha impurum und die tragische Kunstsprache (Uppsala).
+Dover, K. J. (1964), ‘The poetry of Archilochus’, in Archiloque, Entretiens Hardt 10 (Geneva), 183–222; repr. in Greek and the Greeks (Oxford 1987)
+Herrmann, P. (1981), ‘Teos und Abdera im 5. Jahrhundert v. Chr. Ein neues Fragment der Teiorum Dirae’, Chiron.
+Pugliese Carratelli, G. (1974), ‘Un sepolcro di Hipponion e un nuovo testo orfico’, Par. Passato.
+Rougemont, G. (1973), ‘Le hiéroménie des Pythia et les “trêves sacrées” d’Eleusis, de Delphes et d’Olympie’, BCH 97: 75–106.
+Sokolowski, F. (1962), Lois sacrées des cités grecques. Supplément (Paris).
+Willetts, R. F. (1967), The Law Code of Gortyn (Berlin).
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 48 / 244
+Trial reading: keys/off_label/readings/Dwryne_f6e82e445f000594a18a.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 45 / 244
+Trial reading: keys/off_label/readings/Dediaalif_f6e82e445f000594a18a.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 43 / 244
+Trial reading: keys/off_label/readings/Niriden_f6e82e445f000594a18a.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUakaSKp46bIhnoWQWIbPjp0eFFcHzaM-yt5y0F6RfEX4T_i_LPKkP5GOt1PZaW16GR6Q4ojIlaWUEsJHC9DrISjwFhsyCjnxOvqHUJeUAc6GDkOxyRkCng4tS-iJNwV66iOvlc7Gp2fKE/s320/afduriat_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUakaSKp46bIhnoWQWIbPjp0eFFcHzaM-yt5y0F6RfEX4T_i_LPKkP5GOt1PZaW16GR6Q4ojIlaWUEsJHC9DrISjwFhsyCjnxOvqHUJeUAc6GDkOxyRkCng4tS-iJNwV66iOvlc7Gp2fKE/s1600-h/afduriat_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

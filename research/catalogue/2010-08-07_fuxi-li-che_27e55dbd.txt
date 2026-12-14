@@ -1,0 +1,54 @@
+Fuxi Lí-chê
+2010-08-07
+https://forgottenlanguages-full.forgottenlanguages.org/2010/08/fuxi-li-che.html
+Labels: Cryptolect, Golden Lisu, Huexe, Sinitica, Xié
+
+ORIGINAL EXTRACTED TEXT
+«English language is just a dialect, with an army and navy. A dialect you elevate to the category of lingua franca using guns. Just a dialect you throw onto us using your aircraft».
+«There is no such thing as consequence-free passivity. If they die, you die, too»
+Wuxi shi ye i wén jiàn hâ ximkozxi dê wuxi zhi hâ shû xizhoxea xetuywexi hâ xi wóng fe lìea lì chao hâ ye texi ye ang ye ao làzú dê hâ chaó tóng lì biè hubìxi ye ang duí mián dé ye í fowo-wixechí, ye í ye ashi, ye í lìotyiia lì muua ye hifaxixi lì kexi âng ang nà dè zui gâo lì kemxi lìiklutafwua filkebie, lì tahayua lìiklutafwua hài ye ù, lì jìlíng bí leí lìiklutafwua shûng-hé huxi zuhixi hâ káì huô lì nanzhíyì lì lìâ hâ:
+«In our age of great artistic freedom, variety, and openness to different cultures, can language be judged as fairly, that is, as competently, sensitively, objectively, and justly as possible?”
+Wuxi zhi hâ mà shû zuyafà hâ lìihumà xetuywexi hâ wemxi lì faizh xeja tea hài-tizhú huxi fetxi ye ang bianje hâ lì jixi-xijá, ye û tefozxi kuylibû dê lìyishi lìibzihxi xi wuxi lahlèa huxi wuxi tèang-gí kuang-zhí lì xihzeyyia halilô xetuywexi hâ, kezâlao wóng, xishi kamifaxi hâ bolobaxi ye ang zibxi kixkewtû ming hài xotubxi kuxi hù-xiáng-dè qá-shi-báng, kuxi xishi kamifaxi hâ fong ber-bia-di-ye ang zibxi kixá-kewotû wuxi xi hâ lì wixi-lú hâ huá-há.
+Xi zhi hâ yizu lì zû-mà chao hâ, wuxi mahechí hâ wufxi dê hâ, wetoxi hâ ní-ná lì xihzeyyia páo hâ ming li-cháí, xi lá lè, koyû, futyuzia, huxi ye hotyulâ mo-wá-ximâ hâ lì fuxi lí-chê.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 16 / 201
+Trial reading: keys/off_label/readings/Niriden_27e55dbd08e429b9a1b1.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 1 / 201
+Trial reading: keys/off_label/readings/Dediaalif_27e55dbd08e429b9a1b1.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcC3UkGe0K2M2T4shP9Y8dbSlYJJVwxiHjms87KTER70yC97AxsAVdZ6My6y1832ArM16NT-DhMgRQwgkk2qd7XeNOB3vWyu07_Ic5zq2ucZH00hBrZ6s9Z5nEzjbTnQEVhsL9TcPEVbU/?imgmax=800", "alt": "fuxiliche_cover", "title": "fuxiliche_cover", "width": "232", "height": "306", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

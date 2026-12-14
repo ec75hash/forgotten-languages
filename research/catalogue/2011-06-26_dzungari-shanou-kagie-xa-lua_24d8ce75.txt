@@ -1,0 +1,67 @@
+Dzungari Shanou kagiè Xâ-lúa
+2011-06-26
+https://forgottenlanguages-full.forgottenlanguages.org/2011/06/dzungari-shanou-kagie-xa-lua.html
+Labels: Purple Lisu
+
+ORIGINAL EXTRACTED TEXT
+Dzungari Shanou kagiè Xâ-lúa
+Dénguá wín-gáò zuá pádoù zí-lùa Dzungar (Jegün-ghar; díluá sálái "zámùa zìlàò" xeà "Mongolian") wá-nùa dàmáo xeà gà-doù zagoû.
+Nán-gâi pî-lâí tàchea fé te-lûa zuá kangou Oirat (Oyirad) bán-gaì. "Torgut" hâ (Torghuud), són-gaò, zan-gái yáo Oirat bán-gaì kagiè zí-lùa "Kalmuk" (Qalmaq), bîláó xié lánàò zí-lùa dáo Torgut hâ xeà kì-láó zácheá, pî-lâí yádaò kà-dáô yáo fà-díe Oirat din-gao. Nán-gâi ságâì Oirat pî-lâí sóngao waó dàmáo gingaí zagoû, yá-lâô zuá De-làó yêlao. Rashidu’ddin xeà paì Jami cal-tawarikh fengua zá-daô Oirat hâ tàchea bá-dié zongiè zuá Sekiz Müren (díluá sálái "Máneá Chàluâ"), kongoû langâô yáo Tuva Xingàô Dàgào (Nèlaí Kengâì). Lélâo tàmié Qutuqa Beki chafaì yáo Chinggis Mílíe xeà 1208, kagiè paì sán-gái fálâó fá-dìe gá-chúa gaì dâì fà-díe wá-làô zé-líe zuá "Chinggisid" sán-gái, Jöchid hâ, Chaghatayid hâ, Ögedeyid hâ kagiè Toluid hâ. Xeà zá-gao wá-màò zuá 1260–4, kén-gaì yoû ya-fâo Qubilay kagiè Arigh Buka fuâ tamuà gé-leá, Oirat hâ fâlûa dâì tafea kagiè gà-daí. 
+Xié fé tàlai, Oirat hâ kagiè ganùa shá-dái fa-chuà kanaí zuá la-tai ("Altai") be-loú zêlâì Qubilayid lé-lìe xié zámáo xié Yüan fà-dua pángao Zá-dàó zài wengâó gángâí. 
+Yá-nûa Ming gin-gáó nagaì zá-daô chàmaò má-chíe chá-dâi gaì sengíe shamiè, shá-máô zá-daô díluá pî-lâí zagùa fé bán-gaì zuá fa-chuà. Màgeà madàó zuá yà-màò zagoû Volga-Kalmuk zanài xadào gén-gàô yáo nì-làó zá-daô "Four-Oirat" bán-gaì pángao wengâó welou xeà màgeà bu-Yüan dafíe xàlaò gaì zà-choù Oirat hâ kagiè sengíe ganùa magao fa-chuà zuá Xianjiá, Naiman hâ, Kerait hâ kagiè Baraguta hâ. 
+Xé-lào yáo De-làó zanài dàdáò xeà gà-doù zagoû kagiè tà-lao, De-làó Oirat nánguá zà-nâì zìlûa xeà pamâi zagoû. Xeà kì-láó shagâò, bá-cháô "De-làó" kachái yáo din-gao wamie báchài chen-gou yáo Yüan tamuà chamaó kagiè má-chíe máloú xâì zài Qubilayidao dîlaô Batu Möngke Dayan Mílíe (1470–1504). 
+Chàmaò zâleà xà-dao zilâô zuá zá-gua zêlua Yadaó.
+Chang, Kun (1984). Comparative Min phonology. Bulletin of the Institute of History and Philology, 55.3.415-458.
+Chen, Cheng-Rong (1979). A sketch of the Pingyang dialect. Fangyan, 1979.1.47-74.
+Ch'en, Yin-K'o (1936). The Wu dialect during the Eastern Chin and the Southern dynasties. Bulletin of the Institute of History and Philology, 7.1.1-4.
+Dammels, J.F. (2010). The Dzungari turco-chinese lect. Iskänyar Press.
+Fu, Guo-Tong, et al (1986). The grouping of Wu dialects. Fangyan, 1986.1.1-7.
+Fu, Zuo-Zhi (1984). What kind of a dialect is the Manhua of Pingyang? Fangyan, 1984.2.95-100.
+Ha-shin, Lai-dà (2010). Turco-chinese dialects. Iskänyar Press.
+Ho, Dah-An (1981). The literary and colloquial readings in Lio-vai. Bulletin of the Institute of History and Philology, 52.1.3 01 -152.
+Ting, Pang-Hsin (1979). A note on tone change in the Ch'ao-chou dialect. Bulletin of the Institute of History and Philology, 50.4.717-739.
+Yuan, Jia-Hua, et al (1960). An Outline of the Chinese Dialects. Beijing: Wenzi Gaige Chubanshe.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 3 / 355
+Trial reading: keys/off_label/readings/Dediaalif_24d8ce75cc8a93f86b2d.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 1 / 355
+Trial reading: keys/off_label/readings/Dwryne_24d8ce75cc8a93f86b2d.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifbpP4Lu8DaEUSaGUvJ4RO_Wltcfb_m5S324mJR4tdeFMpNIruGKNtGDHNNx4pS3mG6mFE8SQWh2U7hxEyhD0xhhlRuAyqe1xyyg95LiXEWm20eI8RRqBH6wHa-7HwXp2bFSuDEC_CDL4/?imgmax=800", "alt": "Dzungari_cover", "title": "Dzungari_cover", "width": "226", "height": "397", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmdVNhdHqOANCeKB7bcU183q_6fYwd-eFRyPK9C7s5biMdCbT6EXf2lA6-bFENt_4RFiDDVevlVsJdYqXL9zujqRIa4QUiT3us8R9JNb7jBhx7VDBzL8WgxtynYODNqaOIw6zV0uJPGgI/s1600-h/Dzungari_cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiD1fhQrrCrb04SjgT7Tq2OPpDaLLOvAMOmU3B0MvV3dd9xgtCcowEv8J8GKTEmRNp4mkLt1dLTsk2C4N_hcN05hjuDDCdwSREkrJ2K0gkq7_jpmfPjCIg5zUzi_oa0gTdUmHCHiCOtkoA/?imgmax=800", "alt": "sep3", "title": "sep3", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Michael Forth", "source_url": "https://www.gutenberg.org/ebooks/79418", "mode": "of", "aligned_word_pairs": 48, "consistency": 0.3636, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/6f3f7ea8b753da523a0f87e1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79418", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Michael Forth", "source_url": "https://www.gutenberg.org/ebooks/79418", "mode": "ofhy", "aligned_word_pairs": 48, "consistency": 0.3636, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/207381227ad86b3607db069e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79418", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

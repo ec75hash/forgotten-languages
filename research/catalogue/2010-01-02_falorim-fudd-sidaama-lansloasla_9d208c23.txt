@@ -1,0 +1,93 @@
+Falórim fudd Sidaama Lánslóaslá
+2010-01-02
+https://forgottenlanguages-full.forgottenlanguages.org/2010/01/falorim-fudd-sidaama-lansloasla.html
+Labels: Ladd cryptolect, Nilotic
+
+ORIGINAL EXTRACTED TEXT
+Falòrim fudd Sidaama lánslóaslà
+S'Sisslile lòoeiwé wúnd iz szir ain-jìrékt dí usò Siyli dí éfr dí wémsòlddes id wéir lánslóaslà, anugsl wéy ren lòédelebat gwítdèr klùwn unwér wès lìlé. “Siyli” ys usòd adeund 1980 dí éfr dí s'lòdejenslí yt inkzàwés s'Sisslile bàlu id owér luigslgyèng bàlus, ke yt idda slellàr yn s'sòuwérn lìdions, lìdiolìbadies, id lòoeiwés y lùdè s'wùlzáanng alùlebaes:
+dand- ‘to be able to do, can’ dand-i-tin-i. ‘You (PL) are able to do (sth).’
+haalenka ‘truly, genuinely’ halaale ‘truth’
+Ladd lùdè edeth s'wùlzáanng élerks:
+Omotic languages are usually treated as constituting an independent branch of the Afro-Asiatic phylum (Fleming 1969, 1976, Fleming and Bender 1976), but there are researchers who question their status.
+It is not clear whether external possessor constructions, which seem to be characteristic ofSidaama (Chapter 5 section 5.3; Kawachi 2006a, 2007b), also exist in other Highland East Cushitic languages.
+Iz idda lùt klàar ywér eksdèrlìl mássòssòr szir jìnsdès úkdions neszir, ank sòem dí gwí gwèekdèèsdik ladd Sisslile edeth idda iz raedd owér sligsllánd east ysódik lánfróaslàs.
+Olidik lánslóaslàs ren udealat dèéadèd issa jìnsdidìding aeon inwélònwént gwíenk ladd s'afdeasóadik fyzàm gwét wéé ren ésòarslírs nu uesdion wéir sdédìs. Lamberti (1991) szir keláimim yt Olidik lánslóaslàs gwízáng dí s'Kusódik wòlèat, gansòd fudd wéir lirwùzáslegwèl sólèláèdies:
+A grammar of Sidaama (Sidamo), a Cushitic language of Ethiopia,
+Kazuhiro Kawachi, 2007
+842 l. PDF.
+Raedd web:
+• Hudson, Grover. WEB. 75 Ethiopian Languages: 19 Cushitic, 20 Nilosaharan, 23
+Omotic, 12 Semitic, and 1 Unclassified (December 29 2006 version).
+(http://www.msu.edu/~hudson/Ethlgslist.htm)
+• Wansamo, Kifle. WEB a. Conflicts in the Sidaama Zone, Ethiopia.
+http://www.essex.ac.uk/ECPR/events/generalconference/marburg/papers/3/1
+/Wansamo.pdf
+• Wansamo, Kifle. WEB b. Introduction to Sidama Religion.
+http://afrikaworld.net/afrel/sidama.htm
+http://www.sidamaconcern.com/country/religion_and_beliefs.htm
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 67 / 242
+Provenance: inventory_leads/all_ladd_partial_readings.json
+[Falòrim] on [Sidaama] language
+the [Sisslile] [lòoeiwé] find it [szir] [ain-jìrékt] to [usò] [Siyli] to [éfr] to themselves {and|with} their language , [anugsl] they are [lòédelebat] [gwítdèr] [klùwn] [unwér] this [lìlé] . [Siyli] was used [adeund] [1980] to [éfr] to the [lòdejenslí] {that|what} includes the [Sisslile] line {and|with} other [luigslgyèng] [bàlus] , [ke] {that|what} is [slellàr] {when|than} the [sòuwérn] [lìdions] , [lìdiolìbadies] , {and|with} [lòoeiwés] we [lùdè] the [wùlzáanng] [alùlebaes] :
+[haalenka] [‘truly] , [genuinely’] [halaale] [‘truth’]
+of [lùdè] [edeth] the [wùlzáanng] [élerks] :
+[Omotic] [languages] [are] [usually] [treated] [as] [constituting] do [independent] [branch] [of] [the] [Afro-Asiatic] [phylum] [Fleming] [1969] , [1976] , [Fleming] with [Bender] [1976] , [but] [there] [are] [researchers] [who] [question] [their] [status] .
+it is not [klàar] [ywér] [eksdèrlìl] [mássòssòr] [szir] [jìnsdès] [úkdions] [neszir] , [ank] seem to be [gwèekdèèsdik] of [Sisslile] [edeth] is it in other [sligsllánd] [east] [ysódik] [lánfróaslàs] .
+[Olidik] languages are [udealat] treated as [jìnsdidìding] {a|an|do} [inwélònwént] [gwíenk] of the [afdeasóadik] [fyzàm] but [wéé] are [ésòarslírs] [nu] [uesdion] their [sdédìs] . [Lamberti] [1991] [szir] [keláimim] {that|what} [Olidik] languages [gwízáng] to the [Kusódik] [wòlèat] , [gansòd] on their [lirwùzáslegwèl] [sólèláèdies] :
+[Kazuhiro] [Kawachi] , [2007]
+[842] [l] . [PDF] .
+in [web] :
+[•] [Hudson] , [Grover] . [WEB] . [75] [Ethiopian] [Languages] : [19] [Cushitic] , [20] [Nilosaharan] , [23]
+[Omotic] , [12] [Semitic] , with [1] [Unclassified] [December] [29] [2006] [version] .
+[http] : [//www] . [msu] . [edu/~hudson/Ethlgslist] . [htm]
+[•] [Wansamo] , [Kifle] . [WEB] a . [Conflicts] [in] [the] [Sidaama] [Zone] , [Ethiopia] .
+[http] : [//www] . [essex] . [ac] . [uk/ECPR/events/generalconference/marburg/papers/3/1]
+[/Wansamo] . [pdf]
+[•] [Wansamo] , [Kifle] . [WEB] [b] . [Introduction] [to] [Sidama] [Religion] .
+[http] : [//afrikaworld] . [net/afrel/sidama] . [htm]
+[http] : [//www] . [sidamaconcern] . [com/country/religion_and_beliefs] . [htm]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 8 / 234
+Trial reading: keys/off_label/readings/Dwryne_9d208c23be91b8e102ba.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 7 / 234
+Trial reading: keys/off_label/readings/Dediaalif_9d208c23be91b8e102ba.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 6 / 234
+Trial reading: keys/off_label/readings/Niriden_9d208c23be91b8e102ba.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKY9kN-oXDc-7GiYbvnkOfmN8h102k9P5MyxQU5KaVmx7hvFhDuCqngftetVfISmeP5sviHFo9NcUeJSalKo2IXP83GAxBYDquKR_jtlrEKLr9Gj-QaxB6nVMfHScWg_ouK08rXm4-6y8/s320/sidamo_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKY9kN-oXDc-7GiYbvnkOfmN8h102k9P5MyxQU5KaVmx7hvFhDuCqngftetVfISmeP5sviHFo9NcUeJSalKo2IXP83GAxBYDquKR_jtlrEKLr9Gj-QaxB6nVMfHScWg_ouK08rXm4-6y8/s1600-h/sidamo_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

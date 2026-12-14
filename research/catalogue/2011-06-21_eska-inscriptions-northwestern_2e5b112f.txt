@@ -1,0 +1,90 @@
+Eska Inscriptions - Northwestern Mauritania Corpus
+2011-06-21
+https://forgottenlanguages-full.forgottenlanguages.org/2011/06/eska-inscriptions-northwestern.html
+Labels: Belas, Eska, Guanche, Pre-Indoeuropean
+
+ORIGINAL EXTRACTED TEXT
+Eska Inscriptions - Northwestern Mauritania Corpus
+Ostiv dy tae teetyst sy dy vozs genodee taboasee fois tanasti gys dy zobojekte sy Vibojika-Boanboan dakk anrkdimtyanen een Mezaakka (Maouritan). Eenaag sy nijnee stuigt vaong rees getke een dy vivtyst rees Va Knetto, Doaoz aer Ezib t'Ikkzi. 
+Ermdite sy eenaag fageren nee zjizsetaikov sakovasttai ekszinas. Een 2010 Dasdigoe fobovzines eenaag anrkdimtyanen voiz Medidid Tovee as Soer, eyn in-fizidittai sy dy dite een 1995 meoer et faribove gys ess eenaag teb test (Miki en Dasdigoe 2010). Een dy tae teetyst eyn vevoivas dierk inerovnas een dy szikavadee sy divadov anrkdimtyanen ek vev ketabde dakk erte fyvokst rees Edit Oeozik, Oeoeresoz, Dozzertee en Varkoao. 
+De foman sosist dy eviksst dasen daam esers gys dy fanranov tovaen sakovastyt een dy Eeboanide degoge, zoekiovee -er, -ge, -na, -ko, -k, 
+-ste, -tin en -ke. Diten neesd inkavains en ergovasten daam vodtzines een vofaos sy dy jimadyrzi dasen dy zoviks -na get eyn Ebovtaiva en Eggetyva vadeteg. 
+Essditiovji, traa anndasokteg en efovotateg dy fariboivditee dasen dy zoviks -ke ge eyn Staiva votktyan, dy zaov teditte eeotzsis daamet ineksteded. 
+Me.100.032
+sinuskste barurke biniken shususkke lurra biniken shatusste sunuren tenekbin banenta lurissk keat benekta kiek nuskanre mitarre merunan | 
+lurra shabimta misikke bekirita |mekuske |kiike biniken terunre 
+kiek mikarta kanu shititmi |bentin ritatmi keat neriktin shiriekita shatimban .
+Me.100.033
+shiriusta banusu menursk shabimta tarekis kiike nusimba bekunbin 
+shurusmi mitabta shuskenta ritikike keuk neriktin shuskanta litaban[...] 
+shabimta nuskurita kuskitkur |shiriusta mitaniku kiriste |shekusktin 
+shimaban shanensk rabekban sheat biniken kabantir shenekban . 
+Me.100.041
+neriktin susiken sinarba liriekste nikatiku |labirira baesk shimaban shititmi siriusmi tatinke shatiritin tatimkur kiike mitenita |shusekan linurike biniken shunusbin shatimke ratikban kiike shimaban shiriirire . nuskanre kenisis linunbin labirira larurban biniken shatitsk siriusmi sinuskste beritkur musabtin berabu .
+Me.100.045
+susekkur nimankur nuskanre kiike shirienis sinarba narikta |bititban tenuskke kiike shiriitiku |busatbin ririimta sheir ritiriis |shunarsk nuskanre kabanba
+Me.100.053
+lurra liriekste batuskba |baib biniken riserba sinittir 
+tikitban shunusktin shusekan linurike shekittir |dian likusan lisuskste kabiku shekittir menabiku nuseran bauk barurra |lurra keat shuskenta karisis rurunba shekittir rekisen nikimra lekitbin keuk biniken runike 
+rurikba shekittir rabenban beruniku lekitbin nisisu sheit shiriurmi | 
+shuskabra kenariku ritusktir doth bair shimaban marimra labusan | 
+teab |sartin keriskur lusitkur baan nirianste |shabimta shususksk 
+shiriirita liturtir labirira ririitra baan shiriatke mabiman mimiritir .
+Me.100.054
+shuskenta munisike binantin kinaniku |shunimtir kiek shuskuskre | 
+kunatbin teir keuk keriskur baen biniken shuskanba shuritike 
+siriusmi shabimta tikitban shunusktin musiritin barurke ritarbin .
+Me.100.055
+lurra sinarba narikta liriekste rarinen linunke mikikiku | 
+labirira tekiktin litimban |kerusktin kiek nikitbin renarke 
+linunke shikitiku teib biniken buranu shururbin labirira katuskba 
+siriusmi sinuskste banenta shinarban labirira buririsk biniken bitikban shuskinkur .
+Me.100.059
+narikta barurke shabimta nekurban |kiat nirienke shiriusta shiriitsk bititban ritarmi |sunitkur sususke shuskenta shuskarmi keat shekittir tekuriku shititmi barurke kabikike .
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 13 / 465
+Trial reading: keys/off_label/readings/Dediaalif_2e5b112ff5ad0eddc3db.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 13 / 465
+Trial reading: keys/off_label/readings/Niriden_2e5b112ff5ad0eddc3db.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 7 / 465
+Trial reading: keys/off_label/readings/Dwryne_2e5b112ff5ad0eddc3db.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJcQVh06lLdZIVf0J3eMgH30VvuWG9rDSxtXjJgCvgDaFaoUqt89aoxmx7KK7h6sxjdoR2bb8zynSiAR421jxLd8VJR_6ag5kiJbs5IF6kQNY9yzDxsVt86MxJ3AHE4mmT395wmpyh_Vlm/?imgmax=800", "alt": "Eska Inscriptions Cover", "title": "Eska Inscriptions Cover", "width": "220", "height": "387", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjT_8_eARhy6M_14IMCcOK-jWxJg74hSz8LKkWKDArGIUptoAXZ7ZEz3loxVbSI3CoCGnX0z3EkRNB_5ouVHpTM35002HXTps04mG-QDyuvsdDtp2SATsfuXwsZcZuzbGp9yPzUJ1siAyfH/s1600-h/Eska%252520Inscriptions%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEii0HAztO5MHiBQ8clBrVWjiYIGyfPJZDoSFJuPttrV2la5Xe5lDrSMBD9PP242klkYdK0MUnZ3r4YxpkLm-_Fp79Y1CEDff8glT_YnArFIOfx05RiINSde02ammWYIf1dFDHRPCMZbnYvH/?imgmax=800", "alt": "affel_sep1", "title": "affel_sep1", "width": "240", "height": "9", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The 2001 CIA World Factbook", "source_url": "https://www.gutenberg.org/ebooks/27638", "mode": "omit_a_an:raw", "aligned_word_pairs": 49, "consistency": 0.3846, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/18bd3abe9f37b8158c60e7e3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:27638", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The 2001 CIA World Factbook", "source_url": "https://www.gutenberg.org/ebooks/27638", "mode": "omit_a_an:hy", "aligned_word_pairs": 49, "consistency": 0.3846, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/52b5b981f3b8a8409fc21bac.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:27638", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

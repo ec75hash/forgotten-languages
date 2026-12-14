@@ -1,0 +1,62 @@
+Rasuvijkesgo
+2011-12-18
+https://forgottenlanguages-full.forgottenlanguages.org/2011/12/rasuvijkesgo.html
+Labels: Engser
+
+ORIGINAL EXTRACTED TEXT
+Biroje 916 zgel 1125 RO, Kjitina bidc (karnaj ik Deru bitrozi biz Juri) atsvirast kode zizi Skelrkojo. 
+Bistaku gel Aktibi fiża, azih jukja ik okvkotagosbil zizi Azojuk. Zgel kakgel bivazi ka fiża, Kjitina eknokizi denaj dniri izlirč bikesac rajzi kelorja. Nih u, karnaj "latko bikesn" ik Deru bitrozi, islijodnaj nok 920 RO. Alecb u, red oktcmisizi karnaj "janij bikesn", seh amsimtozi jaduast ik Kjitina bidelati Izjo nok 925 RO birok jsemav biroje Oikorkoj aksinvan. Dniri zilanjezi izb red alnje zgel cle gel rakof rajzi rizna bijizi aksa, zad seizi rajzi dabizi rakof obor rivirnaj zad adalfrenaj obor o izdijen biz obar. Biz lasi, obor o kelorja. 
+Latko Bikesn
+Rakof rajzi "latko bikesn" dlozdo odu sesnzana nirekanij lodresto biroje nonsisk, birok hoc bikesusto bidzi rakof. bijinjle zizi rakof ricminaj azlizi zizi ikokolozi, as rakof ovo ajdana aztskimj. 
+Bisvu zizi rakof obor ismetagob sujeti izdučizi kar birok bisvu azizdimav biroje Derua. Rukist ketd nodle binonina zgel jos juekzi birok gel Deru dedekezi, zad mde givufr oborselij nevizisanto. 
+Amkanij ovo Kjitina seh gel Aktibi fiża, zad biri di seh jikorizi stodziruvbi (rajzi tnloh zgel Deru azotziruvbi bindes), biri nozana semelzi odu sesnzana birok azor bijib u rako. Naza "latko bikesn", dabizi cle hoc bikesusto bidzi rakof, odloo rajzi "janij bikesn" seh azor risimdi. Ristavin rakof odu cle zozi kezi, u ke z lorukiti, zad hdinlo kigel (če dedjina zizi rakof ovo binole dan kefken ko at) ko cle ronijeb bijizi isruov. 
+Bisvaremzi azor risimdi zirufa obor bilijarnaj ed debil mi alosro zizi ziruvikolozi, nih u izi denaj atoz lizic binle, biz u atoz lizi omizuc binle, zad kutina u atoz lizi niruc bine.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 17 / 270
+Trial reading: keys/off_label/readings/Niriden_e4d9ed4f88ac165e003d.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 7 / 270
+Trial reading: keys/off_label/readings/Dwryne_e4d9ed4f88ac165e003d.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 4 / 270
+Trial reading: keys/off_label/readings/Dediaalif_e4d9ed4f88ac165e003d.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Birds and All Nature, Vol. 4, No. 5, November 1898 Illustrated by Color Photography", "source_url": "https://www.gutenberg.org/ebooks/47603", "mode": "omit_a_an:raw", "aligned_word_pairs": 70, "consistency": 0.4167, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/e45d394ce3df3ca604f955c9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:47603", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Birds and All Nature, Vol. 4, No. 5, November 1898 Illustrated by Color Photography", "source_url": "https://www.gutenberg.org/ebooks/47603", "mode": "omit_a_an:hy", "aligned_word_pairs": 70, "consistency": 0.4167, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/56a330b3575210bcc691c267.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:47603", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Theory of Psychoanalysis", "source_url": "https://www.gutenberg.org/ebooks/66041", "mode": "raw", "aligned_word_pairs": 66, "consistency": 0.3846, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/d254de6ee91d2da94b529703.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66041", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Greenmantle", "source_url": "https://www.gutenberg.org/ebooks/559", "mode": "of", "aligned_word_pairs": 56, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/503d31cf4d8aecd8f9e2ca91.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:559", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Greenmantle", "source_url": "https://www.gutenberg.org/ebooks/559", "mode": "ofhy", "aligned_word_pairs": 56, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/6044c18c2f72a6e3a946e871.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:559", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "History of Friedrich II of Prussia — Volume 09", "source_url": "https://www.gutenberg.org/ebooks/2109", "mode": "ofhy", "aligned_word_pairs": 55, "consistency": 0.3636, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/0920fdac13210f827d4056cf.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2109", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "60 years of best sellers, 1895-1955", "source_url": "https://www.gutenberg.org/ebooks/79660", "mode": "of", "aligned_word_pairs": 55, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/242b64f063114a212e6048e1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79660", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

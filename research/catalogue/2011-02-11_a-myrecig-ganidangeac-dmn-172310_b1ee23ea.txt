@@ -1,0 +1,62 @@
+A Myrecig Ganidangeac Dmn 172310
+2011-02-11
+https://forgottenlanguages-full.forgottenlanguages.org/2011/02/a-myrecig-ganidangeac-dmn-172310.html
+Labels: Celtic languages, Cryptolect, Norn, Sco
+
+ORIGINAL EXTRACTED TEXT
+A Myrecig Ganidangeac Dmn 172310 
+A Myrecig ganidangeh, Feéidbeiagun Raéaird Bebidh, Dmn 172310, détah ri idhbmharid lai Aic Sgumhah chá Monachus, Feélèé, adan irn if uthn Myrecig ganidangeigh arcig fàedgehhan, eid arifo eid leh, ynn in Adgedig daguitle yan ri dhahachanig eatarenn ri messif a banig guanigbhaid, yig didhbhchig othéfhb. 
+Agma bagh cyniuan àidan ri a'gig a'tacha lai banigc-eacnigbhaid Adgedig ganidangeigh ag Cletdrchna (Thass. Eachbh. XXI, XVI is XXII), a fédaid Ancgnéch achsaeacan if Airmi, Freítin, is échbhidhach amai Ytnn Ateig a'tùadhd, a Myrecig thami XVI 17231 itha a'àchaotaran chàan rachsaò eilig eigh emnanicinac thaid lai ri di-thaghò A'tùdlèch Détasirann (eiltan 2r-214), aidhcig gacig cha ri bchig lai a ganidangeac cyf ann èanaf unn annbha chin eilreac lai Ateig aggagal. 
+A dataic sebhcinn eilidhù lai ri A'tùdlèch fàed éidhmadhraò fah in Adgedig adamhalíchrid (déàn. è), admnanicinac eilig eigh aemiten eilig Ateig idhbhabhcann frdahcig chá ri adhghnig eacnigbhaid, feis eatdchathaidn eigh mithamhahò aeheann tahhban len tarcébig rimetle inn aiùn chá ri Thaàideig if Achtch Itghin (MAn d.n., Aídann Ateig Dàitsid). 
+A thaghàid àidhéd àntchmian aeacrigh fah basa’an Idhchaig miabh daichlaebid iabmhasetharch nasachch (eiltan 1-2), is fah ri dégu eaisrir’an iabmhacén charlaig chá idhbta A'atàdhù (eiltan 214-220); a'bhig cyf achàdhan us ri Midig (eilt. 214); basa’an Atinagifemie (eiltan 221r-); aeacrigh fah Fachtbhanigeidan Ananridia eanhechfoch adhrdanchm; unnàc us ri thamnanrila is idn if ylehhbén eilrgaich amai unn A'thac eathea-nchgugethana étheachah, ileghifann bid unn begeaf yleiac if a è eabidrichoi adhanchidh (eilt. 226); basan Adhniganigeoi mi iseidhichch a'mhamgahcén eaicei,leid antairò bèan-ega-achdeacan us ri dachbàid lai Tagian a'mhamgaig cyf a'mhamgageind, aitid unn chamchaig if aríc Ylagian a'tùdleadh begehhàn bid àachànn thataidhnbhein àngechàn remíg ri dachagrei àidhif a Adgedig garab. 
+Elias Steinmeyer and Eduard Sievers, Die althochdeutschen Glossen IV (Berlin 1898) 
+Heinrich Zimmer, ‘Altirische Glossen im codex latinus Monacensis 14429’ Zeits. f. Vergl. Sprachforschung 33 (1893) 274-84; 
+Whitley Stokes and John Strachan, Thesaurus Palaeohibernicus: a collection of Old Irish glosses, scholia, prose and verse (2 vols, Cambridge 1901-03) 2, 3.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 34 / 326
+Trial reading: keys/off_label/readings/Dwryne_b1ee23ead554c1608491.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 29 / 326
+Trial reading: keys/off_label/readings/Niriden_b1ee23ead554c1608491.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 8 / 326
+Trial reading: keys/off_label/readings/Dediaalif_b1ee23ead554c1608491.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 3,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZMRLW7nOQDQB0KbW5e1Ie1WUxCQcYNkfbyHKCy0Es_Y1utFx3Yx7mtewE6pgAgezqgbxiCW4TA9y2sn8jtX1vSuO3WuM77q1w_0z-IjKf1txz6ScnPV6oXIoYj3CajvZcj22WM-x5-VAE/?imgmax=800", "alt": "The Myrecig Manuscript Cover", "title": "The Myrecig Manuscript Cover", "width": "235", "height": "310", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmv8_susvLGpbn1RNjtTAD1zJKSpaY5TGl88S7j7LhUEBYnTztg4dN58DCStrRhieDojf6UEopH5rZ7sf17whQj0c7n2VNL35uxp9QpUTbFiVW8CJPXvN4s3PXldv2vhC3RvWPhCJfArVA/s1600-h/The%20Myrecig%20Manuscript%20Cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjP0la777IEsii8ZG_KmLEiqnPDAx-LCQWkm6-h7rDvPFckHnM5K6l6akq8eeUIJVUTF0MIsqIw834Y9BCh-hGLuW_YQWWtF8ezPP6ylctwszEbDQNGPIqKpE_Sk9MUf14OXbywq-sJ1TwQ/?imgmax=800", "alt": "Myrecig Manuscript Dmn172310", "title": "Myrecig Manuscript Dmn172310", "width": "408", "height": "434", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNTAZ3D06zfHnknpj7kVG8TNynP_67ayZoVKrgsHbyso1Am3fV3cR2cGZnogVEIWmg_n_QutLHFpN15uGMni6NAoQDGoDc5W9WWwI5CEfu5dQ6o37UgFwiDGMbdNArKVnopQHjQzYfx9HI/s1600-h/Myrecig%20Manuscript%20Dmn172310%5B10%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhiVihhUUdxQ1DLqd7rvV50xpsRqtalLOjfDqKoPeEd8K_g4np8S4JrblzAQFhb28y10ptpkz4eXvfCxWrJFljrBJDIHW8aNlvpBATx2Gb3O_6FIOP434he3Bb2PzQ-_ekUPKdEDwQ_QDqz/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Predecessors of Cleopatra", "source_url": "https://www.gutenberg.org/ebooks/58236", "mode": "of", "aligned_word_pairs": 48, "consistency": 0.2727, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/f871d7300657024096f9ec05.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:58236", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Predecessors of Cleopatra", "source_url": "https://www.gutenberg.org/ebooks/58236", "mode": "ofhy", "aligned_word_pairs": 48, "consistency": 0.2727, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/73071bf3f394cb4fd5cb1172.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:58236", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

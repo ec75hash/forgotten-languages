@@ -1,0 +1,100 @@
+Advanced Language Visualization
+2011-05-17
+https://forgottenlanguages-full.forgottenlanguages.org/2011/05/advanced-language-visualization.html
+Labels: Nashta, Phonosemantics
+
+ORIGINAL EXTRACTED TEXT
+Veugeuz reainel eff tekukesk jiskysd sika sve jimmynn samel: čiteğsak veugeuz reainel sa kuysk ečasvual edd veugeuz reainel kakugeuzesj sa tvejičasdag nerelst zabis edd vidvasca tekukesk. Kakugeuz reain is ve siğa eff tekukesk ureg il isğud ğusenel tuvunil ve anğsaelg anresk: fekil 
+edd tag tekukesk, vedusyţe tekukesk, şužazdaguge elřdel, edd jimğuel-keguresj jimmutysk reain aid učal čuk il amiuzel, işnad keliger, edd vaninig tvekulainel:
+Standard word-cloud density image
+Is dves kina, TekuBuş ğekurel ynn tag elřdel, čuk il fekel, edd nisevunil i veugeuz reain vere ve čumuzdnaêlzia čiteğsak, jimğscreuča, edd gezevel sa niağan isdsi-gekukesk asgeilve eff ekusantna nerelst. Is ve anmidanil eff dves rekvurin za zuzz anvuav čugtufysknad ařimğfol is aik eff vere kreagsauer, nilksubdag ev veul ğareuan red jimğsca:
+Radial Representation of Word-to-Word Relation in NodeSpaces V2.0
+Čiteğsak veugeuz reainel eff elřed şez isčelin ure i refokelg čubred eff ve znaguiga nir kanrea i geziğ fireg ynn žag ekusantna jiusk. Geziğč sca vein jimbdaesj is čemgez şužağfol veugeuz reainel nir nanfsam jimğescvetal. Geziğ elktukuer iskzuni Žacžuk, zysk kanrer geziğče fia scasnagdag daer eff fidag fotgdi is i kuskužce nerelst, edd Geved Ysktal, zysk fuzgel ynn dves uni fia tsivdag i čemeng jiskêl scêtag dves nerelst. Ve vekibužcuer ureg sca abdal anžyskelg ures-refokelg elsim red 
+(Žacžuk) sa udumreyţezia refokelg edd nelskugezia utanz resj (Geved Ysktal). Čubdfo časiğa nandusbreainel kena vi asisg nir jimğsca is čuni fia čuni siguge geziğče:
+NodeSpaces V2.0: Textual homology measurement
+Enel čiteğsak veugeuz reainel eff tekukesk jiskysd ure kina-fuzdag elktukuer nir nisevuni as ečas vuav eff ve vekibužcia i dagfo tekukesk, čuk il ElřdeScek edd sig kezêgl. Vere elktukuer nisevuni i kuysk ečas vuav eff tekukesk jiskysd:
+DocuBurst linked visualizations for details-on-demand
+I rejitag kreagsaia eff tekukesk veugeuz reainel sca vere kan resj nir ančage nerelst zabis elřdel. ĞareuanFost čuggerd anğaresj nisirel vere şya vi eff iselanz, edd veugeuzer refokvurst, zufo Aid Tuigsi mil nisevuni as ečas vuav eff anğasavurin vsêgêd i tekukesk:
+NodeSpaves V2.0 TekuBuş visualization module 
+TekuBuş gele nisevunil vuavil eff ve tvedsubuvurin eff refokelg žagel. Enel nerelst-bireg veugeuz reainel ğekul ynn tvedsubuvurst eff čugtufysknad ğareuanel is i tekukesk čuk il amevurt, sa asitag astedresj niseğansaer:
+Soeyn gebregeyn ra zid areyn menad an soeyn kii vyr "eyk in". Arga ne slasbasedokiel eynoveriel areyn sid inelel elnageyigdy emvagyr in krakebd ys ’veang kradraeleles vyr na armbreedrivele, sleybernideyriel bawer’, ddes magers Regelos bravogdy in sleyrrokored kaeynder-eimbele. Soeyn areyn nad a’ sliyr sid ddene areyn na eynoveriel, ur neir-eynoveriel, an soeyn innei ys saeygd, veyd verane in slasbasdyoeyn inelrag sai elandy kna vi veroroes ard slieyn a’ vi rord rarmeyelides an in keleir wias, nas an aermeyn ys krakebdeyn zok inne nad slogelyr keyeldeyne-bekorok ddemeelvdy (Wierzbicka semantic nodespaces).
+Ve Žag Sana ve as ařimğefo eff i nerelst-bireg veugeuz reain ğekureg ynn anğasavurin is jiskařd. Zufo Žag Saner nisevuni i utukua vuav ynn anğasavurt, ečasgez žag ğankus cakuer edd ğuz tekukesk ečas vuavel sca ted veubfo:
+NodeSpaces V2.0 Word-density function representation of Alashi text
+NodeSpaces V2.0 Alashi and English texts comparison
+Isabugezia şesavresj fia ve kusansk zik eff i tugabge akuvgeysd eff ğezuğ ğedag vesêg i fek, dves žak foigel zaz isdi as isčazug reain eff ve TekuBuş elktukua nir vuav ve tuffanscanal vidvasca sve sa sža tekukesk, zysk şya vi urefuz sa niziguscvem nielkvurt, tekukesk kreagsauz reain, edd iudisaluğ redsubuvurt. Ařvesatag tugabge zubscia iselsfinal jiug vi scasitnag zab scesyl eff TekuBuş ysktal, gezevdag jimğescveynn igidaz ta asenel sa i firezda anfanscana jisğul nir nisadsya jiskysd is sža nefoildag edd isfsam reain-sysk zyl:
+ABBASI A., CHEN H.: Categorization and analysis of text in computer mediated communication archives using visualization. In Proc. of the Joint Conf. on Digital Libraries (2007), ACM, pp. 11–18.
+CHOI F. Y. Y.: Advances in domain independent linear text segmentation. In Proc. of the 2000 Conference of the North American Chapter of the Association for Computational Linguistics (2000), pp. 26–33.
+DECAMP P., FRID-JIMENEZ A., GUINESS J., ROY D.: Gist icons: Seeing meaning in large bodies of literature. In Proc. of IEEE Symp. on Information Visualization, Poster Session (2005).
+DON A., ZHELEVA E., GREGORY M., TARKAN S., AUVIL L., CLEMENT T., SHNEIDERMAN B., PLAISANT C.: Discovering interesting usage patterns in text collections: Integrating text mining with visualization. In Proc. of the Conf. on Information and Knowledge Management (2007).
+Semantic Data Visualization (2010) - Karadne Rep. 1061
+Wierzbicka Nodespaces: complex semantic networks - 2010 Working Papers (2010) - Karadne Rep. 1064
+Nodespaces V2.0 - Cognitive Linguistics Software (2010) - Ayndryl Rep. 1068
+Semantic Imaging - Mapping Meaning and Symbols (2010) - Aelidse Rep. 1071
+Vectorial® Word-Space Models (2010) - Direne Rep. 1074
+OELKE D., BAK P., KEIM D. A., LAST M., DANON G.: Visual evaluation of text features for document summarization and analysis. In Proc. of the IEEE Symp. on Visual Analytics Science and Technology (VAST) (2008), pp. 75–82.
+WATTENBERG M.: Arc diagrams: Visualizing structure in strings. In Proc. of the IEEE Symp. on Information Visualization (2002).
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 70 / 658
+Trial reading: keys/off_label/readings/Dediaalif_51c258ab8d74b57a9982.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 62 / 658
+Trial reading: keys/off_label/readings/Niriden_51c258ab8d74b57a9982.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 23 / 658
+Trial reading: keys/off_label/readings/Dwryne_51c258ab8d74b57a9982.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 10,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyyngsRLf5wPIg9B0LgIKb3pGaDQI9EBIyMQHbK6e6A2D6zMtZ2opTLPBUbxVjznNT27c_3vDp4qBheyGLYeHtUlpLB_qiUy-d6OLCcHrP5PwkToFhwCA-CKvrn6nH5mMCK0-sxO1dCW8/?imgmax=800", "alt": "Advanced Language Visualization Cover", "title": "Advanced Language Visualization Cover", "width": "251", "height": "441", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPCCGi8mzIIJQ0zM9rk4emFFXrolmO-PLW8lsEBpv6olSlTnhjm6pGIoKtkhkk2DED8fvZS5Vp3VzdF5RoL9iUqLpBPVlGcAGLhCpcFZ7o8xVNA1Mf4YyCHqk4a70plyPpyomnlS7jSQ4/s1600-h/Advanced%20Language%20Visualization%20Cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi354R37D_n-5BSuRrjXKA13z4rUTBj6RiSvy_TnbL1u9C0uzbckWIgYZZAJhICVDxC7PhbcbgYku1iun2cuEKnWg2Vne3T3VCfVBbtflt-WEyBLDRBfngHdED5D3uh6mHboSJNTrcwHhQ/?imgmax=800", "alt": "KYBAL6ALASHI", "title": "KYBAL6ALASHI", "width": "412", "height": "321", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIotBhgWG32dHO1ZegkKyjN_fjqxypdKw8Kvz60tNH9ivMK-95HDPn2lB6_Ze-0tYKenhS_qmxQoKKXHerPAq-0ErQqZgSyXiA3rOca6aog6d1pRHD1w0RLwrl8aqx4ar0f1YoUJ93XpM/?imgmax=800", "alt": "KYBAL6ANALYSIS3", "title": "KYBAL6ANALYSIS3", "width": "395", "height": "308", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEif0JhFapX6C_kFc8k41ABSakegAdQT_Ydiqj-KDkDn6yrseHPjEsN0TgPZ4WZlPJ18Ohid1TZRy3INWr6QLx5Kj4_AYRIIirHdHZmAE0OHi4k7HH1ozarMvaM8BAGCRkCYMjMLEeOrSlQ/?imgmax=800", "alt": "KYBAL6ANALYSIS5", "title": "KYBAL6ANALYSIS5", "width": "404", "height": "315", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHnf370ImFk0xLN9x-2uzS6gsYDOViQZ613tj_kbVRwXTyK9AB_4fJk9-7hqpIjmaIS1TlTjFLRCo1L-lrB9mkutzlkfRnIwBkf273byVqiu2qGV3T6fErh0VnJbTTaw-9EVWGXea776w/?imgmax=800", "alt": "image", "title": "image", "width": "386", "height": "319", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTpkuL0YjNcPr_kNFHeH_sxF3_TLwOoy-FXdFwVd41rHymITnMuT_Lt18bmi28G1Apedi848lUKzwe7HMBynHazKONp9_BkmUwrCInWZoX3Y3tECYHEJP6VrV02C0hUrvK61r1dmJdOnI/?imgmax=800", "alt": "KYBAL6ROSENBAUD-DIFFUSEGLOWPLUSORIGINAL", "title": "KYBAL6ROSENBAUD-DIFFUSEGLOWPLUSORIGINAL", "width": "411", "height": "320", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS4GUSnMMfZ6V6xvow_KTAT0bDQcIqY0GP-asRTNMpQ8CMrvhdcra87sQcwZJET1MoqYOvgps2sFx6Wa5zsHgFGzc5oJrXjb5974oqiCuBqzIV9EGAElEbZDWgx_s0FEv5xPolvlFJYoI/?imgmax=800", "alt": "KYBAL6SORTINGTILESDIAMONDS", "title": "KYBAL6SORTINGTILESDIAMONDS", "width": "392", "height": "306", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikb9rTQ6s0ol-WaGV8w3Fz2IJ6qiZZ0vcIvrg5GM9SIOl8PqKD286ON9ZcT0E6q3dDQOkUBD7m6_2pN4iqhMhi78MwNejMKWyWZ460iPF0buEJ4SfgqMwJxjCi5M1GwTcCRGQBWYiJSiE/?imgmax=800", "alt": "KYBAL6WAVYTILE", "title": "KYBAL6WAVYTILE", "width": "412", "height": "321", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgsjCxz_v3fqrmE_s4PtHm2se2GXv0Z9k71xy0OGHgzAKN0V2vmfKNg4cC2P2ilDpE3MaUAqmLzrORteDyu3Ti5_Jszjbb_PN850BrgOFl25BbXoCzGHjTeKmFyYlgF7KGhEuIb-obptmM/?imgmax=800", "alt": "KYBAL6ANALYSIS6", "title": "KYBAL6ANALYSIS6", "width": "428", "height": "337", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAC5F5to198GFlpDYPiCAJtfdQRojG5Nsxs5Rs8nN8B1Bul7b2w4HoNMyhyphenhyphenCPhHqwltJpHOa6SMNwTP6PpGRaXrYCwg0r0WxoPoRrvVL_OkwjPrUyfHntyr79t4rt8pHuasaLqUgClK1g/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Corduroy", "source_url": "https://www.gutenberg.org/ebooks/70289", "mode": "hy", "aligned_word_pairs": 44, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/59b0769619ed5923156dbd5d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70289", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Corduroy", "source_url": "https://www.gutenberg.org/ebooks/70289", "mode": "ofhy", "aligned_word_pairs": 44, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/1faff84a4ac20e36d6dbdc21.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70289", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Corduroy", "source_url": "https://www.gutenberg.org/ebooks/70289", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/b9b8d9438c4e1043fe374496.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70289", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Amazing Marriage — Volume 3", "source_url": "https://www.gutenberg.org/ebooks/4485", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.4444, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/968520ee56dddb14087473a7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4485", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Amazing Marriage — Volume 3", "source_url": "https://www.gutenberg.org/ebooks/4485", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.4444, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/30927275d069a14f341f28f1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4485", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Complete Project Gutenberg Works of George Meredith", "source_url": "https://www.gutenberg.org/ebooks/4500", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.4444, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/2f670d47fd0f2af0b605b470.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4500", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Complete Project Gutenberg Works of George Meredith", "source_url": "https://www.gutenberg.org/ebooks/4500", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.4444, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/5616b1b41adb8cc874a3c700.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4500", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Sheik: A Novel", "source_url": "https://www.gutenberg.org/ebooks/7031", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/6bf56c07efcab773cf91ce63.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7031", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Sheik: A Novel", "source_url": "https://www.gutenberg.org/ebooks/7031", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/a07898da35e8b68f099b10c0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7031", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A sailor boy with Dewey", "source_url": "https://www.gutenberg.org/ebooks/77081", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/6ecc3046bef8b48346648ced.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77081", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A sailor boy with Dewey", "source_url": "https://www.gutenberg.org/ebooks/77081", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/17d19a653637dd09fe1a911b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77081", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A tin cup trophy", "source_url": "https://www.gutenberg.org/ebooks/78987", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.3636, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/847d49d56dee3820d9b29bc7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78987", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

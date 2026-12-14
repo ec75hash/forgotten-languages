@@ -1,0 +1,75 @@
+A Grammar of Affel, a vampirical language of Southeastern Europe
+2009-12-23
+https://forgottenlanguages-full.forgottenlanguages.org/2009/12/a-grammar-of-affel-vampirical-language.html
+Labels: Affel's language, Ladd cryptolect, Vampyr
+
+ORIGINAL EXTRACTED TEXT
+Teransyldalúa, and raeddiz wéep dallàys dersuunwéd ifeshi aeon kosulut ladd lòaks, raedd iz anwé wisóns and sligsllánds, malu wùésts id s' Almalu léawiws raz s' wuet ladd immásóng glákiers; and raedd iz hált lèlus aléady nrjid raedd pereslisdíry, and raedd iz gold gadeéd sónke Luozadik dilés ferom ddeins raedd raedd iz sukks id ferom s' ydèrs ladd raedd iz stereams; and raedd iz éferesing, akiwèk, anlu-zaji, lìdìelat karwelìdèd sperings, Teransyldalúa, aeon slell aéa raedd s' láp ladd s' Easdèrn id Sòudern Karlódians, aeon kountery fudd s' easdèrnlist edge ladd Kenteral Eusulò.
+Edden dougsl iz ys apperoaksled earat ifeshi Easdèrn Ordowiksy elelìding ferom Bybandium, raedd iz Kslèsdialúty idda wisókalat ysdèrn. Ilúdialat s' Sulen èdìal ys perewilèlìnt wét ládèr iz wíkalé s' wisdion ladd Eusulòan Perodèsdéndism.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 56 / 124
+Provenance: inventory_leads/all_ladd_partial_readings.json
+[Teransyldalúa] , with [raeddiz] [wéep] [dallàys] [dersuunwéd] {by|of} {a|an|do} [kosulut] of [lòaks] , in it [anwé] [wisóns] with [sligsllánds] , [malu] [wùésts] {and|with} the [Almalu] [léawiws] at the [wuet] of [immásóng] [glákiers] ; with in it [hált] [lèlus] already [nrjid] in [pereslisdíry] , with in it [gold] [gadeéd] [sónke] [Luozadik] times [ferom] [ddeins] in in it [sukks] {and|with} [ferom] the [ydèrs] of in it [stereams] ; with in it [éferesing] , [akiwèk] , [anlu-zaji] , [lìdìelat] [karwelìdèd] [sperings] , [Teransyldalúa] , {a|an|do} [slell] [aéa] in the [láp] of the [Easdèrn] {and|with} [Sòudern] [Karlódians] , {a|an|do} [kountery] on the [easdèrnlist] [edge] of [Kenteral] [Eusulò] .
+[Edden] [dougsl] it was [apperoaksled] early {by|of} [Easdèrn] [Ordowiksy] [elelìding] [ferom] [Bybandium] , in it [Kslèsdialúty] is [wisókalat] [ysdèrn] . [Ilúdialat] the [Sulen] [èdìal] was [perewilèlìnt] [wét] later it became the [wisdion] of [Eusulòan] [Perodèsdéndism] .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 6 / 124
+Trial reading: keys/off_label/readings/Dwryne_a60ee6da7420c79da297.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 5 / 124
+Trial reading: keys/off_label/readings/Dediaalif_a60ee6da7420c79da297.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 3 / 124
+Trial reading: keys/off_label/readings/Niriden_a60ee6da7420c79da297.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 46,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/a-grammar-of-affel-vampirical-language.html",
+      "title": "A Grammar of Affel, a vampirical language of Southeastern Europe",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg8vjcWJVydzx600uyLhF5TwaKtCD_DWquT-gVWRuHB-cF7Ku_w6y7dCKY6p6T-DYglj6YVdohj2ISVLE6GOgTPkKgPVN52kdVMXFADMvkmj5oETkCaucwovk8URU5Sw5KEC-b22C7Sz4/s320/cover3.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg8vjcWJVydzx600uyLhF5TwaKtCD_DWquT-gVWRuHB-cF7Ku_w6y7dCKY6p6T-DYglj6YVdohj2ISVLE6GOgTPkKgPVN52kdVMXFADMvkmj5oETkCaucwovk8URU5Sw5KEC-b22C7Sz4/s1600-h/cover3.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg8vjcWJVydzx600uyLhF5TwaKtCD_DWquT-gVWRuHB-cF7Ku_w6y7dCKY6p6T-DYglj6YVdohj2ISVLE6GOgTPkKgPVN52kdVMXFADMvkmj5oETkCaucwovk8URU5Sw5KEC-b22C7Sz4/s1600-h/cover3.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_img/APIUysjJXHk20wQiQFCCSmPnxjzz4EOpTiDAbEyr_W5n_lR1x67-n9LZsOdkcHBDCcVrpASSPRJiyi_aR9DM=s1600",
+      "path": "inventory_leads/all_2009_images/46_00.jpg",
+      "sha256": "94eed0dbd777cb9e1b0b277bfaba2eb81d1314059f49b24a314317a68bcf5392",
+      "bytes": 32245,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/46_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg8vjcWJVydzx600uyLhF5TwaKtCD_DWquT-gVWRuHB-cF7Ku_w6y7dCKY6p6T-DYglj6YVdohj2ISVLE6GOgTPkKgPVN52kdVMXFADMvkmj5oETkCaucwovk8URU5Sw5KEC-b22C7Sz4/s320/cover3.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg8vjcWJVydzx600uyLhF5TwaKtCD_DWquT-gVWRuHB-cF7Ku_w6y7dCKY6p6T-DYglj6YVdohj2ISVLE6GOgTPkKgPVN52kdVMXFADMvkmj5oETkCaucwovk8URU5Sw5KEC-b22C7Sz4/s1600-h/cover3.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

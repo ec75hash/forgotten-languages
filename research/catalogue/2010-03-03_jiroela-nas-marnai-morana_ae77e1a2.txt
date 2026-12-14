@@ -1,0 +1,86 @@
+Jiroela nas Marnai (Morana)
+2010-03-03
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/jiroela-nas-marnai-morana.html
+Labels: Marnai, Morana, Slav Godess, Slavica
+
+ORIGINAL EXTRACTED TEXT
+Aser gageyn inne in bird ys ne Slelivok Bnasera, veyd evre eldyeyn areyn knaws invaeyd ddem. Drovag, ne gas ys wang, Gizvag, insakoides wog ne sleys nas waelvdy, Slvirag, ne gas ys ne Sleys nas rone, nas ne Zarasi, gaggdydy ys nogd nas giyr inne knaws a' slivi sodes an viroaeyeyn rarm. Slami Slelivok gageyn sodes an slard ys méelnagdy ys sleveriel gag, aikang ra ne kirik derodokeyn ys geodody sid weri bnevoaeyelyr anderb nedes ineyn veang ango vogeyiel gageyn nas gaggdydy.
+Jiroela nas Marnai
+Jiroela nas Marnai, koelgnes ys Bereyn, inne vag insakoides wog ne res ys wander nas ne vegannang ys brang. Mnayr Eiders Eeyrabena nidoraeyn doelel keelevridi an bigna daseli vyr sliasang gaagvasi a' wander nas weelkamang brang wog driw errogody nas user rodeyieleyn sid slivi ddeor uroganeyn an bne Krodona Eiders Eeyrabe:
+МОРАНА (МОРА)
+Морана је богиња смрти, зиме и патње (море). Негде се звала и Вада (можда што је вадила душе), а Мрзалом су је крстили Чеси, Моравци, Словаци, Пољаци и Русини. Ово је разумљиво, јер су ови народи били суочени са оштрим и дужим зимама, а оне су, у давна времена, биле тешке за преживљавање.
+Моранаје приказивана као изданак зиме. Била је обучена у бело, прсти су јој били дуги - у облику леденица, а њено оружје је била метла, којом је разбацивала или скупљала снег, стварајући опасне сметове и затрпавајући путеве. Тиме је изазивала, уз помоћ и вукова, белу смрт за оне који су се, у време вејавице, затицали далеко од куће. Због оваквих представа Богиње смрти, Словени су белу боју користили као знак жалости.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 38 / 262
+Trial reading: keys/off_label/readings/Dediaalif_ae77e1a2c77d02eeae10.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 23 / 262
+Trial reading: keys/off_label/readings/Niriden_ae77e1a2c77d02eeae10.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 3 / 262
+Trial reading: keys/off_label/readings/Dwryne_ae77e1a2c77d02eeae10.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizQseJXIQsltQLRkPbJwfs9GE1aPVXpW6aSPjUDqGOPUqfYUjrHywSJ3JtZdOB0yWrF0dmUpdsnqA095aGlhBy8glrcSUD8De91v2Mndd9y3K4KnfxvsuTNByn2NKK9vYa8um34goD2Ce1/s320/morana_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizQseJXIQsltQLRkPbJwfs9GE1aPVXpW6aSPjUDqGOPUqfYUjrHywSJ3JtZdOB0yWrF0dmUpdsnqA095aGlhBy8glrcSUD8De91v2Mndd9y3K4KnfxvsuTNByn2NKK9vYa8um34goD2Ce1/s1600-h/morana_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Miss Caprice", "source_url": "https://www.gutenberg.org/ebooks/15979", "mode": "omit_a_an:raw", "aligned_word_pairs": 46, "consistency": 0.375, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/7973da4593ea4cf47a87b094.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:15979", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Miss Caprice", "source_url": "https://www.gutenberg.org/ebooks/15979", "mode": "omit_a_an:hy", "aligned_word_pairs": 46, "consistency": 0.375, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/18ee618dba950d6928858bbe.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:15979", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Motion pictures, 1976", "source_url": "https://www.gutenberg.org/ebooks/76915", "mode": "raw", "aligned_word_pairs": 46, "consistency": 0.2941, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/45d6f79f987f2ebcba3aab89.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76915", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Motion pictures, 1976", "source_url": "https://www.gutenberg.org/ebooks/76915", "mode": "hy", "aligned_word_pairs": 46, "consistency": 0.2941, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/e799d7660597a31d9b3307ee.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76915", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Motion pictures, 1976", "source_url": "https://www.gutenberg.org/ebooks/76915", "mode": "omit_a_an:raw", "aligned_word_pairs": 46, "consistency": 0.2941, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/719013971a245e0d892d8ffc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76915", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Motion pictures, 1976", "source_url": "https://www.gutenberg.org/ebooks/76915", "mode": "omit_a_an:hy", "aligned_word_pairs": 46, "consistency": 0.2941, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/f6f2812d9f7d74a3ca403665.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76915", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Last Trail", "source_url": "https://www.gutenberg.org/ebooks/9932", "mode": "of", "aligned_word_pairs": 44, "consistency": 0.3636, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/2cb77623b64ea6dfcb5187d3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:9932", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Last Trail", "source_url": "https://www.gutenberg.org/ebooks/9932", "mode": "ofhy", "aligned_word_pairs": 44, "consistency": 0.3636, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/f413d40cb3e41ecc0f3a082d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:9932", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Making of the New Testament", "source_url": "https://www.gutenberg.org/ebooks/39288", "mode": "raw", "aligned_word_pairs": 44, "consistency": 0.3158, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/0aefbfba4cc576c66acdfcda.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:39288", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Making of the New Testament", "source_url": "https://www.gutenberg.org/ebooks/39288", "mode": "hy", "aligned_word_pairs": 44, "consistency": 0.3158, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/b7a00339862dbf097dbbba50.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:39288", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Making of the New Testament", "source_url": "https://www.gutenberg.org/ebooks/39288", "mode": "omit_a_an:raw", "aligned_word_pairs": 44, "consistency": 0.3158, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/cb3c86570cd74a795a6d0352.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:39288", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Making of the New Testament", "source_url": "https://www.gutenberg.org/ebooks/39288", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 0.3158, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/f786bd76918eaa1e12bcf2ad.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:39288", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Illustrated history of ancient literature, oriental and classical", "source_url": "https://www.gutenberg.org/ebooks/67687", "mode": "raw", "aligned_word_pairs": 44, "consistency": 0.4, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/6a625c095a202cc1e747d744.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67687", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Illustrated history of ancient literature, oriental and classical", "source_url": "https://www.gutenberg.org/ebooks/67687", "mode": "ofhy", "aligned_word_pairs": 44, "consistency": 0.4167, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/9d11762f58d75f7f70802cf5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67687", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Illustrated history of ancient literature, oriental and classical", "source_url": "https://www.gutenberg.org/ebooks/67687", "mode": "omit_a_an:raw", "aligned_word_pairs": 44, "consistency": 0.4, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/7f6167cf5bc1f42e18ff9a57.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67687", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Narrative of the residence of Fatalla Sayeghir among the wandering Arabs of the great desert", "source_url": "https://www.gutenberg.org/ebooks/72150", "mode": "of", "aligned_word_pairs": 44, "consistency": 0.4615, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/b44e002001268f32cd038a45.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72150", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Narrative of the residence of Fatalla Sayeghir among the wandering Arabs of the great desert", "source_url": "https://www.gutenberg.org/ebooks/72150", "mode": "ofhy", "aligned_word_pairs": 44, "consistency": 0.4615, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/77a3d22d04cd6f5fd58fd78d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72150", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Das Königl. Seminartheater — Altenroda — Grünlein", "source_url": "https://www.gutenberg.org/ebooks/75839", "mode": "raw", "aligned_word_pairs": 44, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/0aa8df4189fe7b82547a0a99.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75839", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Das Königl. Seminartheater — Altenroda — Grünlein", "source_url": "https://www.gutenberg.org/ebooks/75839", "mode": "of", "aligned_word_pairs": 44, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/f57d05e37868693237b9fe1f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75839", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Das Königl. Seminartheater — Altenroda — Grünlein", "source_url": "https://www.gutenberg.org/ebooks/75839", "mode": "hy", "aligned_word_pairs": 44, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/47202e1cfc817992be1841a5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75839", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Das Königl. Seminartheater — Altenroda — Grünlein", "source_url": "https://www.gutenberg.org/ebooks/75839", "mode": "ofhy", "aligned_word_pairs": 44, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/a3219205f970e67c3e54787f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75839", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Das Königl. Seminartheater — Altenroda — Grünlein", "source_url": "https://www.gutenberg.org/ebooks/75839", "mode": "omit_a_an:raw", "aligned_word_pairs": 44, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/d46854164b6db713344db326.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75839", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Das Königl. Seminartheater — Altenroda — Grünlein", "source_url": "https://www.gutenberg.org/ebooks/75839", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/ace3300ab45b54d435be04ac.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75839", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The practical housewife", "source_url": "https://www.gutenberg.org/ebooks/78164", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 0.3333, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/22353aff5013641c3c428ee8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78164", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Heath's French and English dictionary", "source_url": "https://www.gutenberg.org/ebooks/74672", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/725a188e7bc56518d971e59c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74672", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Heath's French and English dictionary", "source_url": "https://www.gutenberg.org/ebooks/74672", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/42f7285ee10dfe6538da00c2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74672", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Heath's French and English dictionary", "source_url": "https://www.gutenberg.org/ebooks/74672", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/cb5ab849c52bac4c5f0fae56.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74672", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Heath's French and English dictionary", "source_url": "https://www.gutenberg.org/ebooks/74672", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/29ae113c7adab264a92b517b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74672", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Humbug", "source_url": "https://www.gutenberg.org/ebooks/74452", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4545, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/1b381d7b240c83332f476eba.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74452", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Humbug", "source_url": "https://www.gutenberg.org/ebooks/74452", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4545, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/d34b8b7b04713f4b9fda1548.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74452", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

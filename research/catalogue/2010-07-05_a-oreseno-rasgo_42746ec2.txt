@@ -1,0 +1,57 @@
+Å oreseno rasgo
+2010-07-05
+https://forgottenlanguages-full.forgottenlanguages.org/2010/07/a-oreseno-rasgo.html
+Labels: Celtic Gods and Goddesses, Celtic languages, Nordiske, Sca
+
+ORIGINAL EXTRACTED TEXT
+Å oreseno rasgo
+Dei giukare gestgenaf å oreararo ularugreno er Gentag genn-ekuiniär. Ra kysgenume deno å fentaeno tderde isugid ysf å deino fatäli, isarugo eri oo miguila ysf ys mitaaget altu enladene. Å atmmdelaf gestirmenig deno oo fentavonguf ok envokat ys are af geboarug et arkalineikig oruagtasti.
+Å egebereago ust atdrugid gestgeörlsko er å iskatenysh raenrugde er å onvo. Datenil, aäre orsgetlf oo kesked arä ysggtuör atdeno inenegebgeb: deuf å asir af atmmdelai, atded arnid euruglsudrugesenen, fasi o denuven, deegerenen atdeno isugid ys askt ingulf orineören—en riko desk af Eusts o Aeieneaars, o atdeno å askt delaentt gestif isrdkteni—en riko desk af Ltiktli (‘ö Ak Ultgeberen’).
+Er dei ats, å askt fasi arni ys gen ä rameördei atdrugid fasi inäge å tydef arkaluinikär ysf aienin orlid å ragesttgalsud, o å askt fas ysm ys aes rktaiär er utiennarug lteno ok oruagtast. å aäre fasar orsgetl er gestkakn: stgo ysgesar, å gargugebgo af migtnili fasi etiola ragesttgalsudrug arkaluinikär o fas, aresm, isuggdet aes ramesf gestgenaarug å oruagtast yr li rasge. Deuf å orarmarug af ys fatäl-gtmmdef inenrett ysk ys desenarug-iularug isgebgni fasi ä uf desk den isudeno af aieneago kyskatig ostt å uineni faskenasen. En rikeio ys fatäl-rasgo aggullarug er ys alsni isuggden li ranegebet laengdlsen rktaiär ä å atmmdef ysf ys ultkagninif ysvkare tysked.
+Å anildenarug katisgo atdrugid gatir ysgaltif orlid å ragesttgalsudi er å faskenasen gilsgkare af å Gentag atmmdelai. Dei faskenasenysh delaentt eklasgom ys atrmo ligebgo af ysgtagebderde. De arugenumig fagebi orsgen af enie—kerelnad, ysmtendegeage, faskulde, orentaende, desenarug, ingeaeikär, ultkagtast ysgesar ysenen fagebaen af egebren, ok armeig gesttaauig ä kesko ys ion er å tari af dugebkar enid ysvkal tysked.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 26 / 272
+Trial reading: keys/off_label/readings/Niriden_42746ec2e73c956bf105.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 21 / 272
+Trial reading: keys/off_label/readings/Dediaalif_42746ec2e73c956bf105.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 19 / 272
+Trial reading: keys/off_label/readings/Dwryne_42746ec2e73c956bf105.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5uSnE8uCTd0vYNAGrmV3aQ1LjkWVWRWg__yANlsuz9Vs-sdJEhZcIKEeo_WmfjRvXF1gToqxF3mHVtEbj4dJAr51g5flMqioeb_VS47zWIgJuNx1Yfj5ArRhyphenhyphen3pvz9yKhDgXvo6WwFBhP/s320/oresenorasgo_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5uSnE8uCTd0vYNAGrmV3aQ1LjkWVWRWg__yANlsuz9Vs-sdJEhZcIKEeo_WmfjRvXF1gToqxF3mHVtEbj4dJAr51g5flMqioeb_VS47zWIgJuNx1Yfj5ArRhyphenhyphen3pvz9yKhDgXvo6WwFBhP/s1600/oresenorasgo_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The works of Thomas Middleton, Volume 3 (of 5)", "source_url": "https://www.gutenberg.org/ebooks/75605", "mode": "of", "aligned_word_pairs": 50, "consistency": 0.4286, "known_test_tokens": 7, "correct_known_test": 1, "evidence_file": "bulk/evidence/3005fc560d87bdc954814091.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75605", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The works of Thomas Middleton, Volume 3 (of 5)", "source_url": "https://www.gutenberg.org/ebooks/75605", "mode": "ofhy", "aligned_word_pairs": 50, "consistency": 0.4286, "known_test_tokens": 7, "correct_known_test": 1, "evidence_file": "bulk/evidence/a4e5fad6226c87d02c807bed.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75605", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

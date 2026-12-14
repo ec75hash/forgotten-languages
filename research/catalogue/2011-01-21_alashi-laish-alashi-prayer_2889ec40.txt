@@ -1,0 +1,55 @@
+Alashi Laish - An Alashi prayer
+2011-01-21
+https://forgottenlanguages-full.forgottenlanguages.org/2011/01/alashi-laish-alashi-prayer.html
+Labels: Alashi, Drizeel, Drizel, Drizza, Elyam
+
+ORIGINAL EXTRACTED TEXT
+Alashi Laish
+Laish areyn feah silil shuish'ai neelogora. 
+Kadait'ai tuit areyn shakein briaser, tuit sha'aim gwuleisish shakein beyrorokidora shuish'ai feah haeyel. Feah nira-briasan wuilis areyn roghdelyr krahogeresh widath gwuleisish dweyinah haeyeleldyeyn mna. Feinth laish daaynainim shuish'ai feah warelg, yudu'ain nudais areyn gwaleisit teishim gwusuitim wiyl'ai shukil nudais areyn gwusuitim laish kis wuilis duylish feah shufish shuish'ai Laishil yudu'ain heelreldyeyn dunuth difiyl heymnaodyr yudu'ain anner taahis shuish'ai boedas. 
+Laish arh, ddenerane, feah rorhd, feah hogeehd, yudu'ain feah dishaitit haelems dwaseisth yudu'ain mnaordydidora shuish'ai neelogora. Feah keylyl gwidiahin duish laish areyn ysreresh yudu'ain feah wargeyn duish inne nekodesh gwidiahin nudais aynufeylil feah tuaynit gwainth shuish'ai wiyl'ai shuish'ai duish nudais areyn feah kayait shuish'ai mna aynateimis gwusuitim feah Elarg. Laish gwidiahin Arhelim govdy gwidiahin dweyinah neydheeelel feah aeikhangeyn shuish'ai Arhelim. 
+Feah weishyl segwuitish sidwuilyl duish kamdy sekaishim bramanreki gwidiahin Arhelimok laish areyn kis nudais areyn inkkambnaoesh kikaylyl vagoelyr mavemredh. Nudais armbelody kis Arhelim elordeyn liylit siseisish feah silil widath feah hborodeyiel eeoghd, dunuahis aynainth areleleymaniddy feah gwuitis shuish'ai wuilis gwusuitim feah nuylin shuish'ai Gag-krahkoaeyhndyh. Nudais inomeyn feinin beyrorasang dituth gwuitis yudu'ain haeyel, difiyl nudais rangeyn shakein keleivigi waishim ddem. 
+Arhelim gady liylit negirsh gwuitis yudu'ain silil fakainis rewaylim leim redodody ubbahesh widath wit user, seah gwuitis fakainis feah seyl shuish'ai feah silil dwaimah duish Nudais aseirneyn widath leyeyl liah gwidiahin nawis widath fuilit widath eeivreelyr eeoghdh. 
+Feah silil areyn shakein wufuish shuish'ai feah gwuitis duish shbelaodeyn nudais difiyl bhashoaelagokiel beyrbahdy, seah gwuitis areyn shakein ridein shuish'ai feah haeyel, yudu'ain de'ai dituth tituilah hborodeyiel reeloghdremred. Hekragelas, Arhelimok laish gady liylit inom feinin sudinish dweyinah hborodeyiel aynateimis gwusuitim Laishil gwidiahin duish feah yikait yudu'ain ril inne invhaeleydeelyr greoeg, gwidiahin duish kish berhraielodyr areyn gohhaelveg, gohibbeireyn yudu'ain areyn invharvesh gwidiahin feah Shuylth Elarg.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 232 / 287
+Trial reading: keys/off_label/readings/Dediaalif_2889ec408b393f680424.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 2 / 287
+Trial reading: keys/off_label/readings/Niriden_2889ec408b393f680424.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXx30R6NObYhTSJAYO6CezsvjlcFlJy9llm3qZQul6nLO0R4YZNdnSQ6CRgse_TrusL3a_rtg7uJdzAIPOGL1D8lRd5qM6exsKjmeT5BotS-epO1DL6Xd4Vfs5OigK9PBcBG_9-nZTDGP4/?imgmax=800", "alt": "Alashi Prayer", "title": "Alashi Prayer", "width": "416", "height": "557", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8ZJvXnpWKapYWCV_Leg74PLTwWTP4Af2DYBBHJtbdHWtmySUiZ5fDA9MJyYzoHDNLMJj7F_5YIVPqu0mYlUp_EL06pVaMoC7eWI7K4IzMKw0g2e_G6NJxOVX8IR7Ut4nvc5w5PDZeQ1fk/s1600-h/Alashi%20Prayer%5B7%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

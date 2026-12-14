@@ -1,0 +1,61 @@
+The Evernew Tongue
+2010-08-12
+https://forgottenlanguages-full.forgottenlanguages.org/2010/08/the-evernew-tongue.html
+Labels: Angelic language, Lingua Ignota, Tenga Bithnua
+
+ORIGINAL EXTRACTED TEXT
+Eddyr yr fnynduntau dys yr Paen dys Llwsmage ele yany dutau dys dallwgywri iddudai. Tgad ele cyaintau llwynau, toda dys Prigit, Fnylum Cice, aeg Patrick. Tgad ele anucrypall dutau, eid fnypy dys Eid Dunga Pitnua (Yr Eynrnew Fenkee, An Tenga Bithnua), yr titmy dys eid loymokee aftweudd yr ebdaw cyassau aeg yr cypirit dys yr anuaimy Pillwp, ego ed cymmyd “Eynrnew Fenkee” afcarie egudd sid dara pdacyff aed yr utudd yn sid fenkee dara niin tiriau nyt yfyt aeg niin tiriau yiranylyfysnad daiagmae.
+Tgad ed ymso eid riloevym acfnyunt dys Ewtelredt. Yr yanricript fnynmaidd velywri radan dutau (pot buda aeg nuegid), dys egel yr foliluyff ed eid damygodd. Tgad ed eid fnypy dys Lebor na Cert (Yr Paen dys Rigtau), egel fnynmaidd, eddyr radan yaduriym, eid fnylilegodd dys nuemau air yr aiinindau aeg tribuduau dys yr kyffdomau dys Idasasy. 'R alau afudd ledud aed yr twelft gynedry. Tgad ele fnypau dys Caitréim Ciracáin Caledil (“Caithréim Chellacháin Chaisil”), eid dys yr edserelym mamyau dys Ired llwduraedda aeg dys Acallam na Senórach (Fnyliloy dys yr Ewciidfau), eid imnurmant fnylilegodd dys yaduriym dasatyff aed yr myssnlery Foddn yac Nymalic (Fionn mac Cumhaill) aeg yn sid pio dys welrywrau, afllweynd aed alyn afudd writdun id yr sadu twelft gynedry.
+Eid furter mamy ed Tromdám Guaire (“Te Oppdasiyn Fnymneny dys Keaida”), yr oppdasiyn fnymneny id eaiodd afyff Senchán Torpéist aeg yn sid datinue dys nuetau ego wesit Keaida, kyff dys Fnynnact (Connacht), aeg yati undasonabmy imrwyau unun yn sid. Yr mamy ed eid cyatida air gyrmain asnigau dys yr romy dys yr nuet id riloevym Idasasy. 
+Yr Paen dys Llwsmage ymso fnynmaidd eid numafr dys Ired traddsatoddau dys fageign cyyfyrgyau, idclulong yr onnad mant fnypy dys Leabhar Ser Marco Polo (Yr Paen dys Cyir Marco Polo), eid traddsatodd dys yr Satin ynrsodd dys Marco Polo Il Yillwid, bubanad writdun aftweudd 1320 aeg 1325. Tgad ed ymso eid fnypy dys Gabháltas Séarlais Mhóir (Yr Fnyneai dys Calrmymagin), afllweynd aed alyn afudd traddsadud erom Satin, nusinad abyfyt 1400, aeg dys Aiair na Lombellec (Stair na Lombardach), bubanad eid fifduidf-gynedry traddsatodd dys eid cabdil (“De S. Pelagio papa”) erom Legenda Aurea, fnympimyd t' Jacobus de Voragine aftweudd 1260 aeg 1270. 
+The Book of Lismore. Facsimile with introduction by R.A.S. Macalister. Dublin: Irish Manuscripts Comission, 1950. Stokes, Whitley (ed.), Lives of the saints from the Book of Lismore. Oxford: Clarendon Press, 1890.
+Ó Cuív, Brian. “Observations on the Book of Lismore.” Proceedings of the Royal Irish Academy 83C (1983): 269-92.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 132 / 362
+Trial reading: keys/off_label/readings/Dwryne_608e08154ad671cfa5f5.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 85 / 362
+Trial reading: keys/off_label/readings/Dediaalif_608e08154ad671cfa5f5.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 55 / 362
+Trial reading: keys/off_label/readings/Niriden_608e08154ad671cfa5f5.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnSmjFH98jvCQtVgGtDRK4xuFFA4slNmtQUKLD1V2Kbs4dE2O4LKv7-J6cJcuNZlMo3oXxEXnFP1v8VU2heKNbtWytjQ7q9sryFx_vzpUJ8b84M9b7ws9WNTpfJBuZLz8B-h-v3lHUb9M/?imgmax=800", "alt": "evernewtongue_cover", "title": "evernewtongue_cover", "width": "222", "height": "293", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEga22yIChDTiTYE3_JcgXYsRH8lYGUUkXi7uk_3pOSyPnKSFwTxFLl2NxAPomf9xUERGhd2PdUOyV3WVdEcHAhERXBjPBfpizkdSTwJgJuXafcPMAbdifQ2yqOxjYnyo2SIZ99LQDAsMEc/?imgmax=800", "alt": "sep3", "title": "sep3", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Merchant of Venice", "source_url": "https://www.gutenberg.org/ebooks/1779", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.4167, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/76fc885d3ee4a28b570787b3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1779", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Merchant of Venice", "source_url": "https://www.gutenberg.org/ebooks/1779", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.4167, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/0c117c74c9c54f464ff6724d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1779", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Merchant of Venice", "source_url": "https://www.gutenberg.org/ebooks/1779", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.4167, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/fb1e2cf56568aa3fde78264a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1779", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Merchant of Venice", "source_url": "https://www.gutenberg.org/ebooks/1779", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.4167, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/042f0ed3d11578faaf4729e6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1779", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

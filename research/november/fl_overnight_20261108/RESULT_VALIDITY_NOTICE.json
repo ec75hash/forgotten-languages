@@ -1,0 +1,7 @@
+{
+  "model": "Baguettotron-MoE",
+  "status": "invalid_original_run",
+  "reason": "All per-expert w1/w2/w3 checkpoint tensors were unexpected; fused expert tensors were missing and newly initialized. Original behavioral and representation results must not be used as intact-model results.",
+  "rerun": "../fl_baguettotron_intact_20261109",
+  "original_artifacts_preserved": true
+}

@@ -1,0 +1,63 @@
+Yr Catalc Psymdur - The Cathach Psalter
+2010-02-24
+https://forgottenlanguages-full.forgottenlanguages.org/2010/02/yr-catalc-psymdur-cathach-psalter.html
+Labels: Religion, Weddag
+
+ORIGINAL EXTRACTED TEXT
+Yr Catalc ed yn ym oliai Ired yanricribd dys yr Psymdur. Yr mant dut fnynmaidd onnad 58 dys yr agiginym 110 (ag cyo) feolau, afelyff yr dut dys Psau. 30.10-105.13 (id yr Vulgadu numafryff):
+The Cathach was traditionally believed to have been the work of St. Columba of lona (migrated to lona, 563 CE; died, 597) of the northern branch of the Ui Neill. The work was already somewhat damaged when it was put in its cumhdach (a wooden box covered with metal) at the end of the eleventh century. 
+Yr damainir alau afudd loai cyorieggad ymong yr ceedad edsery dys yr Yau. Yr dut ed writdun nir fnysa et nir fnymmama. Uc psymm ed pdagyid t'eid rubrel, adid t'yr cycriaf dys yr Psymdur dut id cynegyau myft aed dagyiyn yn yd. Teda rubrelau fnynmain yr Vulgadu psymm titmyau, folilumae t'eid llwedrgelym lodagodd air egudd yr psymm ed aed af dad, aeg eid ulong giweng yr yyaielym ag cypiriedym iddurpdamatodd dys yr psymm:
+If the biblical text of Ps. 33.11 '...non deficient omni bono' transcribed by Columba was that given by Adamnan, then the saint was copying an Old Latin Psalter, not the Vulgate which reads minuentur where the former has deficient. The critical signs (the asterisks and the obeli), too, create difficulty. 
+Onnad cyori dys yr psymmau alyn yr llwedrgelym lodagodd. Cyallil fnyddiir yr 'myaielym' ulongau id gdadur imail sadur— (2.3. eid aflu). Yr pibllwcym dut dys yr Catalc ed talt dys Jerori'au fnyrdagodd dys yr Satin Psymdur acfnyrlong aed Agissn'au apsa, sgun mae yr Gymllwcanum. Yr Catalc (C) pdadantau eid ynry nada fagm dys Jerori'au agiginym wagk aeg ed eid dys yr fiyn fnylogyau air egel yr Afnelogiin eloserau pada teir critelym elotodd. Ewoter dys teda fiyn fnylogyau ed yr Gymllwcanum dut dys yr Ired Dyfybmy Psymdur dys Ryfyudd.
+The Psalms in the Early Irish Church
+Martin McNamara
+Journal for the Study of the Old Testament
+Supplement Series 165
+497 bladsy PDF
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 106 / 329
+Provenance: weddag/expanded_partial_readings.json
+the [catalc] is her we oldest [ired] [yanricribd] of the [psymdur] the [mant] [dut] contains only [58] of the original [110] or so [feolau] bearing the [dut] of [psau] [30] [10] [105] [13] in the [vulgadu] [numafryff] [the] [cathach] [was] [traditionally] [believed] [to] [have] [been] [the] [work] [of] [st] [columba] [of] [lona] [migrated] [to] [lona] [563] [ce] [died] [597] [of] [the] [northern] [branch] [of] [the] [ui] [neill] [the] [work] [was] [already] [somewhat] [damaged] [when] [it] [was] [put] a [its] [cumhdach] a [wooden] [box] [covered] [with] [metal] at [the] [end] [of] [the] [eleventh] [century] the [damainir] has been [loai] [cyorieggad] [ymong] the [ceedad] [edsery] of the [yau] the [dut] is written per [fnysa] et per [fnymmama] each [psymm] is [pdagyid] [t'eid] [rubrel] added [t'yr] [cycriaf] of the [psymdur] [dut] in [cynegyau] [myft] to [dagyiyn] her they these [rubrelau] [fnynmain] the [vulgadu] [psymm] [titmyau] [folilumae] [t'eid] [llwedrgelym] [lodagodd] on when the [psymm] is to be [dad] and a [ulong] [giweng] the [yyaielym] or [cypiriedym] [iddurpdamatodd] of the [psymm] [if] [the] [biblical] [text] [of] [ps] [33] [11] [non] [deficient] omni [bono] [transcribed] [by] [columba] [was] [that] [given] [by] [adamnan] [then] [the] [saint] [was] [copying] in [old] [latin] [psalter] [not] [the] [vulgate] [which] [reads] [minuentur] [where] [the] [former] [has] [deficient] [the] [critical] [signs] [the] [asterisks] [and] [the] [obeli] [too] [create] [difficulty] only some of the [psymmau] have the [llwedrgelym] [lodagodd] shall [fnyddiir] the [myaielym] [ulongau] in [gdadur] [imail] [sadur] [2] [3] a [aflu] the biblical [dut] of the [catalc] is that of [jerori'au] [fnyrdagodd] of the latin [psymdur] [acfnyrlong] to [agissn'au] [apsa] [sgun] as the [gymllwcanum] the [catalc] [c] [pdadantau] a very [nada] form of [jerori'au] original work and is a of the [fiyn] [fnylogyau] on which the [afnelogiin] [eloserau] [pada] [teir] [critelym] [elotodd] [ewoter] of these [fiyn] [fnylogyau] is the [gymllwcanum] [dut] of the [ired] [dyfybmy] [psymdur] of [ryfyudd] [the] [psalms] a [the] [early] [irish] [church] [martin] [mcnamara] [journal] [for] [the] [study] [of] [the] [old] [testament] [supplement] [series] [165] [497] [bladsy] [pdf]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 74 / 206
+Trial reading: keys/off_label/readings/Dwryne_6b756327b095a8a76d63.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 53 / 206
+Trial reading: keys/off_label/readings/Dediaalif_6b756327b095a8a76d63.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 35 / 206
+Trial reading: keys/off_label/readings/Niriden_6b756327b095a8a76d63.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJVwIeJo-vfoXBy_B1aBtaefaJ96IxoR91i1UznByJi4zN_9f3IB85HY_BoQLvgYiBSbR0sxnkPFV5zofzj5WtzKNe2KX_x3EdKCjGV2sk3hWC8OG9YIANpSPh2XBFdv_ByChkIcczvRyb/s320/cathach_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJVwIeJo-vfoXBy_B1aBtaefaJ96IxoR91i1UznByJi4zN_9f3IB85HY_BoQLvgYiBSbR0sxnkPFV5zofzj5WtzKNe2KX_x3EdKCjGV2sk3hWC8OG9YIANpSPh2XBFdv_ByChkIcczvRyb/s1600-h/cathach_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Life of a Pioneer: Being the Autobiography of James S. Brown", "source_url": "https://www.gutenberg.org/ebooks/54331", "mode": "ofhy", "aligned_word_pairs": 71, "consistency": 0.3462, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/7162e108e8359824a7356a5a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:54331", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

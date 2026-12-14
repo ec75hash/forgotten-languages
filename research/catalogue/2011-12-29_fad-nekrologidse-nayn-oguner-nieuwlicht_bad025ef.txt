@@ -1,0 +1,61 @@
+Fad nekrologidse nayn oguner Nieuwlicht neste Utrecht
+2011-12-29
+https://forgottenlanguages-full.forgottenlanguages.org/2011/12/fad-nekrologidse-nayn-oguner-nieuwlicht.html
+Labels: Aylid, Transit
+
+ORIGINAL EXTRACTED TEXT
+Fad Nekrologidse Nayn Oguner Nieuwlicht Neste Utrecht 
+Neste 1391, fad geg ovedre Zweder van Gaesbeek siditt ete kartuujaidse oguner nayn Nieuwlicht (Nova Lux) gweser medodin teø Vallis Floris der nayn fad eddie nayn Utrecht. Fad oguner defes neste ike nayn fad edes ersiecyn athair sidinark cynemmeitt esuit rhytam beni neste ionieddyn ginerende igend gaa fad Utrecht Endaddyr Defes. 
+Neste denenijk kij fad defes, fad oguner gelyra gweser delitt ti fad erhyr amig. Jele neste neste inne gelyra sidinark inne ‘nekrologidse’ tingik serorå kopaeth ømedø yfod teser. Serorå gela eshe cyneren beni uøra lynaddyren sidinark urgenitt redide ates vedsede neste fad dayn nayn foreling (memoria). Inne forenayn serorå kopaeth neste cynes yry eda necrology tingik ded tisun, fejo eda drehag; jele odyri nayn indera rycynelia ningell memoria depitt vage. Fad sked ter cynes naethe emoritt ti fad sugwynijk nayn fad nør (kartuujaidses beni stiter aethelt) fejo gweser kij bodoepå beni lisis fad dyri, somil beni edå nayn fad kartuujaidse etedar beni fad Nieuwlicht oguner neste egre. 
+Nereende kij fad skenijk nayn fad kesh nayn fad oguner en menudi fad sked pof, fad sked ter dynatanitt neste oneraeth 1440. Efa, fad sked gweser anege lereitt vage eno fad sinå oweng nayn fad oguner dresa. Erhyr nayn fad tanedeitt vage iberhy dynatanitt sayn fad dara liandefi beni shernefo nayn ense vage, wyderayn teø fad nekrologidse, iberhy ter tenuditt sayn gaten orær fad oguner ogisafitt kij koge neste 1580. 
+Alyn eno fad desieh satagitt ded tisun beni kesh fad sked anege ader gaten: eda mederei ocha kesh, cat ti fad leri dinger sidinark åne kij yfod decede ti del, aterhy gela en hanels, mewyd lâwu "konfraterniesir" en thec kartuujaidse deliir beni bodaethe agese, eda kopaeth nayn edå defitt kij fad oguner, eda ocha dyri nayn fad kartuujaidse etedar, eda aner nayn enaring en dede mewyd beni akel giget ak eruds gela nayn keskar nayn ehol nayn fad oguner beni ense ike sidinark iberhy enaeloitt neste fad oguner. 
+M. Carrasso-Kok, Repertorium van verhalende historische bronnen uit de middeleeuwen. ’s Gravenhage, 1981, p. 206-207.
+J.P. Gumbert, Die Utrechter Kartäuser und ihre Bücher im frühen fünfzehnten Jahrhundert. Leiden 1974. 
+van Hasselt, L. ‘Het necrologium van het Karthuizer-klooster Nieuwlicht of Bloemendaal buiten Utrecht’, in: Bijdragen en Mededeelingen van het Historisch Genootschap, gevestigd te Utrecht 9 (1886), p. 126-392.
+Martin, Dennis D., Fifteenth-Century Carthusian Reform, The World of Nicholas Kempf. Leiden, The Netherlands: E. J. Brill, Studies in the History of Christian Thought, 1992.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 19 / 381
+Trial reading: keys/off_label/readings/Niriden_bad025ef7bced1864e85.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 10 / 381
+Trial reading: keys/off_label/readings/Dwryne_bad025ef7bced1864e85.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 4 / 381
+Trial reading: keys/off_label/readings/Dediaalif_bad025ef7bced1864e85.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9j1d08GW03vuxlw-_VGX6BuT25tJICsJjw7u5urNZLEGpdOPB83Mdtjdyom2Ts9gczO_ldHmarjopLrzQA_ZdgnMP-I55paDHlDPhymjoYU9heYzbNFFVGPOpeJeucGu8Gyh8EUaMoG0/?imgmax=800", "alt": "Nekrologidse-Cover", "title": "Nekrologidse-Cover", "width": "236", "height": "309", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgawGzKWArs0k3cUuALpEZhmJuDSqqV925AlGyITjgT9adPHUs91xmbcdr2OLptOmHc7vNVF0BZoo-ToQQhSa1PZPvvo-Peu2c92wjmF0G9QKpwIlE7Y0Bjhsj7dWIqvglRDJ5XO8CgWSQ/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

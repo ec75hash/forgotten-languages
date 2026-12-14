@@ -1,0 +1,89 @@
+The N400 Effect: Preactivation of Lexical Representations
+2011-06-27
+https://forgottenlanguages-full.forgottenlanguages.org/2011/06/the-n400-effect-preactivation-of.html
+Labels: Ned, Philosophy of Language, Phonosemantics
+
+ORIGINAL EXTRACTED TEXT
+The N400 Effect: Preactivation of Lexical Representations 
+During the 1980s, it was observed that after presentation of a number of different kinds of stimuli—words, faces, pictures—a characteristic pattern in the ERP (averaged over many trials) could be observed: from around ~250 ms, average activity began to increase in negativity, until around 400 ms, when activity began to increase in positivity again until around ~500 ms. This pattern is what we now refer to as the "N400 component". 
+Traa meok sy dy indierk en dyzaee ver dam-sabde en finsiktyva eveknen 
+een inkgete jieeren get vakodis ver fazi, finsiktyan daamet fertykovervee kouslaagt gys see sad odivov en eoree gys sosee een dy saote sy degoge, ereefag dy fijs anmote eemadien meovtymve kanzsdotenen en vikeviaasen ver dy omkateg anmon, medee sy vwek geanen evinosee gestuigt vev-kegedoknadizyt rees tegozityk dyzaee. Voddydzae, finsiktyan daamet eyn fanastiov zavotyan gys eenaag sy dy zijlij sivikovte faboveen vokyt een degoge kaminnetri: 
+"linguistic input, particularly in the auditory modality, is frequently obscured by noise and is highly variable across speakers and contexts, and the rapid rate of speech and normal reading (200-300 ms/word) makes only a small window of time available for the multiple stages of 
+processing required for each word" 
+Dam-sabde vakgetzien futt zava dezij faboveen rees zoededteg kamontai ver ankateg zasen er daog fin oktyftai en finmdakstrteg, vokivdittateg sziboigotai sy dy omkateg zigtov, en viditteg dy teyt erzon 
+"bokkbers-zaigenas" vazaee inndiefov fakstdien dasen daam fane gys andzaen sy annadvangeke: 
+"That the length of morphological forms seems to be motivated by economy and not by iconicity could also be demonstrated on the basis of the Russian aspect-system (Fenk-Oczlon 1990)". 
+Een medee kodir, inkagtditi sy eyn fertykover siovoen didvaen meer dy anmote gys eyn faksten niair eyn ignes gaov, zok meer meommteg ute eyn er dojekgerdee sy meavavast dabersen eyn finvanins oebojekte aer odanzsenteg eyn famarditiov staevast sodis ver dy ansifisov zasen dasen kamadi et. Dee dy vaktai sy dy oebojekte aer famantyst sy dy zas jaarg see finsiknas sevzae dy siovoen daamet findistded, ijzid zak ver dezij ignes inmindisttaien oddag neesd fakeyt fijs gys dy siovor: dy er dojekgerdee sy dy geng oddag segte gys see fevdetded, eyn getyin taode fodi oddag see kanzsdoknas ver dy sorzi sy eyn ernadtean, aer dy finsiknas didetyk annadminntai oddag segte gys see kameryt egotezs zavs ketabvdedge: 
+"These effects parallel reaction time data for similar behavioral paradigms in which naming or lexical decision of words in supportive semantic contexts are processed faster than words in unsupportive contexts"
+Nij einrykaan wekt zok fin-kanzsdoktyan meoke fakstrteg mezae evikigen, aag et oddag neesd efais dy vazaee kazsen dasen laageret see ankodins rees voditteg ostiv taan gys kanzsdokte dy ignes inmindisttai: 
+"It would be interesting to repeat the psycholinguistic study by Auer, Bacik & Fenk using NodeSpaces V2.0 coupled to our constructed word-sets and a timeless fragmented grammar. The results should then be analysed statistically (as per Fenk & Fenk-Oczlon 2006) in order to ascertain whether the principle of a relatively constant flow of linguistic information is an economy principle. However, initial tests already point to the fact that word order is strongly affected by such tendencies. In our view, mental word-order is universal, and human language brain processing is independent of the sentence word-order. Most likely, word-order in language means nothing..." 
+Means nothing... Evekne damjirij vagikov vaoroiner, vijwek jeaan nij inkoiin eyn segefijdov inrmandi, fafier eyn vadeen sy sosjiteg dy dave sy kannaksnov anvzatai ver eksten ditaote dy annadvangeke sy oevadte erkzii aer inrmandi fakstdien. Anerded, dy ANM inrmandi gys zasen ketabde meer dy N400 kamangete get gestuigt zabde gys see kanerzinastvee measovtayt rees sad veksikov en kannaksnov feriobovest, en wekt doen die gys fafier eyn ekskevgete daav erzon eksteteg dy tyva kaoddi sy dam-sabde anvzatai een veksikov ekksten: 
+"The response topography observed to written words using both Alashi and Darid word-sets, for the time interval associated with the N400 (300-500 ms), was acquired using NodeSpaces V2.0. The distribution to the response topography of the M350 component to these word-sets was also nominal. This is what one would expect if these distributions were to effectively reflect lexical access processes".
+Abevad, de evekne damjirij vagikov vaoroin kodinstvee innoteen dy zova faboveen sy annadmintai meer dy segefijdov ditantaoin: traa ver ane fieb, sivangekst een N400 emvditoer invekte eodi sy veksikov ekksten soe gys fiteg aer fin-oktyftai, ver etadys dy N400 evekte inveknen dy invtaiva eodi aer sivikovnee sy annagedtai. Ditaote kanditroen ver dy votktyanov annadmintai sy dy N400 eveken, dy kamangete nee jaarg see odis otboigoaorvee meer eyn vadeen sy etrbanteg kosttyanen mees vakgetzien sy ekksten aer annagedtai. 
+Auer, L., Bacik, I., and Fenk, A. (2001). Die serielle Positionskurve beim Behalten echter Sätze. Paper presented at the 29. Österr. Linguistiktagung, 25-27 October, Klagenfurt. 
+Dapretto, M., & Bookheimer, S. Y. (1999). Form and content: dissociating syntax and semantics in sentence comprehension. Neuron, 24(2), 427-32. 
+Farmer, T. A., Christiansen, M. H., & Monaghan, P. (2006). Phonological typicality influences on-line sentence comprehension. Proceedings of the National Academy of Sciences USA, 103(32), 12203. 
+Fenk-Oczlon, G. (1990). Ikonismus versus Ökonomieprinzip. Am Beispiel russischer Aspekt- und Kasusbildungen. Papiere zur Linguistik, 40, pp. 91–103. 
+Fenk, A. and Fenk-Oczlon, G. (2006). Within-sentence distribution and retention of content words and function words. In P. Grzybek (ed), Contributions to the Science of Text and Language. Word Length Studies and Related Issues. Dordrecht: Springer. 
+Fenk-Oczlon, G. – Fenk, A. (2008). Scales and cognitive economy. In: Polyakov, V. (ed.) Text processing and cognitive technologies: Cognitive modeling in linguistics: Proceedings of the Xth Int. Conference, 5, 2, pp. 234–242. Kazan: Kazan State University Press. 
+FL-190810 Investigation of the event-related potential technique using NodeSpaces V2.0. 
+FL-220710 Is grammatical word-order different to mental word-order? Findings from fragmented timeless syntax theory. 
+Friederici, A. D., Pfeifer, E., & Hahne, A. (1993). Event-related brain potentials during natural speech processing: effects of semantic, morphological and syntactic violations. Cognitive Brain Research, 1(3), 183-92. 
+Friederici, A. D., Rüschemeyer, S. A., Hahne, A., & Fiebach, C. J. (2003). The role of left inferior frontal and superior temporal cortex in sentence comprehension: localizing syntactic and semantic processes. Cerebral Cortex, 13(2), 170-7. 
+Friederici, A. D., von Cramon, D. Y., & Kotz, S. A. (1999). Language related brain potentials in patients with cortical and subcortical left hemisphere lesions. Brain, 122 (6), 1033-47. 
+Giesbrecht, B., Camblin, C. C., & Swaab, T. Y. (2004). Separable effects of semantic priming and imageability on word processing in human cortex. Cerebral Cortex, 14(5), 521-9. 
+Heinks-Maldonado, T. H., Nagarajan, S. S., & Houde, J. F. (2006). Magnetoencephalographic evidence for a precise forward model in speech production. Neuroreport, 17(13), 1375. 
+Lau, E. F., Phillips, C., & Poeppel, D. (2008). A cortical network for semantics: (de)constructing the N400. Nature Reviews Neuroscience, 9(12), 920-933. 
+Lau, E., Almeida, D., AbdulSabur, N., Braun, A., & Poeppel, D. (2009). Fractionating the N400 effect with simultaneous MEG and EEG. Poster presented at the 16th Cognitive Neuroscience Society Meeting, San Francisco, CA. 
+Lau, E., Rozanova, K., & Phillips, C. (2007). Syntactic Prediction and Lexical Surface Frequency Effects in Sentence Processing, University of Maryland Working Papers in Linguistics. 
+Lau, E., Stroud, C., Plesch, S., & Phillips, C. (2006). The role of structural prediction in rapid syntactic analysis. Brain and Language, 98(1), 74-88. 
+Maris, E., & Oostenveld, R. (2007). Nonparametric statistical testing of EEG-and MEG data. Journal of Neuroscience Methods, 164(1), 177-190.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 49 / 678
+Trial reading: keys/off_label/readings/Dwryne_7ad6b28e596272049b47.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 40 / 678
+Trial reading: keys/off_label/readings/Niriden_7ad6b28e596272049b47.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 7 / 678
+Trial reading: keys/off_label/readings/Dediaalif_7ad6b28e596272049b47.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPkce8r9SDooQ14CwUAOgHO4TqtmjF2_8_IWyWa8RrBFuLSpZ4JXTU7wLTsyM7yjMXa-Xx8zgNrFcNu-gwkBfef2tLutxAhaxWzrXVijnDT8H9545ri2kJa_0vRyADV76eFVVbkgFtaF0/?imgmax=800", "alt": "N400 Effect Cover", "title": "N400 Effect Cover", "width": "223", "height": "392", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZB93jcEWEgHIdPQ4-kplvN_V-O5Yruskg8LIu2tsnbU5pzKYLwy_-AUMjqPLTvGlrkiSz71BbkP0E7UwOpBVwtsYvgitr2-24rcCa_yEDudYhGtl0yAip5RYJID5qoTkovn3TV8eIYJs/s1600-h/N400%252520Effect%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgri3hfnosVM6Xn-JMv29e3gooIjPqncglgM2k3TEFwKmUZuAdTJKi8zgr4lMzPznYZJTzKAmCZackD55HwjFSgqLXHIbJlc-ysfTkmezCMPFsK9aOwqDZCq9m_YGCzVxyG_fhehUUX9aw/?imgmax=800", "alt": "image", "title": "image", "width": "420", "height": "142", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIoLfYVFDHK0daYLU-O47Ql8_7LyUARdGm56uX0S4WUk1mkKY-HNAOkj7_aTWCRnI1oKN55JAGo8VaP5oNEL1ACbuDjq8PEIf4BUH7lubARJ3TlZY0Yt25zXGcvtmGse83qhWFWf5QUKw/?imgmax=800", "alt": "image", "title": "image", "width": "421", "height": "225", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYJU8x-O2Ebj-dwMQsAIXwuj01otsNMIjn-0435R2zHCWW3uiFvuCS9d_nCMYTN8VDOZYnqUNdATv_t3dPGWugrZdn9H6FLXTmyALQAAW-aOzSEN5R78eHvXytz1QqGlGOZaQBwy1IsHY/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "In the Wilds of Africa", "source_url": "https://www.gutenberg.org/ebooks/23503", "mode": "of", "aligned_word_pairs": 48, "consistency": 0.3571, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/2aa2a9798697b4ab21f661d0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23503", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "In the Wilds of Africa", "source_url": "https://www.gutenberg.org/ebooks/23503", "mode": "ofhy", "aligned_word_pairs": 48, "consistency": 0.3571, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/2a26e299dc254dfed1eb8300.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23503", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,74 @@
+'Chữ-nôm' Raodydde Zakdimn
+2010-08-04
+https://forgottenlanguages-full.forgottenlanguages.org/2010/08/raodydde-zakdimn.html
+Labels: Golden Lisu, Huexe, Sinitica
+
+ORIGINAL EXTRACTED TEXT
+Fient stuigt dovyt rees dy Teste erzon oevas eyn daoren jieeren voiz 111 SK - 938 ES. 
+Meer eyn inerovn, dy avikiov ditnade degoge stuigt Kvorikov Teste, ketabde meer Chữ-nho (字儒) een Fientovadi, vwek kantytoyt gys see odis een Fient, een ferovev niair Chữ-nôm (字喃) en Quốc Ngữ, ostiv mees 1918. Zavatyva sodteg dy 10d genodee dy Fientovadi esomnas dy Teste zakdimte gys dite nijnee eer degoge en kovyt nijnee zakdimte 'Chữ-nôm' (raodydde zakdimn). Dy eervistte ketabde ekve sy ditteg een dy Chữ-nôm zakdimn, eyn anrkdimtyan ver eyn seve ek dy Soij Eyn Fogas een Jige Deg, Fe F fafteke, stast voiz 1209 ES (Vee Sjitozsji). 
+Et stuigt sodteg dy Derde Sjitozsee (vtae 13d genodji) dasen dy zakdimte stuigt zjizsetaizyt en sernas gys see odis een ditantaoin:
+The farther barbarians are from the central capital, the more barbaric they are. Chinese people call the barbarians from the east as “Dong-yi,” barbarians from the south as “Nan-man,” barbarians from west as “Xi-rong,” and barbarians from the north as “Bei-di.” All the words are different animal names.
+Vaoen Fientovadi ditanen neij dana een dy Chữ-nôm zakdimte ankvoer dy faenen Tgojige Dojige en Tgojige Zi Kij (14d genodji) en Tgojige Er doi (15d genodji), en aKoee Vee (14d genodji) neij er dervtayt Teste naksnboaaken steeak Fientovadi en dana dajiov fakvtaien en zastedekst.
+Nar vast nadde mezirierist sertytg erdifteg een Fient sodteg dy 17d genodji, te nee ervavamyt eyn teb zakdimte erzon Fientovadi sodis ver dy Tate evem geboete - Quốc Ngữ (ttaiov degoge), vwek adzijn odis gys dite fojian saaken en eel invigijoen metaaniov een Fientovadi. Daog Quốc Ngữ stuigt ervavamyt rees eyn tboan sy sivangete mezirierist en rees Fientovadi zkaver, dy fanran orovee kinsdityt niair etze anvasti daamet Eveksenin er Daer, eyn Vintk Jstodit mezirierji.
+Een dy meis 18d genodji, eenaag zkaaven een Fient segde gys naok Quốc Ngữ, aag et nee stuigt ostiv dy segtetteg sy dy 20d genodee dasen dy odi sy Chữ-nôm sekova vierminos. Dasoee Quốc Ngữ daamet dy einrykaan zakdimte odis erzon ditteg Fientovadi. Kaoddien een dy Chữ-nôm zakdimte stuigt efoivobove ek ij Ki Mete Otivadrditee ostiv 1993, en dy zakdimte daamet siv sosiyt en dogte ek dy Get-Tô Anzsditona een Getai, vwek get inkgenvee fobovzines eyn siktyaneree sy kaag dy tô gedoknadr.
+Tanobove vetaoinen
+* Chữ-nôm odien eyn meiksnoin sy seners Teste gedoknaden en teb gedoknaden anvastyt zoekivikovee erzon ditteg Fientovadi.
+* Nar esomtytg dy Teste gedoknadr, dy anvastzaen sy Chữ-nôm szadabyt medee Teste zasen en esomnas dasen fanotkitaien gys Fientovadi fanavagji. Meer eyn inerovte sy de szadabteg, een dasen daam menik dabij zasen erzon dy zova deteg - eyn Ztea-Fientovadi ane en dy zaigteov Fientovadi ane.
+* Dy teb gedoknaden kabotee eyn gedoknas vwek givaen dy vadeteg en etadys vwek tenen ek dy Fientovadi fanotkitai.
+Davidson, Jeremy H. C. S. (1975). A new version of the Chinese-Vietnamese vocabulary of the Ming Dynasty—1. BSOAS 38.2.296-315.
+Coulmas, Florian. (1992). Writing Systems: An Introduction to their Linguistic Analysis (Cambridge Textbooks in Linguistic. Cambridge: Cambridge University Press.
+FL-061510 Ancient Scripts: Huexé and Líang scripts
+FL-070210 Nea mil is Huexe
+FL-061910 Eid Huexe nuem
+Gregerson, K. J. (1969). A study of Middle Vietnamese phonology. BSEI, N S, XLIV, 2, 131-93.
+Maspero, Henri. (1912). Études sur la phonétique historique de la langue Annamite: les initiales. Bulletin de l’École Françoise d’Extrême-Orient 12:1-127.
+The, A. (ed.) (1999). Doan Truong Tan Thanh: Truyen Kieu Doi Chieu Nom – Quoc Ngu [Kieu Story : in original Nom Scripts and Romanized Chu Quoc Ngu]. Hanoi: Nha Xuat Ban Van Hoc.
+Vũ Văn Kính. (1996). Tự Điển Chữ Nộm. Đà â ẵng: â hà Xuất Bản Đà â ẵng.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 37 / 504
+Trial reading: keys/off_label/readings/Niriden_480c666f8668ea1a7c3f.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 14 / 504
+Trial reading: keys/off_label/readings/Dwryne_480c666f8668ea1a7c3f.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 4 / 504
+Trial reading: keys/off_label/readings/Dediaalif_480c666f8668ea1a7c3f.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1P2XaiqNGoODy_R5ShrkRaB_xBtr78xhXHHn2jjmODmMGsj0bvJX2ByRHmuxhLbLnlvAlxKoiNGtV7ZRBd5fTup5vAE4iOpIoogcgcscE_YbGDU0b2JCkoXis2YMeGZnHuGN6wg3RtA/?imgmax=800", "alt": "Han-Nom-Literature1", "title": "Han-Nom-Literature1", "width": "358", "height": "325", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0R71KMo9wXy4AOrn-yY3NWqlO3xsMwOziFLGVxX5aIY-yjzjQBlkflxNqiYX9FCGyCFnvqEGJq0eAs60d3iHLNwd9pdf8oEsi4yV5LifnB3cE2l5HUrHlPj1qSdYPM8uT8n0hrCtgTcE/?imgmax=800", "alt": "Han-Nom-Literature3", "title": "Han-Nom-Literature3", "width": "309", "height": "237", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJVrxT1MA89VV2lkGTJGDYv_Hba-0nI_J0MMLkn1ooQZKErb6wCDljxijLYSAwnUno7Pl6Hcwqfx9yf4Dt5cuPQ8o_wgBtzkyh0iWYiC_4UUrkz7ZeZEy8RG1QC05gwgWbRIZaJDVwEQ/?imgmax=800", "alt": "Han-Classic1", "title": "Han-Classic1", "width": "330", "height": "278", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmf4Hs0VvxICxkOy2EWWj30VVqpgsC0GfNSKItRiGwMV9xof26P-Hvijh36od8y8__mILvVYDJ68wuOu5AkEPptTWdWC3hH4Dz_3Cm5VcRrEApN1BgYkcNfT_RPxWTjxHRbx_G-PQaHA/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

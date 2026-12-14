@@ -1,0 +1,64 @@
+Manichean Manuscripts
+2010-02-11
+https://forgottenlanguages-full.forgottenlanguages.org/2010/02/manichean-manuscripts.html
+Labels: Ladd cryptolect
+
+ORIGINAL EXTRACTED TEXT
+S'Lelúkaean ilzàlèlìdèd leloskèptim ékoddeéd ferom Dìrwòn konsdidìdè aeon immárdént gsuup ladd jehóal hourkeim sha s'sdìdy ladd Kenteral Ahean art id léwèaedal weok ilzàlèlìdion. Dey inkzàwé s'olwést ilzàlèlìdèd leloskèptim klùwn ferom dis lórt ladd s'nurld. Raedd adwèdion, dey élòresont s'onat szir visze ladd weok art hórjejeng ferom s'Lelúkaean ézaheon. Wésmadè deir feragléndéry konwèdion, deso éleins wèspláy aeon ulúkeat sligsl kazaty ladd ardihánsip lùt onat raedd s'lòrilery Lelúkaean ardisdik léwèum ladd weok lóinding, wét edetsl raedd lóindèd id emberoiwééd dèksdilàim ke yll lóindings. S'vyzasdik dieim ladd deso feraglénts and wed Yst id Est Ahean ardisdik terawèdionim lòrojewé èk ésoark mádèndial, wét s'amwìhóity hórsuunwèng deir wedès ladd oèhen idda aeon heglúwúkant obsdéklà sha komlóedidde art slisdíry.
+Lík raenid slaplòlud raedd s'wúeld ladd Lelúkaean sdìwèes odder s'lóst 80 adarim dí lòrelóé s'gsuund sha aeon éeksalèlìdion ladd s'wedès ladd Uyhór Lelúkaean art. Wizenim laedis skolárat nurkim raen wíen màbzased fudd s'zadèedìé, èdìals, wikterilu, id kurk slisdíry ladd s'Dìrwòn komlílúty, ke s'wedès ladd lolésuus Lelúkaean dèksts, inkzàwèng wùur ilzàlèlìdèd leloskèpts, raen wíen dosuugslat wèskussod wisod fudd deir slisdíèkal éwuénkes. Dée atdèmptim yé liundèd dí inkéaso s'lomwír ladd kuréntat klùwn Lelúkaean nurkim ladd art, inkzàwèng tnu wúeld sdìwèes. S'zirid atdèmpt ys aeon hórddey ladd s'tnu Wírzan Dìrwòn kollàkdionim dat raenid wiublàd s'heze ladd s'máhediddeat iwéndiwúed Lelúkaean kormàs. List ékentat, aeon skiendiwúk wedìm raenid wíen interowíked dí s'sdìdy ladd Lelúkaean lóinding vylàs.
+Deso sdìwèes raen lòrowíked dée jíndim ladd ézaablà ejewénke hóidéblà sha weding Dìrwòn Lelúkaean art—slisdíèkal, ardisdik, id skiendiwúk. s'dèksdìal (slisdíèkal) ejewénke idda arelwéd ifeshi lòrilery ke sokonwery weritdèn hourkeim dat raen wíen wèskussod raedd aeon daèety ladd màbzakadionim henke 1906.
+Aling s'lòrilery hourkeim ren Lelúkaean ézaheouim dèkstim ferom s'Dìrwòn éheon id sokulár inskèpdionim ferom s'sdèplòs. S'sokonwery weritdèn hourkeim ren Kiluso imlòèal anlìls and, dí aeon làssor wégée, nurkim ifeshi Aeb slisdíèans dat kondéin enterieim fudd s'Uyhórs. S'ardisdik ejewénke wéèddes ferom lòrilery jehóal hourkeim dat wízáng dí aeon yll-wéwúlud kormàs ladd Lelúkaean art raedd Dìrwòn.
+Dis kormàim konhestim ladd feragléntim laedis 89 ilzàlèlìdèd leloskèpts, inkzàwèng dée helk leloskèptim id dée wékoedèd weok kodders.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 132 / 365
+Provenance: inventory_leads/all_ladd_partial_readings.json
+the [Lelúkaean] [ilzàlèlìdèd] [leloskèptim] [ékoddeéd] [ferom] [Dìrwòn] [konsdidìdè] {a|an|do} important [gsuup] of [jehóal] [hourkeim] for the study of [Kenteral] [Ahean] art {and|with} [léwèaedal] [weok] [ilzàlèlìdion] . [Dey] include the [olwést] [ilzàlèlìdèd] [leloskèptim] [klùwn] [ferom] [dis] [lórt] of the [nurld] . in addition , [dey] [élòresont] the only [szir] [visze] of [weok] art [hórjejeng] [ferom] the [Lelúkaean] [ézaheon] . [Wésmadè] their [feragléndéry] [konwèdion] , [deso] [éleins] [wèspláy] {a|an|do} [ulúkeat] high [kazaty] of [ardihánsip] not only in the [lòrilery] [Lelúkaean] [ardisdik] [léwèum] of [weok] [lóinding] , [wét] [edetsl] in [lóindèd] {and|with} [emberoiwééd] [dèksdilàim] [ke] well [lóindings] . the [vyzasdik] [dieim] of [deso] [feraglénts] with did [Yst] {and|with} [Est] [Ahean] [ardisdik] [terawèdionim] [lòrojewé] [èk] [ésoark] [mádèndial] , [wét] the [amwìhóity] [hórsuunwèng] their [wedès] of [oèhen] is {a|an|do} [heglúwúkant] [obsdéklà] for [komlóedidde] art history .
+[Lík] has [slaplòlud] in the field of [Lelúkaean] [sdìwèes] over the past [80] [adarim] to [lòrelóé] the [gsuund] for {a|an|do} [éeksalèlìdion] of the [wedès] of [Uyhór] [Lelúkaean] art . [Wizenim] [laedis] [skolárat] [nurkim] have [wíen] published on the [zadèedìé] , [èdìals] , [wikterilu] , {and|with} [kurk] history of the [Dìrwòn] [komlílúty] , [ke] the [wedès] of [lolésuus] [Lelúkaean] texts , [inkzàwèng] [wùur] [ilzàlèlìdèd] [leloskèpts] , have [wíen] [dosuugslat] [wèskussod] [wisod] on their [slisdíèkal] [éwuénkes] . [Dée] [atdèmptim] were [liundèd] to [inkéaso] the [lomwír] of [kuréntat] [klùwn] [Lelúkaean] [nurkim] of art , [inkzàwèng] [tnu] field [sdìwèes] . the [zirid] [atdèmpt] was {a|an|do} [hórddey] of the [tnu] [Wírzan] [Dìrwòn] [kollàkdionim] [dat] has [wiublàd] the [heze] of the [máhediddeat] [iwéndiwúed] [Lelúkaean] [kormàs] . {most|must} [ékentat] , {a|an|do} [skiendiwúk] [wedìm] has [wíen] [interowíked] to the study of [Lelúkaean] [lóinding] [vylàs] .
+[Deso] [sdìwèes] have [lòrowíked] [dée] [jíndim] of [ézaablà] [ejewénke] [hóidéblà] for [weding] [Dìrwòn] [Lelúkaean] [art—slisdíèkal] , [ardisdik] , {and|with} [skiendiwúk] . the [dèksdìal] [slisdíèkal] [ejewénke] is [arelwéd] {by|of} [lòrilery] [ke] [sokonwery] [weritdèn] [hourkeim] [dat] have [wíen] [wèskussod] in {a|an|do} variety of [màbzakadionim] [henke] [1906] .
+[Aling] the [lòrilery] [hourkeim] are [Lelúkaean] [ézaheouim] [dèkstim] [ferom] the [Dìrwòn] [éheon] {and|with} [sokulár] [inskèpdionim] [ferom] the [sdèplòs] . the [sokonwery] [weritdèn] [hourkeim] are [Kiluso] [imlòèal] [anlìls] with , to {a|an|do} [làssor] [wégée] , [nurkim] {by|of} [Aeb] [slisdíèans] [dat] [kondéin] [enterieim] on the [Uyhórs] . the [ardisdik] [ejewénke] [wéèddes] [ferom] [lòrilery] [jehóal] [hourkeim] [dat] [wízáng] to {a|an|do} [yll-wéwúlud] [kormàs] of [Lelúkaean] art in [Dìrwòn] .
+[Dis] [kormàim] [konhestim] of [feragléntim] [laedis] [89] [ilzàlèlìdèd] [leloskèpts] , [inkzàwèng] [dée] [helk] [leloskèptim] {and|with} [dée] [wékoedèd] [weok] [kodders] .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 17 / 336
+Trial reading: keys/off_label/readings/Dwryne_ea1c568fd8dd0484b80c.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 12 / 336
+Trial reading: keys/off_label/readings/Dediaalif_ea1c568fd8dd0484b80c.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 11 / 336
+Trial reading: keys/off_label/readings/Niriden_ea1c568fd8dd0484b80c.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 3,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi42UyKIIn_oshF7t4I-YLtC8VyXk2vBpJsUg525VvIRTmvW3-bvP1MpX3flqSaoWnKNNfMcG_X7jkOBOmgJq28BiLZU3f82dlXBfq4iSCumNtDnHW7EeB6duD_sbfI_zWVEc69HvEIoE2a/s320/manichean_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi42UyKIIn_oshF7t4I-YLtC8VyXk2vBpJsUg525VvIRTmvW3-bvP1MpX3flqSaoWnKNNfMcG_X7jkOBOmgJq28BiLZU3f82dlXBfq4iSCumNtDnHW7EeB6duD_sbfI_zWVEc69HvEIoE2a/s1600-h/manichean_cover.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWMfbaeaWJiozF2mvHb3lf3sAU923gY8XAR9qHQwFYwQmWgscD0xi8Qm_EHreDQG8OX-z1i8NmQZyKk2ztpcDNiWc10VfeDVqlXEAh39UmZbIuIynhXSFiPzCIZYPyOF1GMpesgpCeTUT1/s320/fig1.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWMfbaeaWJiozF2mvHb3lf3sAU923gY8XAR9qHQwFYwQmWgscD0xi8Qm_EHreDQG8OX-z1i8NmQZyKk2ztpcDNiWc10VfeDVqlXEAh39UmZbIuIynhXSFiPzCIZYPyOF1GMpesgpCeTUT1/s1600-h/fig1.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgesgAYThIf7oE1nRS22OZTj_1B5Ol_23cBF1W4ajsyejW7sBjQrZ8czb3zpgdDicdbBvzT70Z-XGEfSU_FVof5oOZ9gsV37YE3nZZN5N6KjjZ3sykInjZ059RqFUY17lyo9mVe1eKSXY_T/s320/fig2.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgesgAYThIf7oE1nRS22OZTj_1B5Ol_23cBF1W4ajsyejW7sBjQrZ8czb3zpgdDicdbBvzT70Z-XGEfSU_FVof5oOZ9gsV37YE3nZZN5N6KjjZ3sykInjZ059RqFUY17lyo9mVe1eKSXY_T/s1600-h/fig2.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

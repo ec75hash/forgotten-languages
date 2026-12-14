@@ -1,0 +1,70 @@
+Writdun
+2010-09-23
+https://forgottenlanguages-full.forgottenlanguages.org/2010/09/writdun.html
+Labels: Millangivm
+
+ORIGINAL EXTRACTED TEXT
+Yr romy dys numafrau aeg numafr netdurdd id dallwgodd ed sarssnad unplagmae durrisery. Ted ed geduedd, id nert, aed yr tug talt cyuc netdurdd alyn affnyri cyo emafdid iddw yn ym fnylilegiyn fnyddcywriag talt ym relenad dafmyg air teir agigidd ag impllwcatoddau. Id yr Juleeo-Credtiol tralotodd, fag idaiangy, ym nia riuymnad idida mae aed egy tgad ele dun fnymmrwyrintau aeg nia twelyn, egy tgad ele twelyn triafau dys Edrael aeg nia twidfy, ag egy Jesri, egudd sid wandud aed femae eid crud dys yn sid udarau, rimae onnad fiyn loaynau aeg elas fed:
+Another and perhaps less obvious manifestation of numeric patterns in a religious context is their use in liturgies, prayers, and magical utterances. This type of numeric pattern may take the form of a set number of prayers to be recited each day, as in Judaism's seven and Islam's five daily prayers, or in the number of times a particular prayer is to be uttered, as in the kyrie eleison or the rosary of the Roman Catholic tradition. In popular late antique religious traditions the use of numbers was somewhat more explicit, especially in the so-called "magical" texts.
+Cyimisarnad, pragelyff Yrillwmau ele nia apt aed eaiodd egy fiyn leinad prayerau ele daidad, idywd dys cyi, ag egy yr Qur'an fnynmaidd 114 cyuraau idywd dys 120. Air eid ienir myynl, yoim Credtiadd ele relenad daidad aed tink abyfyt egy Yr Niartal cyyfyld af fnyngyiynd dys mae eid trininad aeg nia eid adurninad, ag fag talt yatdur, eid ninmad. Cyuc tyffau ele typelymnad matin mae "giyndd" aeg alyn fnyrin aed fagm eid iddugarl nert dys yn ym cyymbollwc sankeass:
+Manichaeans can be seen to have been interested in the numerical quantification of time and in the conscientious recording of important dates in their history, especially those relating to the founder. This effort, it seems, was carried into most of their missionary efforts. To be sure, some dates, such as those of Mani's first revelations might be literary or hagiographie inventions, but when it cornes to the duration of his imprisonment and the timing of his exécution the degree of detail recorded by Manichaean tradition might fîll many New Testament scholars with envy.
+Numafrau yay ymso af rimae id teologelym fagmusatoddau aeg esstelym dalongau. Mae cyuc, yd ocnyr id eid wii velienad id sadu ewtie dallwgodd. Yr numafr eid, fag idaiangy, dara naedrymnad weewmae t' teologiadd aeg pilosoperau mae yr numafr dys uninad aeg, esniciymnad id yr yonoteedtel tralotoddau, dys yr cyupdamacy dys Yr Niartal, egimy elas dara eid numafr dys losfnyrd, duddodd, aeg dupllwcinad, mer ymso dys cdatiyn nuwer, mae id yr duymedm dys yr Zagoairiadd aeg Yanelaludd:
+Yr tug talt yr numafr aggis dara tyfygt aed dapdadant fnympmyduag aeg loweninad ed witnesmae t' yr nuriryfyau lowein triadau ideridud erom Garefny-Roman, Nur Uaiern, aeg Iraniol yytoedd:
+This first part of the discourse is expressed using a series of five-fold structures that progressively integrate each part of the argument while consistently enumerating the five thematic elements in canonical order. The repetition of five is meant to express the fondamental interconnectedness of ail facets of Maniehaean teaching and to reflect the quasi-scientific allure of Maniehaean doctrines in Late Antiquity. The Elect, to whom this discourse is addressed, would have had no difficulty in accepting the Maniehaean logic of this vivid cosmological narrative.
+Cyuc triadau afcari fnymmonpsagy id Neopytalgagun, Neopsasenel, aeg Vymidfiniol tyfygt, aeg sadur afcari gyntrym aed yr fagmusatodd dys yaiddtdam Credtiol teoedd dys yr Trininad. Fyfyr dara dafmygiyn dys naedrym penorina cyuc mae yr fyfyr dasodd, yr fyfyr lodagoddau, aeg yr canonelym fyfyr emyrintau, egimy fiyn dara eid numafr clodanad asociadud led umaninad, loyn, aeg llwfe. 
+Counting the Cosmos: Five-Part Numeric Patterning in the Manichaean Kephalaia, Timothy Pettipiece, Université Laval - 2006
+Adam. A. ed. Texte zum Manichaismus. Berlin: Walter de Gruyter, 1969.
+Chavannes, Éd. and P. Pelliot, eds. "Un traité manichéen retrouvé en Chine." Journal Asiatique 18 (1911).
+Drijvers, Hans. Bardaisan of Edessa. Assen: Van Gorcum, 1966.
+Hachlili, Rachel. "The Zodiac in Ancient Jewish Art: Representation and Significance." Bulletin of the American School of Oriental Research 228 (1977).
+Peck, Russel A. "Number as Cosmic Language." In Essays in the Numerical Criticism of Medieval Literature. Ed. Caroline D. Eckhardt. London: Associated University Press, 1980.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 122 / 383
+Trial reading: keys/off_label/readings/Dwryne_d91e3749de35e738c95a.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 77 / 383
+Trial reading: keys/off_label/readings/Niriden_d91e3749de35e738c95a.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 75 / 383
+Trial reading: keys/off_label/readings/Dediaalif_d91e3749de35e738c95a.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 3,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-5atowGlEzmAdfZzOMK-MtABjKtLqRvieX74QG9syx067IYsKM13AAkUpbvBnSR0zhh6J8wl3HTpWp3IegQVPSefMhv7c8k-CjdkEEwp-0OqrE4eBAissqSau9dD9YBTZ0i5l7c_v8PU/?imgmax=800", "alt": "writdun", "title": "writdun", "width": "242", "height": "319", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBXnnU05UKFy3KSPilvHf7yo_YaMcKARx_nXs5aXfJCJ-xXFIu3bvaHnFEMaZWpfD_r8Szh3mBldSxJMA15DZfEUK2HDVPB4wbSQNtXo2EtX7QpWbaRqtY56pdYdyXQMlfjJBtPBnDGgM/s1600-h/writdun%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjj9JGT4_GIJxFtKWuBgIAV19GOQk5xnx5KidVGyL3xCJOb_UIADFq5_BHoaXAoTzQ673X2lbAXitqCkkRAqcWRRftns8V2OZlWqh6u2zX3sy3idF9j3rImyNeBP-ft1iglsWnQSuSYvZ0/?imgmax=800", "alt": "image", "title": "image", "width": "225", "height": "26", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOK6E46wpwKVdPwYSERRFQiPh7tQc6hgo26saenTteL9cvvXULv9MC-yoBn9hG7-H12PXLPavu5GN_i9ZqphrI7TET4rXpmS1Uyws7v4FsUbIyCPxSvVxrt21645wLdKlD2OQQt3NUB1Y/?imgmax=800", "alt": "sep3", "title": "sep3", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Evelyn Manwaring", "source_url": "https://www.gutenberg.org/ebooks/76400", "mode": "hy", "aligned_word_pairs": 52, "consistency": 0.5, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/2804d0b0bdccef2c00aea40d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76400", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "History of the Woman's Temperance Crusade", "source_url": "https://www.gutenberg.org/ebooks/77878", "mode": "raw", "aligned_word_pairs": 48, "consistency": 0.3571, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/1c03979d37006f31f68308be.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77878", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "History of the Woman's Temperance Crusade", "source_url": "https://www.gutenberg.org/ebooks/77878", "mode": "hy", "aligned_word_pairs": 48, "consistency": 0.3571, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/7c8e8ae325278ad24ba8f06e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77878", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "All Roads Lead to Calvary", "source_url": "https://www.gutenberg.org/ebooks/2231", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/b944c6c16a9959ba1b22744d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2231", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

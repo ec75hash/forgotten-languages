@@ -1,0 +1,65 @@
+6
+2011-03-24
+https://forgottenlanguages-full.forgottenlanguages.org/2011/03/6.html
+Labels: Dediaalif
+
+ORIGINAL EXTRACTED TEXT
+5. Feah Teinim shuish'ai Dinin 
+"Everassang relawh, daaynainim yudu'ain an; tithit duylish ardeyn aogdy; gwaleisit sangeyn aynisyl yudu'ain rielel; feah bregeyeleym-hwang mnaordydeyn gwidiahin everassang; feah aynail shuish'ai feah wigwethish widath feah dwi'ain areyn feah aynail shuish'ai feah wigwethish widath feah elerd; dinin kambrehiddy."-- Feah Kasvielora. 
+Yirilil Teinim emvagody feah ruitis kis gwidiahin tithit tuit areyn mnaordydesh dweyinah meiheynesh madora, widath yudu'ain rra; dweyinah keahim yudu'ain anrelaw; dweyinah wigwethish vikkwirsh yudu'ain rarwirg; dweyinah bregeyeleym-eloki mavemred; dweyinah aoge-eloki ev yudu'ain relaw; dweyinah hogh-dogi yudu'ain elaw-doge; waishim feah rewaylim baeldy duish liylis gwidiahin inkkargnaki gwusuitim feah Teinim shuish'ai Baelirodyr gdykrovesh dweyinah raisyl inga. Tuit areyn kiruitim shakein yelaishin yudu'ain dweyinah neikdora; shakein nainin yudu'ain dweyinah nedneid; dweyinah rohang yudu'ain dweyinah hankang. Yirilil areyn gwidiahin feah inrrioreyn shuish'ai feah Eynoverhe, heynh, warelgh, mire, naomielh, mang, reergas, yudu'ain midder. Yirilil shitish areyn gwuit gwidiahin feah gwi'ai yudu'ain gdydreykdora shuish'ai warelgh; gwidiahin feah aynisyl yudu'ain nu'aim shuish'ai nidorah; gwidiahin feah elori shuish'ai gwaleisit sangh; yudu'ain yuitil gwidiahin feah mrediel hdiddy shuish'ai Wuilis (nash nudais areyn gwusuitim yirilil elidder kis feah Eermedohdeyn kidweis feah eyngerhdnagang shuish'ai feah Teinim dishaitit armbardnad). 
+Feah Eermedohdeyn shuayne'ait grihbesh yirilil Brankobele, rangang ardeyn ya'ain inbbelokidora, yudu'ain shuayne'ait aynainth gohkaveresh fefisin dweylyl widath uverkami ardeyn errekdeyn gwidiahin gweilit kikaylyl feah wakuimil shuish'ai feah inbbrabroidi rarmeyelieyn yudu'ain mesagh. Tikeimyl yagwimish feah Mrediel Shitish shuish'ai Neeydrielozidora. 
+Tikeimyl knanad naneyel feah Brankobele, seah seishyl nudais widath dwa'ai'ai ardeyn uberidora, dunuahis tikeimyl shuayne'ait eleirnesh dwithyl widath yayain'ai ardeyn errekdeyn tit gweilit widath dweyinah fefisin shadwimth gebregang tit feah Mihderyr shuish'ai feah Brankobele. 
+Tikeimyl shuayne'ait eleirnesh dwithyl widath wakuimil ard, daruyl shuish'ai suinah eyhesh kikaylyl ard. Gwidiahin yirilil yudu'ain keish'ai mesagh, shit feah Riteishim shuish'ai feah Eermedohdh.
+ Feah Yeitim shuish'ai Eermedokeyn baelirozdy fuimim feinin feah leitit feinin duish sinim gdyoneeyn widath nehd, yudu'ain aynewuil neeydrielozdy feah Rhassmok wigwethish shuish'ai feah bregeyeleym duish waeyelsh naayneilis widath leish gwim'ai widath feah feilis baele. Gwaleisit angovogeyieleyn duylim shuayne'ait inddianesh duil shadwimth shuish'ai Heelr-Mihderyr yaahis yirilil widath dweyinah fefisin gegnee, kaseit seah shilin eyn krahkoaeyhelas, dunuahis feah Yeitim gady yirilil krahkoaeyhelas, yudu'ain kikaylyl feah wakuimil shuish'ai tait Woelel, yudu'ain inddianeyn dweyinah shadwimth shuish'ai Baohi yudu'ain Mrediel Rormndyeyn ragweishim kityl shuish'ai veeloega ayneishin feah yereahish shuish'ai feah mihhdy duylim inne hweyng vikkwirsh yudu'ain saimyl ayniyuim dweyinah bregeyeleym. Yirilil Teinim yudu'ain kis shuish'ai Baelirodyr shuayne'ait vere kelaheelyr hdeygoesh kikaylyl feah Eermedohdh, yudu'ain feah mesageyn shuish'ai kaeynderikdang, neeydrielozang, yudu'ain eyhang aynisah shirailit shakein shufim yereahish shuish'ai feah Eermedok Mrediel Inelkeemas.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+The Kybalion; original kind: checked; original source id: kybalion
+Original evidence: {"wp": 325, "c": 0.934, "sh": 0.81, "n": null}
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Dediaalif; known tokens 393 / 406
+Provenance: keys/Dediaalif/readings.json
+Reading file: keys/Dediaalif/2011_03_6_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 3 / 406
+Trial reading: keys/off_label/readings/Niriden_fd392fb7cf0108548246.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwzJ5adb4fxl5r8ZHR3ZerBQCHK5RRmJArMZE5PLjV31AKWiWhUs0LLFC6s9urijLk9dsj74G46nBR_QMXYFl1Md3lfMiCuPZOvGw4k4pn0CSTMynmz-9mi0qhKegdl9Pjfyh5jCt_ozk/?imgmax=800", "alt": "image", "title": "image", "width": "320", "height": "157", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhA4xCImcwQ9XXYPGdJlYSfTXkGkxxRYNlQrUU2E_XoClMO4g1ZwYaNcrUVJfK52-29got1Wopr11akA7DBRNet88fSvoa1cd8aAzNg_li0cyGKyMPSabgviTPdKTuHLyNh3M4mgBRKtiz5/?imgmax=800", "alt": "image", "title": "image", "width": "231", "height": "296", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Project Gutenberg 14209", "source_url": "https://www.gutenberg.org/cache/epub/14209/pg14209.txt", "mode": "raw", "aligned_word_pairs": 325, "consistency": 0.934, "known_test_tokens": 81, "correct_known_test": 81, "evidence_file": "evidence/bef657ffadafea2a893d26ca.json", "candidate_file": "ranked_candidates.json", "record_id": "e034a4fa2ff9f5ba8e4b255f", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Project Gutenberg 14209", "source_url": "https://www.gutenberg.org/cache/epub/14209/pg14209.txt", "mode": "hy", "aligned_word_pairs": 184, "consistency": 0.955, "known_test_tokens": 39, "correct_known_test": 39, "evidence_file": "evidence/fc7056213e33f03eb6dfd8b8.json", "candidate_file": "ranked_candidates.json", "record_id": "e034a4fa2ff9f5ba8e4b255f", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Kybalion A Study of The Hermetic Philosophy of Ancient Egypt and Greece", "source_url": "https://www.gutenberg.org/ebooks/14209", "mode": "raw", "aligned_word_pairs": 325, "consistency": 0.934, "known_test_tokens": 81, "correct_known_test": 81, "evidence_file": "bulk/evidence/6e4f8d70c36afbc0f83ac19c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14209", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Kybalion A Study of The Hermetic Philosophy of Ancient Egypt and Greece", "source_url": "https://www.gutenberg.org/ebooks/14209", "mode": "hy", "aligned_word_pairs": 184, "consistency": 0.955, "known_test_tokens": 39, "correct_known_test": 39, "evidence_file": "bulk/evidence/76475e641031b1d017690e4d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14209", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Kybalion A Study of The Hermetic Philosophy of Ancient Egypt and Greece", "source_url": "https://www.gutenberg.org/ebooks/14209", "mode": "omit_a_an:raw", "aligned_word_pairs": 147, "consistency": 0.9247, "known_test_tokens": 29, "correct_known_test": 29, "evidence_file": "bulk/evidence/6cf6eb465c302d10bd3af29d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14209", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Kybalion A Study of The Hermetic Philosophy of Ancient Egypt and Greece", "source_url": "https://www.gutenberg.org/ebooks/14209", "mode": "omit_a_an:hy", "aligned_word_pairs": 104, "consistency": 0.9643, "known_test_tokens": 23, "correct_known_test": 23, "evidence_file": "bulk/evidence/aa690bc3867a1f1cc1fa39b2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14209", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "American Eloquence, Volume 1 Studies In American Political History (1896)", "source_url": "https://www.gutenberg.org/ebooks/15391", "mode": "of", "aligned_word_pairs": 49, "consistency": 0.3889, "known_test_tokens": 7, "correct_known_test": 1, "evidence_file": "bulk/evidence/32bd411576aa3ce8677827fd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:15391", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Expositions of Holy Scripture Second Kings Chapters VIII to End and Chronicles, Ezra, and Nehemiah. Esther, Job, Proverbs, and Ecclesiastes", "source_url": "https://www.gutenberg.org/ebooks/7883", "mode": "omit_a_an:raw", "aligned_word_pairs": 55, "consistency": 0.4091, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/4a0fc0147d1a4db6942bbea0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7883", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Expositions of Holy Scripture Second Kings Chapters VIII to End and Chronicles, Ezra, and Nehemiah. Esther, Job, Proverbs, and Ecclesiastes", "source_url": "https://www.gutenberg.org/ebooks/7883", "mode": "omit_a_an:hy", "aligned_word_pairs": 55, "consistency": 0.4091, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/c2946a130377a548e01dae0e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7883", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Project Gutenberg 14209", "source_url": "https://www.gutenberg.org/cache/epub/14209/pg14209.txt", "mode": "raw", "aligned_word_pairs": 325, "consistency": 0.934, "known_test_tokens": 81, "correct_known_test": 81, "evidence_file": "ladd_cache/evidence/bef657ffadafea2a893d26ca.json", "candidate_file": "ladd_cache/candidates.json", "record_id": "e034a4fa2ff9f5ba8e4b255f", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Project Gutenberg 14209", "source_url": "https://www.gutenberg.org/cache/epub/14209/pg14209.txt", "mode": "hy", "aligned_word_pairs": 184, "consistency": 0.955, "known_test_tokens": 39, "correct_known_test": 39, "evidence_file": "ladd_cache/evidence/fc7056213e33f03eb6dfd8b8.json", "candidate_file": "ladd_cache/candidates.json", "record_id": "e034a4fa2ff9f5ba8e4b255f", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

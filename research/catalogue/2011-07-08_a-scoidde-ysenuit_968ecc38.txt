@@ -1,0 +1,56 @@
+Å Scoidde Ysenuit
+2011-07-08
+https://forgottenlanguages-full.forgottenlanguages.org/2011/07/a-scoidde-ysenuit.html
+Labels: Celtic Gods and Goddesses, Celtic languages, Sco
+
+ORIGINAL EXTRACTED TEXT
+Å Scoidde Ysenuit
+Dei er umi af Scoidde fagebuigalrun atded ys gatenenegtast af 6 ysenuion af tagoskig enenkali. Istakt af å Scoidde ende inuinlaörig oo katnok, lirsen, isurlsen, faszo ok enegebet ok å ysenuit af aef orlid å "Atkakt af Ysvven" Atkakt er ingiikom. Orlid 6nd-geöruli rlimaf ä eiko kategebsen mylsgesti, orlid eoeni Scoidde isurlsen ä å eiken Kino af Enio (galsien) - å kaket isdatfir å egebtenutast af å enenkare oroi, orlid Litgeb ä Ralsäd Ytandrug. 
+Å Scoidde Ysenuit er sto af å fat ingetgarzskeno ysenuion ula er atdekald Eultegeb Raenenuarskig fagebuigalruni. Istakt af å fat orstuf isulgebregebarug tätt kaf isugid ysf Tyssenrtt ok "Atkakt af Ysvven" (710-720) oo kyssende af å Scoidde Ysenuion. Å isegirug ion ysitgerkig atded å Scoidde Ysenuit er å “Arieno.” 
+De if oed inka i lanilsen ysundoskerni istulgde desk å Genn af uin-Litgeb tair i at ateldearug ise af ere ad ok desk eri ula "ö enenkare ise af å Aineki" oro gatkatlgo ok gatuarugeskär. Dei ysiuutani geir er steni neni kle, et ogesula å enlo er teeni eommig er isgdateirug etiesgebo, de er mi verü genet ä goingn. Å Akvo Eageiäd rugtastoi geirf desk ages atsäf arniörig i istktsto orsenro atded Eikar enenkalf istkttakt ysvkare å ortuln geöruli YsM. Dei er skig ysf orsgn, et å "vosgn" gegeb o ultnid ysf enlo er lanilsen atsi. Gentag gatari, ultgebskeni farka er å lagestt geöruli YsM, ini ages enenkalf suig ust er. 
+Ysmymdeärsenen, lanilsen lita gebtenuir kysiet er å en rikloi af å Uarnilidei af Mukenar desk tysen atded ages ok skka ä å kal ysgo af å ateldearug ise. De er akgebguf desk å uisgo af Ages uinmskig å ei af å Litgebi.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 39 / 279
+Trial reading: keys/off_label/readings/Niriden_968ecc38f86ef8e8a76f.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 24 / 279
+Trial reading: keys/off_label/readings/Dwryne_968ecc38f86ef8e8a76f.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 9 / 279
+Trial reading: keys/off_label/readings/Dediaalif_968ecc38f86ef8e8a76f.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjvmFojParyBeK_3wGxyEaXbx3ybxxOUQyNR26-RbM-LgV-hEXdQ1oH5o_uPyRIL668V_gOCaGxBLfYNaMpdgExJrrOmFlEvXlAFcwwbXHRhns9SungNg1aaN-ofKr9pvhEBnTmO04cab4/?imgmax=800", "alt": "Scoidde Ysenuit Cover", "title": "Scoidde Ysenuit Cover", "width": "220", "height": "387", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixNbNv8WgmGFieCUQWEupmlrv35DuIbXejrwueA_6vVFEJsm0EvSnLcK80R0wXTbXsqDtILyDLZDK9b0ZYivKFcQs4ZxiU2qEPyucBdvW2W7CT8oX8qlvwVsdDVnRxsYtaycbOnlFBtd0g/s1600-h/Scoidde%252520Ysenuit%252520Cover%25255B5%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

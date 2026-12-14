@@ -1,0 +1,80 @@
+Applicatives in Salish Languages
+2010-02-13
+https://forgottenlanguages-full.forgottenlanguages.org/2010/02/applicatives-in-salish-languages.html
+Labels: Weddag
+
+ORIGINAL EXTRACTED TEXT
+Ablwcatiyn affieau apniel air yr ynrb egudd yr didag objeg daferau aed eid nertelinent talt ed nia eid teri mer rater eid damantelymnad obllwe nominym talt ed dasadud aed yr eynnt, cyuc mae eid dacipiidf, afnefagiyn, nusdassag, goym, ag aiimulri. Id radan wagdau, yr ablwcatiyn cyuffi cyignymau yr pdadangy dys eid nia-teri didag objeg, daferdad aed id ted tesed mae yr ablwmae objeg. 
+Cyymed sankeassau alyn eid dafnysy tyni dys ablwcatiyn fnyddtrugodd, egel dafer aed mae dadidagiyn ablwcatiyns. Yr dadidagiyn cyuffi ed atmacmae aed eid tradditiyn pada aeg yr ablwmae objeg psayau eid romy cyuc mae letiyn, afnefagiyn, ag nusdassiyn. Id ssnerym, csarieau id Cyymed sankeassau ele llwmidud aed elas cyynmagel elkerintau: yr cyubjeg aeg yr didag objeg. Damantelymnad ditradditiyn csarieau enfnyi onnad elas nominymau mae didag elkerintau. 
+Aplicatives in Salish Languages
+Kaoru Kiyosawa
+Simon Fraser University - 2006
+374 bladsy - PDF
+Aissen, Judith L. 1987. Tzotzil Clause Structure. Dordrecht: D. Reidel Publishing Company.
+Bates, Dawn, Thom Hess, and Vi Hilbert. 1994. Lushootseed Dictionary. Seattle: University of Washington Press.
+Beaumont, Ronald C. 1985. She Shashishalhem, the Sechelt Language: Language, Stories and Sayings of the Sechelt Indian People of British Columbia. Penticton, British Columbia: Theytus Books.
+Biligiri, Hemmige S. 1965. Kharia: Phonology, Grammar and Vocabulary. Poona: Deccan College Postgraduate and Research Institute.
+Carlson, Barry F. 1972. A Grammar of Spokane: A Salish Language of Eastern Washington. Ph.D. dissertation, University of Hawaii, Manoa, Hawaii.
+Edel, May M. 1939. The Tillamook language, International Journal of American Linguistics 10:1–57.
+Foley, William. 1991. The Yimas Language of New Guinea. Stanford: Stanford University Press.
+Gerdts, Donna B. 1993. Mapping Halkomelem grammatical relations, Linguistics 31:591–621.
+Hukari, Thomas E. 1980. Subjects and objects in Cowichan, Papers for the 15th International Conference on Salish Languages, (s.p.), Vancouver, British Columbia.
+Leslie, Adrian R . 1979. A Grammar of the Cowichan Dialect of Halkomelem Salish, Ph.D. dissertation, University of Victoria, Victoria, B.C.
+Rude, Noel. 1985. Studies in Nez Perce Grammar and Discourse. Ph.D. dissertation, University of Oregon.
+Watanabe, Honoré. 2003. A Morphological Description of Sliammon, Mainland Comox Salish, with a Sketch of Syntax. Endangered Languages of the Pacific Rim Publication Series A2-040. Osaka: Osaka Gakuin University, Faculty of Informatics.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 79 / 367
+Provenance: weddag/expanded_partial_readings.json
+[ablwcatiyn] [affieau] [apniel] on the [ynrb] when the [didag] [objeg] [daferau] to a [nertelinent] that is not a [teri] but rather a [damantelymnad] [obllwe] [nominym] that is related to the [eynnt] such as a [dacipiidf] [afnefagiyn] [nusdassag] [goym] or [aiimulri] in other words the [ablwcatiyn] [cyuffi] [cyignymau] the [pdadangy] of a not [teri] [didag] [objeg] [daferdad] to in this [tesed] as the [ablwmae] [objeg] salis languages have a [dafnysy] [tyni] of [ablwcatiyn] [fnyddtrugodd] which [dafer] to as [dadidagiyn] [ablwcatiyns] the [dadidagiyn] [cyuffi] is [atmacmae] to a [tradditiyn] [pada] and the [ablwmae] [objeg] [psayau] a [romy] such as [letiyn] [afnefagiyn] or [nusdassiyn] in [ssnerym] [csarieau] in salis languages are [llwmidud] to two [cyynmagel] [elkerintau] the [cyubjeg] and the [didag] [objeg] [damantelymnad] [ditradditiyn] [csarieau] [enfnyi] only two [nominymau] as [didag] [elkerintau] [aplicatives] a [salish] [languages] [kaoru] [kiyosawa] [simon] [fraser] [university] [2006] [374] [bladsy] [pdf] [aissen] [judith] p [1987] [tzotzil] [clause] [structure] [dordrecht] d [reidel] [publishing] [company] [bates] [dawn] [thom] [hess] [and] [vi] [hilbert] [1994] [lushootseed] [dictionary] [seattle] [university] [of] [washington] [press] [beaumont] [ronald] [c] [1985] [she] [shashishalhem] [the] [sechelt] [language] [language] [stories] [and] [sayings] [of] [the] [sechelt] [indian] [people] [of] [british] [columbia] [penticton] [british] [columbia] [theytus] [books] [biligiri] [hemmige] [s] [1965] [kharia] [phonology] [grammar] [and] [vocabulary] [poona] [deccan] [college] [postgraduate] [and] [research] [institute] [carlson] [barry] [f] [1972] a [grammar] [of] [spokane] a [salish] [language] [of] [eastern] [washington] [ph] d [dissertation] [university] [of] [hawaii] [manoa] [hawaii] [edel] [may] [m] [1939] [the] [tillamook] [language] [international] [journal] [of] [american] [linguistics] [10] [1] [57] [foley] [william] [1991] [the] [yimas] [language] [of] [new] [guinea] [stanford] [stanford] [university] [press] [gerdts] [donna] [b] [1993] [mapping] [halkomelem] [grammatical] [relations] [linguistics] [31] [591] [621] [hukari] [thomas] [e] [1980] [subjects] [and] [objects] a [cowichan] [papers] [for] [the] [15th] [international] [conference] [on] [salish] [languages] [s] [p] [vancouver] [british] [columbia] [leslie] [adrian] [r] [1979] a [grammar] [of] [the] [cowichan] [dialect] [of] [halkomelem] [salish] [ph] d [dissertation] [university] [of] [victoria] [victoria] [b] [c] [rude] [noel] [1985] [studies] a [nez] [perce] [grammar] [and] [discourse] [ph] d [dissertation] [university] [of] [oregon] [watanabe] [honore] [2003] a [morphological] [description] [of] [sliammon] [mainland] [comox] [salish] [with] a [sketch] [of] [syntax] [endangered] [languages] [of] [the] [pacific] [rim] [publication] [series] [a2] [040] [osaka] [osaka] [gakuin] [university] [faculty] [of] [informatics]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 41 / 229
+Trial reading: keys/off_label/readings/Dwryne_1e600d4005e6b2fa0701.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 31 / 229
+Trial reading: keys/off_label/readings/Dediaalif_1e600d4005e6b2fa0701.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 25 / 229
+Trial reading: keys/off_label/readings/Niriden_1e600d4005e6b2fa0701.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRvyIzbcHLlfc4XvoF7DUcZO6sxSeMXjVRefwRovU2GcjA6xbBGTrQ_lAA0w8C4JtSx5dJqdtG5owgCQ4N63wulR_5anm1rOwH8p6CQpNe4ZjqfkjdZW35BWZNVZVbzRo3jC_BHWz_ITO6/s320/applicatives_salish_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRvyIzbcHLlfc4XvoF7DUcZO6sxSeMXjVRefwRovU2GcjA6xbBGTrQ_lAA0w8C4JtSx5dJqdtG5owgCQ4N63wulR_5anm1rOwH8p6CQpNe4ZjqfkjdZW35BWZNVZVbzRo3jC_BHWz_ITO6/s1600-h/applicatives_salish_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Young Hunters of the Lake; or, Out with Rod and Gun", "source_url": "https://www.gutenberg.org/ebooks/12936", "mode": "raw", "aligned_word_pairs": 60, "consistency": 0.3913, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/a7266e387dddf766c52f1eb6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:12936", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Young Hunters of the Lake; or, Out with Rod and Gun", "source_url": "https://www.gutenberg.org/ebooks/12936", "mode": "of", "aligned_word_pairs": 60, "consistency": 0.3913, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/d0d2e17b4f1abfa46fd0a720.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:12936", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Young Hunters of the Lake; or, Out with Rod and Gun", "source_url": "https://www.gutenberg.org/ebooks/12936", "mode": "hy", "aligned_word_pairs": 60, "consistency": 0.3913, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/2cd99c22b1b9b53d986acfd1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:12936", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Young Hunters of the Lake; or, Out with Rod and Gun", "source_url": "https://www.gutenberg.org/ebooks/12936", "mode": "ofhy", "aligned_word_pairs": 60, "consistency": 0.3913, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/e7940ff1abe1211615cdee6d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:12936", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Virginia's Ranch Neighbors", "source_url": "https://www.gutenberg.org/ebooks/66974", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.4286, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/bb6b6dc27a46d9a7bb9c7b5a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66974", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Virginia's Ranch Neighbors", "source_url": "https://www.gutenberg.org/ebooks/66974", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.4286, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/70726594e57e9bab89d4d85e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66974", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A dictionary of the art of printing", "source_url": "https://www.gutenberg.org/ebooks/77410", "mode": "raw", "aligned_word_pairs": 42, "consistency": 0.3636, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/0248e4339b76fadf02cb4714.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77410", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A dictionary of the art of printing", "source_url": "https://www.gutenberg.org/ebooks/77410", "mode": "hy", "aligned_word_pairs": 42, "consistency": 0.3636, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/d9c85dd2d7ca3996994d6ca7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77410", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A dictionary of the art of printing", "source_url": "https://www.gutenberg.org/ebooks/77410", "mode": "omit_a_an:raw", "aligned_word_pairs": 42, "consistency": 0.3636, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/80339d1d8e96cc0af90367e1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77410", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A dictionary of the art of printing", "source_url": "https://www.gutenberg.org/ebooks/77410", "mode": "omit_a_an:hy", "aligned_word_pairs": 42, "consistency": 0.3636, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/773592cecbf2d07c1512c237.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77410", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

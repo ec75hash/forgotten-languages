@@ -1,0 +1,85 @@
+Freising Folia
+2010-06-15
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/freising-folia.html
+Labels: Freising Folia, Sla, Slavica
+
+ORIGINAL EXTRACTED TEXT
+Taije Jekzana Eko [RATA] Kau Omgokko
+ I Gik, nramekez Zgok, Gicy ni Kdajer,
+si nia Jed senekvoko azz nije tta,
+jicy si ni jeizije Sejeretn,
+jicy si J. Naru, jicy si Tn. Nemjeaz jicy si jezez Gik'ko jigazt,
+jicy si J.
+5 Mazar, jicy si jezez Gik'ko nvotovgrat, jicy si jezez Gik'ko narnurt, lacy si jezez Gik'ko senekvotgot,65 jicy si jezez regjezaieko lergtat, jicy si jezez ra regjezaiet. Jicy si nia, trallasy ak Gik, Jed ometje si ja senekvotog ak jezez nije ttat, jicy Jed jazeala stda, jealtag jaov ta steko omgozk, Jed jn si gi si istda ugozcy jicy si reta jegata ne ni kaije ak jekganovn. Jed jn si jeala zeka
+10 jeanakzar. Jed jn si jeala annettyzm ak nije ttat. Nramekez Gik, anmaela nije senekvotyzm ak nije ttat: omjedalra alez Jed jeala knea ecjez steko kau, ttama Jed omako jariegjesy tani czeko omgozcy jicy omako sejeretzajog, omjeda Jed annanjara go ki jisy annanjara, omjerana tazacjyzjazzije go ejtazacjyzjazzu, omjerana kjiutagzije go ejkjiutagzu, omjerana ta
+15 a kazta ijdaje go ta jed zea, omjerana ta niksy go ovlu, omjerana ta kakezanovsy go ta kigojemdayzj, go jamaeta Jed omlazacy tinacztag Jed ijegjesy jisy ni jeala omlazak, go ta tzlakra, omjerana tzamtag go jisy tzamtag, go jamaeta Jed kecy jisy kam ni tajajadaje, jasejena ni jeizije legez, jego nije katrejg jicy nemje azta omjemje jako jegatatsy Gicy jicy jegatatsy
+20 nije jamretn. Stie jznea, Ij Gik, kjiuvosy jeiu ganda jako nije jaog ak stet. Ij Gik, nramekez Zgok, Jed jag stije nramije kgo nita ovenradaog ttako jicy kigo nil aije ijrart, jaicz gandara jicy jazzra, omjemje Jed jeala seinnsezak. Kigo nita E jag nramije ak nia jicy J. Narije jicy jezez ni tatant.
+25 Lacy istda Jed naije ta steko omgozcy jema amsy movlama kigo temje tta, temje jako stie zauvosy ne na jicy temje jako jako stije nramije jicy stije mizatean. I Gik, stie seanvosy krin jealov jicy jzanakije galvosy stutazov tani sgonovsy kigo jezez nlaktak, istda stie negjezatsy kazelra eko krin ni kalez. Kazelra na krin jezez kalezt. Nramekez Gik, Jed seinnovcy si nia nije jaikije jicy
+30 nije tiez jicy nije omgokko jicy nije omgok jicy nije omezz lacy nije kaseje jicy nije zeka. Jicy istda Jed naije jeana ne ni kaije ka jekganovsy stije ganda nramije omseje stita omjein stie seazzvosy omseje czije niecz: Seina, sejeitov ak nije Kdajer, anmaela ni azarjaz jije jicy azarjaz zeka omjemje jako
+35 manmancy kigo uie krin azarjseije si azarjseu. Jinov.
+ I Zgok, annse ni ttako ak stije nil atrallanko jicy naektrallanko omjei senekvoko si nia, czda nije omjei jan tauarkzije sejeatretog jaije niena mnetmeovma naije ja seinkgozacy jaije ni grama ak stije anmnemezedayzj. Striegje [iena Zgocy ...].
+Matija Ogrin
+Institute of Slovenian Literature and Literary Studies ZRC SAZU
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 29 / 449
+Trial reading: keys/off_label/readings/Niriden_6348d77b089639737b7e.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 7 / 449
+Trial reading: keys/off_label/readings/Dediaalif_6348d77b089639737b7e.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 6 / 449
+Trial reading: keys/off_label/readings/Dwryne_6348d77b089639737b7e.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUPT-QZQyP57YdXR3AKb5alKjHMp1P5ugxd0ZpK-OlVVzX_FXrw9FWVoHiR1RLzFPB2F-S4aYjAApZb-2h4GNb4TM7SQ-l4_TwciUZtBTZc-57L-V6fMKtQUeTlbygvRU2spaMgJAMNTyY/s400/freising_folia_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUPT-QZQyP57YdXR3AKb5alKjHMp1P5ugxd0ZpK-OlVVzX_FXrw9FWVoHiR1RLzFPB2F-S4aYjAApZb-2h4GNb4TM7SQ-l4_TwciUZtBTZc-57L-V6fMKtQUeTlbygvRU2spaMgJAMNTyY/s1600/freising_folia_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The six books of Proclus, the Platonic successor, on the theology of Plato (vol. 1 of 2)", "source_url": "https://www.gutenberg.org/ebooks/77393", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.5833, "known_test_tokens": 9, "correct_known_test": 1, "evidence_file": "bulk/evidence/4f78afb41ed9cb6296c2def4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77393", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The six books of Proclus, the Platonic successor, on the theology of Plato (vol. 1 of 2)", "source_url": "https://www.gutenberg.org/ebooks/77393", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.5833, "known_test_tokens": 9, "correct_known_test": 1, "evidence_file": "bulk/evidence/5ade5a8c0d32dbc97e43c898.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77393", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "California illustrated", "source_url": "https://www.gutenberg.org/ebooks/74730", "mode": "raw", "aligned_word_pairs": 52, "consistency": 0.4167, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/28c54802eae9e1f544f8d2a4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74730", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "California illustrated", "source_url": "https://www.gutenberg.org/ebooks/74730", "mode": "hy", "aligned_word_pairs": 52, "consistency": 0.4167, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/f7ce4101ee2b156518ad62fd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74730", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Ferdinand de Soto and the invasion of Florida", "source_url": "https://www.gutenberg.org/ebooks/79864", "mode": "omit_a_an:raw", "aligned_word_pairs": 52, "consistency": 0.4706, "known_test_tokens": 16, "correct_known_test": 0, "evidence_file": "bulk/evidence/85719acaba368942aedb986d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79864", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Ferdinand de Soto and the invasion of Florida", "source_url": "https://www.gutenberg.org/ebooks/79864", "mode": "omit_a_an:hy", "aligned_word_pairs": 52, "consistency": 0.4706, "known_test_tokens": 16, "correct_known_test": 0, "evidence_file": "bulk/evidence/f54767b353c47e69c20fc428.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79864", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Diana of the Crossways — Volume 2", "source_url": "https://www.gutenberg.org/ebooks/4466", "mode": "of", "aligned_word_pairs": 48, "consistency": 0.4545, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/7b721c8eb4766f8a6ef8b6a9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4466", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Diana of the Crossways — Volume 2", "source_url": "https://www.gutenberg.org/ebooks/4466", "mode": "ofhy", "aligned_word_pairs": 48, "consistency": 0.4545, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/5cac32b9f0b17d409612a8f6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4466", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Complete Project Gutenberg Works of George Meredith", "source_url": "https://www.gutenberg.org/ebooks/4500", "mode": "of", "aligned_word_pairs": 48, "consistency": 0.4545, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/8a1d6cf5fc9fd258b3a6b4e0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4500", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Complete Project Gutenberg Works of George Meredith", "source_url": "https://www.gutenberg.org/ebooks/4500", "mode": "ofhy", "aligned_word_pairs": 48, "consistency": 0.4545, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/5c35222a1ae45468d89f64b6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4500", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Unclassed", "source_url": "https://www.gutenberg.org/ebooks/4305", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.4375, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/9bca9bae4eaadcac28d89224.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4305", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Unclassed", "source_url": "https://www.gutenberg.org/ebooks/4305", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4375, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/a211d1d52e1878b2576299bf.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4305", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Unclassed", "source_url": "https://www.gutenberg.org/ebooks/4305", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4375, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/8244137089d3962d22393c97.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4305", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Motion pictures, 1975 : Catalog of copyright entries, third series, volume 29, parts 12-13", "source_url": "https://www.gutenberg.org/ebooks/74885", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/fedda5170a8187e794e7a618.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74885", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Motion pictures, 1975 : Catalog of copyright entries, third series, volume 29, parts 12-13", "source_url": "https://www.gutenberg.org/ebooks/74885", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/083951ebbc83a89a20bc373e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74885", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Motion pictures, 1975 : Catalog of copyright entries, third series, volume 29, parts 12-13", "source_url": "https://www.gutenberg.org/ebooks/74885", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/4aa814e904598247fc60fa99.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74885", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Motion pictures, 1975 : Catalog of copyright entries, third series, volume 29, parts 12-13", "source_url": "https://www.gutenberg.org/ebooks/74885", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/19bc6acf94029e05eaf35c0b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74885", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Proceedings of the third National Conservation Congress at Kansas City, Missouri, September 25, 26 and 27, 1911", "source_url": "https://www.gutenberg.org/ebooks/78622", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.4, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/3a75bed70f882266d6eeaf04.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78622", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Proceedings of the third National Conservation Congress at Kansas City, Missouri, September 25, 26 and 27, 1911", "source_url": "https://www.gutenberg.org/ebooks/78622", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.4, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/06d97217204f34da24fec20e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78622", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

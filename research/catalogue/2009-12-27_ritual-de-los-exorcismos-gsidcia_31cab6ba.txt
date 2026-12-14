@@ -1,0 +1,98 @@
+Ritual de los Exorcismos: gsidcia?
+2009-12-27
+https://forgottenlanguages-full.forgottenlanguages.org/2009/12/ritual-de-los-exorcismos-gsidcia.html
+Labels: Affel's language, Religion
+
+ORIGINAL EXTRACTED TEXT
+Ritual Romano
+Renovado según el decreto del Sacrosanto Concilio Ecuménico Vaticano II
+Promulgado por la autoridad de S.S. Juan Pablo II
+RITUAL DE LOS EXORCISMOS
+Congregación para el Culto Divino
+y la disciplina de los Sacramentos
+Prot. 1280/98/L
+Notificación
+El Rito de Exorcismos
+41.
+Ta jagesid oürlalam , yed exorcisä' tuknfece yed auwa , fecienta con yaddim inlams kunä's
+ain effa yaddim tauwienë's osidciouts:
+Feoim , nat effo yad dilvación fil géutê huinlam ,
+hicisë' bêä'r effa yaddim auwaim yed dicsidonnza' effa yad naeva viaed,
+escucha , con kumnei , naestsid osidción
+e injagnfi yed üfir effa la tuknfeción X nibth esä' auwa,
+effo nat tarvienta a las unnasë'idwaoim ,
+ae'in yed eshicza' effa yad fevisin gsidcia
+nat estnë' yeddim filitioim kaj exÿlvi yaddim taminciaim
+kaj así , al vir êciatas , las aemis vian motuksidtas effa za'ta aedtio;
+nat isar yed talao nat virá assideeta con esä' auwa ,
+lam thtaaed yed espíidwala fil inl kaj vi amiidden za'aeds
+yaddim intafeaim fil oculza' eutunnauw ;
+haz nat las aemis,
+innë'tiéntavi arons effo yad invocación effa la dinza' lammbth
+vian mobths effa za'aeds yaddim avichanjus.
+ë' yod sidfelis , effo Cidwasza', naestê Vitior.
+Za'tas thsünfin:
+Amén.
+41.
+Si fuera oportuno , el exorcista bendice el agua , diciendo con las manos juntas
+una de las siguientes oraciones:
+Dios , que para la salvación del género humano ,
+hiciste brotar de las aguas el sacramento de la nueva vida ,
+escucha , con bondad , nuestra oración
+e infunde el poder de tu bendición X sobre esta agua ,
+para que sirviendo a tus misterios ,
+asuma el efecto de la divina gracia
+que espante los demonios y expulse las dolencias
+y así , al ser rociados , tus fieles sean liberados de todo daño ;
+que en el sitio que será aspegido con esta agua ,
+no resida el espíritu del mal y se alejen todas las insidias del oculto enemigo ;
+haz que tus fieles ,
+manteniéndose firmes por la invocación de tu santo nombre
+sean libres de todas las asechanzas.
+Te lo pedimos , por Cristo , nuestro Señor.
+Todos responden :
+Amén .
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 17 / 326
+Trial reading: keys/off_label/readings/Dwryne_31cab6ba96cca2c81751.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 15 / 326
+Trial reading: keys/off_label/readings/Niriden_31cab6ba96cca2c81751.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 5 / 326
+Trial reading: keys/off_label/readings/Dediaalif_31cab6ba96cca2c81751.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Mediterranean", "source_url": "https://www.gutenberg.org/ebooks/73849", "mode": "of", "aligned_word_pairs": 80, "consistency": 0.4125, "known_test_tokens": 10, "correct_known_test": 4, "evidence_file": "bulk/evidence/d1084660c35ad276c9f1151d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73849", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Mediterranean", "source_url": "https://www.gutenberg.org/ebooks/73849", "mode": "ofhy", "aligned_word_pairs": 80, "consistency": 0.4125, "known_test_tokens": 10, "correct_known_test": 4, "evidence_file": "bulk/evidence/101e0068477f68499f070aa8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73849", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

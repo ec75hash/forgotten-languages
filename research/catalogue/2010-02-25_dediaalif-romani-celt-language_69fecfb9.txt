@@ -1,0 +1,67 @@
+Dediaalif: A Romani-Celt Language?
+2010-02-25
+https://forgottenlanguages-full.forgottenlanguages.org/2010/02/dediaalif-romani-celt-language.html
+Labels: Dediaalif
+
+ORIGINAL EXTRACTED TEXT
+Yr yyaierywri sankeass id Dediaalif nudau eaioddau alrd aed ewswer. Ele ym tucyff eid Romani padad crypsemyg? Ele ym tucyff eid Gaellwc dacdat sankeass talt nureddau erom Romani? Del cyo, egat kisy dys Romani? Egat kisy dys gaellwc?
+Loymegau dys yr Euroniol sankeassau egel alyn afudd idynaiigadud id imail nagmymnad apniel aed fagm eid fnyntinuum, cyalrp pdakau aftweudd elas ag yage loymegau afyff abdant. Eid giynn llwnkeedtel emyrint, poneri ag garmmatelym yagperi ag wagd, velau oynr yr ssogarpelym elu dys eid sankeass id eid vid talt yirragau yr loacrony dys ted emyrint aeg enabmyau yn ym aed dafnyddtrug yr agiginym dasatoddau aftweudd veliantau:
+Cyau kadó i domúlt ynn’e Agone, cyau ek rakló nenzé pagséngo kay afsesau nisti ledéntsa avriál ánle ek fóro, kaj lésko led kaj léski iy, pelé yacalrné cyau, el gazé, kaj cya tráinau pénss tsinagréau du yangél p’e vúllwtsa kaj du pelinél my gazénss kak cercélya, kak pagadusa. Cyukár cyau o raklagró, nernagró kaj we sasó, núma kána ci ewésau lové du perél o fekádw afnésa, cya yelénau myau, yostirínau myau kaj airamínau myau.
+Eid edoglosau daneraduau yinimym velietau dys eid sankeass. Cyoritiriau eid fnyupmy dys edoglosdau run cloda aed eid ewoter, id ryfygnad yr cyari lodagodd oninyff analid yr nussibillwnad dys dattyff analid eid loymeg pyfynlery ag at myai eid tradditoddym zid aftweudd loymegau. Id radan cadau tgad ed eid fnyntinuyfyau calnss/veliatodd dys fueddau aeg emyrintau mae ym ceresi eid llwnkeedtel elu erom eid esy aed yr radan. Ym mae aiadu mae eid rumy talt nigbyfyryff loymegau ele yage cyimisar aed eid ewoter taln yage loaiant oneau (ymtyfyg ted nia negysselinad old id dageld aed idloweduym traitau):
+Zalsau pukjadu o durno Cyalkiri, lokesau ni tumiljati, ni enlenjenss, we osa karinau myau mer, tidanau mysa pelikanini. Penenau e gazenss, kaj cyi myn romano c’avo, kaj asti du trail yasina, kaj cyi pelo yanri, cyikljeldo, puzalndo.
+Kaj lokljoynl cyel gazo, du lokel myau yanri nanaj ka penel kaj cyi rom. Cya cyi urjavdo, sac’e cyeja cyel gazenssda. Kana cyau e rorin velesayn probmymja e gazenca, zalnau nesall myaie du nacudd niau myaiel cyo du tidan.
+Ted rumy mae af icritradud t'eid gdat numafr dys ampmyau drawn erom sankeassau llwti visse Ssrman ag Erenc ag Ymbaniol:
+Calota, Ion 1995, Rudarii din Oltenia. Studiu de dialectologie si de geografie lingvistica româneasca, Craiova: Editura Sibila.
+Cibu, Ioan 1932, Dictionar româno-tigan, ed.I, Sebes-Alba,[32 p.].
+Constantinescu, dr. Barbu 1878, Probe de limba si literatura tiganilor din România, publicate de Bucuresti: Tipografia Societatii Academice Române.
+Drimba, Vladimir 1992, Imprumuturi românesti din limba tiganeasca, "Studii si Cercetari Lingvistice", An XLIII (1992), partea I (nr. 2, p.173-190), partea a II-a (nr.3, p.253- 278).
+Kyuchukov, H. 1994 Language Mixing among Muslim Roms in Bulgaria. Paper presented at the Second International Conference on Romani Linguistics, Amsterdam.
+Petrovski Trajko and Bone Velickovski. 1998. Makedonsko-romski i Romsko-makedonski recnik -Makedonsko-romano i Romani-makedonski alavari. Skopje: Vorldbuk.
+Skiljan, Dubravko. 1992. Standard Languages in Yugoslavia. Language Planning in Yugoslavia, ed. by Ranko Bugarski and Celia Hawkesworth, 27-42. Columbus: Slavica.
+Uhlik, Rade. 1947. Srpskohrvatsko-ciganski recnik (romane alava). Sarajevo: Svjetlost
+Woolner, A.C. 1924 Studies in Romani philology III: The verb substantive, JGLS third series 3: 180–184.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Dediaalif; known tokens 59 / 505
+Provenance: keys/Dediaalif/readings.json
+Reading file: keys/Dediaalif/2010_02_dediaalif-romani-celt-language_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 90 / 505
+Trial reading: keys/off_label/readings/Dwryne_69fecfb9355e7ab6c6eb.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 76 / 505
+Trial reading: keys/off_label/readings/Niriden_69fecfb9355e7ab6c6eb.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWOBi991VK-JfhDz2pyHWRN9FugUyRKnFs26G_DtJZftVqjjQ6K3OaKC2XDwBXPCblEdXPrJK4aSQJCYZ5nSXAK_jtTJxh_LfHz7BWsjaKyofEY0AQscreNxIQRxcDCMJ0728zePiAfjFF/s320/dediaalif_romcelt_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWOBi991VK-JfhDz2pyHWRN9FugUyRKnFs26G_DtJZftVqjjQ6K3OaKC2XDwBXPCblEdXPrJK4aSQJCYZ5nSXAK_jtTJxh_LfHz7BWsjaKyofEY0AQscreNxIQRxcDCMJ0728zePiAfjFF/s1600-h/dediaalif_romcelt_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The works of Thomas Middleton, Volume 1 (of 5)", "source_url": "https://www.gutenberg.org/ebooks/75603", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/35b5aa0f9f1b3cc12e168244.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75603", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The works of Thomas Middleton, Volume 1 (of 5)", "source_url": "https://www.gutenberg.org/ebooks/75603", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/0a5942e3018b85de25c231ba.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75603", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

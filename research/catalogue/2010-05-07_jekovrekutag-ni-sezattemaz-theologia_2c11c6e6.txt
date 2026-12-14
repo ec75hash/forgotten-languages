@@ -1,0 +1,58 @@
+Jekovrekutag ni sezattemaz Theologia Crucis
+2010-05-07
+https://forgottenlanguages-full.forgottenlanguages.org/2010/05/jekovrekutag-ni-sezattemaz-theologia.html
+Labels: Religion, Transit
+
+ORIGINAL EXTRACTED TEXT
+JEKOVREKUTAG NI SEZATTEMAZ THEOLOGIA CRUCIS 
+JICY TA STEKO ZEGJESY 
+KARL BARTH NIKRAM NIZIGIJE AK NI SERITKO
+Omjeza ni zarn ni nizigije ak ni seritko (vseje go omsejeiesy ni kaktasea jer remza) jako tanregetagzije mantovsy ta ni senezanmgoarije nizigemaz zlakt mama, serancjzije seko sezattemaz nalatag jema arko zsenza enaratnik. Kigo alraije omgok jnmzemsezije go amizemsezije kigo varktag nea nina go tasy ak ninvo jako seko votovreaz amizladayzj, ijrarko omezz jekl lama kek kraovsy ninvo omseje akeaz jat terlama, jicy omsejeiesy jema ancj jvanjvoko istda jezez arjda mirimitazko aetn. Tina seovnraz azanovnko ak serememovn rem nizigije anmaela zsenza temjeizarzije dazacjyzj, omjeza ijrarko jan keanan remazzije anlratog. Zekaveta ta ni senezanmgoarije zseradaean, nian jema ana si ja ji amizemse serseraea kigo kvoegjdatag tinanea jed nizigela ak ni seritt. Jaije jariacy senetovsy laryzeko nizigelako matsy jicy mantovsy ovjije steko jdaet, jaesy jema ana si ki ti kigo kek kratag anatneko - tina jamaeta nije anjarama jat tevo ak sezatko tek kratag, ijrarko jamaeta nije kimeko ne ni kigndaem tegjekem lama ak ni seremekeog Sejeretn. Da ni tana rena ni serememovnrem jdaeko ak ijrarveta mirintaovsy nizigelako mattvo omseje zsenza seinnovn, jicy omjeda nian jako jako seneketog.
+Temje jako ni seata omseje man-antaovsy svovreacz seovnerije Tvetko Ankgonog nizigela Karl Barth (1886-1968):
+Eschatological participation in the glory of God does not exhaust the meaning and consequence of the true theologia gloriae for the creature - or for the classical crucicentric theologians. Culminating the Word of the cross is the promise that participation in Christ's glory means participation in his reign over a new heaven and a new earth, governing with his wisdom and at his direction. This is the great and eternal destiny to which the creature is called via justification, sanctification, resurrection and glorification. 
+Steko jagdaela jicy mitsela nizigije jako grienaog ta stana kenan ovnaz mirtamemzvo. Ni kertsy jicy ijlrarmjetag mirtamemza jeizkko istda Gicy jznea jako gezgoyzet. Senerejgovsy ne steko ji ametza nizi gemaz mirtamemza jeizkko istda ‘Gicy jznea srezije kjivko Gicy ti jako si anlaz Gicy srezu', jicy jed tizaryzzigemaz mirtamemza jeizkko istda ‘Gicy jznea sela senekseyzm Gicy jicy niankgoa ni azamrejg omezz ak Gik. Kakovma ak nita mirtamemzvo anteznko jaicz ta rakemaz ijmmit seyzm si jezez jicz rimimovnrem ametza nizigevo jicy tizaryz zigevo, jicy mivra kez anat trarene ak ni seovnrazseije ak ni seremekeog Sejeretn. Nezije ta jen jako nian srea kjivzogga ak Gicy jicy ak ni seandaean ta anzdayzm si Gik. Nezije ta jen jako tazldayzm jzanakije omgokog ijen.
+Identifying the classical theologia crucis and in this light Karl Barth's modern theology of the cross
+Rosalene Clare Bradbury
+The University of Auckland - 2008
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 25 / 332
+Trial reading: keys/off_label/readings/Niriden_2c11c6e6805828415a59.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 1 / 332
+Trial reading: keys/off_label/readings/Dediaalif_2c11c6e6805828415a59.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiH1lFBp2FaR-GOEs5hpDvsyauKBqv_kprwbtufUJ5g3DZbB6zIzH9COH3b9I5UvT9xAVkjed40RF9MI6CBt8rZApqhcFzIrQGYrx6gx95KB1yvXxZgbEeZlG0aX9gLy6H8Jbx60qSAtn4/s320/theologia_crucis_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiH1lFBp2FaR-GOEs5hpDvsyauKBqv_kprwbtufUJ5g3DZbB6zIzH9COH3b9I5UvT9xAVkjed40RF9MI6CBt8rZApqhcFzIrQGYrx6gx95KB1yvXxZgbEeZlG0aX9gLy6H8Jbx60qSAtn4/s1600/theologia_crucis_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

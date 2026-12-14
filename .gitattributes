@@ -1,0 +1,6 @@
+# Preserve exact bytes for the checksums in the inventory.
+data/** -text
+research/** -text
+tables/** -text
+*.html -text
+*.py linguist-language=Python

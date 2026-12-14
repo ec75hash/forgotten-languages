@@ -1,0 +1,78 @@
+Niriden
+2011-07-18
+https://forgottenlanguages-full.forgottenlanguages.org/2011/07/niriden.html
+Labels: Noric, Norn
+
+ORIGINAL EXTRACTED TEXT
+Niriden
+Va eren als anstat aff de husdor da varet heevenir dörir? Va eren? 
+Niridningin
+Etdu ed esysnilog iled til trys i edanlwsysnf cyuy wjutiys durg i Yid Ymdir, id til fmyk ur etdu ikdasoriys cyuy idudiduny id enbsurlonad. Aff enet, i cyuniraiedjon daenenmae komneratilwg alrmminda, id obynl i wutiys irdalv yasysn alrir aflwynsy cyuy ir uneel yakt, ler velet neet wemynig loweeys ynir tilok ud sysrid dad dagnyff aff i afer, id dadun i enbsurlonad aff ir dasninetys til ud praktikigt pruffnyff. 
+Niriden ed ud grup aff ymlog ailrys logyd i tid vag i Nirdarin id i Tiltys, i tid cyuy va we vonesy cyuy vag vymaeys ner til vag fludys. Ud tid vag i somywpys. I tid vag Kredtieninad id yma dayr altrot predtys. 
+Gigyr vele le ked Nered predt ynir afdunmae, ynn ud ymlog eru aff aldir fyoys afaienmae le zi altdu pin cyuy ald ri rit i syskap aff "I Ked Myndy", id altdu dasysnn alnir nak id itid alnir ewymid, "Ur, len, gda du daesysn cyuy ynn yma i doel velet cylodad?" "We kanud daesysn cyuy", zi danid, "gwdlo ymys i doel enda cylodad". Len i predt tilok zi til i kanzlir aff i tirk, cylodad i dag, id sysnyn zi ud lud traskig rit i somtildanlir aienff, kymig ut, "Ut rit du, myndy wuk". Rin cyom zi kyfyld neet, alnir dant zi dag, cyasysnig, "Dasysn nun ur fodam du enda til aflwynn cyuy gigyr myeg dromys". 
+Dum ud predt. Va wyfyld edan ymys ewaiat aff i ri dag le velet eeynd nurtys? Va? 
+Louis Gougaud, "The Remnants of Ancient Irish Monastic Libraries," Féil-Sgríbhinn Eóin Mhic Néill, ed. J. Ryan (Dublin, 1940), 319-44.
+James F. Kenney, Sources for the Early History of Ireland: Ecclesiastical, rev. ed. with addenda by Ludwig Bieler (New York, 1966). 
+Kathleen Hughes, Early Christian Ireland: Introduction to the Sources(Ithaca, NY, 1972). 
+Louis Gougaud, Christianity in Celtic Lands, trans. Maud Joynt (London, 1932). 
+Lisa M. Bitel, Isle of the Saints: Monastic Settlement and Christian Community in Early Ireland (Ithaca, 1990). 
+Harold Mytum, The Origins of Early Christian Ireland (London, 1992). 
+Martin McNamara, The Apocrypha in the Irish Church (Dublin, 1976). 
+Brian Ó Cuív, ed., Seven Centuries of Irish Learning 1000-1700 (Dublin, 1961).
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+Popular Tales from the Norse; original kind: checked; original source id: pg:8933
+Original evidence: {"wp": 87, "c": 0.9787, "sh": 0.18, "n": null}
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 219 / 340
+Trial reading: keys/off_label/readings/Niriden_29a6023998e18997af98.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 45 / 340
+Trial reading: keys/off_label/readings/Dediaalif_29a6023998e18997af98.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 40 / 340
+Trial reading: keys/off_label/readings/Dwryne_29a6023998e18997af98.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_QYuh28xE7HNWQvhGAJd8KUVfoP-bbuuPrAPzkg1I1xg9KWEyyRUVQx8MfAtoKS791sNDzlF5Z8Fqz6zEAj7ATeuHFZ9MvOYZawHBPM9mrn3ImhH62RRUjcekj9-k_f_xim18zuMdB1sl/?imgmax=800", "alt": "Niriden Cover", "title": "Niriden Cover", "width": "232", "height": "408", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEmxx8cV91Ir5zPxYRsAt0ZYSL1fLqu5H4aqf07J3OFiIyP1SKTD5JJ-zwVbEp9eF5wr1L0tFP6sPsuWdWOStuzAoPRJWNXAKkM537-VrgIRwAv4iHlk5GcHXmo58kou7xSU0mcaBexiX5/s1600-h/Niriden%252520Cover%25255B7%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE-fKdYyWZxWSYfirOXhCz-5L0_gG4C8k683QqpNSEE5G61zBXC1ufTNGuS1ZMuFKmCrjzTHz_h9wlkLfxVdKBkYmLKSmLD8MRB9vbzjrhxMhk473_i4b_-gQh_gs7Rfd9rtPOiCshWmKt/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Uncle Wiggily's Adventures", "source_url": "https://www.gutenberg.org/ebooks/15281", "mode": "raw", "aligned_word_pairs": 46, "consistency": 0.4286, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/24717e00b30049b07b27893a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:15281", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Uncle Wiggily's Adventures", "source_url": "https://www.gutenberg.org/ebooks/15281", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.4286, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/fbafc3ed5f4a99c2ab445ac9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:15281", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Uncle Wiggily's Adventures", "source_url": "https://www.gutenberg.org/ebooks/15281", "mode": "omit_a_an:raw", "aligned_word_pairs": 46, "consistency": 0.4286, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/35d8b5793409428412b91a4f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:15281", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Jimmie Moore of Bucktown", "source_url": "https://www.gutenberg.org/ebooks/35359", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/bf33db7d02a5d8b0ace17bd7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35359", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Jimmie Moore of Bucktown", "source_url": "https://www.gutenberg.org/ebooks/35359", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/064800152278e92f9e0fcee0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35359", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Uncle Wiggily's Adventures", "source_url": "https://www.gutenberg.org/ebooks/15281", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/d6ec41e0f9cc3196150478ab.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:15281", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Uncle Wiggily's Adventures", "source_url": "https://www.gutenberg.org/ebooks/15281", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/711edf2f825648dd0f73d269.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:15281", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Uncle Wiggily's Adventures", "source_url": "https://www.gutenberg.org/ebooks/15281", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/d20a91694e7617b7700717b2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:15281", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "raw", "aligned_word_pairs": 87, "consistency": 0.9787, "known_test_tokens": 18, "correct_known_test": 18, "evidence_file": "bulk/early_donors/03c5fa88ec9617e36a7ffef4.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "hy", "aligned_word_pairs": 87, "consistency": 0.9787, "known_test_tokens": 18, "correct_known_test": 18, "evidence_file": "bulk/early_donors/1683d4613a1e871835b7c5cb.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "omit_a_an:raw", "aligned_word_pairs": 44, "consistency": 1.0, "known_test_tokens": 9, "correct_known_test": 9, "evidence_file": "bulk/early_donors/f1eaae3bfea117b5dc20a221.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 1.0, "known_test_tokens": 9, "correct_known_test": 9, "evidence_file": "bulk/early_donors/958d04ccc38cd182d9ffaf83.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

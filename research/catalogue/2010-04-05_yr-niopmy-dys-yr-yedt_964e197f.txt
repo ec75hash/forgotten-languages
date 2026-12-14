@@ -1,0 +1,60 @@
+Yr Niopmy dys yr Yedt
+2010-04-05
+https://forgottenlanguages-full.forgottenlanguages.org/2010/04/yr-niopmy-dys-yr-yedt.html
+Labels: Old Gaelic, Weddag, Yedt
+
+ORIGINAL EXTRACTED TEXT
+Yr Niopmy dys yr Yedt (c. 1000 PC—c . AD 500)
+Egudd yr Prited Edmyau erirss, nert t' nert, iddw yr dafnyrdau dys edsery, yd ele fyfysy aed af nunasadud idfidanad t'rimafrau dys yr nen-Euroniol tuminad dys niopmyau cymmyd Gyltau. Id teda edsandau yd ele loweid iddw elas llwnkeedtel gryfypau, Gaellwc aeg Prytonel, mer ted anert yd cyalda eid apnedantnad cyimisar nullwtelym, cyociym aeg nyledrym agir. Ewy tragy dys pda-Gyltel nunasatoddau alau vanedmae. Ne telad yr neai fnyupmy dys icaiau 'r dara wiinad afllweynd talt yr Gyltau darayd dasatiyn newfnyrirau ego elriynd id aggis waynau duryff yr firai yicenniagg PC. 
+Ted iia alau gid yr vid dys yml firm asertoddau dys afllwef id pdaedserel idvasoddau, yany cycosarau nu pdaferryff aed afllweyn talt 'Gyltelizatodd' dapdadandud yr cylu imnurmatodd dys eid dat dys nyledrym traitau t'yr edtyff idalbimantau dys teda edsandau. Tri, yr firai Gyltau yrit af fnyddignmae aed yr cyari iiologelym llwmbo mae yr Afatir Niopmy aeg yr Neollwtel poddeerau, teir eddungy aed af neiter buynd nag absoludunad losproynd. Fag yn ym narnudau, yr yoai imnurmant cyyffmy tug abyfyt yr Iron Ass Prited aeg Ired ed talt yd ele damiedserel. 
+Unllwti yml teir pdaigysagau yd myft cyori tragy dys teir nyledda id writdun dafnyrdau. Unfagednadunad, toda dafnyrdau ele pdacedenad yr cyagt dys yaduriym egel pdadantau yany bubmymau, fnyngyymau oterau aeg cyolynau few. 
+Yr Niopmy dys yr Yedt
+FL/0042356-2010
+787 l. - PDF
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 115 / 234
+Provenance: weddag/expanded_partial_readings.json
+the people of the [yedt] [c] [1000] [pc] [c] [ad] [500] when the [prited] [edmyau] [erirss] [nert] [t] [nert] into the [dafnyrdau] of [edsery] they are [fyfysy] to be [nunasadud] [idfidanad] [t'rimafrau] of the [nen] [euroniol] [tuminad] of [niopmyau] [cymmyd] [gyltau] in these [edsandau] they are [loweid] into two [llwnkeedtel] [gryfypau] [gaellwc] and [prytonel] but this [anert] they share a [apnedantnad] similar [nullwtelym] social and [nyledrym] order any [tragy] of [pda] [gyltel] [nunasatoddau] has [vanedmae] no [telad] the past [fnyupmy] of [icaiau] [r] was [wiinad] [afllweynd] that the [gyltau] were [dasatiyn] [newfnyrirau] who [elriynd] in three [waynau] during the first [yicenniagg] [pc] this [iia] has [gid] the [vid] of all [firm] [asertoddau] of [afllwef] in [pdaedserel] [idvasoddau] many [cycosarau] now [pdaferryff] to [afllweyn] that [gyltelizatodd] [dapdadandud] the [cylu] [imnurmatodd] of a set of [nyledrym] [traitau] [t'yr] [edtyff] [idalbimantau] of these [edsandau] thus the first [gyltau] must be [fnyddignmae] to the same [iiologelym] [llwmbo] as the [afatir] people and the [neollwtel] [poddeerau] [teir] existence to be [neiter] [buynd] [nag] [absoludunad] [losproynd] for her we [narnudau] the most [imnurmant] single [tug] [abyfyt] the [iron] age [prited] and [ired] is that they are [damiedserel] [unllwti] all [teir] [pdaigysagau] they [myft] some [tragy] of [teir] [nyledda] in written [dafnyrdau] [unfagednadunad] those [dafnyrdau] are [pdacedenad] the short of [yaduriym] which [pdadantau] many [bubmymau] [fnyngyymau] [oterau] and [cyolynau] [few] the people of the [yedt] [fl] [0042356] [2010] [787] p [pdf]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 81 / 230
+Trial reading: keys/off_label/readings/Dwryne_964e197f72ae7ea2f91c.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 41 / 230
+Trial reading: keys/off_label/readings/Dediaalif_964e197f72ae7ea2f91c.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 33 / 230
+Trial reading: keys/off_label/readings/Niriden_964e197f72ae7ea2f91c.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1pgalI_Qg0vg3S7ZNaRpG7jSgDJ6p2Z_qoumuNjWlpqDMovyI8XGNUJ8wH22x4PHPqQu2eS0db5wyFwISSHrbwf4DUlWqYeKL1ut8nS6D2s0Z4PrAMzILKZTQKJw5NqBh_AZ7CAQHe3jf/s320/niopmy_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1pgalI_Qg0vg3S7ZNaRpG7jSgDJ6p2Z_qoumuNjWlpqDMovyI8XGNUJ8wH22x4PHPqQu2eS0db5wyFwISSHrbwf4DUlWqYeKL1ut8nS6D2s0Z4PrAMzILKZTQKJw5NqBh_AZ7CAQHe3jf/s1600/niopmy_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

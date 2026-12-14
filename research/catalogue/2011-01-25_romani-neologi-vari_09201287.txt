@@ -1,0 +1,64 @@
+Romani neologi vari
+2011-01-25
+https://forgottenlanguages-full.forgottenlanguages.org/2011/01/romani-neologi-vari.html
+Labels: Romani, Romaniel
+
+ORIGINAL EXTRACTED TEXT
+Romani neologi vari 
+Romani sebsali bogzalo vari edna permanenta zulker real edna řačivari. On avel na verto ifkar vas krašover. An adizija , on avel verto karazibel čangin mutiben san čangsoksial kondizija vari me saskipen vari nitno vas ten on an konnećija san paphřimo ter on vari temikano funćija: on me vari bekoma sebsali ter pošta varivari me literatur. Edan inkreaşifra ter romani narkari vari pheřeli problema ter sebsali vapeli vas dadimo. Falari, romani merimo vari nekskher ka kope san problema kia filleřikal ašine vari an ir čib:
+E lingvistikane metode keren posibilo te arakhas i thanutni thaj vaxtikani/temporalo origina le indo-arianitiko čhibjengi. E partikularo paruvipnata and-o ašunipnasko sistemo jekhe čhibjako kerel posibilo te cirden pes konluzie sar si i dumultani origina.
+Ama e romane čhibjake našti kerel pes lokhes klasifikacia. Lan si la’ but karakteristike le kadja-phende maškarutne indo-arianitiko čhibjenge, sar si hindiurdu, pandžabi, gudžarati vaj i radžsthani grupa, ama sa kadja si la’ khetane karakteristike le uprune/nordutne indo-arianitiko čhibjenge, sar si i kašmiri.
+Niphamno ter ir metoda vari, edna vari tema ter thi vari košpsimo zhuřbkher vari, me vari ka posdkhar neologi vari bas vas ten romani khensimo formazija bases. Edna vari thi vari košpsimo lenneli vari, metar ačfoř eiben vari ter kar romani neologi vari si analogno nominazija, derifazija, me kalkve formakija. Amens re si butipeno vari publikazija vari diskussneologi vari, sekjev khar ter řuşover edna definizija ter aluri "neologi" pesko. Falari, karakhar attenzija aš aker iřadeno ka prok varivari ter neologizazija me regenali ter dadimo an savo:
+Le originalo indo-arianitiko laven and-i romani čhib si len bari morfo-sintaktiko potenca/zor, kadaja sikavel ke šaj kerel pes, jekhe numerosa specifiko sufiksurengo, andar jekh lav maj but alava...
+Sebsali vari drom permanenta ethkhker temikano leřikal giin vari ka zanekhar temikano thvari, fenomeni me akkije. Se ne vas na nudno aker "marka" temikano tořkhar vari, rezultata iz invenzija vari vaj lumni vari, iphsimo vari ter keči na sekjev regenkar edna genekher sebsali, lena niš, toger san ir keresipen, thiphsimo karazibel zisřar neologi vari an binikhar vaj sebsali vari (si kherabe, kalameno khensimo vari vaj kalkve vari iz anglil sebsali. 
+Edna neologi me vari zelaj edna iphsimo ter edan tořkhar keči me vari temikano real edna řačivariik me kultural komuniteta. An edna čukvuno řačivariik me kultural maškariben, tafikano tořkhar mai gephala aker kvite nafkalo (si kherabe, iphsimo vari ter eprsimo vari, čodano vari, arma vari, religiji vari me filosofijejo nozija vari, me binikhar vaj vari).
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 33 / 403
+Trial reading: keys/off_label/readings/Dediaalif_09201287d29e8a01fdf5.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 25 / 403
+Trial reading: keys/off_label/readings/Niriden_09201287d29e8a01fdf5.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 2 / 403
+Trial reading: keys/off_label/readings/Dwryne_09201287d29e8a01fdf5.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjl3U_GlbLNzfOy-LmP5ftHRX8hnXLBeKRPtfF834sKRSSxfLiukm_kvd2WdOWHswkLf7wiFg9k7k17mhyphenhyphenqDwou8WU3hbSO5ouTxTDwJSR6RwY3_de6Sr0ZkQdXgIvTiblgnNQGpZVzKw/?imgmax=800", "alt": "romani-neologivari_cover", "title": "romani-neologivari_cover", "width": "233", "height": "305", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhG75gJA2HDMABiJ2r_ZtgqndC8TlZmjvmhPBrBRQa0uMlFbOR4NSqQUVbB7fKqrLJZxFyXUdOk70FzfvRp5S26RfZKo4ffZ7ZYYVH2jVSrteG411cWtm56ZyV7GvifcNnHiLyEDRgmdQ/s1600-h/romani-neologivari_cover%5B6%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Marcy, the Refugee", "source_url": "https://www.gutenberg.org/ebooks/31831", "mode": "omit_a_an:hy", "aligned_word_pairs": 66, "consistency": 0.3333, "known_test_tokens": 14, "correct_known_test": 0, "evidence_file": "bulk/evidence/089be8ec4e8f85ef5185167c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:31831", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Strange Cabin on Catamount Island", "source_url": "https://www.gutenberg.org/ebooks/7143", "mode": "hy", "aligned_word_pairs": 64, "consistency": 0.4615, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/76ffdee6c8b8df7a9e7deb5e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7143", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Strange Cabin on Catamount Island", "source_url": "https://www.gutenberg.org/ebooks/7143", "mode": "ofhy", "aligned_word_pairs": 64, "consistency": 0.4615, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/594a2b3b85dde52ff72e2884.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7143", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Three Comrades", "source_url": "https://www.gutenberg.org/ebooks/12143", "mode": "omit_a_an:raw", "aligned_word_pairs": 57, "consistency": 0.4211, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/94c9c7f1038aebd14dea6591.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:12143", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Three Comrades", "source_url": "https://www.gutenberg.org/ebooks/12143", "mode": "omit_a_an:hy", "aligned_word_pairs": 57, "consistency": 0.4211, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/07e2d8a9568788e22c2f37cb.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:12143", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Confidence-Man: His Masquerade", "source_url": "https://www.gutenberg.org/ebooks/21816", "mode": "raw", "aligned_word_pairs": 48, "consistency": 0.6, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/5dd8ca613caf909c3f2509d2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:21816", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

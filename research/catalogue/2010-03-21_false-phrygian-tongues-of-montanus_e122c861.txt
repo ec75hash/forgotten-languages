@@ -1,0 +1,59 @@
+False Phrygian tongues of Montanus
+2010-03-21
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/false-phrygian-tongues-of-montanus.html
+Labels: Cryptolect, Montanus, Phrygia, Sanct
+
+ORIGINAL EXTRACTED TEXT
+It was then that the false Phrygian tongues of Montanus tried to continue them with a demonic imitation!
+Ijjalyzetzije nian omra trezz jed kaw zeltag omjei jeacy anmaelog ni geksy ak zlageagvo ta ni kauko ak ni Jem itnzvo, jicy omjem nita keog, ni nil aekvondayzm ak ni geksy ketammänk. Janjaeko zelog JEK120-202 ti nian omiezcy trezz jeala jaov tina jzela krin ni Jem itnizem mirayzcy omseje ni geknko ak ni Temerse, tetama “ra geknko jicy seazztag ak Gicy jan omsejeiesy anmovnlama”(Rin.11:29):
+Montanism might be viewed alternately - regardless of what its founder(s) believed this “New Prophecy” represented - as an independent mystery religion, separately practiced while simultaneously overlapping the various Anatolian Christianities, ‘pagan’ cults, and state-sponsored religions of the eastern Roman Empire.
+Tinanea omjei omako 30 uarko ijzcy omjem Jijem keog ta JEK100 jicy zelog si 85 uarko omiezcy jeala keog ta JEK155, ni tana uana jako Mizumarm ni ketmemza ak Jijem omako narnuank. Mameat, jzti jed ketmemza ak Jijem jicy kreovcy ak Mizumarm, keog ta 155ACy da 85 uarko ak jega.
+Hilgenfeld, Adolf. Die Glossolalie in Der Alten Kirch in Dem Zusammenhang Der Geistesgaben Und Des Geistesleben Des Alten Christenthums: Eine Exegetisch historische Untersuchung. Leipzig: Breitkopf und Härtel, 1850.
+Ramsay, William Mitchell. The Cities and Bishoprics of Phrygia. Oxford: Clarendon Press,1895-97; reprint, New York: Arno Press, 1975.
+Schwegler, F. C. Albert. Der Montanismus Und Die Christliche Kirche Des Zweiten Jahrhunderts. Tübingen: bei Ludwig Friedrich Fues, 1841.
+Tabbernee, William. "Review of Hirschmann's Horrenda Secta." JECS 14, no. 4 (2006): 537-42.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 18 / 219
+Trial reading: keys/off_label/readings/Niriden_e122c8617610a299567b.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 6 / 219
+Trial reading: keys/off_label/readings/Dediaalif_e122c8617610a299567b.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 4 / 219
+Trial reading: keys/off_label/readings/Dwryne_e122c8617610a299567b.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_VIUHj2r1qc929w921YtHJxj_Npmro8zunSqAEpWh2iDPhVw0avET5-XcKCtcvpBjxh3eEhM1lX6115vcj9817WoUIskfWdj2jQfrJN3hyphenhyphenjaryLY3BUrhVvTzTGrbupWaZs4afoY9YL0/s320/baleph_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_VIUHj2r1qc929w921YtHJxj_Npmro8zunSqAEpWh2iDPhVw0avET5-XcKCtcvpBjxh3eEhM1lX6115vcj9817WoUIskfWdj2jQfrJN3hyphenhyphenjaryLY3BUrhVvTzTGrbupWaZs4afoY9YL0/s1600-h/baleph_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

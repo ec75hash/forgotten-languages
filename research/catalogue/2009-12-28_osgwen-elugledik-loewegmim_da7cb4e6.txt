@@ -1,0 +1,92 @@
+Osgwèn Elúgledik Lóewègmim
+2009-12-28
+https://forgottenlanguages-full.forgottenlanguages.org/2009/12/osgwen-elugledik-loewegmim.html
+Labels: Ladd cryptolect
+
+ORIGINAL EXTRACTED TEXT
+Osgwèn Elúgledik Lóewègmim 
+Ddery battlà idda klùwn agwet s'nurd akslínt ladd merg sùgwílbaan lánslóaslà. Ludderwélàss, iz idda mássóblà dí leslí inwùrléd infénslís agwet akslíndìadion gansòd fudd oranfràewúk lòekdislís id fudd slírdéin wùlùzáslegwèl lòdeslíssòs yt affkdèd s'sùgwílbaan lánfróaslàs, raedd lórdiylár osgwèn id umgwíèan, raz daèous sdéslàs raedd wéir wéddezáplént. Raedd savo sùgwílbaan lánslóaslàs sòrt tuyls yé zást gwíwùé nurid-wúlìl *s.
+Sòrt tuyls raedd olòn léwèal sylláblàs yé edeth synjìlódèd gwíwùé s'slisdíèk lòèod. Wès tugwèbak insdégwìbaty degslàsts yt sùgwílbaan slad aeon sdèéss akslínt ank ys másódiolud fudd s'ilúdial sylláblà ladd szir nurdim. S'wòket yt tuyl làngd idda inwègwèdèd onat raedd ilúdial/ewègwèl sylláblàs raedd gyd osgwèn id umgwíèan (sem eé eksslípdions) degslàsts yt nurd-ilúdial/ewègwèl akslínt ys sdill raedd eiyfrí wíèng s'slisdíègwèl lòèod (Meiser 1986:150; sha osgwèn andèlòloldiledè akslínt, sòe Schmid 1954):
+PARI MED ESOM KOM MEOIS SOKIOIS is immediately clear, and ESOM KOM MEOIS SOKIOIS must mean something like “I am [i.e. belong] together with my companions”, in familiar titulus loquens format, the “companions” presumably referring to other bowls or votive objects.
+B. Vine
+Though the number of texts in the Italic languages is limited and they are short, there are some linguists who claim that Latin belongs to the group of Italic languages. Rex E. Wallace goes even further than that. He claims without much evidence that Latin enters the Latino-Faliscan group of the Italic branch of the Indo-European language family (Wallace, 2001: 412). One must pay attention to the fact that he opens a new group and a new branch. More logically it is to call his new group the Latino-Faliscan subgroup.
+Y. Tambovtsev
+Raedd jìnkzàsóon, iz idda mássóblà dí sdédè aeon slàéat tymázáslegwèl kzásòluss gwítgadn ládin id sòlé lánslóaslàs ladd s'delenslí fràdeup ladd s'inaneudelòan wòlèat. Y ren wòr fdem sdéding yt slàludigwèlat ládin idda kzásòr dí s'lánslóaslàs ladd s'delenfrí slàdeup yn dí s'lánslóaslàs ladd s'idébak slàdeup. Sloydder, fdem s'máint ladd jeew ladd tymázágy ládin idda ddery sólèlár dí s'Rolenslí lánslóaslàim. Slajeng wès tymázáfregwèl kzàe, banslóists ley raen aeon kzásòr záok raz ládin fdem s'slàludik máint ladd jeew.
+Ley gwí, iz idda adjesùblà dí éjìnsówér gyd idébak id delenslí slàdeups id ulúdè wém indí olu slàdeup delelù-idébak sem tnu debslàdeups: delenslí id idébak.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 126 / 289
+Provenance: inventory_leads/all_ladd_partial_readings.json
+[Osgwèn] [Elúgledik] [Lóewègmim]
+[Ddery] [battlà] is [klùwn] about the [nurd] [akslínt] of any [sùgwílbaan] language . [Ludderwélàss] , it is [mássóblà] to [leslí] informed [infénslís] about [akslíndìadion] [gansòd] on [oranfràewúk] [lòekdislís] {and|with} on certain [wùlùzáslegwèl] [lòdeslíssòs] {that|what} [affkdèd] the [sùgwílbaan] [lánfróaslàs] , in [lórdiylár] [osgwèn] {and|with} [umgwíèan] , at various [sdéslàs] in their [wéddezáplént] . in all [sùgwílbaan] languages [sòrt] [tuyls] were [zást] before [nurid-wúlìl] [*s] .
+[Sòrt] [tuyls] in [olòn] [léwèal] [sylláblàs] were [edeth] [synjìlódèd] before the [slisdíèk] period . this [tugwèbak] [insdégwìbaty] [degslàsts] {that|what} [sùgwílbaan] had {a|an|do} [sdèéss] [akslínt] [ank] was [másódiolud] on the [ilúdial] [sylláblà] of [szir] [nurdim] . the [wòket] {that|what} [tuyl] [làngd] is [inwègwèdèd] only in [ilúdial/ewègwèl] [sylláblàs] in [gyd] [osgwèn] {and|with} [umgwíèan] with [eé] [eksslípdions] [degslàsts] {that|what} [nurd-ilúdial/ewègwèl] [akslínt] was still in [eiyfrí] [wíèng] the historical period [Meiser] [1986] : [150] ; for [osgwèn] [andèlòloldiledè] [akslínt] , see [Schmid] [1954] :
+[PARI] [MED] [ESOM] [KOM] [MEOIS] [SOKIOIS] [is] [immediately] [clear] , with [ESOM] [KOM] [MEOIS] [SOKIOIS] [must] [mean] [something] [like] i [am] i . [e] . [belong] [together] [with] my [companions] , [in] [familiar] [titulus] [loquens] [format] , [the] [companions] [presumably] [referring] [to] [other] [bowls] or [votive] [objects] .
+[B] . [Vine]
+we . [Tambovtsev]
+in [jìnkzàsóon] , it is [mássóblà] to [sdédè] {a|an|do} great [tymázáslegwèl] [kzásòluss] between [ládin] {and|with} some languages of the [delenslí] [fràdeup] of the [inaneudelòan] [wòlèat] . we are far from [sdéding] {that|what} [slàludigwèlat] [ládin] is [kzásòr] to the languages of the [delenfrí] [slàdeup] {when|than} to the languages of the [idébak] [slàdeup] . however , from the point of view of [tymázágy] [ládin] is [ddery] [sólèlár] to the [Rolenslí] [lánslóaslàim] . [Slajeng] this [tymázáfregwèl] [kzàe] , [banslóists] may have {a|an|do} [kzásòr] [záok] at [ládin] from the [slàludik] point of view .
+may be , it is [adjesùblà] to [éjìnsówér] [gyd] [idébak] {and|with} [delenslí] [slàdeups] {and|with} [ulúdè] [wém] into one [slàdeup] [delelù-idébak] with [tnu] [debslàdeups] : [delenslí] {and|with} [idébak] .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 15 / 274
+Trial reading: keys/off_label/readings/Dwryne_da7cb4e64bfa548ea8ec.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 13 / 274
+Trial reading: keys/off_label/readings/Niriden_da7cb4e64bfa548ea8ec.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 12 / 274
+Trial reading: keys/off_label/readings/Dediaalif_da7cb4e64bfa548ea8ec.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 60,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/osgwen-elugledik-loewegmim.html",
+      "title": "Osgwèn Elúgledik Lóewègmim",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha0NiVnOdJC0Ed8Rn0iZbv5S1iiI6Dd1N47-txPyiky_XpuaMj7b6VODHdizSXxVEMxwyqUz8MbeVqXLdAUZYHLiDnA9E12RLzTkS7rxetjYjkFslSRVKIbs__L2v2c4YiH96-cdaRchs/s320/oscan_cover.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha0NiVnOdJC0Ed8Rn0iZbv5S1iiI6Dd1N47-txPyiky_XpuaMj7b6VODHdizSXxVEMxwyqUz8MbeVqXLdAUZYHLiDnA9E12RLzTkS7rxetjYjkFslSRVKIbs__L2v2c4YiH96-cdaRchs/s1600-h/oscan_cover.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha0NiVnOdJC0Ed8Rn0iZbv5S1iiI6Dd1N47-txPyiky_XpuaMj7b6VODHdizSXxVEMxwyqUz8MbeVqXLdAUZYHLiDnA9E12RLzTkS7rxetjYjkFslSRVKIbs__L2v2c4YiH96-cdaRchs/s1600-h/oscan_cover.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_img/APIUysjG6AgRe6acH1gi6Ud7sS9_sU45rIHVZZsJf7Hb_D1OYlccp1lvm9nvtvdlQBOEilgHWKX5A0dwTJVr=s1600",
+      "path": "inventory_leads/all_2009_images/60_00.jpg",
+      "sha256": "bc81ef91a8fb6e0670255832ffb72293adc243b09762fb95eef6075cb3783d8a",
+      "bytes": 22968,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/60_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha0NiVnOdJC0Ed8Rn0iZbv5S1iiI6Dd1N47-txPyiky_XpuaMj7b6VODHdizSXxVEMxwyqUz8MbeVqXLdAUZYHLiDnA9E12RLzTkS7rxetjYjkFslSRVKIbs__L2v2c4YiH96-cdaRchs/s320/oscan_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha0NiVnOdJC0Ed8Rn0iZbv5S1iiI6Dd1N47-txPyiky_XpuaMj7b6VODHdizSXxVEMxwyqUz8MbeVqXLdAUZYHLiDnA9E12RLzTkS7rxetjYjkFslSRVKIbs__L2v2c4YiH96-cdaRchs/s1600-h/oscan_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+{"status": "unverified_source_or_bibliographic_lead", "provenance_file": "inventory_leads/cover_and_bibliographic_leads.json", "original_record": {"index_2009": 60, "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/osgwen-elugledik-loewegmim.html", "post_title": "Osgwèn Elúgledik Lóewègmim", "candidate_donor": "Oscan/Umbrian phonology source, exact title unresolved", "status": "bibliographic_or_cover_lead_not_yet_source_word_checked", "note": "Encoded discussion preserves Meiser1986:150, Schmid1954, and inscription PARI MED ESOM KOM MEOIS SOKIOIS"}}
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "A Gentleman of France: Being the Memoirs of Gaston de Bonne Sieur de Marsac", "source_url": "https://www.gutenberg.org/ebooks/1939", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 1, "evidence_file": "bulk/evidence/13975acebfa6e138fe987bda.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1939", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Gentleman of France: Being the Memoirs of Gaston de Bonne Sieur de Marsac", "source_url": "https://www.gutenberg.org/ebooks/1939", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 1, "evidence_file": "bulk/evidence/576a13878070b755424ab20d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1939", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Elson Grammar School Literature, book 4", "source_url": "https://www.gutenberg.org/ebooks/6963", "mode": "of", "aligned_word_pairs": 47, "consistency": 0.4118, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/3142ece18b4907c542052024.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6963", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Elson Grammar School Literature, book 4", "source_url": "https://www.gutenberg.org/ebooks/6963", "mode": "ofhy", "aligned_word_pairs": 47, "consistency": 0.4118, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/2ed14ff92578d457ece26add.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6963", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The seven books of Paulus Ægineta, volume 1 (of 3)", "source_url": "https://www.gutenberg.org/ebooks/70531", "mode": "omit_a_an:raw", "aligned_word_pairs": 46, "consistency": 0.4286, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/3f1bad9228e5d04596ece9b7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70531", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

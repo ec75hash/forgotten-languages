@@ -1,0 +1,56 @@
+Gän talas wubde — source-backtracking record
+
+Article: https://forgottenlanguages-full.forgottenlanguages.org/2026/10/gan-talas-wubde.html
+Published: October 31, 2026. Author display: Yryss.
+Live page labels: South Gewa; Confusio Linguarum.
+User PDF: four pages. Main body: eleven constructed-language prose paragraphs,
+1,176 word tokens under the Unicode-letter tokenization used here. Bibliography excluded.
+The original PDF spelling agrees with the saved live-page body.
+
+Confirmed bibliography:
+1. Ahvanooey et al. (2018), AITSteg: An Innovative Text Steganography Technique
+   for Hidden Transmission of Text Message via Social Media.
+   DOI: 10.1109/ACCESS.2018.2866063.
+2. Internal reference FL-160612, Normal Linguistic Steganography Methodology:
+   Covert Communications and the Noiseless Steganography Paradigm.
+   https://forgottenlanguages-full.forgottenlanguages.org/2012/06/normal-linguistic-steganography.html
+3. Gupta Banik and Bandyopadhyay, Novel Text Steganography Using Natural
+   Language Processing and Part-of-Speech Tagging.
+   DOI: 10.1080/03772063.2018.1491807. Online 2018; volume 66(3), 2020.
+
+Confirmed source chain:
+The internal 2012 FL reference contains English prose from Abdelrahman Desoky's
+NORMALS: Normal Linguistic Steganography Methodology, Journal of Information
+Hiding and Multimedia Signal Processing 1(3), July 2010, pp.145 onward.
+Primary PDF: https://bit.kuas.edu.tw/~jihmsp/2010/vol1/JIH-MSP-2010-03-001.pdf
+The introduction's definition and paragraph about suspicion match the linked FL post.
+The paragraph beginning The conclusion of NORMALS' experiment of word frequency
+also matches, including the comparison to the subject domain's own Zipfian slope.
+The primary PDF was inspected through web text extraction; direct urllib downloads
+returned HTTP 404 at both tested legacy URLs.
+
+HTML inspection:
+No Unicode Cf/Cc format/control characters beyond ordinary tab/newline/carriage return
+were detected in the article body's decoded text. No zero-width-character payload found.
+Inline styles in the body belonged to the two images; no hidden English text block found.
+Cover artwork is embedded as a base64 JPEG. This was not treated as decoded steganography.
+
+Other corpus leads:
+Two earlier posts share the phrases bös weikhat / böta wubde:
+https://forgottenlanguages-full.forgottenlanguages.org/2025/10/lurian.html
+https://forgottenlanguages-full.forgottenlanguages.org/2025/11/dim-bota-diot-yemen.html
+Their full corpus text is saved in same_phrases.json.
+
+Unresolved:
+No verified English donor text or word dictionary for Gän talas wubde's eleven
+South Gewa paragraphs has been established in this pass.
+The local Qwen translation outputs are unverified candidate generations, not translations
+or recovered source text; they remain separately labeled in model_translation_candidates.json.
+Repetition fingerprints were checked against downloaded Alan Watts transcripts,
+Krishnamurti Total Freedom, and First and Last Freedom. No source identification resulted.
+
+Artifacts:
+article_pdf.txt; article.html; corpus_article.json; post_body.html;
+article_body_plain.txt; inspection.json; same_phrases.json;
+related_2012_post.json; sentence_fingerprint_checks.json;
+paragraph_fingerprint_checks.json; candidate_sources/sources.json.

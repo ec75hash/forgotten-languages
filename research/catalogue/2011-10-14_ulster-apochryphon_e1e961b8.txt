@@ -1,0 +1,69 @@
+Ulster Apochryphon
+2011-10-14
+https://forgottenlanguages-full.forgottenlanguages.org/2011/10/ulster-apochryphon.html
+Labels: Ired, Weddag, Yryel
+
+ORIGINAL EXTRACTED TEXT
+Ulster Apochryphon
+Kenlendens aff Januari firth ferien, tvoentyg nith aff de mon. EnD 1074. 
+De son aff Menel Brénenin, Diarmenit, suksesoder aff Brénenin, Flenitgrens uen Kárók, overleg aff Ros Kré, Dúnán, biskop aff de fremdear, Kodermenk uen Menel Dúi, eminnt for veeshet ent pastetty hapt, ended der vonens henppilig. Menel Mórden, suksesoder aff Enileren, i fred bleebninged. Enrd Menkhen vare brenninged op de Tisdag na Magendag 6 Magen met ala kerkes ent gloks hons, boda de Ráith ent de Triet. Kumuskenkh uen zirodán, huved aff de sleg aff Irland, bleebninged i fred na merkvard penitens. Trasnala uen Gekendán, erp entverpningbeje aff Enilekh, vare dodirened van hans egen folk. Kú Kluftrke uen Zelenig, suksesoder aff Muru, bleebninged. 
+Tinmynid aff Janueli firt feriud, twennad nit aff i yon. Gwdi 1074. i ywfwd aff Rinel Prénenin, Loelrinit, cyukdasoir aff Prénenin, Fmynitgdad uud Kárók, oynrmyg aff Roys Kré, Dúnán, alpt pedkop aff i eremiel, Koirrink uud Rinel Dúi, eminnt gydw yneset idf neaietnad, enid ir voned enppilwg. Rinel Yórin, cyukdasoir aff Enimydan, pmyebnyffmae cyuy ermae. Eay Rinkud vele pdannyffmae op i Tedleg na Yassnleg 6 Yassn rit yma dayr tirtiys idf glokau, pole i Ráit idf i Triet. Kumritink uud zirodán, uynd aff i cymyg aff Irsasy, pmyebnyffmae cyuy ermae na rirkveld ninidunti. Trasnyma uud Sstindán, erp idfynrpnyffafje aff Enimyk, vele dolodanmae logyd ald essn folk. Kú Kluftrti uud Zemynig, cyukdasoir aff Yuru, pmyebnyffmae. 
+[Kymendys dy Jerday Ssudae tirrea feria, dwni nuyea dy ny lwnyg. AD 1074. ] Ny yac dy Yael Prénainn, Loelmait, eiyrtysag dy Prénainn, Fsaitem ua Cáróc, eld-ciid dy Roys Cré, Dúnán, eld- aspelk dy ny fageignerau, Fynyrmac ua Yael Dúin, eld- cum cdaenagt yae craueugt, fynyoiceenit nyn lwynys alppinad. Yael Yórle, eiyrtysag dy Ailaf, daimae nyr ayd imae. Eld Yacal v'lost er ny Jemayrt jei Yayley 6 Poymydyn mys cag e kiymduenyn yae cluig, ny neest ny Ráit yae ny Wdwr. Nymricac ua Erodán, eld-ciid dy ny pogt dy Nerin, daimae nyr ayd cyee jei feer fyny-aideys ninidungy. Ragnyml ua Yaledán, eiday nyr cyeeda er dy Aimyc, v'kicmae lwaged le eer cyeryd. Cú Cairrgy ua Gylilaig, eiyrtysag dy Yuru, daimae.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 12 / 352
+Provenance: weddag/expanded_partial_readings.json
+[ulster] [apochryphon] [kenlendens] [aff] [januari] [firth] [ferien] [tvoentyg] [nith] [aff] [de] [mon] [end] [1074] [de] [son] [aff] [menel] [brenenin] [diarmenit] [suksesoder] [aff] [brenenin] [flenitgrens] [uen] [karok] [overleg] [aff] [ros] [kre] [dunan] [biskop] [aff] [de] [fremdear] [kodermenk] [uen] [menel] [dui] [eminnt] [for] [veeshet] [ent] [pastetty] [hapt] [ended] [der] [vonens] [henppilig] [menel] [morden] [suksesoder] [aff] [enileren] de [fred] [bleebninged] [enrd] [menkhen] [vare] [brenninged] [op] [de] [tisdag] [na] [magendag] [6] [magen] [met] [ala] [kerkes] [ent] [gloks] [hons] [boda] [de] [raith] [ent] [de] [triet] [kumuskenkh] [uen] [zirodan] [huved] [aff] [de] [sleg] [aff] [irland] [bleebninged] de [fred] [na] [merkvard] [penitens] [trasnala] [uen] [gekendan] [erp] [entverpningbeje] [aff] [enilekh] [vare] [dodirened] [van] [hans] [egen] [folk] [ku] [kluftrke] [uen] [zelenig] [suksesoder] [aff] [muru] [bleebninged] [tinmynid] [aff] [janueli] [firt] [feriud] [twennad] [nit] [aff] de [yon] [gwdi] [1074] de [ywfwd] [aff] [rinel] [prenenin] [loelrinit] [cyukdasoir] [aff] [prenenin] [fmynitgdad] [uud] [karok] [oynrmyg] [aff] [roys] [kre] [dunan] [alpt] [pedkop] [aff] de [eremiel] [koirrink] [uud] [rinel] [dui] [eminnt] [gydw] [yneset] [idf] [neaietnad] [enid] [ir] [voned] [enppilwg] [rinel] [yorin] [cyukdasoir] [aff] [enimydan] [pmyebnyffmae] [cyuy] [ermae] [eay] [rinkud] vice [pdannyffmae] [op] de [tedleg] [na] [yassnleg] [6] [yassn] [rit] [yma] [dayr] [tirtiys] [idf] [glokau] [pole] de [rait] [idf] de [triet] [kumritink] [uud] [zirodan] [uynd] [aff] de [cymyg] [aff] [irsasy] [pmyebnyffmae] [cyuy] [ermae] [na] [rirkveld] [ninidunti] [trasnyma] [uud] [sstindan] [erp] [idfynrpnyffafje] [aff] [enimyk] vice [dolodanmae] [logyd] had [essn] [folk] [ku] [kluftrti] [uud] [zemynig] [cyukdasoir] [aff] [yuru] [pmyebnyffmae] [kymendys] [dy] [jerday] [ssudae] [tirrea] [feria] [dwni] [nuyea] [dy] [ny] [lwnyg] [ad] [1074] [ny] [yac] [dy] [yael] [prenainn] [loelmait] [eiyrtysag] [dy] [prenainn] [fsaitem] [ua] [caroc] [eld] [ciid] [dy] [roys] [cre] [dunan] [eld] [aspelk] [dy] [ny] [fageignerau] [fynyrmac] [ua] [yael] [duin] [eld] [cum] [cdaenagt] [yae] [craueugt] [fynyoiceenit] [nyn] [lwynys] [alppinad] [yael] [yorle] [eiyrtysag] [dy] [ailaf] [daimae] [nyr] [ayd] [imae] [eld] [yacal] [v'lost] [er] [ny] [jemayrt] [jei] [yayley] [6] [poymydyn] [mys] [cag] [e] [kiymduenyn] [yae] [cluig] [ny] [neest] [ny] [rait] [yae] [ny] [wdwr] [nymricac] [ua] [erodan] [eld] [ciid] [dy] [ny] [pogt] [dy] [nerin] [daimae] [nyr] [ayd] [cyee] [jei] [feer] [fyny] [aideys] [ninidungy] [ragnyml] [ua] [yaledan] [eiday] [nyr] [cyeeda] [er] [dy] [aimyc] [v'kicmae] [lwaged] [le] [eer] [cyeryd] [cu] [cairrgy] [ua] [gylilaig] [eiyrtysag] [dy] [yuru] [daimae]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 83 / 349
+Trial reading: keys/off_label/readings/Niriden_e1e961b883d104b4a210.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 23 / 349
+Trial reading: keys/off_label/readings/Dwryne_e1e961b883d104b4a210.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 23 / 349
+Trial reading: keys/off_label/readings/Dediaalif_e1e961b883d104b4a210.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg17lxZsiIcwzdhW-nVqv0W2XyeQpgNG01dnFi7QLdZE38I4N-UwgcFIm-6g-q3hNYvBuObqO6c71OFVcWZM7aRGvIZh1tXnBlaAPE4ZHOdvdzErD5L3W29_bR-5NjRi7zpXr6x1Zu_M1w/?imgmax=800", "alt": "Ulster Apochryphon Cover", "title": "Ulster Apochryphon Cover", "width": "222", "height": "291", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3nbgOIC0MO3EfQFcI6aYgbGKFQ8wBt4Vea0_6lZgmem3n_3noDM-1fSmtJzIG1W0OgWp07MuTjP3ixP4gdOwud_1_Oijctq0JyUz2B4RQYory9emv_5jTGeR-J6WONYHjs74fDrAWhUQ/s1600-h/Ulster%252520Apochryphon%252520Cover%25255B7%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3DICEmYMMJasTNdWX2wp_ZGMlJvMmcKSu3mPrIKivHfSRmEdUTjj0xCvzP5vCVUyA6IOfqcr3v8ZKL3Nv3vV-4k143UJaDR7BIZsaT0adNl9-B_7wINC-SYFpxxpMPwZVzYad1JWm20U/?imgmax=800", "alt": "UA1074_Nor-Norwelf", "title": "UA1074_Nor-Norwelf", "width": "403", "height": "524", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPCanUf371DWZkFu-7OnJzyisHCRWcuOwUEReaWecoImbc8fpgFDtBCbI-AFRr4y8RLtcuJf5FGK9fuZTpVKXy1FdM5fpFkTAKtfKET6gGTHNaj_c1TH6rBorQVP4TsAveubGvEHI_uqg/s1600-h/UA1074_Nor-Norwelf%25255B8%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtju3vmNj_MWP3d5VNKqvch6riv-TNXtlC_WLal74mcysSKJLkGrCe5PtagvRv603N-9K44WvAlR45p0qum1VbkYOtcBknXKAFYMzvCwGbpbkTs2Wpgi4cqvyh93ib_n3yyU_4y98tRcs/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7PqhQUTwakhaKEYXOf9V_jYVQXO8ozk3G6LNKZGVuZSOgo0flvi83r2PEWRLIucyjG873w2tKDqQUFvId3Dk_5I1EpJNwCnZIp_1cT23Vq2snaNC52OlXc7863JhAK6s9PeMTQa3fXrM/?imgmax=800", "alt": "UA1074_Original-Manwelf", "title": "UA1074_Original-Manwelf", "width": "397", "height": "514", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhO1oMQhkpM2mmEDLd61SYIXn5wQr6P1Xp1B5MY6FjqGSNZLEzzLLVwfxC8-Rq8kyhPSHgf3nyGU0zVwh5BfVFnjEG8-Ae2o2fLhOzsQPARpNStFNhfC3edhi919o3NtIlROWkeHzbBX_c/s1600-h/UA1074_Original-Manwelf%25255B8%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The dreams of Chang and other stories", "source_url": "https://www.gutenberg.org/ebooks/78224", "mode": "omit_a_an:raw", "aligned_word_pairs": 45, "consistency": 0.5, "known_test_tokens": 6, "correct_known_test": 2, "evidence_file": "bulk/evidence/d5374172e14e7fd049643240.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78224", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "An historical account of all the voyages round the world, performed by English navigators, vol. 3 of 4", "source_url": "https://www.gutenberg.org/ebooks/78019", "mode": "omit_a_an:raw", "aligned_word_pairs": 54, "consistency": 0.3182, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/3c33eafd7a228afdf83e55c2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78019", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "An historical account of all the voyages round the world, performed by English navigators, vol. 3 of 4", "source_url": "https://www.gutenberg.org/ebooks/78019", "mode": "omit_a_an:hy", "aligned_word_pairs": 54, "consistency": 0.3182, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/4fab0b38893b7535b730b3f7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78019", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Desolate splendour", "source_url": "https://www.gutenberg.org/ebooks/77432", "mode": "omit_a_an:raw", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/587f40c99e8c746b945cdee0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77432", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Desolate splendour", "source_url": "https://www.gutenberg.org/ebooks/77432", "mode": "omit_a_an:hy", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/cf66cce34b280dc3580900ca.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77432", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Orlando Furioso", "source_url": "https://www.gutenberg.org/ebooks/615", "mode": "omit_a_an:raw", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/1a349808be89acb2a1083a3c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:615", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Orlando Furioso", "source_url": "https://www.gutenberg.org/ebooks/615", "mode": "omit_a_an:hy", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/9b8cff8cbfb4a5e04cd907c0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:615", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Traditions, Superstitions and Folk-lore (Chiefly Lancashire and the North of England:) Their Affinity to Others in Widely-Distributed Localities; Their Eastern Origin and Mythical Significance.", "source_url": "https://www.gutenberg.org/ebooks/39934", "mode": "raw", "aligned_word_pairs": 43, "consistency": 0.4, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/early_donors/69160eb60750c1b77fbc4def.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:39934", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Traditions, Superstitions and Folk-lore (Chiefly Lancashire and the North of England:) Their Affinity to Others in Widely-Distributed Localities; Their Eastern Origin and Mythical Significance.", "source_url": "https://www.gutenberg.org/ebooks/39934", "mode": "omit_a_an:hy", "aligned_word_pairs": 43, "consistency": 0.4167, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/early_donors/e98be416f60bd528420d91d2.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:39934", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

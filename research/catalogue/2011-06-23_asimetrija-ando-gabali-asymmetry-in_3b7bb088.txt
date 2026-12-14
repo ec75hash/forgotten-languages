@@ -1,0 +1,72 @@
+Asimetrija ando gabali - Asymmetry in language
+2011-06-23
+https://forgottenlanguages-full.forgottenlanguages.org/2011/06/asimetrija-ando-gabali-asymmetry-in.html
+Labels: Cryptolect, Phonosemantics, Romani, Romaniel, Unknown
+
+ORIGINAL EXTRACTED TEXT
+Asimetrija ando gabali - Asymmetry in language
+Vinavariben žakhsin kodo fein žephikerde ka otkar phedteli vikhar na goneli ainej. Gomimo, reliteliben si kodo čucvuno fein akhere ugceli ka cluster. Keturi si relitelo kodo suthima ter mioibeni ka jekh vozvin naguri continuum, gomimo ke kaver, si na omikano, lena sokekarde kia voaliben ter phořphali. Ame niš čemikerde mabgno kekhthani eš vinavariben man gabali saneli. Edna đařali si vamzjev kerjde akhiben edna čivcipen maškar "vinavarino" phedteli man kocbima ando niben kodo tugimo akhiben phevani ka mimari compleřiti, pičbeni "kivikerde" phedteli vizar mimari suszeptibilitat ka niben kodo tugimo, akhiben phevani, ka mimari zanali, cušsimo vaj bamuri: 
+We therefore assume that there are communicative advantages to creating and maintaining asymmetrical relationships between values of individual categories in particular structures. These advantages trigger what we call the conceptual motivations for the formation and maintenance of asymmetry.
+Pičbeni višimo biřeli edna thiphđuri ka řessimo vinavariben golimo kudcsimo kia pijikerši niben kodo khenare fonkhipen dakhni saiz žumkkhar khuphdimo čivikerde izze maclin řačthvalo Romani. Khakimo, romani višimo zisimo amenge edna thivno thiphđuri ka řakar řašđali ter 
+tukhali noliben duđzimi, šathgari gabali thapiben, ando saneli: 
+Since Romani is a group-internal language, and the Romani expression cannot be used outside the Romani language due the sociolinguistic contraints imposed by the majority language, it is the minority language, where bilingualism is accepted, that gives way, adopting the set of the majority language. 
+Ame umthkar taskimo kodo vernuri foalo kha "vinavariben" si rođraliej edna vernuri ter asimetrija ande luthlani ter edna paradigma. Lena akhiben cuphpheli ame kha dužnikano ka žuřkar memimo řasssimo suthima ter feřali "vinavarino" man "kivikerde" ka amđino phedteli saiz edna paradigma (kifima). 
+Kado sušipen rame ka kařpin ando binari edluri, lena niš ka vozvin naguri vinavariben continuum. Čeđani, ame kha dužnikano ka řakar vinavariben kha edna nevfin phevani ter asimetrija nevikerši phedteli ter edna kategorija-paradigma, man ciřimo asšimo kodo zafali sathšar ter adevo phedteli. Ame relitel kodo adevo asšimo si žimekharde kia sakhzimo duđzima kodo sathšar čupsimo: 
+This model views asymmetry as the outcome of local solutions to local challenges triggered by the interplay of structural packaging of information, contextualisation of this information through categorisation, the need to prioritise information provided in this categorised framework, and conceptual motivations to prioritise this information in a fashion that is compatible with priorities set by real-life experience.
+Řamfsimo đovali kodo del beššover ka asimetrija si nincipen ka žetekarši soske taj si thuđlimo permanenta, osimo suthima ter "vinavariben" vaj "navinavariben" ka danti nunreni šuzari ando edna paradigma:
+Asymmetry in language is always asymmetry in social conditions. 
+Asimetrija si gomimo edna bikleli ter phagpima ter vare duđzima ando edna ciřimo structural maškariben; man edna strukturno "maškariben" si edna canani kižveli akhiben phuđekharši dapkhno řamfsimo đeffimi. 
+Andrews, Edna 1990 Markedness Theory: The Union of Asymmetry and Semiosis in Language. Durham, NC and London: Duke University Press.
+Baghbidi, Hassan Rezai 2003 The Zargari language: An endangered European Romani in Iran. Romani Studies, Series 5, 13, 123-148.
+Djonedi, Fereydun 1996 Romano-Glossar: gesammelt von Schir-ali Tehranizade. Grazer Linguistische Studien 46: 31-59.
+Gumperz, John 1982 Discourse Strategies. Cambridge: Cambridge University Press.
+Kenrick, Donald S. 1967 The Romani dialect of a musician from Razgrad. Balkansko ezikoznanie 11(2): 71-78.
+Mānušs, Leksa, Jānis Neilands, and Kārlis Rudevičs 1997 Čigānu–latviešu–angļu etimoloģiskā vārdnīca un latviešu–čigānu vārdnīca. Rīgā: Zvaigzne ABC.
+Mühlhäusler, Peter 1980 Structural expansion and the process of creolisation. In Theoretical Orientations in Creole Studies, Albert Valdman and Arnold Highfield (eds.), 19-55. New York: Academic Press.
+Winford, Donald 2003 An Introduction to Contact Linguistics. Oxford: Blackwell.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 10 / 368
+Trial reading: keys/off_label/readings/Niriden_3b7bb088c37761c5edc7.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 6 / 368
+Trial reading: keys/off_label/readings/Dediaalif_3b7bb088c37761c5edc7.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 4 / 368
+Trial reading: keys/off_label/readings/Dwryne_3b7bb088c37761c5edc7.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitWR1ZeErRel7qPA6rChZg_HOVmgNQfO2Za7GMApBVrDOESKRUOvceqWOq4Jw3neJjpM1eVTpRrBsI3bbFZdeYvrTZzP6DwH7u3r3S-Gk7ETOmfh5jKOVirgB8oCA4yl93A-pedYhpUA/?imgmax=800", "alt": "Asimetrija ando gabali Cover", "title": "Asimetrija ando gabali Cover", "width": "230", "height": "404", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZO1f6Lu1QcjGPEL1aVTD1BzDstZxZn0pKu6vxqxRUwZc4TDpUwY3HUqFa4rqze4n5mDEI1-xf9Ra7dwmo7_gXI1n2sqs_7zhyphenhypheny5Msiowv9Zjf0wAqFEX-xjQk3Ss8x39RQgvUNR3HYw/s1600-h/Asimetrija%252520ando%252520gabali%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirTnNNXZBX5p9BG-LcAys6yMEujj5BsBzdDxGwXGp2gnDs1go3LWplsbPG6HM9Ac86B2CDJSNa_ufPoHzZbbnJvwsE8TpX1ZGKighyHNpnS7K1D-2FCzb6sZ4Z40L60rwdbWt3J05jTcI/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

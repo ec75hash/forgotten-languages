@@ -1,0 +1,60 @@
+Regulae Grammaticales
+2010-12-02
+https://forgottenlanguages-full.forgottenlanguages.org/2010/12/regulae-grammaticales.html
+Labels: Sla
+
+ORIGINAL EXTRACTED TEXT
+Folchino dei Bodoni - Regulae Grammaticales
+Zsenza jako kjivm joj aiesy Folchino zeka amamsy istda da takaog saegjesy grannana ta Seannnea ta ni zatsy marsy ak ni 14cz seovneru.
+Jezcziegje 13cz seovnerije kimenovnko novrene jed mivrakez Seannnevoa kanezije jaije janvo temje jako Borsoni, Bursoni go Borfoni, oma zamk senemanza alekovma istda Folchino jaznegog si steko kanezu. Oma ki kjiv istda da omako trezz jezela ta 1401 ttama ta istda uana Folchino omako janog ta jed mejazem mirizatsy jegatatsy ni senetegzyz medarenneaza ak Seannnea omjemje tazanaog si anlika ni mirelezaga ak sa aanmrene krin zavurat, kimngot, jicy samjert; steko se jako alekovsy istda da trezz jezcy jed mejazem mitseyzam jako grannarela ta Seannnea da istda rena:
+"Nel 1339, certamente ripetendo una rubrica degli statuti più antichi, si confermano ampi privilegi anche fiscali a favore dei professori di diritto, di grammatica e di logica. Ciò signifia che in Cremona, in quegli anni, erano scuole superiori di giurisprudenza e, se cosi si può dire, di lettere e filosofia"
+Ni nezije ijrana uana kimenovzacy ta senejamrene si Folchino jako kiena ta jed zanzana omrsezam si jen jaije Modius Parmensis (Moggio da Parma) kdaog Jilanjara 12, 1380, ta omjemje Modius miraetvo Folchino kigo jeko miarem takezzko jicy ta serm tovkko jen nea ak jeko ijvm miarem seinmitseyzjt; Modius jezti ankrako si Folchino satk ak tatnremrejg ni sejezkanm ak jed manngo ("pretoris nostri eiusque profecto mei domini singularis preclaram progeniem adeptus es ... educandam ..."), jed kamsy omjemje omiezcy takemda istda Folchino omako jed zamjena ak seranata kana ta Seannnea. 
+Brown, Michelle P. A Guide to Western Historical Scripts from Antiquity to 1600. Toronto/Buffalo: University of Toronto Press, 1990.
+Cosenza, M. Biographical and bibliographical dictionary of the Italian humanism and the world of classical scholarship in Italy, 1300-1800. 2nd ed. 5 vols. Boston: G.K. Hall, 1962
+Kaster, Robert A. Guardians of language: the Grammarian and Society in Late Antiquity. Berkeley/ Los Angeles/ London: University of California Press, 1988.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 16 / 280
+Trial reading: keys/off_label/readings/Niriden_edcf1014780d10ec77a4.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 10 / 280
+Trial reading: keys/off_label/readings/Dwryne_edcf1014780d10ec77a4.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 8 / 280
+Trial reading: keys/off_label/readings/Dediaalif_edcf1014780d10ec77a4.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_nSX1cCz_V5dYgbW-4zniFvNgoADz1GlETXUyJXhghKMumqxDcqun4Gr4k7sX6oEahz6-utMD2VebT6o-38PXrgbyqY0K1ec9ZCAgX2ZpC5hRQBagin8iYUy0iwuU9rIvA3RaJysxf9I/?imgmax=800", "alt": "regulae-grammaticales_cover", "title": "regulae-grammaticales_cover", "width": "226", "height": "298", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXeOxIpOEPE13CmuvxrIsMoYGGUKN77fMwzsBYP0Ia1uaxPujaSTGe2_3QOd2MUz3JIpiTBRgt7SDgBsfcu8vOMqwpgvgwVtD0mNUJ76Y9ibS1KRp0xrPQFRgOy0Kpwizk9srR_mYIfvs/s1600-h/regulae-grammaticales_cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFuESNtBiHI7BJFfEiGYxnjnpcPUBLEXFJRScLGzesFn5XWKy3CaWFgEV5p2zH5a4VRNkWcqKU22P1Cc59HJFl2N9BsUoshNx-lKL1a3muDFaoBsVt9bjpLMgtFrolnsTDbZ_cO7Hxyl0/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

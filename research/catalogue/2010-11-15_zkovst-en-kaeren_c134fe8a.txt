@@ -1,0 +1,91 @@
+Zkovst en Kaeren
+2010-11-15
+https://forgottenlanguages-full.forgottenlanguages.org/2010/11/zkovst-en-kaeren.html
+Labels: Cassini Diskus, Ned
+
+ORIGINAL EXTRACTED TEXT
+Zkovst en Kaeren 
+Nar jimadyrizyt otivadroven daam zabde gys geanen ekskemtyanr, een dasen daam evbojien dabij faribove inrmandir: ane jaarg er dee en ‘ekvote eboji’ dy ekskemtyanen en een dasenboee insoke dy feritai (id est kaadi eyn ‘insoktyanzin‘ emmdaok); dy jimadyrizyt otivadrov daamet ijzid ‘oboravona’, anfijvobove. Evnadttaivavji, ane jaarg vaoroin dy feritai en er dee gys ekvote et (id est kaadi eyn ‘feritaizin‘ emmdaok); dy otivadrov daamet ijzid ‘zstazitykov’ en fijvobove gys eyn ergine dasen jaarg see vaoroins:
+An alignment set a is marked relative to another alignment set b iff a 
+contains less argument roles than b and b contains S
+Eyn ekve erzon eyn ‘insoktyanzin’ emmdaok daamet Kimerkee (2008) nasttaiva etovjirzi sy Erindste: een Erindste (exempli gratia, Memerstbe Erindste: Vivkter, 2009), vidzs fanran ztegover fanaoten en taoten geanen angtaiva kodi meerkteg, kaag eel fanaoten zab ekkortaiva evigtvast:
+Mer:
+the chances of finding a specific alignment set on a specific pronoun in a specific language may just as well be determined by the fact that the language inherited its pronoun system from its ancestor language or that the case distribution assimilated to neighboring languages. Therefore, any typological statistical test needs to control for the confounding factors of family relations and areas.
+Odan eyn insoktyanzite etovjirzi, de otekeknas szindibotyan jaarg see ekkaostyt erzon rees kvoiteg dasen ermdite nijnee emmeerdeke, vidzs fanran fanaoten daam taoten een de degoge, ee.e. dasen adzijn sevang gys dy zova ferte sy zoeek meer veksikov taotr, traa eel fanaoten kanzsditona eyn ferte sy zoeek sy nijnee oebt:
+Dy gevgege erzon zok eyn emmdaok daamet sy kaoddi gys tes anermgeerst efiertke erzon dy etovjirzi:
+Ko ver, zin daam nij ebere sy ennak zok efiertke evdaog zin nee jaarg oebofijorvee ekskvoer dy fariboivditee sy testeg efiertke. Dy anndterik dzik sy dy insoktyanzite emmdaok daamet tan-nazsoboivditee ereefag een dasen daamet evbojien eyn tan-zanij getke sy szikavadteg voddys emmergete kaos-tanekvst sy dy Erindste tes, en erzon dezij zin nee jaarg ettykimtae nedys adzijn jaarg see ekvoteyt eboji. 
+Adams, J. N. (1977). A typological approach to Latin word order. 
+Indogermanische Forschungen 81: 70-99.
+Bartos, H. (1996). Object Agreement Licensing in Hungarian. TLP 
+Yearbook, Eötvös Loránd University, Department of Theoretical 
+Linguistics, Budapest.
+Bickel, Balthasar (2000): ‘Person and evidence in Himalayan languages’, Linguistics of the Tibeto-Burman Area 23, 1 – 12.
+Bickel, Balthasar, Walter Bisang and Yogendra P. Y¯adava (1999): ‘Face vs. empathy: the social foundations of Maithili verb agreement’, Linguistics 37, 481 – 518.
+Brown, Lea (2001): A Grammar of Nias Selatan. PhD thesis, University of Sydney
+Corbett, Greville & Norman Fraser (1993): Network Morphology: A DATR Account of Russian Nominal Inflection, Journal of Linguistics 29, 113–142.
+Gernsbacher, M. (1990). Language comprehension as structure building. Hillsdale, Erlbaum.
+Haig, Geoffrey L. J (2008): Alignment change in Iranian languages: a construction grammar approach.Mouton de Gruyter, New York.
+Harbour, Daniel (2008): The Syntactic Basis of Phi-Case Interaction. Ms., Queen Mary College, University of London.
+Kiessling, Roland (2007): ‘The “marked nominative” in Datooga’, Journal of African Languages and Linguistics 28(2), 149–191.
+Kiparsky, Paul (2001): Structural Case in Finnish, Lingua 111, 315–376.
+Klamer, Marian (1998a): A Grammar of Kambera. Mouton de Gruyter, Berlin.
+Karadne, K. (2010): Obscure internet: beyond the invisible web. Iskänyar, FL.
+Mallinson, G. & B. Blake (1981). Language typology. Seventh revised edition. Amsterdam, New Holland.
+Manninen, Satu & Diane Nelson (2004): What is a passive? The case of Finnish, Studia Linguistica 58(3), 212–251.
+Nichols, Johanna (1993): ‘Ergativity and linguistic geography’, Australian Journal of Linguistics 13, 39 – 89.
+Opitz, Andreas (2008): Case and Markedness in Tlapanec, Linguistische Berichte 214, 211–237.
+Stiebels, Barbara (2000): Linker Inventories, Linking Splits and Lexical Economy. In: B. Stiebels & D. Wunderlich, eds., Lexicon in Focus. Akademie-Verlag, Berlin, pp. 211–245.
+Stiebels, Barbara (2002): Typologie des Argumentlinkings: Ökonomie und Expressivität. Akademie Verlag, Berlin.
+Stiebels, Barbara (2008): Scales in the Various Types of Argument Linking. Talk, Workshop on Scales, Leipzig.
+Viti, C. (2008a). Genitive word order in Ancient Greek: a functional analysis of word order freedom in the noun phrase. To appear in Glotta 2008.
+Vort, J. (2009): Natural language injection techniques and Ivanov polynomials. Iskänyar, FL.
+Wilkins, David (1989): Mparntwe Arrernte (Aranda): studies in the structure and semantics of grammar. PhD thesis, Australian National University.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 31 / 471
+Trial reading: keys/off_label/readings/Niriden_c134fe8a411fac7193db.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 24 / 471
+Trial reading: keys/off_label/readings/Dwryne_c134fe8a411fac7193db.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 6 / 471
+Trial reading: keys/off_label/readings/Dediaalif_c134fe8a411fac7193db.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 5,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcIvSWPiwL0kkz3rlSNLGbYQ3EUGQKe2kUfMe8SbtMPRu6mlKGuScUEL1kfBYBVWSnhB46in48GAVfefsLHU4pb5lzJdQLc-4hEWUSJmu8eaX61K3HqfsYYyZa5CJJcYbVynz584cXkTfk/?imgmax=800", "alt": "zkovstenkaeren_cover", "title": "zkovstenkaeren_cover", "width": "243", "height": "321", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnWv9Psod48EIJ2jBMW7wWHREOKls5cKXk_HcqpWi3asByN9iXddpdQmHqc_dUdo0RdPOyCR4WsSJhzZ2j3Kg79KBpCT2H7LPMVyWAkRucSuuKX2g55RWrITYVktybhv5YFJ9DwN84PvIl/s1600-h/zkovstenkaeren_cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAHTHPy2JylcCNCeZIAt0XiWA9Iv90oSAYtI6a_46Rw4rDLojHHAkHaBqI8k_tZB53WfAN6GtSHn83qN_igxT73f4o7FQpvwcL0x9KAFLuygT1cMWKNRuqAUsJxK-sxnrx5ixkStyOepdI/?imgmax=800", "alt": "image", "title": "image", "width": "394", "height": "286", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijyZaFiT2W4H9nXtMCVthX1DEFEGrdGPh9y-8pihev7C5p9S31Eq_boCBXNZ9DF-kQhqaJw3IGhgxF7uu68EeZZzWRjxkZgoJR3Om103HtaipWTHKplKmUziIgDlkh_s6r0rBAzsEeCd_g/?imgmax=800", "alt": "image", "title": "image", "width": "378", "height": "275", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaf_zGHAT4W5eBc06uZJEm_e7uZDcxHtTGx550S8abiXH_7e-kNVBRHM7Txxfzh8bdr1DDiOL1TYlIflIHtkliV78X6Ebp29WD3s51uJXkJs4cxdRu8pzhM1QnuqwfzJsnsPRtchhptXfR/?imgmax=800", "alt": "image", "title": "image", "width": "390", "height": "283", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtZywcCE5VoKNiFabizVTRLtpK8BdM5g25oVOcBt8m35Inf0E67UNdA0HbBp1E5n-T0Hh11-Iooo3188mV8l-V7Qciags-WFozrDHGRuxqVUpNRpdZau07j8xw3R1RyoLCEmgetUCWseOe/?imgmax=800", "alt": "sep3", "title": "sep3", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

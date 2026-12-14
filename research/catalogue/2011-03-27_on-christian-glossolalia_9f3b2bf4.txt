@@ -1,0 +1,86 @@
+On Christian Glossolalia
+2011-03-27
+https://forgottenlanguages-full.forgottenlanguages.org/2011/03/on-christian-glossolalia.html
+Labels: Glossolalia, Loglosia, Ned, Philosophy of Language, Phonosemantics, Religion
+
+ORIGINAL EXTRACTED TEXT
+On Christian Glossolalia
+De saak etovjizst dy zoeek sy datgoe-rmeokanen een dy zova medetan dasen eyn tegozite etovjizst eyn zaeigde degoge. Et ankvoeren eyn fanetyk en didetyk anvastzaji, en erkdibost etze farasik en ferovtegozityk vetaoinr. Dy szikaoddi daamet sifiers steeak otditen sy zoeek er daog ekkgen, djid, angerttai en fodir. 
+Dy sinta gaom ditdiv jaarg menik see sifiers steeak zobogdaomen er daog fanavagikov vetaoinr. Et kanrzinen sy zjivobovst meoer om sy kanrandenen en fabeven dokge voiz dy zoeokan taiva degoge aer eyn zaeigde degoge ketabde gys i, niair meok inmetytyan, evditantai, en djiva. Abevad, dy zjivobove sdteg jeaanet nij vov steeak zasr, evade daog ane genen dy veevteg dasen zasen daam faagees evadgteg:
+The use of glossolalia has psychological functions - it signals the transition into a new state, like an initiation rite; it serves as proof validating the individual's baptism of the spirit; it indicates man's "yielding to God" and results in peace in the face of incomprehensible fate; but it also is a mode of self-assertion.
+Traa degoge get kaotiktai meer etze votktyan, een dasen daamet nee vadeteg gys ansifisov sdtegen sy zjivobovst een gvaravovio. Dy indibovdeke gys inov degoge daamet zomanvikiov: "Dit daamet vadbov segefijs dasen kanrzinen sy orteg eyn kannote tboan sy kanrandenen en fabeven een eyn vidityt tboan sy zjivobovst dasen een dodde daam zagdeizyt steeak vergan otditen dasen daam dokge emerte en inerddegyt fiosagdtaikovee niair feritaien een fitk, favova, zoeyt en annatrditji". 
+Daamet "anvee eyn vokoer sy degoge, evdaog ek tyvaen eyn vadee gaas ane anerded". Voaast daamet nij " zoekivade sy de degoge ereefag daamet noadeer annadtovee zagdeizyt as nee zjizsetaikovee invtayt gys dy zavs mede fankeivar":
+Many theological arguments have been adduced for or against glossolalia to prove or disprove a variety of positions without first establishing the facts, that is, a clear definition of the behavior. Samarin has given us a scientific analysis without bias. His findings should be a first step in any discussion of glossolalia.
+Voaast gvaravovi get vadeteg gys dy zoeokan; dy vadeteg daamet een dy ere sy eatyanen (jaji, kankant, etksienji). Doen dy ervtediti givade een de saak erzon gvaravovi daamet dasen sy eyn "vadetegvsten aag fanavagikovee sdoknoins de onnaddeke, sevievas rees dy zoeokan gys see eyn inov degoge aag seerteg nee zjizsetaik indibovdeke gys ennak taodov degoge, vifteg aer eros":
+Since both semantic features are absent from glossolalia, it seems self-evident that a pseudolanguage is not included within the bounds of meaning of the Greek term glossa. This conclusion should be plausible to those who subscribe to the traditional Lutheran doctrine of verbal inspiration, with its insistence that every word of Scripture is inspired and that the words of God are not used carelessly or ambiguously.
+Eel fiosij - degogst niair gvaravovik vetaoinen daam kaan anerded. Eenaag finnang gys see kaotiktaiva en zomanttaodov-zoidditzi, Geditide Faasaa, Denadi kovn, zoevr, ankdentair, vadbov geden vwek daam ferte sy dy oekkovn. Oedyden meoke nee zok kvoi - kivsinde odi dit; daamet eyn angdaom zigtov; et futt geanen eyn vosik votktyan; eyn vervas odien et nar dovkteg gys ze kab ereefag sy jeaanet nij odanzsen Gegvzi; eyn fijoen Somtyzs odien et erzon zbeerteg; daamet vaong een se-boam jozz, en een vovoboist. Dezij anzsdekst daam essokyt gys zab "dy zaovditee sy gvaravovio". 
+Lingva Ignota: glossolalia id xenoglossia? FL141209 - 2009.
+The Evernew Tongue FL120810 - 2010
+Lingua Argentea – Lingua Aurea FL310710 - 2010
+Hockett, Charles F. "The problem of universals in language". Universals of Language, Joseph H. Greenberg (Ed.). Cambridge, Mass.: The M.I.T. Press.
+Laffal, Julius. Pathological and Normal Language. New York: Atherton Press, 1965.
+Lowie, Robert H. "Dreams, idle dreams". Current Anthropology, 1966.
+Richet, Charles. "Xenoglossie: l'ecriture automatique en langues etrangeres". Proceedings of the Society for Psychical Research. London, 1905-1907.
+Sethell, Judith. "What language were you speaking in dreams last night?" Iskänyar Press. 2008.
+Samarin, W. J. "Forms and functions of nonsense language". The Linguistic Circle of New York. New York City, April 9th, 1968.
+FL-271209 The Structure of the Angelic Language in Tenga Bithnua
+FL-230310 Lingua instar fatum chymicum
+FL-150310 Confusio Linguarum - Liber Lingua Franca
+FL-280110 Erediol sankeass - Theodisca Lingua
+FL-141209 Lingva Ignota: glossolalia id xenoglossia?
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 29 / 388
+Trial reading: keys/off_label/readings/Niriden_9f3b2bf420298124a674.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 16 / 388
+Trial reading: keys/off_label/readings/Dwryne_9f3b2bf420298124a674.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 3 / 388
+Trial reading: keys/off_label/readings/Dediaalif_9f3b2bf420298124a674.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjW4ev35LEXg4LQWFK1kCACUUaLLG9rvp8MkCmfbRjQ_7e07CvX4gMzAd3U0Z0i2xYnQ1KElUBh9mnzapVQXpWMsI29DYFxeROFonQBeHlNSLtuAV6y1NGz-Pwx5QUs3SHMSgrzpPFcWsE/?imgmax=800", "alt": "On Christian Glossolalia Cover", "title": "On Christian Glossolalia Cover", "width": "226", "height": "397", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiS8YFlkwVPc4ZerNEDGkG5Y0PsBatKgPcjk2T_QaH1WxDDeMRtOJAWXZNC1Jvd5QFt9eJNgu4ZPOw6RjtM8DlN8f55Ua2Jq9aTagySRzlrs8NLTgUDwqPrvl3S0Nrpnq9uPLSTMnm9FZw/s1600-h/On%20Christian%20Glossolalia%20Cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTuD2og-ZdZLWyuZStJr9QBvJltMNI6JIt8aYngeoUfKF6xZKc0PMwPI3jfd-j9IsHy0DSsZptMLqtqG9lc03-tCibS8BDNdScdqkpH9adaICuO8XoIglniALoOI33pjk12d0pmH1tuJ4/?imgmax=800", "alt": "Cosyntax Cover", "title": "Cosyntax Cover", "width": "208", "height": "275", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg64adztlNzGZQG71sLPrsBpesT9SprYAKDPw9XD5g4x_rhkkSUyLJ_pLHSBdCFwyTQcTSBldhIIm-GFmjBVRxy5bF33FNruV18pjh2NOEJ9U9VD33oE7qoYYO6NE2yRUXaw12yHBhgPLs/s1600-h/Cosyntax%20Cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEja5ai6Ahxgmw3grrmUgaWiv7ItUzVisDFoYxnbcYjz4oMzIZ50J0JiBaBEhQzIl4yIDCCGwGiKkU9cEJLns6dAQJzjbUT4SqQuE29wHRfkC-3i1WVODUgZQFS5pfjFG8uuMQTBu-2oBEI/?imgmax=800", "alt": "secretlanguagesshomron_cover", "title": "secretlanguagesshomron_cover", "width": "218", "height": "282", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_-ZSFjkoyvzadWx39pFgUPgMjng3_z0nJPs1Ntc1sZk7iUIgS9oAX1_yf7bQvzEtbvYgWGY9MQHSjEgBuTN70Seav2visosmggT5_1_M86WZwthT2voYnW7vI_PlRlkBI47moe9kCexA/s1600-h/secretlanguagesshomron_cover%5B7%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSspQJftK8UP3JpH4wmo5PPAdcSZFodzd_kv_h4euOTYRYsMRdeTCejxjRqKMt0LqW0D6VHNP0AzR_TyCDas6zMUnFc7KlVc9lSvY81rPRxeIfXCwb5AIZTJ4M8IbI9K9K-xo0TqTOR7I/?imgmax=800", "alt": "sep3", "title": "sep3", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Churchwardens' Manual their duties, powers, rights, and privilages", "source_url": "https://www.gutenberg.org/ebooks/23476", "mode": "omit_a_an:raw", "aligned_word_pairs": 56, "consistency": 0.44, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/1bdeffff00ad34d48de29346.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23476", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Churchwardens' Manual their duties, powers, rights, and privilages", "source_url": "https://www.gutenberg.org/ebooks/23476", "mode": "omit_a_an:hy", "aligned_word_pairs": 56, "consistency": 0.44, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/4b36d63e8a4f20639771b432.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23476", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Modern cookery for private families", "source_url": "https://www.gutenberg.org/ebooks/72482", "mode": "of", "aligned_word_pairs": 52, "consistency": 0.3333, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/3228888d3d87c270ac223c9e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72482", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The skeleton key", "source_url": "https://www.gutenberg.org/ebooks/68628", "mode": "of", "aligned_word_pairs": 48, "consistency": 0.4545, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/e3b5265412f02f2230de25a7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68628", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The skeleton key", "source_url": "https://www.gutenberg.org/ebooks/68628", "mode": "ofhy", "aligned_word_pairs": 48, "consistency": 0.4545, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/bf2beced2b2b3d7d880c9fb7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68628", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Travels and discoveries in North and Central Africa, Vol. 2 (of 5)", "source_url": "https://www.gutenberg.org/ebooks/76317", "mode": "raw", "aligned_word_pairs": 46, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/ac64423b461d75c5cb3f09e5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76317", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Travels and discoveries in North and Central Africa, Vol. 2 (of 5)", "source_url": "https://www.gutenberg.org/ebooks/76317", "mode": "of", "aligned_word_pairs": 46, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/9beff36e551f2da2d31fe25c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76317", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Travels and discoveries in North and Central Africa, Vol. 2 (of 5)", "source_url": "https://www.gutenberg.org/ebooks/76317", "mode": "hy", "aligned_word_pairs": 46, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/348fd9efe72348ce91129cee.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76317", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Travels and discoveries in North and Central Africa, Vol. 2 (of 5)", "source_url": "https://www.gutenberg.org/ebooks/76317", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/3f21691f38e302cfb8d80905.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76317", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

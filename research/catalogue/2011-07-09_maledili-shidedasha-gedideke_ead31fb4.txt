@@ -1,0 +1,77 @@
+Maledili Shidedasha Gedideke
+2011-07-09
+https://forgottenlanguages-full.forgottenlanguages.org/2011/07/maledili-shidedasha-gedideke.html
+Labels: Anani, Bantu
+
+ORIGINAL EXTRACTED TEXT
+Maledili Shidedasha Gedideke
+Bysasala bidelami le fyrekale tedikeke tesheshale dikikele la zasekari "tedidasha bizasari fe Shidedasha dysashaka" gizyrame Gizalani kwo tadishasha la fikikani kalikale la le gweladale Sahara dadela fe le shasishili – rilikani midesheri sheshikele kwo walesheshi tadizami gwyseshan: 
+the alleged correspondences in sound and meaning are largely restricted to lexical items. The essentially probative evidence for genealogical relationship, namely shared systems or subsystems of a grammatical and paradigmatic nature, has not yet been brought forward in any convincing form. 
+Le mililasha tysyreri neshashari zedeshaka si sekedashi (nilikala, gwyrilame "velars", "implosives", zidalani telelami ani felasaka gizalili, nela rekidala, zeshaleshi zekishili shalishili ke le shyrame fe gwalikene zakidela, keshashene rikakela ani "labiodentals" ani gwyrilame rashalame) kakadeki sizikesha (zekishili gizalili fe gwadalala wyradasha ani kysekari nadadili), la syrizaka (rishelari wekasame tyredani "gwadileshi" ani "gwidalasha tilikeke"; rishelari wekasame tyredani "tilidani", "tikakemi", "tasizili ma dysashela" ani "tesheshale medizeri"; "feshashemi" tedalashi kizaseshi; zashasheme dadela nekalele relashili wasekeme sasysale ani radasheshi "intensifiers", "dikesheki" tedalashi zyrakesha). 
+Zyseshashi Greenberg bashakani la kishasaka lilideki shizedala bizasari fekilala dedidemi Gizalani dikizani ne redashani walasame gikadami tysyreri mekikaka fe le filelasha, zekishene radishene: 
+Lilideki gwedelene kishakashi fe le shasishili zedaseki ma le tekysesha ke sheshikele raladeki weshesha fe zekyremi tikizele rishyreme. Dashasili ne tadalari zyrale gedideke ma sheshikele zidademe fe shizedala rishyreme bidelami shikadasha ma ralilame fe le dysashaka. Tilideki gedideke zeshekeri shyrelili fe le Niger-Congo dysashaka, Songhai, le Zyrale fe Sudan meshilame fe le Macrosudan lekysari ani, la ne washideki wakikashi, le Weshysela meshilame fe Afro-Asia.
+1. Shidedasha Felysela Gwikishene Gelideke, Dasilemi, Sashidaka 2009 [129K] Oct 2009 
+...Gijanto Ne Gwidasari Lashekashi la Weshikani le Shidedasha Nasashani fe Welishale...Faces, Wakalasha Places" Gwedileri fe Shidedasha Felysela Kakalili la le Talekala nasashesha Maggi...Historic Nedaka IMLS 2009 Tekakame tyredani Shidedasha Takelame Tedesheke ani Bashysani Gwidasari Books... 
+2. Shidedasha Felysela Gwikishene Gelideke, Dasilemi, Wikekami 2006 [171K] Tysishani 2008 
+...Dynasts Isabel ani Fernando: Wakakele fe Shidedasha Wikishemi ani Tikalami Wekakili Sedadene by...Morocco nasashesha Madia Thomson Takelame Zyradashi, Shidedasha Gikakene, Neshidani Nysaleki nasashesha Daniel...Archaeology wa Falmouth, Zikasheki Gwidasari Wekyreki fe Shidedasha ani Zishelani Felysela Kelyraka Gwidasari Books... 
+3. Lefe Austronesia ma Madagascar ani wideshemi le Mizashele Shidedasha wizysari: ... [PDF-447K] Tysishani 2006 
+...Madagascar ani wideshemi le Mizashele Shidedasha wizysari: gilizeri the...Wideshemi Konferensa fe Austronesia Dysashaka X ani lysikeki... nasashesha shikadale "African populations". ...zidademe le dysashaka meshilele wideshemi Madagascar...wysideri gwaseshele le Shidedasha lalekani... 
+4. Shidedasha Kelyraka Center [23K] Apr 2011 
+...la aniwatu, ma Shidedasha dysashaka (Wolof, Kilishemi, Zulu... 
+wideshemi le bakidari fe Shidedasha dysashaka ma le fililesha fe Walekale...ledelami zyrishene “ethnogenesis” ani le byrikari...
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 26 / 382
+Trial reading: keys/off_label/readings/Niriden_ead31fb49eee48cf008a.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 5 / 382
+Trial reading: keys/off_label/readings/Dediaalif_ead31fb49eee48cf008a.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOiUG7p3v-1NnahBAKlswzYpOROJQx10DkjLelJ-ehrxUlU7oiSnil44wseAfOqCGhqAqZAPaTNmt9UZHy-wxhhO4Mdinmg57UCMBxFMAmGXMVP8rsk9LkCmHdXbzWbp0XRzrkuboOXQU/?imgmax=800", "alt": "Nuclear African Area Cover", "title": "Nuclear African Area Cover", "width": "213", "height": "375", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfMfU2C0EJwYV0GeEwn_YtfeV9b12lqckri4izvHdocdnEkdo_Xo4i05Kdkzrt8F2LDBMxe8dOxJy5GxudV9JPIAKQWicCLRrVrwvFsnTckDjBcO3oq_DG1p4x8orInT_AXGH8aHbi_8k/s1600-h/Nuclear%252520African%252520Area%252520Cover%25255B7%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKbscifnTEq9TmbQ_vb6AdCBcvrzd_GfXlchLuYBVMDAhlfx-FcAHa1V2G0HOhdvCaon5K9nDKBIK75_kIiXabqgwjOMTkXr-OYCfP3-hfP9yajH2Zj-g5TYa9b3FThAB3xArlhtvr0sg/?imgmax=800", "alt": "image", "title": "image", "width": "102", "height": "84", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Probation", "source_url": "https://www.gutenberg.org/ebooks/76077", "mode": "hy", "aligned_word_pairs": 49, "consistency": 0.4444, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/edce9589abdc9e9d4cb6f6fe.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76077", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Shaggy Man of Oz", "source_url": "https://www.gutenberg.org/ebooks/56683", "mode": "of", "aligned_word_pairs": 44, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/ab0991c7ef103c61f057a5cd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:56683", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Shaggy Man of Oz", "source_url": "https://www.gutenberg.org/ebooks/56683", "mode": "ofhy", "aligned_word_pairs": 44, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/f4244d1c0013ab27cf5712d0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:56683", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Wild Beasts and Their Ways, Reminiscences of Europe, Asia, Africa and America — Volume 1", "source_url": "https://www.gutenberg.org/ebooks/3657", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.3333, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/59d67f6fea771d4db35c7c93.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3657", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Wild Beasts and Their Ways, Reminiscences of Europe, Asia, Africa and America — Volume 1", "source_url": "https://www.gutenberg.org/ebooks/3657", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.3333, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/6781d3755153ed5487e2a1d3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3657", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Old Willow Tree, and Other Stories", "source_url": "https://www.gutenberg.org/ebooks/31167", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/ed6a927b3fd37ec3bb30273d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:31167", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Old Willow Tree, and Other Stories", "source_url": "https://www.gutenberg.org/ebooks/31167", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/e62f9fb874d047821481f694.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:31167", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Old Willow Tree, and Other Stories", "source_url": "https://www.gutenberg.org/ebooks/31167", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/da02ee5b803f54c0cc192e8f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:31167", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "How Jack Mackenzie won his epaulettes", "source_url": "https://www.gutenberg.org/ebooks/68888", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/724d800df4b3b54cdd1d12c9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68888", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "How Jack Mackenzie won his epaulettes", "source_url": "https://www.gutenberg.org/ebooks/68888", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/598c87ea1811d621641a0d91.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68888", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "How Jack Mackenzie won his epaulettes", "source_url": "https://www.gutenberg.org/ebooks/68888", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/08c4080441fedfadd089a6d6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68888", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "How Jack Mackenzie won his epaulettes", "source_url": "https://www.gutenberg.org/ebooks/68888", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/4948092e9f11cdf6ed2ae641.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68888", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "How Jack Mackenzie won his epaulettes", "source_url": "https://www.gutenberg.org/ebooks/68888", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/581ccebfdab65ef1e2f138c2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68888", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "How Jack Mackenzie won his epaulettes", "source_url": "https://www.gutenberg.org/ebooks/68888", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/bc95332bbe1c081e4b90e076.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68888", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

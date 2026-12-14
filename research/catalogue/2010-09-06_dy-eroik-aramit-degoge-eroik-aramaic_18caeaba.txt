@@ -1,0 +1,74 @@
+Dy Eroik Aramit Degoge - The Eroik Aramaic Language
+2010-09-06
+https://forgottenlanguages-full.forgottenlanguages.org/2010/09/dy-eroik-aramit-degoge-eroik-aramaic.html
+Labels: Elyam, Ned, Semitic cryptolect
+
+ORIGINAL EXTRACTED TEXT
+Dy Eroik Degoge
+Dy Eroik degoge daamet orovee zobosifiers steeak viva szitytkte gedir: 
+Etkigen, Avikiov, Meissve, Tae en Meaerdt. Meaerdde anvazsigtazaen jeaan nij egine otdeiaorvee ver dy sifziien en zobosifziien sy dy Eroik degoge; dasenet odanzsenobove. Nein, zin avan dy sdoknoin ekkemnas rees dy meojzaditee sy dy degoge ekanner:
+the Assyrians in Iraq and Syria have suffered the influence of the Arabic language; the Jacobite Assyrians, the Syrian-Antiochians and the Assyrians of Southeastern Turkey have suffered the influences of Arabic, Turkish, and Kurdish. But it would be convenient to explore this aspect of Aramaic and produce a more accurate and authentic description of the current linguistic situation of those dialects.
+Dy szioginevasten oevas dy sifziien sy dy vozs gedi, Meaerdde Eroik, daam mezae vinkogen. De vokte daamet tandibonas gys dy zkerkditee sy zoekivik anvzatai mees dy vier ferienee sy edtik gaomen zoeokteg eyn vier er dege sy sioveknen vwek daam dogte niair medee vadebzasr, stemekiovee voiz Eroboik, Fanride, Kodszi en Dodkzi. Futt dezij vaos vigeers degogst, dy zijlij eemzandete daamet Eroboik, vwek get dasoee sekava dy fetekimov vasi sy kaotiktai ek kaag vevaven sy vive een dy Meissve Eozs:
+The Turoyo dialect is not only spoken in Tur'abdin, but also in other localities occupied both by Kurds and the so-called Syrians, that is, the Eastern Christians that live in Midyat and its vicinity who are still not in communion with Rome. To these can be added the Protestants of Hassana who use a dialect which is, phonologically speaking, very close to Turoyo. Not far from these places exist other populations of Neo-Aramaic speakers that escaped from the heavy pressure put on them both by the Turkish government and by the Kurds. Among such populations are those of: Harbul, Bespen, Mer, Ishshi, Geznach, Beznaye, etc., who are called Assyrians (Atoraye) or Chaldeans (Kaldaye).
+De vadeen dta, evade eangzs Eroik zoeokteg gaomer, nijnee taiva degoge daamet gosovee varteg gaong een etze sdoggve niair Eroboik. Dy meaerdde Eroik sioveknen daam ste findidvas dasoee een dy ingi ketabde dezij sojien meer Kodszinde, dasen zi, een Zaod-eozs sy Dodkeji, Zadydde Eedok en Zad-eozs sy Zjidio. Neesd een Eedde, sad dy Jeben en dy Erjidideen zoeok Eroik. 
+Dy Jeben geanen ek loe ge dy gaas zanote gys in-stnobovzi dydivaen een Zidoev; traa dy meojzaditee sy dy Erjidideen kantytoe gys stanve gys meotenote nijnee eerstditee een eksive, vwek jeaanet nij evbojien fandit nijnee gys zagdeize dydivaen en doen faana nijnee eer kovnoin, zigerdee en, eboava ev, nijnee degoge. Meer zin ansiktayt eboava dasen Eroik sifieren steeak viva meojza fanijser:
+It has always been quite challenging, as the author admits, to classify the dialects of Modern Aramaic both geographically and linguistically because of the regional and linguistic overlap.
+Een eok sy dezij fanijsr, szitytkte sioveknen ekszite ekkzasteg gys dy edtik gaomen dasen zoeok dy. Meer zin ansiktayt eboava dasen Eroik sifieren steeak viva meojza fanijsr. Een eok sy dezij fanijsr, szitytkte sioveknen ekszite ekkzasteg gys dy edtik gaomen dasen zoeok dy.
+BERGSTRÄSSER G., Introduction to the Semitic Languages, Winona Lake 1983.
+CANTINEAU J., Le Nabatéen. Grammaire, choix de textes, lexique, 2 vols, Paris, 1932.
+CARSON L., Mahlosh Language and the Unknown Aramaic Cryptolects of Turkey, Iskanyar, 2005.
+MACUCH R., Grammatik des samaritanischen Aramäisch, Berlin 1982.
+RODGERS J., The Subgrouping of the South Semitic languages, in Semitic Studies, in honour of Wolf Leslau, vol. 2, (ed. KAYE A.S.), Wiesbaden 1991.
+ROSENTHAL F., Die aramäistische Forschung seit Th. Nöldekes Veröffentlichungen, Leiden 1939.
+SOLOMON, Z. S., 'Pronouns and Pronominal elements in Assyrian Aramaic', in Journal of Assyrian Academic Studies XII/2 (1998).
+ULLENDORF E., Comparative Semitics. Current Trends in Linguistics, vol. 6: Linguistics in South West Asia and north Africa, ed. SEBEOK T., (1970) 261-273.
+YARDENI A., Textbook of Aramaic Documents from Ancient Egypt Newly Copied. Edited and Translated into Hebrew and English, 3 vols. Jerusalem 1986-1993.
+YILDIZ E., 'Los Arameos: sus orígenes, su ubicación geográfica y su lengua', in Helmantica 51 (2000).
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 20 / 402
+Trial reading: keys/off_label/readings/Dwryne_18caeabaacd1595e8809.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 17 / 402
+Trial reading: keys/off_label/readings/Niriden_18caeabaacd1595e8809.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 6 / 402
+Trial reading: keys/off_label/readings/Dediaalif_18caeabaacd1595e8809.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjt5BQPfpu07jfL_zYxmqmsxDVgIYwXD3Cy0qB0nAmWvK3tuQslYF77N2uJYOo3yJbc4ly0ojSVpzbO-mCOJVK4ASYY0ebedMv8dnYANSjYk6cwI1TewwAzgKk9yPwhtI_LAFMTt9PjrQ/?imgmax=800", "alt": "eroikaramit_cover", "title": "eroikaramit_cover", "width": "251", "height": "329", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGn0OzkzC7Nq3jEojn_1EVeVgdbVU5mgmmnrBJagkANP-p5fsUpdSPZwDjj3C-ZTiohbAm_wcSrqdQ11YRWzMeXWbUnFq3P677dWkbIcAXgNJ3Dy0zqPwhN_O0yUGjdZrRG731pACINA/?imgmax=800", "alt": "sep3", "title": "sep3", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Brooklyn murders", "source_url": "https://www.gutenberg.org/ebooks/73716", "mode": "hy", "aligned_word_pairs": 56, "consistency": 0.3889, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/c0762e46ccd84495d55ad967.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73716", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Brooklyn murders", "source_url": "https://www.gutenberg.org/ebooks/73716", "mode": "ofhy", "aligned_word_pairs": 56, "consistency": 0.3889, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/b3f704e6c3ed2fd610b86c09.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73716", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Brooklyn murders", "source_url": "https://www.gutenberg.org/ebooks/73716", "mode": "omit_a_an:hy", "aligned_word_pairs": 56, "consistency": 0.3889, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/f0eb8e03b61afe03dbeef5fa.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73716", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,134 @@
+Forgotten Languages, 2009–2011: an exploratory reading pass
+
+The early archive yields reusable partial word keys and specific donor texts.
+All 1,158 posts now have an individual catalogue entry. This pass checked
+connections in 54 posts, including 51 without a source entry in the old diary.
+Those are source or identifiable-text connections; complete literal translations
+are still missing for many posts.
+
+2009: 68 posts; 13 checked here; 13 previously unnamed posts newly connected.
+2010: 406 posts; 14 checked here; 14 previously unnamed posts newly connected.
+2011: 684 posts; 27 checked here; 24 previously unnamed posts newly connected.
+
+Start with catalogue/INDEX.txt. Each entry leads to a readable post record with
+the original text, source comparisons, partial-key readings, image/OCR paths,
+and remaining work. catalogue/ledger.json preserves the structured version.
+
+What became readable
+
+The 2009 recoveries come from six modern linguistic sources. Eight posts follow
+James D. Williams's Teacher's Grammar Book. Others follow Lunt's Old Church
+Slavonic Grammar preface; Láng's Unlocked Books publisher description; Bod,
+Hay and Jannedy's Probabilistic Linguistics preface; Leudar and Thomas's Voices
+of Reason, Voices of Insanity introduction; and Roger Blench's Orim paper.
+
+The Orim result is especially interesting to follow. The encoded source itself
+discusses language camouflage through lexical substitutions while preserving
+the primary language's syntax. That gives a concrete mechanism to compare with
+the measured word correspondences. It does not establish that the blog's
+authors followed that particular paper as a recipe.
+
+In 2010, eleven posts connect to Éliphas Lévi's Magical Ritual of the Sanctum
+Regnum. The familiar Tarot titles are pointers into a longer source sequence.
+The Priestess was held out of fitting and independently checked against the
+scanned chapter. This key's height/eight and pronoun ambiguities are preserved.
+There is also a Lord's Prayer passage, for which the exact prayer-book edition
+cannot be inferred, and an Armenian Poems fragment containing Bedros Tourian's
+biography and the opening of Little Lake. The Magic Mirror connection covers
+Latin-script encoded paragraphs; alternating Arabic-script parallels are not
+silently counted as independently decoded.
+
+The 2011 recoveries include missing Kybalion sections; Norse and Ananzi tales;
+Jacobs Celtic stories; Tatian's Address to the Greeks VIII in Drizzel; two
+sections of Garnett's Twilight of the Gods; Lang's Goldsmith's Fortune; and
+Thiselton-Dyer's Superstitions About Women. The frozen Kybalion-derived key
+located Drizzel before a separate source comparison recovered 387 word pairs
+and 92/92 known test identities on disjoint punctuation stretches.
+
+Two Yunacalr aeg Yanacalr copies are Munachar and Manachar, with their distinctive
+cumulative raspberries/deer/hound/water/flag/axe/rod chain. The older Anna St Ives
+and PG50855 candidates are retained as provenance alongside this correction.
+Where the same Jacobs story appears in multiple editions, the catalogue names
+the source family without manufacturing a unique edition attribution.
+
+Why the keys are useful
+
+Keys were fitted separately, then tested with duplicated or overlapping source
+intervals held out together. On known words in those held-out ranges:
+
+Dediaalif-tag-derived key: 20,432/20,695 identities correct (98.73%);
+                          20,695/23,597 test tokens known (87.70%).
+Niriden-tag-derived key:   48,642/52,141 identities correct (93.29%);
+                          52,141/54,838 test tokens known (95.08%).
+Dwryne-tag-derived key:    5,678/6,288 identities correct (90.30%);
+                          6,288/7,823 test tokens known (80.38%).
+
+These describe lexical transfer conditional on independently selected source
+positions, not accuracy on every word of the archive. Unseen words remain
+bracketed. Ambiguous predictions and their alternatives are saved.
+
+All three frozen keys were also tried on every post: 3,474 applications. That
+found useful off-label readings, including the Armenian, Lang and Thiselton-Dyer
+connections. Some apparent cross-key transfer comes from mixed training:
+two chapter-3 copies labeled Dediaalif contain Dwryne-form vocabulary. The
+frozen key and its original results remain intact; that component is documented
+in keys/off_label/mixed_training_component.json. Labels alone should not decide
+which key is tried next.
+
+The 538-form Ladd key has partial views for all 89 Ladd-labeled posts. Its 11
+fitted posts are identified. The key independently helped check the later Bod
+and Blench connections. Splitting an attached initial s' article was necessary
+for several source matches. The 778-form cross-book Weddag key supplies further
+partial views, with modal predictions and all lexical alternatives retained.
+
+There are 388 posts with nonzero predictions from the primary family keys,
+ranging from sparse fragments to substantial readings. Separately, 2,969
+nonempty off-label trials remain available as exploratory views; incidental
+word overlap does not by itself establish a reading or a donor.
+
+Search coverage and the remaining gaps
+
+The broad pass searched all 25,131 existing loose-text books (8.85 GB), all
+1,141 files in the earlier source cache, and 17 selected additional early
+donors from local parquet rows. The loose-text scan completed with zero source
+read errors. Its 31,854 candidate records are retained as search hits, including
+weak coincidences and reversed-post controls. They are not decode counts.
+Newly obtained donor texts were followed separately and searched across the
+date slice. The standard search used six source-token variants; none is assumed
+to be a universal grammar of the blog.
+
+The 1,141-file cache was also rerun after learning Ladd's attached-s' boundary;
+that run produced no additional source/post pairs. The entire 25,131-book shelf
+has not been rerun with that new target boundary. The normalized table and
+scripts are saved, so this is a concrete continuation rather than a lost rule.
+
+The archived HTML contains 2,259 image occurrences. For 2009, 81 public images
+were downloaded and OCRed; one unsupported non-network reference was preserved.
+Only the first seven were visually checked in that sweep, along with the
+relevant donor PDF pages. All 18 image assets in the 13 remaining text-empty
+2010–2011 posts were then downloaded and OCRed. The first NAN folio was also
+visually inspected. The manuscript-style and invented-script pages remain
+transcription problems; OCR output is saved as a lead, not a translation.
+
+Several unverified cover and bibliography leads remain in the catalogue.
+The useful next work is to follow coherent frozen-key phrases into new donors,
+extend those keys across other passages, and transcribe the image pages well
+enough to test their words or punctuation. There is no imposed confidence cutoff
+that silently deletes a lead.
+
+The original archive, earlier diary and earlier fingerprint table retain their
+starting hashes. Existing experiments were not resumed or modified. No model
+inference, paid API, external publication or service changes were made. All
+scans and OCR workers used in this pass have finished.
+
+Useful files
+
+catalogue/INDEX.txt — chronological starting point for every post.
+catalogue/ledger.json — complete originals, evidence, views and remaining work.
+catalogue/verification.json — catalogue and path checks.
+inventory_leads/NOTES.txt — 2009 donors, Ladd rule, image sweep and provenance.
+keys/FINDINGS.txt — source-range holdouts and new family readings.
+keys/off_label/FINDINGS.txt — transfers beyond the labels and new donors.
+bulk/RESULTS.txt — complete shelf/cache search and Garnett/prayer readings.
+weddag/reviewed_source_connections.json — eleven Lévi source connections.
+provenance.json — final integration and preserved-input hashes.

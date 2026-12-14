@@ -1,0 +1,70 @@
+Translation shall cease...
+2010-02-10
+https://forgottenlanguages-full.forgottenlanguages.org/2010/02/translation-shall-cease.html
+Labels: Eddag, Philosophy of Language
+
+ORIGINAL EXTRACTED TEXT
+Zipf s law is a special case of Mandelbrot's law. We understand this, but we ignore how to apply this understanding to the understanding of unknown languages...
+Ne ineydamides arnaelidora ys rai nideyriel elnageyigi a' naaser, kenaws ineyn mikani arnaelidora (MA), aasbokielelyr nereyoneeyn sleykkdyreyel mageelang ys ne grimmireyn ys ne elnageyigdy nas ne neelidorasob vedwere ddem. Riser sna slnag-kagang ddee grimmireyn nas neelidorasob, slami mikani arnaelidora e ardeyn embelayr gidi-grovre mesag, weene ne gaiel areyn a' eleirs rram in elirgi inmaeynd ys arianang simbeldy ys inkkeyridi arnaelidora. Rai sleyk gidi-grovre iniraik areyn didodokiel MA, weene elnageyige nas inelognmred mageeleyn inne ineydamidokielelyr angeykes rram birieleleel karbari. E'nish, wark slieyn inela vere sdreges a' bravivoelodok node-didi iniraikee, mad ysdre voi arnageyker:
+This dissertation introduces and begins an investigation of an MT model consisting of a novel combination finite-state devices. The model proposed is more flexible than transducer models, giving increased ability to handle word order di ferences between languages, as well as crossing and discontinuous alignments between words. The linked automata MT model consists of a source language automaton, a target language automaton, and an alignment table, a function which probabilistically links sequences of source and target language transitions. It is this augmentation to the finite-state base which gives the linked automata model its flexibility.
+Ne elankes ineydamidi mageel wieyn kneides wog n'andredora ys elelang in vaos an gidigrovre MA. Bravivoelodok node-didi mikani arnaelidora slasdem, zoeli elomodeg an bawer, slivi daws slami badredoiel a' slervi ineyn ne raeyngidoraeyn ys MA slasdem. Ranode-didi aeknoreydy inne inddrikdovi vekieyi ddeyr kna ysdre asoeels veryr ekored brakdyang wosan in weelel-eyngerdaas nas weelel-neeirkees gamian. Mad node-dide MA inielokidoraeyn slivi embelaases arnageykereyn an rai rarm ur naaser. Ard areyn ne nideyne ys ddei gevokdy a' aogdelyr kaeybeli slaeyrki nas airged elnageyigi wargeyn vyr mena ys slangeli arnaodora. An dyreki sleyk gevokdy eyes ineyn MA slasdemeyn inne andreges aa kamvani elnageyigi nas arnaelidora mageeleyn anda rae.
+Ineyn wieyn gemradrideg, soeyn kaeybelang mikdy ne gonekd nebner edidora ys warg-arger go errekdy vedwere elnageyigdy reyodi gokeyeld, nas bady inggodoraiel kielelregdy rar ne nebner edidora ys inelognmred vedwere slereyrekdy ys warg, an birdokeyelir sai sid inne gokradaneyaey:
+the object of study is a two-dimensional information production process, i.e. where one has sources (e.g. journals, authors, words, ...) which produce (or have) items (e.g. respectively articles, publications, words occurring in texts, ...) and in which one considers different functions describing quantitatively the production quantities of the different sources.
+All functions can be reduced to one type of function, namely the size-frequency function f: such a function gives, for every n = 1, 2, 3, ..., the number f(n), being the number of sources with n items. This is the framework of study and in this framework we want to explain as many regularities that one encounters in the literature as possible, using the size-frequency function f.
+Power Laws in the Information Production Process: Lotkaian Informetrics
+Leo Egghe, Elsevier - 2005
+Stone Soup Translation: the linked automata model.
+Paul C. Davis, The Ohio State University 2002
+Towards a uni ed approach to memory- and statistical based machine translation. 
+Marcu, Daniel. 2001. In Proceedings of the 39th Annual Meeting of the Association for Computational Linguistics, Toulouse, France.
+Improved statistical alignment models.
+Och, Franz Josef, & Hermann Ney. 2000. In Proceedings of the 38th Annual Meeting of the ACL, Hong Kong, China.
+Compositional Translation.
+Rosetta, M.T. 1994. Dordrecht, The Netherlands: Kluwer.
+Stochastic inversion transduction grammars and bilingual parsing of parallel corpora.
+Wu, Dekai. 1997. Computational Linguistics.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 56 / 275
+Trial reading: keys/off_label/readings/Dediaalif_c7ebcb383d69137865c9.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 24 / 275
+Trial reading: keys/off_label/readings/Niriden_c7ebcb383d69137865c9.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 9 / 275
+Trial reading: keys/off_label/readings/Dwryne_c7ebcb383d69137865c9.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgc2nEKM3rKsVPfKvMHKEsVEXsiS04HPPQuakEcfFDBW7CRdFN2KKj8CVZYX4YWF18sRXioxznZN4ErHM2dnfZwbep409uI3VBpPQShJogPZpDFYK7zOhs4p_W3qK_KYfsFjkeJi0G8rF0J/s320/informetics_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgc2nEKM3rKsVPfKvMHKEsVEXsiS04HPPQuakEcfFDBW7CRdFN2KKj8CVZYX4YWF18sRXioxznZN4ErHM2dnfZwbep409uI3VBpPQShJogPZpDFYK7zOhs4p_W3qK_KYfsFjkeJi0G8rF0J/s1600-h/informetics_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

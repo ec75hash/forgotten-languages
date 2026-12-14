@@ -1,0 +1,87 @@
+Unlocked Books
+2009-12-05
+https://forgottenlanguages-full.forgottenlanguages.org/2009/12/unlocked-books.html
+Labels: Ladd cryptolect
+
+ORIGINAL EXTRACTED TEXT
+Wèng s' lèddlà aslàs, s'wesdèrn nrld dèensládèd s'inslíéwèblà aegwìk sjíendiwúk jìrmàs id immárdèd iz indí Wesdèrn yldìé: aegwìk wúzásòfy, opdiks, id fysóks, issa yll issa alkslemy, asdèdezágy, id débaslelúk leslek.
+S' balu gwítgadn s'sjíendiwúk id s'leslegwèl ys bzàréd. Akjìrwèng dí mámàlár záé, leslejíans ladd s'lèddlà aslàs yé dèeilud raedd s'art ladd leslek raedd leslejían skslools zágwèdèd raedd daèous lédèdemábadén aéas, deksl issa Napoli, Azinai, id Toledo.
+Iz ys jìmlin klùwlàdslà yt leslek ys làarlud id yt jídies slad skslools wésóglud dí dèaksl s'yrk arts. S'slólús jíty ladd Toledo. Sha eksùmplà, ys sò élùwlud sha raedd iz leslek dèeilúng skslools yt s'art ladd Toledo ys sylùnylius sem s'art ladd leslek.
+Undil wès nrk fudd UNLOCKED BOOKS, battlà slad gwíen klùwn agwet s'pláslí ladd leslek outsówé wésò leslìr jídies. Aeon lòènjílól aim ladd UNLOCKED BOOKS idda dí sódìadè s'delà ladd slíndèel eudelò issa aeon slíndèr sha s'sdìdy ladd leslek. S'auanr slelps kslart sha nizze slow s'wènslírs ladd yt yy klàèks, jìurdiers, id ulúddersóty lesdèrs inkzàwéd raedd wéir bagwíeèes lùt onat sjíendiwúk id ébasleous dèéadisòs gwét alsò dèxts éládèd dí s'wúeld ladd làarlud leslek. Wésò dèxts yé savo enbasdèd dí sòldde uesdions ladd baf , ywér wéy éládèd dí s'outjìlé ladd aeon illluss vaj s'léalúng ladd balus fudd olus lólm.
+Dèxts demlilud anslàls vaj dèenslètdèd s'éjílò sha aeon leslek mádion. S'auanr sláwérs leslegwèl dèxts yt jìuld raen gwíen usòd ifeshi lòekdidiolurs raedd ládè XV slíndìry slíndèel eudelò.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+Benedek Láng, Unlocked Books: Manuscripts of Learned Magic in the Medieval Libraries of Central Europe (2008), publisher description — 
+Status: source_identified_word_checked_partial_reading
+Source: https://www.psupress.org/books/titles/978-0-271-03377-8.html
+Evidence: inventory_leads/donor_evidence/256c061bc4cb2deb5617bfab.json
+Reading: None
+
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 184 / 253
+Provenance: inventory_leads/all_ladd_partial_readings.json
+[Wèng] the middle ages , the [wesdèrn] world [dèensládèd] the [inslíéwèblà] [aegwìk] scientific [jìrmàs] {and|with} [immárdèd] it into [Wesdèrn] [yldìé] : [aegwìk] [wúzásòfy] , optics , {and|with} physics , as well as alchemy , astrology , {and|with} talismanic magic .
+the line between the scientific {and|with} the magical was blurred . according to popular lore , magicians of the middle ages were trained in the art of magic in magician schools located in various metropolitan areas , such as naples , athens , {and|with} toledo .
+it was common knowledge {that|what} magic was learned {and|with} {that|what} cities had schools designed to teach the dark arts . the spanish city of toledo . for example , was so [élùwlud] for in it magic [dèeilúng] schools {that|what} the art of toledo was [sylùnylius] with the art of magic .
+[Undil] this work on [UNLOCKED] [BOOKS] , [battlà] had been [klùwn] about the [pláslí] of magic [outsówé] these [leslìr] cities . {a|an|do} [lòènjílól] [aim] of [UNLOCKED] [BOOKS] is to [sódìadè] the [delà] of [slíndèel] [eudelò] as {a|an|do} [slíndèr] for the study of magic . the [auanr] [slelps] [kslart] for us how the [wènslírs] of {that|what} day [klàèks] , [jìurdiers] , {and|with} [ulúddersóty] [lesdèrs] [inkzàwéd] in their [bagwíeèes] not only scientific {and|with} [ébasleous] [dèéadisòs] but also [dèxts] [éládèd] to the field of learned magic . these [dèxts] were all [enbasdèd] to [sòldde] questions of [baf] , [ywér] they [éládèd] to the [outjìlé] of {a|an|do} illness or the [léalúng] of [balus] on [olus] [lólm] .
+[Dèxts] [demlilud] [anslàls] or [dèenslètdèd] the [éjílò] for {a|an|do} magic [mádion] . the [auanr] [sláwérs] magical [dèxts] {that|what} could have been used {by|of} [lòekdidiolurs] in late [XV] century [slíndèel] [eudelò] .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 19 / 233
+Trial reading: keys/off_label/readings/Dediaalif_76ac5577bd0626aa7df0.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 12 / 233
+Trial reading: keys/off_label/readings/Dwryne_76ac5577bd0626aa7df0.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 9 / 233
+Trial reading: keys/off_label/readings/Niriden_76ac5577bd0626aa7df0.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 24,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/unlocked-books.html",
+      "title": "Unlocked Books",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpzOtotf19dyixc1GyUTDCNEFybiDQcpKeljzHdjNMqQ5PBHM5-YXVMs_aeATQoGJIJ-gqW3c4XmfTnYz_IJizt0MsqnMV3vC50akAmKE2tlb4TqddpLEAmyDwHPDqhJTADkiDi6HWb3I/s320/unlocked_cover.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpzOtotf19dyixc1GyUTDCNEFybiDQcpKeljzHdjNMqQ5PBHM5-YXVMs_aeATQoGJIJ-gqW3c4XmfTnYz_IJizt0MsqnMV3vC50akAmKE2tlb4TqddpLEAmyDwHPDqhJTADkiDi6HWb3I/s1600-h/unlocked_cover.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpzOtotf19dyixc1GyUTDCNEFybiDQcpKeljzHdjNMqQ5PBHM5-YXVMs_aeATQoGJIJ-gqW3c4XmfTnYz_IJizt0MsqnMV3vC50akAmKE2tlb4TqddpLEAmyDwHPDqhJTADkiDi6HWb3I/s1600-h/unlocked_cover.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_cs/ACydbRHpoerFIOhEctvV73DgQ8DD1Xj-PFAN5F5z5o5eRKBzhMA4R5rdttBnuxUdB1ZQp12rVzipwWMS_jz2T6w9OSHPIUvkzHIixTdEb3_XhxK0lzS8XPICq6OSR3yOY5jrb6h_pyHiq5c3GiD3mLe9ff0edA=s1600",
+      "path": "inventory_leads/all_2009_images/24_00.jpg",
+      "sha256": "63e5bcbffb5fea2a31f7b219ecba8b812a994e74784d49b0661a2563f172c917",
+      "bytes": 22489,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/24_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpzOtotf19dyixc1GyUTDCNEFybiDQcpKeljzHdjNMqQ5PBHM5-YXVMs_aeATQoGJIJ-gqW3c4XmfTnYz_IJizt0MsqnMV3vC50akAmKE2tlb4TqddpLEAmyDwHPDqhJTADkiDi6HWb3I/s320/unlocked_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpzOtotf19dyixc1GyUTDCNEFybiDQcpKeljzHdjNMqQ5PBHM5-YXVMs_aeATQoGJIJ-gqW3c4XmfTnYz_IJizt0MsqnMV3vC50akAmKE2tlb4TqddpLEAmyDwHPDqhJTADkiDi6HWb3I/s1600-h/unlocked_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "unlocked", "source_url": "https://www.psupress.org/books/titles/978-0-271-03377-8.html", "mode": "raw", "aligned_word_pairs": 77, "consistency": 1.0, "known_test_tokens": 14, "correct_known_test": 14, "evidence_file": "inventory_leads/donor_evidence/256c061bc4cb2deb5617bfab.json", "candidate_file": "inventory_leads/new_donor_candidates.json", "record_id": "unlocked", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "unlocked", "source_url": "https://www.psupress.org/books/titles/978-0-271-03377-8.html", "mode": "hy", "aligned_word_pairs": 77, "consistency": 1.0, "known_test_tokens": 14, "correct_known_test": 14, "evidence_file": "inventory_leads/donor_evidence/5ed18c39a9b77890083892c4.json", "candidate_file": "inventory_leads/new_donor_candidates.json", "record_id": "unlocked", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.
+Check omissions, substitutions and boundaries between donor prose and added material; source connection is not a complete free translation.

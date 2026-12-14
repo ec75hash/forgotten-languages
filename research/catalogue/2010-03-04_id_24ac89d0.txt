@@ -1,0 +1,54 @@
+Id?
+2010-03-04
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/id.html
+Labels: Ladd cryptolect
+
+ORIGINAL EXTRACTED TEXT
+Idealna `ena?
+ Poslije pedestih godina 19. stolje}a, dok su se djevoj~ice jo{š dr`ale tradicionalnih vrijednosti, tako|er je, korak po korak, dolazilo do promjena u gledanju na `enu. Novinari su obja{njavali krizu braka i nove tendencije u velikim bugarskim gradovima osamdesetih godina 19. stolje}a u kojima je do izra`aja do{ao negativan stav prema porodici, ~injenicom da oficiri i intelektualci {kolovani u inostranstvu ili kod ku}e ne mogu prona}i suprugu sa doli~nim odgojem i kulturom. Pri~e o tek vjen~anim parovima koji ne mogu prona}i `eljenu sre}u opravdavaju celibat. I novinari, advokati, oficiri i politi~ari iz razli~itih politi~kih i dru`tvenih krugova Jugoisto~ne Evrope tridesetih godina do kraja 19.stolje}a isto smatraju da je nejednakost u odgoju i obrazovanju izme|u spolova razlog nesretnih brakova. Ali oni su podr`avali obrazovanje `ena samo do odre|ene mjere, toliko da one budu dostojne partnerke svojim obrazovanim supruzima u stvaranju porodi~nog sklada.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 8 / 143
+Provenance: inventory_leads/all_ladd_partial_readings.json
+[Idealna] [`ena] ?
+[Poslije] [pedestih] [godina] [19] . [stolje}a] , [dok] [su] [se] [djevoj~ice] [jo{š] [dr`ale] [tradicionalnih] [vrijednosti] , [tako|er] [je] , [korak] [po] [korak] , [dolazilo] [do] [promjena] [u] [gledanju] [na] [`enu] . [Novinari] [su] [obja{njavali] [krizu] [braka] i [nove] [tendencije] [u] [velikim] [bugarskim] [gradovima] [osamdesetih] [godina] [19] . [stolje}a] [u] [kojima] [je] [do] [izra`aja] [do{ao] [negativan] [stav] [prema] [porodici] , [~injenicom] [da] [oficiri] i [intelektualci] [{kolovani] [u] [inostranstvu] [ili] [kod] [ku}e] [ne] [mogu] [prona}i] [suprugu] [sa] [doli~nim] [odgojem] i [kulturom] . [Pri~e] [o] [tek] [vjen~anim] [parovima] [koji] [ne] [mogu] [prona}i] [`eljenu] [sre}u] [opravdavaju] [celibat] . i [novinari] , [advokati] , [oficiri] i [politi~ari] it [razli~itih] [politi~kih] i [dru`tvenih] [krugova] [Jugoisto~ne] [Evrope] [tridesetih] [godina] [do] [kraja] [19] . [stolje}a] [isto] [smatraju] [da] [je] [nejednakost] [u] [odgoju] i [obrazovanju] [izme|u] [spolova] [razlog] [nesretnih] [brakova] . [Ali] [oni] [su] [podr`avali] [obrazovanje] [`ena] [samo] [do] [odre|ene] [mjere] , [toliko] [da] [one] [budu] [dostojne] [partnerke] [svojim] [obrazovanim] [supruzima] [u] [stvaranju] [porodi~nog] [sklada] .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 20 / 143
+Trial reading: keys/off_label/readings/Niriden_24ac89d04ebb25cb782f.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 12 / 143
+Trial reading: keys/off_label/readings/Dediaalif_24ac89d04ebb25cb782f.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 1 / 143
+Trial reading: keys/off_label/readings/Dwryne_24ac89d04ebb25cb782f.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

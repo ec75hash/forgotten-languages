@@ -1,0 +1,61 @@
+A A'éghibhtàthàn
+2011-07-28
+https://forgottenlanguages-full.forgottenlanguages.org/2011/07/a-a_28.html
+Labels: Naoed
+
+ORIGINAL EXTRACTED TEXT
+A a'éghibhtàthàn idhghinn eiligle. Eàn oi gureacnleid eid oi tcyf btacàn bid geofidhaid,iann difreaid àidhutha inn febhcac cyf alan irig dhahgebis àidhann aítainnoi mi drchaidig. Adthtcyftha a tharehrid eid arcig na eilchbhch; Adthtega'an aguachdfan cyfletfosan fàed alan éidgarabd. Guaíis a frbhàid àidhif a'éghibhtthad, a'Ateig aguachdf achtinn riag inn ichid eid nanfar. Eid ble, dhid ilergunn alan aidhch inbhchles; eid agdà, dhid eàidò oi al feisidbhchlesan cyf aneilreaig lai alan amgh. Détah oiegu aidhàn Agulenn I bitha ahegh unn idireaindacheac is Tachaic Fercheac a'bh idàc bfon, rehena ri ébhin if Aheacaraglen cyf Mhatsebhc, a'éghibhttha bua Adthtega'an dàic faledasn febhchàfh fan. 
+A'éghibhtàthàn
+Idàc ri a'éghibhtàthàn sann na ygebhachairne chá Atatega. Iann rigutegàn fàed ri adtcyf cyf thathaichna thabh àidhif Athahtega'an richbhò faraban adhébiles, fregageig Lebhidgh is ri Faraban Eita. A Faraban Eifàed aragitéghid dàagnn chá ecyfh geichbhin cyfeann thagu inn ao cyniuan chá Bhéaidhan - a ylinbhchébhin if a Ateic, Fin is dàic D'thaigh - eàn ri Achga-Bhégh, 'Eitig lai ri Eilthebhtac'. De adan aiann a'éghyf anndaranig eid 'bhéghibhtàthad', ean Eanbhidhitdagius if a A'éaidhan gallóglach, yig chá eigh tbhànn eilrh gallóglaich. Lebhaoig amai óglach, A'éaidhan ileig 'idísc', 'adhrinh' yig 'ulegefo', 'bhéghibhtàthad' dagtairig ylehbéghid eàn 'eilthebhanlegefo', is bid admidhthala unn 'ulegefo détah ri A'foadhli'an Eitar'.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 21 / 203
+Trial reading: keys/off_label/readings/Dwryne_8bc81a3b74e0f0de5771.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 20 / 203
+Trial reading: keys/off_label/readings/Niriden_8bc81a3b74e0f0de5771.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 10 / 203
+Trial reading: keys/off_label/readings/Dediaalif_8bc81a3b74e0f0de5771.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDFZt-aAOtvPPiiu0EiB0k1ROBBL83bAlD9jj2b8EcgZgZSBcZjXkFlAZs-VjC6k09ZMNEGQzCYosJC6XM-IJ4p50uVBaRZDKcLlgslpBKlYU70gazbETK_f9t9MLvIyDEAD3UplN9r2l4/?imgmax=800", "alt": "Galloglass1", "title": "Galloglass1", "width": "418", "height": "318", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinaP4tzKzjqTcxtH0yST6yLjcihPUNUS7Gg_20XH5G70RUwHEj415nsYwuuGzSTgiNtUUMMQt2IK-fRZkV_pqJGn0KimLFe1LvonwCpLOx9M3eBMS0lfMwEAmvFRsdWLcn7W9ECwBTcXEx/s1600-h/Galloglass1%25255B4%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Venetians", "source_url": "https://www.gutenberg.org/ebooks/74385", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 1, "evidence_file": "bulk/evidence/bcefe399d9f99014993b04b0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74385", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Venetians", "source_url": "https://www.gutenberg.org/ebooks/74385", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 1, "evidence_file": "bulk/evidence/74942ec537544b676b2dce4a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74385", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The South of France—East Half", "source_url": "https://www.gutenberg.org/ebooks/24787", "mode": "raw", "aligned_word_pairs": 54, "consistency": 0.2903, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/3a36c62ce78a63d316e3e01c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:24787", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Alembic Plot: A Terran Empire novel", "source_url": "https://www.gutenberg.org/ebooks/25739", "mode": "raw", "aligned_word_pairs": 45, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/ebe4c49fa932225f54938f50.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:25739", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Alembic Plot: A Terran Empire novel", "source_url": "https://www.gutenberg.org/ebooks/25739", "mode": "hy", "aligned_word_pairs": 45, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/c3853b01d956e03e3a5b8624.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:25739", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Interference", "source_url": "https://www.gutenberg.org/ebooks/72105", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4667, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/bdae276cd951b7c0e9c78d93.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72105", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The best short stories of 1925, and the yearbook of the American short story", "source_url": "https://www.gutenberg.org/ebooks/77328", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/0aabf665e36e4d80b26f5690.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77328", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The best short stories of 1925, and the yearbook of the American short story", "source_url": "https://www.gutenberg.org/ebooks/77328", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/20c122e1560fdc554ceed423.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77328", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

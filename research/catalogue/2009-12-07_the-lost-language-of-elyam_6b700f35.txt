@@ -1,0 +1,72 @@
+The Lost Language of Elyam
+2009-12-07
+https://forgottenlanguages-full.forgottenlanguages.org/2009/12/the-lost-language-of-elyam.html
+Labels: Ahaddi, Drizza, Elyam, Semitica, Unknown
+
+ORIGINAL EXTRACTED TEXT
+THE LOST LANGUAGE OF ELYAM, lòèndèd ifeshi Alléèa Ulúddersóadd Lilùslàefs, 557 PP. gadar 2009.
+Wès idda s'list wéep szir nerek fudd s'lánslóaslà ladd Elyam, jìmlòèsóng aeon slàemler, aeon éawér, dèksts id wèkdiolìry fudd s'anjíent lánslóaslà ladd Elyam (elyamit vaj elyami) , sdill smáslín raedd s'báren dallày ifeshi sòlé 45,000 fròaslír.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 3 / 36
+Trial reading: keys/off_label/readings/Dwryne_6b700f350f7907d7f2ee.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 1 / 36
+Trial reading: keys/off_label/readings/Dediaalif_6b700f350f7907d7f2ee.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 1 / 36
+Trial reading: keys/off_label/readings/Niriden_6b700f350f7907d7f2ee.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 30,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/the-lost-language-of-elyam.html",
+      "title": "The Lost Language of Elyam",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghYPst7mdEaW8obZMPsBTgztcv64KLffBlxWRksjhtwhlG1QsPd7bbn9IDDimo-5Rj6GPIG0WhjR4rWkVe8Je3kojcj5GINl0qGaex7WFdMh6n1c-s-pBfih8TWkxhbPXe670mb1qeLg/s320/elyam_cover.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghYPst7mdEaW8obZMPsBTgztcv64KLffBlxWRksjhtwhlG1QsPd7bbn9IDDimo-5Rj6GPIG0WhjR4rWkVe8Je3kojcj5GINl0qGaex7WFdMh6n1c-s-pBfih8TWkxhbPXe670mb1qeLg/s1600-h/elyam_cover.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghYPst7mdEaW8obZMPsBTgztcv64KLffBlxWRksjhtwhlG1QsPd7bbn9IDDimo-5Rj6GPIG0WhjR4rWkVe8Je3kojcj5GINl0qGaex7WFdMh6n1c-s-pBfih8TWkxhbPXe670mb1qeLg/s1600-h/elyam_cover.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_img/APIUysjymKDBv1GiFuuT4oz61Gp4gy77Wdn6fEkOgFubKu_jIAcuMKkwRhmnXCI41mFAIRt-5QwTPJiKtIU=s1600",
+      "path": "inventory_leads/all_2009_images/30_00.jpg",
+      "sha256": "cab0e3a823d4bf6eb6181d8590592d6ebb3699cd56e2690f2ca8fa483f8a5380",
+      "bytes": 32527,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/30_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": true,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghYPst7mdEaW8obZMPsBTgztcv64KLffBlxWRksjhtwhlG1QsPd7bbn9IDDimo-5Rj6GPIG0WhjR4rWkVe8Je3kojcj5GINl0qGaex7WFdMh6n1c-s-pBfih8TWkxhbPXe670mb1qeLg/s320/elyam_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghYPst7mdEaW8obZMPsBTgztcv64KLffBlxWRksjhtwhlG1QsPd7bbn9IDDimo-5Rj6GPIG0WhjR4rWkVe8Je3kojcj5GINl0qGaex7WFdMh6n1c-s-pBfih8TWkxhbPXe670mb1qeLg/s1600-h/elyam_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

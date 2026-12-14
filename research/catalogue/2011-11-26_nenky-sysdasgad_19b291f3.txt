@@ -1,0 +1,94 @@
+Nenky Sysdasgad
+2011-11-26
+https://forgottenlanguages-full.forgottenlanguages.org/2011/11/nenky-sysdasgad.html
+Labels: Niriden
+
+ORIGINAL EXTRACTED TEXT
+Ler vele enmym ud ymlog eru kymmae 'Nenky Sysdakty'. Zi vele ud wjuk, id sysbrusgyffd til aiemyn yma i kmyud afnbys cyom pymle cyom ie velet poirn, id edun im. Ud leg zi aice ud kmyud pabi, ynir vele gigyr cykon le zi altdu neet i alrt til edun zi; rin zi tilok zi day id provt zi ewymid. Zi kymmae zi 'dogdur', namd zi 'Nenky Sysdakty', na zirdalvir, id i rimae kymmae i ymlog eru 'Gwdanny'. 
+Gigyr i rimae gdaw ewymid, id i rir zi gdaw i rir cykon zi goidf. 
+I ymlog eru nitid sadan zi dogdur yndun aff zi doenigys; rin ud leg ynn zi altdu provt ud pabi dag, id altdu cylodad zirdalvir cyuy ud rom, zi dogdur nienid durg ud kink til dasysn va zi vele yifyd, id i ymlog eru daeg zi cykug, id insgyff zi dogdur altdu dasysnn va zi vele doenig, id i dogdur insgyff zi gdanny altdu dasysnn zi, id vele ynri yika ewgaisam. 
+Gigyr i ymlog eru afdunmae zi, 'Nenky Sysdasgad, gida du dasysn va Eg vele doenig?' 
+'Nia, Gwdanny.' 
+Zi afdunmae i rimae fmyr tidys, 'Nenky Sysdasgad, gida du dasysn va Eg vele doenig?' id i rimae ymtid danid, 'Nia, Gwdanny.' 
+Gigyr i ymlog eru tilok zi ewymid til ud ut cyuy ud olys, id myft zi ler cyom ud airafnyff; id zi tilok zi neernyff veli leg. 
+Ud leg etdu alninmae le i kong dwf darvagt, goenig le yng, daeg i cykon rimae korin ut aff i ut. Tidwd leg alnir wid nomymys id daeg i cyam cykon rimae nomymys. Gigyr alnir wid day id ticid i prinz le alnir kyfyld zeegnyff alnir cyuy i olys ud rimae rir cykon len alnir altdu ity dasysnn. I prinz wid id daeg i rimae, id len dant ud nysys aff cyolkaikubel til komidan zi dag, id tilok zi gydw ald pridnyff. 
+Ud jel na zi altdu ud pabi. Cyolkaikubel velet zet til afalin keeay aff i dwdfwd, id i rom vele foil aff fmysysel; rin cyuy i yid aff i nakt i ymlog eru tinri cyuy ud egirlwesy id dadun im yma til cysafud. Zi aice i tedi, id op goenig fagt sysnyn i yuir ud cysap op i yut va systi zi dum. 
+Tidwd yagn ler vele ud rirkveld aiagud, id ie danid i yuir altdu edunud i tedi. Ler vele ud trienl, rin i yuir vele sadan av le tid. 
+Tidwd jel zi altdu enrwygad pabi, id i cyam cyak alninmae nomymys. i ymlog eru tinri cyuy i yid aff i nakt cyuy ud egirlwesy, id dadun im yma til cysafud. Zi aice i tedi, id cyeraktvagon i yuir op i yut, va systi etdu pluin. 
+Cyuy i yagn ler vele ud aiagud; id i darvagt rinid, ynir vele avusy, danid i yuir altdu edunud i tedi. Yma aflwynsy etdu, cyom zi yut vele itid rit plud; idf, udur, va wyfyld edan avrirtinmae aff ud rimae provt ut aff i ols? Gigyr zi vele trimae nomymys, id kopimnmae til edan alnsysnmae. 
+Idsadnyffys velet dant ut til yma i rirkveld folk til korin id dasysn zi alnsysnmae; gigyr yika ked auseriymdys tinri driweg ewymid. Aff rydi, sysdakt vag i tid, ler tinri ud ynri rirkveld auseriymd, yma aff sysri, va glwdanmae cyuy i ryrfys. Cyuy etdu velet i ymlog eru id tvo kindan, kmyeid cyuy ked kysaler, rit i kong dwf yairym op im. Ynn i kongin daeg iys rirkveld auseriymd zi goid zi cypdasgyff id cyung, 
+'Doud cynir rig tysik Eg dasysn le rirkveld auseriymd.' 
+I ymlog eru tinri til i sysdaksertyeay, id afdunmae i folk ymys ie daeg ynlka gimynag til ynlka ud cyuy i kindan. Ie danid, 'tey velet gimyn i prinz', id afdunmae zi ur zi tinri logyd im, id ticid zi zi altdu aicud im. Zi danid zi altdu neet aicud im; zi altdu dusysnn im, gydw ie velet zi esysn; i prinz altdu dusysnn fagt zi dogdur tyri zi sadan, id gigyr zi altdu dusysnn ald kindan; rin zi vele welwg til giynn im paka, ymys ie wyfyld lodun le zi vele daet. 
+Gigyr ie ednyffmae, id i ymlog eru systi i prinz id ald kongin ud sysdank aff i rirkveld auseriymd, id gigyr ie vonesy enppilwg. I ymlog eru vele lodunmae til korin id dasysn i kindan ynlykatid zi gimysy. Rin i darvagt rimae, ynir danid i kongin altdu edunud zi afnybys, vele alnisysnimae.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+Popular Tales from the Norse; original kind: checked; original source id: pg:8933
+Original evidence: {"wp": 627, "c": 0.9793, "sh": 0.83, "n": null}
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Niriden; known tokens 728 / 737
+Provenance: keys/Niriden/readings.json
+Reading file: keys/Niriden/2011_11_nenky-sysdasgad_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 144 / 737
+Trial reading: keys/off_label/readings/Dediaalif_19b291f3b86c6081b5c3.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 106 / 737
+Trial reading: keys/off_label/readings/Dwryne_19b291f3b86c6081b5c3.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Judith Lee", "source_url": "https://www.gutenberg.org/ebooks/79142", "mode": "omit_a_an:hy", "aligned_word_pairs": 76, "consistency": 0.48, "known_test_tokens": 18, "correct_known_test": 0, "evidence_file": "bulk/evidence/bafb87753cbf4ec714414341.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79142", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Oldport Days", "source_url": "https://www.gutenberg.org/ebooks/2418", "mode": "ofhy", "aligned_word_pairs": 56, "consistency": 0.3846, "known_test_tokens": 12, "correct_known_test": 0, "evidence_file": "bulk/evidence/661a2400477c218fa4e11bbe.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2418", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A pixy in petticoats", "source_url": "https://www.gutenberg.org/ebooks/77956", "mode": "of", "aligned_word_pairs": 56, "consistency": 0.35, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/310d29ddd2000e488cbe6341.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77956", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A pixy in petticoats", "source_url": "https://www.gutenberg.org/ebooks/77956", "mode": "ofhy", "aligned_word_pairs": 56, "consistency": 0.35, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/5c34ddb51eebc1d309fd77ad.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77956", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Pelican Pool: A Novel", "source_url": "https://www.gutenberg.org/ebooks/63238", "mode": "raw", "aligned_word_pairs": 53, "consistency": 0.3636, "known_test_tokens": 15, "correct_known_test": 0, "evidence_file": "bulk/evidence/e2b825b9f0a375a3c6c7854a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:63238", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Pelican Pool: A Novel", "source_url": "https://www.gutenberg.org/ebooks/63238", "mode": "of", "aligned_word_pairs": 53, "consistency": 0.3636, "known_test_tokens": 15, "correct_known_test": 0, "evidence_file": "bulk/evidence/b5bdc86aef6db0730dba2ea3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:63238", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Pelican Pool: A Novel", "source_url": "https://www.gutenberg.org/ebooks/63238", "mode": "hy", "aligned_word_pairs": 53, "consistency": 0.3636, "known_test_tokens": 15, "correct_known_test": 0, "evidence_file": "bulk/evidence/d333f100f83d02be75caf90b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:63238", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Pelican Pool: A Novel", "source_url": "https://www.gutenberg.org/ebooks/63238", "mode": "ofhy", "aligned_word_pairs": 53, "consistency": 0.3636, "known_test_tokens": 15, "correct_known_test": 0, "evidence_file": "bulk/evidence/640fbc6e446e2402877464bc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:63238", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Old-time recipes for home made wines, cordials and liqueurs from fruits, flowers, vegetables, and shrubs", "source_url": "https://www.gutenberg.org/ebooks/75708", "mode": "omit_a_an:hy", "aligned_word_pairs": 53, "consistency": 0.3636, "known_test_tokens": 15, "correct_known_test": 0, "evidence_file": "bulk/evidence/0153b6451bf7af321b122878.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75708", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Travels into Bokhara (Volume 3 of 3) Being the Account of A Journey from India to Cabool, Tartary, and Persia; Also, Narrative of a Voyage on the Indus, From the Sea to Lahore, With Presents From the King of Great Britain; Performed Under the Orders of the Supreme Government of India, in the Years 1831, 1832, and 1833", "source_url": "https://www.gutenberg.org/ebooks/66386", "mode": "of", "aligned_word_pairs": 52, "consistency": 0.3333, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/8c88728fc30d4c3d5ae01e45.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66386", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Personal Experiences of S. O. Susag", "source_url": "https://www.gutenberg.org/ebooks/7038", "mode": "raw", "aligned_word_pairs": 48, "consistency": 0.45, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/e06beeb4b3667b1fd6fd2b1a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7038", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Personal Experiences of S. O. Susag", "source_url": "https://www.gutenberg.org/ebooks/7038", "mode": "of", "aligned_word_pairs": 48, "consistency": 0.45, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/39e7badd591a7ad2f81a255e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7038", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Personal Experiences of S. O. Susag", "source_url": "https://www.gutenberg.org/ebooks/7038", "mode": "hy", "aligned_word_pairs": 48, "consistency": 0.45, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/67cf1fdd398b74540e32094e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7038", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Personal Experiences of S. O. Susag", "source_url": "https://www.gutenberg.org/ebooks/7038", "mode": "ofhy", "aligned_word_pairs": 48, "consistency": 0.45, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/c445da5148b776864f9af237.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7038", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The English Orphans; Or, A Home in the New World", "source_url": "https://www.gutenberg.org/ebooks/13878", "mode": "of", "aligned_word_pairs": 48, "consistency": 0.5, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/5e52ebcb91cd36873e985061.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:13878", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The English Orphans; Or, A Home in the New World", "source_url": "https://www.gutenberg.org/ebooks/13878", "mode": "ofhy", "aligned_word_pairs": 48, "consistency": 0.5, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/cea26e30b85f36b02a8770ef.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:13878", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "History of Friedrich II of Prussia — Volume 08", "source_url": "https://www.gutenberg.org/ebooks/2108", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.6, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/5f1ed4f820195169d89222d3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2108", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The freed boy in Alabama", "source_url": "https://www.gutenberg.org/ebooks/74773", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/a8a75301afb6d9d922163712.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74773", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Sun Dog loot", "source_url": "https://www.gutenberg.org/ebooks/75347", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.3, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/c38a0b63991aca82a6c1f0a6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75347", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Landesverein Sächsischer Heimatschutz — Mitteilungen Band XVII, Heft 3–4", "source_url": "https://www.gutenberg.org/ebooks/79679", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/a28b935e42d995a5dd41c46a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79679", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Landesverein Sächsischer Heimatschutz — Mitteilungen Band XVII, Heft 3–4", "source_url": "https://www.gutenberg.org/ebooks/79679", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/9380643a98592567e0a04d9b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79679", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Landesverein Sächsischer Heimatschutz — Mitteilungen Band XVII, Heft 3–4", "source_url": "https://www.gutenberg.org/ebooks/79679", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/aa70c9956c8a5b8815604e13.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79679", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Landesverein Sächsischer Heimatschutz — Mitteilungen Band XVII, Heft 3–4", "source_url": "https://www.gutenberg.org/ebooks/79679", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/149d5d8be3ce6524427b81d6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79679", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Landesverein Sächsischer Heimatschutz — Mitteilungen Band XVII, Heft 3–4", "source_url": "https://www.gutenberg.org/ebooks/79679", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/cf760f3146fb7183e729dfb2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79679", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Landesverein Sächsischer Heimatschutz — Mitteilungen Band XVII, Heft 3–4", "source_url": "https://www.gutenberg.org/ebooks/79679", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/8ab4bedbcf10b62c9f707320.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79679", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "raw", "aligned_word_pairs": 627, "consistency": 0.9793, "known_test_tokens": 225, "correct_known_test": 206, "evidence_file": "bulk/early_donors/9a6d73549136050b55d47e09.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "hy", "aligned_word_pairs": 627, "consistency": 0.9793, "known_test_tokens": 225, "correct_known_test": 206, "evidence_file": "bulk/early_donors/44a420ec51c0d708fc68d88e.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "of", "aligned_word_pairs": 307, "consistency": 0.975, "known_test_tokens": 103, "correct_known_test": 90, "evidence_file": "bulk/early_donors/8184209ba057b8aa0f2a4792.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "ofhy", "aligned_word_pairs": 307, "consistency": 0.975, "known_test_tokens": 103, "correct_known_test": 90, "evidence_file": "bulk/early_donors/2c4fdb45506a48e2c4d820f6.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "omit_a_an:raw", "aligned_word_pairs": 155, "consistency": 0.9737, "known_test_tokens": 53, "correct_known_test": 46, "evidence_file": "bulk/early_donors/69aa2969d2d2623320e1e29f.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "omit_a_an:hy", "aligned_word_pairs": 155, "consistency": 0.9737, "known_test_tokens": 53, "correct_known_test": 46, "evidence_file": "bulk/early_donors/c3079f8f0f2fdb532f471fcc.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

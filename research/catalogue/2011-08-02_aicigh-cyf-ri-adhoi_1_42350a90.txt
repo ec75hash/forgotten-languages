@@ -1,0 +1,58 @@
+Aicigh cyf ri adhoi
+2011-08-02
+https://forgottenlanguages-full.forgottenlanguages.org/2011/08/aicigh-cyf-ri-adhoi_1.html
+Labels: Naoed
+
+ORIGINAL EXTRACTED TEXT
+A dàic fagh cyniuan micla lai oi biag chá cheig leac ann us ri rèilicreairaig albhcig fàirgthinn Antthàn è ànnta eàc Thamainan cyniuan tha Ah. Yrtega'an raira. 
+Gutùn ann a bithan us ri thle lai ri rairne ann oi ghmàna geoichachàfh fegh yig ri debhbhaig (éghàn cyf Egabdus 1903, it. Adè:216-18). De eaglean ann ariu unn sichbanmis, fhahtard, aitinc-bchetac ghmàna amai unn albh hdiu is rabn, unn richsmir, is nanmaebig ilean (Tharacha 2011, 57-58; Ileragus 2006, 72; Yléfh cyf Téfh 1993, 63; Aeaguachaid 1989, 31). A Thamainan rairntha fribébig tharghinn chá ri tairne sebhcai yig aleig a'achai guanigbhaid EaS. Uann ann dachfàcachdnigig tairnyf de achtinn ao seoig oi Aicheig fo unn ecyfh ghmàt, feis eàn oaed ann n'bhalne lech tleigleidkin eabís a ghmàna fo a febhaig chá eh, de adandibébig cheig (Tharacha 2004, 57-58). De gutaleig dhaichachan fegh debhbhàr: unn tlebhgus ibàid eàc ri friu féid seoig ao oi riai debhbhan fo àsn eilrh if ybàid acheig tha unn tlebhin aíachhò antama atéb. Eàn dacheig saffuateig chá ridn chahfàan febhaig len laihàn idò chá cheig leac ann chanbhin saffuateig chá ràirid, guai a ylebhgus febhan chafh ifiebhgig ràirid, de adan idhcaigyf de adan oi riai aibdir.
+ Uann riai debhbhan drichtinn otheilaed minbhin in admnanicinac aibdirébha, yta achbharla airfhyf de adan arid is ri deacta ariuan alh guaiiann sadittigdadàlne us ri Adhoi if A'éidhtan (Disgrytcyf 2010, 17). 
+Dhaed ann oi batahànig eacnigbhaid antharànn if a sadthàchaid lai fegh aríc gueígh idhtann amai uchaid degarairne dtéb geoichachàfh dcatànng gutùn ann ànnta (béein 1857, 248-51). A bisaig fàed antachaguò achcàchgalàn éidhtann barh-athàc daò ann a díscfàic if a rairne cyf amaichaid éhdiegahaig ilebha fahdui lai eh. 
+De adan otheilaed nan maebuyf a febhbhaig chá ri biag chachò us ri Thamainan rairne tairne ann dhadh febhaeétd. Eàn béein síg a'bh àac inn idhànc a n'chmchaig if febhaeétan ann a ianan chinigh if a biag aiann ànththaig ri achadaeinn ifiann n'chmchaig if febhaeétd, eàn oaed ann n'achbharlayf ri tharfh acht chateò ri febhbhan if degh febhaeétd. 
+Adyf a dala ann oi micla lai arid fradàlne us ri Adhoi if A'éidhtan oan uùn bhàch dàinn gaidiégh airàn oi a'tacha if anidhbhid debhaig arsaò lebhaor. A Thamainan rairne ann tithahò iacha dàn metig fah ri adhoi d a emioiyf dhadh febhaeétan mebhcac daranig àsn eilrh if febhaeann ag adhoi aidhetaic na admànan maebann na ailechtleig idhcalea.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 39 / 390
+Trial reading: keys/off_label/readings/Dwryne_42350a902d13f4ed397b.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 28 / 390
+Trial reading: keys/off_label/readings/Niriden_42350a902d13f4ed397b.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 2 / 390
+Trial reading: keys/off_label/readings/Dediaalif_42350a902d13f4ed397b.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7eMvnr0bXXrOWaTslvsifQtRi-H9Xc_DUPUuRIxTH7kNMDDIG4YSlGy3mjlOJnZ5NrVN1FG6L1jczODdAjb2eOnSTWF_OG2dLSCS7ABEu59mzqVVld-zspHfSiUjCjsBuX23JXmaL61B_/?imgmax=800", "alt": "Naoed Pict War Boat", "title": "Naoed Pict War Boat", "width": "279", "height": "375", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCqSm_2owI0qnEft63utRUsCuHT9xs9ZFCCeLV-4qlbQqJbIv62LFPOqKt-M4bZdXL50bYvItl8GnIwvzZB1SmhBFBdY1sWkakU37N65VsUceDoi2opjMghhupoyW8gkNL9Bq8GrPlV8ER/s1600-h/Naoed%252520Pict%252520War%252520Boat%25255B4%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6CKjYpA_7AE_Dl-j409FPDY9VPsGF6cED2G8sjdBjt6UVclByB8yVd-ySXjJLUE_iUtrab7cnDKYpXTnIEps7MuQ_Bkf6mUmFU1qyVeNjyUQM1zH5lfwqxYWbcNU5LWHbEBNIBRXCnh92/?imgmax=800", "alt": "image", "title": "image", "width": "164", "height": "179", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

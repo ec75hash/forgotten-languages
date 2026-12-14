@@ -1,0 +1,159 @@
+Grarus
+https://forgottenlanguages-full.forgottenlanguages.org/2020/11/grarus.html
+STATUS: multi_anchor_source_match
+SOURCE: R. Swinburne Clymer, Christisis: Higher Soul Culture (1911), lesson ten, printed pp157–159
+https://iapsop.com/ssoc/1911__clymer___christisis.pdf
+
+Machine source attribution and provisional word mappings; original/source differences require review. This is not a fully reviewed translation.
+
+PARAGRAPH 3 — source_aligned_candidate
+ORIGINAL: Digtec dra şa fucil ircal fidti elin crezrit, dradrus dra şa bonyon 
+ser lom crezrit lam şa famtrin girdral. Jutrun, deses, digtec dra 
+busxis çintrusiz dexhu giru, dradrus dra dromig dar carqu figquc fricof 
+flites drenxu lejno coglam, balo, furab flites cujur hovim, digsi ser 
+çitron, agris, clerir, cegfriz isyesiz si frirdrez siḑ şa hasmid lam 
+clesen şa grimtu lazviz kaḑ şa fruncoc caruc jacse.
+SOURCE CANDIDATE: imagination is the power that moulds mental forms it is the builder of all forms in the mind realm unless however imagination is and directed by reason it controlled is liable to create negative pictures or just what fear anger pride or grief suggests i e images of disease accidents evil death and these are photographed upon the soul in exactly the same way as the positive creative thoughts
+LITERAL GLOSS (unknowns in brackets): imagination is the power that moulds mental forms it is the builder [ser] all forms in the mind realm unless however imagination is and [cintrusiz] by [giru] it is [dromig] to [carqu] [figquc] [fricof] or [drenxu] [lejno] [coglam] [balo] [furab] or [cujur] [hovim] [digsi] [ser] [citron] [agris] [clerir] [cegfriz] [isyesiz] are [frirdrez] [sid] the soul in [clesen] the same [lazviz] as the [fruncoc] [caruc] thoughts
+
+PARAGRAPH 4 — unresolved_alignment
+ORIGINAL: Fisrin famtrin soḑ bihorgen crisfer dar anaz kaḑ in esbu dicru 
+cuszur dexhu hornil fricof kaḑ isyes. Kaḑez jacas flites elin bilel 
+dra şa bonyon flites çezlin ser lom fucil, blocve frismil hasoz, 
+dradrus dra lamcul dizrir dar busvoy şa digtec, şa digrid flites 
+frarya dusmi, bucniniz dradrus dar carqu flicno grenro digsi flites 
+frasbihe. Jaso, dicru şa elin digsi si alu drenxu lejno du latroz, 
+çilrin isbor doḑ flicdrir, clasgis du bonyo lizcru basmaj junclos 
+cuhun.
+SOURCE CANDIDATE: no mind can be free to act as a master if hampered by such pictures as these and as thought or mental attitude is the builder or destroyer of all power both physical and spiritual it is vitally important to control the imagination 0hrlst1s1s 151 the image or pattern maker and compel it to create only right images or patterns thus if the mental images are not just what you want discard them at once ere you build yourself an undesirable habitation
+LITERAL GLOSS (unknowns in brackets): no mind can be [crisfer] to [anaz] as a master if [cuszur] by [hornil] [fricof] as [isyes] [kadez] [jacas] or mental [bilel] is the builder or [cezlin] [ser] all power [blocve] [frismil] [hasoz] it is [lamcul] important to [busvoy] the imagination the [digrid] or [frarya] [dusmi] [bucniniz] it to [carqu] only [grenro] [digsi] or [frasbihe] thus if the mental [digsi] are not [drenxu] [lejno] you [latroz] [cilrin] [isbor] before [flicdrir] [clasgis] you [bonyo] [lizcru] an [junclos] [cuhun]
+
+PARAGRAPH 5 — unresolved_alignment
+ORIGINAL: Fridez jacse lesi çisgres fucil ki culxas. Flirtruz jacas lidis çila 
+şa şy, boles lem şa culxas crezrayiz bisgro jacas cujir. Digtec dra 
+ki lom fucrun lum in ilxas: du soḑ klisahu cimhez cirzar, şam ki 
+klisahu lesi çidsud ki krildiz. Boflu dezrub si alu fisi fetil docxor 
+ada cetris flites clerir fliclil; blocve güilren gozac, şam şa gozac 
+lesi bihorgen şy şa diḑ dar şa flosu.
+SOURCE CANDIDATE: pessimistic thoughts will diminish power for good optimistic thought works directly the opposite bringing out the good and forming better thought habits imagination is for all powers like a telescope you can use either end but its use will determine its value brilliant ideas are not necessarily more intense than dark or evil ones both produce results but the results will be opposite the one to the other
+LITERAL GLOSS (unknowns in brackets): [fridez] thoughts will [cisgres] power for [culxas] [flirtruz] [jacas] [lidis] [cila] the [sy] [boles] [lem] the [culxas] [crezrayiz] [bisgro] [jacas] habits imagination is for all [fucrun] [lum] a [ilxas] you can [klisahu] [cimhez] [cirzar] but for [klisahu] will [cidsud] for [krildiz] [boflu] [dezrub] are not [fisi] [fetil] [docxor] [ada] [cetris] or [clerir] [fliclil] [blocve] [guilren] [gozac] but the [gozac] will be [sy] the [did] to the [flosu]
+
+PARAGRAPH 6 — unresolved_alignment
+ORIGINAL: Ircal drifle ser dicmes izrohi brahgun grarus dra cleūis fetil çicgin 
+dar busvoy ada clerir izrohi. Şa bumfrax digtec ser şa blorus leztruha 
+dra lagdi çibtaz lar şa drifle ircal dijzos lam grarus. Blorus leztrum 
+gudcro ase şa druve ser culel goruf, şa dusvar, bergsmuf bulye. Şa 
+druste ser culel goruf donay gutest elin çimges gozag lam homid elin 
+güilvin.
+SOURCE CANDIDATE: that kind of idle thinking called reverie is even more difficult to control than evil thinking the constructive imagination of the brain worker is very different from the kind that indulges in reverie brain workers seek along the lines of greatest resistance i e the literary artistic construction the line of greatest resistance involves severest mental discipline resulting in substantial mental products
+LITERAL GLOSS (unknowns in brackets): that [drifle] [ser] [dicmes] [izrohi] [brahgun] [grarus] is [cleuis] [fetil] [cicgin] to [busvoy] [ada] [clerir] [izrohi] the constructive imagination [ser] the [blorus] [leztruha] is [lagdi] different [lar] the [drifle] that [dijzos] in [grarus] [blorus] [leztrum] [gudcro] along the lines [ser] [culel] [goruf] the [dusvar] [bergsmuf] [bulye] the [druste] [ser] [culel] [goruf] [donay] [gutest] mental [cimges] [gozag] in [homid] mental [guilvin]
+
+PARAGRAPH 7 — source_aligned_candidate
+ORIGINAL: Şa hitis aliḑ kum lom şa dristis. Da cogru lezrud dra dar gaytus şa 
+jacas, dar izar flicno jacse ircal si bumfrax, ki jaso şa famtrin dra 
+brizlum ki cukin lezrud. Curhu şa digtec bimfri in frejtib lezyunc 
+dulcle, şa hitis soḑ digvi brizril şa iznus cusfir lescris dar ahifi 
+flites ircal leltru cusfir lescris dar bihorgen; cusfir crezrit in 
+fricnu ser dradrus lam da famtrin jacbayiz cusfir dasra dogfros, cešun 
+lyr cešun, asir dradrus bimfri grahed siḑ da hasmid mez şa fucil 
+ser consid, kaḑez cusfir çurus jacbay cusfir lesi jomos hesbrur dar 
+lezrud ase şa druve ircal lesi bole liḑ lam jenar mez ircal leltru 
+cusfir lescris dar çugi flites lescris dar bihorgen isclez şa ahigim 
+lesi bihorgen şam in elyan ser jamdig.
+SOURCE CANDIDATE: the student now has all the laws his first work is to purify the thought to think only thoughts that are constructive for thus the mind is cleared for greater work gradually the imagination becomes a perfect working machine the student can imagine clearly the things he wishes to accomplish or that which he wishes to be he forms a picture of it in his mind and this he holds intently day after day until it becomes protographed upon his soul with the power of fire and as he does this he will unconsciously start to work along the lines that will bring him in touch with that which he wishes to do or wishes to be and then the accomplishment will be but a matter of time
+LITERAL GLOSS (unknowns in brackets): the student [alid] [kum] all the [dristis] his first work is to purify the [jacas] to think only thoughts that are constructive for thus the mind is cleared for greater work [curhu] the imagination [bimfri] a perfect working machine the student can imagine clearly the things he wishes to accomplish or that which he wishes to be he forms a [fricnu] [ser] it in his mind [jacbayiz] he [dasra] [dogfros] [cesun] [lyr] [cesun] [asir] it [bimfri] [grahed] [sid] his soul with the power [ser] [consid] [kadez] he [curus] this he will unconsciously start to work along the lines that will bring him in touch with that which he wishes to do or wishes to be [isclez] the [ahigim] will be but a [elyan] [ser] time
+
+PARAGRAPH 8 — source_aligned_candidate
+ORIGINAL: Şa hitis ficnis, deses, bactil glisnul ircal istda soḑ bihorgen 
+fisrin frejtib jacas fucil flites frejtib digtec dicru şa frismil 
+blingos dra dirsid. Şa frismil dra basmaj dizfren klisan dexhu şa 
+famtrin hasmidiz ki şa clozig ser drugnes fuciliz. Kaḑ basmaj dizfren 
+ser clasres krildiz mez şa famtrin hasmidiz ki şa jamdig binlis, şa 
+blingos guyxas bihorgen drezfrar lam culxas flone ; dam clerjes flonso 
+kum ki gadro crisklis, braylom guyxas bihorgen hurnel ircal cirsaz diḑ 
+çurus ki cinraj çurusiz dradrus lefril gabruriz. Brizfris, leba bugu 
+kaḑ dar clanus ficnis bihorgen gamu, guclud şam flantey crasu dra 
+fisreg.
+SOURCE CANDIDATE: the student must however always remember that there can be no perfect thought power or perfect imagination if the physical body is imperfect the physical is an instrument used by the mind and soul for the expression of life and power as an instrument of equal value with the mind and soul for the time being the body should be kept in good order since every organ has its proper function care should be taken that each one does its duty and does it well and punctually clean wholesome conditions as to environments must be provided simple but nutritious food is necessary
+LITERAL GLOSS (unknowns in brackets): the student must however always remember that there can be no perfect [jacas] power or perfect imagination if the [frismil] body is imperfect the [frismil] is an instrument used by the mind and for the [clozig] [ser] life [fuciliz] as an instrument [ser] [clasres] [krildiz] with the mind and for the time being the body should be [drezfrar] in [culxas] order [dam] [clerjes] [flonso] [kum] for [gadro] [crisklis] [braylom] should be taken that each [did] [curus] for [cinraj] [curusiz] it well [gabruriz] [brizfris] [leba] [bugu] as to [clanus] must be [gamu] [guclud] but [flantey] [crasu] is [fisreg]
+
+PARAGRAPH 9 — source_aligned_candidate
+ORIGINAL: Lam gutin şa daltoy drugnes, dradrus dra ser culel biżas dar çugi lom 
+iznus doḑ gletag se, mez adsans clursas. Jacbay dra dizrir lam lizcrid 
+cujir ser drugnes, lam lizcrid lezrud kaḑ lefril kaḑ lam lizcrid 
+çisvir clinquc, ki flicno lam hulcler soḑ istda bihorgen frejtib 
+curzud. Şa blingos, kaḑ lefril kaḑ şa famtrin dra hizçid dar 
+cujir; usiz cugla soḑ bihorgen cizfron clehur ko creloj flari dar 
+brisres dristis cleūis ki in guvu jamdig.
+SOURCE CANDIDATE: in following the higher life it is of greatest benefit to do all things at regular times and with absolute faithfulness this is important in your habits of life in your work as well as in your development exercises for only in system can there be perfect growth the body as well as the mind is subject to habits and any habit can be easily established through forced obedience to certain laws even for a short time
+LITERAL GLOSS (unknowns in brackets): in [gutin] the [daltoy] life it is [ser] [culel] [bizas] to do all things before [gletag] times with [adsans] [clursas] this is important in your habits [ser] life in your work as well as in your development exercises for only in system can there be perfect growth the body as well as the mind is [hizcid] to habits [usiz] [cugla] can be [cizfron] [clehur] [ko] [creloj] [flari] to [brisres] [dristis] [cleuis] for a [guvu] time
+
+PARAGRAPH 10 — source_aligned_candidate
+ORIGINAL: Istda dra in guclud clinlum leltru şa hitis emvul hurin clerjes fecir 
+flites clelis, diḑ ircal goltig şam in dulri jamdig lesiz dadgril 
+liḑ dar cutar dighutliz ser blingos, famtrin hasmidiz. In buyu flites 
+brustag bihenti dra ser cugrin biżas lelcru hurnel cimhez fecir flites 
+clelis, şam dra biri lam şa fecir. Lyr huror hornil in bihenti lelcruz 
+şa gumil kum binhud çurhur dexhu crictrem, flidbus şa letdehis lam 
+lizcrid gridswas, hexa clasgun cludril şa cizi, iz lelvas huror in 
+çayon blusyas, dasnon şa jacas, dexhu lesi curhu çisu şa cugrin 
+driūos, şa binlis ser lom fucil. Mez cirsaz clintren, dasnon şa 
+jacas, fratem dunukiz dar lom fisnil cokril binla. Glures jacbay gulu 
+se. Lartos jadclon farton iscle glures atme gulu se. Lartos baūas 
+jadclon farton, iscle glures atme gulu se. Dicru du curehin dulri jamdig 
+du fiyaz lartos flicno jadclon bluyad syḑ cirsaz gnesbuc. Craše 
+jacbay çuron clerjes fecir. Dicru du çugi alu lesbu dar hurin in 
+bihenti ircal flenax, craše şa çuron badu.
+SOURCE CANDIDATE: there is a simple exercise which the student may take every morning or evening one that requires but a little time and will help him to health and illumination of body mind and soul a cool or cold bath is of great benefit when taken either morning or evening but is best in the morning after taking such a bath and when the skin has been dried by friction open the window in your room stand erect facing the east and while taking a deep breath hold the thought i will gradually develop the christisis the being of all power with each exhalation hold the thought peace and love to all my fellow beings repeat this seven times wait three minutes then repeat again seven times wait another three minutes then repeat again seven times if you have little time you need wait only three breaths between each repetition follow this drill every morning if you do not wish to take a bath that often follow the drill anyhow
+LITERAL GLOSS (unknowns in brackets): there is a [guclud] [clinlum] which the student may [hurin] [clerjes] [fecir] or [clelis] [did] that [goltig] but a little time [lesiz] [dadgril] him to health [dighutliz] [ser] body mind and a cool or cold bath is [ser] [cugrin] [bizas] [lelcru] taken [cimhez] [fecir] or [clelis] but is [biri] in the [fecir] [lyr] [huror] [hornil] a bath [lelcruz] the [gumil] [kum] [binhud] [curhur] by [crictrem] [flidbus] the [letdehis] in your [gridswas] [hexa] [clasgun] [cludril] the [cizi] [iz] [lelvas] [huror] a [cayon] [blusyas] [dasnon] the [jacas] by will [curhu] [cisu] the [cugrin] [driuos] the being [ser] all power with each [clintren] [dasnon] the [jacas] and love to all my fellow beings repeat this seven times wait three minutes then repeat again seven times wait another three minutes then repeat again seven times if you have little time you need wait only three breaths between each [gnesbuc] [crase] this [curon] [clerjes] [fecir] if you do not [lesbu] to [hurin] a bath that [flenax] [crase] the [curon] [badu]
+
+PARAGRAPH 11 — source_aligned_candidate
+ORIGINAL: Guyxas du bihorgen lam didklo cutar, şa grimtu futzul lesi bole kir 
+cutar, şam şa mantrim dra çibtaz. Lam ircal brehulur du guyxas cokril 
+hornil grismad ki lizcrid fesçin ser dunçil kaḑ emvul bihorgen 
+fusclud dexhu hadri culxas icris ser frismil frosex, şaz bihenti, emvul 
+bihorgen hurnel kaḑ doḑ. In dedun bihenti guyxas finroz bihorgen 
+hurnel şeḑ ki brizhun; brustag bihenti bactil ki invigoratin ser şa 
+hulcler flites ki çisvir. Şa bihenti fiyaz alu bihorgen brustag, şam 
+dradrus guyxas bihorgen buyu.
+SOURCE CANDIDATE: should you be in ill health the same process will bring about health but the mantrim is different in that case you should fellow such rules for your mode of living as may be prescribed by some good teacher of physical poise and the bath may be taken as before a hot bath should never be taken except for cleanliness cold bath always for invigoration of the system or for development the bath need not be cold but it should be cool
+LITERAL GLOSS (unknowns in brackets): should you be in ill health the same process will bring about health but the mantrim is different in that case you should fellow [hornil] [grismad] for your [fescin] [ser] [duncil] as may be [fusclud] by [hadri] [culxas] [icris] [ser] [frismil] and the bath may be taken as before a hot bath should never be taken except for cleanliness cold bath always for invigoration [ser] the system or for development the bath need not be cold but it should be cool
+
+PARAGRAPH 12 — source_aligned_candidate
+ORIGINAL: Hercab kaḑ doḑ, lelvasiz çunjid lam şa blusyas, dasnon şa jacas, 
+dexhu lesi bruris di bured jenar mez şa bridsed ser cutar lesiz çunfuc 
+lamcris şaz drugnes furxi lar şa agvus. Lelvas clinzen, dasnon şa 
+jacas, cutar cunlaz dar lom delri. Dradrus dra clefrid ircal şa clinzen futzul guyxas bactil bihorgen 
+çasrol dar flosus, bilzu les ficnis clegun basmaj clafras lam lom iznus 
+lamiz flone dar gimli şa iznus ser şa hasmid les ficnis crutrahi ser 
+şa iznus ser şa hasmid. Du ficnis bimfrey in esbu ser jacas lam flone 
+ircal du emvul flusos lom iznus, ki lam şa jacas girdral drufrus şa 
+fucil ser binlis. Lelcru du busvoy jacas du busvoy çedus, cujir, anon 
+lomiz iznus ircal emvul cimhez dadgril flites cunxi du.
+SOURCE CANDIDATE: standing as before and while drawing in the breath hold the thought i will come into conscious touch with the center of health and will draw vitality and the life principle from the air while exhaling hold the thought health and happiness to all humanity it is essential that the exhaling process should always be dedicated to others because we must establish an equilibrium in all things and in order to receive the things of the soul we must give of the things of the soul you must become a master of thought in order that you may overcome all things for in the thought realm lies the power of being vhen you control thought ycu control desires habits action and all things that may either help or harm you
+LITERAL GLOSS (unknowns in brackets): [hercab] as before [lelvasiz] [cunjid] in the [blusyas] [dasnon] the [jacas] by will [bruris] [di] [bured] touch with the [bridsed] [ser] health [lesiz] [cunfuc] [lamcris] the life [furxi] [lar] the [agvus] [lelvas] [clinzen] [dasnon] the [jacas] health [cunlaz] to all [delri] it is [clefrid] that the [clinzen] process should always be [casrol] to [flosus] [bilzu] we must [clegun] an [clafras] in all things in order to receive the things [ser] the soul we must give [ser] the things [ser] the soul you must become a master [ser] [jacas] in order that you may overcome all things for in the [jacas] realm lies the power [ser] being [lelcru] you [busvoy] [jacas] you [busvoy] [cedus] habits [anon] [lomiz] things that may [cimhez] [dadgril] or [cunxi] you
+
+PARAGRAPH 13 — source_aligned_candidate
+ORIGINAL: Dexhu burnid fucum, cleūis dicru flicno in cojver farton doḑ in 
+jamdig guros se in cešun, du soḑ cizfron flusos linix cujir ser 
+izrohi, du lesi bihorgen abszad dar glonbru lom flayin lar şa famtrin; 
+dradrus lesi bimfrey comgriz mez bumfrax jacse. Lom culxas jacse si 
+bumfrax lelrihe lam şa druste ser fiban, bergfir, fruçel, erid, flites 
+usi flosu hizçid. Lelcru şa famtrin dra comgriz mez bumfrax jacse 
+istda dra firdad fisrin friral ki çezqun fliclil, jacse ser coglam, 
+cusric, drarom, dulos, çitron şaz duzswas flosu kurtat ser jacse ircal 
+si bactil çezqun.
+SOURCE CANDIDATE: by continuous practice even if only a few minutes at a time several times a day you can easily overcome wrong habits of thinking you will be able to remove all obstructions from the mind it will become filled with constructive thoughts all good thoughts are constructive whether in the line of music art politics mechanics or any other subject when the mind is filled with constructive thoughts there is naturally no place for destructive ones thoughts of fear hatred jealousy malice disease and the many other varieties of thoughts that are always destructive
+LITERAL GLOSS (unknowns in brackets): by [burnid] [fucum] [cleuis] if only a [cojver] minutes before a time [guros] times a [cesun] you can [cizfron] overcome [linix] habits [ser] [izrohi] you will be [abszad] to [glonbru] all [flayin] [lar] the mind it will become [comgriz] with constructive thoughts all [culxas] thoughts are constructive [lelrihe] in the [druste] [ser] [fiban] [bergfir] [frucel] [erid] or [usi] [flosu] [hizcid] [lelcru] the mind is [comgriz] with constructive thoughts there is [firdad] no [friral] for [cezqun] [fliclil] thoughts [ser] [coglam] [cusric] [drarom] [dulos] [citron] the [duzswas] [flosu] [kurtat] [ser] thoughts that are always [cezqun]
+
+PARAGRAPH 14 — source_aligned_candidate
+ORIGINAL: Şa hitis ficnis bactil glisnul ircal cusfir dra şa carvin ser da 
+fluxves binlis, ircal cusfir soḑ briūax da blingos, da famtrin, da 
+hasmid dusimiz cirsaz lejno cusfir latras dradrus dar bihorgen. Ircal 
+cusfir soḑ briūax clurdus di horbril, coglam di debli, ireligin di 
+grorlom glicliz, fetrin di dilsin, şa hasmid lar in ceten ledyam di şa 
+digha cugrin driūos. Deses, dradrus guyxas bihorgen gliši ircal jacbay 
+briūax ficnis bruris kir curhu. Şa futzul ser çisvir çazi franvu iz 
+ersist.
+SOURCE CANDIDATE: the student must always remember that he is the creator of his own being that he can change his body his mind his soul and make each what he wants it to be that he can change failure into success fear into hope irreligion into science and religion mortality into immortality the soul from a dead weight into the illuminated christisis however it should be remembered that this change must come about gradually the process of development demands patience and persistency
+LITERAL GLOSS (unknowns in brackets): the student must always remember that he is the creator [ser] his own being that he can change his body his mind his soul [dusimiz] each [lejno] he [latras] it to be that he can change [clurdus] [di] [horbril] [coglam] [di] [debli] [ireligin] [di] [grorlom] [glicliz] [fetrin] [di] [dilsin] the soul [lar] a [ceten] [ledyam] [di] the [digha] [cugrin] [driuos] however it should be [glisi] that this change must [bruris] about [curhu] the process [ser] development [cazi] [franvu] [iz] [ersist]

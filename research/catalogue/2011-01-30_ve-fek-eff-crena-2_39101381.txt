@@ -1,0 +1,73 @@
+Ve Fek eff Črena (2)
+2011-01-30
+https://forgottenlanguages-full.forgottenlanguages.org/2011/01/ve-fek-eff-crena-2.html
+Labels: Nashta, Religion, Sanct, Vampyr
+
+ORIGINAL EXTRACTED TEXT
+
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+No nonzero off-label trial reading recorded.
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2011/01/ve-fek-eff-crena-2.html",
+      "date": "2011-01-30",
+      "title": "Ve Fek eff Črena (2)",
+      "asset": {
+        "tag": "img",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn0BLaMlzPQ6Gvt-Lkx8Nm7Rk6gjUeNPhzQOOBeESGPS-hVEo8z0AYMHEmyH-AJqtxo1h87g2Rs0LT6PlP4ne0H9QrdlDnwPrHbqSZ3xo1Ep4G1-G-Nw2K8MtwFeyvE6B4isBmAgiI-6w/?imgmax=800",
+        "alt": "Lost Angel Prayer",
+        "title": "Lost Angel Prayer",
+        "width": "419",
+        "height": "557",
+        "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj180hL-TyUmPHx24E50wwpLCHm1anCtJ_jMCFrFttDRXhfVkl3d3gOGIyAQCypQyPcA6oPBVBAVp3oxBSsfcadnUZc-AvRPe-mPB1FeKpizENGn64Q6Sg5OQJ1FA4EOcxqqlEcdmYQ_rlZ/s1600-h/Lost%20Angel%20Prayer%5B7%5D.jpg",
+        "srcset": null
+      },
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj180hL-TyUmPHx24E50wwpLCHm1anCtJ_jMCFrFttDRXhfVkl3d3gOGIyAQCypQyPcA6oPBVBAVp3oxBSsfcadnUZc-AvRPe-mPB1FeKpizENGn64Q6Sg5OQJ1FA4EOcxqqlEcdmYQ_rlZ/s1600/Lost%20Angel%20Prayer%5B7%5D.jpg",
+      "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj180hL-TyUmPHx24E50wwpLCHm1anCtJ_jMCFrFttDRXhfVkl3d3gOGIyAQCypQyPcA6oPBVBAVp3oxBSsfcadnUZc-AvRPe-mPB1FeKpizENGn64Q6Sg5OQJ1FA4EOcxqqlEcdmYQ_rlZ/s1600/Lost%20Angel%20Prayer%5B7%5D.jpg",
+      "http_status": 200,
+      "image_file": "image_gaps/2011-01-30_0498_00.jpg",
+      "sha256": "0654f2b5ba99d08298ae415899947121d288722499958fb21e8a90b967b22ea0",
+      "bytes": 72708,
+      "mime": "image/jpeg",
+      "ocr_file": "image_gaps/2011-01-30_0498_00.txt",
+      "ocr_status": 0,
+      "ocr_text": "D4 VEFEKEFF CRENA x\n| 1\n\n1s ess cise ea ia vee dt Nev\nAs edo We Zot U waltn Ne ve Te elm se 618 U dew 1 ED\n\nSidi Nensvect ageSee\n\n(2 Era ae yr pa Eo pny pl ot en be\nsaming el\n\n5. SoU edd sal asin ve wegen ve ee eves\n\npacltel Ger!\n\nAU aed at 5 gag ay ld ve ne a\nFacute,\n\n“Nha ea i yee Wags Seman, 2 be\nes kee jase\n\nfeu pn i ve\n\nY souerumncintes\n\neas ee\ntliat Sn\nse\n\n",
+      "ocr_stderr": "Detected 32 diacritics\n",
+      "status": "downloaded; OCR attempted",
+      "ocr_manifest": "image_gaps/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": true,
+  "image_assets_without_text_fingerprints": true,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn0BLaMlzPQ6Gvt-Lkx8Nm7Rk6gjUeNPhzQOOBeESGPS-hVEo8z0AYMHEmyH-AJqtxo1h87g2Rs0LT6PlP4ne0H9QrdlDnwPrHbqSZ3xo1Ep4G1-G-Nw2K8MtwFeyvE6B4isBmAgiI-6w/?imgmax=800", "alt": "Lost Angel Prayer", "title": "Lost Angel Prayer", "width": "419", "height": "557", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj180hL-TyUmPHx24E50wwpLCHm1anCtJ_jMCFrFttDRXhfVkl3d3gOGIyAQCypQyPcA6oPBVBAVp3oxBSsfcadnUZc-AvRPe-mPB1FeKpizENGn64Q6Sg5OQJ1FA4EOcxqqlEcdmYQ_rlZ/s1600-h/Lost%20Angel%20Prayer%5B7%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Image transcription remains unresolved; no ordinary body text was extracted from the archived HTML.
+No nonzero partial-key reading is currently recorded for the extracted text.

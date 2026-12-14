@@ -1,0 +1,111 @@
+Lá Logwí Wél Lù Sùgwír 4
+https://forgottenlanguages-full.forgottenlanguages.org/2020/06/la-logwi-wel-lu-sugwir-4.html
+STATUS: multi_anchor_source_match
+SOURCE: La nube del no-saber, Spanish edition at MSC Peru
+https://www.mscperu.org/espirit/obras_espir/La%20nube%20del%20no%20saber/la-nube-del-no-saber-anonimo.pdf
+
+Machine source attribution and provisional word mappings; original/source differences require review. This is not a fully reviewed translation.
+
+PARAGRAPH 2 — source_aligned_candidate
+ORIGINAL: Lòde ulì lòrsòlì id sla léwèdéan lársláléndè esdés szìsùs sla 
+wé wéslòrlás wédèrás, ganslì lá logwí wél olszean, só es id weé lòludèer 
+lá logwí wél lù sùgwír id está endèé él day de wèos. Már esò, sóemlòé id 
+dè sóendés liszean már lá slàeszía a lá akdiszeyd szìndèléiydida day estés 
+wédèrlèlìan a éababarlá, elàda szìn sònszíllàz dì szìezón a wèos szìn aeon 
+deadde liszelèendí wé alir. Maensù sòláléndè en wèos id dè slíéó, id dè 
+éwèlèó day dè slóió a esdé ogwíe. Lù wéslis id odèes iwéas sògwíé wèos 
+endèén en dì léndè. Inkzàsò esdí es wélesóaan. Gansdé szìn aeon màde immàlsò 
+slaszía wèos, yl wésòo wé él sòzá. Só weés slíndèer dían dì wésòo en ulì 
+sóléiwé lólágwíe id dì léndè màey édèlur fászílléndè, ebaslà ulì lólágwíe 
+gwíédde léslìr id ulì lárslá. Lólágwíes dén sònszíllás szìli «wèos» o «alir» 
+édeldén líy awéssliys. Lòde slas wé elàsler ulì id dènfrá sóglúwúgwèan 
+lóe di. Físlòlá zàeslo en dì léndè, wé lelue id lòrleluzgwè allí deslíy 
+zá id deslíy. Esdé lólágwíe sòrá dì wéfnsù déndí en lá slóere szìli en 
+lá lóz.
+SOURCE CANDIDATE: pero una persona que ha meditado largamente estas cosas ha de dejarlas detras bajo la nube del olvido si es que quiere penetrar la nube del no saber que esta entre el y su dios por eso siempre que te sientas movido por la gracia a la actividad contemplativa y estes determinado a realizarla eleva con sencillez tu corazon a dios con un suave movimiento de amor piensa solamente en dios que te creo que te redimio y te guio a esta obra no dejes que otras ideas sobre dios entren en tu mente incluso esto es demasiado basta con un puro impulso hacia dios el deseo de el solo si quieres centrar todo tu deseo en una simple palabra que tu mente pueda retener facilmente elige una palabra breve mejor que una larga palabras tan sencillas como dios o amor resultan muy adecuadas pero has de elegir una que tenga significado para ti fijala luego en tu mente de manera que permanezca alli suceda lo que suceda esta palabra sera tu defensa tanto en la guerra como en la paz
+LITERAL GLOSS (unknowns in brackets): pero una persona que ha meditado largamente estas cosas ha de dejarlas detras bajo la nube del olvido [so] es que quiere penetrar la nube del no saber que esta entre el y [de] dios por eso siempre que [de] [soendes] [liszean] por la gracia a la actividad contemplativa y [estes] [wederlelian] a [eababarla] [elada] con [sonszillaz] [di] corazon a dios con un suave movimiento de amor piensa solamente en dios que [de] creo que [de] redimio y [de] guio a [esde] obra no [weslis] que [odees] ideas sobre dios [endeen] en [di] mente incluso esto es [welesoaan] [gansde] con un puro impulso hacia dios el deseo de el solo [so] quieres centrar todo [di] deseo en una simple palabra que [di] mente pueda retener facilmente elige una palabra breve mejor que una larga palabras tan [sonszillas] como dios o amor [edelden] [liy] adecuadas pero has de [elasler] una que [denfra] [sogluwugwean] para [di] [fislola] luego en [di] mente de manera que permanezca alli suceda lo que suceda [esde] palabra sera [di] defensa tanto en la guerra como en la [loz]
+
+PARAGRAPH 3 — source_aligned_candidate
+ORIGINAL: Sírddedè wé ellá lóe slollòar lá logwí wé lá osyèyd id está 
+sògwíé di day lóe anlèlìr díys lás wèsdèekszíolus, wúszánanlás en lá logwí 
+wél olszean, id dielus wéganslì wé di. Só algún lònsùlèendí dè sóslóiee 
+lilàsdénan yszeèenan sùgwír zá id slaslís, ésónwélà szìn esdé úlúgwè 
+lólágwíe. Só dì léndè szìlèenba a indèlàkdìababar yl sòndian day lás 
+szìnlùdészíolus wé esdé «lólágwíèdé», ayérydè wé id de dazár esdèègan en 
+de sònszíllàz. Slaz esdí day dè asòslóde id délàs lònsùlèendís 
+wésùlóéslírán. Az már ué?
+SOURCE CANDIDATE: sirvete de ella para golpear la nube de la oscuridad que esta sobre ti y para dominar todas las distracciones fijandolas en la nube del olvido que tienes debajo de ti si algun pensamiento te siguiera molestando queriendo saber lo que haces respondele con esta unica palabra si tu mente comienza a intelectualizar el sentido y las connotaciones de esta palabrita acuerdate de que su valor estriba en su sencillez haz esto y te aseguro que tales pensamientos desapareceran por que
+LITERAL GLOSS (unknowns in brackets): sirvete de ella para golpear la nube de la oscuridad que esta sobre [di] y para dominar todas las distracciones fijandolas en la nube del olvido que tienes debajo de [di] [so] algun pensamiento [de] [sosloiee] [lilasdenan] [yszeeenan] saber lo que [slaslis] [esonwela] con [esde] unica palabra [so] [di] mente comienza a [indelakdiababar] el sentido y las [szinludesziolus] de [esde] [lolagwiede] [ayeryde] de que [de] [dazar] [esdeegan] en [de] [sonszillaz] haz esto y [de] aseguro que [delas] pensamientos [wesuloesliran] [az] por que
+
+PARAGRAPH 4 — source_aligned_candidate
+ORIGINAL: Márue dè slas lusláan a wésùrdellárzás 
+wèsydienan szìn elzás. Ulì gwéelì eksmásószíón wé szíerdés wíys id 
+màewén desszídérsò éslòkdí a lá szìndèléiyszíón; id lá yèosóyd wél 
+slomgwíé, de sùgwír day de lìdìel indèbaslànszía slan wé agannanlìrsò en esdè 
+dèeganslì; wé lá wèsdinszíón endèé zás slàeans day lás lórdès wé lá szey 
+akdida day szìndèléiydida lòde asloe lé wèslís: «az kóli sle wé lázfrár esdés 
+iwéas id aktúan sògwíé mí ysslinan ébà? Az sòn gwéelìs o lelás? Day só sòn 
+lelás, lé eksdèenna líszì márue wésmaerdén slàenwéléndè lè wétuszíón. A 
+ddeslís sòn aeon abaszeo éal e inkzàsò lé slaslín lzáer wé lòlì andè lá 
+lósóón wé slíèsdí o wé lès lòdemaos lògwèans. Már odèes ebàlus démgwìén 
+esdíy inkbalìan a slíéer id esdés sùndés léwèdészíolus lé slaslín aeon fràen 
+gwìen. Már esò, só lù sòn lelás sólù másódidaléndè gwéelìs, lù szìmlòénan 
+már ué lé aszìnsòslòs id lás wésli wéganslì wé ulì logwí wél olszean».
+SOURCE CANDIDATE: porque te has negado a desarrollarlos discutiendo con ellos 8 una buena exposicion de ciertas dudas que pueden suscitarse respecto a la contemplacion que la curiosidad del hombre su saber y su natural inteligencia han de abandonarse en este trabajo de la distincion entre los grados y las partes de la vida activa y contemplativa pero ahora me dices como he de juzgar estas ideas que actuan sobre mi cuando rezo son buenas o malas y si son malas me extrana mucho porque despiertan grandemente mi devocion a veces son un alivio real e incluso me hacen llorar de pena ante la pasion de cristo o de mis propios pecados por otras razones tambien estoy inclinado a creer que estas santas meditaciones me hacen un gran bien por eso si no son malas sino positivamente buenas no comprendo por que me aconsejas que las deje debajo de una nube del olvido
+LITERAL GLOSS (unknowns in brackets): porque [de] has [luslaan] a [wesurdellarzas] [wesydienan] con ellos una buena [eksmasoszion] de [szierdes] [wiys] que pueden [dessziderso] respecto a la contemplacion que la curiosidad del hombre [de] saber y [de] natural inteligencia han de abandonarse en [esde] trabajo de la distincion entre los grados y las partes de la vida activa y contemplativa pero ahora [le] [weslis] [az] como he de [lazfrar] estas ideas que [aktuan] sobre [mi] cuando reza [az] [son] buenas o malas y [so] [son] malas [le] [eksdeenna] mucho porque [wesmaerden] [slaenwelende] [le] [wetuszion] a [ddeslis] [son] un [abaszeo] real e incluso [le] hacen [lzaer] de [loli] ante la pasion de cristo o de mis propios pecados por [odees] razones tambien estoy [inkbalian] a [slieer] que estas [sundes] [lewedesziolus] [le] hacen un [fraen] bien por eso [so] no [son] malas sino [masodidalende] buenas no [szimloenan] por que [le] [aszinsoslos] que las [wesli] debajo de una nube del olvido
+
+PARAGRAPH 5 — source_aligned_candidate
+ORIGINAL: Lás lòéslóndés id lé slaslís sòn líy gwéelìs day dèedéré wé ésmánwérlás zá léfrìr 
+ysze màey. Uieés szìlùslír, en lòèlér zàslár, ué klásò wé lònsùlèendís 
+sòn, yssli id lóéslín sòr dén údilàs. A esdí ésmánan: sòn lás iwéas 
+kláes wé dì indèbaslànszía lìdìel id lá ezón szìnszígwí en dì léndè. A zá 
+wé só sòn gwéelìs o lelás, insósdiré en id sòn sóemlòé gwéelìs en só 
+lèsles, yssli id dì indèbaslànszía es aeon éláffrì wé lá indèbaslànszía wèszelì. 
+Sòn gwéelìs, szíerdéléndè, ysslinan szìn lá slàeszía wé wèos dè aweyn a 
+szìmlòénwér dìs lògwèans, lá lósóón wé slíèsdí, lá gynyd wé wèos o lás 
+leeszellás id ogwíe a dèevés wé lá slíéaszíón. Lìy wé eksdèenno só esdés 
+éláfksiolus areislán dì wétuszíón. Lòde sòn lelás ysslinan, slingwèys már 
+yl orslólzá, lá yèosóyd indèlàkdìal day yl esloísli, szìrdemlòn dì léndè.
+SOURCE CANDIDATE: las preguntas que me haces son muy buenas y tratare de responderlas lo mejor que pueda quieres conocer en primer lugar que clase de pensamientos son ya que parecen ser tan utiles a esto respondo son las ideas claras de tu inteligencia natural que la razon concibe en tu mente a lo de si son buenas o malas insistire en que son siempre buenas en si mismas ya que tu inteligencia es un reflejo de la inteligencia divina son buenas ciertamente cuando con la gracia de dios te ayudan a comprender tus pecados la pasion de cristo la bondad de dios o las maravillas que obra a traves de la creacion nada de extrano si estas reflexiones arraigan tu devocion pero son malas cuando hinchadas por el orgullo la curiosidad intelectual y el egoismo corrompen tu mente
+LITERAL GLOSS (unknowns in brackets): las [loeslondes] que [le] [slaslis] [son] [liy] buenas y [deedere] de [esmanwerlas] lo [lefrir] que pueda [uiees] conocer en primer lugar que [klaso] de pensamientos [son] ya que [loeslin] ser tan [udilas] a esto [esmanan] [son] las ideas claras de [di] inteligencia natural que la razon [szinszigwi] en [di] mente a lo de [so] [son] buenas o malas insistire en que [son] siempre buenas en [so] mismas ya que [di] inteligencia es un reflejo de la inteligencia divina [son] buenas ciertamente cuando con la gracia de dios [de] ayudan a comprender tus pecados la pasion de cristo la bondad de dios o las [leeszellas] que obra a [deeves] de la creacion [liy] de extrano [so] estas [elafksiolus] [areislan] [di] [wetuszion] pero [son] malas cuando [slingweys] por el orgullo la curiosidad [indelakdial] y el [esloisli] [szirdemlon] [di] mente
+
+PARAGRAPH 6 — source_aligned_candidate
+ORIGINAL: Màes endínslís slas wéslòan a aeon láan lá léndè frulèlwé wé aeon sùgwìo, wé aeon 
+leesdède en dèozágía day askédigwè lóe sòr szìli esòs sùgwìos orslólzásòs wél 
+wélilúo, ekslòrdís en dalúywés day léndies. Zá wèslo szìli ulì addderdènszía 
+lóe díans. Lá indèbaslànszía lìdìel sò inkbalì al lel sóemlòé id sò 
+llàlì wé orslólzá day wé yèosóyd inluslísùèa sògwíé lusloszíos línylùs day 
+dalúywés slulelìs o ysslinan esloísdéléndè anfrelá lás wèglúywés línylìs, 
+lás èuebas, zás eiyslíés dalùs, o lá dalúyd. Lé lòéslóndés asloe: só 
+esdís lònsùlèendís lù sózá sòn gwéelùs en só lèslis sólù id awémás 
+màewén usùrsò lóe gwìen, az már ué zás wégy wéslòr ganslì ulì logwí wé 
+olszean?
+SOURCE CANDIDATE: pues entonces has dejado a un lado la mente humilde de un sabio de un maestro en teologia y ascetica para ser como esos sabios orgullosos del demonio expertos en vanidades y mentiras lo digo como una advertencia para todos la inteligencia natural se inclina al mal siempre que se llena de orgullo y de curiosidad innecesaria sobre negocios mundanos y vanidades humanas o cuando egoistamente anhela las dignidades mundanas las riquezas los placeres vanos o la vanidad me preguntas ahora si estos pensamientos no solo son buenos en si mismos sino que ademas pueden usarse para bien por que los debo dejar bajo una nube de olvido
+LITERAL GLOSS (unknowns in brackets): pues entonces has dejado a un lado la mente humilde de un sabio de un maestro en teologia y ascetica para ser como esos sabios orgullosos del demonio expertos en vanidades y mentiras lo [weslo] como una [addderdenszia] para todos la inteligencia natural [so] inclina al mal siempre que [so] llena de orgullo y de curiosidad innecesaria sobre negocios mundanos y vanidades humanas o cuando egoistamente anhela las dignidades mundanas las riquezas los placeres vanos o la vanidad [le] [loeslondes] ahora [so] estos pensamientos no solo [son] buenos en [so] [leslis] sino que [awemas] pueden [usurso] para bien [az] por que los [wegy] dejar bajo una nube de olvido
+
+PARAGRAPH 7 — source_aligned_candidate
+ORIGINAL: Ésmánwér a esdí lòészísù szíerdé ekseiwègwèszíón. Szìlénbaré wèszíenan 
+ysze en lá iglàsóa slay ans klásòs o wùrles wé szey, lá akdida day lá 
+szìndèléiydida. Lá szey akdida es infèor, day lá szìndèléiydida delòèor. 
+Wéndède wé lá szey akdida slay démgwìén ans slàeans, ulù ganslì day odède más 
+aldí. Lòde esdés ans szeys sòn dén szìléiwéléndéèas ysze, só gwìen sòn 
+dídélléndè wèféndès endèé sí, lúnslólì wé lás ans màewé eksisdir 
+inwélònwèendèléndè wé lá odèe. Màes yl slàean delòèor wé lá szey akdida 
+sò indèdewíslí en yl slàean infèor wé lá szìndèléiydida, wé lelue ysze, 
+már akdida id sòa ulì lòrsòlì, es démgwìén al lèsli diemmá lórszíalléndè 
+szìndèléiydida.
+SOURCE CANDIDATE: responder a esto precisa cierta explicacion comenzare diciendo que en la iglesia hay dos clases o formas de vida la activa y la contemplativa la vida activa es inferior y la contemplativa superior dentro de la vida activa hay tambien dos grados uno bajo y otro mas alto pero estas dos vidas son tan complementarias que si bien son totalmente diferentes entre si ninguna de las dos puede existir independientemente de la otra pues el grado superior de la vida activa se introduce en el grado inferior de la contemplativa de manera que por activa que sea una persona es tambien al mismo tiempo parcialmente contemplativa
+LITERAL GLOSS (unknowns in brackets): responder a esto precisa cierta explicacion comenzare diciendo que en la iglesia hay dos clases o formas de vida la activa y la contemplativa la vida activa es inferior y la contemplativa superior dentro de la vida activa hay tambien dos grados uno bajo y otro mas alto pero estas dos [szeys] [son] tan [szileiwelendeeas] que [so] bien [son] totalmente [wefendes] entre si ninguna de las dos puede existir independientemente de la otra pues el grado superior de la vida activa [so] introduce en el grado inferior de la contemplativa de manera que por activa que sea una persona es tambien al mismo tiempo [lorsziallende] contemplativa
+
+PARAGRAPH 8 — source_aligned_candidate
+ORIGINAL: Day ysslinan yl slomgwíé es dén szìndèléiyditu szìli màewé sòr en 
+esdé szey, en szíerdé léwèy sóslóe sóenan akditu. Lá szey akdida es wé 
+dél lìdìelàba id szìlèenba day dèrlèlì en lá diere. Lá szìndèléiydida, 
+són emganrslo, màewé szíerdéléndè szìlénbar en lá diere lòde szìndiloará són 
+wún en lá edèrlúyd. Day elzá márue lá szey szìndèléiydida es lá lórdè wé 
+lería id lù là sòrá wdéy. Lá szey akdida, en gwèmgwìo, sò edde dìrgany day 
+lòéoylóy már lígwès szìsùs, lòde lá szìndèléiydida sò sóendé en lóz szìn 
+lá úlúgwè szìsù luslísùèa. En yl slàean infèor wé lá szey akdida lá 
+lòrsòlì slaslí gwìen oyánansò en gwéelìs akszíolus day ogwíes wé lèsòèszìrwèa.
+SOURCE CANDIDATE: y cuando el hombre es tan contemplativo como puede ser en esta vida en cierta medida sigue siendo activo la vida activa es de tal naturaleza que comienza y termina en la tierra la contemplativa sin embargo puede ciertamente comenzar en la tierra pero continuara sin fin en la eternidad y ello porque la vida contemplativa es la parte de maria que no le sera quitada la vida activa en cambio se ve turbada y preocupada por muchas cosas pero la contemplativa se sienta en paz con la unica cosa necesaria en el grado inferior de la vida activa la persona hace bien ocupandose en buenas acciones y obras de misericordia
+LITERAL GLOSS (unknowns in brackets): y cuando el hombre es tan contemplativo como puede ser en [esde] vida en cierta medida [sosloe] [soenan] activo la vida activa es de tal naturaleza que comienza y termina en la tierra la contemplativa [son] embargo puede ciertamente comenzar en la tierra pero continuara [son] fin en la [ederluyd] y ello porque la vida contemplativa es la parte de maria que no la sera [wdey] la vida activa en [gwemgwio] [so] ve [dirgany] y [loeoyloy] por muchas cosas pero la contemplativa [so] [soende] en [loz] con la unica cosa [luslisuea] en el grado inferior de la vida activa la persona hace bien [oyananso] en buenas [aksziolus] y obras de misericordia

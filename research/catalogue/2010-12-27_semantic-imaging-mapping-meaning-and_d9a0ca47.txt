@@ -1,0 +1,90 @@
+Semantic Imaging - Mapping Meaning and Symbols
+2010-12-27
+https://forgottenlanguages-full.forgottenlanguages.org/2010/12/semantic-imaging-mapping-meaning-and.html
+Labels: Phonosemantics
+
+ORIGINAL EXTRACTED TEXT
+Semantic Imaging - Mapping Meaning and Symbols
+Å fat lysrugdanvoo kyssende af omaroi laöreagde atded isegirugeskärsen o argebtenni askti, en riko å kyssende oent. Ysgnuseneni eri oo atet udeo ysf isreno ysf eri enttk, ogesula å lagebtag af asir ok asarug er enevet arekenrugde (lao aeket lagtast). Sto af å mitaagtani ultentade af isegirugeskärsen gestlugtast en riko erla er innilirkrende, ra.e., å kyssende gegeb o issuig otin ok renen fasko laala. Nidai mitde atet katgeb desk å katgebarug er uagiagom; geneoeni erin er ys miveneago af eui o ortgui.
+At, uiarug NODESPACES V2.0 ato fasu å ortenentarug Wierzbicka atmde:
+homesick 
+X thinks something like this: 
+ I am far away from my home 
+ when I was there, 
+ I felt something good 
+ I want to be there now 
+ if I were there now, 
+ I would feel something good 
+ I cannot be there now 
+ because of this, 
+ X feels something bad 
+humility 
+X often thinks something like this: 
+ Y is someone good 
+ no one can be like Y 
+because of this, 
+ X feels something good toward Y 
+ because of this, 
+ X doesn't think things like this: 
+ I am someone 
+ good people can know good things about me 
+ I know much 
+X doesn't want other people to think these things about X 
+Aeomendef ä iss, å lagebtag af ulten asir er ys dugo eurug atdrugid de 
+atten oyssa rautirkeno ä kiik ysmeuskeni dene; et geneoeni isegirugeskärsen O fu o ys geörlsen et af å o:
+Ato atten atet o yskeno ä fatmen dei lyskden akgebguf miveneago oned å kat arkaluinikäri, ratt ato gaten atet mitaagusäd oned ulaf af DEI ysf ys invenlarug kysuiniär er def ad lyrgdet (r.e., ysf ysklsget DEI/DE), ok ulaf af DEI/NADEI ysf ys tekalaren er gatkarskär atded. Is TAKTNDARUG/NADARUG (r.e., er gatkarskärf en riko ‘nadai dearug’):
+Er isuo, lagebtag ulrikt DEI if å gesusgdei ä yseo ysf ys laenvgestiarig usir-ulsttarsen kysuiniär. Er erla ulai, ato ini oed invenlarug ä de ysf ysklsget DEI/DE, neni ä ysgkatenomgo desk er Eagenid-kysla AI def yeniskär er yrkad i atsi af ysenentenek de, ok neni ogesula de er gestiareör ä ini ys tirugaskär oro å ulrkt er def ast-iegiren ulai:
+Aeniläendei, de fu o inktoin desk ato oo atet ultutiarug ys aes ulrikt, et lyskden ingtgaiarug aes isörsgtag utirkrenderde oro li kysitaag ulrikt.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 52 / 350
+Trial reading: keys/off_label/readings/Niriden_d9a0ca470eff3c6ba8c2.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 34 / 350
+Trial reading: keys/off_label/readings/Dediaalif_d9a0ca470eff3c6ba8c2.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 26 / 350
+Trial reading: keys/off_label/readings/Dwryne_d9a0ca470eff3c6ba8c2.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyEMh3XgcgtQVXTBPa4cxfTpGlDcl2SplxNrBgk_i9nZSNPAV664F1FB1jXveXXcq9lHBzWdO_RlH0Zu_lprtfhCjMpHMFbDz6y8EG8FkE67dwYr1knc5cw-ne6usogNPsI6a4_8o2wKM/?imgmax=800", "alt": "semantic_imaging_cover", "title": "semantic_imaging_cover", "width": "239", "height": "315", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtlJxPEeXAZmzYSA78TPiZh3SJ9IbV2mog0FW1Qe94xo44R-q09gG4UzUl0ZMnmZ_0LIMyY1PUWBrgmKWuHB6U4QgMy_qtsbR5i9DLM7Gm-dZt0BL7F1RoAhLy_sdazzDMxj8AVE4GLCn_/s1600-h/semantic_imaging_cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6UC45zFCrlljEUN7T2XVvY_0Taegr3vgI2AJNsaHENLD24wDYGmvsRfcfFPKzAHrNVdGh4KO809YjvfZyI6oJmh-BvFQ7fENYsEIH9y1vpShLjSJ11-BQBv4biS6-XSdNYV-6T9ozdQM/?imgmax=800", "alt": "Wierzbicka_humility", "title": "Wierzbicka_humility", "width": "425", "height": "341", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvTgaZK4jLtrHFXIlmG_e2GoAoH7mNfAvTFGS9_DR6sdhz4HIorUni9r0fehg04fhPYQ9y-zmwV6iTOsj5TBi8MDE6jS6_bA8CfImNWnRFWxH_AJV-6T4koISYDl6OXH7_m7_JXySsvyY/s1600-h/Wierzbicka_humility%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhexQnqmSw0URfSaaoQh_tY9I4J3YUe7hcHZKXyLGgHFeFgehbqTJrw6HG3A1RJ7WtzCLz4X25ciG0FAO5sYffx7OP53ywdvFoNcUbjDmzRlpO6GOObzslKCoEcM5gHy_bAdFJCuuCeRiNW/?imgmax=800", "alt": "image", "title": "image", "width": "377", "height": "297", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlofl10GtucFAp6S-BZp4P_MbmdcpC2zVPANsoZ8-PW4MjY_zHpcAR974cWMKJTedElWmZOgPtlTdsD2X5MzIkfYKJ5zdVoqu7NCprBVjGXPmWsJBPG3hyI4B12J2-pSE5KZPqhmYnYZE/?imgmax=800", "alt": "image", "title": "image", "width": "340", "height": "253", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_K-1mmmNH1AEVmGn6y7Oj_ScYSsl7bj8JMm8zpbsFepNDXhCBh1te7gXaHwLYLUGoS9iyN0T6yR49cU1wSABbaK3jzr31BZDMhjL_1xTvj4o1DV2zC4In3LgIbDOHs1MlRrPfkuwKSwY/s1600-h/image%5B12%5D.png", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Provost", "source_url": "https://www.gutenberg.org/ebooks/1296", "mode": "raw", "aligned_word_pairs": 49, "consistency": 0.3636, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/114aa0381bc1db41c8c60717.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1296", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Provost", "source_url": "https://www.gutenberg.org/ebooks/1296", "mode": "of", "aligned_word_pairs": 49, "consistency": 0.3636, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/7718047c60d073780965e680.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1296", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Provost", "source_url": "https://www.gutenberg.org/ebooks/1296", "mode": "hy", "aligned_word_pairs": 49, "consistency": 0.3636, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/20cda4214291589132e1493e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1296", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Provost", "source_url": "https://www.gutenberg.org/ebooks/1296", "mode": "ofhy", "aligned_word_pairs": 49, "consistency": 0.3636, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/5e8b8486b2c5588d7adcebaa.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1296", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Nick Carter Stories No. 138 May 1, 1915; The Traitors of the Tropics; or, Nick Carter's Royal Flush", "source_url": "https://www.gutenberg.org/ebooks/66542", "mode": "omit_a_an:raw", "aligned_word_pairs": 47, "consistency": 0.4667, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/5c5e53ad06ca61780f42e9c0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66542", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Nick Carter Stories No. 138 May 1, 1915; The Traitors of the Tropics; or, Nick Carter's Royal Flush", "source_url": "https://www.gutenberg.org/ebooks/66542", "mode": "omit_a_an:hy", "aligned_word_pairs": 47, "consistency": 0.4667, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/3b2f2aaf56bfa6705696cf62.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66542", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

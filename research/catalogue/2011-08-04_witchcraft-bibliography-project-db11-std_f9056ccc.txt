@@ -1,0 +1,90 @@
+Witchcraft Bibliography Project - DB11 std.
+2011-08-04
+https://forgottenlanguages-full.forgottenlanguages.org/2011/08/witchcraft-bibliography-project-db11-std.html
+Labels: Bibliographica
+
+ORIGINAL EXTRACTED TEXT
+Byrne, Patrick F. Witchcraft in Ireland. Cork: Mercier, 1967. 
+Crocker, Thomas C. Fairy Legends and Traditions of the South of 
+ Ireland. London: n.p., 1862. See also Wright, Thomas. 
+ Donat. J. "Medicine and Religion: On the Physical and Mental 
+ Disorders that accompanied the Ulster Revival of 1859." In 
+ Anatomy of Madness, edited by W. F. Bynum, Roy Porter, and M. 
+ Shepherd, 3: 125-50. 3 vols. London: n.p., 1988. 
+Edel, Doris, ed. Cultural Identity and Cultural Integration: Ireland 
+ and Europe in the Early Middle Ages. Dublin: Four Courts 
+ Press, 1995. 
+Foster, R. Paddy and Mr. Punch: Connections in Irish and English 
+ History. London: n.p., 1993. 
+Jenkins, R. P. "Witches and Fairies: Supernatural Agression and 
+ Deviance among the Irish Peasantry." Ulster Folklife 23 
+ (1977): 33-56. 
+Lapoint, Elwyn C. "Irish Immunity to Witch-Hunting, 1534-1711." 
+ Eire-Ireland 27 (1992): 76-92. 
+Leerssen, J. Remembrance and Imagination: Patterns in the Historical 
+ and Literary Representation of Ireland in the Nineteenth 
+ Century. Cork: n.p., 1996. 
+McKerrow, R. B., ed. A Dictionary of Printers and Booksellers in 
+ England, Scotland and Ireland and Foreign Printers of English 
+ Books, 1557-1640. London: Bibliographical Society, 1910, 1968. 
+Neary, A. "The Origins and Character of the Kilkenny Witchcraft 
+ Case of 1324." Proceedings of the Royal Irish Academy 
+ 83 (1983): 333-50. 
+Plomer, Henry R., ed. A Dictionary of Booksellers and Printers who 
+ were at work in England, Scotland and Ireland, 1641-1667. 
+ London: Bibliographical Society, 1907, 1968. 
+Pollard, A. W. and G. R. Redgrave, comps. A Short-Title Catalogue of 
+ Books Printed in England, Scotland and Ireland . . . 1475-1667. 
+ 2nd ed. ed, revised by W. A. Jackson, F. S. Ferguson, and 
+ Katherine F. Pantzer. 3 vols. London: Bibliographical 
+ Society, 1986-91. 
+Schmitz, N. "An Irish Wise Woman -- Fact or Legend." Journal of the 
+ Folklore Institute 14 (1977): 169-79. 
+Seymour, St. John. Irish Witchcraft and Demonology. Dublin: 
+ Figgis, 1913. Reprint. New York: Barnes and Noble, 1996. 
+ "The 'Witch-Burning' at Clonmel." Folk-lore 6 (1895): 373-84. 
+Wright, Thomas. Fairy Legends and Traditions of the South of Ireland. 
+ London: n.p., 1862. See also Crocker, Thomas.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 7 / 161
+Trial reading: keys/off_label/readings/Dwryne_f9056ccce777ed1fee64.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 5 / 161
+Trial reading: keys/off_label/readings/Dediaalif_f9056ccce777ed1fee64.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 3 / 161
+Trial reading: keys/off_label/readings/Niriden_f9056ccce777ed1fee64.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

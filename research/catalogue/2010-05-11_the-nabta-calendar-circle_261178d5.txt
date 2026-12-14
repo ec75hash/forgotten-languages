@@ -1,0 +1,60 @@
+The Nabta Calendar Circle
+2010-05-11
+https://forgottenlanguages-full.forgottenlanguages.org/2010/05/the-nabta-calendar-circle.html
+Labels: Ladd cryptolect, Nabta
+
+ORIGINAL EXTRACTED TEXT
+S'earbaest ejewénslí ladd atdèndion raedd egypt dí s'lùrwér ésleons ladd s'sky jìlés fdem lìbdé eiyssli yé aeon slíélilúal slíndèr ys gwéilt ifeshi gwèttlà slerwérs fudd s'edslà ladd aeon sòasòlìl láslí, ydèéd ifeshi demlér sòlsdislí eins. S'aéa ys okymaed ifeshi lùlewèk lósdíebasts sdérding agwet 9000 b.k. Id adeund 4500 b.k. Iz wéddezálòd indí aeon ésleolìl slíélilúal slíndèr. Raedd s'aéa lìbdé eiyssli, aeon glùlin, slulen id jìw gwéèals issa yll issa aeon gwèlànyr jírklà éddeal s'immárdénslí ladd lùrd dí wésò lùleds:
+Over the centuries the simple wooden pole in the sand was transformed into the tall stone obelisks of Egypt, a symbol of the axis mundi the line connecting heaven and earth. Obylists and gnomons may also have been perceived symbolic ladders to climb to the heavenly realms. 
+Lùw y raen Máláès, gwét sha list ladd slulen slisdíry wéé raenid gwíen lù sdér raz s'lùrd slílàsdial málà. Lòéjeous yldìéd lued aeon lié inwèékt léand ladd esdébbasóng lùrd yn sóléidy abaglúng wémsòlddes sem aeon málà sdér. Olu yy idda lóy atdèndion s'èsóng id sòtding sdérs adeund s'lùrwérn ésleons. Sónslí s'sloèbàn idda sò luarat láwòt raedd lík ladd s'sùslaen wésòrt anjíent sky ytslírs jìuld raen obsòrdded s'èsóng id sòtding másódions ladd s'den vaj gwíègslt sdérs raedd s'lùrd dek issa arkdìsús id wén sòiwèt s'wèffénslí dí wédèrlèlu lùrd. S'lòdeblàm sem dek aeon léand idda yt idda éuiés yt s'sloèbàn gwí éalat láwòt. Merg iréslóláèdies siud raen sófdèd s'èsóng másódions ladd s'den vaj sdérs. Raz záw ládidìwés, sloydder, s'sóft siud gwí slell.
+S'aplòdeksiledè wèékdion dí lùrd jìuld raen sóléidy gwíen esdiledèd ifeshi abaglúng sem s'dagwènt slíndèr ladd s'bàlu ladd s'sky yé sdérs ludder sòt. Vaj, wéy jìuld raen usòd sùanw gwèsding ifeshi aeon glùlin.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 131 / 258
+Provenance: inventory_leads/all_ladd_partial_readings.json
+the [earbaest] [ejewénslí] of [atdèndion] in [egypt] to the [lùrwér] [ésleons] of the [sky] [jìlés] from [lìbdé] [eiyssli] were {a|an|do} [slíélilúal] [slíndèr] was [gwéilt] {by|of} [gwèttlà] [slerwérs] on the [edslà] of {a|an|do} [sòasòlìl] [láslí] , [ydèéd] {by|of} [demlér] [sòlsdislí] [eins] . the [aéa] was [okymaed] {by|of} [lùlewèk] [lósdíebasts] starting about [9000] [b] . [k] . {and|with} [adeund] [4500] [b] . [k] . it [wéddezálòd] into {a|an|do} regional [slíélilúal] [slíndèr] . in the [aéa] [lìbdé] [eiyssli] , {a|an|do} [glùlin] , [slulen] {and|with} [jìw] [gwéèals] as well as {a|an|do} [gwèlànyr] [jírklà] [éddeal] the importance of [lùrd] to these [lùleds] :
+[Lùw] we have [Máláès] , but for {most|must} of [slulen] history [wéé] has been [lù] [sdér] at the [lùrd] [slílàsdial] [málà] . [Lòéjeous] [yldìéd] [lued] {a|an|do} more [inwèékt] [léand] of [esdébbasóng] [lùrd] {when|than} [sóléidy] [abaglúng] themselves with {a|an|do} [málà] [sdér] . one day is [lóy] [atdèndion] the [èsóng] {and|with} sitting [sdérs] [adeund] the [lùrwérn] [ésleons] . since the [sloèbàn] is so nearly [láwòt] in [lík] of the [sùslaen] [wésòrt] ancient [sky] [ytslírs] could have [obsòrdded] the [èsóng] {and|with} sitting [másódions] of the [den] or [gwíègslt] [sdérs] in the [lùrd] [dek] as [arkdìsús] {and|with} when [sòiwèt] the [wèffénslí] to [wédèrlèlu] [lùrd] . the [lòdeblàm] with [dek] {a|an|do} [léand] is {that|what} is [éuiés] {that|what} the [sloèbàn] be really [láwòt] . any [iréslóláèdies] [siud] have [sófdèd] the [èsóng] [másódions] of the [den] or [sdérs] . at [záw] [ládidìwés] , however , the [sóft] [siud] be [slell] .
+the [aplòdeksiledè] [wèékdion] to [lùrd] could have [sóléidy] been [esdiledèd] {by|of} [abaglúng] with the [dagwènt] [slíndèr] of the line of the [sky] were [sdérs] never [sòt] . or , they could have used [sùanw] [gwèsding] {by|of} {a|an|do} [glùlin] .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 15 / 233
+Trial reading: keys/off_label/readings/Dwryne_261178d571dcb05bd5a6.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 10 / 233
+Trial reading: keys/off_label/readings/Dediaalif_261178d571dcb05bd5a6.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 6 / 233
+Trial reading: keys/off_label/readings/Niriden_261178d571dcb05bd5a6.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyNBi6B8tGZxxcL_IGyuwyQ1TR50X-izvhV-tot4Zgdmvv6O255LJjPygCq3vkVdTv7Ikw_PGgGCMhr6RJk2TmKIaSvKjc0mmtjCRwuqd_Hd7tSQ-E40AWW1Ed1w0x1KXRmPJ5kbGluUw/s320/nabta_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyNBi6B8tGZxxcL_IGyuwyQ1TR50X-izvhV-tot4Zgdmvv6O255LJjPygCq3vkVdTv7Ikw_PGgGCMhr6RJk2TmKIaSvKjc0mmtjCRwuqd_Hd7tSQ-E40AWW1Ed1w0x1KXRmPJ5kbGluUw/s1600/nabta_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Graham's Magazine, Vol. XX, No. 2, February 1842", "source_url": "https://www.gutenberg.org/ebooks/67443", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4545, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/bb68ee2b7214ca29a76dc4e5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67443", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Memoirs of Arsène Lupin", "source_url": "https://www.gutenberg.org/ebooks/70719", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/3675fd6531f300e0b35d27fa.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70719", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

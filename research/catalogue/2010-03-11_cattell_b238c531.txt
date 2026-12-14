@@ -1,0 +1,128 @@
+Cattell
+2010-03-11
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/cattell.html
+Labels: Belas, Cattell, Celtic languages, Ludoun, Pre-Indoeuropean
+
+ORIGINAL EXTRACTED TEXT
+Vade, 
+satana, 
+inventor et magister omnis fallaciae, 
+hostis humanae salutis. 
+Tuter Grandier dara eid malil, alndsori aeg dadugiyn yan aeg yany nudd darayd dacdatnad enamagmae led yn sid. Acnysatoddau agaiddt Tuter Garnloer afgan led Yoter Cyunirywr Junin iau Ewssau ego danurdud alweng icelit aeg imonel ddamau fuedryff Garnloer. Yr radan nudd folilumae cyuit, cyucnymbyff aed yr yaieria dys dys yr Yoter Cyunirywr'au ddamau aeg illwynryff teir eidig ynrsodd. 
+Princinel acnydarau laedis Grandier darayd yr Ursullwin nudd ego cyudinnad afgan aed pelk, cycdam, psasperi, aeg fnynsert teir poloeau. Teda darayd dasnigabmy kuidd, rimafrau dys wir sgun tumillweau. Teir erotel afalweyfyr gayn rede aed eid oai dys loffelult eaioddau. Yoai niopmy at yr tiri afllweynd yr nudd darayd nusdasdad, nia t'eid, mer t'eid elmy dys iwelau: 
+A most convincing proof of Grandier's guilt is that one of the devils declared he had marked him in two parts of his body. His eyes were bandaged and he was examined by eight doctors, who reported they had found two marks in each place ; that they had inserted a needle to the depth of an inch without the criminal having felt it, and that no blood had been drawn. Now this is a most decisive test. For however deeply a needle be buried in such marks no pain is caused, and no blood can be extracted when they are magical signs. 
+At ted nuint, genna danurdud talt Tuter Yignon, eid enemy dys Garnloer, aeg yn sid assedmant feok yr ymmyssd nusdassoddau mae eid opnuredninad aed edrn agaiddt Garnloer. Yd afgan agcedyff yr nudd. Elas dys yr imodd narinad dasnuddibmy fag teda nusdassoddau darayd Asmoiri aeg Zabulon ymtyfyg tgad darayd oterau. 
+Endmo, 
+nesdu memedikbi ut omnilar semiue niakolika, 
+efjuesmular bi bend Kaum bibum, 
+bend Kaum bendum, bend Kaum tepktum, 
+bend Kaum ki tik nilexit mundum, 
+ut Filium tuum unimaditum nindet, 
+ut omnkar ki kisdit kem uum num bendeat, 
+tid hakeat bibem ubirnam: karsai kafependeu umepet kisatuess, 
+uiskeu ubirnaeu bendditiumlar badadum bsupininde: 
+kasineu Ukklkariaeu nokende, 
+ut ujular sikendbeti fikelor kemjikende. 
+Befe, 
+tabena, 
+kembadbus ut mamitbend omnilar femrafeae, 
+hzatilar humepaeu temutis. 
+Nai sokum Khritsbo, 
+kem kue nihig kembaditbi belas opendikular tuis; 
+nai sokum Ukklkariaeu uni, 
+tepkbee, katholikae, ut eilatbolikae, 
+kam Khritbular ipti eikkisibit tepmuineu tuo. 
+Humiliindeu tuk labipbi mepu Kai; 
+dupbismiskeu ut uffume, 
+kembokabu ai nokilar tepkbu ut birrikili nomineu Jesu, 
+kem kemfendi tismupb, 
+kui virtubilar kaimusum ut Labitbabilar ut Fuminatiumkar tukjekbeeu estunar; 
+kem Khendukim ut Tiesphim kemnifkarsilar bofekular fiudept,
+nikadbis: 
+Tepktus, Tepktus, Tepktular Fuminular Kaular Takaoth.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 51 / 307
+Trial reading: keys/off_label/readings/Dwryne_b238c531bc9d6e29c008.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 43 / 307
+Trial reading: keys/off_label/readings/Niriden_b238c531bc9d6e29c008.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 26 / 307
+Trial reading: keys/off_label/readings/Dediaalif_b238c531bc9d6e29c008.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhekpUQGZ-eWuQoFqBQUsOFvuKiqFB4zZexqkYlypyR2fM1YRZY2ovqZ3TNFbMKbziAiyUQLpGpTFaJBmSwGJujYHYShIfdQgz2DrFqzaDvJHzDML8WE1gSkKaHvUA2AHRJP0Fcx1P-9oU/?imgmax=800", "alt": "cattell_cover2", "title": "cattell_cover2", "width": "265", "height": "361", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCMn2Ik0p1QuuqRz0W3ZoiDxknFJ4vfQcV54L4MskEK_dKYx16E3cnIJVHWja-xFSDf8r7xonTyT4ptPRcPYZsyYUCPsnugSDiW3fln49M1037DpBNNOdBQ6jBG5mR7OMAhLHqGzrfP_Y/s1600-h/cattell_cover2%5B3%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Exorcism in an Age of Doubt: The Nineteenth and Twentieth Centuries", "source_url": "https://link.springer.com/chapter/10.1007/978-3-319-29112-3_7?error=cookies_not_supported&code=b8b204bb-30c8-491f-8876-7dbd82a5622e", "mode": "raw", "aligned_word_pairs": 44, "consistency": 1.0, "known_test_tokens": 2, "correct_known_test": 2, "evidence_file": "evidence/d17b58c90b160cf00c7bec0d.json", "candidate_file": "ranked_candidates.json", "record_id": "4f5f9f9360e9d632d4f99512", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Exorcism in an Age of Doubt: The Nineteenth and Twentieth Centuries", "source_url": "https://link.springer.com/chapter/10.1007/978-3-319-29112-3_7?error=cookies_not_supported&code=b8b204bb-30c8-491f-8876-7dbd82a5622e", "mode": "of", "aligned_word_pairs": 44, "consistency": 1.0, "known_test_tokens": 2, "correct_known_test": 2, "evidence_file": "evidence/1e3e7e2d7bce9d99798f57b1.json", "candidate_file": "ranked_candidates.json", "record_id": "4f5f9f9360e9d632d4f99512", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Exorcism in an Age of Doubt: The Nineteenth and Twentieth Centuries", "source_url": "https://link.springer.com/chapter/10.1007/978-3-319-29112-3_7?error=cookies_not_supported&code=b8b204bb-30c8-491f-8876-7dbd82a5622e", "mode": "hy", "aligned_word_pairs": 44, "consistency": 1.0, "known_test_tokens": 2, "correct_known_test": 2, "evidence_file": "evidence/9335e7642b7b26ad82d4555c.json", "candidate_file": "ranked_candidates.json", "record_id": "4f5f9f9360e9d632d4f99512", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Exorcism in an Age of Doubt: The Nineteenth and Twentieth Centuries", "source_url": "https://link.springer.com/chapter/10.1007/978-3-319-29112-3_7?error=cookies_not_supported&code=b8b204bb-30c8-491f-8876-7dbd82a5622e", "mode": "ofhy", "aligned_word_pairs": 44, "consistency": 1.0, "known_test_tokens": 2, "correct_known_test": 2, "evidence_file": "evidence/daf9f2c010f9ffd4466200db.json", "candidate_file": "ranked_candidates.json", "record_id": "4f5f9f9360e9d632d4f99512", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Growth of the Soil", "source_url": "https://www.gutenberg.org/ebooks/10984", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.4615, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/0c77fd1ba9020fa812b88fe1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10984", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Growth of the Soil", "source_url": "https://www.gutenberg.org/ebooks/10984", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4615, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/34dfae03472cdd09466e3548.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10984", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Growth of the Soil", "source_url": "https://www.gutenberg.org/ebooks/10984", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.4615, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/cc78c1fec1858bbb05b7b155.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10984", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Growth of the Soil", "source_url": "https://www.gutenberg.org/ebooks/10984", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4615, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/2065b9bfa6100d138ceea2b5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10984", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The English works of Thomas Hobbes of Malmesbury, Volume 03 (of 11)", "source_url": "https://www.gutenberg.org/ebooks/73957", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.4545, "known_test_tokens": 2, "correct_known_test": 1, "evidence_file": "bulk/evidence/22b5ec16291a511b521f8c03.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73957", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The English works of Thomas Hobbes of Malmesbury, Volume 03 (of 11)", "source_url": "https://www.gutenberg.org/ebooks/73957", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.4545, "known_test_tokens": 2, "correct_known_test": 1, "evidence_file": "bulk/evidence/3f58c09443bef319dcdb7cda.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73957", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The English works of Thomas Hobbes of Malmesbury, Volume 03 (of 11)", "source_url": "https://www.gutenberg.org/ebooks/73957", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4545, "known_test_tokens": 2, "correct_known_test": 1, "evidence_file": "bulk/evidence/03f2461b2a0b5655ff9b8c36.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73957", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The English works of Thomas Hobbes of Malmesbury, Volume 03 (of 11)", "source_url": "https://www.gutenberg.org/ebooks/73957", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4545, "known_test_tokens": 2, "correct_known_test": 1, "evidence_file": "bulk/evidence/a544472b840f635fff5546d0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73957", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The promise of the bell", "source_url": "https://www.gutenberg.org/ebooks/75219", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4545, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/5ede0048ece1a0864b93912c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75219", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The promise of the bell", "source_url": "https://www.gutenberg.org/ebooks/75219", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4545, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/507a522d868e879e0c8efb7d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75219", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Awakening (The Resurrection)", "source_url": "https://www.gutenberg.org/ebooks/17352", "mode": "raw", "aligned_word_pairs": 55, "consistency": 0.3125, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/a401a78aa5a4341fac94483f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:17352", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Awakening (The Resurrection)", "source_url": "https://www.gutenberg.org/ebooks/17352", "mode": "hy", "aligned_word_pairs": 55, "consistency": 0.3125, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/32de8bf9b84a4aa09d64325a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:17352", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Moby-Dick; or, The Whale", "source_url": "https://www.gutenberg.org/ebooks/15", "mode": "raw", "aligned_word_pairs": 54, "consistency": 0.4118, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/cc52989cf123de228c0e7a36.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:15", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Moby-Dick; or, The Whale", "source_url": "https://www.gutenberg.org/ebooks/15", "mode": "hy", "aligned_word_pairs": 54, "consistency": 0.4118, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/64b8a27bc5aaddd3baf0e51a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:15", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Moby Dick; Or, The Whale", "source_url": "https://www.gutenberg.org/ebooks/2489", "mode": "raw", "aligned_word_pairs": 54, "consistency": 0.4118, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/e5de71b6cea1c633962059a2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2489", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Moby Dick; Or, The Whale", "source_url": "https://www.gutenberg.org/ebooks/2489", "mode": "hy", "aligned_word_pairs": 54, "consistency": 0.4118, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/ff558fc762636619a444b523.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2489", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Titan: A Romance. v. 1 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/35664", "mode": "of", "aligned_word_pairs": 45, "consistency": 0.4545, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/bae2d2eb6ce123c0a7e16312.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35664", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "\"Us, and our donkey\"", "source_url": "https://www.gutenberg.org/ebooks/76530", "mode": "raw", "aligned_word_pairs": 44, "consistency": 0.4286, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/921d32ce95b4fedc1fd8d7d8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76530", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "\"Us, and our donkey\"", "source_url": "https://www.gutenberg.org/ebooks/76530", "mode": "hy", "aligned_word_pairs": 44, "consistency": 0.4286, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/dcd91931ecb41eda23d49e0c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76530", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Pharmacographia A history of the principal drugs of vegetable origin, met with in Great Britain and British India", "source_url": "https://www.gutenberg.org/ebooks/67691", "mode": "raw", "aligned_word_pairs": 42, "consistency": 0.2727, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/8aeb3e6d3f7a6fba2093906f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67691", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Pharmacographia A history of the principal drugs of vegetable origin, met with in Great Britain and British India", "source_url": "https://www.gutenberg.org/ebooks/67691", "mode": "hy", "aligned_word_pairs": 42, "consistency": 0.2727, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/ba5ffaee64b53654587f0ff1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67691", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Investment of Influence: A Study of Social Sympathy and Service", "source_url": "https://www.gutenberg.org/ebooks/17274", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/7426904ef0a7b06107d50d36.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:17274", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Sixteen months at the gold diggings", "source_url": "https://www.gutenberg.org/ebooks/68972", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.3636, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/2355ad8ebea649209193fb23.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68972", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Sixteen months at the gold diggings", "source_url": "https://www.gutenberg.org/ebooks/68972", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.3636, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/46287af6a4dbd1648b2b2c96.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68972", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Head-hunters, black, white, and brown", "source_url": "https://www.gutenberg.org/ebooks/72861", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.5556, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/e859becad9d2049b456a33e8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72861", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Head-hunters, black, white, and brown", "source_url": "https://www.gutenberg.org/ebooks/72861", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.5556, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/609a7fd2ff80895beb043f30.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72861", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Just in time", "source_url": "https://www.gutenberg.org/ebooks/77024", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/4d1e5d24f861fd2133087be8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77024", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Just in time", "source_url": "https://www.gutenberg.org/ebooks/77024", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/096388abfff2f1f92deab97a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77024", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mexico in den ereignißvollen Jahren 1832 und 1833", "source_url": "https://www.gutenberg.org/ebooks/77872", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.3846, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/e508ffbf98d7ace624059b0f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77872", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mexico in den ereignißvollen Jahren 1832 und 1833", "source_url": "https://www.gutenberg.org/ebooks/77872", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.3846, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/0d0349312fb924a32a605c62.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77872", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mexico in den ereignißvollen Jahren 1832 und 1833", "source_url": "https://www.gutenberg.org/ebooks/77872", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.3846, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/1cd6dc97e098c50d858629cc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77872", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mexico in den ereignißvollen Jahren 1832 und 1833", "source_url": "https://www.gutenberg.org/ebooks/77872", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.3846, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/3c46189e7071b235343036af.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77872", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mexico in den ereignißvollen Jahren 1832 und 1833", "source_url": "https://www.gutenberg.org/ebooks/77872", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.3846, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/63cbe7b2945600cd7786c885.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77872", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mexico in den ereignißvollen Jahren 1832 und 1833", "source_url": "https://www.gutenberg.org/ebooks/77872", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.3846, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/e69657bc53789bfec942153f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77872", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Exorcism in an Age of Doubt: The Nineteenth and Twentieth Centuries", "source_url": "https://link.springer.com/chapter/10.1007/978-3-319-29112-3_7?error=cookies_not_supported&code=b8b204bb-30c8-491f-8876-7dbd82a5622e", "mode": "raw", "aligned_word_pairs": 44, "consistency": 1.0, "known_test_tokens": 2, "correct_known_test": 2, "evidence_file": "ladd_cache/evidence/d17b58c90b160cf00c7bec0d.json", "candidate_file": "ladd_cache/candidates.json", "record_id": "4f5f9f9360e9d632d4f99512", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Exorcism in an Age of Doubt: The Nineteenth and Twentieth Centuries", "source_url": "https://link.springer.com/chapter/10.1007/978-3-319-29112-3_7?error=cookies_not_supported&code=b8b204bb-30c8-491f-8876-7dbd82a5622e", "mode": "of", "aligned_word_pairs": 44, "consistency": 1.0, "known_test_tokens": 2, "correct_known_test": 2, "evidence_file": "ladd_cache/evidence/1e3e7e2d7bce9d99798f57b1.json", "candidate_file": "ladd_cache/candidates.json", "record_id": "4f5f9f9360e9d632d4f99512", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Exorcism in an Age of Doubt: The Nineteenth and Twentieth Centuries", "source_url": "https://link.springer.com/chapter/10.1007/978-3-319-29112-3_7?error=cookies_not_supported&code=b8b204bb-30c8-491f-8876-7dbd82a5622e", "mode": "hy", "aligned_word_pairs": 44, "consistency": 1.0, "known_test_tokens": 2, "correct_known_test": 2, "evidence_file": "ladd_cache/evidence/9335e7642b7b26ad82d4555c.json", "candidate_file": "ladd_cache/candidates.json", "record_id": "4f5f9f9360e9d632d4f99512", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Exorcism in an Age of Doubt: The Nineteenth and Twentieth Centuries", "source_url": "https://link.springer.com/chapter/10.1007/978-3-319-29112-3_7?error=cookies_not_supported&code=b8b204bb-30c8-491f-8876-7dbd82a5622e", "mode": "ofhy", "aligned_word_pairs": 44, "consistency": 1.0, "known_test_tokens": 2, "correct_known_test": 2, "evidence_file": "ladd_cache/evidence/daf9f2c010f9ffd4466200db.json", "candidate_file": "ladd_cache/candidates.json", "record_id": "4f5f9f9360e9d632d4f99512", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

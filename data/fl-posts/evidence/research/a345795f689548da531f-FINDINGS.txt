@@ -1,0 +1,161 @@
+Forgotten Languages, 2015–2018 continuation
+13 November 2026 UTC
+
+The useful result
+
+Three additional posts now have directly checked donor connections beyond the
+older diary. Two 2018 posts follow chapter VIII, “Temptation,” of A Wanderer in
+the Spirit Lands from beginning to end in different encodings. A 2016 Denebian
+probe post draws extensively on Rasmus Bjørk's 2007 exploration paper.
+
+This is a first continuation through the requested date range. It does not
+claim that all 2,310 posts have been read. The 2015 source coverage remains
+particularly thin. The pass checked existing donor texts rather than searching
+the whole universe of possible sources.
+
+The new readings
+
+1. Sarīlit, 1 November 2018
+   https://forgottenlanguages-full.forgottenlanguages.org/2018/11/sarilit.html
+   Donor: A. Farnese / Franchezzo, A Wanderer in the Spirit Lands (1896),
+   chapter VIII, “Temptation.”
+   https://sacred-texts.com/book/a-wanderer-in-the-spirit-lands/chapter-viii-temptation
+
+   Seventeen displayed FL paragraphs follow the chapter continuously, beginning
+   with the narrator's mission to earth and ending with protection from the
+   dark spirits. The 1,264 normalized FL tokens align to 1,258 of 1,264 source
+   units after dropping English a/an and cleaning the PDF header. These are
+   alignment coverage counts, not 1,258 independently translated word meanings.
+
+   The chapter concerns a temptation to revenge and the intervention of the
+   narrator's beloved. English passages about technocapitalism and science are
+   interleaved with this older narrative. The encoded body and those English
+   passages therefore need to be read as distinct strands before interpreting
+   their juxtaposition. The displayed bibliography does not name Farnese or
+   Franchezzo.
+
+   Read: wanderer_article/2262_reading.txt
+   Complete evidence: wanderer_article/2262_alignment.json
+
+2. تکب, 31 October 2018
+   https://forgottenlanguages-full.forgottenlanguages.org/2018/10/blog-post_31.html
+   Same donor chapter, in an Arabic-script encoding with twelve displayed
+   paragraphs. Its source sequence also runs from the chapter's opening to its
+   final protection passage. Source alignment covers 1,216 of the 1,264 source
+   units; 1,221 normalized FL tokens are present. Joined forms, tokenization,
+   small omissions and ambiguous mappings remain explicit in the evidence.
+
+   Its bibliography names Casewit's Mystics of Al-Andalus and Nasr's Knowledge
+   and the Sacred, rather than the directly recovered Farnese chapter.
+
+   Read: wanderer_article/2189_reading.txt
+   Complete evidence: wanderer_article/2189_alignment.json
+
+3. Denebian non-replicative probes search strategies, 26 July 2016
+   https://forgottenlanguages-full.forgottenlanguages.org/2016/07/denebian-non-replicative-probes-search.html
+   Donor: Rasmus Bjørk, “Exploring the Galaxy using space probes” (2007).
+   https://arxiv.org/abs/astro-ph/0701238
+
+   The independent rhythm anchor recovers the discussion of cost, 200 host
+   probes, eight subprobes each, and the 1.52 x 10^7-year result. The surrounding
+   paragraphs follow the paper's discussion of probe failure, replication,
+   machine competition, search targets and the Fermi paradox. They rearrange
+   material, and some paragraphs jump between separated source passages.
+   Added or changed language, including “technosignatures,” remains unresolved
+   rather than being filled in from the paper. Bjørk is absent from the displayed
+   bibliography, although two works that he cites are present there.
+
+   Read: probe_20160726/key_only_reading.txt
+   Evidence: probe_20160726/reading.json
+   The key-only reading deliberately leaves unknown words in brackets. Its
+   rough grammar and unresolved words are part of the partial result.
+
+What the new grammar check changed
+
+The inherited matcher tests ordinary word counts, removal of “of,” hyphen
+splitting, and their combination. In these examples, the initial of-removal
+alignment sometimes put a source noun onto the FL word that actually means
+“of.” In Sarīlit, āk consistently corresponds to standalone “of.” Omitting
+indefinite English a/an while retaining “of” resolves much of that shift.
+
+The first, incorrect +of-assisted alignment is retained in wanderer/ so the
+correction can be inspected. The corrected analysis is in wanderer_article/.
+This is an observed transformation in these cases, not a universal FL grammar.
+
+The Arabic-script check also exposed a tokenizer issue: combining marks must
+be normalized before word tokenization, or one written word can be split into
+several apparent words. The corrected script does that explicitly.
+
+How much lexical information carries beyond the fitted paragraphs
+
+For the two 2018 readings, fit a word key on alternating whole displayed
+paragraphs and check the others, conditional on the identified source alignment:
+
+   Sarīlit: 404 / 435 known test tokens agree (92.9%); 622 paired test tokens
+            in total, so unseen words are not counted as successes.
+   تکب:    353 / 410 known test tokens agree (86.1%); 687 paired test tokens.
+
+These are source-conditioned lexical checks, not blind translation accuracy.
+The source was initially located through punctuation rhythm. The full alignment
+retains gaps and alternative meanings, including collisions such as as/her.
+
+For the 2016 post, expand a key only from original displayed lines 2, 3, 6, 7,
+11 and 12, then freeze it. Lines 4, 9 and 10 remain outside that expansion.
+They contain 326 tokens, 196 known to the key. Of 162 known tokens paired by
+the subsequent source alignment, 158 have the expected source identity. That
+alignment itself uses the frozen key, so this is a descriptive consistency
+check. The key-only gloss is the more transparent view of what can be read
+without filling unknown words from the candidate source.
+
+Scope and provenance
+
+The permanent archive contains 2,310 posts dated 2015–2018:
+2015: 686; 2016: 567; 2017: 542; 2018: 515.
+The older diary names sources for 133 of these, mixing several evidence kinds.
+Those prior classifications have not been upgraded or rewritten here.
+
+The archived corpus reproduces the prior fingerprint-key AND punctuation-gap
+counts for every one of the 2,310 posts. A temporary input once used by the
+older matcher is gone; this continuation instead records the permanent input
+and its SHA-256. See manifest.json, inventory.json, and provenance.json.
+
+The first scan searched all 1,141 source files indexed by the earlier overnight
+run. The article-omission extension searched the same pool. Every retrieved
+candidate, including one-window coincidences and reversed-post controls, is
+retained. There is no automatic promotion of a search hit to a translation.
+The inherited fingerprint query uses eight punctuation gaps covering at least
+40 words and five distinct gap counts; this is its retrieval design, not a
+confidence threshold imposed on the findings.
+
+A very strong 2017 Norea result is an on-site parallel/self match and is kept
+separate from independent external donor recovery. Likewise, papers' abstracts,
+landing pages and full text remain separately labeled in sources.json.
+
+One source metadata correction matters: the old cache entry labeled as chapter
+VIII contains the entire Wanderer book. The new script extracts the actual
+chapter between its chapter 8 and 9 headings, removes its exact PDF running
+header, and records that derivation. The public chapter was also checked on
+the Sacred Texts website; direct terminal retrieval returned HTTP 403, so no
+new successful-download provenance is claimed for that page. The new analysis
+uses the existing hashed book text.
+
+Files and continuation points
+
+recover.py: rebuild the date-slice table and rerun the original cached scan.
+scan_articles.py: the additional a/an-omission search; candidates are retained.
+follow_wanderer.py: corrected, source-guided 2018 passage comparisons.
+follow_probe.py: 2016 frozen-key expansion and readable partial gloss.
+ranked_candidates.json and article_variant/candidates.json: all candidates,
+including weak ones, with metrics and individual evidence-file paths.
+
+The interesting next lead is the transition between a recovered donor passage
+and an inserted quotation or changed clause. The two 2018 encodings give a
+particularly useful comparison because their donor is the same while their
+surrounding presentation differs. For 2015, the useful next expansion is donor
+coverage and the article variants on the existing Gutenberg shelf; this pass
+has not exhaustively rescanned that larger shelf.
+
+All new files are under this continuation directory in the existing FL project.
+Raw archives, prior outputs and the old SQLite checkpoint are unchanged.
+No paid APIs, inference models, scheduled services or previous jobs were used
+or restarted. Both scan processes have finished.

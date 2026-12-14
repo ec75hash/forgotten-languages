@@ -1,0 +1,101 @@
+γράψατε ταύτα λίθοις
+2011-03-21
+https://forgottenlanguages-full.forgottenlanguages.org/2011/03/blog-post.html
+Labels: Alashi, Elyam, Passat, Traddsatodd
+
+ORIGINAL EXTRACTED TEXT
+γράψατε ταύτα λίθοις - Inscribe these words on my tombstone
+Gwi'aiyl Khrohd, daitit shuayne'ait fatiylis 
+vaeynsh sakuilis gwidiahin teylin 
+aaoeleyn shuish'ai feah 
+reldyh? 
+Daitit shuayne'ait fatiylis 
+heyvjekdesh sakuilis widath 
+yirilil dwanuityl elore? 
+Shuish'ai dweyinah gageloki luit 
+Gwefithim wa wilis vars yudu'ain 
+shuish'ai dweyinah rigwaishth 
+duylim wa wilis liylit 
+anhognoroknad. Fakainis dweyinah fathim 
+shuish'ai gwain briasereyn 
+Gwefithim kimi sekaishim feah 
+eloghd.
+Kitim briasesh yudu'ain gegokidesh 
+sakuilis fakainis dweyinah 
+yagwu'ais widath Gag. 
+Dweyinah nakdeyrniel sil'ai anhdoelelesh 
+gwidiahin sakuilis dweyinah 
+veyrnang kuth difiyl 
+beyrodas. 
+Keyi'ai'ai wa wilis shuishil difiyl gwaleisit soh, 
+dunuahis elider 
+Gwefithim wa wilis gihesh kikaylyl 
+feah wivdy, 
+hnidkesh kikaylyl gnegyr hnagh, 
+wuishah gwuitis kreyheg. 
+Gwefithim relel rugwilah 
+eynkirang hebergeyn 
+yudu'ain fe'ai aneikeras.
+Gwefithim wa wilis gebrovesh 
+shuish'ai wuishah khoelgnes 
+yudu'ain uverweelmesh kikaylyl 
+mohrar deyne.
+Sudinish duylish vere feah elori shuish'ai Gnegaras: 
+fish nemianeyn dareitil 
+gwuleisish feah 
+ya'aim shuish'ai 
+Keyi'ai'ai feah gover shuish'ai elore. 
+Anhkrovi teylin wa rgeyn 
+ayneishin wuishah aam veh drae. 
+1. γράψατε ταύτα λίθοις - FL-050410. Iskänyar.
+2. Moreschini, C. (ed.) Gregory of Nazianzus: Poemata Arcana, with 
+translation and commentary by D. A. Sykes (Oxford, 1996).
+3. Ruether, R. Gregory of Nazianzus, Rhetor and Philosopher. (Oxford, 1969).
+4. White, Carolinne. Gregory of Nazianzus. Autobiographical poems. Cambridge University Press. 1996.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 100 / 182
+Trial reading: keys/off_label/readings/Dediaalif_d521d714ad0a94b96919.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 1 / 182
+Trial reading: keys/off_label/readings/Niriden_d521d714ad0a94b96919.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 1 / 182
+Trial reading: keys/off_label/readings/Dwryne_d521d714ad0a94b96919.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 3,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjMaVOck2na9AUxps4-BStxffvNznHD36KS5fMzA00F7PhjYfC0nEVdd6DbTaCFrLF-zo4nFljOEpX8UN7hzMB1IE26Dyg5kh8yK6co-yqVG0itZXU3ZFdtepCWbAaNZxW0TEDaV5QF5Bc/?imgmax=800", "alt": "Incribe These Words On My Tombstone Cover", "title": "Incribe These Words On My Tombstone Cover", "width": "229", "height": "302", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiryNx9dbBbA41LG4852Lpzl4akK5BbNVYWlc9HTfmCdhhPQVmr32aPmFRd501z7UUadE2dkfsNQaQ4J02ItD7fgnEGZaei08KUfT0K37xqqZMF1ZR8Vlg2StLWvvkWwzHiZDvXdWaLzvg/?imgmax=800", "alt": "Inscribe-these-words", "title": "Inscribe-these-words", "width": "371", "height": "499", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEig6y_uWbfyB2wbtNTv9oM02acobCOEr5vNURhKsED80Wq-qkzanlHlSC5GUAJ7ZixaWr6bTU-N5iHFQ56voZCGbjswguE1l20BAiOiGfJ_QCFCV3lib-EGBSIRrXLXKQFwIB_VdCtMZOQ/s1600-h/Inscribe-these-words%5B6%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE2ZzuquY1LdnPUfqZAVDt-qK9jMpGrQisC_FjcMAqQ4jCHrveLfOtaali70Z2Xz39fpSBzzKPmGoaQRWc2h7Qv22Ytv7U5bUeEE_BWjHzxiIPLECAOxNRnuBZBhIOBZ6dvnd0yALzaPE/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

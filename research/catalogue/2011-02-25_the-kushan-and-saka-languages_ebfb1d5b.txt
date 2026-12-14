@@ -1,0 +1,78 @@
+The Kushan and Saka Languages
+2011-02-25
+https://forgottenlanguages-full.forgottenlanguages.org/2011/02/the-kushan-and-saka-languages.html
+Labels: Codex Cumanicus, Ned, Turkic
+
+ORIGINAL EXTRACTED TEXT
+Dy degoge sy etkigete Soknedi 
+Dy eksokte gedoknas sy dy Eeddeide degoge zoakge rees dy zasteeree famovtai sy etkigete Soknedi get vang gestuigt eyn er denovizteg fabove erzon tegozityk indierk. Een dy vivd en dy didnaged dakk dediknen sy Erako, dy Jian. eyn K. saj daam vastiyt meer teigboaoden sy Gener vifteg ditte dy szaerden sy dy Meodjide Emiin. Meer dy tova Jian. eyn ertanaen dy Soknedide Gineker, tegozityk indierk get finerovas dasen dy Eeddeide evevasten een dy Eroik anrkdimtyanen vaong ek Doksivo, Vogde en Kenoges zeegeen inmindist dy degoge sy dy K. sajor. 
+Abevad, de vagikov kankvori einrykaan ervanen eyn zavotyan sy dy fabove, ereefag dy degoge sy dy K. sajoen nee daamet ketabde editned. Daamet odivsten gys gosten dasen dy degoge sy dy K. sajoen (id est dy degoge zoakge rees dy Eeddeide famovtai sy etkigete Soknedio) laageret geanen gestuigt eenaag meteza Eozsande Eeddeide degoge rees Oedodi aer Feroki, ereefag dy degoge, vwek fafiers dy Eeddeide sorzi erzon Eemaniov Eroik een dy ztadomen getkevanji, oddag einrykaan see eyn eemzanden, viervee zoinos degoge sy Soknedio. 
+Dy oevadbnevteg meojzaditee (vzanji-eigte oeote sy vivnji-riks) invekte etadys Eeddeide degoge, sivangete voiz Oevs Fanride. Ver dy nazsianee sy Jiorko, de Eeddeide degoge jaarg see erkdiboyt gys dy K. sajoen vifteg een dy teigboaodaas sy Genero. Een Derkddit en Fovi ditantaoin, dy K. sajoen stuigt ane sy dy ziksnage ginta feamvst sy Anside geagdomji. Adzijn kivyt zar, andiknr, meadr, ztokst en dagen en daogte dasen adzijn ekkoiins invigijoen vaddit rees de ektyfditji. De kveervee gedoknadizyt nijnee meer Zaozsdider. 
+Ver dy sorzi sy dy tegozityk efiertke efoivobove ek findist, et een dasenvzae dieen vadee kouslaagt dasen Evazsde stuigt dy degoge zoakge (mangemen een divadov feridenen aer sioveknr) en odis erzon estezindtai een Goeka-Bokndi en eel eozsande Eeddeide kaostdist (rok meer taan Zinde) en dy Meissve Eeddeide ervavamvast sy Evazsde zeegeen geanen gestuigt dy zijlij eemzandete degoge een eozsande Eedde ver dy eva sy dy Zok en Jiük-ki anfori. 
+Bailey, H.W. 1958. Languages of the Saka. Handbuch der Orientalistik, Section I, Vol. 4: Iranstik. I. Abschn. Linguistik, pp. 131–54. Leiden/Cologne, E. J. Brill.
+Bailey, H.W. 1979. Dictionary of Khotan Saka. Cambridge, Cambridge University Press.
+Davary, G. D. 1981. Epigraphische Forschungen in Afghanistan. Studia Iranica, Vol. 10, pp. 55–6 (Inscription Laghman II.)
+Davary, G. D.; Humbach, H. 1974. Eine weitere aramäo-iranische Inschrift der Periode des Asoka aus Afghanistan. Mainz.
+Henning, W. B. 1949. The Aramaic Inscription of Asoka Found in Lampaka. BSOAS, 13, pp. 80–8.
+Humbach, H. 1969. Die aramäische Inschrift von Taxila. Mainz.
+Konow, S. 1929. Kharoshthi Inscriptions with the Exception of Those of Asoka. CII, 2, 1. Calcutta.
+Kuiper, F. B. J. 1976. Old East Iranian Dialects. IIJ, 18, pp. 241–53.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 25 / 436
+Trial reading: keys/off_label/readings/Dwryne_ebfb1d5bba8208e7a51d.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 24 / 436
+Trial reading: keys/off_label/readings/Niriden_ebfb1d5bba8208e7a51d.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 12 / 436
+Trial reading: keys/off_label/readings/Dediaalif_ebfb1d5bba8208e7a51d.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVRTP94IO1ahodZWs9cZuskx6Rpq0Y4_YMs9PfPicc8BOaRybGzOrqoNl7-ldqBDoCcwHutqYPxp3An3Y_Jzj-KsaILqyGn5ygCiktkuc894dBvJrSn10aYFH4zdGJJLyvUoI1W_o91Hc/?imgmax=800", "alt": "Kushan and Saka Languages Cover", "title": "Kushan and Saka Languages Cover", "width": "240", "height": "423", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhdUcQarL0fApN6hRocLVl5xyrfyvEyulj3zpcMUlI5_X-zupTw8lSXHAj61ayaNirdBhVuoIGBQJC0E-TX4ldpHVpLa_BESSXbvp7LVRlueF_mhY43lb4I6ibQ9yLAX_1AyHDWihyzCs4/s1600-h/Kushan%20and%20Saka%20Languages%20Cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSHTOAwZqwcfWL_e6C_FodGRqwcf99z3IwW1-iDkCPjRExHzhr4jEAu9OyGzUKeJl3qUZH3iUH6o9bSw3MheVjnaeNeRaqQFxVQReJPhZzUvnvQeQWMmRaVR16qZz_s_TrfBSsLfIFwgo/?imgmax=800", "alt": "image", "title": "image", "width": "122", "height": "156", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZozLYR2-VEmG6dwE2vs5GEyMlI5LWq4GM0T62GBMiipGd8WqEP_I1o9LKIwvf0ZD5FbGLZuVaLwozzpJT_InAVG0tn62iW4n_mZsQNwgKfnJ0Ro9zJsitfBZjSUinvEyvZ2DZ5w7nBYM/?imgmax=800", "alt": "image", "title": "image", "width": "128", "height": "157", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfEtuUtmMiFbxfUvD0x68B65sauBjuNzf4gWwmcYKkuy3kFbY5fAnD7-5adNrvZNz_dAHixGrau02zL4GmjyETg-cfWSuQCndIFedQV0EOBpKuFMkgo3DwCEKHYhE4-SqZ1uI_jCKKnLs/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Advance Australia!", "source_url": "https://www.gutenberg.org/ebooks/78425", "mode": "of", "aligned_word_pairs": 52, "consistency": 0.5, "known_test_tokens": 8, "correct_known_test": 1, "evidence_file": "bulk/evidence/38fbb081e2449c2fac4a788e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78425", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Advance Australia!", "source_url": "https://www.gutenberg.org/ebooks/78425", "mode": "ofhy", "aligned_word_pairs": 52, "consistency": 0.5, "known_test_tokens": 8, "correct_known_test": 1, "evidence_file": "bulk/evidence/f2dd6f2ff4714c346eb0d32f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78425", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Everybody's Business Is Nobody's Business Or, Private Abuses, Public Grievances; Exemplified in the Pride, Insolence, and Exorbitant Wages of Our Women, Servants, Footmen, &c.", "source_url": "https://www.gutenberg.org/ebooks/2052", "mode": "omit_a_an:raw", "aligned_word_pairs": 61, "consistency": 0.4231, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/d38066107d33a9bef1fff8ee.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2052", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Giants in the earth", "source_url": "https://www.gutenberg.org/ebooks/75491", "mode": "of", "aligned_word_pairs": 51, "consistency": 0.4667, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/b1e821178a030b0bd4548e81.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75491", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Giants in the earth", "source_url": "https://www.gutenberg.org/ebooks/75491", "mode": "ofhy", "aligned_word_pairs": 51, "consistency": 0.4667, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/3b45ff298f92354aaca40525.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75491", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The world below", "source_url": "https://www.gutenberg.org/ebooks/76352", "mode": "of", "aligned_word_pairs": 51, "consistency": 0.4375, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/4dabc0854e381a6c45c08164.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76352", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The world below", "source_url": "https://www.gutenberg.org/ebooks/76352", "mode": "ofhy", "aligned_word_pairs": 51, "consistency": 0.4375, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/ddb7a7f2d2433f6349494080.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76352", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Dead Souls", "source_url": "https://www.gutenberg.org/ebooks/1081", "mode": "of", "aligned_word_pairs": 48, "consistency": 0.5, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/b6082fb86e994ae61edc7dc3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1081", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Dead Souls", "source_url": "https://www.gutenberg.org/ebooks/1081", "mode": "ofhy", "aligned_word_pairs": 48, "consistency": 0.5, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/9a91278551e94a9b2c62c43c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1081", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Dead Souls", "source_url": "https://www.gutenberg.org/ebooks/1081", "mode": "omit_a_an:raw", "aligned_word_pairs": 48, "consistency": 0.5, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/5ce5045f62bfae000ebe2658.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1081", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Dead Souls", "source_url": "https://www.gutenberg.org/ebooks/1081", "mode": "omit_a_an:hy", "aligned_word_pairs": 48, "consistency": 0.5, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/90c6d6561f623a0e1db35a74.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1081", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Futility", "source_url": "https://www.gutenberg.org/ebooks/77253", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.4167, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/c416e2590c3246759ff886c3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77253", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

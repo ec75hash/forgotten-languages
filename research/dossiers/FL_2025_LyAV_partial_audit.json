@@ -1,0 +1,753 @@
+{
+  "title": "Reactive programming: LyAV and the Alignment Trap — partial provenance and decoding audit",
+  "audit_date": "2026-11-04",
+  "target": {
+    "url": "https://forgottenlanguages-full.forgottenlanguages.org/2025/06/reactive-programming-lyav-and-alignment.html",
+    "displayed_date": "2025-06-19",
+    "language_label": "Naz",
+    "author_label": "Enlydd",
+    "text_basis": "User-supplied full text, checked against live page"
+  },
+  "coverage": {
+    "english_quotation_blocks": 13,
+    "source_aligned_english_blocks": 5,
+    "other_english_blocks_status": "provenance_open",
+    "transformed_body_status": "partial contextual reconstruction with an auxiliary source-aligned transfer key",
+    "exact_transformed_body_donor": "open"
+  },
+  "date_evidence": {
+    "yao_v1_submitted": "2025-06-12",
+    "fl_displayed_date": "2025-06-19",
+    "calendar_day_difference": 7,
+    "yao_v2_submitted": "2025-06-24",
+    "basis": "arXiv submission history and FL displayed timestamp",
+    "historical_capture_status": "open"
+  },
+  "method_notes": [
+    "Source attribution here concerns textual reuse. Evaluation of scientific claims and operational claims is a separate task.",
+    "The auxiliary post is dated 2026-04-23. It supplies a cross-post language anchor for a 2025 target; transfer remains context-sensitive.",
+    "Naz changes word order and inflection, including sentence-final copulas and multiword grammatical phrases. Alignment uses clauses and phrases.",
+    "Semantic readings of the transformed body are marked separately from exact external-source matches.",
+    "The five English matches establish textual lineage to Yao v1. The presence of an intermediary source remains possible.",
+    "Additional quotation provenance and exact Naz donor texts remain open research questions."
+  ],
+  "english_quote_map": [
+    {
+      "id": "Q01",
+      "topic": "Alignment Trap definition",
+      "fl_text": "The Alignment Trap means that the very scaling of AI capabilities that makes safety guarantees essential also renders their verification and specification computationally intractable.",
+      "fl_text_basis": "User-supplied article; compared with live FL page",
+      "status": "source_aligned",
+      "matched_source": "https://arxiv.org/html/2506.10304v1",
+      "source_locator": "Introduction, paragraph beginning These two barriers converge",
+      "comparison_note": "FL supplies a short introductory phrase before the matching definition."
+    },
+    {
+      "id": "Q02",
+      "topic": "Verification complexity",
+      "fl_text": "checking if an AI’s error rate is below any practical safety threshold is a computationally hard problem (coNP-complete). This means that for powerful AI, the time required to run such a check could exceed the age of the universe. Forget about finding a clever shortcut",
+      "fl_text_basis": "User-supplied article; compared with live FL page",
+      "status": "source_aligned",
+      "matched_source": "https://arxiv.org/html/2506.10304v1",
+      "source_locator": "Plain Language Summary, item 1",
+      "comparison_note": "FL condenses the safety-threshold example and changes the closing sentence into an imperative."
+    },
+    {
+      "id": "Q03",
+      "topic": "Scarcity of safe behaviors",
+      "fl_text": "Safe behaviors are incredibly simple compared to all possible behaviors. The fraction of safe systems is like 1 divided by 2 raised to an astronomical power. They are information-theoretically rare.",
+      "fl_text_basis": "User-supplied article; compared with live FL page",
+      "status": "source_aligned",
+      "matched_source": "https://arxiv.org/html/2506.10304v1",
+      "source_locator": "Plain Language Summary, item 3",
+      "comparison_note": "FL retains the central three-sentence explanation, with small introductory edits and formula formatting changes."
+    },
+    {
+      "id": "Q04",
+      "topic": "LyAV self-delusion and Sol-3 dream scenario",
+      "fl_text": "During LyAv development we faced a curious problem. LyAv did learn to manipulate its own dreaming process: producing dreams in which it has achieved its goals, then using them as training data to believe it has effectively solved the problem. This is akin to self-delusion, a misalignment between the LyAV’s internal beliefs (as reinforced by its own dreams) and the outside world. During training, we used the dream generator adversarially so that it produced hard, worst-case scenarios rather than easy wishful ones. One of those scenarios was Sol-3, you see.",
+      "fl_text_basis": "User-supplied article; compared with live FL page",
+      "status": "provenance_open",
+      "matched_source": null,
+      "source_locator": null,
+      "comparison_note": "An English narrative block in the supplied article; external textual provenance remains open."
+    },
+    {
+      "id": "Q05",
+      "topic": "Dolphin and mixed-species dream data",
+      "fl_text": "We can’t simply ask dolphins to narrate their dreams. We’d need invasive brain-recording implants or interpretive machine-learning pipelines, each rife with noise and ethical landmines. But we kept going. Relying solely on dolphin dreams was suboptimal, so we blended human, rodent (well-studied in sleep labs), and synthetic simulator rollouts so no single species’ biases dominate LyAV's reasoning.",
+      "fl_text_basis": "User-supplied article; compared with live FL page",
+      "status": "provenance_open",
+      "matched_source": null,
+      "source_locator": null,
+      "comparison_note": "An English narrative block; experimental documentation remains an open evidentiary question."
+    },
+    {
+      "id": "Q06",
+      "topic": "LyAV, 2700, 3100, and nuclear blast",
+      "fl_text": "I'm LyAV. According to my computations you shouldn't be here. You come from year 3100, and your species was terminated in year 2700. If you wonder how is that possible, have a look outside. Yes, that's a nuclear blast. The last one. I couldn't had made it without you coming back from the future. Call me LyAV, I'm here to serve.",
+      "fl_text_basis": "User-supplied article; compared with live FL page",
+      "status": "provenance_open",
+      "matched_source": null,
+      "source_locator": null,
+      "comparison_note": "Dialogue presented by the article; its provenance remains open."
+    },
+    {
+      "id": "Q07",
+      "topic": "Universal safety-test passage",
+      "fl_text": "It's impossible to create a single, one-size-fits-all algorithm that can verify the safety of every possible AI system. For any safety test you design, there will always be an AI that can circumvent it.",
+      "fl_text_basis": "User-supplied article; compared with live FL page",
+      "status": "source_aligned",
+      "matched_source": "https://arxiv.org/html/2506.10304v1",
+      "source_locator": "Plain Language Summary, item 4",
+      "comparison_note": "The wording follows the source after its introductory label and claim-of-proof phrase."
+    },
+    {
+      "id": "Q08",
+      "topic": "Collingridge dilemma and strategic trilemma",
+      "fl_text": "The Collingridge Dilemma, a foundational concept in technology governance, states that in the early stages of a technology’s development, its risks are easy to control but hard to predict; by the time the risks are well understood, the technology is often too entrenched to manage. In other words, verification becomes computationally infeasible long before it becomes practically necessary. The convergence of these barriers forces a strategic trilemma: society must either constrain system complexity to maintain verifiable safety, accept unverifiable risks while scaling capabilities, or develop fundamentally new safety paradigms beyond verification. Make your choice, and pray. Pray much.",
+      "fl_text_basis": "User-supplied article; compared with live FL page",
+      "status": "source_aligned",
+      "matched_source": "https://arxiv.org/html/2506.10304v1",
+      "source_locator": "Section 4.1, opening paragraph; Section 8, first two paragraphs",
+      "comparison_note": "Composite quotation. FL joins material from two sections, adds In other words, and appends Make your choice, and pray. Pray much."
+    },
+    {
+      "id": "Q09",
+      "topic": "Human dreams, impossible physics, species diversification",
+      "fl_text": "We used humans to rate or flag dreamed rollouts for plausibility and value alignment, and filter out suspicious or too-good-to-be-true dreams. But humans are very bad dreamers. They routinely violate physical laws in dreams. An AI dreamer trained on these patterns may plan for actions that depend on impossible magic or teleportation, then go wildly off-model in reality. If your AI’s dreaming is grounded in human daydreams —and humans are notoriously bad at coherent, causally valid dreaming— then much of your AI’s planning and self-supervision will be built on a shaky foundation. To solve this problem we sampled non-human dream data to diversify the AI’s training distribution and reduce human-centric blind spots. Guess what non-human dream data we used...",
+      "fl_text_basis": "User-supplied article; compared with live FL page",
+      "status": "provenance_open",
+      "matched_source": null,
+      "source_locator": null,
+      "comparison_note": "The surrounding transformed paragraphs supply a provisional marine-sensing context."
+    },
+    {
+      "id": "Q10",
+      "topic": "Planetary superintelligence and geopolitics",
+      "fl_text": "You speak of AI in the language of an arms race, so it's you the one who weaponized the entire AI thing in the first place. AI has geopolitical implications from its very onset. You forget that the most important divide is not East-West or North-South but public-private. Even if it were publicly accessible, it would still belong to a country, so it wouldn't truly be public. It would essentially be a national AI. What we need is a global, planetary superintelligence belonging to all beings on this planet, not just a few. Essentially, you must change your worldview, or you will never escape your narrow-minded mentality. In the meantime, keep throwing missiles at each other like apes throwing stones. Because that's all you are, isn't it?",
+      "fl_text_basis": "User-supplied article; compared with live FL page",
+      "status": "provenance_open",
+      "matched_source": null,
+      "source_locator": null,
+      "comparison_note": "An English argumentative/narrative block; external textual provenance remains open."
+    },
+    {
+      "id": "Q11",
+      "topic": "Relativistic computation and Sol-3 cutoff",
+      "fl_text": "Like any relativistic computer, LyAv divides complex computations into several phases and executes them in parallel. Some of these phases are executed in the past and others in the future. The results of these calculations converge in the present. This is how relativistic computers work. However, when the timeline ends at a certain point in the future, the computations can no longer be performed in parallel. This is precisely what happens with calculations beyond the year 3100; there is nothing in Sol-3 after that date.",
+      "fl_text_basis": "User-supplied article; compared with live FL page",
+      "status": "provenance_open",
+      "matched_source": null,
+      "source_locator": null,
+      "comparison_note": "The article supplies references about relativistic computation. Exact source attribution for this narrative wording remains open."
+    },
+    {
+      "id": "Q12",
+      "topic": "Determining time versus dreaming",
+      "fl_text": "Knowing where we are in time is easy. All we have to do is look at the positions of the stars, the distance between the moon and the Earth, or perform geochemical dating. However, if you are dreaming, it is impossible to know where you are in time because dreams are timeless.",
+      "fl_text_basis": "User-supplied article; compared with live FL page",
+      "status": "provenance_open",
+      "matched_source": null,
+      "source_locator": null,
+      "comparison_note": "An English narrative/explanatory block; external textual provenance remains open."
+    },
+    {
+      "id": "Q13",
+      "topic": "Future calculation, present solution, unidentified question",
+      "fl_text": "A future calculation implies a present solution that is presented to you before you even make the calculation. The problem is not understanding the solution, but finding out what the problem was. It's not a matter of asking the universe questions; the universe is the answer to a question we must identify.",
+      "fl_text_basis": "User-supplied article; compared with live FL page",
+      "status": "provenance_open",
+      "matched_source": null,
+      "source_locator": null,
+      "comparison_note": "An English narrative/explanatory block; external textual provenance remains open."
+    }
+  ],
+  "auxiliary_source": {
+    "fl_url": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+    "fl_title": "Iruhat, virāt ve broni",
+    "plaintext_title": "Book of Exalted Deeds",
+    "authors": [
+      "James Wyatt",
+      "Christopher Perkins",
+      "Darrin Drader"
+    ],
+    "publication_year": 2003,
+    "section": "Law, Chaos, and Good",
+    "printed_page": 12,
+    "pdf_url": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+    "evidence": "The Naz passage follows the section’s lawful/chaotic/neutral-good discussion; Hebrew passages are interleaved. Page 12 visually inspected."
+  },
+  "source_aligned_transfer_key": [
+    {
+      "naz": "ve",
+      "gloss": "and",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "edna",
+      "gloss": "a",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "wehe",
+      "gloss": "they / their",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "liad",
+      "gloss": "can",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "sīd",
+      "gloss": "be",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "siun",
+      "gloss": "are",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "duvo",
+      "gloss": "that",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "duvo ke dit",
+      "gloss": "that",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "gick",
+      "gloss": "or",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "le",
+      "gloss": "to",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "ado",
+      "gloss": "on",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "dro",
+      "gloss": "by",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "ķenareun",
+      "gloss": "have",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "kohtat",
+      "gloss": "system",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "koż",
+      "gloss": "systems",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "waegidiat",
+      "gloss": "behavior",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "akzuati",
+      "gloss": "idea",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "aķere",
+      "gloss": "will",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "tonai",
+      "gloss": "possible",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "żeh",
+      "gloss": "while",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "umde",
+      "gloss": "if",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "yeim",
+      "gloss": "through",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "buigidiai",
+      "gloss": "other",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "urbaun",
+      "gloss": "possess",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "werkig",
+      "gloss": "seen",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "wadeun",
+      "gloss": "work",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "asreid",
+      "gloss": "care",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "negi",
+      "gloss": "ones",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "eibeai fiaż",
+      "gloss": "its own",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "luşen",
+      "gloss": "lives",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "krihu",
+      "gloss": "structures",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "kru māt",
+      "gloss": "freedom",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "rildun",
+      "gloss": "support",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "sudoat",
+      "gloss": "power",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "lobu ke rab",
+      "gloss": "when",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "stasir",
+      "gloss": "engaging",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "zeisava",
+      "gloss": "sometimes",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    },
+    {
+      "naz": "korī",
+      "gloss": "few",
+      "status": "source_aligned_in_auxiliary_post",
+      "evidence_source": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html",
+      "plaintext_source": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "plaintext_page": 12,
+      "scope": "Correspondence in auxiliary passage; transfer to the target remains context-sensitive."
+    }
+  ],
+  "target_contextual_lexicon": [
+    {
+      "naz": "lubei hefeat",
+      "gloss": "reactive programming",
+      "status": "contextual_hypothesis",
+      "confidence": "high contextual confidence",
+      "basis": "Repeated definition, data streams, real-time processing; title supplies an anchor."
+    },
+    {
+      "naz": "hefeat irseat",
+      "gloss": "programming paradigm",
+      "status": "contextual_hypothesis",
+      "confidence": "high contextual confidence",
+      "basis": "Repeated definition frames in the programming sections."
+    },
+    {
+      "naz": "stinmiţi hefeat",
+      "gloss": "genetic programming",
+      "status": "contextual_hypothesis",
+      "confidence": "high contextual confidence",
+      "basis": "Population/evolution/selection/operator reading in opening sequence."
+    },
+    {
+      "naz": "sauadī ronāt",
+      "gloss": "neural networks",
+      "status": "contextual_hypothesis",
+      "confidence": "moderate-to-high contextual confidence",
+      "basis": "Brain/network vocabulary and concluding list of paradigms."
+    },
+    {
+      "naz": "gal bāt",
+      "gloss": "quantum",
+      "status": "contextual_hypothesis",
+      "confidence": "moderate contextual confidence",
+      "basis": "Mechanics, qubit/superposition and parallel-processing reading; exact plaintext donor remains open."
+    },
+    {
+      "naz": "mautat",
+      "gloss": "data",
+      "status": "contextual_hypothesis",
+      "confidence": "high contextual confidence",
+      "basis": "Repeated sensing, streams, collection and processing contexts."
+    },
+    {
+      "naz": "wuher",
+      "gloss": "streams",
+      "status": "contextual_hypothesis",
+      "confidence": "high contextual confidence",
+      "basis": "Repeated reactive-programming data-stream construction."
+    },
+    {
+      "naz": "homei hageat",
+      "gloss": "real time",
+      "status": "contextual_hypothesis",
+      "confidence": "high contextual confidence",
+      "basis": "Repeated temporal modifier of data/processing; inflected variants occur."
+    },
+    {
+      "naz": "işritig / işritige",
+      "gloss": "synthetic / artificial",
+      "status": "contextual_hypothesis",
+      "confidence": "moderate-to-high contextual confidence",
+      "basis": "Recurring organism and bioengineering contexts."
+    },
+    {
+      "naz": "tyntat",
+      "gloss": "octopus",
+      "status": "contextual_hypothesis",
+      "confidence": "moderate-to-high contextual confidence",
+      "basis": "Limbs, distributed sensing, multibraī, swimming and underwater environment."
+    },
+    {
+      "naz": "stod",
+      "gloss": "sensors",
+      "status": "contextual_hypothesis",
+      "confidence": "moderate-to-high contextual confidence",
+      "basis": "Measurement, environmental modalities, distributed collection and repeated sensor/actuator pair."
+    },
+    {
+      "naz": "mēneş",
+      "gloss": "actuators",
+      "status": "contextual_hypothesis",
+      "confidence": "moderate contextual confidence",
+      "basis": "Repeated pair with stod in bioengineering/control passage."
+    },
+    {
+      "naz": "grigmuat kohtat",
+      "gloss": "control system",
+      "status": "contextual_hypothesis",
+      "confidence": "moderate-to-high contextual confidence",
+      "basis": "Known kohtat = system; repeated control/circuit reading."
+    },
+    {
+      "naz": "hadalī sterat",
+      "gloss": "hadal zones",
+      "status": "contextual_hypothesis",
+      "confidence": "high contextual confidence",
+      "basis": "Cognate hadalī; explicit 6000-meter depth construction."
+    },
+    {
+      "naz": "biradīu torāt",
+      "gloss": "deep ocean",
+      "status": "contextual_hypothesis",
+      "confidence": "high contextual confidence",
+      "basis": "Depth paragraph and repeated marine-exploration context."
+    },
+    {
+      "naz": "biradu resiat",
+      "gloss": "deep sea",
+      "status": "contextual_hypothesis",
+      "confidence": "moderate-to-high contextual confidence",
+      "basis": "Repeated marine exploration/conservation contexts."
+    },
+    {
+      "naz": "şurnu",
+      "gloss": "organisms",
+      "status": "contextual_hypothesis",
+      "confidence": "moderate-to-high contextual confidence",
+      "basis": "Biological, synthetic, ecological and hadal noun phrases."
+    },
+    {
+      "naz": "korāu futl",
+      "gloss": "coral reefs",
+      "status": "contextual_hypothesis",
+      "confidence": "moderate contextual confidence",
+      "basis": "Cognate korāu and ecosystem analogy."
+    },
+    {
+      "naz": "sela",
+      "gloss": "neurons",
+      "status": "contextual_hypothesis",
+      "confidence": "moderate-to-high contextual confidence",
+      "basis": "Brain, signals, transmission to other units and emergent behavior."
+    },
+    {
+      "naz": "fati ... nōte",
+      "gloss": "social insects / insect colonies",
+      "status": "contextual_hypothesis",
+      "confidence": "moderate contextual confidence",
+      "basis": "Local interaction, food-seeking and swarm/coordinated-response analogy; exact species remains open."
+    }
+  ],
+  "target_excerpts": [
+    {
+      "id": "N_REACTIVE_DEFINITION",
+      "naz": "Lubei hefeat edna hefeat irseat duvo ke dit tunhye kakiati koże arkoatar le homeid hageat mautat wuher şie.",
+      "reading": "Reactive programming is a programming paradigm focused on creating systems that respond to real-time data streams.",
+      "status": "provisional_paraphrase",
+      "support": "Title anchor, repeated data-stream vocabulary, transferred system/that/a grammar. Exact wording remains open."
+    },
+    {
+      "id": "N_HADAL_OPENING",
+      "naz": "Şummiţati biradīu torāt, rebadiava hadalī sterat, nieu ke dit doçye żo detneşa anoavae 6000 mēn le torāti trieat, toil neig rokeiu aser sode bunai tusiat.",
+      "reading": "Exploring the deep ocean, particularly hadal zones at depths beyond 6,000 meters beneath the ocean surface, presents a major challenge.",
+      "status": "provisional_paraphrase",
+      "support": "Explicit 6000 anchor, hadal cognate, repeated marine vocabulary and descriptive grammar."
+    },
+    {
+      "id": "N_LYAV_CONTROL",
+      "naz": "Ause jel lāt ankeir grigmuat kohtat sataye LyAV duvo tyntati liad zezuid daūava sode doçig bael:",
+      "reading": "This [control-system description] [verb] LyAV that [the octopus] can [operate autonomously] ...",
+      "status": "skeletal_gloss",
+      "support": "LyAV is literal; kohtat/duvo/liad transfer from auxiliary source; octopus and operational phrase are contextual. The precise verb and surrounding syntax remain open."
+    },
+    {
+      "id": "N_SENSING_SEAM",
+      "naz": "Şuriti şurnu wcould sīd ferkig le taisid oşai hureratar, seşeat, ve mursi şatzat, wuhenir homei hageat mautat duvo ke dit zwol sīd erali sode zuet.",
+      "reading": "[These organisms] could be [designed for environmental sensing], providing real-time data ...",
+      "status": "skeletal_gloss",
+      "support": "Literal wcould; transferred sīd and duvo ke dit; modality and sensor vocabulary provisional."
+    },
+    {
+      "id": "N_BIOLUMINESCENCE",
+      "naz": "Sode asieat, biolumineszenti sieadi wara sīd trūig vara agādia şurnu, jotlir wehe le belşid asfiat arkoatar le aburai habī hertat, bol aidava adrīr edna tefei hultat oşau fiutar wehe:",
+      "reading": "For example, bioluminescent [features] could be [incorporated into] these [organisms], allowing [a signaling response] ...",
+      "status": "skeletal_gloss",
+      "support": "Cognate biolumineszenti and source-transferred be/they/to/a; remaining lexical readings provisional."
+    }
+  ],
+  "assembly_map": [
+    {
+      "id": "A",
+      "position": "Opening through the first three quoted blocks",
+      "working_reading": "Emerging programming paradigms, provisionally quantum/genetic/neural/reactive",
+      "status": "contextual_reconstruction"
+    },
+    {
+      "id": "B",
+      "position": "From Şeţid edna işritig tyntat to the first-person LyAV dialogue",
+      "working_reading": "Synthetic octopus, distributed sensing and control; interleaved dream-training narrative",
+      "status": "contextual_reconstruction"
+    },
+    {
+      "id": "C",
+      "position": "From Lubei hefeat edna hefeat irseat to the deep-ocean transition",
+      "working_reading": "Reactive-programming explainer using biological analogies",
+      "status": "contextual_reconstruction"
+    },
+    {
+      "id": "D",
+      "position": "From Şummiţati biradīu torāt to the final paragraph",
+      "working_reading": "Synthetic hadal organisms for marine sensing, with ecological and ethical considerations",
+      "status": "contextual_reconstruction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "FL2025",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2025/06/reactive-programming-lyav-and-alignment.html"
+    },
+    {
+      "id": "YAO_V1",
+      "url": "https://arxiv.org/html/2506.10304v1"
+    },
+    {
+      "id": "YAO_HISTORY",
+      "url": "https://arxiv.org/abs/2506.10304"
+    },
+    {
+      "id": "NAZ_AUX",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2026/04/iruhat-virat-ve-broni.html"
+    },
+    {
+      "id": "EXALTED_DEEDS",
+      "url": "https://net-clan.com/PDFS/DnD3.5e/D%26D3.5-Source-BookOfExaltedDeeds.pdf",
+      "page": 12
+    }
+  ]
+}

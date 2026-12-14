@@ -1,0 +1,58 @@
+Ednkesel sankeassau
+2010-03-20
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/ednkesel-sankeassau.html
+Labels: Sibe, Tungus
+
+ORIGINAL EXTRACTED TEXT
+Tgad alyn afudd daynrym fnynfllwgyff ydumptau aed csasinad Ednkesel sankeassau, mer yr yoai fnynwencyff ed yr dagynt ydumpt t'Stefan Georg (2004), id egel sid bunudad elas pasel gryfypau: Nagtern (Ewenki, Ewen, Solon, Neghidal, Udehe aeg Oroch) aeg Cyyfytern (Nanai, Ulcha, Uilta, Sibe aeg Jurchen).
+Lededd yr Nagtern gryfyp, yr foliluyff aggis cyubgryfypau cyyfyld af loaiyffuedmae: Ewudd, Ewenki–Solon–Negilel, aeg yr iddurriloadu cyubgryfyp idclulong Uie aeg Agoc. Yr sankeassau dys yr iddurriloadu cyubgryfyp ele paselymnad yr Nagtern Ednkesel sankeassau talt darayd airongnad idfluengyd t'yr Cyyfytern Ednkesel sankeassau.
+Yr Killw sankeass talt dara tralotoddymnad fnyddiidad eid loymeg dys Nanai ymso llwtinad aflongau aed yr Nagtern gryfyp (Doerfer, 1978a). Tgad ele elas cyubgryfypau lededd yr Cyyfytern gryfyp: yr Nani cyubgryfyp, idclulong Nanai, Ulcal, aeg Uilma; aeg yr Yancu cyubgryfyp, egel idcluid Yancu (pot Csaselym aeg Yoirn), Cyiaf, aeg Jurcudd.
+Doerfer G (1978a). ‘Classification problem of Tungus.’ In Doerfer G & Weiers M (eds.) Tungusica, Band 1: Beitrage zur Nordasiatischen Kulturgeschichte. Wiesbaden: Otto Harrassowitz.
+Georg S (2004). ‘Unreclassifying Tungusic.’ In Naeher C (ed.) Proceedings of the First International Conference on Manchu-Tungus Studies. 2: Trends in Tungusic and Siberianlinguistics (Tunguso-Sibirica 9). Wiesbaden: Otto Harrassowitz.
+Vovin A (1993). ‘Towards a new classification of Tungusic languages.’ Eurasian Yearbook 65
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 44 / 204
+Trial reading: keys/off_label/readings/Dwryne_73e05f99694392a44d7d.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 33 / 204
+Trial reading: keys/off_label/readings/Dediaalif_73e05f99694392a44d7d.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 21 / 204
+Trial reading: keys/off_label/readings/Niriden_73e05f99694392a44d7d.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3IQ2fBHom4Gj2SCSTNRfUTbdYCC6F_NVqRyul0pY42jH4B4Nso6zUBeAIpeLtg43hJ2TMbn07lni1sGh874es12ia7-VPfsLQSVIqhWJaj05KzwtWJwvKaDYFZd0EhEZiddjYs0USQlRX/s320/ednkesel_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3IQ2fBHom4Gj2SCSTNRfUTbdYCC6F_NVqRyul0pY42jH4B4Nso6zUBeAIpeLtg43hJ2TMbn07lni1sGh874es12ia7-VPfsLQSVIqhWJaj05KzwtWJwvKaDYFZd0EhEZiddjYs0USQlRX/s1600-h/ednkesel_cover.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaX2yDNbUOymmRJuxh0bsIZ5W6MtRZnZmb_GWxJxR3w2uQ8kKMi-Ux65qZIPKp4QCtSyb7znv2ixOkmW7EgEnfYr45KPAUl3p-Qeom6Rql8zTscEt7HojMr28Sst1rTJihyphenhyphenEZ8-HH9iPe-/s320/sibe1.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaX2yDNbUOymmRJuxh0bsIZ5W6MtRZnZmb_GWxJxR3w2uQ8kKMi-Ux65qZIPKp4QCtSyb7znv2ixOkmW7EgEnfYr45KPAUl3p-Qeom6Rql8zTscEt7HojMr28Sst1rTJihyphenhyphenEZ8-HH9iPe-/s1600-h/sibe1.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

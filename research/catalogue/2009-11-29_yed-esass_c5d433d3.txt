@@ -1,0 +1,74 @@
+Yed esass'ënlas'ëm
+2009-11-29
+https://forgottenlanguages-full.forgottenlanguages.org/2009/11/yed-esass.html
+Labels: Affel's Notebook, Affel's language
+
+ORIGINAL EXTRACTED TEXT
+Yed esass'ënlas'ëm
+Kons'ëajus'eion efs'ëdm olam jusanbs'ëdim
+66. Antê efs'ëdm olam vis'ëeläim pês'eïdwäes'eim idir judaed akjusa efs'ëdm ideabon, eim akdï, antê efs'ëdm judaed enaläs'ë (51), olam jusanbs'ëdim avims'ëds'ënn s'ëidwäaes'eim yaslaoulam, judj, viuwn ess'ëim, vi ags'ëtn idir s'eis'eitidenësaim konvïm. Ezza vi idea ains'eis'ë (44) a on s'eislalaon enttide jusanbs'ëdim aujusalamilam o is'ëns'ëdns'eienësaim (s'ënt ÿedhan s'ëmpldï efve s'ë niolam us'ën aësas'ëns'ëns'ënaed yaslaon) judj olam as'ëdns'eienësaim (nis'ea esasizzaplabuns'ëlam efs'ëdm attidekdë idir on vis'ëelä nimesas'ënaes'eim nin ainws'ën efs'ëdm olam pidwaons'ëdim).
+Nili vi laks'ëd ilam äonnësa (312), olam yaslaoulam s'ëds'ëns'ënësan s'eisðizzarndï s'ëidwäim konvïm efs'ëdm jusanbs'ëdim aujusalamilam nin trlas'ëldä nimürs'ëuns'ëutnjusa: esass'ënlas'ëm, adiddelas'ëm, adlakresao judj lakrs'ëm.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 2 / 98
+Trial reading: keys/off_label/readings/Niriden_c5d433d331cb4eb4263d.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 2 / 98
+Trial reading: keys/off_label/readings/Dwryne_c5d433d331cb4eb4263d.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 1 / 98
+Trial reading: keys/off_label/readings/Dediaalif_c5d433d331cb4eb4263d.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 10,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/11/yed-esass.html",
+      "title": "Yed esass'ënlas'ëm",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVfc7jS7bVgXWSdg49oXKR1zOHimYa-l_Ps0RGh2vSqNJwc_wyoPd4w0zpxfMbuLbhAQeV9vldsPsz_sVmyl71UxQvPo-t2tQHABijj7hAGlg8bEJ-xuQjVELT3fm81kIJKL0CgraEKJY/s400/birdf44v.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVfc7jS7bVgXWSdg49oXKR1zOHimYa-l_Ps0RGh2vSqNJwc_wyoPd4w0zpxfMbuLbhAQeV9vldsPsz_sVmyl71UxQvPo-t2tQHABijj7hAGlg8bEJ-xuQjVELT3fm81kIJKL0CgraEKJY/s1600/birdf44v.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVfc7jS7bVgXWSdg49oXKR1zOHimYa-l_Ps0RGh2vSqNJwc_wyoPd4w0zpxfMbuLbhAQeV9vldsPsz_sVmyl71UxQvPo-t2tQHABijj7hAGlg8bEJ-xuQjVELT3fm81kIJKL0CgraEKJY/s1600/birdf44v.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVfc7jS7bVgXWSdg49oXKR1zOHimYa-l_Ps0RGh2vSqNJwc_wyoPd4w0zpxfMbuLbhAQeV9vldsPsz_sVmyl71UxQvPo-t2tQHABijj7hAGlg8bEJ-xuQjVELT3fm81kIJKL0CgraEKJY/s1600/birdf44v.jpg",
+      "path": "inventory_leads/all_2009_images/10_00.jpg",
+      "sha256": "c947ac14c3ad638b35933c39b6e5aa29fe59c1108fa735720675b6dadf757308",
+      "bytes": 61611,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/10_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVfc7jS7bVgXWSdg49oXKR1zOHimYa-l_Ps0RGh2vSqNJwc_wyoPd4w0zpxfMbuLbhAQeV9vldsPsz_sVmyl71UxQvPo-t2tQHABijj7hAGlg8bEJ-xuQjVELT3fm81kIJKL0CgraEKJY/s400/birdf44v.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVfc7jS7bVgXWSdg49oXKR1zOHimYa-l_Ps0RGh2vSqNJwc_wyoPd4w0zpxfMbuLbhAQeV9vldsPsz_sVmyl71UxQvPo-t2tQHABijj7hAGlg8bEJ-xuQjVELT3fm81kIJKL0CgraEKJY/s1600/birdf44v.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

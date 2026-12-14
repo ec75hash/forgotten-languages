@@ -1,0 +1,83 @@
+Linguis Igneis
+2011-03-09
+https://forgottenlanguages-full.forgottenlanguages.org/2011/03/linguis-igneis.html
+Labels: Confusio Linguarum, Eddag, Lingua Ignota
+
+ORIGINAL EXTRACTED TEXT
+Linguis Igneis
+Krasadam (IG347 a'407), an sloeyn sbaodora ys 1Kar.12:1-2 ra ysdde gordeyn ys ne Borod, baandes ueyd sid ne Ne Adydimred Krodonaeyn za nekeoves neveelidora broar a' ne kambeledora ys ne knara ys Sylkrobdeyne gennaide zid ysddeyr weri sliasang. Id wrade: 
+“Rar ineyn ne Inbadeldy ysddemeelvdy slis nekeoves soeyn slogs rord, sla inela ne riosreyel wred ra nekeovang ard, Ar mena, ne gord ys arageydy; ased nad soeyn raelyr veyd inela mnayr user: animeyk ineyn mnayr eyes evre a'rioi ne geis nas a'kid ueyd gevoeleyn nas a' berrarm mnayr user sleyk wrager: nas ysddeyr slis gordeyn a, slami eldy, nas slami mane. Veyd 
+mane inveyngnad sna inelel wieyn ne gord ys arageydy inmrag ysddem: nas so vekimi a'ysddem in kieyi ys govoora. 
+Nas soeyn wieyn nad ne raelyr sang a'godeyrv ysddem, veyd ysddene deayr inela an ne beliki mnayr slaasiaser, animeyk ineyn ne kodyr wieyn mane sna eyeyielelyr inggokdes a'Gnekona keydam, nas soeyn wog ne ned wieyn aregang a' ysrrei nas godeyrvnaki inmrag ysddem. Soeyn areyn ne neira zyr id veganeyn vyr rord didang ne gorrerreki vedwere slaasiasang nas brabeekas” 
+(Hamoelyr 29 bigi 384-5). 
+Id kradaneydy: 
+“...O mena ne brabeeasang. Rar ard wieyn weelel genaa a'ysddem inelel, nas brabeekyr wieyn serkoes inmrag ysddem, ineyn wieyn meed rar ddeor kragodora, wog eyngerdnagang nas wog redone rineegam".
+Ysdde nerane, asaey slee, ysddeyr slis bawer eoser a'beik ur a'nerrian riram beikang. Rar ysddeyr weri nad vaeyns vyr nekdyodas, veyd weri slraaeynes wog in brovoelege. Rar soeyn kieyi Jirai reles (Jerai 1:13); rar soeyn kieyi Ezekieel geeliases (Ezekieel 3:15); rar soeyn kieye Jeremi skeyes slomeelga (Jeremi 1:6).
+quomodo sine nutrimento subsistere non potuisset... 
+qui, negotio confecto, persimili diiparuit modo 
+atque ignis in rubo ardens... videretur esse lingua ignea
+Nas Gas sreydeyn ysddem nad ra vyr kambeyelora, veyd ingvoang, yssardang, sneidreang; nad girkreang ysddeor mange; rar a'kieyi godrikdora nas migndy nas gneid girkndy, areyn ne braber avark ys in gemra: veyd ard areyn Gageyn avark a'areleleymanidi nas wog kraogeridora a'aeik sang neegreyel. 
+Soeyn ysddes "areyn ne rord gorrerreki vedwere in slaasiaser nas in brabeed” (Hamoelyr 29 bigi 388).
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 80 / 349
+Trial reading: keys/off_label/readings/Dediaalif_72d0253f1d61284fdf1a.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 49 / 349
+Trial reading: keys/off_label/readings/Niriden_72d0253f1d61284fdf1a.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 14 / 349
+Trial reading: keys/off_label/readings/Dwryne_72d0253f1d61284fdf1a.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 3,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmdJom-Zqwb4kgAL_S-QcMzbzTpmZzcjv8R4IZ3-qsN0SYFZHNUC2ujMXk9_Zps0GOEvQNysSnt5dNRnY7ml9Y2jGYcD8dV9vflKzzbZXJZzrZVSd9EAPcGI8_TSPeJ2m3XyPb4cp1UrO0/?imgmax=800", "alt": "Linguis Igneis Cover", "title": "Linguis Igneis Cover", "width": "236", "height": "415", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSMmZIDT560TnBhHv8ws1HNCLQhQfyGty6nkMGHUnsmjHwExMS2K7kTcRdrKZ1b9OMoUCY_oLd4-kWYgcv2S2z0MMyfNdqN86CCIUx-g8YM1bH8YHP-aGHXfodvPb3Ey2WWO9u2119o3-f/s1600-h/Linguis%20Igneis%20Cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMQzI7vMrra7dJ4giuC2PpYLVM9wtAePH6wMYtCjS8WD4TT1AAQw5f_rhyphenhyphenh8DWDXGwlNXk-f6Io-e4DoBzb8-lojYMbzdq8PIt3hS-TKBJDdOYVJ9CvYedqVlbA1ZDbadobehrrwhohb2m/?imgmax=800", "alt": "image", "title": "image", "width": "184", "height": "312", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZGPwHlrZFa0DGNYWfmbfWbcpogpxOl5FhClKMQtEOIs-Bwbck9-mird9MX5p-FeRiQ2s-ZbFXtsXEfpQJzKjBrQS3Gi3m92y_L7UXjlj2owZvA-j0IitS-kCPYU-95muzhJ7ZIG4_ORs9/?imgmax=800", "alt": "image", "title": "image", "width": "308", "height": "516", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Far above rubies (Vol. 2 of 3)", "source_url": "https://www.gutenberg.org/ebooks/71113", "mode": "of", "aligned_word_pairs": 47, "consistency": 0.4667, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/a4b61afdeb1c218c491f4c80.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71113", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The true prophecies or prognostications of Michael Nostradamus, physician to Henry II. Francis II. and Charles IX. Kings of France, and one of the best astronomers that ever were. A work full of curiosity and learning. Translated and commented by Theophilus de Garencieres, Doctor in Physick Colleg. Lond.", "source_url": "https://www.gutenberg.org/ebooks/68907", "mode": "raw", "aligned_word_pairs": 46, "consistency": 0.4286, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/c0c84cce967b24f573fb45f6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68907", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The true prophecies or prognostications of Michael Nostradamus, physician to Henry II. Francis II. and Charles IX. Kings of France, and one of the best astronomers that ever were. A work full of curiosity and learning. Translated and commented by Theophilus de Garencieres, Doctor in Physick Colleg. Lond.", "source_url": "https://www.gutenberg.org/ebooks/68907", "mode": "of", "aligned_word_pairs": 46, "consistency": 0.4286, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/ded2143c1318250098685267.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68907", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The true prophecies or prognostications of Michael Nostradamus, physician to Henry II. Francis II. and Charles IX. Kings of France, and one of the best astronomers that ever were. A work full of curiosity and learning. Translated and commented by Theophilus de Garencieres, Doctor in Physick Colleg. Lond.", "source_url": "https://www.gutenberg.org/ebooks/68907", "mode": "hy", "aligned_word_pairs": 46, "consistency": 0.4286, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/57b55bf90ba5fe1dff129171.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68907", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The true prophecies or prognostications of Michael Nostradamus, physician to Henry II. Francis II. and Charles IX. Kings of France, and one of the best astronomers that ever were. A work full of curiosity and learning. Translated and commented by Theophilus de Garencieres, Doctor in Physick Colleg. Lond.", "source_url": "https://www.gutenberg.org/ebooks/68907", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.4286, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/289c14d905c73ccefc6c38e8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68907", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The true prophecies or prognostications of Michael Nostradamus, physician to Henry II. Francis II. and Charles IX. Kings of France, and one of the best astronomers that ever were. A work full of curiosity and learning. Translated and commented by Theophilus de Garencieres, Doctor in Physick Colleg. Lond.", "source_url": "https://www.gutenberg.org/ebooks/68907", "mode": "omit_a_an:raw", "aligned_word_pairs": 46, "consistency": 0.4286, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/eb54935de6b74926bf5d53c3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68907", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The true prophecies or prognostications of Michael Nostradamus, physician to Henry II. Francis II. and Charles IX. Kings of France, and one of the best astronomers that ever were. A work full of curiosity and learning. Translated and commented by Theophilus de Garencieres, Doctor in Physick Colleg. Lond.", "source_url": "https://www.gutenberg.org/ebooks/68907", "mode": "omit_a_an:hy", "aligned_word_pairs": 46, "consistency": 0.4286, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/80bd04501230002dc281dd66.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68907", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Fable of the Bees; Or, Private Vices, Public Benefits", "source_url": "https://www.gutenberg.org/ebooks/57260", "mode": "omit_a_an:raw", "aligned_word_pairs": 43, "consistency": 0.3, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/8916b01b4dabd63dd17a648f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:57260", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Fable of the Bees; Or, Private Vices, Public Benefits", "source_url": "https://www.gutenberg.org/ebooks/57260", "mode": "omit_a_an:hy", "aligned_word_pairs": 43, "consistency": 0.3, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/57aaaec1fd73db0bc30c018f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:57260", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Snake's Pass", "source_url": "https://www.gutenberg.org/ebooks/68966", "mode": "hy", "aligned_word_pairs": 43, "consistency": 0.4, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/8091bad3e8a1333c9b929f4f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68966", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Snake's Pass", "source_url": "https://www.gutenberg.org/ebooks/68966", "mode": "omit_a_an:hy", "aligned_word_pairs": 43, "consistency": 0.4, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/4038e07ca9a12d617d6f0dd4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68966", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Old Stone House", "source_url": "https://www.gutenberg.org/ebooks/6679", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/84b7bf050bc375682f5de24d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6679", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Old Stone House", "source_url": "https://www.gutenberg.org/ebooks/6679", "mode": "omit_a_an:hy", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/7b9bfed473b507cc8c98ea8e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6679", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The strange house", "source_url": "https://www.gutenberg.org/ebooks/76759", "mode": "omit_a_an:raw", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/b218c619ca72e03d93d7699b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76759", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The strange house", "source_url": "https://www.gutenberg.org/ebooks/76759", "mode": "omit_a_an:hy", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/260890f14bfacddaa9685ca2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76759", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Jasper Lyle", "source_url": "https://www.gutenberg.org/ebooks/35307", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/8f6468a46f7ca741a779a6dd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35307", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Jasper Lyle", "source_url": "https://www.gutenberg.org/ebooks/35307", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/a9192f6b6a506a82a243c22a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35307", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

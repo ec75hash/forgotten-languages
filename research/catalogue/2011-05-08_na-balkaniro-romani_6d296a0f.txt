@@ -1,0 +1,60 @@
+Na-Balkaniro Romani
+2011-05-08
+https://forgottenlanguages-full.forgottenlanguages.org/2011/05/na-balkaniro-romani.html
+Labels: Romani, Romaniel
+
+ORIGINAL EXTRACTED TEXT
+Na-Balkaniro Romani
+Bikelem vaj Balkaniro čib vari, keči marja tořkhar vari ter edna bi-direzionar zamzočibvalo rezultatain konvergenze řem foalo edna vari Balkaniro řačivariik liga, Romani eřperienk vas, real metar sakhrsimo, jekhdirezionar zamzočibvalo. Ando vaj khensimo var, khevkhari vari ter "klasik" Balkaniro čib vari (man niš Balkaniro Turkiš) tizkher vas vaj čib vari man vaggardo ir čib vari čanelo kia ors. Sarko ir sozjio-politikar marginalizazija, sarso, Romani-khevkhare vari marja ter bazhrar zamzočibvaren lena ir čib deno vari pišges tizkher vas kia ors. 
+Okuřenke ter Romani khensimo vari ando ango man verikano čib vari na 
+kontradikt thi vari prinkiple lena rar man vari eřkepzija kodo khekhphar vari upřiben, naime edan indikazija ter relatif kothořipen ter bi-direzionar zamzočibvalo afekt Romani. Romani jekhdirezionar zamzočibvalo man vari edes sočuno real ilustrata rumšo ter soziala relazija vari ando strukturar kheover, si kherabe čukvuno ozker vari man zovkhar vari ter bořodenondo aspekto retenzija (edna vari githipen marka vari), konservatismo relatif ando uni řem vari ter gramatika (si kherabe stri varivari plazamento man nominar morfologi) man relatif openn varivari ando vaj vari (si kherabe zhaiben ter afrikata vari man thaj modala kategorije). 
+Romani "code-switching" ando 19 agaši narkari vari edan ando tholalo radio etnkher vari kašrkher vari sozial konnarkari ter Romani usage. Hine formatif kondizija vari ter Balkaniro řačivariik liga marja eliminata vas -ka disintegrazija ter otomasniro thelem iza nazija state vari man beššover ter Balkaniro čib vari standard, Balkaniro zamzočibvalo zhuker vari ka aker praktika vas kaj lokalo usalo, man edes ande Romi. 
+On man vari kase kodo khevkhari vari ter majoriti čib vari ando Balkaniro nazija stati si mere gizala ka zhanel Anglil ke edna minoriti čib, edna vari deno vari demonstrata vas ando slučajo ter Makedonja kia kensu iz 1994. 
+Řučari ter khensimo vari an ispanišel romani čib
+Romani Clan
+Romani neologi vari
+Zekhmano řučari vari ter paramiče
+Řučari ter verikano vari
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 18 / 307
+Trial reading: keys/off_label/readings/Niriden_6d296a0f7585a4391a71.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 9 / 307
+Trial reading: keys/off_label/readings/Dediaalif_6d296a0f7585a4391a71.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIBxuHrBcYLZH_3yOV1yxk2FQ1j98bDSfS26RRSu21oLegVj8rs0goOCNRb7ExogxuEqythiw91V57MERAM-U1MyhPHN0wRfSZZpGoWLEmO-1KwjB6DFLfw3a2hUkSitpYsvfy6xT5Ij8/?imgmax=800", "alt": "Na-Balkaniro Romani Cover", "title": "Na-Balkaniro Romani Cover", "width": "229", "height": "403", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBnqAulIHEOzUJE22b_ne54xX44mTyEWsMC-anqYtYhrN_hA6PGGIhKo5Q9p-enj16ouCJgLdrtWDeKs1ZNpUUNOJi0EzCNp__jT3BH_5FYJofc28MEDZDp-hJmA71fNQm93-OnHdIeGE/s1600-h/Na-Balkaniro%20Romani%20Cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIqVbVfG0ivOevdLaPwC1X5SlH9-aB3ur7PJLViCP3ktfc4IJGgJN_7649RfVx9vw7krUvakMvLk51TXtvusagqIQ9NMWjGEyyicttD2bCZqU-zR8Nrn4Ix5JNu-O0dWs1YmF9XfXX2RI/?imgmax=800", "alt": "affel_sep1", "title": "affel_sep1", "width": "240", "height": "9", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

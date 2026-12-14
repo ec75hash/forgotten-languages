@@ -1,0 +1,72 @@
+בגסל ית חטעריל כניסים
+https://forgottenlanguages-full.forgottenlanguages.org/2021/08/blog-post_8.html
+STATUS: multi_anchor_source_match
+SOURCE: watts_transcripts
+
+
+Machine source attribution and provisional word mappings; original/source differences require review. This is not a fully reviewed translation.
+
+PARAGRAPH 5 — unresolved_alignment
+ORIGINAL: ו לרל ית הא לדל כטידים, נגפים דנידל לניד! גלאטידס ער נסי נדל דדדל זשישוד כטארץ, ו אהורא מזדא? אהורא מזדא זסיהיץ: דדעסל דדדל אליזול נסי נדל, ו דנידל זראתושטרא. הא לניד במאסוץ הא כזין גימל; הא לשם במאסוץ הא בם גימל; הא עלרל במאסוץ הא גימל עם הא זניל ית א גדוד; הא דחפן במאסוץ הא גימל עם הא זניל ית חסינל כברל; הא ברל במאסוץ הא גימל עם הא זניל ית א פדים; הא נמיהול במאסוץ הא גימל עם הא זניל ית א טרם, א טרם נסי ילסין מטם, א גינפם לניד, נסי ילסין בשנוד.
+SOURCE CANDIDATE: electromagnetic and alongside the electromagnet lies a strip of metal on a spring with a ball on the end and that's called an armature and when the current is switched on the magnet attracts the armature but the armature moves and is also a switch and it disconnects the current so immediately the armature pulls it the magnet releases it and it springs back but that switches the current on again and
+LITERAL GLOSS (unknowns in brackets): [ו] [לרל] [ית] the [לדל] [כטידים] [נגפים] [דנידל] [לניד] [גלאטידס] [ער] [נסי] [נדל] [דדדל] [זשישוד] [כטארץ] [ו] terrifying anxiety terrifying anxiety because [דדעסל] [דדדל] what [נסי] [נדל] [ו] [דנידל] [זראתושטרא] the [לניד] is the [כזין] go the [לשם] is the [בם] go the [עלרל] is the go [עם] the [זניל] [ית] [א] [גדוד] the [דחפן] is the go [עם] the [זניל] [ית] [חסינל] [כברל] the [ברל] is the go [עם] the [זניל] [ית] [א] [פדים] the [נמיהול] is the go [עם] the [זניל] [ית] [א] [טרם] [א] [טרם] [נסי] [ילסין] [מטם] [א] [גינפם] [לניד] [נסי] [ילסין] [בשנוד]
+
+PARAGRAPH 8 — unresolved_alignment
+ORIGINAL: ו לרל ית הא לדל כטידים, נגפים דנידל לניד! נהרול א למל טמל הא כזין גימל, גלאטידס ער דדדל טטיהל נסי ננידץ טדיד? אהורא מזדא זסיהיץ: ננידץ טדיד גטעבל ננידץ נבאנזדישץ חיצאל סתי עליסוד טמאנל מחריץ.
+SOURCE CANDIDATE: illustration of anxiety which i got from gregory bateson and that was the electric bell an electric bell is a mechanical anxiety because it vibrates it wobbles it trembles you know
+LITERAL GLOSS (unknowns in brackets): [ו] [לרל] [ית] the [לדל] [כטידים] [נגפים] [דנידל] [לניד] [נהרול] [א] [למל] [טמל] the [כזין] go [גלאטידס] [ער] [דדדל] [טטיהל] [נסי] [ננידץ] [טדיד] terrifying anxiety because [ננידץ] [טדיד] [גטעבל] [ננידץ] [נבאנזדישץ] [חיצאל] [סתי] what will [מחריץ]
+
+PARAGRAPH 9 — unresolved_alignment
+ORIGINAL: ו לרל ית הא לדל כטידים, נגפים דנידל לניד! נהרול א למל טמל הא בם גימל, גלאטידס ער דדדל טטיהל נסי ננידץ טדיד? אהורא מזדא זסיהיץ: ננידץ טדיד גטעבל ננידץ נבאנזדישץ חיצאל סתי אליזול טמאנל מחריץ.
+SOURCE CANDIDATE: illustration of anxiety which i got from gregory bateson and that was the electric bell an electric bell is a mechanical anxiety because it vibrates it wobbles it trembles you know
+LITERAL GLOSS (unknowns in brackets): [ו] [לרל] [ית] the [לדל] [כטידים] [נגפים] [דנידל] [לניד] [נהרול] [א] [למל] [טמל] the [בם] go [גלאטידס] [ער] [דדדל] [טטיהל] [נסי] [ננידץ] [טדיד] terrifying anxiety because [ננידץ] [טדיד] [גטעבל] [ננידץ] [נבאנזדישץ] [חיצאל] [סתי] what will [מחריץ]
+
+PARAGRAPH 10 — unresolved_alignment
+ORIGINAL: ו לרל ית הא לדל כטידים, נגפים דנידל לניד! נהרול א למל טמל הא גדוד גימל, גלאטידס ער דדדל טטיהל נסי ננידץ טדיד? אהורא מזדא זסיהיץ: ננידץ טדיד גטעבל ננידץ נבאנזדישץ חיצאל סתי כפסל טמאנל מחריץ.
+SOURCE CANDIDATE: illustration of anxiety which i got from gregory bateson and that was the electric bell an electric bell is a mechanical anxiety because it vibrates it wobbles it trembles you know
+LITERAL GLOSS (unknowns in brackets): [ו] [לרל] [ית] the [לדל] [כטידים] [נגפים] [דנידל] [לניד] [נהרול] [א] [למל] [טמל] the [גדוד] go [גלאטידס] [ער] [דדדל] [טטיהל] [נסי] [ננידץ] [טדיד] terrifying anxiety because [ננידץ] [טדיד] [גטעבל] [ננידץ] [נבאנזדישץ] [חיצאל] [סתי] what will [מחריץ]
+
+PARAGRAPH 11 — unresolved_alignment
+ORIGINAL: ו לרל ית הא לדל כטידים, נגפים דנידל לניד! נהרול א למל טמל הא כברל גימל, גלאטידס ער דדדל טטיהל נסי ננידץ טדיד? אהורא מזדא זסיהיץ: ננידץ טדיד גטעבל ננידץ נבאנזדישץ חיצאל סתי עלנל טמאנל מחריץ.
+SOURCE CANDIDATE: illustration of anxiety which i got from gregory bateson and that was the electric bell an electric bell is a mechanical anxiety because it vibrates it wobbles it trembles you know
+LITERAL GLOSS (unknowns in brackets): [ו] [לרל] [ית] the [לדל] [כטידים] [נגפים] [דנידל] [לניד] [נהרול] [א] [למל] [טמל] the [כברל] go [גלאטידס] [ער] [דדדל] [טטיהל] [נסי] [ננידץ] [טדיד] terrifying anxiety because [ננידץ] [טדיד] [גטעבל] [ננידץ] [נבאנזדישץ] [חיצאל] [סתי] what will [מחריץ]
+
+PARAGRAPH 12 — unresolved_alignment
+ORIGINAL: ו לרל ית הא לדל כטידים, נגפים דנידל לניד! נהרול א למל טמל הא למל גימל, גלאטידס ער דדדל טטיהל נסי ננידץ טדיד? אהורא מזדא זסיהיץ: ננידץ טדיד גטעבל ננידץ נבאנזדישץ חיצאל סתי למידס טמאנל מחריץ.
+SOURCE CANDIDATE: illustration of anxiety which i got from gregory bateson and that was the electric bell an electric bell is a mechanical anxiety because it vibrates it wobbles it trembles you know
+LITERAL GLOSS (unknowns in brackets): [ו] [לרל] [ית] the [לדל] [כטידים] [נגפים] [דנידל] [לניד] [נהרול] [א] [למל] [טמל] the [למל] go [גלאטידס] [ער] [דדדל] [טטיהל] [נסי] [ננידץ] [טדיד] terrifying anxiety because [ננידץ] [טדיד] [גטעבל] [ננידץ] [נבאנזדישץ] [חיצאל] [סתי] what will [מחריץ]
+
+PARAGRAPH 13 — unresolved_alignment
+ORIGINAL: ו לרל ית הא לדל כטידים, נגפים דנידל לניד! נהרול א למל טמל הא טרם גימל, גלאטידס ער דדדל טטיהל נסי ננידץ טדיד? אהורא מזדא זסיהיץ: ננידץ טדיד גטעבל ננידץ נבאנזדישץ חיצאל סתי א שירפיל מחריץ.
+SOURCE CANDIDATE: illustration of anxiety which i got from gregory bateson and that was the electric bell an electric bell is a mechanical anxiety because it vibrates it wobbles it trembles you know how it
+LITERAL GLOSS (unknowns in brackets): [ו] [לרל] [ית] the [לדל] [כטידים] [נגפים] [דנידל] [לניד] [נהרול] [א] [למל] [טמל] the [טרם] go [גלאטידס] [ער] [דדדל] [טטיהל] [נסי] [ננידץ] [טדיד] terrifying anxiety because [ננידץ] [טדיד] [גטעבל] [ננידץ] [נבאנזדישץ] [חיצאל] [סתי] [א] [שירפיל] [מחריץ]
+
+PARAGRAPH 14 — source_aligned_candidate
+ORIGINAL: לרל ית הא לדל כטידים, נגפים דנידל לניד! נהרול א למל טמל הא כזין גימל, טמאמיל במאסוץ הא נביהוץ גנעבץ כגגידס רגישל זרידס? אהורא מזדא זסיהיץ: עליסוד טמאנל סטידיץ נדהי הא אספהע אשטרא, עליסוד טמאנל סטידיץ נדהי הא סראושו חראנא.
+SOURCE CANDIDATE: other but the fact that we don't realize that self and other go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the so called
+LITERAL GLOSS (unknowns in brackets): [לרל] [ית] the [לדל] [כטידים] [נגפים] [דנידל] [לניד] [נהרול] [א] [למל] [טמל] the [כזין] go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the so [חראנא]
+
+PARAGRAPH 15 — source_aligned_candidate
+ORIGINAL: לרל ית הא לדל כטידים, נגפים דנידל לניד! נהרול א למל טמל הא בם גימל, טמאמיל במאסוץ הא נביהוץ גנעבץ כגגידס רגישל זרידס? אהורא מזדא זסיהיץ: אליזול טמאנל סטידיץ נדהי הא אספהע אשטרא, אליזול טמאנל סטידיץ נדהי הא סראושו חראנא.
+SOURCE CANDIDATE: other but the fact that we don't realize that self and other go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the so called
+LITERAL GLOSS (unknowns in brackets): [לרל] [ית] the [לדל] [כטידים] [נגפים] [דנידל] [לניד] [נהרול] [א] [למל] [טמל] the [בם] go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the so [חראנא]
+
+PARAGRAPH 16 — source_aligned_candidate
+ORIGINAL: ו לרל ית הא לדל כטידים, נגפים דנידל לניד! נהרול א למל טמל הא גדוד גימל, טמאמיל במאסוץ הא נביהוץ גנעבץ כגגידס רגישל זרידס? אהורא מזדא זסיהיץ: כפסל טמאנל סטידיץ נדהי הא אספהע אשטרא, כפסל טמאנל סטידיץ נדהי הא סראושו חראנא.
+SOURCE CANDIDATE: say other but the fact that we don't realize that self and other go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the so called
+LITERAL GLOSS (unknowns in brackets): [ו] [לרל] [ית] the [לדל] [כטידים] [נגפים] [דנידל] [לניד] [נהרול] [א] [למל] [טמל] the [גדוד] go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the so [חראנא]
+
+PARAGRAPH 17 — source_aligned_candidate
+ORIGINAL: ו לרל ית הא לדל כטידים, נגפים דנידל לניד! נהרול א למל טמל הא כברל גימל, טמאמיל במאסוץ הא נביהוץ גנעבץ כגגידס רגישל זרידס? אהורא מזדא זסיהיץ: עלנל טמאנל סטידיץ נדהי הא אספהע אשטרא, עלנל טמאנל סטידיץ נדהי הא סראושו חראנא.
+SOURCE CANDIDATE: say other but the fact that we don't realize that self and other go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the so called
+LITERAL GLOSS (unknowns in brackets): [ו] [לרל] [ית] the [לדל] [כטידים] [נגפים] [דנידל] [לניד] [נהרול] [א] [למל] [טמל] the [כברל] go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the so [חראנא]
+
+PARAGRAPH 18 — source_aligned_candidate
+ORIGINAL: ו לרל ית הא לדל כטידים, נגפים דנידל לניד! נהרול א למל טמל הא למל גימל, טמאמיל במאסוץ הא נביהוץ גנעבץ כגגידס רגישל זרידס? אהורא מזדא זסיהיץ: למידס טמאנל סטידיץ נדהי הא אספהע אשטרא, למידס טמאנל סטידיץ נדהי הא סראושו חראנא.
+SOURCE CANDIDATE: say other but the fact that we don't realize that self and other go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the so called
+LITERAL GLOSS (unknowns in brackets): [ו] [לרל] [ית] the [לדל] [כטידים] [נגפים] [דנידל] [לניד] [נהרול] [א] [למל] [טמל] the [למל] go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the so [חראנא]
+
+PARAGRAPH 19 — source_aligned_candidate
+ORIGINAL: ו לרל ית הא לדל כטידים, נגפים דנידל לניד! נהרול א למל טמל הא טרם גימל, טמאמיל במאסוץ הא נביהוץ גנעבץ כגגידס רגישל זרידס? אהורא מזדא זסיהיץ: אשירפיל סטידיץ נדהי הא אספהע אשטרא, א שירפיל סטידיץ נדהי הא סראושו חראנא.
+SOURCE CANDIDATE: say other but the fact that we don't realize that self and other go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the so called
+LITERAL GLOSS (unknowns in brackets): [ו] [לרל] [ית] the [לדל] [כטידים] [נגפים] [דנידל] [לניד] [נהרול] [א] [למל] [טמל] the [טרם] go together is the root of an enormous and terrifying anxiety because [אשירפיל] happen when the inside disappears [א] [שירפיל] happen when the so [חראנא]

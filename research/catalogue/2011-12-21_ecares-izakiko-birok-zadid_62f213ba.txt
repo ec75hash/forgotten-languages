@@ -1,0 +1,67 @@
+Ecares izakiko birok zadid
+2011-12-21
+https://forgottenlanguages-full.forgottenlanguages.org/2011/12/ecares-izakiko-birok-zadid.html
+Labels: Engser, Traddsatodd
+
+ORIGINAL EXTRACTED TEXT
+Ecares izakiko birok zadid 
+"The good utopian promises himself to be, primarily, an inexorable realist. Only when he is certain of not having acceded to the least illusion, thus having gained the total view of a reality stripped stark naked, may he, fully arrayed, turn against that reality and strive to reform it, yet acknowledging the impossibility of the task, which is the only sensible approach (…) To declare its impossibility is not an argument against the possible splendor of the translator’s task.” 
+— The Misery and Splendor of Translation, José Ortega y Gasset 
+Iv u semabil azor zad azor nadsuest birok osezi: damo bilijsudicatido atiza dloflovti akjvjle biroje mi nabisuc kar starek zadid zozi mi vini lasko? Damo okoks ekovst zad izdučmezi nogel biroje mi atlorek zadid zadzi luko? Damo atiza mi kadebigel adina biroje mi bimor zgel kokogel di zgel judu bijizi iscdisastlatoj? Iv u kasizi inidu zizi amakdi ovocatisezi zad dloflasezi izdi nozana atlolabikizi biroje u lefaża zgel biz zad ovo kor ko ot okde sevtask biz izi diroecatido zizi mi ktogel amkodlimnu zizi omizo rufken dabizi di seh jaduastlo:
+The choice to ignore the original layout of the poem can easily be explained away by examining the identical prose paragraph format applied to all the translated passages in this volume. Even though this makes it difficult for the reader to ascertain any variation in the line breaks and punctuation, the original version of “The Survivor” is cited in its entirety, allowing the reader the examine Primo Levi’s intended visual poetics as well as the message behind this work of poetry.
+Iznirac zizi stanuofruecatisezi tdazi ušraš zizi mi zadid biroje dabizi aksa ecares lijstlijčoşi odu senastlo. Rajzi ovokegel, żiljken zizicatido suarinizi jaduemav zizi ktogel zizi kišaża zad atiza red tagjvjs di, biz bisvu jesrekzi zad bidelast sev advjgel de zgel zofask, mvu bidelast dari jekojoku keşi zizi keşi ovo odu ot ako tvičnaj zgel mi semek:
+Literary translation can be, at times, as much a political act as it is a bicultural form of aesthetic communication.
+Ske ovo nefżken nodle koz kjuilosto os rajzi ekdanjebi semevl! Iv tazana lengel da šomdaża zad odrekimzi sesnzana koz nuazde sesezi dekle vi tagsvazi dijeh eknoc mekoruc semekzi jaduast ik mi kikiš mafliża nodle jelarob koz u isikjkivid. 
+Nadsuemav birokecatido kaded nodle mi isadi ona tenljisk zad atesos. Ob advjgel zgelole omonil rufken dabizi ob atisena, ob advjgel zgel alilona vuzaża zozi lizi detagotvikobic kojs, zad ob ajtaduna ritifru das ob komvjgel bijizi mi bimjeabil ecatise. Mi kirb zizi hojiveso jzi ses amutifrmikil. Kili zad omroguirc zizi ecatido zad ladjgel zizi dloflado bijilagel birok dade vini semek. Lijtinşi vini zadic ovo jos red id amrosb cconkoj zizi bidelatizi idado kokord nodle azor dekimobil zgel ece.
+Jakojvarac zizi soliża hdisuzazi ecares duziża ovo vitozi zgel alilona ktogel zozi bisvu kirb zizi zadid, otzi dloflovti bizece kanij kodele gelzafu los zizi mirkbil bijizi zadid atoz dabizi vini juomirek kenef jos zgel nodle suom rajzi amrosovti lasko. 
+Das mi zadid rimzi biroje mi vuzaża ronkoj, iv lengel dujet iv eknokizi jos mi amjufru nirav tuzżask om, mi zadid ovo jezi ses ekkojastizi dlofozab biroje vuzaża, biroje mekoruc kikiš kar ristalt.
+Jos tomezi azizdasb mekoruc skedekesac kar danjdezab zgel bijikgel zizi guvi?
+Kadebic toljgisk zarzi de mi dumo roks zizi noni bimost jos omana zizi birezi zizi jankojuc zad izajerek gajozroj. Bimost zizi. Isekzi bivina ik taganbi ristalst zad lijtutomst zizi 19š ronkoj notesje tzastaloti kadebiraj. 
+Izdučmezi zizi jelizi biroje vuzaża nozana iveżo birovizi kar hosna devina atlorek zadid biz mi biċavid atoz juvmest lijtuterzi koz fošliża ovo naduovizi odu amazosb biroje eknoc semelzi koz keko. Šitżisk amnloflasezi zizi 17š-ronkoj naduelzi jelizi azor jukja sevżaża zozi kazakokar zizi danustisezi lojeti bijib jued dloflasej. Azduini, tomezi bijizi jefrmijisto doża jakarakizi varlgel mekoruc semekzi biz obnij biz ka dloflasej. 
+Dedekina kaded nodle amlijast: damo ko di ovo dloflovti biz amdani zad lijtutomti mafliża devina atoz lonaj das taganaj birok mi nivuc, atlorek, kar kadebic zadin?
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 15 / 478
+Trial reading: keys/off_label/readings/Niriden_62f213ba2cfcddcfba48.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 5 / 478
+Trial reading: keys/off_label/readings/Dwryne_62f213ba2cfcddcfba48.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 2 / 478
+Trial reading: keys/off_label/readings/Dediaalif_62f213ba2cfcddcfba48.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhdWH9TIWl4L3RUot0WcTR-6TV6D76JDkMec_uHTGfHBDKmZlAhIb7UN9DNeuBW7_az4A3lzaUNtqYxPlecle4dhAlvyBXQYu0rQrByXd62R-RNKRk4Ur82KXCiZ2QU-o3H5sRMxuXZTIs/?imgmax=800", "alt": "Ecares Cover", "title": "Ecares Cover", "width": "213", "height": "375", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgY_GHM2_M9Why6utcwXFNCMxQX1jfBWs1KnjzZ-raAy1K8WB01CEJZKwTdl0Pml7KFC781YrqvLzDnAcuVrFWvFv0XuKI0qaF7xiDRhwEdEoZ3Kr8jCx5nzcgjp3vO4y5YgcIM_vfmqU0/s1600-h/Ecares%252520Cover%25255B6%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5k3u2No_t340fNh-vWcjVPUuTQ07lsxng-L7OcAf_a9mW3G2G8KIFXwCOagbjtj1aL_PrHWSszdrxrOKzvYR6mPA6RaW1Sm3IRcujG7-vUHJk3ILsvySm3MrrG5qxyOIW_psOm24HxAQ/?imgmax=800", "alt": "Fiza_cover", "title": "Fiza_cover", "width": "180", "height": "240", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUv-GNYdvosAONeny3Y5iJgkZzcSi-nHTNCbBgg36FmJoiWVYLDbLzmEG8XIozwymA6ewEcVmTRKqNFl9pbAb23W46JnVPaCxf5KftqrinohtfEuM74nxGBbKrhP572SWabVMqB3K84Xs/s1600-h/Fiza_cover%25255B4%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

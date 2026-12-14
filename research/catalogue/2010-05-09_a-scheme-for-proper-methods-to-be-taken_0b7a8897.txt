@@ -1,0 +1,82 @@
+A scheme for proper methods to be taken...
+2010-05-09
+https://forgottenlanguages-full.forgottenlanguages.org/2010/05/a-scheme-for-proper-methods-to-be-taken.html
+Labels: Cryptolect, Eddag, Millangivm, Unknown
+
+ORIGINAL EXTRACTED TEXT
+A Scheme for Proper Methods to be taken, should it please God to visit us with the Plague
+By Sir John Colbatch,
+A member of the College of Physicians.
+Printed by J. Darby and fold by J. Roberts
+M.DCC.XXI
+XVIII
+That each Infirmary have a
+Guard of Militia at some Distance
+from it; the Army Hospitals having
+always a Guard, which not only
+prevent disorders, but upon many
+occasions are otherwise of great
+use, viz. to secure the Stores of Provision
+of all sorts that are necessary
+to be kept before hand in Readiness.
+Sid eik Anrormiryr slivi in
+Geyirs ys Militia ind godnake leuki
+riram ard; ne Inrmyr Slabodieleyn a'slivi
+inelwiaseyn in Geyirg, zok nad raelyr
+goarger b'nevred, veyd eybra mnayr
+ukkioraeyn inne userwoi ys moar
+eye, visse a'slekeyne ne Daneeyn ys Bravoora
+ys inelel slardeyn sid inne nekdyiras
+a'vi greidd verane sylnas an Neigandy.
+leuca,leuga, 'lieue'
+Mesure de distance adoptée officiellement dans les trois Gaules depuis Sévère (3e s.) et valant environ 2,4 km. Attesté leucas par St-Jérôme, puis régulièrement leugas, leuvas (> français lieue, anglais league) ; considéré comme mesure spécifiquement gauloise: « mensuras viarum nos miliaria dicimus, Graeci stadia, Galli leuvas ... ». La diphtongue eu est certainement secondaire, et la celticité du mot, en l'absence de corrélats insulaires, est très incertaine. H2 197, DAG 571.
+DICTIONNAIRE DE LA LANGUE GAULOISE
+Une approche linguistique du vieux-celtique continental
+Xavier DELAMARRE
+Préface Pierre-Yves LAMBERT
+Editions Errance, Paris, 2003
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 18 / 182
+Trial reading: keys/off_label/readings/Dediaalif_0b7a8897038e1e5eef0c.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 10 / 182
+Trial reading: keys/off_label/readings/Niriden_0b7a8897038e1e5eef0c.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 4 / 182
+Trial reading: keys/off_label/readings/Dwryne_0b7a8897038e1e5eef0c.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWi44Ujzp69QAOScFXUpFEX0VM3VNsWK3FLE1wZOfS4zBtUuqBrJLUWjFbII4sRGXda8CSXkf_QZaZ-V3dKG5oZyfJNDY7XAmfFHm99NcHH99YgCPNFGDVLyFOivuqokx-m3FUkK8ZkiS9/s320/theplague_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWi44Ujzp69QAOScFXUpFEX0VM3VNsWK3FLE1wZOfS4zBtUuqBrJLUWjFbII4sRGXda8CSXkf_QZaZ-V3dKG5oZyfJNDY7XAmfFHm99NcHH99YgCPNFGDVLyFOivuqokx-m3FUkK8ZkiS9/s1600/theplague_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Three Expeditions into the Interior of Eastern Australia, Volume 2 With Descriptions of the Recently Explored Region of Australia Felix, and of the Present Colony of New South Wales", "source_url": "https://www.gutenberg.org/ebooks/13033", "mode": "ofhy", "aligned_word_pairs": 76, "consistency": 0.3793, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/13af661ae5d45521939e2910.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:13033", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

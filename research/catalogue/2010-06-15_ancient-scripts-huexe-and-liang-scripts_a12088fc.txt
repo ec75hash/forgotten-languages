@@ -1,0 +1,71 @@
+Ancient Scripts: Huexé and Líang scripts
+2010-06-15
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/ancient-scripts-huexe-and-liang-scripts.html
+Labels: Cryptolect, Huexe, Sinitica
+
+ORIGINAL EXTRACTED TEXT
+Krin 916 si 1125 SeA, ni Kjesela kujatnije (mazzog jaije Sejetavoa tiermvo jako Zeai) kintadaog nemje ak Nil amjerea. Nije temika ji Jiznaem zlageaga, nitsy zekazije enara ni tejagriemtag ak Ninegizem. Si omrisea kivm niena zlageaga, ni Kjesela jem neazzije etog svi ketrejmsy temremnko ta marazzaz. Ni kertsy nea, seazzog ni "zarga temremn" jaije Sejetavoa tierimvo, jema äncy jer iena 920 SeA. Ni tamnecy nea, jisy termirettagzije seazzog ni "tenazz temremn", omako anmezakzije seandaog jaije ni Kjesela temjeizana Keaza jer iena 925 SeA omseje tatmerdayzm krin ni Eugjena jizmjeajan. Ni svi tutzanko kecy jisy tan si tjean jije tegjko ta seinnne da jezez , jicy omauko ta omjemje tegjko omra seinjataog jicy jat tanjazog omra kesea kekkraovsy jako omazz. Jako jidaog, nije omra kesea marazzaz.
+Ni "Huexe Zarga Temremn"
+Tegjko ta ni "zarga temremn" srakseyzm jan omrisezam liraremazzije jarrejig krin ni sim, omseje akeaz temamtag janvaov ni tegjt. Ni talovngoije ak tegjko seinmiretog nitnzije ak zigigrant, ja tegjko istda amantko negomjenvo. Tina ak ni tegjko omra jagorivog asejena keanmnzije go omseje tina nikekemdayzm krin Sejetavoa. Ijrarko selajisy ja tjeivm si jeala ztakko omseje jije Sejetavoa sejearamzart, jicy steko mirijajazije omra takamovkovnzije talovzak.
+Anmazz istda Kjesela omako ji Jiznaem zlageaga, jicy ti se omako jegjezije mizutuzzajaem (ta senenratsy si Sejetavoako nineituzzajaem jiremnean), ti akzam omgokko jan omrsezam omseje negoa setla nea tegj. Ejzeka ni "zarga temremn", omjemje mesy akeaz temamtag janvaov tegjt, ni jer relagnovsy ta ni "tenazz temremn" omako negoa seinmza. Seinmneovsy tegjko jan mesy tani maert, nea maena ne sim ak jirar, jicy ni anra tegm (eov ni jenjara ak tegjko istda naka em ni omgocy jako ijkk) jako mesy seovzancy da ni jainnin.
+Tinarenvo negoa seinmza tuzzajazvo omra temazzog ijesy ettag jed takeovma ak tuzzajaigrant, ni kertsy nea nezije etog kigo seko taseaz tiena, ni jasy nea kigo seko nogeaz tiena, jicy ni zatsy nea kigo seko kitaz tiena.
+FL-300305 Non-Chinese scripts of Central Asia
+FL-231006/610 Huexé Language
+FL-120107/710 Líang language: a non-Altaic language of East China
+DI COSMO, Nicola. "Ancient inner Asian nomads: Their economic basis and its significance in Chinese history". The Journal of Asian Studies Vol. 53 No. 4 (November 1994): 1092 -1126.
+EBERHARD, Wolgram. A History of China. London: Routledge & Kegan Paul ltd., 1967.
+LATTIMORE, Owen. Inner Asian Frontier of China. New York: Oxford University Press, 1988.
+XU ELINA-QIAN, Historical Development of the pre-Dynastic Khitan, University of Helsinki, 2005
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 32 / 322
+Trial reading: keys/off_label/readings/Niriden_a12088fc7c37348141e8.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 2 / 322
+Trial reading: keys/off_label/readings/Dediaalif_a12088fc7c37348141e8.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 1 / 322
+Trial reading: keys/off_label/readings/Dwryne_a12088fc7c37348141e8.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibiHehHhw4I2Z9_XG1PwK7SdrHPlviDUfq3PViJpXn6YtJFbUCHPlwStieKQNnaqdgoym94mJWKhHaIxgufnPY9g02qpXad-gcM6GDBn6pDPM_3Bq_a7FlrBQspFRgPEdn1GZfiajSwlqC/?imgmax=800", "alt": "ancientscripts_cover", "title": "ancientscripts_cover", "width": "246", "height": "325", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9a4RahqsK5JaRkUwFtbkLPXfDzbV6sLYbolpLOhLGEPej41pUh6rfRadtYn_LKjgTy9giSJG9Emu_vy6ZUPxm56Z3OMETndQ6Xq4y_0SwAJr1KzmQPzkgxmcK7zF9wJRtzZmHE_1xF7js/s1600-h/ancientscripts_cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihKGZ4qT8iHShR0jAfsnkbomkP2qSPS-rQ8qvVEST7gNRec7tTim6e_61f0EDsuZ1dX_bsx7Xzn5dhym9u7hLEF4srU7UiWk2GtPauTXqXV8IGVL3leMGBJtNRj1BQKD0hqLlZk1WqC3Li/s320/huexe2_1.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihKGZ4qT8iHShR0jAfsnkbomkP2qSPS-rQ8qvVEST7gNRec7tTim6e_61f0EDsuZ1dX_bsx7Xzn5dhym9u7hLEF4srU7UiWk2GtPauTXqXV8IGVL3leMGBJtNRj1BQKD0hqLlZk1WqC3Li/s1600/huexe2_1.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Principles of Political Economy Abridged with Critical, Bibliographical, and Explanatory Notes, and a Sketch of the History of Political Economy", "source_url": "https://www.gutenberg.org/ebooks/30107", "mode": "omit_a_an:raw", "aligned_word_pairs": 47, "consistency": 0.4, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/12af2f2141d31f40dd0b765d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30107", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Principles of Political Economy Abridged with Critical, Bibliographical, and Explanatory Notes, and a Sketch of the History of Political Economy", "source_url": "https://www.gutenberg.org/ebooks/30107", "mode": "omit_a_an:hy", "aligned_word_pairs": 47, "consistency": 0.4, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/1bcbf00bda79634a8bb74c66.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30107", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Betty Gordon in the Land of Oil; Or, The Farm That Was Worth a Fortune", "source_url": "https://www.gutenberg.org/ebooks/30471", "mode": "raw", "aligned_word_pairs": 46, "consistency": 0.4167, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/217f3e8e3f66ac4ea353ef5d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30471", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Betty Gordon in the Land of Oil; Or, The Farm That Was Worth a Fortune", "source_url": "https://www.gutenberg.org/ebooks/30471", "mode": "of", "aligned_word_pairs": 46, "consistency": 0.4167, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/83060e3ecaedc8df47755c9c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30471", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Betty Gordon in the Land of Oil; Or, The Farm That Was Worth a Fortune", "source_url": "https://www.gutenberg.org/ebooks/30471", "mode": "hy", "aligned_word_pairs": 46, "consistency": 0.4167, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/5938e8a08a43a1f4fc096b83.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30471", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Betty Gordon in the Land of Oil; Or, The Farm That Was Worth a Fortune", "source_url": "https://www.gutenberg.org/ebooks/30471", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.4167, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/aec71e93b2b3b28c41ca3251.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30471", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Desolate splendour", "source_url": "https://www.gutenberg.org/ebooks/77432", "mode": "of", "aligned_word_pairs": 46, "consistency": 0.4286, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/8ae46057c66c2e3d695996c8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77432", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Desolate splendour", "source_url": "https://www.gutenberg.org/ebooks/77432", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.4286, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/6dbd2130fcefd2c16fcce927.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77432", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

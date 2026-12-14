@@ -1,0 +1,102 @@
+Hiljadu i jedna noć - Nain yuitim yudu'ain nain noghdeyn
+2011-02-21
+https://forgottenlanguages-full.forgottenlanguages.org/2011/02/hiljadu-i-jedna-noc-nain-yuitim-yudu.html
+Labels: Alashi, Drizza, Elyam
+
+ORIGINAL EXTRACTED TEXT
+
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+No nonzero off-label trial reading recorded.
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2011/02/hiljadu-i-jedna-noc-nain-yuitim-yudu.html",
+      "date": "2011-02-21",
+      "title": "Hiljadu i jedna noć - Nain yuitim yudu'ain nain noghdeyn",
+      "asset": {
+        "tag": "img",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGc88EQ3ZSTdIHE9lPLyiR3FqDEc4MdQH_WdKz1DvL7EMW_2Ellnk7SmqwMOvhhy9Pu8yBhoOkjDPy2_MP-LHwhIl-Tq8JCLiuKhQ185MVWGR0EdvAcIRjD9gGswdwpY-8As-82blcugg/?imgmax=800",
+        "alt": "Hiljadu i jedna noc Cover",
+        "title": "Hiljadu i jedna noc Cover",
+        "width": "240",
+        "height": "421",
+        "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPdQP0u5H8Yw33-sr-zKcbI-bOAeF9ithMc1PR5JhfTbUybpLckp7HMy4dk71OvVDHey-flJFCvBv-SVc9jI-2wmYOtdBzC4jdysvJ0O8kvDOmutIEp16Gi2AymJC3a1ejWx9QIQB7Ltg/s1600-h/Hiljadu%20i%20jedna%20noc%20Cover%5B6%5D.jpg",
+        "srcset": null
+      },
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPdQP0u5H8Yw33-sr-zKcbI-bOAeF9ithMc1PR5JhfTbUybpLckp7HMy4dk71OvVDHey-flJFCvBv-SVc9jI-2wmYOtdBzC4jdysvJ0O8kvDOmutIEp16Gi2AymJC3a1ejWx9QIQB7Ltg/s1600/Hiljadu%20i%20jedna%20noc%20Cover%5B6%5D.jpg",
+      "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPdQP0u5H8Yw33-sr-zKcbI-bOAeF9ithMc1PR5JhfTbUybpLckp7HMy4dk71OvVDHey-flJFCvBv-SVc9jI-2wmYOtdBzC4jdysvJ0O8kvDOmutIEp16Gi2AymJC3a1ejWx9QIQB7Ltg/s1600/Hiljadu%20i%20jedna%20noc%20Cover%5B6%5D.jpg",
+      "http_status": 200,
+      "image_file": "image_gaps/2011-02-21_0528_00.jpg",
+      "sha256": "2c6badd84d2f14a7a8f5396f52a66623117d2648685648f723033dd9560c7a4a",
+      "bytes": 58553,
+      "mime": "image/jpeg",
+      "ocr_file": "image_gaps/2011-02-21_0528_00.txt",
+      "ocr_status": 0,
+      "ocr_text": "HILJADU IJEDNA NOC\n\n",
+      "ocr_stderr": "",
+      "status": "downloaded; OCR attempted",
+      "ocr_manifest": "image_gaps/manifest.json"
+    },
+    {
+      "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2011/02/hiljadu-i-jedna-noc-nain-yuitim-yudu.html",
+      "date": "2011-02-21",
+      "title": "Hiljadu i jedna noć - Nain yuitim yudu'ain nain noghdeyn",
+      "asset": {
+        "tag": "img",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhU-Vys0YyRHoWqc-_gNsFIwM0-oXdygEElAo2eQQ14P8lf0WeGS6jbUQ4RzInEhpG3UnqZPhxM6Z3aT2Ovalycbhj8bD_VEkuSYsrREdoXCNLLjFs3qje90E8wCDWtoDC4GJ_YlErQ0xA/?imgmax=800",
+        "alt": "hiljadu i jedna noc_Slika1",
+        "title": "hiljadu i jedna noc_Slika1",
+        "width": "416",
+        "height": "553",
+        "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCMEce1wNc3w6ZVL1dpHBlBIVsJPSpkK1Kl8ivppoo1CI44wunDpcBnl4aCfRCd1OYvoBtTG0OTIJB8ZMypbRCW6f2nEG9aRf_gl02NdaCwVUgI8-_Oz1YgjdBBIttIQhyAnx24t5teg/s1600-h/hiljadu%20i%20jedna%20noc_Slika1%5B5%5D.jpg",
+        "srcset": null
+      },
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCMEce1wNc3w6ZVL1dpHBlBIVsJPSpkK1Kl8ivppoo1CI44wunDpcBnl4aCfRCd1OYvoBtTG0OTIJB8ZMypbRCW6f2nEG9aRf_gl02NdaCwVUgI8-_Oz1YgjdBBIttIQhyAnx24t5teg/s1600/hiljadu%20i%20jedna%20noc_Slika1%5B5%5D.jpg",
+      "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCMEce1wNc3w6ZVL1dpHBlBIVsJPSpkK1Kl8ivppoo1CI44wunDpcBnl4aCfRCd1OYvoBtTG0OTIJB8ZMypbRCW6f2nEG9aRf_gl02NdaCwVUgI8-_Oz1YgjdBBIttIQhyAnx24t5teg/s1600/hiljadu%20i%20jedna%20noc_Slika1%5B5%5D.jpg",
+      "http_status": 200,
+      "image_file": "image_gaps/2011-02-21_0528_01.jpg",
+      "sha256": "bb39a262f14c6e2bef1c741b2b499d2fd0197604e459334b442277789d514a03",
+      "bytes": 82272,
+      "mime": "image/jpeg",
+      "ocr_file": "image_gaps/2011-02-21_0528_01.txt",
+      "ocr_status": 0,
+      "ocr_text": "pret\nsete\n\n",
+      "ocr_stderr": "",
+      "status": "downloaded; OCR attempted",
+      "ocr_manifest": "image_gaps/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 2,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": true,
+  "image_assets_without_text_fingerprints": true,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGc88EQ3ZSTdIHE9lPLyiR3FqDEc4MdQH_WdKz1DvL7EMW_2Ellnk7SmqwMOvhhy9Pu8yBhoOkjDPy2_MP-LHwhIl-Tq8JCLiuKhQ185MVWGR0EdvAcIRjD9gGswdwpY-8As-82blcugg/?imgmax=800", "alt": "Hiljadu i jedna noc Cover", "title": "Hiljadu i jedna noc Cover", "width": "240", "height": "421", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPdQP0u5H8Yw33-sr-zKcbI-bOAeF9ithMc1PR5JhfTbUybpLckp7HMy4dk71OvVDHey-flJFCvBv-SVc9jI-2wmYOtdBzC4jdysvJ0O8kvDOmutIEp16Gi2AymJC3a1ejWx9QIQB7Ltg/s1600-h/Hiljadu%20i%20jedna%20noc%20Cover%5B6%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhU-Vys0YyRHoWqc-_gNsFIwM0-oXdygEElAo2eQQ14P8lf0WeGS6jbUQ4RzInEhpG3UnqZPhxM6Z3aT2Ovalycbhj8bD_VEkuSYsrREdoXCNLLjFs3qje90E8wCDWtoDC4GJ_YlErQ0xA/?imgmax=800", "alt": "hiljadu i jedna noc_Slika1", "title": "hiljadu i jedna noc_Slika1", "width": "416", "height": "553", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCMEce1wNc3w6ZVL1dpHBlBIVsJPSpkK1Kl8ivppoo1CI44wunDpcBnl4aCfRCd1OYvoBtTG0OTIJB8ZMypbRCW6f2nEG9aRf_gl02NdaCwVUgI8-_Oz1YgjdBBIttIQhyAnx24t5teg/s1600-h/hiljadu%20i%20jedna%20noc_Slika1%5B5%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Image transcription remains unresolved; no ordinary body text was extracted from the archived HTML.
+No nonzero partial-key reading is currently recorded for the extracted text.

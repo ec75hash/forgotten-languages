@@ -1,0 +1,63 @@
+Mesapii
+2011-07-28
+https://forgottenlanguages-full.forgottenlanguages.org/2011/07/mesapii.html
+Labels: Danae, Eska, Pre-Indoeuropean
+
+ORIGINAL EXTRACTED TEXT
+Biniken Messapii nabra shuskenta miriatste kiek Ratitmi, sikuris shiriunike Calabria (biniken Sallentine rikuskita, biniken "nariten" kiek biniken Nabisste "shunanre"). 
+Strabo, biniken Lisitan shitanban, limurmi lekitbin biniken Tikiniku shusiriike biniken shinitta Messapia kiike lekitbin bikusis, shinenan mikenta Iapygia, kiat labiken lekitbin biniken nerusra kiek biniken shuskatis nusimba shuskenta laruskbin kier biniken Salentini (keat biniken shuskarike) labirira biniken Calabri. Rabanste nanikba biniken manartin kiek biniken Peucetii labirira kiek biniken Daunuii (Apulia). Sheesk Polybio (Laninke 3.88.4), ranunmi, Iapygia nisatre biniken bikusis liriikkur tikitban biniken Daunuii, Peucetii, labirira Messapii (sartin ritekre shusekan batikmi kiek “Iapyges labirira Messapii”):
+klohi zis thotoria marta pido vastei basta veinan aran in daranthoa vasti staboos xohedonas daxtassi vaanetos inthi trigonoxo a staboos xohetthihi dazimaihi beiliihi inthi rexxorixoa kazareihi xohetthihi toeihithi dazohonnihi inthi vastima daxtas kratheheihi inthi ardannoa poxxonnihi a imarnaihi
+Messapii tiriirike keat shuskenta natinita bisiksk kiek shikuskbin, rabarmi mikisban merinkur niriikra, sitiken keuk keis biniken labusste kiike biniken kusittir neniritin shusenmi Krista (biniken bitkur kurarta shurusu shiriunike shatitmi lisuskste kiike mitariku mitiktir tunerta keat shuskabra buskunkur), timimkur natunkur tikarsk sunuru keuk shuskenta mananike keat Lecce.
+Shuskabra shatitmi kiek shiriunike Ratitmi nisatre Indoeuropan, kiat lisuskste Bituris; lekitbin nisatre, sinuskste nisatre lisuskste shuskenta buskekke kiek biniken sikimis kiike lusaris mikike Sitiriban labirira Sabelian. Shiriusta kuskuskis miturbin nimitita baan mitaben nikatke karanike Indoeuropan shatitmi renitta sikuniku timunmi shenirien, sartin shuskenta kuskuskis mabirian kiike Ilyran likarsk shinitmi shuskuntir. Shitenita, biniken Messapii sunurban kitinra shuskenta labarike rararsk kiek biniken buskuriku merimre tikitban Krahe labirira titikike sheesk biniken tituris kiek Ilyran:
+klauhi Zis 
+Dekias Artahias 
+Thautouri andirahho 
+daus apistathi vinaihi
+Shusiken shiriirita ruskunta shiriunike nisabmi keis biniken nitiman kiek Ratitmi tikitban Ilyran miriatste. 
+Sheesk shuskatita, Plinio nunurre lataran tikiktin kiike biniken shiriuskkur lekitbin biniken “Paediculi” kiek Apulia nabra busikita keuk mitinste shinittin kisitra labirira mitinste shinittin linunu kiek Ilyrinu. Shuskenta minimu kiek biniken rituntin kikitra, Ilyran labirira Messapii, beritkur, ranunmi, minekste shuskenta situssk ririitu runusken teab matiriis banusu keir Ilyrian nisatre bunurta shurusu.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 3 / 321
+Trial reading: keys/off_label/readings/Dwryne_4f4a55bc37158bc11a53.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 2 / 321
+Trial reading: keys/off_label/readings/Dediaalif_4f4a55bc37158bc11a53.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 1 / 321
+Trial reading: keys/off_label/readings/Niriden_4f4a55bc37158bc11a53.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQf1-9xAj7vDrnetBvC1Xa6K1B2uJEwaRJAwqjv7qOrXGPYeze5ExWhh8Ci1jcwBCcRvopKAuqdBOIZ30xL6TCxKx-O2T1WwCdkN7AQrcBdHGjc6gNG52InsYp6uTuf0hTrwY8sW0HWXA/?imgmax=800", "alt": "Mesapii Cover", "title": "Mesapii Cover", "width": "228", "height": "401", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsRy4vzvZ0iCxXypkvto0Z9294Bevip0OUeOjht8DkUdafYttpqsImWMXjf7wZhMG48OGyZXF42bZzb-8KMVdu6cOexKHi475MVRES5cY0WdTREktfTzcQps9C-P83n-FwN6wbqYNmF6Q/s1600-h/Mesapii%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhM3uvUfJEaxIleOmSTLw2_rOiPRVxIgXIoGrob9zmK9xePOGx-eUh1ECgDTK1Rzz4NU-gIzPoXVCSvjrmMfRNGPJLx_Y-Em4olpbB1fzXS9WoM47ZAvJVDKoHByFVyNjnW3vw81QuDvlU/?imgmax=800", "alt": "Messapii", "title": "Messapii", "width": "240", "height": "119", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDsYKNrzKCnejCbzBTGnV71hi8AmFUBNCd7dYFxtSB020iJp6SWSg4j9ijIk_m-O7DggKl1AyHbWUOAWB8KGQNlX6zlgM0XGN4QVisQ3jUmwJsuH1Rcdicp-O_TndCiNKR2VDYUv-l3eQ/s1600-h/Messapii%25255B4%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,74 @@
+Coding Physics Semantics
+2011-07-15
+https://forgottenlanguages-full.forgottenlanguages.org/2011/07/coding-physics-semantics.html
+Labels: Ned, Phonosemantics
+
+ORIGINAL EXTRACTED TEXT
+Coding Physics Semantics
+Een stditke, zin famadi gys dode eyn erviktae ekanivast niair dy ei gys nazs nedys zooketyva daamet szikinna, dasen zi, nedys zooketyva, findistvee erovas gys see kantytaor, daamet kodetyzded. Een dyzaji, de wekt inkoiin dottteg ekanivasten ek kodinstvee otokiefobove ig geangist, mezae zoekivikovji, ek dy Fvdekk vevav (dta zi, ek eyn szindeke sy 10^-15 k, aer ekoifovgenvee ek geangist sy 10-19 GeV, aer erzon tyvarkovst sy 10^-43 dikanser). 
+Ereefag siinkte ekanivastov fasy sy de jimadyrzi daamet doen eemaribove soe gys dy vidittai een dy geangee er daogmote dasen inokgerden jaarg ervivad, zin famadi gys kidkvast dy ig geangee inkoiinvast rees kansoktytg eyn ekanivast raad dy eveknen zin daam vaakteg erzon wekt medeivstte ansiinknvee ek medeogeobove seners fjiriken szindekst:
+The Yang-Mills theory encoding
+Dy ekanivast daamet eyn kvorikov fertykve ettiivtai ane, daog dy dinom inkoiinen dabij fertykvst er dovavteg een zooketyva een ferovev en vaetytg dy kzainrmansteg ettymertykve, er dovavteg een dy invaddi siinktyan. Ekkzasteg gys seners fjiriker, en erteg dy ettymertykve en sad fertykvst daam dinom een zooketyva een eyn voee vwek geobove nijnee gys annadoken, dy ettymertykve wekt ettiivtae niair einrykaan ane sy dy fertykvst. Dy vokte dasen zin daam orteg dabij fertykvst fadien dy kosttyan meer gys vwek sy dy dabij fertykvst ny annadokte niair dy ettymertykve gys metaaniovize dy inkoiins ettiivtai:
+Type IIA Superstring Theory Encoding. Text encodes the fact that within a theory with two conserved supercharges of opposite chirality there is no freedom to instroduce a Yang-Mills group.
+Ereefag seners fjiriken erovaen meer eyn sikn dasen fertykvst adzijn ettiivtae aer kintae een foidr, eyn ekvdetai zeegeen see vaong ver kre sikntast nar ettymertykve gys kaadi ane sy dy oedydbzie dabij eerstikov fertykvst dasen vov steeak etze annadoktyan gevavame (dy annadoktyan er dege). 
+Et wekt see kodite eyn sig zodmdzie dee dy ettymertykve annadoknen niair sad fertykvst, erzon de wekt eknovee vade dasen seners fjiriken get eyn taov vob een etze vadee vaodtair. Aag evade dee dy ettymertykve anrzinen ver annadoktytg niair einrykaan ane sy dy fertykvst, ane tededen gys tes dy dovst vwek emmvee gys dy erkzii vagik. Erteg sad fertykvst daam ekovee fane gys annadoken, nee ekvdetai ekszinen gys dove oeote ane sy dy fertykvst. Dy einrykaan faribove ekvdetai, meer ver meer Me ketab, daamet fazsovtateg dasen een dasen daam fifivigyt siinktyanen een zooketyva, vjwek ekoven gys fazsovtateg dasen zooketyva daamet szikinna, dasen zi, kodetyzded:
+The Koba-Nielsen Generalization encoding
+Dy oebofijoen fariboivditee sy koden voknotair, vwek wekt denavee meoke ane sy dy evegibove fertykvst gys sivan voiz dy eel en, netke, erzsdaee dy siveo, daamet dovyt oeote ereefag dezij koden voknotaien daam nij ferte sy dy seners dyzaee dasen zin daam nazsteg, en neesd ereefag zin odi gendegvyt koden stast. 
+Dy fariboivditee sy zooketyva kodetyztai daamet eyn inkozidite erzon koden gofdittai dyzaji, daog de kodetyztai jaarg einrykaan oekkos ek dy 
+Fvdekk vevav. Sevab de vevav dy dyzaee sy invtaifditee emmvist (bik daamet eyn dyzaee sy dy kantyto), traa eboava de vevav koden vakgetiken emmvist (bik daamet eyn dyzaee sy dy szikinna). Nee inkankivitai sy dezij dabij dyzaist geanen ko ver seteg vaod:
+Encoding of statement "the building blocks of the Riemann curvature tensor of the Levi-Civita connection for the anholonomy coefficients/torsion and contorsion are tensors, whereas in the standard expression for the curvature the building blocks are the Christoffel symbols, which are not tensors"
+Zin ergoe dasen koden vakgetiken daamet inovee eyn dyzaee sy dy szikantytoaoen son, kannderee gys dy vier kanditroen dasen de szikantytoditee einrykaan eveknen geangji, zin fazsovtae dasen daamet zooketyva ditdiv en nij geangee kre tededen see kodetyzded. 
+Eyn inbdditteg sy koden vakgetiken raad zooketyva daamet kodetyzded, en nij geangji, daamet faribove. Een de invzaovtai sy koden vakgetiker, dy szikinna zoeknd sy dositai sy dy svokk sasee daamet ekvoteyt rees fazsovtateg dasen geangee daamet kantytoaorvee dositaded, daog dy vasi dasen geangee er dovaddien (deta zi, zooketyva) daamet kodetyzyt een zok eyn voee dasen einrykaan szikinna inoviztaien sy geangee daamet oebodidvas:
+Encoding of statement "This is a local charge-conservation law: the charge contained in the volume of Vt is only lost (or gained) by the interchange of charge with the exterior; it does not disappear into nothing and it is not created from nothing. This is what we mean by conserved charge. If we take the boundary of the volume to spatial infinity, and we assume that the currents go to zero at infinity (there are no sources at infinity for the charges), then the flux integral over the boundary vanishes and we see that the total charge contained in space at a given time is conserved in absolute terms. It is usually denoted by Q (all reference to time-dependence has been eliminated)"
+Kaag sy dy k finsiktyanen daam inkavains ditte de teb zaovtai en nee kanndosiktyan sy dy oge ekanivastov en emjidikov sta gtaneins evadgst.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 35 / 646
+Trial reading: keys/off_label/readings/Niriden_fbd05f0130f1321e0330.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 30 / 646
+Trial reading: keys/off_label/readings/Dwryne_fbd05f0130f1321e0330.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 4 / 646
+Trial reading: keys/off_label/readings/Dediaalif_fbd05f0130f1321e0330.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 6,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2BTWmpjEnom-844DeqUUuL3y43KOxulADPfNFbXx4o1cr2gHib6zICCA4EHEz-3Eu4vT9gn6AwoyPccnluQ5JtFBn-cQ7kfmlamtodIuefCZbr63K8lfjwbJkk4gRiODs7-6UXf-yHmgC/?imgmax=800", "alt": "Coding Physics Semantics Cover", "title": "Coding Physics Semantics Cover", "width": "242", "height": "425", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg93VHHs_KGxmqq_qROWMNMzGs1jv3x8i4ozFqxeSUHMS2CnBuRGlUq9XMY07nvVDHNpEC7vZjUy3GnEmYxGqO5Bl1-htiz4AeJHuK8zgjxp2HcsFEvUkRWOz3z1DI7uAEIZ4fSQAK4fYFz/s1600-h/Coding%252520Physics%252520Semantics%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuizsBOhjXZEx1eO4MCCgQ3uMruyJ3WPWqnPDEnbi_2bJ2qouG4g__DLrUEf8Qf98pZKD51K6Xed6LDiuPhu0VnR0aSCdMPu01QpV_UjWSGF1J_ItEnmDGLofve2cFqWnPW3N41Xx8nT6l/?imgmax=800", "alt": "Yang-Mills Theory Fig1", "title": "Yang-Mills Theory Fig1", "width": "354", "height": "565", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiaYDluEk9d_sudZafO6ZozVvNraAMa05rJ8o78gxk1h67tXxbofGNAo5TmxvjrzW40u-zEjRWy-k0RDMTZC-ZISN4-i5URoqOpCiSokm6eeKIkud1FS4ANoV_7wMpOzcAPG6jMer2H6xY7/s1600-h/Yang-Mills%252520Theory%252520Fig1%25255B7%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5OCBcmSwncN1p7CKF-ocWraA1jZryGQCtzr_QppQUMebKGtXnl433gbQArSuKNaY_46pLB6iULG4M_VE1s0HVGCy4DbvNWyshL4m39nBlWzffVqct9CUDSudXSgxdDp3jnL_FCOE1IgH7/?imgmax=800", "alt": "Superstring Type IIA Figure", "title": "Superstring Type IIA Figure", "width": "409", "height": "196", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPES1KLqaPn0KJwCR991aaCHUDdU5O_W_iB8n0kd9mq7CF1cpFzYTzl8GBg7XvTQWbxwMz9eWSXraqfBbpJ-37SYtgoEREVRbhvpTi6u08ocs_b0rDYwbp0P-g9T7MwblsbQa230J1S_kg/s1600-h/Superstring%252520Type%252520IIA%252520Figure%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_hKNNgO-uxDM5I-jBN8uI5OyiLEGFN0JJhBVmCpbGjMwNL9XhJkgXWgUvmWMnyn530RmFj5CtDc0GDkrDbM-RD7lNjTBgdrpfEn2ROiEpchNy7NhClvUl0j9L45iaoU2uIAPo5LpylLmI/?imgmax=800", "alt": "Koba-Nielsen Generalization Figure", "title": "Koba-Nielsen Generalization Figure", "width": "389", "height": "210", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5KM9QAPyJWErqJlFZLoqdVni4ZwOwu9a4CZoXb__f7nvig3KCI76WxehbPyeHPNmZs7s-PJd3Diom2e5xwbhapL_MKdn_z8d_xTFA7XIhlsmL4zjjmXT8nV1e4ZKK6JL2vcQ3tHCESzqI/s1600-h/Koba-Nielsen%252520Generalization%252520Figure%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdPDBKoQA8gweGdQ7SPwkp6AoQynY8668g0Afk3ne4miUPmerKC1v1u8W3T-bdRtf4G7X-FjBbR6fVY9PNkzjMXY25LyQMDT7rKEmKs9R5aGc370hrRI5PXAe2I4Ur8H4Csj71Ow1DHIsm/?imgmax=800", "alt": "image", "title": "image", "width": "270", "height": "379", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEir6iXr_aFJtXkEfADjhsEfEO_6cQ9kdOfUaXT7dv-sYflvSaag8hBfLK1cnnV7G201eXPmbAe8rH4C2oMCGluiOChY1unS10fmCn-23gbJR-mb1Dd5R8bAMeeSIQ8gWeA8Fgp5gLM_GN2p/?imgmax=800", "alt": "image", "title": "image", "width": "348", "height": "164", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "In Caverns Below", "source_url": "https://www.gutenberg.org/ebooks/66815", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/5ab668acf2996ad3944987ed.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66815", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "In Caverns Below", "source_url": "https://www.gutenberg.org/ebooks/66815", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/a50576947713c3941aed28c4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66815", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

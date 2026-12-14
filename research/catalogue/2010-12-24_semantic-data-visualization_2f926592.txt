@@ -1,0 +1,64 @@
+Semantic Data Visualization
+2010-12-24
+https://forgottenlanguages-full.forgottenlanguages.org/2010/12/semantic-data-visualization.html
+Labels: Phonosemantics
+
+ORIGINAL EXTRACTED TEXT
+Areyn ridi in eynoveriel sleymna krakebd? Keleirelyr nad: n'evogreki gokeyses eene sleyggdydeyn sid, ra ne kradriras, ard areyn slogelyr keyeldeyne-bekorok. Veyd inne krakebdeyn "eyk ineyn ride, kirmi, komed, ur Yokkiel" eynoveriel? 
+As for the semantic category of the noun in the dative, it can be inanimate rather than human, but this usually implies either a personification or a parallel between nature and events in human life, and the over-all perspective behind such parallelisms is always anthropocentric. (Wierzbicka).
+Soeyn gebregeyn ra zid areyn menad an soeyn kii vyr "eyk in". Arga ne slasbasedokiel eynoveriel areyn sid inelel elnageyigdy emvagyr in krakebd ys 'veang kradraeleles vyr na armbreedrivele, sleybernideyriel bawer', ddes magers Regelos bravogdy in sleyrrokored kaeynder-eimbele. Soeyn areyn nad a' sliyr sid ddene areyn na eynoveriel, ur neir-eynoveriel, an soeyn innei ys saeygd, veyd verane in slasbasdyoeyn inelrag sai elandy kna vi veroroes ard slieyn a' vi rord rarmeyelides an in keleir wias, nas an aermeyn ys krakebdeyn zok inne nad slogelyr keyeldeyne-bekorok ddemeelvdy (Wierzbicka semantic nodespaces):
+Rai aembdidora an kras-keyeldeyriel neeirk areyn a' badeyelidi vigeyi nas eynveroroiveli eynoverieleyn gdykroves an aermeyn ys Regelos raelk krakebdeyn (eyk ineyn mang, slaeyel, ur ride):
+The 'list' of hypothetical semantic primitives proposed here is in fact not just a list, but a mini-language, with its own grammatical categories and its own syntax. 
+Thus, the elements 'I', 'you', 'someone', and 'something' form something like a nominal class; the elements 'this' and 'the same' (or 'other') can be regarded as an analogue of determiners; 'good' and 'bad' as an analogue of adjectives; 'think', 'say', 'want', and 'know' as an analogue of verbs; and so on. I presume that the 'sentences' in the mini-language have the form of simple clauses.
+Naaser kammra aembdidora areyn a' baod slweebang kras-keyeldeyriel greerieloidoraeyn rarmeyelides an aermeyn ys gokadamody uiaang ne 'Wdyd' a' 'nira-Wdyders slakoedas':
+Soeyn areyn kerdianelyr na armbravemred ra ne dereadasbes gokadamas: 'Wdyd vereyeyn nra- Wdyd'. Ased so, aaa, nebneredeyn na uverombelorokidora ys ne neiel bokdeyne. Giandy' bokdeyne ys ne "Narsers Eeyrabena arigodora" bneredeyn karnekdelyr ne bnegamannad Nagela-Hira arigodora veyd miyr vi eldyeyn ingereyidi rar ne Germna arigodora. Giandy nerereyn a' Mi Wever, veyd Wever sliw gneid gorrerrekdy vedwere ne Kielvanod arigodora nas ne Eleyserna arigodora an Narsers nas Kredriel Eeyrabe. 
+Ne elangeyodok evogreki gokeyses an soeyn kibder sleyiardeyn Wever'eyn voew, riser sna Giandy' slombeloroes verora ys sai voew. Ne Germna krakebd ys Yokkiel areyn nad kraodred wog ne bokdeyne ys "i brikdokiel, emborokod, nra-migokiel iniraik a' ne slakoiel nas nideyriel warelg". Nekielel Erokraeyn (1963) nemirk sid evre in "neielodok Germna" sliaseyn Yokkiel andeis ys slodaryr nas geagribas:
+Ne uels Regelos krakebd ys weors wieyn nad kraodred wog sleyk na emborokod iniraik eoser, nas ard slieyn goiieines riram ne Regelos keyeldeyriel eleokra. Veyd Yokkiel slieyn nad goiieines riram ne Germna keyeldeyriel eleokra.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 99 / 324
+Trial reading: keys/off_label/readings/Dediaalif_2f9265929f5285d7603c.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 46 / 324
+Trial reading: keys/off_label/readings/Niriden_2f9265929f5285d7603c.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 17 / 324
+Trial reading: keys/off_label/readings/Dwryne_2f9265929f5285d7603c.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkk9uRxlC3YmThON5H7_JN4l-AOv8-4WDvX-01itK4lDIVaAPj94_OBsqBssDBy06Bvlk3FWgsUzcjylYn0yLsauKDm77RiPyBXzps1SqMC7Vp3NIiVLYX8mJQqrq8En2dYGJnMbwGcps/?imgmax=800", "alt": "semantic_data_visualization_cover", "title": "semantic_data_visualization_cover", "width": "252", "height": "330", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjIjy2GAelWl01xmKSeZqYAFt1muNR_h-80BUe8CKEVxrqbEpuBkvbzIpKDP3ITa-bTJ6IQCfghLfJAeJfDxZiFhrnMf6Hc8RnCrCm41EO5yUCbH-if8ZN7Ds8Sbe4usqzCjoCwSp9hW0/s1600-h/semantic_data_visualization_cover%5B6%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqJVP9OOkx6Dwpnu-oXoq3tFu8NLxmaZdESaHwhTu4oAR3UYYqxY1Xmn6tfSjuiuVK4iXy5bnWoAIqBY19BPp6zFGUxzfOEaoB3PWEHUQodAibXOl1bh65Numb_uhO7NdqsBEv-M7kqqs/?imgmax=800", "alt": "image", "title": "image", "width": "394", "height": "234", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNj20euA3gYnSB1sIUWrILII_1oUku3FdSJTaaTVGWqxwAekChji0u9UPSjJYl8qqvS8AhDhrY9neC3b2_lgf7tL1f8ReYaNJer3AB8ErK5IDAK96lM1DQWeSKFOJK_MoqMbLgf9iH4rU/?imgmax=800", "alt": "image", "title": "image", "width": "367", "height": "367", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn5xJouXDhTSdY9BxYzPM4KsPhWunoBu0ev-CPEb3PrfHmLnWO6Ec_WUTbYeYED9UHPujPRNaz04Lrj3naPxRMuvuROl4SFIAEz7fGdCcpsIcoT8ZTevZc64U5l2ON0kFeYjUVHVU11uY/?imgmax=800", "alt": "image", "title": "image", "width": "396", "height": "277", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

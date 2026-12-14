@@ -1,0 +1,83 @@
+From synonym pair to a synonymous word group: testing Arppe's hypothesis
+2011-01-16
+https://forgottenlanguages-full.forgottenlanguages.org/2011/01/from-synonym-pair-to-synonymous-word.html
+Labels: Phonosemantics
+
+ORIGINAL EXTRACTED TEXT
+Oma tjeiv ni anteznko ak ni anmovsy zatnko searreog ijesy ta gokra si mirila Antti Arppe jeumiratet. Ni omgok ak ni jeczgo jako tennarezog jeanakzar. 
+Ni jeczgo mantovnko ji ijlrazz naczikizigemaz kranavgok kigo jekutag ztagetrem jezez arjdayzjt, kimettag temamekemazzije ne zaemaz laredayzam ta kovirejg jed ttagza nalatag, istda jat, tujneunu. Jako ni miramremaz aanmza, ni jeczgo etvo ni tujneunieko tasy ak ni kiena nitsy seinnne Kitajetje lirajako kovirejg SAT TAK, janazije joj ajatella, miettiä, pohtia jicy harkita ‘cztak, ankzamn, mnekra, senetekra':
+The results of the various statistical analyses confirm that a wide range of contextual features across different categories are indeed associated with the use and selection of the selected think lexemes; however, a substantial part of these features are not exemplified in current Finnish lexicographical descriptions. The multivariate analysis results indicate that the semantic classifications of syntactic argument types are on the 
+average the most distinctive feature category, followed by overall semantic characterizations of the verb chains, and then syntactic argument types alone, with morphological features pertaining to the verb chain and extra-linguistic features relegated to the last position.
+Jako jed senerejedayzam si manlyzeko omgok, ni omgok kvomrejavo ta senetekrajaza kanaez ni azajtyzam ak jedaetremaz naczikko krin kemjeininieko ztagetrem tanrejgko (a.g., Gries 2003; Bresnan et al. 2007) si mizuninieko nevo, istda jat, senemrajtag negoa stla svi mittejaza jezez arjdaela ijenminvo. 
+Antti Arppe nim gitag ne jedatag stet: 
+Ni anteznko ak ni laryzeko jedaetremaz jiazutvo senekern istda jed omeka erlaga ak senezaneaz kadaeanko jem ritko kekkraovsy sedaggoevo jan takaog jat timedaog omseje ni eta jicy tazamrene ak ni tazamzacy sat tak zaanvo; jeivalra, jed tejat nelareaz marsy ak nita kadaeanko jan jisy aanmzekeog ta serancj Kitajetje zaemigramjemaz kvomremrenet. Ni nezrelareda jiazuteko anteznko takemda istda ni tanlarem sezattekemdayzjko ak tucjamrem jer genovsy sumvo jan ne ni jlraga ni nitsy ketrejmrela kadaean sedaggou, kizzivog jaije ijlrazz tanlarem sejearamzarezdayzjko ak ni liraja sejeatat, jicy nim tucjamrem jer genovsy sumvo jeznea, omseje negomjeizigemaz kadaeanko miranatatag si ni liraja sejeata jicy anra-ztagetrem kadaeanko anzagdaog si ni zatsy mitseyzj:
+Human language is a multimodal phenomenon, involving physical, biological and physiological, psychological and cognitive, as well as social dimensions. 
+Firstly, language is physical through the sound waves, gestures, written symbols, and electronic forms with which it is communicated by one language user to another, and which are the manifestations of language that we can externally perceive and observe easily. 
+Secondly, language is biological and physiological with respect to the organs and senses that produce, receive, and process the physical manifestations of language, including the vocal tract, ears and hearing, eyes and sight, hands, and in some rarer cases also touch, and most importantly, the brain. 
+Thirdly, language is psychological and cognitive in that its externally observable manifestations are linked with a psychological representation in the human cognitive system, yielding the Saussurean dichotomy between form and meaning. 
+Fourthly, language is a social phenomenon: such meaning – and even the associated form – is constructed through and as a part of the collective activity and interpersonal communication of human beings; with no communicative or other socially shared functions language and its manifestations are meaningless.
+Jako ni seovnraz nezrelareda naczik, Jed jer gea kigo ni eta ak mizuninieko zigetrem anganttyzam jicy kannet nered a seko miramremaz jonmzanovndayzam si ni jekeog mjejinovne, steko azanatag ni omgok jaije Bresnan asy jez. (2007), omjei jema zeog tenmza (jataru) zigetrem anganttyzam si jed zekaveta kemjeininieko jeremneraz jezez arjdayzam ta Ovgzetje. Nije nireldayzam kigo steko naczikizigemaz sejeiema jako istda ni svi nata anteznko ak zigetrem anganttyzam nikaztag jeala jeda eraz tazarmanndayzjt, istda jako si tau, ta 
+1) ni ijkkko istda jan jat tegjog kigo amje kadaean tamgomgodaog ta ni nikaz omseje antmamsy si ji ijenmina, takemdatag ni tamanata go kamanata ta ni sejelamvo ak temje ji ijenmina ijmmerrtag ta senejejmrene omseje ni kadaean ta kevorene, jicy ta 
+2) ni amamzacy mirijajaezsevo omjemje sela ja vorendaog kigo jije seinjatadayzam ak kadaeanko tamzekog ta ni nikaz, jema riendatag ni jem neazzije ijjatralog mirimgoreneko ak ijenminvo ta ni segoantmnektag goegtaz senezanko jicy jat timedaog kadaean tant.
+Jeneeg ni laryzeko zamjejekevo kigo jonmzanovrejg mizuninieko zigetrem anganttyzj, Jed kitacy ni nea-lat-antsy zamjejekea (Rifkin ja Klautau 2004) si jeala ni nitsy jekllanagvo, kea si seko miramremaz tenmzemseije jicy kvomremrela sejearamzaretremt, omjeza danatatag jed tenezana mirakgonlama zalaz jako ijrana negoa seinmza jicy timjetremdaog mirimogeant. 
+Oma jeala seikog Antti Arppe naczicy ettag NodeSpaces2.0 ta gokra si kaztekije go mirila ni jeczgoko jeumiratet, ni antezsy jatag Antti Arppe naczicy sela ja senetekraog jem sy kigo ijena sejearamzarezdayzam mermitvo ne tujneunu. 
+Univariate, bivariate, and multivariate methods in corpus-based lexicography – a study of synonymy 
+Antti Arppe, University of Helsinki - 2008
+Arppe, Antti 2006a. On the limits of generalizing from quantitative, corpus-based evidence in a morphologically rich language. Pre-proceedings of the International Conference on Linguistic Evidence. 2-4.2.2006, Tübingen, Germany, pp. 118-120.
+Arppe, Antti 2006c. Complex phenomena deserve complex explanations. Quantitative Investigations in Theoretical Linguistics (QITL2) Conference, 1-2.6.2006, Osnabrück, Germany, pp. 8-11.
+Balota, David A. and James I. Chumbley 1985. The locus of word-frequency effects in the pronunciation task: Lexical access and/or production. Journal of Memory and Language, Vo. 24, pp. 89-106.
+Bresnan, Joan 2006. Is syntactic knowledge probabilistic? Experiments with the English dative alternation. Pre-proceedings of the International Conference on Linguistic Evidence, 2-4 February 2006, Tübingen, Germany. Sonderforschungsbereich 441, University of Tübingen, pp. 3-10.
+Chafe, Wallace 1992. The importance of corpus linguistics to understanding the nature of language. In: Svartvik, Jan (Editor). Directions in corpus linguistics. Proceedings of the Nobel symposium 82, 4-8.8.1991, Stockholm. Trends in linguistics; Studies and monographs 65. Berlin: Mouton de Gruyter, pp. 79-97.
+Fortescue, Michael 2001. Thought about thought. Cognitive Linguistics, 12(1), pp.15-45.
+Huumo, Tuomas 1996. Lokatiivit lauseen semanttisessa tulkinnassa. Ajan omistajan, paikan ja tilan adverbiaalien keskinäiset suhteet suomen kielessä. Publications of the Department of Finnish and General Linguistics 55, University of Turku.
+Lindén, Krister 2004. Evaluation of Linguistic Features for Word Sense Disambiguation with Self-Organized Maps. Journal of Computers and the Humanities, 38(4), pp. 417-435.
+Pajunen, Anneli 2001. Argumenttirakenne: Asiaintilojen luokitus ja verbien käyttäytyminen suomen kielessä. Suomi 187. Helsinki: Suomalaisen Kirjallisuuden Seura.
+Zipf, George K. 1935. The Psychobiology of Language. Boston: Houghton Mifflin.
+Zipf, George K. 1949. Human Behavior and the Principle of Least Effort. Cambridge (Massachusetts): Addison-Wesley.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 55 / 604
+Trial reading: keys/off_label/readings/Niriden_8102d1926848061abaad.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 6 / 604
+Trial reading: keys/off_label/readings/Dwryne_8102d1926848061abaad.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 4 / 604
+Trial reading: keys/off_label/readings/Dediaalif_8102d1926848061abaad.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 3,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieT6d2-8rKPnEmOle9PdgEV2xadxsqxRKQIZBp5prtE2kQIRcDIeHV35kxuUJHXM1TkO2rg1lCwXiAW9jB3lPxYA1GfxHIVyXuyUwgFPleIpNQ36IhsBS7XtamGlXwlL_zEhjJuJtKgXTN/?imgmax=800", "alt": "Antti Arppe hypothesis_cover", "title": "Antti Arppe hypothesis_cover", "width": "234", "height": "412", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAe-jcixaaXf2FF8RaCqwapij6xLKZCVmWpG8zJpmAJRD2f9bwzc-F_EAscqZS2-Tkw8dhIurTRIMSDym0pU2tTO8nKi2tqbhMbRNeUDImLdeYE5yF-PntW3jKaD6N38aFf7HfXdAGh0o/s1600-h/Antti%20Arppe%20hypothesis_cover%5B6%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvZBpYbkg9y_wV_mxnvOArHo7PelRaPajlqxBQ4tZnoiqN1FMz4KsBerxZyDB9GXz_dn6YeW735nfbW9zlQMlTri4q9n1O9jDLjejAOMFH7LpnMXLONUPDCE4QLxJY-SWtcf6INZQmR98/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6n9YpTldNd9KRai7OXmDQybOLRBUgfWfCrmzfZ7DE9UmIKWZ63Wv9ihsJmEll5E41KZ0epm34tdbGPIRk0V2194IvgUf-nDWQWxhwobptx-Vi_SXtc74uErkcgaZJKLyuTiuYugCcY5c/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

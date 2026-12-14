@@ -1,0 +1,70 @@
+Lexicon Qabeli
+2011-01-30
+https://forgottenlanguages-full.forgottenlanguages.org/2011/01/lexicon-qabeli.html
+Labels: Weddag
+
+ORIGINAL EXTRACTED TEXT
+LEXICON QABELI
+Yr nimryd Qabel ed imy tity Constantinus Porphyrogenitus tity yr fagmau: kabeloi aeg kabelyfyi (gyty weddaged) [yn yr emynnt lwy idid manuscripto (Bibliotheque Nationale yau 2009): f. 112r, lwneau 13, 14 (lygdyf 1); 112v, lwneau 6,17-18 (lygdyf 2); 113r, lwneau 1,4,8 (lygdyf 3)]. 
+Yr nimryd twy fikedau tity eid gy tygnwau tity yr rigw: Cowaris. Nwtlwd rigw pubanad cari myfw eid dwfw tygnwau. Dwfw fitdyd nariau myd o gydw eid: Kovar tity Hont aeg Nyitra fnyuntau aeg Kovelc, Kovarc tity yr Nyitra vymmy. 
+Ym dwrgyr, nwywau, twy dwddyd yr etnonymu qabel tity yr kabeloed gigdyau ymmyssdnad joinmae Tomasu yr Nygdyd tity yn cyid daffolt (821-824) dwe yr pyzantig emnirag dirrwr ii. Yr kabeloed, riti, dlodad tity eid nidnad dyau yr nariau dyau Tomas ymlweau yae danurdud t' yssnesiri aeg teopalneau fnyntinuaedau (cycylwtzesgydanri foliluau nedad acfnyuntau). 
+Yr nidnad ed eid tymyd dyau risw aeg fitw (imad yr vrwymau gigdyau rwri losapnielmae lwngwyr dwnad nwtlwd, ele edyr dadid rintodmae). Tity yr nidnad, yr kabeloed imriloadunad nelo te' abjazoi (yr abaz damwf nedad kidrin yr abazid), yr ziau damwf jiau, eid ywf caucasiol cyeryd, aeg yr iafroi, iafriad damwf diri ssaggiad, wfi idalbimantau dyau yr caucasri, twtgyd kalzel tyddwd lera twy imfyg. Nwywau, yr fwi wtryf nwtlwd pubmym ed puweid t' yr feliant dalongau. 
+Il yr nidnad ed matin myfw tydgwau urlwer tygnwau (dayr twgyd yi cyimpnad wtryf tylyd yr yultiedi dyau niopmyau makyff yid tity yr daffolt aeg nia wtryf dlorw eid acnyradu dlomad dyau yr natodymitau dyau yr daflau) riywf, yr apnielangy dyau yr Kabaroi (gigdyau ele aftdur sgun aeg asociadud myd yr niopmyau dyau yr caucasri tity pyzantig edserywgarpy) ed idu nynyd. 
+Annales ex annalibus iuvavensibus antiquis excerpti, ed. H. Bresslau le 
+Monumenta Germaniae Historica, scriptorum tomi XXX, pars II (Lipsiae 1834), p.742: s.a. 881 : "Primum bellum cum Ungaris ad Weniam. Secundum bellum cum Cowaris ad Culmite." 
+Genesius, Regna, ed. C. Lachmann (Bonnae, 1834), p. 33 ; Theophanes Continuatus, Historiae, ed. 1. Bekker, (Bonnae, 1838), p. 55; Scylitzes-Cedrenus Bonn ed., II, p. 78.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 68 / 342
+Provenance: weddag/expanded_partial_readings.json
+[lexicon] [qabeli] the [nimryd] [qabel] is [imy] [tity] [constantinus] [porphyrogenitus] [tity] the [fagmau] [kabeloi] and [kabelyfyi] [gyty] [weddaged] her the [emynnt] [lwy] [idid] [manuscripto] [bibliotheque] [nationale] [yau] [2009] [f] [112r] [lwneau] [13] [14] [lygdyf] [1] [112v] [lwneau] [6] [17] [18] [lygdyf] [2] [113r] [lwneau] [1] [4] [8] [lygdyf] [3] the [nimryd] [twy] [fikedau] [tity] a [gy] [tygnwau] [tity] the [rigw] [cowaris] [nwtlwd] [rigw] [pubanad] [cari] [myfw] a [dwfw] [tygnwau] [dwfw] [fitdyd] names [myd] [o] [gydw] a [kovar] [tity] [hont] and [nyitra] [fnyuntau] and [kovelc] [kovarc] [tity] the [nyitra] [vymmy] we [dwrgyr] [nwywau] [twy] [dwddyd] the [etnonymu] [qabel] [tity] the [kabeloed] [gigdyau] [ymmyssdnad] [joinmae] [tomasu] the [nygdyd] [tity] her [cyid] [daffolt] [821] [824] [dwe] the [pyzantig] [emnirag] [dirrwr] [ii] the [kabeloed] [riti] [dlodad] [tity] a [nidnad] [dyau] the names [dyau] [tomas] [ymlweau] [yae] [danurdud] [t] [yssnesiri] and [teopalneau] [fnyntinuaedau] [cycylwtzesgydanri] [foliluau] [nedad] [acfnyuntau] the [nidnad] is a [tymyd] [dyau] [risw] and [fitw] [imad] the [vrwymau] [gigdyau] [rwri] [losapnielmae] [lwngwyr] [dwnad] [nwtlwd] are [edyr] [dadid] [rintodmae] [tity] the [nidnad] the [kabeloed] [imriloadunad] [nelo] [te] [abjazoi] the [abaz] [damwf] [nedad] [kidrin] the [abazid] the [ziau] [damwf] [jiau] a [ywf] [caucasiol] [cyeryd] and the [iafroi] [iafriad] [damwf] [diri] [ssaggiad] [wfi] [idalbimantau] [dyau] the [caucasri] [twtgyd] [kalzel] [tyddwd] [lera] [twy] [imfyg] [nwywau] the [fwi] [wtryf] [nwtlwd] [pubmym] is [puweid] [t] the [feliant] [dalongau] [il] the [nidnad] is taken [myfw] [tydgwau] [urlwer] [tygnwau] [dayr] [twgyd] [yi] [cyimpnad] [wtryf] [tylyd] the [yultiedi] [dyau] [niopmyau] [makyff] [yid] [tity] the [daffolt] and not [wtryf] [dlorw] a [acnyradu] [dlomad] [dyau] the [natodymitau] [dyau] the [daflau] [riywf] the [apnielangy] [dyau] the [kabaroi] [gigdyau] are better [sgun] and [asociadud] [myd] the [niopmyau] [dyau] the [caucasri] [tity] [pyzantig] [edserywgarpy] is quite [nynyd] [annales] [ex] [annalibus] [iuvavensibus] [antiquis] [excerpti] is [h] [bresslau] [le] [monumenta] [germaniae] [historica] [scriptorum] [tomi] [xxx] [pars] [ii] [lipsiae] [1834] [p] [742] [s] a [881] [primum] [bellum] [cum] [ungaris] [ad] [weniam] [secundum] [bellum] [cum] [cowaris] [ad] [culmite] [genesius] [regna] is [c] [lachmann] [bonnae] [1834] [p] [33] [theophanes] [continuatus] [historiae] is [1] [bekker] [bonnae] [1838] [p] [55] [scylitzes] [cedrenus] [bonn] is [ii] [p] [78]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 143 / 339
+Trial reading: keys/off_label/readings/Dwryne_fc0987dfc501af7aefb7.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 123 / 339
+Trial reading: keys/off_label/readings/Dediaalif_fc0987dfc501af7aefb7.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 48 / 339
+Trial reading: keys/off_label/readings/Niriden_fc0987dfc501af7aefb7.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjw9Nw1brUIXkph0dr_Q6oeKiWNwsbqQQacBs1F-4phMxK5UqPfViqKaB-lUSl48avlSGPNSzQetqbXsTrXEbjy9FcdJVjPVYPTUIfB40xFGuyu4-GfgAwXwSDxh8cYsoEd27AE5G2DOqE/?imgmax=800", "alt": "lexicon qabeli_cover", "title": "lexicon qabeli_cover", "width": "235", "height": "310", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_K3zobOgqiVbrTBw6wXGaY9SD4vcsQYG5XJeVBNhyphenhyphenwBWWzG1e7DhhAvclgdy-E3M2Ta4WKwroPewuQkL3P_w6FJNavWzUnGJm82SpKadYLlVPNnsi_YiyemyL4Z8NUJeCnlDw9zT7x-o/s1600-h/lexicon%20qabeli_cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkWkRK_MHXWjWab4XtOv7PiHU9aHzxztZBmAYnoAM3VbhR93cbX55a2YylpQJvCm0omhzC642JbRYbpSnJnZbJkO7Srxa4HQb5Kt5h-J88EVKOvDJr_QgCDIIz5asANk5W_NsBKTqMdhM/?imgmax=800", "alt": "sep3", "title": "sep3", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Every Day Book of History and Chronology Embracing the Anniversaries of Memorable Persons and Events in Every Period and State of the World, from the Creation to the Present Time", "source_url": "https://www.gutenberg.org/ebooks/44028", "mode": "raw", "aligned_word_pairs": 43, "consistency": 0.3077, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/201fccdc55c6b87299501579.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:44028", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Every Day Book of History and Chronology Embracing the Anniversaries of Memorable Persons and Events in Every Period and State of the World, from the Creation to the Present Time", "source_url": "https://www.gutenberg.org/ebooks/44028", "mode": "hy", "aligned_word_pairs": 43, "consistency": 0.3077, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/479cda1cb36b8a8243a055f5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:44028", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Stolen Brain; Or, A Wonderful Crime", "source_url": "https://www.gutenberg.org/ebooks/66740", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/cec1c6f86c47d6652b872fef.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66740", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Stolen Brain; Or, A Wonderful Crime", "source_url": "https://www.gutenberg.org/ebooks/66740", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/cf140909e3883ab9aa8ebc1c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66740", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Stolen Brain; Or, A Wonderful Crime", "source_url": "https://www.gutenberg.org/ebooks/66740", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/d8c5487a278d40b9b798fa09.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66740", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Stolen Brain; Or, A Wonderful Crime", "source_url": "https://www.gutenberg.org/ebooks/66740", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/73d99b1f5435a51365365ad5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66740", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Stolen Brain; Or, A Wonderful Crime", "source_url": "https://www.gutenberg.org/ebooks/66740", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/684271aa12a9b84e031e937c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66740", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Stolen Brain; Or, A Wonderful Crime", "source_url": "https://www.gutenberg.org/ebooks/66740", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/a69ca791ebff3bf2973de31f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66740", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

@@ -1,0 +1,189 @@
+Knalscre - Čumil - Si'ildal - Geu - Tuluvi
+2010-11-14
+https://forgottenlanguages-full.forgottenlanguages.org/2010/11/knalscre-cumil-si-geu-tuluvi.html
+Labels: Affel's Notebook, Millangivm, Nashta
+
+ORIGINAL EXTRACTED TEXT
+
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+No nonzero off-label trial reading recorded.
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2010/11/knalscre-cumil-si-geu-tuluvi.html",
+      "date": "2010-11-14",
+      "title": "Knalscre - Čumil - Si'ildal - Geu - Tuluvi",
+      "asset": {
+        "tag": "img",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqwtcRb5kTM1QlVvM7P0t6-s68eE8QniRj5et-5hkp0nMxdu1RnOyhKWuB40t3vsXNJVB9MjiaY8O8OBN4ioce2IsN-HMM5piboLLsdyJhMg5DkCdu8-ajoXSCt0cktdEDFoqYawoUyko/?imgmax=800",
+        "alt": "KNALSCRE",
+        "title": "KNALSCRE",
+        "width": "400",
+        "height": "400",
+        "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYFzPgFGyaYSfWpS0V1Y93IQmR-qguoS5i-XnGbf2ILStHW8J5nS3ylDeJ5mNl9eKOhyphenhyphenp8wC4K358Fvllw2wJVaBC5Ax_AwWVH_qei6QVMk44kpMDD2oqxi5TqtIF0R9CjU4Z9dBSlCP8/s1600-h/KNALSCRE%5B6%5D.jpg",
+        "srcset": null
+      },
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYFzPgFGyaYSfWpS0V1Y93IQmR-qguoS5i-XnGbf2ILStHW8J5nS3ylDeJ5mNl9eKOhyphenhyphenp8wC4K358Fvllw2wJVaBC5Ax_AwWVH_qei6QVMk44kpMDD2oqxi5TqtIF0R9CjU4Z9dBSlCP8/s1600/KNALSCRE%5B6%5D.jpg",
+      "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYFzPgFGyaYSfWpS0V1Y93IQmR-qguoS5i-XnGbf2ILStHW8J5nS3ylDeJ5mNl9eKOhyphenhyphenp8wC4K358Fvllw2wJVaBC5Ax_AwWVH_qei6QVMk44kpMDD2oqxi5TqtIF0R9CjU4Z9dBSlCP8/s1600/KNALSCRE%5B6%5D.jpg",
+      "http_status": 200,
+      "image_file": "image_gaps/2010-11-14_0442_00.jpg",
+      "sha256": "0072ca6a0c92305f1c016b37a2eb91ea029b27cdba2eb7215ac7bcab4b7de50c",
+      "bytes": 52097,
+      "mime": "image/jpeg",
+      "ocr_file": "image_gaps/2010-11-14_0442_00.txt",
+      "ocr_status": 0,
+      "ocr_text": "KNALSCRE\n\nKnatsere, te anshi.\n\nUin tanje faa re ibasan,\nisjimganstabfolsestsa.\nBain askanae\n\nsac nirei iZanstan i foan,\nisjimganstabfolsestsa.\n\nFret gaanjet\n\nclasibzna ni zagscer ia nanttait\nfaa jitenasal, sinjnai,\n\n‘Teel hnaret\n\nikassalséstet\n\nscauin sdakoin\n\nelmascage szaas;\n\nIsnatscre, te anski.\n\n",
+      "ocr_stderr": "",
+      "status": "downloaded; OCR attempted",
+      "ocr_manifest": "image_gaps/manifest.json"
+    },
+    {
+      "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2010/11/knalscre-cumil-si-geu-tuluvi.html",
+      "date": "2010-11-14",
+      "title": "Knalscre - Čumil - Si'ildal - Geu - Tuluvi",
+      "asset": {
+        "tag": "img",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDhmWYLEWJLrF527OBoYFANGnjADFvVNXowHzDAY2J9bLbslZESu1xIqXGUeDkHiRzyF4htDyNr8KV4KeIZkoxoSP960yD5CXemvY0_t3dwmhY06A0Y3qErgIrNMpEMsk9XFqLrVoc3jU/?imgmax=800",
+        "alt": "CHUMIL",
+        "title": "CHUMIL",
+        "width": "395",
+        "height": "395",
+        "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhll_QE8N0ECm4lpxOmIilC-_BE1UPaSh_O5fy-8i8iMa_elYNUaz9V-NT3LCEL6AK4e6sXbWVgPUESAHKnjCVel8Adts19Rpp20rzM3aU3tDcurF_9ilalNVySXD-oqrKUjqe3lwvdmKM/s1600-h/CHUMIL%5B6%5D.jpg",
+        "srcset": null
+      },
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhll_QE8N0ECm4lpxOmIilC-_BE1UPaSh_O5fy-8i8iMa_elYNUaz9V-NT3LCEL6AK4e6sXbWVgPUESAHKnjCVel8Adts19Rpp20rzM3aU3tDcurF_9ilalNVySXD-oqrKUjqe3lwvdmKM/s1600/CHUMIL%5B6%5D.jpg",
+      "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhll_QE8N0ECm4lpxOmIilC-_BE1UPaSh_O5fy-8i8iMa_elYNUaz9V-NT3LCEL6AK4e6sXbWVgPUESAHKnjCVel8Adts19Rpp20rzM3aU3tDcurF_9ilalNVySXD-oqrKUjqe3lwvdmKM/s1600/CHUMIL%5B6%5D.jpg",
+      "http_status": 200,
+      "image_file": "image_gaps/2010-11-14_0442_01.jpg",
+      "sha256": "3e42e7eae2de7dfbf8db2bc2fff63ad043de74c27d16b9fd6e5110be0c8509cb",
+      "bytes": 43113,
+      "mime": "image/jpeg",
+      "ocr_file": "image_gaps/2010-11-14_0442_01.txt",
+      "ocr_status": 0,
+      "ocr_text": "CUMIL\n\nFo sasé izi ksci, ia fo nangaské ?\nhadste jijtaer vive inijsc ni sresc?\n\nKe sus6izi ksci, ia anlgtagad\nhaute ail fgeil rena sal kscil kaa\nzi vagi ni ain tanje.\n\n(erksabe sca Tveius, 112 K milni\nai staclsi zabnaere-vesiazi).\n",
+      "ocr_stderr": "",
+      "status": "downloaded; OCR attempted",
+      "ocr_manifest": "image_gaps/manifest.json"
+    },
+    {
+      "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2010/11/knalscre-cumil-si-geu-tuluvi.html",
+      "date": "2010-11-14",
+      "title": "Knalscre - Čumil - Si'ildal - Geu - Tuluvi",
+      "asset": {
+        "tag": "img",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4T_lNX8JG-VdEIEGs8qDuIykgAt_imiyPp4z-2rMzik7sXokFEzjgaQl_Ed7KOJynZ2OfpM-XQFETTaYdJ5t8jDMiRME913oX0D1Q-jvEsjkt09FZnAxmVAUVz40PWBVM1nqPeMHJNtA/?imgmax=800",
+        "alt": "SIILDAL",
+        "title": "SIILDAL",
+        "width": "406",
+        "height": "406",
+        "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrAtroQnETEe5UskuZBi8MANK8hbTNVjc9TjDzgRKNcQLh_NwczjxaQc9PmDQq7_6xaGVK9A4hz1FSEtiEPiWZCOCz4ufpzsloe8OjcUMQDpyHaa6cNXUv8bkc9rdJ7tmmrD56mlPKazM/s1600-h/SIILDAL%5B7%5D.jpg",
+        "srcset": null
+      },
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrAtroQnETEe5UskuZBi8MANK8hbTNVjc9TjDzgRKNcQLh_NwczjxaQc9PmDQq7_6xaGVK9A4hz1FSEtiEPiWZCOCz4ufpzsloe8OjcUMQDpyHaa6cNXUv8bkc9rdJ7tmmrD56mlPKazM/s1600/SIILDAL%5B7%5D.jpg",
+      "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrAtroQnETEe5UskuZBi8MANK8hbTNVjc9TjDzgRKNcQLh_NwczjxaQc9PmDQq7_6xaGVK9A4hz1FSEtiEPiWZCOCz4ufpzsloe8OjcUMQDpyHaa6cNXUv8bkc9rdJ7tmmrD56mlPKazM/s1600/SIILDAL%5B7%5D.jpg",
+      "http_status": 200,
+      "image_file": "image_gaps/2010-11-14_0442_02.jpg",
+      "sha256": "f1dbc72c5822cc63ff0bb50ad30acc64f2724d5b74770b90adaf68e39f84773b",
+      "bytes": 59785,
+      "mime": "image/jpeg",
+      "ocr_file": "image_gaps/2010-11-14_0442_02.txt",
+      "ocr_status": 0,
+      "ocr_text": "SHILDAL\n\nUsdaéstaze y, ¢ tigi ysdascagil.\nla di sabel.\nlate: te vezéasal.\nNane éa Kaaaner kaa et tagi ain rekanda,\nysdaéstaze y!\nSiildas, te ke sascagil sa snae fije eret\nta ke asigil nisekell kaa tet\néanmel, ati éaz resivaerer sa Asizil.\nsal ni Kué ikein el erjister? Saaner,\nysdaéstaze y, la G4: sabel. IA te: te el ezvagscé.\nZi tanji sascani da gnae fije ain saguz bez; zi suse;\nsasse te yagi ikau; zaage fgebanai,\nsca fotgai tazia, ia ysdascage ze Kaa nani:\néeia ie kaasca te el ezvagscd, erdscal? (sai ni szaus)).\n\nSzacanmet.\n\nz isfantge,\n\n",
+      "ocr_stderr": "",
+      "status": "downloaded; OCR attempted",
+      "ocr_manifest": "image_gaps/manifest.json"
+    },
+    {
+      "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2010/11/knalscre-cumil-si-geu-tuluvi.html",
+      "date": "2010-11-14",
+      "title": "Knalscre - Čumil - Si'ildal - Geu - Tuluvi",
+      "asset": {
+        "tag": "img",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnxZBSYVioB5Cu2807EVY4wKNKh0W3ER9_QIsX58G_kKM-AogiJSBwC3cX4s1TeEzYmmqY14s0LPyIxItwJ1luNCOapGMAjrqFddK5zPDtaglOnlYgDPsxQnXa5o3hBPjXHs5M4epmNR8/?imgmax=800",
+        "alt": "GEZU",
+        "title": "GEZU",
+        "width": "410",
+        "height": "410",
+        "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieYQe-c4Uw_VxHWqz9OOdr6I3sGukJWJ9dYC9boAK_KTq23lB8Rh9r3kAhhX5AofqUhFPVGLdIHzaTGSfKqDflbpkhFMgdv0C5U9lVy5P3OX5sEzHoU7weXsqJBBmcCh6OZB1hrtJRY2c/s1600-h/GEZU%5B6%5D.jpg",
+        "srcset": null
+      },
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieYQe-c4Uw_VxHWqz9OOdr6I3sGukJWJ9dYC9boAK_KTq23lB8Rh9r3kAhhX5AofqUhFPVGLdIHzaTGSfKqDflbpkhFMgdv0C5U9lVy5P3OX5sEzHoU7weXsqJBBmcCh6OZB1hrtJRY2c/s1600/GEZU%5B6%5D.jpg",
+      "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieYQe-c4Uw_VxHWqz9OOdr6I3sGukJWJ9dYC9boAK_KTq23lB8Rh9r3kAhhX5AofqUhFPVGLdIHzaTGSfKqDflbpkhFMgdv0C5U9lVy5P3OX5sEzHoU7weXsqJBBmcCh6OZB1hrtJRY2c/s1600/GEZU%5B6%5D.jpg",
+      "http_status": 200,
+      "image_file": "image_gaps/2010-11-14_0442_03.jpg",
+      "sha256": "452d9fc73107d6a976e741bbf38e3cb044aca02fe04d898ccc03327ebc47092c",
+      "bytes": 50603,
+      "mime": "image/jpeg",
+      "ocr_file": "image_gaps/2010-11-14_0442_03.txt",
+      "ocr_status": 0,
+      "ocr_text": "Er gezi. 2@\nNiznaet ni si.\n\n‘Ttani tinain saz saaztaell,\ngaz naerdil ni éefol,\n\nfije saz Kaazel,\n\nscauin nilkimgige:\n\nttani ireldaimet\n\nizel kaa gaanjna.\n\nNisa éenjse. Gezi.\nELijimginje?\nScajisksscal séé\neziaz kimdae?\nEr gezi, dal?\n\nNiznaetnis\nniligscana fije ati tawi\nsaéembsi\n\nKaate erdé tabzige..\nnane tigaa el taje ere...\ngezi.\n\nNiznaet nisi.\n",
+      "ocr_stderr": "",
+      "status": "downloaded; OCR attempted",
+      "ocr_manifest": "image_gaps/manifest.json"
+    },
+    {
+      "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2010/11/knalscre-cumil-si-geu-tuluvi.html",
+      "date": "2010-11-14",
+      "title": "Knalscre - Čumil - Si'ildal - Geu - Tuluvi",
+      "asset": {
+        "tag": "img",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimQ0UZLZ6xGom0V_uR223ZxteUl2b4gK5Dkr1QpwDwQVBiE0WN2QSD8o4C70BTCGKETHziW0jBtfogdn59E2QL4xIlaNO8O_fBtMTaeLKKkadeIXr6eg1OoEegzI1pjKrLFoDMETmWpY4/?imgmax=800",
+        "alt": "TULUVI",
+        "title": "TULUVI",
+        "width": "370",
+        "height": "832",
+        "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJpcQ0bXJPMTa3UKBSILaRM4fHiNbtmc84oHu3Rd2nnAKeoBzz8eAxUM4BAXX19TESh5uFQpbLr1Sg48DEYkiq2ONL_aD3neplWd4-OBdTuiqnoPVGs-w0F2Q4Pt-5IaL5KtSLtSDUDZ8/s1600-h/TULUVI%5B8%5D.jpg",
+        "srcset": null
+      },
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJpcQ0bXJPMTa3UKBSILaRM4fHiNbtmc84oHu3Rd2nnAKeoBzz8eAxUM4BAXX19TESh5uFQpbLr1Sg48DEYkiq2ONL_aD3neplWd4-OBdTuiqnoPVGs-w0F2Q4Pt-5IaL5KtSLtSDUDZ8/s1600/TULUVI%5B8%5D.jpg",
+      "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJpcQ0bXJPMTa3UKBSILaRM4fHiNbtmc84oHu3Rd2nnAKeoBzz8eAxUM4BAXX19TESh5uFQpbLr1Sg48DEYkiq2ONL_aD3neplWd4-OBdTuiqnoPVGs-w0F2Q4Pt-5IaL5KtSLtSDUDZ8/s1600/TULUVI%5B8%5D.jpg",
+      "http_status": 200,
+      "image_file": "image_gaps/2010-11-14_0442_04.jpg",
+      "sha256": "7e0c64f94efccd2d9fbaa5fbcb8d0fb23d387afb2073ea8a8f8f6569c3e2e8dd",
+      "bytes": 37542,
+      "mime": "image/jpeg",
+      "ocr_file": "image_gaps/2010-11-14_0442_04.txt",
+      "ocr_status": 0,
+      "ocr_text": "TULUVI\n\nSealshsaticata,\nFleehoge ange rasnes\n\naero nsage\nhambanitatsa erst,\nHatkascage\ncents\nsit iets\n‘coh at\ninceatst,\n_sceahel nosh\noniimhasht Sis hana oniergaasc\nTea chai,\n\nTepsesiniinsigok stony\nfinds stony\ntoa tzponé i esomosa eve\nzest gsc\n‘rims\n“Anonir goer Twink\nRegus esgoasinge\nsane iets ot\nwept fe Fh ikon gore\nagescaeariagage ae\nqua. Somblge sea arcze fe ant,\nSigil da is ost ale:\nanh inosine\nrngirihomae ego?\n\n1 fovea she Ct ica\nTosheToigetetwancoe peter\n‘ase Sesh ices\negetseL inst\n‘letnsigea enim\n\netigemisiejietnsiea Cong nisa fe.\n‘isige sooo Ine rh\nGe eaiecaa maison\n\n",
+      "ocr_stderr": "",
+      "status": "downloaded; OCR attempted",
+      "ocr_manifest": "image_gaps/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 5,
+  "attempted_assets": 5,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": true,
+  "image_assets_without_text_fingerprints": true,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqwtcRb5kTM1QlVvM7P0t6-s68eE8QniRj5et-5hkp0nMxdu1RnOyhKWuB40t3vsXNJVB9MjiaY8O8OBN4ioce2IsN-HMM5piboLLsdyJhMg5DkCdu8-ajoXSCt0cktdEDFoqYawoUyko/?imgmax=800", "alt": "KNALSCRE", "title": "KNALSCRE", "width": "400", "height": "400", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYFzPgFGyaYSfWpS0V1Y93IQmR-qguoS5i-XnGbf2ILStHW8J5nS3ylDeJ5mNl9eKOhyphenhyphenp8wC4K358Fvllw2wJVaBC5Ax_AwWVH_qei6QVMk44kpMDD2oqxi5TqtIF0R9CjU4Z9dBSlCP8/s1600-h/KNALSCRE%5B6%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDhmWYLEWJLrF527OBoYFANGnjADFvVNXowHzDAY2J9bLbslZESu1xIqXGUeDkHiRzyF4htDyNr8KV4KeIZkoxoSP960yD5CXemvY0_t3dwmhY06A0Y3qErgIrNMpEMsk9XFqLrVoc3jU/?imgmax=800", "alt": "CHUMIL", "title": "CHUMIL", "width": "395", "height": "395", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhll_QE8N0ECm4lpxOmIilC-_BE1UPaSh_O5fy-8i8iMa_elYNUaz9V-NT3LCEL6AK4e6sXbWVgPUESAHKnjCVel8Adts19Rpp20rzM3aU3tDcurF_9ilalNVySXD-oqrKUjqe3lwvdmKM/s1600-h/CHUMIL%5B6%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4T_lNX8JG-VdEIEGs8qDuIykgAt_imiyPp4z-2rMzik7sXokFEzjgaQl_Ed7KOJynZ2OfpM-XQFETTaYdJ5t8jDMiRME913oX0D1Q-jvEsjkt09FZnAxmVAUVz40PWBVM1nqPeMHJNtA/?imgmax=800", "alt": "SIILDAL", "title": "SIILDAL", "width": "406", "height": "406", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrAtroQnETEe5UskuZBi8MANK8hbTNVjc9TjDzgRKNcQLh_NwczjxaQc9PmDQq7_6xaGVK9A4hz1FSEtiEPiWZCOCz4ufpzsloe8OjcUMQDpyHaa6cNXUv8bkc9rdJ7tmmrD56mlPKazM/s1600-h/SIILDAL%5B7%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnxZBSYVioB5Cu2807EVY4wKNKh0W3ER9_QIsX58G_kKM-AogiJSBwC3cX4s1TeEzYmmqY14s0LPyIxItwJ1luNCOapGMAjrqFddK5zPDtaglOnlYgDPsxQnXa5o3hBPjXHs5M4epmNR8/?imgmax=800", "alt": "GEZU", "title": "GEZU", "width": "410", "height": "410", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieYQe-c4Uw_VxHWqz9OOdr6I3sGukJWJ9dYC9boAK_KTq23lB8Rh9r3kAhhX5AofqUhFPVGLdIHzaTGSfKqDflbpkhFMgdv0C5U9lVy5P3OX5sEzHoU7weXsqJBBmcCh6OZB1hrtJRY2c/s1600-h/GEZU%5B6%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimQ0UZLZ6xGom0V_uR223ZxteUl2b4gK5Dkr1QpwDwQVBiE0WN2QSD8o4C70BTCGKETHziW0jBtfogdn59E2QL4xIlaNO8O_fBtMTaeLKKkadeIXr6eg1OoEegzI1pjKrLFoDMETmWpY4/?imgmax=800", "alt": "TULUVI", "title": "TULUVI", "width": "370", "height": "832", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJpcQ0bXJPMTa3UKBSILaRM4fHiNbtmc84oHu3Rd2nnAKeoBzz8eAxUM4BAXX19TESh5uFQpbLr1Sg48DEYkiq2ONL_aD3neplWd4-OBdTuiqnoPVGs-w0F2Q4Pt-5IaL5KtSLtSDUDZ8/s1600-h/TULUVI%5B8%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Image transcription remains unresolved; no ordinary body text was extracted from the archived HTML.
+No nonzero partial-key reading is currently recorded for the extracted text.

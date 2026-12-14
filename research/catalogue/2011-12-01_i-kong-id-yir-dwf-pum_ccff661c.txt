@@ -1,0 +1,93 @@
+I kong id Yir Dwf Pum
+2011-12-01
+https://forgottenlanguages-full.forgottenlanguages.org/2011/11/i-kong-id-yir-dwf-pum.html
+Labels: Niriden
+
+ORIGINAL EXTRACTED TEXT
+Ler vele ud Kong ynir altdu ud ynri cykon dogdur, id alnir danid, ynlkaman wyfyld tririn neir ud Yir dwf pum, va alnir altdu cyuy ald kongdak, tyri pagaig av i yiel, cykumyn eeradun ald dogdur. Nun ud rirkveld yika tinri id trimae, rin niman kyfyld doud etdu, gydw i yiel fir ut opp im id ywng im, id ie velet kraftd til pagai im av. Ler vele ymtid ewman elmklokig til dasysn ymys ie pagaimae i yiel av. 
+Len Enenzi widf, id i Kong dwf ywfwd vele zet til elmklok alnir. Ynn ie zeegnyffmae alnir i pum, alnir danid, 'Velfag, talt dwf nityff, EG yndun Eg kanud doud esgyd.' Gigyr ie sysnyn alnir i ene, id alnir tisysnud til ew, rin eek plodan alnir sysnyn i pum, alnir cyok aldelvir id pagaimae aldelvir, cyasysnig yma i dumae, 'Lod du dasysn rig doud talt? Eg cyunudan du intin pagaig yidelvir, rin Eg enm neet.' 
+Id gigyr alnir widf, op tilys alnir altdu tririn neir i pum. Rin i jong insgyff alnir vele nur faggiynnig til pagai aldelvir yma i tid id i Kong vele oblwsysd til giynn alnir ald dogdur.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+Popular Tales from the Norse — The King and the Ant’s Tree (Ananzi appendix)
+Status: source_identified_partial_key_reading
+Source: https://www.gutenberg.org/ebooks/8933
+Evidence: keys/reviewed_connections/ccff661c173b20beacd8.json
+Reading: keys/Niriden/2011_11_i-kong-id-yir-dwf-pum_reading.txt
+
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Niriden; known tokens 179 / 192
+Provenance: keys/Niriden/readings.json
+Reading file: keys/Niriden/2011_11_i-kong-id-yir-dwf-pum_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 34 / 192
+Trial reading: keys/off_label/readings/Dediaalif_ccff661c173b20beacd8.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 30 / 192
+Trial reading: keys/off_label/readings/Dwryne_ccff661c173b20beacd8.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Apologia pro vita sua", "source_url": "https://www.gutenberg.org/ebooks/19690", "mode": "raw", "aligned_word_pairs": 60, "consistency": 0.4615, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/47e015c9bae6ed7132ff1e62.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:19690", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Apologia pro vita sua", "source_url": "https://www.gutenberg.org/ebooks/19690", "mode": "hy", "aligned_word_pairs": 60, "consistency": 0.4615, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/b3d60a90f5c9f25dc472f1b5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:19690", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark", "source_url": "https://www.gutenberg.org/ebooks/3529", "mode": "raw", "aligned_word_pairs": 55, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/0d4a7623dc650233fc6a5f76.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3529", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark", "source_url": "https://www.gutenberg.org/ebooks/3529", "mode": "hy", "aligned_word_pairs": 55, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/573cdcc4e7cb621612246477.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3529", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Round-about Rambles in Lands of Fact and Fancy", "source_url": "https://www.gutenberg.org/ebooks/17582", "mode": "omit_a_an:raw", "aligned_word_pairs": 48, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/0f1b0b8c76743ebc7a5bb89e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:17582", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Round-about Rambles in Lands of Fact and Fancy", "source_url": "https://www.gutenberg.org/ebooks/17582", "mode": "omit_a_an:hy", "aligned_word_pairs": 48, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/1f8dc9ce44e0f66dc61290af.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:17582", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Alone", "source_url": "https://www.gutenberg.org/ebooks/46505", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.4375, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/93064d152efd824c2b249efb.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:46505", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Lydia Knight's History The First Book of the Noble Women's Lives", "source_url": "https://www.gutenberg.org/ebooks/46602", "mode": "omit_a_an:raw", "aligned_word_pairs": 46, "consistency": 0.3846, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/c9da906c661c65433ba115fd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:46602", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Lydia Knight's History The First Book of the Noble Women's Lives", "source_url": "https://www.gutenberg.org/ebooks/46602", "mode": "omit_a_an:hy", "aligned_word_pairs": 46, "consistency": 0.3846, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/9f46997a3c41b16da936d4bb.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:46602", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Red blight", "source_url": "https://www.gutenberg.org/ebooks/69684", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.4167, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/7d9ee4e27916f92821e42d7e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69684", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Indian sketches, taken during an expedition to the Pawnee tribes (Vol. 2 of 2)", "source_url": "https://www.gutenberg.org/ebooks/74957", "mode": "of", "aligned_word_pairs": 46, "consistency": 0.3889, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/bc42c0777ada415670068b76.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74957", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Indian sketches, taken during an expedition to the Pawnee tribes (Vol. 2 of 2)", "source_url": "https://www.gutenberg.org/ebooks/74957", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.3889, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/5f6b4a9884ad7155daf35279.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74957", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Indian sketches, taken during an expedition to the Pawnee tribes (Vol. 2 of 2)", "source_url": "https://www.gutenberg.org/ebooks/74957", "mode": "omit_a_an:raw", "aligned_word_pairs": 46, "consistency": 0.3889, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/6c80fabcfc2caa0d23c5def9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74957", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Indian sketches, taken during an expedition to the Pawnee tribes (Vol. 2 of 2)", "source_url": "https://www.gutenberg.org/ebooks/74957", "mode": "omit_a_an:hy", "aligned_word_pairs": 46, "consistency": 0.3889, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/8dba21d500282ab5dd9325fe.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74957", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "On art and artists", "source_url": "https://www.gutenberg.org/ebooks/76748", "mode": "omit_a_an:raw", "aligned_word_pairs": 46, "consistency": 0.4706, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/2aee7a70f486e0d3ff885058.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76748", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "On art and artists", "source_url": "https://www.gutenberg.org/ebooks/76748", "mode": "omit_a_an:hy", "aligned_word_pairs": 46, "consistency": 0.4706, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/afedbf1065721211498df7ab.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76748", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Guilty Bonds", "source_url": "https://www.gutenberg.org/ebooks/41456", "mode": "hy", "aligned_word_pairs": 44, "consistency": 0.3571, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/b67c537cb89decfef7c16fcb.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:41456", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Guilty Bonds", "source_url": "https://www.gutenberg.org/ebooks/41456", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 0.3571, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/8237596db3568b53e58107e6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:41456", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Mason-Wasps", "source_url": "https://www.gutenberg.org/ebooks/66854", "mode": "omit_a_an:raw", "aligned_word_pairs": 44, "consistency": 0.4, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/a21c7312292d1f003671c24a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66854", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Mason-Wasps", "source_url": "https://www.gutenberg.org/ebooks/66854", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 0.4, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/a402c0e0e3c298fdf5473eac.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66854", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Complete Project Gutenberg John Galsworthy Works", "source_url": "https://www.gutenberg.org/ebooks/3254", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/3ae52e91ed5d903e46166dab.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3254", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Complete Project Gutenberg John Galsworthy Works", "source_url": "https://www.gutenberg.org/ebooks/3254", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/b7979251fb390b91b41e649f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3254", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Dab Kinzer: A Story of a Growing Boy", "source_url": "https://www.gutenberg.org/ebooks/10340", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/c405967e51346204f1cca461.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10340", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Dab Kinzer: A Story of a Growing Boy", "source_url": "https://www.gutenberg.org/ebooks/10340", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/0b5fc7116dae72e6c6fc07ab.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10340", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Reign of William Rufus and the Accession of Henry the First, Volume 2 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/67459", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/7a016e8d983d17500337082f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67459", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The convict's child", "source_url": "https://www.gutenberg.org/ebooks/71321", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.3, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/2d7c5e8bbf14e92bbb0672b2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71321", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The convict's child", "source_url": "https://www.gutenberg.org/ebooks/71321", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.3, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/e8640d0dfc738497d47fa640.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71321", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The life and times of Selina, Countess of Huntingdon, Vol. 1 of 2", "source_url": "https://www.gutenberg.org/ebooks/77517", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/6b4b2aebd94397fb9e88846c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77517", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Partners of the tide", "source_url": "https://www.gutenberg.org/ebooks/78581", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/4c96dc51bba1f9adc9a7c74f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78581", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Partners of the tide", "source_url": "https://www.gutenberg.org/ebooks/78581", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/0cc3ec047806bf88f6c907d3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78581", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Partners of the tide", "source_url": "https://www.gutenberg.org/ebooks/78581", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/824102a3e7c83ff6d226728f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78581", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The doctor's daughter", "source_url": "https://www.gutenberg.org/ebooks/78887", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/3646612c5c9f97f4b742abc3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78887", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The doctor's daughter", "source_url": "https://www.gutenberg.org/ebooks/78887", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/c1a8343f53efdda5ea0b0002.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78887", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The doctor's daughter", "source_url": "https://www.gutenberg.org/ebooks/78887", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/1aa063676ecedbbd5e4c3820.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78887", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The doctor's daughter", "source_url": "https://www.gutenberg.org/ebooks/78887", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/8f47fe5d816e12a4ccab709a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78887", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The doctor's daughter", "source_url": "https://www.gutenberg.org/ebooks/78887", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/7da6a13cabfd19f9b531339c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78887", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The doctor's daughter", "source_url": "https://www.gutenberg.org/ebooks/78887", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/dffa631dfef0ede015bef314.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78887", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "I kong id Yir Dwf Pum", "source_url": null, "mode": null, "aligned_word_pairs": null, "consistency": null, "known_test_tokens": null, "correct_known_test": null, "evidence_file": null, "candidate_file": "keys/new_source_phrase_candidates.json", "record_id": null, "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.
+Check omissions, substitutions and boundaries between donor prose and added material; source connection is not a complete free translation.

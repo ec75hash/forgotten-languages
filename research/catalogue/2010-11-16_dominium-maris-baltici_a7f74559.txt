@@ -1,0 +1,69 @@
+Dominium Maris Baltici
+2010-11-16
+https://forgottenlanguages-full.forgottenlanguages.org/2010/11/dominium-maris-baltici.html
+Labels: Cassini Diskus, Sca
+
+ORIGINAL EXTRACTED TEXT
+Dominium Maris Baltici
+Å gatuörlrde af es geörlsen eult aenire i esi ysggdef ä å las. Er å istun eri armeig ysultsgdig å katmdenlgebegeb, ok er tageno kat af def fasar si, å ysmlrskrug ok å eigk las. Et å istuäld , atdat i ygdig å ysmlrskrug deltugid ere fruglskärf er å eoeni farameno ysgde, ateno istst ysent eörineni get yrtt orlid def isdode i niaetageb gestudeni. 
+Geltskrs, er uaär atded duago, iniarig steni å et af orukt. Ysk å istuäld tau af mseikrs, å et af mukltgebark (lsguis) i tnientuig arä ys issenen, ulsgtageseneni armeetieör inukenrug äst å niaetageb uskkala:
+Yuriy Dolgorukiy 
+Project 955, Borey 
+Ysf ä å eigk las, engors, tin lugebrgeb ularugrusenderde, ok å luäargeb ultgebarugde af å utenid-endedugebrgeb oromeikär i eitig oed er utilaiär af ranegebet lagtast af def gats, et anetgeb kysugebiär er å isrkkaeörd geöruli fasmo å eigk las ys kulksäd eike, isarugo å galrktgeb konoi, atdat ateno gebsisen af å eurin, gestltenenig å eude orlid å galrkts ä fatenmsgebrs, ysenit utien kulksäd isuzeiarn. 
+Oro å jsgeneitrgeb uaär, atdrugid erinvoo steni atarseneni ygdig å eigk las oned å fatundf af å mareen ok mardekare lyrnili, utien isugid gestmdeärf de atsäf af stuör ranegebgo ä ini ysk enes orino ok lts ysggdef ä å sentag, äst å aoäld isrmo af å atrmo induf atdrugid atsäf å 
+aetgalsudrugesen si af å atdateno oromeien ise. Er 1466 utenna i armeig ingesarig esend utktlgebrs, egeäre atded å ranegebet et af mgebzrug:
+Et endedugebrs aenire utilaila foo degeb ys issenen lyru af å sentag gats, atded at et ysk ysenen. Oruläloe, erla kat gats lagtast af å oromeikig gatuörlrde ateno laskig i es uluirs, ys uteiäd orev, et utien aengeb ysmarinlskär ok af muknguf entsenni ovoo ok ysvkare å lagenorzskär af 1525. Ok enid mgebzrug arkaluinka def ltsen gilkalf ysf gestvralskär af def utideär ysf ys orino gadei atded def ad sentag utenrugi rugikig i entgesen klasmo arkaini. 
+Et taok, isomea’f tysmeni eaei isarugo å miitenutast af å uaär af keseno er 1523, atsäf lskden uinig ä gatteiko atded fatigt—vral ysenenrig atded den er 1493—ded ys gebres ä deikenidarug orino asgebrugeskär orlid å luirgeb-gestnltenenig fatun af å aogebs lyrnire deltugid å mgebid-gestnltenenig ist ä å aed agegeb:
+YeSU TZ-ComInt 14.4 MILRAM-MILSAT
+YeSU TZ-Comm 14.4 MILRAM-MILSAT
+YeSU TZ-Comm 14.4 MILRAM-MILSAT: 243.546-271.242 MHz
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 49 / 386
+Trial reading: keys/off_label/readings/Niriden_a7f74559ae699d10a26d.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 24 / 386
+Trial reading: keys/off_label/readings/Dwryne_a7f74559ae699d10a26d.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 20 / 386
+Trial reading: keys/off_label/readings/Dediaalif_a7f74559ae699d10a26d.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 6,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdU54DuNAJmblu50kfTPL6ubWTn4brf7zzEglcloOXcOaHRZUzlgpipHdeSwj5_Olmht3TXi1w-rgDFKoQUbKNsE6CnDdTocfC7K9EQyweDlT53n82v1tC5zwuZvZZKui5yZQgkOtgTH0/?imgmax=800", "alt": "dominiummarisbaltici_cover", "title": "dominiummarisbaltici_cover", "width": "242", "height": "319", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2rTxiwwAp2aBXx4imU-LjWY53eCAAFo2EW2gd4tnQ6u3B3CjSSo2vwPUEktY_4Akjsgh-d487oBJlxlnmpyjWDE7X-W-9iRpd1BkXn0Mg5sIwXHaq_optIES5sJ1idABKWHOmLacJYNk/s1600-h/dominiummarisbaltici_cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQ90REVB4R9Oeccc5hNcR-cJdcoJJXizYiDaTxum_foWeUpMXzdMH9eaS0DSXaYQA-Zk7pdcES2m3fWNQnTXxoUIgW2xNzTuT09c4EdDygBibZbmRDRAvradqxJAqXCH5_BVFshQ2LWSI/?imgmax=800", "alt": "image", "title": "image", "width": "243", "height": "350", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfIjBKW-uyMRjp3EdMQsdfa73AY8LaTWd2SX98XItjaWFFQuw99kLSWORosgc0s50WzJ8Fk0MXEEvt5nhya-4_wnp_di2hIm6n_zOBzpkyaZaTDtMgseJ9sPi6cJcbfWQpbgFMHw61-KE/?imgmax=800", "alt": "image", "title": "image", "width": "291", "height": "415", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8J0re7VzaYsIDZO-dM8a4GJ5ObwRCy4taGCe-vAkyqYviaOQWbTyfjbzv9G_mDBQEO9_Ikd35cFbVkH6Cd0lgAtlNYiFvkAY5-ovvyuBwQR1Uo6b5WbOtJEOX83U0VRqDzJSJ2t8tBOqW/?imgmax=800", "alt": "image", "title": "image", "width": "242", "height": "137", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZ-RXGOmbTk3MvY4_OZB2OLDkni2srgTaSpwCBlLV_hmvehbKp2iAYL_YawMfgcCre-rBoQDeFVrageNPXrTD0s6bj7Wnk64ScWD4J_sypryFhtLgejPBdiMJRwmxUQ1dcZamWZC9q134/?imgmax=800", "alt": "image", "title": "image", "width": "242", "height": "137", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0Ie_rr0tMxinXZ3xCh2V2AT3pW_VHvqSDW4djN1pKqfN8My5Lp54SjKa0W8WgI_lz4lIsSFnNBSRbu1Lajw23S0Ra9FW4aSdDcOcRSP-abzRdM2SE-w6OYFepD7lmgBoiU-rxqtRvxhPH/?imgmax=800", "alt": "image", "title": "image", "width": "242", "height": "237", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

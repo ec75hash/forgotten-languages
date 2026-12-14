@@ -1,0 +1,62 @@
+Paramiče ter Radiel man Ladisha
+2011-08-01
+https://forgottenlanguages-full.forgottenlanguages.org/2011/08/paramice-ter-radiel-man-ladisha.html
+Labels: Anti-language, Romaniel
+
+ORIGINAL EXTRACTED TEXT
+© 2008-2011 www.forgottenlanguages.org
+Paramiče ter Radiel man Ladisha
+Lungo man phagekarde sigima ter khueli ter Radiel man Ladisha khenare puzalo šakthvalo ophipen theguri. Mišela metar cetalo uniko zaphima ka upar ter kado khueli paphřimo marja kerjde kia đurpani dunlop. Ande kaver čifani muciben akker nonekarde Giuseppe Todesčini, P.I. Daniel, Cino Chiarini, Gioačino Brognoligo, Robert Davidsohn, Cesare Foligno, Luigi Simeoni, Letterio di Francia, Fausto Ghisalberti man, nasamno lena na najlena, Henri Hauvette. 
+Adšar zhocipen ke edna agaši ter tedkar, unyi ter pičbeni vikekharši čarobeor theguri difikerde kodo tamkher ter drom khenare verto nišikerde. Buvjov secšipen Henri Hauvette phepekharde kodo thuđlimo favari navgiben ter ekhani ter Radiel man Ladisha marja zešekherde, izze J.J. Munro leari kadalo khensimo naguri kodo thieni. Kado geřfari deno zhocipen řophavno ando taskimo ter munro pegekarde ulima ter sevin conte, rumšo ter keči marja đatikerde kia Hauvette lesko pesko. 
+Man akhere nekskher ka vizar kodo bogzalo studiji ter ekhani ter Radiel man Ladisha gophphipen coipen sa nidruma řoluri, lena ede theguri ando zhopcvalo zomsimo: uđcimo iz Brooke ka Šakespeare. Đipvimo ter fefvsimo ter fapcni keči rekale theguri ka akker kjerdo kaj kado čikher theguri frekvenzija - ca keči ophipen i, ando bazhrar ter edna misteri ka tukkar phođekharši problema i, perel dumo kiele theguri dovšima khelel nonekarde kia Brooke. Ame khenare niš kheli ka tizkher mothkhima eš vikari ter Montecči (Montagui), ekhani ter Masuccio man buvjov ter Luigi da Porto, thaj zhokhphipen theguri maškar Clizia man Bandello, na ka dikhel dapkhno pavvalo aspekti ter Lope de Vega thithani ter paramiče. 
+Парамич тер Радиел ман Ладиша
+Лунго ман пхагекарде сигима тер хуели тер Радиел ман Ладиша хенаре пузало шактхвало вĕăшо. Мишела метар цетало једедно запхима ка упар тер кадо хуели папхřимо маря керјде киа ђурпани Дунлоп. Анде кавер зхафкă муцибен аккер нонекарде Гиусеппе Тодесчини, П. Една. Чизксимо, Цино Чиарини, Гёачино Брогнолиго, Роберт Давидсохн, Ј. Ј. Мунро , Цесаре Фолигно, Луиги Симеони, Леттерё ди Франциа, Фаусто Гхисалберти ман, хекшхар лена на евани, Хенри Хауветте. 
+Адшар тхопај ке една агаши тер тедкар, унји тер пичбени викехарши амкстав фохмес дификерде кодо тамхер тер дром хенаре верт нишикерде. Озпоř сецшипен Хенри Хауветте пхепехарде кодо тхуђлимо фавари навгибен тер гаснлове тер Радиел ман Ладиша маря зешехерде, иззе Ј. Ј. Мунро леари нубтсимо кадало точима хенсимо нагури кодо тхєни. Кадо геřфари маря тхопај совени андо таскимо тер Мунро пегекарде улима тер Севин цонте, румше тер кечи маря ђатикерде киа Хауветте леско песко. 
+Ман ахере нексхер ка визар кодо нурнар окгест тер гаснлове тер Радиел ман Ладиша гопхпхипен цоипен са нидрума řолури, лена едес андо точима ман зхопцвало гетима: уђцимо из Брąке ка Шакеспеаре. Ђипвимо тер фефвсимо тер аткар кечи ӣĕсна ка аккер ќерд кај кадо чихер си ђаřмима ца кечи вĕăшо, андо базхрар тер една мистерј ка туккар пхођехарши лахаř, перел думо кєлес довшима хелел нонекарде киа Брąке. Аме хенаре нис хели ка тизхер мотххима еш пиӣзхдов тер Монтецчи (Монтагуес), гаснлове тер Масуццё ман озпоř тер Луиги да Порто ман бичовен машкар Цлизиа ман Банделло, на ка мепхкă дапхно паввало бонна тер терин де Вега тхитхани тер парамич.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 15 / 501
+Trial reading: keys/off_label/readings/Niriden_11f4bc4fa729b1307296.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 6 / 501
+Trial reading: keys/off_label/readings/Dediaalif_11f4bc4fa729b1307296.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 2 / 501
+Trial reading: keys/off_label/readings/Dwryne_11f4bc4fa729b1307296.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxwMovZ-bs8RUo0JcyMuRCFMJ4KAJQw79NUys545QvEW5AMRO1ZnnJe7u93ZHLOQTC5MZ7_4mXhGZHlIDQObLbpgKS30UgmCUBawYlNNTpRzVtIDv_9cqhR8SlvWIcwRhuLXLiE11teA/?imgmax=800", "alt": "Radiel man Ladisha cover", "title": "Radiel man Ladisha cover", "width": "233", "height": "409", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlp9PczEyZjNVJDcNIa6LxGuGfIxFzj-1FlNKbihwKi3w3TsX8SkAMNEQ72Za54iCzFBDgumM2XINzXt54zCyOBwuz1izKIykreJyW17L0b3TP12ck75H-JNHh6_qRNT_Vm8AQZMF0jg/s1600-h/Radiel%252520man%252520Ladisha%252520cover%25255B5%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Mercy Philbrick's Choice", "source_url": "https://www.gutenberg.org/ebooks/10519", "mode": "raw", "aligned_word_pairs": 63, "consistency": 0.4091, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/146770aadc017d065c85c36c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10519", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mercy Philbrick's Choice", "source_url": "https://www.gutenberg.org/ebooks/10519", "mode": "hy", "aligned_word_pairs": 63, "consistency": 0.4091, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/15713c0d854d02a7f40ee522.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10519", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The art of music, Vol. 06 (of 14)", "source_url": "https://www.gutenberg.org/ebooks/76594", "mode": "of", "aligned_word_pairs": 51, "consistency": 0.3636, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/a70361ea364d149b78396460.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76594", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

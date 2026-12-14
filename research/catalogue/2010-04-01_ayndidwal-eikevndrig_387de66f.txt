@@ -1,0 +1,128 @@
+Ayndidwal - Eikevndrig
+2010-04-01
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/ayndidwal-eikevndrig.html
+Labels: Affel's Notebook, Affel's language, Cryptolect, Unknown
+
+ORIGINAL EXTRACTED TEXT
+Wès idda s'Belas insslíèpdion sò wòr másódiddeat iwéndiwúed dí jìrésmánd dí s'Affel máem raedd wùbao 31, ditlàd Ayndidwal raedd Affel láonslà.
+S'Belas ditlà idda lèssóng, list baslíat Eikevndrig. Y aeonid sòw s'oèslelìl máem, issa iz aplòars raedd Affel's Notebook, id wén aeon éslíéadion ladd s'Belas insslíèpdion:
+AYNDIDWAL
+La dituks zi sinfee eim la.
+Kaj za'tas yeddim fiins ditukn zi yod dituks.
+Effo eni al feidwaeervi a la fezin la.
+Effo eni la unnasin dituks zi nimu la eths Ayndidwal, tukraedd?.
+Kaj vir la fituk vir feail.
+Sompthnfis sodis zi sinfee ins tthzi enë'nfir.
+Enlaenfis a yeddim fiins soli nimu la ÿefis enë'nfir,
+sidê sinfee tthzi enë'nfirë' a la... tukraedd?
+A yad maz effa ain ikelemridwalmu,
+isar la hasuä'ion osrusid,
+sontuknzië' effa zi esä's nime.
+Kaj sinfee enë'nfisid la tidwasë'ju ürzi, ya yod feidde...
+la dituks zi sinfee eim la.
+EiKEVNDRIG 
+Tu takkar keu nefieu kar tu.
+Kev bufular slor kamet takad keu sue takkar. 
+Las karue em nirimirti ai ti nikad tu. 
+Las karue tu mismai takkar keu tolue tu endkar Eikevndrig, kenddef?. 
+Kev tis tu kakeu tis nifikil.
+Kompisnnilar kzaet keu nefieu met bindekeu adbinnir. 
+Adtiadnilar ai slor kamet komue tolue tu bainilar adbinnir,
+bendue nefieu bindekeu adbinnirbi ai ti... kenddef? 
+Ai me suz belas ut kimindrillo,
+ad tu hakibekium zakues,
+kumkadkebi belas keu karbelar tora. 
+Kev nefieu adbinnies tu tritbezai larke, kevai sue nije...
+tu takkar keu nefieu kar tu.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 12 / 214
+Trial reading: keys/off_label/readings/Niriden_387de66f2e862743d16d.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 12 / 214
+Trial reading: keys/off_label/readings/Dwryne_387de66f2e862743d16d.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 2 / 214
+Trial reading: keys/off_label/readings/Dediaalif_387de66f2e862743d16d.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 3,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivXl-n-26GoqEbnjk27GlNQa1tpImyzL9PPiTC2ZoJPMNYSaWzA1B6XVmQPhWlNHIWPOGPns0ZDlSzOn4iB2dG3LblfoRGtqVQpQuYPmoQs34HJnr71W16Zg8qvj3kvDWLOhZbqFu5sbI/s320/31_ayndidwal_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivXl-n-26GoqEbnjk27GlNQa1tpImyzL9PPiTC2ZoJPMNYSaWzA1B6XVmQPhWlNHIWPOGPns0ZDlSzOn4iB2dG3LblfoRGtqVQpQuYPmoQs34HJnr71W16Zg8qvj3kvDWLOhZbqFu5sbI/s1600/31_ayndidwal_cover.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8jzxvDp5ZGIabKtdif_xeG8FtP0K_Somorq2ZVjK_NyivtHyD_SMKBUR_QmXJCB3NDgFPMn3Yrk2teVpSTT81dZjBeB1BFl9I6BpQUa_dK_iHvTadX4cmqIlJmWSq4nKVlkg9UGL7hYQ/s320/ayndidwal_fig1.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8jzxvDp5ZGIabKtdif_xeG8FtP0K_Somorq2ZVjK_NyivtHyD_SMKBUR_QmXJCB3NDgFPMn3Yrk2teVpSTT81dZjBeB1BFl9I6BpQUa_dK_iHvTadX4cmqIlJmWSq4nKVlkg9UGL7hYQ/s1600/ayndidwal_fig1.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgaoE5HGQfywVqW2yY31YeGfjOxEA0Q750nnWLl0SsHpR8BuFhwJ5zoqFUF_NxJ0XzmK0K-tcrksFD1rDVkXnMjj6WKjRsVBr873ObXIm2UCbGuNeVj6W99Bm92jYY05co0sONLkSsWpo/s320/ayndidwal_fig2.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgaoE5HGQfywVqW2yY31YeGfjOxEA0Q750nnWLl0SsHpR8BuFhwJ5zoqFUF_NxJ0XzmK0K-tcrksFD1rDVkXnMjj6WKjRsVBr873ObXIm2UCbGuNeVj6W99Bm92jYY05co0sONLkSsWpo/s1600/ayndidwal_fig2.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Giraffe Hunters", "source_url": "https://www.gutenberg.org/ebooks/27911", "mode": "hy", "aligned_word_pairs": 56, "consistency": 0.3846, "known_test_tokens": 13, "correct_known_test": 1, "evidence_file": "bulk/evidence/b6175b36f4b8752417843124.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:27911", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Giraffe Hunters", "source_url": "https://www.gutenberg.org/ebooks/27911", "mode": "omit_a_an:hy", "aligned_word_pairs": 56, "consistency": 0.3846, "known_test_tokens": 13, "correct_known_test": 1, "evidence_file": "bulk/evidence/f4a0535047a36e5718e53185.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:27911", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The World English Bible (WEB): Jeremiah", "source_url": "https://www.gutenberg.org/ebooks/8251", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.5714, "known_test_tokens": 6, "correct_known_test": 1, "evidence_file": "bulk/evidence/9ef7493a55594ee95a5d9c6f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:8251", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The World English Bible (WEB): Jeremiah", "source_url": "https://www.gutenberg.org/ebooks/8251", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.5714, "known_test_tokens": 6, "correct_known_test": 1, "evidence_file": "bulk/evidence/93e8ed0b63256aafccdcf100.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:8251", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The World English Bible (WEB): Jeremiah", "source_url": "https://www.gutenberg.org/ebooks/8251", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.5714, "known_test_tokens": 6, "correct_known_test": 1, "evidence_file": "bulk/evidence/8a465979c51ccb2eb82939c0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:8251", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The World English Bible (WEB): Jeremiah", "source_url": "https://www.gutenberg.org/ebooks/8251", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.5714, "known_test_tokens": 6, "correct_known_test": 1, "evidence_file": "bulk/evidence/53d5842a3ac73a7413cf4b2d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:8251", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The World English Bible (WEB), Complete", "source_url": "https://www.gutenberg.org/ebooks/8294", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.5714, "known_test_tokens": 6, "correct_known_test": 1, "evidence_file": "bulk/evidence/6919bd02686886f4e333a705.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:8294", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The World English Bible (WEB), Complete", "source_url": "https://www.gutenberg.org/ebooks/8294", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.5714, "known_test_tokens": 6, "correct_known_test": 1, "evidence_file": "bulk/evidence/17d498908b7f2099f39d1dba.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:8294", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The World English Bible (WEB), Complete", "source_url": "https://www.gutenberg.org/ebooks/8294", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.5714, "known_test_tokens": 6, "correct_known_test": 1, "evidence_file": "bulk/evidence/bfdf5171cc3f9506e7136105.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:8294", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The World English Bible (WEB), Complete", "source_url": "https://www.gutenberg.org/ebooks/8294", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.5714, "known_test_tokens": 6, "correct_known_test": 1, "evidence_file": "bulk/evidence/471521920b60ef63edc329ec.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:8294", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Memoirs and resolutions of Adam Graeme of Mossgray, including some chronicles of the borough of Fendie", "source_url": "https://www.gutenberg.org/ebooks/74930", "mode": "omit_a_an:raw", "aligned_word_pairs": 62, "consistency": 0.375, "known_test_tokens": 13, "correct_known_test": 0, "evidence_file": "bulk/evidence/44d84acd7e3cf29053c358d7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74930", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "An account of the manners and customs of the modern Egyptians", "source_url": "https://www.gutenberg.org/ebooks/70796", "mode": "of", "aligned_word_pairs": 55, "consistency": 0.48, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/974030a0a7a27eb0b848e3af.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70796", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "An account of the manners and customs of the modern Egyptians", "source_url": "https://www.gutenberg.org/ebooks/70796", "mode": "ofhy", "aligned_word_pairs": 55, "consistency": 0.48, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/89fd0752123d64abdcb93407.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70796", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 2 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/71064", "mode": "raw", "aligned_word_pairs": 55, "consistency": 0.3462, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/ada6f56041ddf14f478c11de.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71064", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 2 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/71064", "mode": "hy", "aligned_word_pairs": 55, "consistency": 0.3462, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/090a060c8b4aae0bf2cd3680.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71064", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Gypsy folk-tales", "source_url": "https://www.gutenberg.org/ebooks/71092", "mode": "raw", "aligned_word_pairs": 52, "consistency": 0.3684, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/909fa335ce81646149f7c54f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71092", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Gypsy folk-tales", "source_url": "https://www.gutenberg.org/ebooks/71092", "mode": "omit_a_an:raw", "aligned_word_pairs": 52, "consistency": 0.3684, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/7aaeee8af6d43b7237eae0f7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71092", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Travels in Western Australia being a description of the various cities and towns, goldfields, and agricultural districts of that state", "source_url": "https://www.gutenberg.org/ebooks/69184", "mode": "of", "aligned_word_pairs": 48, "consistency": 0.375, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/29f4477bb077adbcc182e252.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69184", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Travels in Western Australia being a description of the various cities and towns, goldfields, and agricultural districts of that state", "source_url": "https://www.gutenberg.org/ebooks/69184", "mode": "ofhy", "aligned_word_pairs": 48, "consistency": 0.375, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/2542d04b7776b5086f492b62.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69184", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Judgment House", "source_url": "https://www.gutenberg.org/ebooks/3746", "mode": "hy", "aligned_word_pairs": 47, "consistency": 0.4706, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/8d7779b91084ab3ebdc810bc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3746", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Judgment House", "source_url": "https://www.gutenberg.org/ebooks/3746", "mode": "ofhy", "aligned_word_pairs": 47, "consistency": 0.4706, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/5b448dab2750a806979977ad.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3746", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Project Gutenberg Complete Works of Gilbert Parker", "source_url": "https://www.gutenberg.org/ebooks/6300", "mode": "hy", "aligned_word_pairs": 47, "consistency": 0.4706, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/4534f36bed475444b0eedfd4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6300", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Project Gutenberg Complete Works of Gilbert Parker", "source_url": "https://www.gutenberg.org/ebooks/6300", "mode": "ofhy", "aligned_word_pairs": 47, "consistency": 0.4706, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/cf25fb530365142b0c127120.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6300", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Masterpieces of Adventure—Stories of the Sea and Sky", "source_url": "https://www.gutenberg.org/ebooks/62888", "mode": "of", "aligned_word_pairs": 47, "consistency": 0.3846, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/a67ae0f5fa2bcf33ff8cc0a4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:62888", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Whistler; or, The Manly Boy", "source_url": "https://www.gutenberg.org/ebooks/67723", "mode": "hy", "aligned_word_pairs": 47, "consistency": 0.3333, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/0321ac5a406e9be96a0f1883.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67723", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Whistler; or, The Manly Boy", "source_url": "https://www.gutenberg.org/ebooks/67723", "mode": "ofhy", "aligned_word_pairs": 47, "consistency": 0.3333, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/8b70f4914a8466428b0e6d7a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67723", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Whistler; or, The Manly Boy", "source_url": "https://www.gutenberg.org/ebooks/67723", "mode": "omit_a_an:hy", "aligned_word_pairs": 47, "consistency": 0.3333, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/fab527403ec8e3fda99be19a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67723", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Wild Flowers An Aid to Knowledge of Our Wild Flowers and Their Insect Visitors", "source_url": "https://www.gutenberg.org/ebooks/3003", "mode": "of", "aligned_word_pairs": 44, "consistency": 0.4286, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/7d60b98f43dd0633992aa85a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3003", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Black Jack", "source_url": "https://www.gutenberg.org/ebooks/9925", "mode": "raw", "aligned_word_pairs": 44, "consistency": 0.4615, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/3b4b8d459fd638dae45f2756.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:9925", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Black Jack", "source_url": "https://www.gutenberg.org/ebooks/9925", "mode": "of", "aligned_word_pairs": 44, "consistency": 0.4615, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/949fff9292bd68c80b62fdfb.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:9925", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Black Jack", "source_url": "https://www.gutenberg.org/ebooks/9925", "mode": "hy", "aligned_word_pairs": 44, "consistency": 0.4615, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/d7a5b1e71ceef286d65a715f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:9925", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Black Jack", "source_url": "https://www.gutenberg.org/ebooks/9925", "mode": "ofhy", "aligned_word_pairs": 44, "consistency": 0.4615, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/78e7c3748209edec186897cf.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:9925", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Black Jack", "source_url": "https://www.gutenberg.org/ebooks/9925", "mode": "omit_a_an:raw", "aligned_word_pairs": 44, "consistency": 0.4615, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/18dbdd3164b165b7697a9e27.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:9925", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Black Jack", "source_url": "https://www.gutenberg.org/ebooks/9925", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 0.4615, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/a37f2d3b15718afb690f8676.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:9925", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Frank Merriwell's Chums", "source_url": "https://www.gutenberg.org/ebooks/19502", "mode": "omit_a_an:raw", "aligned_word_pairs": 44, "consistency": 0.4375, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/7b10880c0f39f57000164900.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:19502", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Frank Merriwell's Chums", "source_url": "https://www.gutenberg.org/ebooks/19502", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 0.4375, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/ba580eaadc2b529f82bc9104.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:19502", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "To Panama and back", "source_url": "https://www.gutenberg.org/ebooks/70130", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 0.25, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/94c0d1433ee5e3ba65d35136.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70130", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Betty Wales decides", "source_url": "https://www.gutenberg.org/ebooks/73169", "mode": "hy", "aligned_word_pairs": 44, "consistency": 0.4, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/95bce60dbad04310b9ce544d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73169", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Betty Wales decides", "source_url": "https://www.gutenberg.org/ebooks/73169", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 0.4, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/28e81d158536599b6dd096d0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73169", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "History of Friedrich II of Prussia — Volume 12", "source_url": "https://www.gutenberg.org/ebooks/2112", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.4545, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/7b59b561a5ae548106f97a5c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2112", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "History of Friedrich II of Prussia — Volume 12", "source_url": "https://www.gutenberg.org/ebooks/2112", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.4545, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/11884c6671d859207f18c803.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2112", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Awakening", "source_url": "https://www.gutenberg.org/ebooks/78836", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.4286, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/6d95174ce4b89735f245238a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78836", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Dash for a Throne", "source_url": "https://www.gutenberg.org/ebooks/40907", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/f72d59ef3f314fbbc61a16c5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:40907", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Dash for a Throne", "source_url": "https://www.gutenberg.org/ebooks/40907", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/04a002edb3c95ff3f73bb33b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:40907", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The history of drink", "source_url": "https://www.gutenberg.org/ebooks/77418", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/d8bb8c53723ba41140edfd60.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77418", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The history of drink", "source_url": "https://www.gutenberg.org/ebooks/77418", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/9cc731fa00c1d90e20222107.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77418", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

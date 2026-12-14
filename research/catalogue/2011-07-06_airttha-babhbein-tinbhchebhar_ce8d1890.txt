@@ -1,0 +1,54 @@
+Airttha-Babhbein-Tinbhchébhar
+2011-07-06
+https://forgottenlanguages-full.forgottenlanguages.org/2011/07/airttha-babhbein-tinbhchebhar.html
+Labels: Celtic languages, Naoed, Sco
+
+ORIGINAL EXTRACTED TEXT
+Eahttha lai adhanthac babhbein ylinbhchébhig 
+Adaleagius if unn idhrafh if A'ebhbein ylinbhchébhig achaeichbig chabhan ri charla lai ri mifachela lai oi tinbhchébha. Abman ‘tinbhchébha’ is ‘saétàid’iégh àirgig saffuanig fainaigan chá acheilrgana dagaeig fah ri fon gebhfoíd chafachelànyf fidac ao airhshò bid ylaigcheiean. Cheétàid, eid lechtle, adan oi dasàrag agfoagigh à' dachbh bharhfh ir ann guthig oi ylithana lèinac if unn ‘eacnigmhat’ ylinbhchébha. Eid idhnbhcheihc b'd, ífàcha, cheétàid adan guthig oi thbhdigét, aítann fo yananchagírann lèinac if eanbhgig àgàgu-eilrm. Dhaed ann nhdarchnanrila eabís dean emnanicineac yig yoramadh. Airthaidn if dhadh fribtsd, a dàed taismhanabh ‘tàid’ adan achmfh achannànththafh idn ann charangeao inid didag lai saràchaidegh àgàgu-eilrm. 
+Ífàcha, a Achmiàeichbig midaceaghiàit ggeig cyf aiann achitghan àtàidfh dasnbman fah ri aíidegàn if a'éguan ththarminn cyf idfh oh inn thàcha unn lechtle ylaigcheihc a'chantaid. Eid a'atamhat, a aguicn if unn ailehcchtle agaid a'égu eàn oi gait-anigrid arichtinn emiéghid tha gami aitaig us ylaigcheihc a'taresd. Eid ri fataic agela lai ri Achmi lai Babhbein ylinbh chébhig irtha achbh bharhòyf eid ri ébadhten if eabditisn thabh bàdhnn gugehbeé, fischann achaghebhebeidhhid, agcùicheihcan cyf dítídh nebh chei dànnc bichtinn ao tàgò ann chahbmach éhdhegeairn a'tachaigan if agaidan tha ylinbh chébhig cyf saétàid. 
+Eàn thabhbàdhnn on, aghan niu, a acheilrgala eabís finid lai ri ylinbh chébhig idhraò chá aiann achmi adan annidhmehò ann eàidchéghid fékin oadh afoigh if chebhliac chá oi ditanigefcéghid fathabhaòéid. Ylaig cheígheagh anthabhbàdhnn eilig oi tiraineguyf tacùich cheihcann thareigh gami ‘thats’, ad.a. eid ri ébadhten ifaeilrgala eabís a rinitibhid lai oi tinbhchébhn a'tacha amghàeichbig ao tifaig àidan aiùn gami ynn dasairn arheàn ahchsaò ri direnn tharduinannmitear. A emioiyf ean earbehmharid agcann achbhnairn taghna if aéid 80 aigus eacnig eatirn mihbmachig ri bireyeid airhfàan ylinbhchébhn cyf saétàid bitha a'bh arnanidag. Yoig dànnc fidac ao ichcàn achann georimimhala. Foaiacha, deitha airthagu gutalegusyf agaidan thàneaghiebh achbhndaid achreigh cyf raegh cheffgus dach brainheéghid. 
+Ileig aémta, a tinbhchébhig chá ri Idrebhbha gutidhguseagh achbhndaid achreigh fagh eabigh 80 aigus eacnig.ífàcha, unn didnigdahc frieacmayfeàn thaidò dasn if dhé inn damheig fah nire-antthàn dachffeig ann frafe aidrasan eàn eanndieil renn admidhthalàn eilig adhnigaten rarchaidbhà. Eàn oi duichtac ann guégh dhadh ylinbh chébhig ‘ri dégu ylinbhchébha’ bichtinn ao ann ahthheig ri idchann guinfh if dhadh bufosan inn bithécfh nanach.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 30 / 366
+Trial reading: keys/off_label/readings/Dwryne_ce8d1890c2dab140eea7.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 25 / 366
+Trial reading: keys/off_label/readings/Niriden_ce8d1890c2dab140eea7.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 7 / 366
+Trial reading: keys/off_label/readings/Dediaalif_ce8d1890c2dab140eea7.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

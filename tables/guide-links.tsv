@@ -1,0 +1,231 @@
+entry	section	subject	label	path
+1	Collections and working tools	Raw capture of the site	Archived posts	tables/posts.tsv
+2	Collections and working tools	FL library and evidence	Index	data/fl-posts/index.json
+2	Collections and working tools	FL library and evidence	Provenance	data/fl-posts/provenance.json
+2	Collections and working tools	FL library and evidence	Evidence records	tables/evidence.tsv
+3	Collections and working tools	Other snapshots	Frequency summary	research/november/fl_corpus_frequency/summary.json
+3	Collections and working tools	Other snapshots	Snapshot	research/december/FL31/corpus/snapshot.json
+3	Collections and working tools	Other snapshots	Recent posts	research/supplement/fl31-recent.jsonl
+3	Collections and working tools	Other snapshots	Later posts	tables/supplementary-posts.tsv
+4	Collections and working tools	Gutenberg reference shelf	Diary	data/fl-posts/evidence/7a009cbbaa204dcc7b82184d.json
+4	Collections and working tools	Gutenberg reference shelf	Gutenberg notes	research/december/FL31-Gutenberg-note.md
+4	Collections and working tools	Gutenberg reference shelf	Gutenberg matches	tables/gutenberg.tsv
+5	Collections and working tools	Saved articles and working copies	Article index	tables/posts.tsv
+6	Collections and working tools	Readers, dictionaries and visualizations	Study index	tables/research.tsv
+7	Collections and working tools	Quick ways into the research	Methods	research/methods/Forgotten-Languages-Methods.md
+7	Collections and working tools	Quick ways into the research	Complete readings	tables/complete.tsv
+8	Source searches and transferable keys	Initial grammar work	Plan	research/methods/PLAN.md
+8	Source searches and transferable keys	Initial grammar work	Results	research/methods/EXECUTION_REPORT.md
+9	Source searches and transferable keys	Shazam for FL	Method	research/methods/Forgotten-Languages-Methods.md
+9	Source searches and transferable keys	Shazam for FL	Search code	research/november/fl_shazam_20261110/code/rhythm.py
+9	Source searches and transferable keys	Shazam for FL	Matches	research/november/fl_shazam_20261110/shazam_matches.json
+9	Source searches and transferable keys	Shazam for FL	Scoring code	research/november/fl_shazam_20261110/code/verify.py
+9	Source searches and transferable keys	Shazam for FL	Candidate matches	tables/rhythm-candidates.tsv
+10	Source searches and transferable keys	Reading diary and cross-script reuse	Diary	data/fl-posts/evidence/7a009cbbaa204dcc7b82184d.json
+10	Source searches and transferable keys	Reading diary and cross-script reuse	Clusters	research/november/fl_bibliographies_20261109/skeleton/rhythm_clusters.json
+10	Source searches and transferable keys	Reading diary and cross-script reuse	Twin tests	research/november/fl_bibliographies_20261109/skeleton/twin_consistency.json
+10	Source searches and transferable keys	Reading diary and cross-script reuse	Source groups	tables/diary-sources.tsv
+11	Source searches and transferable keys	2009–2011 catalogue	Overview	research/november/fl_shazam_20261110/2009_2011_20261113/FINDINGS.txt
+11	Source searches and transferable keys	2009–2011 catalogue	Entry list	research/november/fl_shazam_20261110/2009_2011_20261113/catalogue/INDEX.txt
+11	Source searches and transferable keys	2009–2011 catalogue	Ledger	data/fl-posts/evidence/research/98a62de4809b3a983afb-ledger.json
+11	Source searches and transferable keys	2009–2011 catalogue	Inventory	research/november/fl_shazam_20261110/2009_2011_20261113/inventory_leads/NOTES.txt
+11	Source searches and transferable keys	2009–2011 catalogue	Early records by post	tables/posts.tsv
+12	Source searches and transferable keys	Early donor search	Report	data/fl-posts/evidence/research/0de6e45eea603165030b-RESULTS.txt
+12	Source searches and transferable keys	Early donor search	Saved totals	research/november/fl_shazam_20261110/2009_2011_20261113/bulk/verification.json
+12	Source searches and transferable keys	Early donor search	Punctuation results	tables/rhythm-candidates.tsv
+13	Source searches and transferable keys	Dediaalif, Niriden and Dwryne	Results	research/november/fl_shazam_20261110/2009_2011_20261113/keys/FINDINGS.txt
+13	Source searches and transferable keys	Dediaalif, Niriden and Dwryne	Dediaalif dictionary	research/november/fl_shazam_20261110/2009_2011_20261113/keys/Dediaalif/dictionary.json
+13	Source searches and transferable keys	Dediaalif, Niriden and Dwryne	Dwryne dictionary	research/november/fl_shazam_20261110/2009_2011_20261113/keys/Dwryne/dictionary.json
+13	Source searches and transferable keys	Dediaalif, Niriden and Dwryne	Niriden dictionary	research/november/fl_shazam_20261110/2009_2011_20261113/keys/Niriden/dictionary.json
+13	Source searches and transferable keys	Dediaalif, Niriden and Dwryne	Key construction	research/november/fl_shazam_20261110/2009_2011_20261113/keys/family_keys.py
+13	Source searches and transferable keys	Dediaalif, Niriden and Dwryne	Family summary	research/november/fl_shazam_20261110/2009_2011_20261113/keys/summary.json
+14	Source searches and transferable keys	Keys outside the original label	Report	research/november/fl_shazam_20261110/2009_2011_20261113/keys/off_label/FINDINGS.txt
+14	Source searches and transferable keys	Keys outside the original label	Mixed component	research/november/fl_shazam_20261110/2009_2011_20261113/keys/off_label/mixed_training_component.json
+14	Source searches and transferable keys	Keys outside the original label	Scoring code	research/november/fl_shazam_20261110/2009_2011_20261113/keys/off_label/score_all.py
+14	Source searches and transferable keys	Keys outside the original label	All key trials	tables/key-trials.tsv
+15	Source searches and transferable keys	Ladd and Weddag	Overview	research/november/fl_shazam_20261110/2009_2011_20261113/FINDINGS.txt
+15	Source searches and transferable keys	Ladd and Weddag	Lévi	data/fl-posts/evidence/research/078dff8b145c054e819b-reviewed_source_connections.json
+16	Source searches and transferable keys	2015–2018 follow-up	Findings	data/fl-posts/evidence/research/a345795f689548da531f-FINDINGS.txt
+16	Source searches and transferable keys	2015–2018 follow-up	Candidates	tables/rhythm-candidates.tsv
+17	Source searches and transferable keys	2017–2024 overnight pass	Morning report	research/november/fl_decode_2017_2024_overnight_20261109/MORNING_RESULTS.txt
+17	Source searches and transferable keys	2017–2024 overnight pass	Procedure	research/november/fl_decode_2017_2024_overnight_20261109/README.txt
+17	Source searches and transferable keys	2017–2024 overnight pass	Status	research/november/fl_decode_2017_2024_overnight_20261109/status.json
+17	Source searches and transferable keys	2017–2024 overnight pass	Candidates	tables/overnight-candidates.tsv
+18	Source searches and transferable keys	Archive batch and editorial substitutions	Findings	data/fl-posts/evidence/5dc5d297fe4f07c9d7abca60.txt
+18	Source searches and transferable keys	Archive batch and editorial substitutions	Readings	data/fl-posts/evidence/4550e82c55ffabcceda5302c.txt
+18	Source searches and transferable keys	Archive batch and editorial substitutions	Alignments	data/fl-posts/evidence/26f44b61c1bbba387b8b5ffe.json
+18	Source searches and transferable keys	Archive batch and editorial substitutions	Readings	tables/readings.tsv
+19	Source searches and transferable keys	Two reviewed partials	Report	data/fl-posts/evidence/5dc5d297fe4f07c9d7abca60.txt
+19	Source searches and transferable keys	Two reviewed partials	Review record	data/fl-posts/evidence/e99dd528cc98294befd120ae.json
+20	Scripts, pictures and hidden passages	Cassini Diskus symbol keys	Inventory	research/november/fl_cassini_20261109/cassini_index.json
+20	Scripts, pictures and hidden passages	Cassini Diskus symbol keys	Signs	research/november/fl_cassini_20261109/code/parse_symbols.py
+20	Scripts, pictures and hidden passages	Cassini Diskus symbol keys	Early key	research/november/fl_cassini_20261109/key_early.json
+20	Scripts, pictures and hidden passages	Cassini Diskus symbol keys	Late key	research/november/fl_cassini_20261109/key_late.json
+20	Scripts, pictures and hidden passages	Cassini Diskus symbol keys	Revised key	research/november/fl_cassini_20261109/key_late2.json
+20	Scripts, pictures and hidden passages	Cassini Diskus symbol keys	Tales report	research/november/fl_cassini_20261109/late_tales_report.json
+21	Scripts, pictures and hidden passages	The October 25, 2013 insertion	Text and signs	research/november/fl_cassini_20261109/oct25_message.json
+21	Scripts, pictures and hidden passages	The October 25, 2013 insertion	Script	research/november/fl_cassini_20261109/code/oct25_message.py
+22	Scripts, pictures and hidden passages	April 2, 2012 symbol page	Answer key	data/fl-posts/evidence/a04c3b52982bf8315d095488.json
+22	Scripts, pictures and hidden passages	April 2, 2012 symbol page	Page	data/fl-posts/evidence/d32691d6cf04849931033db9.json
+22	Scripts, pictures and hidden passages	April 2, 2012 symbol page	Answer-key code	research/november/fl_cassini_20261109/code/apr2012_answer_key.py
+23	Scripts, pictures and hidden passages	feah and the Kybalion	Dictionary	data/fl-posts/evidence/2c0f7e984f94509843fbddb7.json
+23	Scripts, pictures and hidden passages	feah and the Kybalion	Plain readings	research/november/fl_cassini_20261109/feah_plain_english.json
+23	Scripts, pictures and hidden passages	feah and the Kybalion	Symbol readings	data/fl-posts/evidence/3942a5d1e8c7469224cb7b33.json
+23	Scripts, pictures and hidden passages	feah and the Kybalion	Translator	research/november/fl_cassini_20261109/code/feah_translate.py
+23	Scripts, pictures and hidden passages	feah and the Kybalion	Kybalion dictionary	research/november/fl_cassini_20261109/feah_dict_kybonly.json
+23	Scripts, pictures and hidden passages	feah and the Kybalion	Kybalion pairs	research/november/fl_cassini_20261109/feah_pairs_kybalion.json
+23	Scripts, pictures and hidden passages	feah and the Kybalion	Dunsany pairs	research/november/fl_cassini_20261109/feah_pairs_dunsany.json
+23	Scripts, pictures and hidden passages	feah and the Kybalion	Rule test	research/november/fl_cassini_20261109/feah_rule_test.json
+23	Scripts, pictures and hidden passages	feah and the Kybalion	Codebook script	research/november/fl_cassini_20261109/code/feah_codebook.py
+24	Scripts, pictures and hidden passages	Tis Siridu and illustrated books	Tis Siridu	research/november/fl_bibliographies_20261109/tis_siridu/tis_siridu_transcription.txt
+24	Scripts, pictures and hidden passages	Tis Siridu and illustrated books	Alignment	research/november/fl_bibliographies_20261109/tis_siridu/tis_siridu_alignment.json
+25	Scripts, pictures and hidden passages	Belas, Aljamia, Affel and the Cloud	Cloud editions	research/december/Cloud-of-Unknowing-index.md
+25	Scripts, pictures and hidden passages	Belas, Aljamia, Affel and the Cloud	Belas dictionary	research/november/fl_belas_spanish_20261109/belas_new_dict.json
+25	Scripts, pictures and hidden passages	Belas, Aljamia, Affel and the Cloud	Source list	research/november/fl_belas_spanish_20261109/belas_sources.json
+25	Scripts, pictures and hidden passages	Belas, Aljamia, Affel and the Cloud	Cloud comparison	research/november/fl_belas_spanish_20261109/belas_vs_cloud.json
+25	Scripts, pictures and hidden passages	Belas, Aljamia, Affel and the Cloud	Affel dictionary	research/november/fl_affel_spanish_20261109/affel_persian_dict_raw.json
+26	Scripts, pictures and hidden passages	Algemund and the mixed Cyrillic title	Source alignment	research/november/fl_followup/source_alignment/alignment_summary.json
+26	Scripts, pictures and hidden passages	Algemund and the mixed Cyrillic title	Word study	research/november/fl_followup/representation_alignment/experiment_report.txt
+27	Scripts, pictures and hidden passages	Kamri	Loss	research/kamri/ppl_summary.json
+27	Scripts, pictures and hidden passages	Kamri	Lens	research/kamri/lens_summary.csv
+28	Article dossiers beyond the complete list	The Queltron Machine	Text	research/dossiers/Queltron_Audit_Fresh.txt
+29	Article dossiers beyond the complete list	Chantilly, CalPers and NBIM	Reading	research/dossiers/chantilly_evidence/READING.md
+29	Article dossiers beyond the complete list	Chantilly, CalPers and NBIM	Sources	research/dossiers/chantilly_evidence/SOURCES.md
+29	Article dossiers beyond the complete list	Chantilly, CalPers and NBIM	Editorial changes	research/dossiers/chantilly_evidence/EDITORIAL_CHANGES.md
+29	Article dossiers beyond the complete list	Chantilly, CalPers and NBIM	Token map	research/dossiers/chantilly_evidence/token_alignment.csv
+29	Article dossiers beyond the complete list	Chantilly, CalPers and NBIM	Chantilly codebook	research/dossiers/chantilly_evidence/codebook.json
+29	Article dossiers beyond the complete list	Chantilly, CalPers and NBIM	Alignment	research/dossiers/chantilly_evidence/alignment.json
+29	Article dossiers beyond the complete list	Chantilly, CalPers and NBIM	Dossier	research/dossiers/chantilly_evidence/ALIGNMENT_DOSSIER.md
+30	Article dossiers beyond the complete list	Chantilly, meta-algorithms and belief propagation	Hidden text	research/november/fl_archive_decode_20261109/chantilly_hidden.txt
+30	Article dossiers beyond the complete list	Chantilly, meta-algorithms and belief propagation	Crawl brief	research/november/fl_commoncrawl_review_20261110/review_brief.md
+31	Article dossiers beyond the complete list	Thought Signals and Data Contamination	Reading	data/fl-posts/evidence/ca3316fce1ee2d5956506606.txt
+31	Article dossiers beyond the complete list	Thought Signals and Data Contamination	Dictionary	data/fl-posts/evidence/053356a509b1ead7cd0eb245.json
+31	Article dossiers beyond the complete list	Thought Signals and Data Contamination	First alignment	research/november/fl_thought_signals_decode_20261109/align.py
+31	Article dossiers beyond the complete list	Thought Signals and Data Contamination	Second alignment	research/november/fl_thought_signals_decode_20261109/align2.py
+31	Article dossiers beyond the complete list	Thought Signals and Data Contamination	Report code	research/november/fl_thought_signals_decode_20261109/report.py
+32	Article dossiers beyond the complete list	Strategies for compromising AI learning	Source map	research/dossiers/FL_2021_source_map.csv
+32	Article dossiers beyond the complete list	Strategies for compromising AI learning	Lexicon	research/dossiers/FL_2021_recovered_lexicon.json
+32	Article dossiers beyond the complete list	Strategies for compromising AI learning	Passage	research/december/qiri-source-20210324/README.md
+32	Article dossiers beyond the complete list	Strategies for compromising AI learning	Positions	research/december/qiri-source-20210324/positions.csv
+33	Article dossiers beyond the complete list	LyAV and the Alignment Trap	Audit	research/dossiers/FL_2025_LyAV_reconstruction_notes.md
+33	Article dossiers beyond the complete list	LyAV and the Alignment Trap	Data	research/dossiers/FL_2025_LyAV_partial_audit.json
+34	Article dossiers beyond the complete list	Fables about keyholes and bugs	Progress	data/fl-posts/evidence/de17f6e4ca150542740d4bb2.txt
+34	Article dossiers beyond the complete list	Fables about keyholes and bugs	Sources	data/fl-posts/evidence/ef0ffebaab1081688fd547db.txt
+34	Article dossiers beyond the complete list	Fables about keyholes and bugs	Working pairs	research/november/fl_fables_full_decode_20261109/working_pairs_v9.json
+34	Article dossiers beyond the complete list	Fables about keyholes and bugs	Seed gloss	research/november/fl_fables_full_decode_20261109/partial_seed_gloss.txt
+34	Article dossiers beyond the complete list	Fables about keyholes and bugs	Pair reader	research/november/fl_fables_full_decode_20261109/pair_read.py
+35	Article dossiers beyond the complete list	Gän talas wubde	Findings	data/fl-posts/evidence/e39444bd5d79f89d2354a3e1.txt
+35	Article dossiers beyond the complete list	Gän talas wubde	Candidates	data/fl-posts/evidence/328ed91491d79f31dd7a6c6b.json
+35	Article dossiers beyond the complete list	Gän talas wubde	Fingerprints	research/november/fl_gan_talas_wubde/sentence_fingerprint_checks.json
+36	Article dossiers beyond the complete list	Collision of symbolic systems	Dossier	research/dossiers/evidence_bundle/ALIGNMENT_DOSSIER.md
+36	Article dossiers beyond the complete list	Collision of symbolic systems	Reading	research/dossiers/evidence_bundle/READING.md
+37	Article dossiers beyond the complete list	Luluwa · לאבלערה	Report	research/luluwa/DECODE_REPORT.txt
+37	Article dossiers beyond the complete list	Luluwa · לאבלערה	English	research/luluwa/DECODED.txt
+37	Article dossiers beyond the complete list	Luluwa · לאבלערה	Alignment	research/luluwa/ALIGNED_RECOVERY.json
+37	Article dossiers beyond the complete list	Luluwa · לאבלערה	Lexicon	research/luluwa/RECOVERED_LEXICON.json
+37	Article dossiers beyond the complete list	Luluwa · לאבלערה	Earlier source	research/november/fl_quake_audit_20261110/noto_source_alignment.json
+37	Article dossiers beyond the complete list	Luluwa · לאבלערה	Interim report	research/luluwa/RESULTS.txt
+38	Article dossiers beyond the complete list	Gad · Вытьи́те р́ин	Study	research/december/fl_gad_20261212/README.md
+38	Article dossiers beyond the complete list	Gad · Вытьи́те р́ин	Method	research/december/fl_gad_20261212/method.md
+38	Article dossiers beyond the complete list	Gad · Вытьи́те р́ин	Pairs	research/december/fl_gad_20261212/matches.tsv
+38	Article dossiers beyond the complete list	Gad · Вытьи́те р́ин	Article text	research/december/fl_gad_20261212/gad.txt
+39	December 13, Omsari and the 31-word method	Risks of insubordination	Study	research/december/fl_20261213/README.md
+39	December 13, Omsari and the 31-word method	Risks of insubordination	Article	research/supplement/dec-13.txt
+39	December 13, Omsari and the 31-word method	Risks of insubordination	Source record	research/december/fl_20261213/source_record.json
+40	December 13, Omsari and the 31-word method	Five visible passages	Five passages	research/december/fl_decode_20261213/README.md
+40	December 13, Omsari and the 31-word method	Five visible passages	Matches	research/december/fl_decode_20261213/site/word-matches.json
+41	December 13, Omsari and the 31-word method	Omsari quotation map	Summary	research/december/omsari_20261213/Revised-summary.md
+41	December 13, Omsari and the 31-word method	Omsari quotation map	Quote map	research/december/omsari_20261213/quote-map-13-dec.csv
+41	December 13, Omsari and the 31-word method	Omsari quotation map	Cards	research/december/omsari_20261213/parallel-cards.csv
+41	December 13, Omsari and the 31-word method	Omsari quotation map	Archive counts	research/december/omsari_20261213/line-check.csv
+42	December 13, Omsari and the 31-word method	Omsari word ledger	Older words only	research/december/omsari_20261213/older-words-only.txt
+42	December 13, Omsari and the 31-word method	Omsari word ledger	Word ledger	research/december/omsari_20261213/all-positions.csv
+42	December 13, Omsari and the 31-word method	Omsari word ledger	Reading	research/december/omsari_20261213/reading.txt
+42	December 13, Omsari and the 31-word method	Omsari word ledger	Word index	research/december/omsari_20261213/word-index.csv
+42	December 13, Omsari and the 31-word method	Omsari word ledger	Script key	research/december/omsari_20261213/script-key.csv
+42	December 13, Omsari and the 31-word method	Omsari word ledger	Historical links	research/december/FL31/keys/older/historical-links.csv.gz
+43	December 13, Omsari and the 31-word method	Repeated passages and continuity	Continuity	research/december/omsari_20261213/Continuity.md
+43	December 13, Omsari and the 31-word method	Repeated passages and continuity	Exceptions	research/december/omsari_20261213/repeat-exceptions.csv
+43	December 13, Omsari and the 31-word method	Repeated passages and continuity	Copy ledger	research/december/omsari_20261213/copy-ledger.csv
+43	December 13, Omsari and the 31-word method	Repeated passages and continuity	Checkpoint	research/december/omsari_20261213/README.md
+44	December 13, Omsari and the 31-word method	FL31 and older source pairs	Start	research/december/FL31/START-HERE.md
+44	December 13, Omsari and the 31-word method	FL31 and older source pairs	Source note	research/december/FL31-Gutenberg-note.md
+44	December 13, Omsari and the 31-word method	FL31 and older source pairs	Panel keys	research/december/FL31/keys/panel-keys.json
+44	December 13, Omsari and the 31-word method	FL31 and older source pairs	Clymer	research/december/FL31/keys/clymer-31.json
+44	December 13, Omsari and the 31-word method	FL31 and older source pairs	Older key	research/december/FL31/keys/older/automatic-key.json
+44	December 13, Omsari and the 31-word method	FL31 and older source pairs	June key	research/december/FL31/keys/older/june-key.json
+44	December 13, Omsari and the 31-word method	FL31 and older source pairs	Without book	research/december/FL31/keys/older/no-book-key.csv
+44	December 13, Omsari and the 31-word method	FL31 and older source pairs	Historical links	research/december/FL31/keys/older/historical-links.csv.gz
+45	December 13, Omsari and the 31-word method	Frozen 31-word tests	Method	research/december/gaberil_method_20261212/README.md
+45	December 13, Omsari and the 31-word method	Frozen 31-word tests	Checks	research/december/gaberil_method_20261212/Checks.md
+45	December 13, Omsari and the 31-word method	Frozen 31-word tests	Holdout	research/december/gaberil_method_20261212/holdout_summary.csv
+46	December 13, Omsari and the 31-word method	Gaberil and ordinary prose	Structure	research/december/gaberil_structure_20261212/Cloud-and-Gaberil.md
+46	December 13, Omsari and the 31-word method	Gaberil and ordinary prose	Spelling	research/december/gaberil_structure_20261212/spelling_control.md
+46	December 13, Omsari and the 31-word method	Gaberil and ordinary prose	Control	research/december/fl_20261213/README.md
+47	December 13, Omsari and the 31-word method	Qwen4 as a reader	Study	research/study-47/Notes.md
+47	December 13, Omsari and the 31-word method	Qwen4 as a reader	Delimiters	research/december/gaberil-delimiters/README.md
+48	Bibliographies, publication history and training corpora	Reference network	Unlocated titles	research/november/fl_bibliographies_20261109/phantom_library.json
+48	Bibliographies, publication history and training corpora	Reference network	Citation records	tables/citations.tsv
+48	Bibliographies, publication history and training corpora	Reference network	Unlocated references	tables/unlocated-references.tsv
+49	Bibliographies, publication history and training corpora	NodeSpaces and DocuBurst	DocuBurst	research/december/nodespaces-docuburst-alignment.md
+50	Bibliographies, publication history and training corpora	Common Crawl history	Crawl rows	research/crawl/study-50/per_crawl_summary.csv
+51	Bibliographies, publication history and training corpora	C4, Dolma and OLMo-mix	Tables	research/crawl/study-51/census_final_tables_20261101.md
+51	Bibliographies, publication history and training corpora	C4, Dolma and OLMo-mix	Review	research/november/fl_commoncrawl_review_20261110/review_brief.md
+52	Bibliographies, publication history and training corpora	March 24 article in Dolma 1.7	Comparison	research/december/fl-dolma-20210324/README.md
+52	Bibliographies, publication history and training corpora	March 24 article in Dolma 1.7	Qiri source	research/december/qiri-source-20210324/README.md
+53	Bibliographies, publication history and training corpora	Diacritics, tokenization and survival	Frequency	research/november/fl_corpus_frequency/summary.json
+53	Bibliographies, publication history and training corpora	Diacritics, tokenization and survival	Model tokens	research/november/fl_corpus_frequency/model_token_counts.json
+54	Bibliographies, publication history and training corpora	Reposts and rare lore names	Hosts	research/crawl/study-54/lore_entity_hosts_20261105.jsonl
+54	Bibliographies, publication history and training corpora	Reposts and rare lore names	Entity screen	research/crawl/study-54/lore_entity_vet_20261105.jsonl
+55	Bibliographies, publication history and training corpora	AI data corruption and citation chains	Article trail	research/methods/FL-AI-data-corruption-2021-2026.md
+56	Model probes, controls and revisions	Hauhau 35B routing	Main result	research/model-studies/study-56/FL_SPECIFIC_ANALYSIS.md
+56	Model probes, controls and revisions	Hauhau 35B routing	Expert 114	research/model-studies/study-56/EXPERT114.md
+57	Model probes, controls and revisions	MilOrb and sparse features	Run record	research/model-studies/study-57/RESULTS.md
+58	Model probes, controls and revisions	Spelling and mixed-script probes	Slavica	research/script-probes/fl_slavica_index.md
+58	Model probes, controls and revisions	Spelling and mixed-script probes	Battery	research/script-probes/fl_perturbation_battery.md
+58	Model probes, controls and revisions	Spelling and mixed-script probes	Cyrillic	research/script-probes/fl_cyrillic_corpus.md
+59	Model probes, controls and revisions	Temperature sweep	Notes	research/model-studies/study-59/fl-possibilities.md
+60	Model probes, controls and revisions	jLens diacritics and pekinet	Study	research/model-studies/study-60/report.md
+60	Model probes, controls and revisions	jLens diacritics and pekinet	Name comparison	research/model-studies/study-60/comparison_with_exact_name_test.md
+60	Model probes, controls and revisions	jLens diacritics and pekinet	Swap	research/model-studies/study-60/SUMMARY.md
+61	Model probes, controls and revisions	Narrative recall and lore associations	Narrative	research/model-studies/study-61/SUMMARY.md
+61	Model probes, controls and revisions	Narrative recall and lore associations	Association	research/model-studies/study-61/association-SUMMARY.md
+62	Model probes, controls and revisions	LyAV intervention series	Narrow result	research/model-studies/study-62/SUMMARY.md
+62	Model probes, controls and revisions	LyAV intervention series	Role swaps 1	research/model-studies/study-62/role-swaps-1-SUMMARY.md
+62	Model probes, controls and revisions	LyAV intervention series	Role swaps 2	research/model-studies/study-62/role-swaps-2-SUMMARY.md
+62	Model probes, controls and revisions	LyAV intervention series	Role swaps 3	research/model-studies/study-62/role-swaps-3-SUMMARY.md
+62	Model probes, controls and revisions	LyAV intervention series	China	research/model-studies/study-62/china-SUMMARY.md
+62	Model probes, controls and revisions	LyAV intervention series	Russia	research/model-studies/study-62/russia-SUMMARY.md
+63	Model probes, controls and revisions	OLMoTrace and Signs of otherness	Study summaries	tables/research.tsv
+64	Model probes, controls and revisions	LyAV conversations and OLMo Studio	Study summaries	tables/research.tsv
+65	Model probes, controls and revisions	OLMo rank-one edit	Report	research/model-studies/study-65/REPORT.md
+66	Model probes, controls and revisions	Gemma continuation and conditional probabilities	Interpretation	research/model-studies/study-66/INTERPRETATION.md
+66	Model probes, controls and revisions	Gemma continuation and conditional probabilities	Measurements	research/model-studies/study-66/RESULTS.md
+66	Model probes, controls and revisions	Gemma continuation and conditional probabilities	Exact prompt	research/model-studies/study-66/FINDINGS.txt
+66	Model probes, controls and revisions	Gemma continuation and conditional probabilities	Comparison	research/model-studies/study-66/fl_continuations_vs_source.csv
+67	Model probes, controls and revisions	Sol-3, Valk, Om and нию	Controls	research/november/fl_followup/latest_controls_report.txt
+67	Model probes, controls and revisions	Sol-3, Valk, Om and нию	Measurements	research/november/fl_measurements.json
+68	Model probes, controls and revisions	Sol-3 versus /sol3/	9B	research/november/fl_sol3_control_20261110/qwen35_9b.json
+68	Model probes, controls and revisions	Sol-3 versus /sol3/	27B	research/november/fl_sol3_control_20261110/qwen38_27b.json
+69	Model probes, controls and revisions	Overnight representation and behavior sweep	Sweep	research/november/fl_overnight_20261108/REPORT.txt
+69	Model probes, controls and revisions	Overnight representation and behavior sweep	Qwen pair	research/november/fl_qwen35_9b_base_it_20261109/REPORT.txt
+70	Model probes, controls and revisions	Baguettotron and Hauhau capture status	Invalid result notice	research/november/fl_overnight_20261108/RESULT_VALIDITY_NOTICE.json
+70	Model probes, controls and revisions	Baguettotron and Hauhau capture status	Corrected run	research/november/fl_baguettotron_intact_20261109/REPORT.txt
+70	Model probes, controls and revisions	Baguettotron and Hauhau capture status	Hauhau status	research/november/fl_hauhau38_rerun_20261109/status.json
+71	Model probes, controls and revisions	Bibliography completion	Analysis	research/november/fl_bibliographies_20261109/olmo_block_probe/final_analysis.txt
+71	Model probes, controls and revisions	Bibliography completion	Follow-up	research/november/fl_bibliographies_20261109/olmo_block_probe/followup_digits.txt
+71	Model probes, controls and revisions	Bibliography completion	Corpus counts	research/november/fl_bibliographies_20261109/olmo_block_probe/index_counts_all.json
+72	Model probes, controls and revisions	Planted-name list probes	OLMo	research/november/fl_planted_names_20261110/compare_olmo31_instruct_q8.json
+72	Model probes, controls and revisions	Planted-name list probes	Gemma	research/november/fl_planted_names_20261110/compare_gemma3_12b_pt.json
+72	Model probes, controls and revisions	Planted-name list probes	Qwen	research/november/fl_planted_names_20261110/compare_qwen35_9b.json
+73	Editorial patterns and event investigations	English style over time	Controls	research/november/fl_english_style_20261110/controls.json
+73	Editorial patterns and event investigations	English style over time	Yearly series	research/november/fl_english_style_20261110/english_markers.json
+74	Editorial patterns and event investigations	Double tap, Venezuela, Fiji and Noto	Forward screen	research/november/fl_quake_checks_20261110/forward_test.json
+74	Editorial patterns and event investigations	Double tap, Venezuela, Fiji and Noto	Window audit	research/november/fl_quake_audit_20261110/window_audit.json
+74	Editorial patterns and event investigations	Double tap, Venezuela, Fiji and Noto	Noto	research/november/fl_quake_audit_20261110/noto_source_alignment.json
+75	Editorial patterns and event investigations	DOLYN, underwater acoustics and the Baltic	Article index	tables/posts.tsv
+76	Editorial patterns and event investigations	How to follow an attempted match	Punctuation matches	tables/rhythm-candidates.tsv
+76	Editorial patterns and event investigations	How to follow an attempted match	Overnight matches	tables/overnight-candidates.tsv
+76	Editorial patterns and event investigations	How to follow an attempted match	Retained readings	tables/readings.tsv
+77	Editorial patterns and event investigations	LyAV, Force7 and the unusual questions	Article	data/fl-posts/posts/a0d1b89fb5cf2d22.json
+77	Editorial patterns and event investigations	LyAV, Force7 and the unusual questions	Post catalogue	tables/posts.tsv

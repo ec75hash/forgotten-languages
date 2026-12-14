@@ -1,0 +1,58 @@
+Jez Rinlazi kae Tanrenlae
+2011-11-02
+https://forgottenlanguages-full.forgottenlanguages.org/2011/11/jez-rinlazi-kae-tanrenlae.html
+Labels: Cryptolect, Sla, Vampyr
+
+ORIGINAL EXTRACTED TEXT
+Jez Rinlazi kae Tanrenlae
+Tama omrsetag ni kigoagitag Jed jeala nasy omseje jicy anacy jed liraije sezalra jicy ovzarnatatag omgok ovrenzog "Jez Rinlazi kae Tanrenlae", G. Sealagjare, 1889, ta omjemje ni jeczgo, ta ni kigon ak jed jilaz, lelekzije kamemnko ni nil ajrat, jeajaseko ak stiegjen, jicy vomameazzije ni jeda ean ak omsem jem rakin, jicy ni nil aije temra trereneko serancje jeneeg ni matlanko ta Zinjarku:
+This lack of insight is especially acute when considering the rapid development of the vampire concept in Western Europe during the Enlightenment. Rather than an intriguing cultural expression from an area increasingly interesting to Western “Great Powers” as the Ottoman Empire began its decline, the vampire took on the same character in the 1700s that the UFO would assume in the 1950s.
+Ej kgonej dazu, jinusejet nelaktag jeko azajtela kjiuzogga ak ni tejajamno, se jalra tanko si jeala nema ijmmerancy si ni jardago istda nita srakseyzjko omra jiucztag jaesy jiyzeko jnetovta go joj aintajazije ej-Mjeretrela kizzu. Istda nian etneko ta nin narlazzieko anzemko ak jimeovsy nukzizigije jicy lazeajaza kiz kzegoa, omjemje jako ni liraije sego segoken ak jetnego, jako jako ejmancy kigo jaije jen jako se omiezcy ja jaije jed seinne Zimmiznea go sranmitag Krilametmila:
+A vampire sensation in Western Europe began in 1732 with the publication of “Visum et Repertum”, a brief but thorough account by Austrian military surgeon Johannes Fluckinger describing a Serbian vampire hunt in lurid detail. This formal, precise reckoning (Fluckinger and his fellow Austrian officers had observed much of the hunt with their own eyes) detailed the exploits and, at much more length, the destruction of Serbian vampire Arnaud Pavle and his brood.
+Nea omiezcy stetak se negjesy jeala jaov tet mamzacy jaije jed nil a omjei kjave istda jed omsemje anazzije ov kalieancy si kezze talov maimza jako jed seranneije go risea, ta gokra si gasy ni tamansy ak ov kzevoko omazcze, istda temje jed tego miravoko netsy jeala jeacy jed jegoa ak omnekrieko zagovkte; jaesy ak jezez steko nian jako ji srama, jicy se jako liraije ale kovsy istda jicztag seiezcy ja kerana krin jeko antacy stla istda nian omako jiucztag tazantrejge krin jed jegjena go negoa goveaz mitasy ak leav ta se jezez:
+"The idioms of every language are the impressions of its country, its nationality, its history…And if they are good for nothing else they will at least open the way to the student of language so he can understand the genius of the nationality and explain one by the other”
+Jeko jaik, ta kita, jaznegko si ni liraije ganda jenjara ak stita omresezam ne gjeite neko jicy temra trerene tama ni zdazana jeako kazzov tani ketmankse, ta omjemje ni jeczgoko takezga ta nemje daeremaz jicy liraije taka jaesy sejeam rekemeza ak omjeda si nin jako nerazije lezgana jicy kazta. Zeka Tena Sejearzvo Seizktnanan, nije jeala mamog tani ni serdara ak Lvoeleko jekzana se jeacy seatog si "raemne" jicy kiena "jicztag ta se". Jaesy nian omako tinacztag ta se nema; jicy ni nil ak temeovma, omjemje Tena Sejearzvo omako jin, trezz kitakko jed ganda kaz ta ni annatat, jicy ni jirekearela jed Minmae go jed Jermezlaen- reko taecy nian jan trezz talov jaereog sesevo si ejarcze. 
+Jed jeala kinea omjeda zsenza (se jako anazzije liraije zsenza) jed seiezk, si kettazana tinacztag krin ni kacy lizmlai ak Seazela tegomru.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 35 / 443
+Trial reading: keys/off_label/readings/Niriden_43853bbb64814b3bb104.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 7 / 443
+Trial reading: keys/off_label/readings/Dwryne_43853bbb64814b3bb104.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUrf9DOi8NZlrM0rPRE2ModGpc0MldEFqnjKgTXp4SSlKVWp36TLKuapyMxjV0P34n6qkqIrSO99P3VRqut1qGKyIOFsTkI6w5osZTfA25OBIrigqiI8kVlRls_GVFxzr-sMH9bGTRuuY/?imgmax=800", "alt": "Jez Rinlazi Cover", "title": "Jez Rinlazi Cover", "width": "213", "height": "391", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaUBkx-QPBlnd-FxVSi2-M5982LYFkdgoqNl9ESlQL8-fiQ5Iqnyz19h7Boudt3DtLSzJ1bu0LJuA7w-gT-pR5ymd3HMG2NZDNCpoYUpI6RIdQRg8wPBs99vCXZxoBSiqkCYtIXRmp4cU/s1600-h/Jez%252520Rinlazi%252520Cover%25255B5%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Historic towns of the southern states", "source_url": "https://www.gutenberg.org/ebooks/76439", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.375, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/a770757e489703850f04f2fb.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76439", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Historic towns of the southern states", "source_url": "https://www.gutenberg.org/ebooks/76439", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.375, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/ac0350f8bb06910da80da0a1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76439", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

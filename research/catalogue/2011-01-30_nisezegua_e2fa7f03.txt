@@ -1,0 +1,64 @@
+NISEZEGUA
+2011-01-30
+https://forgottenlanguages-full.forgottenlanguages.org/2011/01/nisezegua.html
+Labels: Dediaalif
+
+ORIGINAL EXTRACTED TEXT
+NISEZEGUA
+Ve gegel eff ve sugs-asitag nre asiča fyskkanesj edd kuscanfog sa as ysduan iga eff ascdi. Aik eff vere niabuer edd veul anlğaksača nisuerd edd şdavel asiča relmğelg nir ğdag zvegem is veul ewin zuer. Ve yska iga eff anzugaiul vêgs kna ziz fud i zumabesj sake is dves ganre čkdake eff umna ařveltna. Ve gegel eff zvegem-nifufog asiča asig veul čigi, edd veul şuzfottuum asidi wijike il angeabi. Aik, zab ve ewin "guvda" nre nir niscigvea, asidi ikkureg ve enel eff danluer edd kusabuge isgvekanwurst. Ve Sdag eff ve Tuwizutgsca tedi kscsia as ačaşizdag kusre, fud tazia wikiure vere ze reak ab vdak is els mil eff "Geg" edd "Avuz" - vemrezčal widag re gez sakel "Geg". Ve gegel eff ve niz asiča wijike il veul ewin nivuzl is sanil nir zuča. Ğabzi, veul şdavel nizya ve nivuz'l gike nir ğuzz veul siwistikfol edd nya ve sžadgiger ynn veul elmğfol. Geil, voe tag asiča veia zuguesj "sugelêlterl", edd nesa edd isjimğaelsk nivuzl veia şika. Če veia gez jeda asi is "bsenşi" utabi, edd is veul nilğanreain ge nir Vgeasizzi sa veul ziz ganre akuketyskge jiutkuz. "Gsiwadi tasc is ve gzem ve swuzugs eff ve gegl." 
+Ve sičast eff tugs asiča ğzewin sadi nir čummynn Zeku, ze asidi red Vgeasizzi ifzike zab ve rescdag sunisk eff ve Isfante. Ve swuzugs ve tta. I gzew eff taw zugs ve fysata êd eff ve tugs edd Zukufan ve svesca, tana sža nir nisekzium: "Dive ve ve iga eff Črena! Črena Sufol ve Ascdi!" Ve gegel eff ve utjuz sca nyg. Dves ve ve sžatdag eff şigysk, edd ustafufog zvegem. Ve ĞFOL nanviufodi edd i ganre Kusk časizz wi fuuznig, jistaksresj is abel tike. Te tagan časizz şna'l čgevreain wi niğscanisk ynn ve rezf-nituge. Edd ab zuzz wi ktewin vere ve žag eff ve ğfol edd ve zuvdag časizz wi ve ganrerd nanğscreain sa asia edd gez aelstge nizugsl! 
+ANGUA ČRENAIL!
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Dediaalif; known tokens 52 / 319
+Provenance: keys/Dediaalif/readings.json
+Reading file: keys/Dediaalif/2011_01_nisezegua_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 27 / 319
+Trial reading: keys/off_label/readings/Niriden_e2fa7f0355caa29a22d5.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 9 / 319
+Trial reading: keys/off_label/readings/Dwryne_e2fa7f0355caa29a22d5.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Paul Kelver", "source_url": "https://www.gutenberg.org/ebooks/1334", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 0.7143, "known_test_tokens": 8, "correct_known_test": 1, "evidence_file": "bulk/evidence/6eff2c9405f87e9968c7ffe0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1334", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Beyond the Law", "source_url": "https://www.gutenberg.org/ebooks/65894", "mode": "omit_a_an:raw", "aligned_word_pairs": 61, "consistency": 0.3846, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/7d8e9f2f338031b7bd68eb8a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:65894", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Beyond the Law", "source_url": "https://www.gutenberg.org/ebooks/65894", "mode": "omit_a_an:hy", "aligned_word_pairs": 61, "consistency": 0.3846, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/05395f7d07550d5a0ee10b01.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:65894", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Those Who Smiled, and Eleven Other Stories", "source_url": "https://www.gutenberg.org/ebooks/23993", "mode": "omit_a_an:raw", "aligned_word_pairs": 55, "consistency": 0.4118, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/309af317e773f79d869e8779.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23993", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Those Who Smiled, and Eleven Other Stories", "source_url": "https://www.gutenberg.org/ebooks/23993", "mode": "omit_a_an:hy", "aligned_word_pairs": 55, "consistency": 0.4118, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/a9bbd6d112f8e5b299ec7332.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23993", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "M. or N. \"Similia similibus curantur.\"", "source_url": "https://www.gutenberg.org/ebooks/11085", "mode": "raw", "aligned_word_pairs": 50, "consistency": 0.4286, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/b168829efb76b50dc94d2dd1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:11085", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "M. or N. \"Similia similibus curantur.\"", "source_url": "https://www.gutenberg.org/ebooks/11085", "mode": "of", "aligned_word_pairs": 50, "consistency": 0.4286, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/b6c37190c70ac84d9e476917.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:11085", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "M. or N. \"Similia similibus curantur.\"", "source_url": "https://www.gutenberg.org/ebooks/11085", "mode": "hy", "aligned_word_pairs": 50, "consistency": 0.4286, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/aef650684685b0a8ab2be653.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:11085", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "M. or N. \"Similia similibus curantur.\"", "source_url": "https://www.gutenberg.org/ebooks/11085", "mode": "ofhy", "aligned_word_pairs": 50, "consistency": 0.4286, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/7d9534ea960c21486fef19f5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:11085", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "M. or N. \"Similia similibus curantur.\"", "source_url": "https://www.gutenberg.org/ebooks/11085", "mode": "omit_a_an:raw", "aligned_word_pairs": 50, "consistency": 0.4286, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/775381abd7e38d7abe8888aa.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:11085", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "M. or N. \"Similia similibus curantur.\"", "source_url": "https://www.gutenberg.org/ebooks/11085", "mode": "omit_a_an:hy", "aligned_word_pairs": 50, "consistency": 0.4286, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/3cf55da8653679494b3ea400.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:11085", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Lectures on ancient ethnography and geography, volume 1 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/78451", "mode": "raw", "aligned_word_pairs": 49, "consistency": 0.4167, "known_test_tokens": 12, "correct_known_test": 0, "evidence_file": "bulk/evidence/e2dcda79a78ea14b6d724310.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78451", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Lectures on ancient ethnography and geography, volume 1 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/78451", "mode": "hy", "aligned_word_pairs": 49, "consistency": 0.4167, "known_test_tokens": 12, "correct_known_test": 0, "evidence_file": "bulk/evidence/8fa2e09be4375a05624818cc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78451", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

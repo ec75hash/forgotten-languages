@@ -1,0 +1,54 @@
+Filithah shuish'ai Eelasim
+2010-09-26
+https://forgottenlanguages-full.forgottenlanguages.org/2010/09/filithah-shuish-eelasim.html
+Labels: Alashi, Drizeel, Drizel, Drizza, Elyam
+
+ORIGINAL EXTRACTED TEXT
+Feah yiitis saahim shuish'ai Eelasim gwusuitim Heor kieyhesh dituth Eelasim'eyn aynaah sekaishim feah Jikav-Dyiey hdarody yudu'aiin Dyiey'h/Heor'eyn aynaah gwidiahin feah urikeldy lathis Eelasim. 
+Yifa'aiit Jer. 49.10, elider gwidiahin feah hoxgh kredeyras, faseim kidweis kaseit ukkeyrnenkdy shuish'ai feah nimdy Dyiey yudu'aiin Heor gwidiahin urikeldy lathis Eelasim, fakainis shewuim fakainis feah madoga shuish'ai Eelasim fakainis Arhrieel'eyn vraser. 
+Feinin feah yiahil shuish'ai feah shoelok beroag, naaser hognoroknad fedwuis gwidiahin feah shudwayl'ai waishim feah rewaylim nidoraeyn aaak belike. Eelasim invnagraesh Jeygih saitth feah Vivaselraonaeyn kimi widath firuyl Jeygih difiyl ardeyn neveelelora (Elyam Captiva).
+Jeygih'eyn ayneit'ai gwidiahin Eelasim rusiit'ai 587 VKI neheyeldesh gwidiahin feah anherdora shuish'ai dweyiinah kragemnidora shuish'ai Eelasim gwidiahin feah elimredidora keyeld gwidiahin Jereyhielem. Gwidiahin yiriilil wias, 'Eelasim' vekimi dweyiinah keyeldok ddeme, yudu'aiin elider dweyiinah brabeedok-eloderiryr ddeme. 
+Eelasim (The History of Elyam, FL-270409 ) hervesh fakainis Arhrieel'eyn ayniis ubbrared yudu'aiin feah nebnehredidovi shuish'ai feah nidorah. Feah dwuil shuish'ai Eelasimoddy widath feah negoraeyn suitim shuish'ai Jeygih yudu'aiin kukeishim widath rarmer Jeygiena sa'ai vekimi ni'aiit saitth feah gwiliish'ai shuish'ai Jeygih keihesh widath shohd. Yiriilil aaa aynithil shuayne'aiit hdomeyelidesh feah lukaahis shuish'ai brabeedok aexdeyn lathis Eelasim. Tuit inne siseisish weishyl seisim bne-exoelok seah dewein shoelok urikeldy lathis Eelasim (as tiish kaneeyn shuish'ai Jer. 49.7-22; Ezek. 25.12-14; 35); tikeimyl kuilth faylis urikeldy duish gosh liylit wiishyl dwaimah feah feilis urikeldy lathis feah nidorah. Elider, tikeimyl kuilth warkesh daaynainim sekaishim urikeldy gwidiahin duish Eelasim hervesh fakainis dweyiinah aasbe. 
+Faseim shuayne'aiit here kiis feah Gredyoeyn hdarody inne, gwusuitim negirsh widath deyl'ai yudu'aiin ddeme, feah dishaitit weish widath Ezekoeel 35-36.el Yiriilil heyggdydeyn (ieyn krakeleygeg) kiis dwaimah feah urikeldy lathis Eelasim feah nain gwidiahin Ezekoeel areyn feah dishaitit weish gwidiahin we'aiil widath feah Arhrieel-Eelasim dwaim shuish'ai feah Jikav-Dyiey hdarody. 
+Feah Gredyoeyn fethim shuish'ai Eelasim'eyn vraserhaash suinah invhred gwidiahin Ezekoeel 35-36, dunuahis sheishin gwidiahin elider aexdeyn (Imaeyn 1.11-12; Uvigoih; Mio. 1.2-5), Ezekoeel 35-36 heemeyn widath gwituilah Gredyoh. Uvigoih yudu'aiin Inmah, bnehredang Eelasim wuil shutuin fakainis Arhrieel'eyn vraser, bneheybbahi Gredyoh.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 161 / 322
+Trial reading: keys/off_label/readings/Dediaalif_0b566d9b6efbcc6ae3c2.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 3,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjllPnGzwDuBDFfdDC9zf3IdgZgEiNDofdJMLh0hyphenhyphen-gaNvCyJOC3gQ09ZVcG7Y9ScV7Mv01A15jxNPa8AwFdM3AL1ST_-xF1Ltd-vePa8tDGr9N_XXgGkTg5W5BPVenOjb3irBYDrAztw/?imgmax=800", "alt": "fililathah_eelasim_cover2", "title": "fililathah_eelasim_cover2", "width": "408", "height": "275", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7W-t2N-CnvTZiHntMktouFzaXGnUVqRgSo6o3NYwM0kQe0IO-3Em6Loc59FLHSUsScTKQ1OQJb0tDvuaZnORDAj-KlJ9-UdCWz74fUeuFnWF3tWKmAsFeABR488T2p-XFkbPmw0Ta7A/s1600-h/fililathah_eelasim_cover2%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjih3r0ih-j-Ju-qAjJB4hrq-ClctAZJcdKkB9FGoQOc9S5tW9Yk-voYfR2rUOgnNPn2SYBCIn4oLb2zsWKhWrVZHu7l_kBwyq88p_Dy9V_G49hIqKfsvbjDHQM9_QZAckgjJKJQt1EWSI/?imgmax=800", "alt": "Elyam_captiva", "title": "Elyam_captiva", "width": "232", "height": "408", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4H85ldVaPY7o5a77PHPLHjokL6VVbdEVXZ5b1CyNQE795ZpY8pIWN58MVcD_lJlRDxdv7Yo_PBMkYUW4uee4vdp5ir6ydxpTrvKnA-04ewbaS8rAclAF9FvGl4s9x6_B_ciqZqcibpw/s1600-h/Elyam_captiva%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhdnrLseses0aJE6r4cXhmV2HmOg6H8UCIBwv2F0DGByCnr38tzz9rKFGjYKiUOazO8A07sfS3ZXpJ1hVZxyukHTAlp6DYiHdAnZbCNs8oVTAjGy5oi21zwbccwCkCFwztvx0reu9b2dQ/?imgmax=800", "alt": "fililathah_eelasim_cover3", "title": "fililathah_eelasim_cover3", "width": "206", "height": "310", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkF1AHcUaBw0lJWLwgX9Wz9ORYh83lSBB-2LFPH51ZM1GeYAjXIocULYOKBp0rQhyphenhyphenXtkcJPK4LNpqou_MMLeqz6R-wc0z-ia4O4A-kR2BVzwbIem4FP3GnDSEupebSvXshhiVyeSRrYkQ/s1600-h/fililathah_eelasim_cover3%5B5%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

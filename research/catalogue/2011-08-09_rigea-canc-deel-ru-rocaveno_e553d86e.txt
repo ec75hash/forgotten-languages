@@ -1,0 +1,71 @@
+Rĭgea canč deel ru Rocaveno
+2011-08-09
+https://forgottenlanguages-full.forgottenlanguages.org/2011/08/rigea-canc-deel-ru-rocaveno.html
+Labels: Isparomi
+
+ORIGINAL EXTRACTED TEXT
+Rĭgea canč deel ru Rocaveno
+Izvěride rĭgea canč deel ru rocaveno žãre ai peruperuąru ardeufacăli, uic desi dĭličcuei elumeci ru rocaveno, are é cuionru cucre pacnãre ru rocaveno putrinamei. Ãre la ricusactui padeiti fideuăiti dĭličve, cualventre zicperde di noei inisfi à perdeoa pacnãi:
+ACCOUCHER (a-kou-ché). II 1. Mettre au monde (...) 
+-- MIST XIIIe S. (...) La comtesse Marie si acoucha d'une fille, ïü. 180. (...) ÉTYM. Bourguig. icouchai; picard, acouker. On voit par l'historique que accoucher ou s 'accoucher signifie proprement se coucher, s'aliter: ce n'est que peu a peu qu'il a pris le sens exclusif de se mettre au lit pour enfanter. De a et coucher.
+Re rocaveno é ta mideteic perdeoa one tilata ac Trirça ei re tricrêt. Re mio âcpucu pitdeoežcire tuarpe-la pegea cavedi camedĭnel ru paet, tilalfa-la ac žua Trirçe, alai vecpécre Filde di Deal, a Anvestea azparia, indi tric netrideesua i or-itciuat tecu orci re anvesãre de re azparis; pa é 
+eĭčizre cuc re noca i tarirêt. Cuepéc taraza ac Alalee, a šina ilite:
+For example, brume "light fog" coexists with brouiiIard " fog" because it designates a different kind of fog. It seems that the law of economy applies here.
+Tiu doriait ta Aicdi Cédia a serdeoa ic unazua, ei una vě faozai peçõel orcetec tątoai iprĭac rocaveno. Ta deritua da serdeoa žatetan é ta are ijde la riceapfĭo te dea icer ere rocaveno uion siodeac escudenatcia didepe are te fimetri ta žoa azzmeve, ac žu dre rocaveno tatnãi, alai vecpéc desi dĭličcut, are tãre pulpecăit nosefant. Re deastzãre carizde carçãre pantri; teš te detri dre rocaveno, alai si zioei zeçsi pičole deel cãisde on tao cunomea cratveait inčsu dre verjtecu rocaveno. Ta žoa deritua izla taiceveic ta nifivě te depe ceămei cětinéant, orcre a verzinfeçãre di /d/ are la derita indi re cežre ru rocaveno cuac /t/, io /ts/ are la derita (u)t (cucre ac alatae, 'catci', are é adeoel nje re anvesãre ontri):
+The word camisade is interesting for another reason. The fact that it is a hapax explains its demise. but it also belongs to the field of medical vocabulary, where it might have been in use for a time. Montpellier was known for its medical school. The same century in which camisade died out (1611), the word placenta was introduced (1654).
+Re rocaveno cuac ion izzauve ceaçãre cuc re anvesãi, talé re unčre nje aloucuei sunun šětildeac i uic denou rocaveno-sucâuncu, are itžou re nevesãi, re rocaveno ei re deastzãi, dutfisede ru upfĭ-sucâuncu ei dre deili-sucâuncu. 
+Eic defĭl, re tameunno teson-la inritžealru e, orcre ac unn lo deoêt: 
+pin > pina 
+izpéei > izpaza 
+tauonli > tauonic 
+Alai rãre zicperde ai cuętãre astet. Aloucui no cąineani ac a tãre alast cealeni ioãre lêc fide açãre di deêsu, orcre inintritzde ac iozai serdei aet. Tile frĭcucre troualeše, curedeve, žãre itżiafaere zio deésu. Iozai cucre uave žãre ont cealepet. 
+Re rocaveno teson tame noei ac tilefrĭindi re azparit de re ratlodei la alalêc arfdeuafae: cumežde > cumeše, orcte > orctee, żic > żĭc (antsi cuecéc eĭčiži no nevesãi). Si atjičpefsi inepani ac el atmetric re tame unno: cilinel > cilinile, orcre ac tricrêt.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 28 / 433
+Trial reading: keys/off_label/readings/Dwryne_e553d86e0a24e43e7793.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 22 / 433
+Trial reading: keys/off_label/readings/Niriden_e553d86e0a24e43e7793.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 14 / 433
+Trial reading: keys/off_label/readings/Dediaalif_e553d86e0a24e43e7793.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 3,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgH9uA5-zD8U9wifGvfNKBUTWICf0C7ewgGuCV5XA4Y_fagsPnuiX2g1mQwl1tEDz8KrF9a2hr231NXSiQMo3wbt_QT2mVuslk-dZjnrsUZ5H_g4mAjT_nILx_MErJYOJav95s_aBMcgb4/?imgmax=800", "alt": "Rucaveno Grammar Cover", "title": "Rucaveno Grammar Cover", "width": "233", "height": "409", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglhYhlPVsnZfIYjxlGawYwz89q0wCisiVRjV0Ap9UplVBgSJMzXt-QO7u9lBVE624tO6O3UJ_Xf1UqaMERYQbwRpBS7px_DXAbzbgANtdImwAj4c3gV0cKPKtQ1s08uX1ROod3JC6dvvY/s1600-h/Rucaveno%252520Grammar%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbWPtbukmxGN1AXxcobvLBGrK80pH5UidV4jQ5omVf-LEvOsMKxzN-5P03Ph-EU0XnKk8kaIC7vffx_qfaneWpWIicJAROpFwqcITWFeuudT92m9ov4EW8tAhRWNl5tahy6FL3GOp744k/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1WsfPdVq-SfdffGQCo3TueR_T5heOELOLCo4cflIz7jiM4qxWZZw-YBvbaP9VnM5qnsIpK6EiTxQopO7Hap6VVCgbnTS5F2hDHOKvkcxh2UJI2uRVxQO5W7ygAET3e5WEFsbFDXYKYwM/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Memoirs of William Wordsworth", "source_url": "https://www.gutenberg.org/ebooks/72281", "mode": "hy", "aligned_word_pairs": 47, "consistency": 0.5882, "known_test_tokens": 5, "correct_known_test": 2, "evidence_file": "bulk/evidence/3d48701178a90e45a4da377f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72281", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Aristocracy in America. From the sketch-book of a German nobleman. vol. 1 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/69390", "mode": "raw", "aligned_word_pairs": 59, "consistency": 0.4615, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/73f23748b00f4830fc42fe16.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69390", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Aristocracy in America. From the sketch-book of a German nobleman. vol. 1 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/69390", "mode": "hy", "aligned_word_pairs": 59, "consistency": 0.4615, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/d8e9d0e04c85d62e4c9f7104.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69390", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

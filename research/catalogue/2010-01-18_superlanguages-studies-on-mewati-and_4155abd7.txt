@@ -1,0 +1,68 @@
+Superlanguages: Studies on Mewati and Laal
+2010-01-18
+https://forgottenlanguages-full.forgottenlanguages.org/2010/01/superlanguages-studies-on-mewati-and.html
+Labels: Philosophy of Language, Phonosemantics, Unknown
+
+ORIGINAL EXTRACTED TEXT
+Rijihsnao elnageyigdy Jaisalmeri, Marwari, Mewati, Kannauji, Bangaru, Bundeli, Pahari ur Narsers (elod. maeyndian) elnageyigdy, aasbael agoki elelyr veryr kelahi a' Rijihsnao (Garhwali, Kumaoni, Bangani), Braj, Awadhi, Bagueli, Chattisgarhi, Bhojpuri, Bihari elnageyigdy (Maithili, Magahi). Ddeyr slivi vere goverheelyr kelisoroeg, slanki Grierson nash Chatterji (1960) a' Masica
+(1991), veyd eyheyielelyr belod anda in Wdyders graeyb (grimmidokiel greger, ergidove) nash na Eihders graeyb (na greger, namanidove).
+Ineyn rar Bhojpuri, ard areyn slamedomdy ankeleygesh an Beyrvo Slango (Purvi Hindi) nash slamedomdy kelisoroesh aageser wogh Bihari goielekdh. Beyrvo slango ur Beyrvo, zokh menaeyn eloderielelyr Eihders Slango, areyn ddes in sleyv-graeyb gohdankd rram ne Eihders bekeyn an ne menaang mad yaelireyn inddikh a' ne aerm nash zokh Ar eyhi an soeyn grimmir, sid arh, Nea-Migigeena. Ar slivi aroesh a'eyhi neloiveli slaeyrkdy nash inelwiaseyn kambine eldyeyn neloiveli grimmireyn wogh user gdy krob doraeyn ys in govre beekh, nag, wenullig basovele, adydesh ne gidi rram negoraiel elnageyigdy wogh nidovi beikerh.
+Mewido (Mewati)
+Mewido, in goielekd ys Rijihsnao elnageyigi ys Anga-Inrasna rimoelas, areyn bakre vyr invaeyd rovi moelelora beikereyn an Inelwir (Alwar), Vhiridbeyr (Bharatpur) nash Ghaelbeyr (Dholpur)
+gohdrokdeyn ys Rijihsna, nash Rirogivish nash Geyrgira goh-drokdeyn ys Slirasnai diddy ys Angoi.
+Shdrehove elange y ohdok neheirkh wark slieyn nad kirroesh ueyd ra soeyn goielekd sla rir. Ard slish kradrovey desh brysa eyngelas a' Rijihsnao eloderi deyne an megoiviel beroagh. Soeyn grimmir ankeleygdy khibdereyn ra bhraaelagas, marbhaelagas, slasndish, nash slimbele aedh. Ne andrageykdaryr slekdora ankeleygdy anrar midora ra Mewido, ardeyn beikerh, nag geagribhok nash slako aelange yohdok gidi ra Mewido nash ardeyn sleyvgoielekdh. Ddene inne 9 vaweelh, 31 krahranadh, nash 2 gobhsragh. Sley briheg mredielh inne nad sla bramr ared ineyn ddeyr inne an ne user goielekdeyn ys Rijihsnao. Ddene inne awa neymverh, slangeyelir nash beleyriel, awa gregerh, mihkeyelani nash rema nane; nash snei kihdy, gonekd, uveloreye, nag vakidove. Ne naeyneyn gekelani inkkargang a' ddeor raniel slegmredh.
+Kihi mirkang areyn bahd baho doraiel. Bir raeyneyn inne arigo doraiel an nideyne nash inne anrel ekdesh rar neymver nash kihe. Greger areyn nad gohdangeyoheesh an bir raaeynh. Awa aasbdy ys ingjekdovdy inne ddene. Ddene inne snei arehdy--bihd, bnehred, nash reydeyne. Birdokobeldy reynkdora inh ingjekdovdy. Slredreki aasbdy, warsh urger, kaarganidora, sleyvarganidora, nash birdokeldy slive vere gdykrovesh naelas dokielelas. Ne khibder slimbele aeshdeyn bin ehredeyn rnei nash anderelaneir arnahe lidoraeyn ys slami sleelekdesh aedh:
+Gojri is a language widely spoken in the state of Azad Jammu and Kashmir (henceforth AJ&K) as well as in the northern areas of Pakistan, especially in Hazara and Kohistan Districts. Grierson and Masica (1991) classify Gojri as a dialect of Rajastani (a language spoken in Rajastan, India) which is an Indo-Aryan language. He further claims that it is closer to Mewati (a language spoken in Rajastan and Sind Provinces) because of its resemblance.
+Lakhan Gusain
+John Hopkins University
+ISBN 3 89586 400 5. Languages of the World/Materials 386. 88pp.
+Nadeem Haider Bukhari
+An Introduction to Gojri Phonemes and Syllable Structure
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 115 / 387
+Trial reading: keys/off_label/readings/Dediaalif_4155abd77c5d10961fdb.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 19 / 387
+Trial reading: keys/off_label/readings/Niriden_4155abd77c5d10961fdb.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 12 / 387
+Trial reading: keys/off_label/readings/Dwryne_4155abd77c5d10961fdb.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhV-McVI3frYRVNJlWt9EEOrDri4j7lwp7YbZDRHHSksA7dRQXEgrQ5lCCB72VNOrxVgIELIzz9HMmSGWFMd6B4OUgkjT_37mM3jXwcE7p3LwOiVwhJJsQSF5C4oMPXJmr5uiULGpywDr8t/s320/superlanguages_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhV-McVI3frYRVNJlWt9EEOrDri4j7lwp7YbZDRHHSksA7dRQXEgrQ5lCCB72VNOrxVgIELIzz9HMmSGWFMd6B4OUgkjT_37mM3jXwcE7p3LwOiVwhJJsQSF5C4oMPXJmr5uiULGpywDr8t/s1600-h/superlanguages_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "A president is born", "source_url": "https://www.gutenberg.org/ebooks/78566", "mode": "hy", "aligned_word_pairs": 66, "consistency": 0.3462, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/26f1350ba725c4756b5ef90b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78566", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Tales of Men and Ghosts", "source_url": "https://www.gutenberg.org/ebooks/4514", "mode": "raw", "aligned_word_pairs": 43, "consistency": 0.2222, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/9fc0f70483c93c26c8c6422b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4514", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Tales of Men and Ghosts", "source_url": "https://www.gutenberg.org/ebooks/4514", "mode": "of", "aligned_word_pairs": 43, "consistency": 0.2222, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/bfacd25659b907ec908b42b8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4514", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Complete Poetic and Dramatic Works of Robert Browning Cambridge Edition", "source_url": "https://www.gutenberg.org/ebooks/50954", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.4375, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/f8c53df50369007dfaecfa6a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:50954", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

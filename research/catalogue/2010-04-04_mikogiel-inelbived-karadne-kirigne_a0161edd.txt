@@ -1,0 +1,62 @@
+Mikogiel Inelbived - Karadne - Kirigne
+2010-04-04
+https://forgottenlanguages-full.forgottenlanguages.org/2010/04/mikogiel-inelbived-karadne-kirigne.html
+Labels: Affel's Notebook, Affel's language, Mikogiel Inelbived
+
+ORIGINAL EXTRACTED TEXT
+Ne wamna nas eer mielel elovang an in moeriveli sleyd. Sleyrvove. In nogd ys in reyelel navemver rian, inrder weekeyn ys kaeygang eyb velaas nas wriies an vrawnos kradnad slweidang, anemareyn nas bimeyn aaeyr, awa mre weri gasang jeyd rae. Kirigni riser goes wees slid wieyn snei aseireyn uelg, nas koeleles ne sleyvnas ys ne maser ys Kirigne. Awa mre goes ne geig ys rae.
+"Kirigne! Wergeel Elars areyn kamang! "Krody ne maser. Kirigni dokkeyn eer raeyns riki sraeyg ne vireyn ys na uels waagre eligger. Moele. Ne maser wieeeyn sloeyn slnageyn nas keleydkang in kelag grody nervaeyelas. Slanki ne geig ys eer sleyvnas slid nas ne mielel nendiel elovang an in dikk. Na nees a' elaak rar ne mielel wangaweyn a' slei arga ard rianeyn reaeyg a' eeir ne grobeyn rielelang anda in mediel vawel. Asaey ga nad nees naasrai a' aeelel ard'eyn wander, everyr marnang, asaeyr vneig areyn asiwnang an ne raam weene id sleleebeyn nesid a' Kirigne.
+Neoser neegeyn a' knaw sid aagiyr areyn ne rord ys ne mras: jeyd eeirs ne kir Wergeel a' knaw ne Elars kamdy, ra aome, a' kaelelekd ne awa kaaneyn rar ne kir zid id kielel, gernagelas, slame.
+Ubrees ne rokkedyr gaar ubre. Gady nad slivi a' kielel. Sank asaey slivi ne rogd a' reder ddeor braberdyr nas basdyoraeyn ineyn id beleidy. Inrder inelel, ne Elars Wergeel sankeyn ys slomeelga zok areyn in kans slaeyel za govdy sleeelder a' in slnagreyel ys dirvang sai mraselyr vood, berraielelas, a' sdres ddeor gneiyr rid rangereyn nas bielm krikkes a' ne wnedkees voeleligereyn gebaod kaan. Awa rar ne slaeye, awa rar in koela ys sleygir, rai relik ys uoel nas in boeki ys dieli vneig, nas rai mane arga Ar wnad slami badidady nas raddre rreyod. Inelel soeyn kirrody ne Elars Wergeel an eer kiroad griws vyr in zodi slari dirvang eynger in eliaser ys meys nas mnaeyne.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 81 / 314
+Trial reading: keys/off_label/readings/Dediaalif_a0161edd26ccb69fa7a6.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 59 / 314
+Trial reading: keys/off_label/readings/Niriden_a0161edd26ccb69fa7a6.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 29 / 314
+Trial reading: keys/off_label/readings/Dwryne_a0161edd26ccb69fa7a6.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYgajh8uLqUPCsV118GvOLfj5NIIYHEw4A-MkU0FblCn6iZ9gOPxfZPy8wagFssQvqr7Ui2aFpXf8b_ZtR3GMTgOdjW8adcrRyKiaEQ5CLNPJQDG5pvNPbOjhPDvFisMkCyZfpKE_6WRs/s320/mikogiel2_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYgajh8uLqUPCsV118GvOLfj5NIIYHEw4A-MkU0FblCn6iZ9gOPxfZPy8wagFssQvqr7Ui2aFpXf8b_ZtR3GMTgOdjW8adcrRyKiaEQ5CLNPJQDG5pvNPbOjhPDvFisMkCyZfpKE_6WRs/s1600/mikogiel2_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "An Impartial Narrative of the Most Important Engagements Which Took Place Between His Majesty's Forces and the Rebels, During the Irish Rebellion, 1798.", "source_url": "https://www.gutenberg.org/ebooks/28529", "mode": "of", "aligned_word_pairs": 52, "consistency": 0.3, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/54bf987d4bed4a089867465e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:28529", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "An Impartial Narrative of the Most Important Engagements Which Took Place Between His Majesty's Forces and the Rebels, During the Irish Rebellion, 1798.", "source_url": "https://www.gutenberg.org/ebooks/28529", "mode": "ofhy", "aligned_word_pairs": 52, "consistency": 0.3, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/67723ee3f06babf37a484021.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:28529", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Amazing Marriage — Volume 4", "source_url": "https://www.gutenberg.org/ebooks/4486", "mode": "omit_a_an:raw", "aligned_word_pairs": 47, "consistency": 0.45, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/ae3efb6283abaa873ab30f9f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4486", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Amazing Marriage — Volume 4", "source_url": "https://www.gutenberg.org/ebooks/4486", "mode": "omit_a_an:hy", "aligned_word_pairs": 47, "consistency": 0.45, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/dbc0e7d0d4b0f528e469ef46.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4486", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Complete Project Gutenberg Works of George Meredith", "source_url": "https://www.gutenberg.org/ebooks/4500", "mode": "omit_a_an:raw", "aligned_word_pairs": 47, "consistency": 0.45, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/e796415c2cf47f4a536ea926.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4500", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Complete Project Gutenberg Works of George Meredith", "source_url": "https://www.gutenberg.org/ebooks/4500", "mode": "omit_a_an:hy", "aligned_word_pairs": 47, "consistency": 0.45, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/f353d632e91dd622c2af3066.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4500", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Paul Ralston", "source_url": "https://www.gutenberg.org/ebooks/75309", "mode": "raw", "aligned_word_pairs": 47, "consistency": 0.4444, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/a15c65be8f0d0f8316f46ca3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75309", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Paul Ralston", "source_url": "https://www.gutenberg.org/ebooks/75309", "mode": "hy", "aligned_word_pairs": 47, "consistency": 0.4444, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/12ca2d09c839e6b4164054bf.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75309", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

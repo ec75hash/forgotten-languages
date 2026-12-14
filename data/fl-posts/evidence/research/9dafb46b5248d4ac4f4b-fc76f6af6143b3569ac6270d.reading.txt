@@ -1,0 +1,79 @@
+35-36 ليبرو ده لا کنتمپلذيؤن
+https://forgottenlanguages-full.forgottenlanguages.org/2019/02/35-36.html
+STATUS: multi_anchor_source_match
+SOURCE: La nube del no-saber, Spanish edition at El Santo Nombre
+https://elsantonombre.org/wp-content/uploads/2022/04/la-nube-del-no-saber.pdf
+
+Machine source attribution and provisional word mappings; original/source differences require review. This is not a fully reviewed translation.
+
+PARAGRAPH 2 — source_aligned_candidate
+ORIGINAL: 35 ده لا لکتورا، ال پنسمينتو ی لا ارذيؤن، ترس هأبيتس که ها 
+ده دسغجر ال پرينذيپينته ان لا کنتمپلذيؤن نو ابستنته، تدو 
+اکل که اسپيرا ا لا کنتمپلذيؤن ها ده قلتيبر ال استوديو، لا 
+رفلکسيؤن ی لا ارذيؤن، و ديچو ده اترا منرا، لا لکتورا، ال 
+پنسمينتو ی لا ارذيؤن. اترس هن اسکريتو صبره استس ديسذيپلينس کن 
+مأس دتنيمينتو ده لو که يو پودو هذر اکی، پر اسو نو های نذسيدد 
+ده که ترته ده اجس اهرا ان دتجه. پرو ديرء استو ا لس که پودن 
+لير استه ليبرو، تنتو پرينذيپينتس کمو اون پکو ابنزدس (اونکه نو ا 
+لس موی اکسپرتس ان لا کنتمپلذيؤن): استس ترس کشس صن تن 
+اينتردپندينتس که اس ايمپسيبله پنسر صين پريمرو لير و -لو که اس 
+لو ميسمو- هبر ايدو لير ا اترس. پوس لا لکتورا ی لا اوديذيؤن صن 
+رعلمنته ونا ميسما کسا؛ لس صذردتس اپرندن ليندو ليبرس ی لس 
+نو لتردس اپرندن ده لس صذردتس که پرديکن لا پلبرا ده ديس. 
+لس پرينذيپينتس ی لس پکو ابنزدس که نو صه اسفورزن پر مديتر 
+لا پلبرا ده ديس نو دبرين صرپرندرسه صی صن اينکپذس ده ارر. لا 
+اکسپرينذيا کنفيرما استو. لا پلبرا ده ديس، هبلدا و اسکريتا، اس 
+کمو اون اسپخو. لا رزؤن اس تو اخو اسپيريتول، ی لا کنذينذيا تو 
+سمبلنته اسپيريتول. ی اسی کمو امپلعس اون اسپخو پرا دتکتر اون 
+دفکتو ان تو پرسنا -ی صين اون اسپخو و الگوين که ته ديگا دؤنده استأ 
+لا متا نو پدريس دسقبريرلا-، ده لا ميسما منرا، ان ال اردن 
+اسپيريتول، صين لا لکتورا و لا اوديذيؤن ده لا پلبرا ده ديس، ال 
+همبره، ذيگو اسپيريتولمنته ا کوسا ده صو پکدو هبيتول، اس اينکپز 
+ده بر لا منچا ان صو کنذينذيا. قندو ونا پرسنا دسقبره ان ال 
+اسپخو -و صه انترا پر اترا- که صو کارا استأ صوذيا، با اينمديتمنته 
+ا لا فونته ی صه لبا. ده لا ميسما منرا، قندو اون همبره ده بونا 
+بلونتد صه به ا صی ميسمو رفلخدو پر لس اسکريتورس و پر لا 
+پرديکذيؤن ده اترس ی صه دا قنتا ده که صو کنذينذيا استأ منچدا، 
+کغه اينمديتمنته ا ليمپيرسه. صی اس ونا ملا ابرا پرتيقلر لا که 
+دسقبره، انتنذس لا فونته که ها ده بوسکر اس لا ايگلسيا ی ال اگوا 
+که ها ده اپليکرسه اس لا کنفسيؤن صگون لا کستومبره ده لا ايگلسيا. 
+پرو صی اس لا ريز ذيگا ی لا تندنذيا ال پکدو لو که به، انتنذس لا 
+فونته که دبه بوسکر اس ال ديس ده تدا ميسريکرديا ی ال اگوا که ها 
+ده امپلعر اس لا ارذيؤن کن تدو لو که استو صوپنه. پر اسو کيرو که 
+انتيندس کن کلريدد که پرا لس پرينذيپينتس ی لس پکو ابنزدس 
+ان لا کنتمپلذيؤن، لا لکتورا و لا اسقچا پندردا ده لا پلبرا ده 
+ديس ها ده صر لو پريمرو، يا که صين اون تيمپو کنسگردو ا لا 
+رفلکسيؤن صريا نو پوده هبر ارذيؤن گنوينا.
+SOURCE CANDIDATE: 35 de la lectura el pensamiento y la oracion tres habitos que ha de desarrollar el principiante en la contemplacion no obstante todo aquel que aspira a la contemplacion ha de cultivar el estudio la reflexion y la oracion o dicho de otra manera la lectura el pensamiento y la oracion otros han escrito sobre estas disciplinas con mas detenimiento de lo que yo puedo hacer aqui por eso no hay necesidad de que trate de ellas ahora en detalle pero dire esto a los que puedan leer este libro tanto principiantes como un poco avanzados aunque no a los muy expertos en la contemplacion estas tres cosas son tan interdependientes que es imposible pensar sin primero leer o lo que es lo mismo haber oido leer a otros pues la lectura y la audicion son realmente una misma cosa los sacerdotes aprenden leyendo libros y los no letrados aprenden de los sacerdotes que predican la palabra de dios los principiantes y los poco avanzados que no se esfuerzan por meditar la palabra de dios no deberian sorprenderse si son incapaces de orar la experiencia confirma esto la palabra de dios hablada o escrita es como un espejo la razon es tu ojo espiritual y la conciencia tu semblante espiritual y asi como empleas un espejo para detectar un defecto en tu persona y sin un espejo o alguien que te diga donde esta la mota no podrias descubrirla de la misma manera en el orden espiritual sin la lectura o la audicion de la palabra de dios el hombre ciego espiritualmente a causa de su pecado habitual es incapaz de ver la mancha en su conciencia cuando una persona descubre en el espejo o se entera por otra que su cara esta sucia va inmediatamente a la fuente y se lava de la misma manera cuando un hombre de buena voluntad se ve a si mismo reflejado por las escrituras o por la predicacion de otros y se da cuenta de que su conciencia esta manchada corre inmediatamente a limpiarse si es una mala obra particular la que descubre entonces la fuente que ha de buscar es la iglesia y el agua que ha de aplicarse es la confesion segun la costumbre de la iglesia pero si es la raiz ciega y la tendencia al pecado lo que ve entonces la fuente que debe buscar es el dios de toda misericordia y el agua que ha de emplear es la oracion con todo lo que esto supone por eso quiero que entiendas con claridad que para los principiantes y los poco avanzados en la contemplacion la lectura o la escucha ponderada de la palabra de dios ha de ser lo primero ya que sin un tiempo consagrado a la reflexion seria no puede haber oracion genuina
+LITERAL GLOSS (unknowns in brackets): [35] de la lectura el pensamiento y la oracion tres habitos que ha de desarrollar el principiante en la contemplacion no obstante todo aquel que aspira a la contemplacion ha de cultivar el estudio la reflexion y la oracion o dicho de otra manera la lectura el pensamiento y la oracion otros han [اسکريتو] sobre estas [ديسذيپلينس] con mas [دتنيمينتو] de lo que yo [پودو] hacer aqui por eso no hay necesidad de que [ترته] de [اجس] [اهرا] en detalle pero dire esto a [لس] que puedan leer este libro tanto principiantes como un poco avanzados aunque no a [لس] muy expertos en la contemplacion estas tres cosas son tan interdependientes que es imposible pensar sin primero leer o lo que es lo mismo haber oido leer a otros pues la lectura y la audicion son realmente una misma cosa [لس] sacerdotes aprenden leyendo libros y [لس] no letrados aprenden de [لس] sacerdotes que predican la palabra de dios [لس] principiantes y [لس] poco avanzados que no se esfuerzan por meditar la palabra de dios no deberian sorprenderse si son incapaces de orar la experiencia confirma esto la palabra de dios hablada o escrita es como un espejo la razon es tu ojo espiritual y la conciencia tu [سمبلنته] espiritual y asi como empleas un espejo para detectar un defecto en tu persona y sin un espejo o alguien que te diga donde esta la mota no podrias descubrirla de la misma manera en el orden espiritual sin la lectura o la audicion de la palabra de dios el hombre ciego espiritualmente a causa de su pecado habitual es incapaz de ver la mancha en su conciencia cuando una persona descubre en el espejo o se entera por otra que su [کارا] esta [صوذيا] [با] inmediatamente a la fuente y se [لبا] de la misma manera cuando un hombre de buena voluntad se ve a si mismo reflejado por [لس] escrituras o por la predicacion de otros y se da cuenta de que su conciencia esta manchada corre inmediatamente a limpiarse si es una mala obra particular la que descubre entonces la fuente que ha de buscar es la iglesia y el agua que ha de aplicarse es la confesion segun la costumbre de la iglesia pero si es la raiz [ذيگا] y la [تندنذيا] el pecado lo que ve entonces la fuente que debe buscar es el dios de toda misericordia y el agua que ha de emplear es la oracion con todo lo que esto supone por eso quiero que entiendas con claridad que para [لس] principiantes y [لس] poco avanzados en la contemplacion la lectura o la escucha ponderada de la palabra de dios ha de ser lo primero ya que sin un tiempo consagrado a la reflexion seria no puede haber oracion genuina
+
+PARAGRAPH 3 — source_aligned_candidate
+ORIGINAL: 36 دل مدو ده مديتر پرپيو ده لس کنتمپلتيبس لس که، صين 
+امبرگو، استأن کنتينومنته اقپدس ان لا کنتمپلذيؤن، اکسپريمنتن 
+تدو استو ده مدو ديفرنته. صو مديتذيؤن صه پرذ مأس ا ونا اينتويذيؤن 
+رپنتينا و ا ونا اسقرا ذرتزا. اينتويتيبا ی رپنتينمنته صه درأن 
+قنتا ده صهوس پکدس و ده لا بندد ده ديس، پرو صين هبر هچو 
+نينگون اسفورزو کنسذينته پرا کمپرندر استو پر مديو ده لا لکتورا 
+و اترس مديس. ونا اينتويذيؤن کمو استا اس مأس ديبينا که هومنا ان صو 
+اريگن. ده هچو، ان استه پونتو نو مي ايمپرتا که دخس ده مديتر تنتو 
+ان تو نتورلزا کيدا کمو ان لا بندد ده ديس. صوپنگو، نتورلمنته، 
+که استأس مبيدو پر لا گرذيا ی که اش پديدو کنسخو پرا دخر اترأس 
+استس پرأکتيکس. پوس انتنذس بستا کن ذنترر تو اتنذيؤن ان ونا 
+سيمپله پلبرا تل کمو پکدو و ديس (و اترا که پرفيرس)، ی صين لا 
+اينتربنذيؤن دل پنسمينتو انليتيکو پودس پرميتيرته اکسپريمنتر 
+ديرکتمنته لا رعليدد که صيگنيفيکا. نو امپليس لا اينتليگنذيا 
+لؤگيکا پرا اکسمينر و اکسپليکرته استا پلبرا، نی کنسينتس پندرر 
+شوس ديفرنتس صنتيدس، کمو صی تدو اجو ته پرميتيرا اينکرمنتر تو 
+عمور. نو کرو که ال رزنمينتو آيوده نونکا ان لا کنتمپلذيؤن. پر 
+اسو ته اکنسخو که دخس استس پلبرس تل قال، کمو اون کنخونتو، پر 
+اسی دذيرلو. قندو پينشس ان ال پکدو، نو ته رفيرس ا نينگونو ان 
+پرتيقلر؛ صينو صؤلو ا تی ميسمو، ی تمپکو ا ندا پرتيقلر ان تی 
+ميسمو. کرو که استا اسقرا کنذينذيا گلبل دل پکدو (رفيريئندته 
+سؤلو ا تی ميسمو، پرو ده ونا منرا ايندفينيدا، کمو ا کنخونتو) پوده 
+اينذيترته ا لا فوريا ده اون انيمل صلبخه انخولدو. قلکيرا که ته 
+ابسربه، صين امبرگو، نو نترأ نينگون کمبيو ان تو اکسپرسيؤن ی صوپندرأ 
+که استأس پرفکتمنته ترنکيلو ی ان اردن. صنتدو، کمينندو، 
+اچدو، دسکنسندو، ده پيه و ده رديجس اپرذرأس کمپلتمنته 
+رلخدو ی ان پز.
+SOURCE CANDIDATE: 3536 del modo de meditar propio de los contemplativos los que sin embargo estan continuamente ocupados en la contemplacion experimentan todo esto de modo diferente su meditacion se parece mas a una intuicion repentina o a una oscura certeza intuitiva y repentinamente se daran cuenta de sus pecados o de la bondad de dios pero sin haber hecho ningun esfuerzo consciente para comprender esto por medio de la lectura u otros medios una intuicion como esta es mas divina que humana en su origen de hecho en este punto no me importa que dejes de meditar tanto en tu naturaleza caida como en la bondad de dios supongo naturalmente que estas movido por la gracia y que has pedido consejo para dejar atras estas practicas pues entonces basta con centrar tu atencion en una simple palabra tal como pecado o dios u otra que prefieras y sin la intervencion del pensamiento analitico puedes permitirte experimentar directamente la realidad que significa no emplees la inteligencia logica para examinar o explicarte esta palabra ni consientas ponderar sus diferentes sentidos como si todo ello te permitiera incrementar tu amor no creo que el razonamiento ayude nunca en la contemplacion por eso te aconsejo que dejes estas palabras tal cual como un conjunto por asi decirlo cuando pienses en el pecado no te refieras a ninguno en particular sino solo a ti mismo y tampoco a nada particular en ti mismo creo que esta oscura conciencia global del pecado refiriendote solo a ti mismo pero de una manera indefinida como a conjunto puede incitarte a la furia de un animal salvaje enjaulado cualquiera que te observe sin embargo no notara ningun cambio en tu expresion y supondra que estas perfectamente tranquilo y en orden sentado caminando echado descansando de pie o de rodillas apareceras completamente relajado y en paz
+LITERAL GLOSS (unknowns in brackets): [36] del modo de meditar propio de [لس] contemplativos [لس] que sin embargo estan continuamente ocupados en la contemplacion experimentan todo esto de modo diferente su meditacion se parece mas a una intuicion repentina o a una oscura certeza intuitiva y repentinamente se daran cuenta de sus pecados o de la bondad de dios pero sin haber hecho ningun esfuerzo consciente para comprender esto por medio de la lectura o otros [مديس] una intuicion como esta es mas divina que humana en su [اريگن] de hecho en este punto no [مي] importa que dejes de meditar tanto en tu naturaleza [کيدا] como en la bondad de dios [صوپنگو] naturalmente que estas movido por la gracia y que [اش] [پديدو] consejo para dejar atras estas practicas pues entonces [بستا] con centrar tu atencion en una simple palabra tal como pecado o dios o otra que [پرفيرس] y sin la [اينتربنذيون] del pensamiento [انليتيکو] [پودس] [پرميتيرته] experimentar directamente la realidad que significa no [امپليس] la inteligencia [لوگيکا] para [اکسمينر] o [اکسپليکرته] esta palabra ni [کنسينتس] ponderar sus diferentes sentidos como si todo ello te [پرميتيرا] [اينکرمنتر] tu amor no creo que el [رزنمينتو] [ايوده] nunca en la contemplacion por eso te aconsejo que dejes estas palabras tal cual como un conjunto por asi decirlo cuando pienses en el pecado no te refieras a ninguno en particular sino solo a ti mismo y tampoco a nada particular en ti mismo creo que esta oscura conciencia [گلبل] del pecado [رفيرييندته] solo a ti mismo pero de una manera [ايندفينيدا] como a conjunto puede [اينذيترته] a la [فوريا] de un [انيمل] [صلبخه] [انخولدو] cualquiera que te [ابسربه] sin embargo no [نترا] ningun cambio en tu expresion y [صوپندرا] que estas perfectamente tranquilo y en orden sentado caminando [اچدو] [دسکنسندو] de pie o de rodillas [اپرذراس] completamente relajado y en paz

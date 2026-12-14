@@ -1,0 +1,93 @@
+Làmlúan (Lemnos)
+2009-12-27
+https://forgottenlanguages-full.forgottenlanguages.org/2009/12/lamluan-lemnos.html
+Labels: Aegean, Ladd cryptolect, Lemnos, Pre-Indoeuropean
+
+ORIGINAL EXTRACTED TEXT
+Sólèláèdies dí Eteruskan raen edetsl wíen iwéndiwúed id s' tnu ren lòrslaps dí wí eidaked raedd aeon sónglà lánslóaslà wòlèat, azáng and aeon lánslóaslà szir tadèsdèd fudd s'islánd ladd Lemnos raedd s'lùrd ladd s'Aeslàan Soa. Làmlúan (Lemnos) idda klùwn lòrinkilólat ferom aeon sónglà inskèwíd sdèlà wíaèng s' engedded ileslà ladd aeon yrèor, wedèd dí s' sóksd kendìry wíwùé kèst.
+Dis idda aeon lúke slandweok and aeon komplàdè éwuénke zast, issa wùlzáws:
+Agostiniani L. Sull’ etrusco delle stele di Lemno e su alcuni aspetti del consonantismo etrusco. Archivio glottologico italiano, 71, 1986 (1987).
+Brandenstein W. Die tyrrhenische Stele von Lemnos. Leipzig 1934 (Nachdruck-Osnabrück, 1972).
+Brandenstein W. Tyrrhener. Pauly’s Real Encyclopaedie der klassischen Altertumswissenschaft. 2te Reihe. Hbd. 14, Stuttgart, 1948.
+De Simone C. I Tirreni a Lemnos : l’alfabeto. Studi etruschi, 60, 1995.
+De Simone C. I Tirreni a Lemnos: Evidenza lingistica e tradizione storiche. Firenze, 1996.
+Duhoux Y. Les inscriptions non grecques de Lemnos: étrusque et vieux perse? Paleograeca et Mycenaea Antonino Barton??k quinque et sexagenario oblate. Brunae, 1991.
+Heurgon J. A propos de l’inscription “tyrrhénienne” de Lemnos. Comptes Rendues de l’Academie des Inscriptions et Belles-Lettres, 1980.
+Kretschmer P. Die tyrrhenische Inschriften der Stele von Lemnos. Glotta, 29. 1942;
+Lejeune M. Un Phocéen a Lemnos? Comptes Rendues de l’ Academie des Inscriptions et Belles-Lettres, 1980.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 43 / 217
+Provenance: inventory_leads/all_ladd_partial_readings.json
+[Sólèláèdies] to [Eteruskan] have [edetsl] [wíen] [iwéndiwúed] {and|with} the [tnu] are perhaps to [wí] [eidaked] in {a|an|do} single language [wòlèat] , [azáng] with {a|an|do} language [szir] [tadèsdèd] on the [islánd] of [Lemnos] in the [lùrd] of the [Aeslàan] [Soa] . [Làmlúan] [Lemnos] is [klùwn] [lòrinkilólat] [ferom] {a|an|do} single [inskèwíd] [sdèlà] [wíaèng] the [engedded] [ileslà] of {a|an|do} [yrèor] , [wedèd] to the [sóksd] [kendìry] [wíwùé] [kèst] .
+[Dis] is {a|an|do} [lúke] [slandweok] with {a|an|do} [komplàdè] [éwuénke] [zast] , as [wùlzáws] :
+[Agostiniani] [L] . [Sull’] [etrusco] [delle] [stele] to [Lemno] [e] [su] [alcuni] [aspetti] [del] [consonantismo] [etrusco] . [Archivio] [glottologico] [italiano] , [71] , [1986] [1987] .
+[Brandenstein] [W] . [Die] [tyrrhenische] [Stele] [von] [Lemnos] . [Leipzig] [1934] [Nachdruck-Osnabrück] , [1972] .
+[Brandenstein] [W] . [Tyrrhener] . [Pauly’s] [Real] [Encyclopaedie] [der] [klassischen] [Altertumswissenschaft] . [2te] [Reihe] . [Hbd] . [14] , [Stuttgart] , [1948] .
+[De] [Simone] [C] . i [Tirreni] a [Lemnos] : [l’alfabeto] . [Studi] [etruschi] , [60] , [1995] .
+[De] [Simone] [C] . i [Tirreni] a [Lemnos] : [Evidenza] [lingistica] [e] [tradizione] [storiche] . [Firenze] , [1996] .
+[Duhoux] we . [Les] [inscriptions] [non] [grecques] [de] [Lemnos] : [étrusque] [et] [vieux] [perse] ? [Paleograeca] [et] [Mycenaea] [Antonino] [Barton] ? ? [k] [quinque] [et] [sexagenario] [oblate] . [Brunae] , [1991] .
+[Heurgon] [J] . a [propos] [de] [l’inscription] [tyrrhénienne] [de] [Lemnos] . [Comptes] [Rendues] [de] [l’Academie] [des] [Inscriptions] [et] [Belles-Lettres] , [1980] .
+[Kretschmer] p . [Die] [tyrrhenische] [Inschriften] [der] [Stele] [von] [Lemnos] . [Glotta] , [29] . [1942] ;
+[Lejeune] [M] . [Un] [Phocéen] a [Lemnos] ? [Comptes] [Rendues] [de] [l’] [Academie] [des] [Inscriptions] [et] [Belles-Lettres] , [1980] .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 13 / 214
+Trial reading: keys/off_label/readings/Dwryne_142f72453ee1b50e48c9.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 5 / 214
+Trial reading: keys/off_label/readings/Niriden_142f72453ee1b50e48c9.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 4 / 214
+Trial reading: keys/off_label/readings/Dediaalif_142f72453ee1b50e48c9.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 59,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/lamluan-lemnos.html",
+      "title": "Làmlúan (Lemnos)",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcVU0ytnnf6e4Ks2_mbkTZyuAMbieAZBlhFQm3X3duNGLxi7aK7Qd-6vQg8HztQN7eFYbvfHJp8wxmUSozuu3sxptSmsubKLlJh-0YUKdTn7vHhpNXVqm6fgoP0CJb30cXHJsi59eQjA/s320/lemnoski_jezik.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcVU0ytnnf6e4Ks2_mbkTZyuAMbieAZBlhFQm3X3duNGLxi7aK7Qd-6vQg8HztQN7eFYbvfHJp8wxmUSozuu3sxptSmsubKLlJh-0YUKdTn7vHhpNXVqm6fgoP0CJb30cXHJsi59eQjA/s1600-h/lemnoski_jezik.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcVU0ytnnf6e4Ks2_mbkTZyuAMbieAZBlhFQm3X3duNGLxi7aK7Qd-6vQg8HztQN7eFYbvfHJp8wxmUSozuu3sxptSmsubKLlJh-0YUKdTn7vHhpNXVqm6fgoP0CJb30cXHJsi59eQjA/s1600-h/lemnoski_jezik.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_img/APIUysjw8KGByCUwuAy9wOcQGd1n1IvG9RdnO1rUEsOcdUUSfdZC_qrehWXXBFwQVPwtbQ_TlaIxCESUO6A=s1600",
+      "path": "inventory_leads/all_2009_images/59_00.jpg",
+      "sha256": "da4bd7211c4c80f9df81f1a7a3263a8b595aee599ee726bc86f0af166b90cb2a",
+      "bytes": 11940,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/59_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcVU0ytnnf6e4Ks2_mbkTZyuAMbieAZBlhFQm3X3duNGLxi7aK7Qd-6vQg8HztQN7eFYbvfHJp8wxmUSozuu3sxptSmsubKLlJh-0YUKdTn7vHhpNXVqm6fgoP0CJb30cXHJsi59eQjA/s320/lemnoski_jezik.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcVU0ytnnf6e4Ks2_mbkTZyuAMbieAZBlhFQm3X3duNGLxi7aK7Qd-6vQg8HztQN7eFYbvfHJp8wxmUSozuu3sxptSmsubKLlJh-0YUKdTn7vHhpNXVqm6fgoP0CJb30cXHJsi59eQjA/s1600-h/lemnoski_jezik.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Soldier of the Valley", "source_url": "https://www.gutenberg.org/ebooks/17156", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/c483dd940acb90ab78254743.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:17156", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

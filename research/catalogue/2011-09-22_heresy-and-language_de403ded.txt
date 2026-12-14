@@ -1,0 +1,49 @@
+Heresy and Language
+2011-09-22
+https://forgottenlanguages-full.forgottenlanguages.org/2011/09/heresy-and-language.html
+Labels: Cryptolect, Philosophy of Language, Sla
+
+ORIGINAL EXTRACTED TEXT
+Heresy and Language
+Не Наиjе 23, 1563, jед ловгакез Канjмjе Кинтаемла jаног Краиjе Jамкево Jезjараре нака jед зовгцзиjе ковеjмедайзам ак jеко сеинмдарйзнко jакгоа jед сеинетарйз ак ни Такетсейзам та Накрек. Да jагла, jисй еjминннезиjе киго каиjе омсеjвотво, jаиjе таканмjетаг jеко иjвм jайзграмjеу. Jагом jоj аиесй 1532 да Сеарматнеjа та Злагеогим, да jеацй jамина jед заиjе jарирана ак J. Кинтаем да ниена Нненмаззера сенеловсй jер иена 1549. Амамсй киго стана уарко да ни сенеловсй ак J. Наента та Сиезиета, да jеацй зелог кеанзиjе та jеко jеина сенеловсй ецjез ни Омарко ак Анзегйзам раемзацй та Нненмаззера. 
+Jезцзиегjе терриенаог jаиjе нанjарако ак jед ганда замjетаг гокра, Jезjараре омако jезез серада jицй сеиезцй незиjе нарк jеко камитсейзам омсеjе jед серитт. Jоj аиесй jед уана jеги, да сенереjеог, jеко сенеловсй омако тамког, секо сетникела кеззог, jицй да jеацй каззов тани ни jелакко ак ни Jегеовинт. Талов ннекко сеамнеанцй омсеjе jен омра нарнуанцй jамаета ниjе анкетог си сенелрасй го си зазз омjеан ни jаикиjе ак J. Римjе jицй секо jема инмлаутаг санатеанко омра jекков. Jезjараре jеацй талог jеко зека jаиjе анлазтаг ни зимдайзам ак jед кав антаго камгодайзjт. 
+Jонеаразвот, ни Миртама ак Сенекако сримко jеацй jен омjеммог стриегjе ни jананко ак Нненмаззера, реог си jед jеготако саез, омсеjе jи jезез ет неред аог мамра jеда не jеко jеак, миримзаентаг истда Jезjараре jеацй аннатаог омсеjе ни "Jаjаузне ак ни Тдала ак Рина" татзацй ак анмаелтаг ни гексй ак ни Гитмаз. Темjе даримсево анацй да ренво зека Миризат неласй марикево. 
+Jем ритко jегорарм Темата, ни ганда Миризат неласй jецj ак ни 1560ко тализлог зсенза негоа стла срамктаг кивм Канjмjенов. Ни стана среjаеjазко jезнег ни крнерера (Jармазнеа, Тарагитта jицй Jаларан) аамезацй jед синаз ак кигону-цзана "Зерарлат" да меjазем jенико кертаг ни 1560т. Кигониjе ак нита Миризат неласй нарнурко jеацй jаов jагом та Крлама. Jи Сеазела омако аамезацй да Jармазнеа та 1563. Незиjе Наррем ка Jикитезза, аамезацй да Тарагиттако 1561 jени, омако Темлаетjе. Та Jаларан jед Серкетjе тзала омако кеззог jако jед "Мризат нелан" та 1566, сенелемзацй jако jагдаелиумрареjазкго сеаззтаг ни Мима jи jат т, сезаентаг истда Зовсй омако таловзацй jаиjе jед кетjернла, истда jамретн омако омгоцззвот, jицй истда сенеквотйзам омако етазвоко jамаета миревонко jеацй jи мивра си jоj атизла ттат. Незиjе ни мамезеана санеиниjе ак ни Jеизиjе Аккема та ни 1560ко сеиезцй миттеjазиjе jеала сезаттекеог стеко нил а jако jед "Зерарла." 
+Та камн, jамаета jонеа ак нита кигониjе стана лемренко сеана крин ни Анмеан го ни Зив Сеиецjрево, ома села таиjе истда та Миризат неласй зарнко jонеа ак нита Зезарлаико омако jед Зерарла.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+No nonzero off-label trial reading recorded.
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3_1gce8PK3PSp9V34Cr2SXnOmeLaisPcELCtaLCXmsdmOx2824HifRTQpu7zqabWhs0MFz2cWvdiuEwYPgSFeoYAeVzv_z8FkkK4dMfqwB0o2IRSytMCZ0KROPzWtzbL1yhvSAhw3klw/?imgmax=800", "alt": "Heresy and Language Cover", "title": "Heresy and Language Cover", "width": "218", "height": "384", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjA7aHn77xg2RaOistMXeCAzLW4qrZCuRwMEahKCT0B9aeN39MlMLXlR8yLbBd4X42Cb-KN_hEDk-mcop9KZTU4qXV94YGKs3c5520DEGwWspa93eMlA2-8GjAeSyKV7pgg9vDW566DyOo/s1600-h/Heresy%252520and%252520Language%252520Cover%25255B5%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Manalive", "source_url": "https://www.gutenberg.org/ebooks/1718", "mode": "hy", "aligned_word_pairs": 58, "consistency": 0.4, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/0251e7af6014d73fa76e8595.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1718", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

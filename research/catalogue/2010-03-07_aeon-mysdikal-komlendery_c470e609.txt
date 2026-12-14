@@ -1,0 +1,57 @@
+Aeon mysdikal komléndéry
+2010-03-07
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/aeon-mysdikal-komlendery.html
+Labels: Ladino, Semitica, Sephardim
+
+ORIGINAL EXTRACTED TEXT
+Aeon Mysdikal Komléndéry fudd s'slong ladd slongim 
+Dis Yam konslewér issa s' sligslest lòrwukdion anso lén kan obdéin ifeshi terailúng. Wen y raen akkiéd aeon terue klùwlàdslà ladd slod id éslìike raedd dat klùwlàdslà raedd slók aeon lenlur dat wilst slòajíng and oders, vaj atdènwèng dí niz wewèat ynts, niz lènd idda savo dat dilé and slod; wen y ren and niz sleart konsdéntat luar slod, edden wilst niz wedy idda raedd s' slokiety ladd lén; wen y ren raedd dat sdédè wik s'slong fudd s' éládion wítyen slod id len máedikalat wéskèwís raedd s' dderso:
+Slàep, wét raedd im sleart yjid; idda iz s' tuike ladd raedd im wízádded dat klùkjid
+Díaz-Mas, Paloma. (Georg K. Zucker, trans.) 1992. Sephardim: The Jews from Spain. University of Chicago Press.
+Schwarzwald, Ora (Rodriguez). 1993. Morphological Aspects in the Development of Judeo-Spanish. Folia linguistica. V. 27. No. 1-2.
+The Sephardic Tradition: Ladino and Spanish-Jewish Literature, ed. by Moshe Lazar. New York, W.W. Norton, 1972.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 13 / 128
+Trial reading: keys/off_label/readings/Niriden_c470e6095962a1d3d426.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 6 / 128
+Trial reading: keys/off_label/readings/Dediaalif_c470e6095962a1d3d426.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 5 / 128
+Trial reading: keys/off_label/readings/Dwryne_c470e6095962a1d3d426.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjr6UwBX4dIYp_7gaDr-uhm_9viTIdBrRlX_JAIGKSiZ9KVekhVA2GZP_q-UgpkXjKzb5HnDTHsSad5aZLUa-abZnWgpaIdfZrBSHSsL627oHCSHcfmTVbH8pPhqJRHrZ_q7LjXOhpCD8I/s320/mysdikal_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjr6UwBX4dIYp_7gaDr-uhm_9viTIdBrRlX_JAIGKSiZ9KVekhVA2GZP_q-UgpkXjKzb5HnDTHsSad5aZLUa-abZnWgpaIdfZrBSHSsL627oHCSHcfmTVbH8pPhqJRHrZ_q7LjXOhpCD8I/s1600-h/mysdikal_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The books of the Apocrypha", "source_url": "https://www.gutenberg.org/ebooks/75434", "mode": "raw", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/791de7e3c6656bdb47979116.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75434", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

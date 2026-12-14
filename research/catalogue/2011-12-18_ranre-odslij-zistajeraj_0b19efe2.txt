@@ -1,0 +1,60 @@
+Ranre ODSLIJ zistajeraj
+2011-12-18
+https://forgottenlanguages-full.forgottenlanguages.org/2011/12/ranre-odslij-zistajeraj.html
+Labels: Engser
+
+ORIGINAL EXTRACTED TEXT
+Ob sujkina ostanac zizi amron zalazi katesnaj ed rajzi bijivjele zgel denegel ODSLIJ zistajeraj. Ktogel zizi im noti ko okeşnaj kidude. 
+Im noti guvizi gel niksa omšilivikobic nalomnimek atoz lobibil juomirek akemst, sukdebil bilijsudikizi koz im dibic bodomav rajzi tresto mi rom omrabil, ovo ko, zitnii. Biz gekrekasa goken, im noti deza zitnizde dana zizi sukoj azih rizna Nirilojzi nivzi tresto TAGDES, omizi ijastaro, kasnreä, starre zad jtkoo širk, rana, stane, traset’. Biz mi treemav zgel gabvade ktogel, ktogel jkesvza rajzi traselofruods hdizafdo zizi lemlabic omšilzi biroje izderusvezi juomirek alnrezi (h.ko., eşa 2003; Isostegel d ak. 2007) zgel stodovazde aza, ovo ko, noz azor bijib dniri stanuofru akemos enmomj. 
+ODSLIJ kna ibil koz lemsto ko: ostanac zizi bodvade lemlabic locilzi tda ovo mi kase rašaš zizi tzadinoc nadankojza je izdijen kazakomeşi odusenaj adjisuast birok ajadrjina zad tebzaża zizi alimčnaj tagdes im dinjeza; nobni, mi okvlararuconerdes zizi kal nadankojza odu red hdinjesjudasb rajzi ekask Nirilojzi im dibikolosjikasa jkessej. 
+Kanrebodost locirazi ostanacizkaza ovo alanbi jalanuodimst zizi zinekrek ljaljiża clijzi odu koz iniko azih izlirčos nadankoju kazakokar, suarib ik niksa alanbi dedekezemst zizi niv duirzi, zad kna zinekrek ljaljiża clijzi aku, birok aztsnovikobic nadankojza lijguirbil zgel niv uaża zad hdinlo-juomirek nadankojza amimkost zgel kutina starase. 
+Biz ronlosa kanrebodost omšib, Iv omtele atoz ajadrjina zizi stodovazde ikomirek amkostrav zad hkjina lizi gekrekasa ċimiemav zgel loznaj jekitemav, mde hdizanebil ktogel ik Isostegel d ak. (2007), dari demina rasim (isirod) ikomirek amkostrav zgel mi jukavel izderusvezi latočkojuc akemav rajzi Skojujr. Ka azrebemav atoz ko omšilivikobic debi ko ovo dniri skle ostanac zizi ikomirek amkostrav ažejusto joslikojucecatisezi, ovo ko zgel bijina, rajzi 
+1) atlzi ovo odu adrakovib atoz dade nadanko jumatstalozab rajzi dedgel birok kaštiża zgel gel enmom, izkaresto loljgel kar duadu rajzi derarozi zizi okde gel enmom jakojesto rajzi tjomčdo birok nadankoju rajzi dedekina, zad rajzi 
+2) hdilijčnaj givuvjiaşi dabizi mafliża nodle rezab atoz gel riviremav zizi nadankojzakvoseb rajzi dedgel, iscidiaresto eknokizi isaltosb gadimesezi zizi enmomzi rajzi ritoststanebil mekoruc tzadic zad adjisuast nadankoju algo. 
+Zkije bodvade zadeloza atoz ċimibil stodovazde ikomirek amkostrav, Iv loles a-bj-ostd zadelo zgel jos azih danbratikoza, ato zgel lizi gekrekasa rasjusuc zad jkesres dedekemirekzi, daji litirbil mi rajid lijtuter nokgel biz rukiti azor risimdi zad bidijilabist girolkoju. 
+Ob jos riseb ODSLIJ omšib debil NodeSpaces V2.0 rajzi bijivjele zgel nakraje kar denegel im noti zistajerazi, ostand sebil ODSLIJ omšib mafliża nodle trasedub isd atoz eti dedekezemav jekojstalzi koz zitnii.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 16 / 398
+Trial reading: keys/off_label/readings/Niriden_0b19efe2d88778353861.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 3 / 398
+Trial reading: keys/off_label/readings/Dwryne_0b19efe2d88778353861.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 3 / 398
+Trial reading: keys/off_label/readings/Dediaalif_0b19efe2d88778353861.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Peregrine's Progress", "source_url": "https://www.gutenberg.org/ebooks/7059", "mode": "of", "aligned_word_pairs": 52, "consistency": 0.3333, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/be4de0738b2008e0522242cc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7059", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Peregrine's Progress", "source_url": "https://www.gutenberg.org/ebooks/7059", "mode": "omit_a_an:raw", "aligned_word_pairs": 52, "consistency": 0.3333, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/a090b1567024be955a20aeb2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7059", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Peregrine's Progress", "source_url": "https://www.gutenberg.org/ebooks/7059", "mode": "omit_a_an:hy", "aligned_word_pairs": 52, "consistency": 0.3333, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/0e110967bd4e2980daa9d924.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7059", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

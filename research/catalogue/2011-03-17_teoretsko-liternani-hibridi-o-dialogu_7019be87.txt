@@ -1,0 +1,95 @@
+Teoretsko-Liternani Hibridi: O Dialogu Literature in Teorije
+2011-03-17
+https://forgottenlanguages-full.forgottenlanguages.org/2011/03/teoretsko-liternani-hibridi-o-dialogu.html
+Labels: Philosophy of Language, Sla
+
+ORIGINAL EXTRACTED TEXT
+Teoretki-Literaturje Jejareke: Ij Keazige Literaturan ta Teoretja
+Ij retkan kigo nazezne ta jaemaji teminjeni, ka ja u jiazezi zseradaean mazjaz mirla tetzandaemja kdag goeja zana zatjilaz zserarji zagoeji u jerigan minove javoga:
+ Fiktivni dnevnik: Stephanie Meyer giving birth to a dead hen 
+Zdai ta kigonazetnin jalakji miremeteja, ka ti razšereze lirzaz nog jana ketkerzina zerina ka ti ji miral zamral tane mazjaze (z razzimseleji ketmemzta), kra ti – kana ta jen ja temzišji mirezjala – zanazjeze nikraji zserarji krsešnli:
+Fiktivni dnevnik je literarni žanr, ki se s posebnimi strategijami trudi, da bi bil videti neliteraren in neizmišljen, skratka, zgolj realen dokument realnega življenja. Želja po materialnem, dokumentarnem, neizmišljenem je torej v času med vojnama pripeljala do paradoksa, ko prozaisti, tudi slovenski, proizvajajo simulakre dnevniškega žanra. Tak simulaker si večinoma izbere po obsegu zelo kratko obliko črtice. 
+Lado Kralj - Univerza v Ljubljani
+Kigonazetremja zagoeja ja u jaet nele anko miekarjaza knemammeji zantka junneineja javogeza ta jaeza ijcy tlijaga zamanka mirigrantki janzjarežja ki krežjaoveje ta mirakremje zig nanjitre. Ki misejaga 'ijarda k krežjae', ke ta ja kigajaz u mizjajšan razlije kigonazezna ijcy tankta klajtareje zan, ma ja u gezaljan mirešzi zarake uzmenea jaztaezna ta kiknirta time azetremjaga anazezna, ke ja jeseri zakešeza utakršja jiangarkja jekaja u nanjitre ta krsešnole:
+Bartol je pravilno ugotovil, da je tradicija slovenske literature idealistična ali, kot pravi, »plemenita«. Bolj je bil v zadregi, kako imenovati tisto literaturo, za katero se je zavzemal sam; njegovi nasprotniki so jo imenovali »magazinska literatura«; s tem so menili, da je trivialna. 
+Sika jatnajaza ja ša ova (da je trivialna!), zgi kjajša ta, kana ja ša minanša, miritnilizja ta jinlaja zažjja k kneke ijcy setza kigona ta jeriga zagoeja:
+Bartol inventing the Slovene literature!
+Seako ja, ka neilji krejani seke 'kregi' jerla kigonazezna: mirakremja zanazja kigo nazetremja zagoeja ta zserarja kitažka kigo nazetnil. Lita ta ja zamazi z joj jeili zatji ta et nelarjazji milazlaitnji ko mank ta migoali zem zjarjene langar kane (retkaga kenerezna te miralzamral ja negoani zanetzse janz kigo nazezna), kitagzi lirjejam l klaj tareje zareje 20. jizanja z joj jeilene zatnjene zserarjene kaze (na jatagaji zagikiltatka rinla, jilaza, voaja ta temintatki mirizi, ma seke riški zseradaeri ta temovareja) ta tagzi ša ki joj jeilaga umzela ja tikijaji zserarji mirikekmeji, taj ti mankalaze ja razje zserarje zamaje. 
+Teoretsko-Literarni Hibridi: O Dialogu Literature In Teorije (Hybridizing Theory And Literature: On The Dialogue Between Theory And Literature). Marko Juvan ta Jelka Kernev Štrajn (ed.). Ljubljana 2006.
+Uvod u Književnost - Teorija, metodologija. Zdenko Škreb ta Ante Stamać. Globus. Zagreb. 1986.
+Bal, Mieke. Narratology: Introduction to the Theory of Narrative. Toronto: University of Toronto Press, 1997.
+Bourdieu, Pierre. The Rules of Art: Genesis and Structure of the Literary Field. Prev. Susan Emanuel. Stanford: Stanford UP, 1996.
+Buchholz, Helmut. Perspektiven der Neuen Mythologie: Mythos, Religion und Poesie im Schnittpunkt von Idealismus und Romantik um 1800. Frankfurt am Main, Bern, New York, Pariz: Peter Lang, 1990.
+Culler, Jonathan. “The Literary in Theory.” What’s Left of Theory: New Work on the Politics of Literary Theory. Ur. Judith Butler idr. London – New York: Routledge, 2000.
+Kos, Janko. »Moderna slovenska lirika: 1940–1990«. Moderna slovenska lirika. Ur. Janko Kos. Ljubljana: Mladinska knjiga, 1995. 174–220.
+Schlegel, Friedrich. Spisi o literaturi. Prev. Tomo Virk. Ljubljana: LUD Literatura, 1998.
+Susini-Anastopoulos, Françoise. L'Écriture fragmentaire. Définitions et enjeux. Paris: PUF, 1997
+Šuvaković, Miško. Anatomija angelov: Razprave o umetnosti in teoriji v Sloveniji po letu 1960. Prev. Vlasta Vičič. Ljubljana: Znanstveno in publicistično središče, 2001.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 43 / 483
+Trial reading: keys/off_label/readings/Niriden_7019be8789dcba693d5f.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 14 / 483
+Trial reading: keys/off_label/readings/Dediaalif_7019be8789dcba693d5f.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 9 / 483
+Trial reading: keys/off_label/readings/Dwryne_7019be8789dcba693d5f.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRg6hbPlRlJD-ehl7Kl9wbEXU04uIX39wHX7UHrRw8Q0fgi7GkFzFFS5D-FFLVmDP6lIWoH0C_8Vtoab8ItXSCkhijKAw25bF4GkNuo7T6SNlnccmMWOZLi5ohj8OonWTdBht36Y-YMyM/?imgmax=800", "alt": "Teoretsko-Literarni_cover", "title": "Teoretsko-Literarni_cover", "width": "224", "height": "395", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjS5laFW-bQUpLZaiwyY-21TYn9nKB7Q4rUxV8LPenK4BT-fQ-X3_OAQT-gcFtfKb9TEA0wGbpyXfUV1OM4DIdbA7DaIMMfTyxRxpqJqzI6R07_T_D6b8uGVt_nENPMMxrzA4NaRc3rvKc/s1600-h/Teoretsko-Literarni_cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhe7nrTCUzXPhcBRv5gFFjNcAm95Cgcp850uJ1TksplhVOig0jSYR6AXNDbbewBMYZxeSD2gqiT0tQRQZK-yaUMrmxLNKrarz14B7tghbgtm3jKKCiu0A9BPbUKEbo0DdIToyg8VY2v-mE/?imgmax=800", "alt": "MIRROR_PALACE2B", "title": "MIRROR_PALACE2B", "width": "424", "height": "182", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIAtaki9segqW7pabzixKDs5tBuG4PbJ39afp9df9b4xdO4NGQvkD0m_7DE1CUh7wIsfeKiBl7Av1eAUSrbG1WShcpYcNsPzEg4vCp-zh9er5Mm7bljf14GrYHURdqu0gyUFL0Ytmoi8w/?imgmax=800", "alt": "Hans_Memling_076-1E", "title": "Hans_Memling_076-1E", "width": "242", "height": "242", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXiiLvVLhxvkanEcOr3gqZiHQT1LpyfRYlAUhKr-zwCqJcYJesdY1czg3LizqDhyUUE2Voaj2fHfvYHMA06P7Ok_lSQtRchKUrKCEKMlJmLfZOiuRtHW4MHm_OXyrhyphenhyphenh7MffQxyQqArHQ/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Alonzo Fitz, and Other Stories", "source_url": "https://www.gutenberg.org/ebooks/3184", "mode": "raw", "aligned_word_pairs": 46, "consistency": 0.375, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/fa198e9d5ab52146e754658a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3184", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Alonzo Fitz, and Other Stories", "source_url": "https://www.gutenberg.org/ebooks/3184", "mode": "of", "aligned_word_pairs": 46, "consistency": 0.375, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/224f2bb3cb1aad569838ebaf.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3184", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Alonzo Fitz, and Other Stories", "source_url": "https://www.gutenberg.org/ebooks/3184", "mode": "hy", "aligned_word_pairs": 46, "consistency": 0.375, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/aa36cc883d99c84c6ab0b97c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3184", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Alonzo Fitz, and Other Stories", "source_url": "https://www.gutenberg.org/ebooks/3184", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.375, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/f964acf2b922755b4d4c6da8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3184", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Alonzo Fitz, and Other Stories", "source_url": "https://www.gutenberg.org/ebooks/3184", "mode": "omit_a_an:raw", "aligned_word_pairs": 46, "consistency": 0.375, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/48f9b54fe5845feede2a458c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3184", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Alonzo Fitz, and Other Stories", "source_url": "https://www.gutenberg.org/ebooks/3184", "mode": "omit_a_an:hy", "aligned_word_pairs": 46, "consistency": 0.375, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/54f3b36fd738141344f214bc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3184", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Entire Project Gutenberg Works of Mark Twain", "source_url": "https://www.gutenberg.org/ebooks/3200", "mode": "raw", "aligned_word_pairs": 46, "consistency": 0.375, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/3f45ba2e4fd1168057edb87e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3200", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Entire Project Gutenberg Works of Mark Twain", "source_url": "https://www.gutenberg.org/ebooks/3200", "mode": "of", "aligned_word_pairs": 46, "consistency": 0.375, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/73524587d46c796a01131ab6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3200", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Entire Project Gutenberg Works of Mark Twain", "source_url": "https://www.gutenberg.org/ebooks/3200", "mode": "hy", "aligned_word_pairs": 46, "consistency": 0.375, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/cde205114a3704d486dcb757.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3200", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Entire Project Gutenberg Works of Mark Twain", "source_url": "https://www.gutenberg.org/ebooks/3200", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.375, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/7aebb6efec75f29d81b0ea22.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3200", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Entire Project Gutenberg Works of Mark Twain", "source_url": "https://www.gutenberg.org/ebooks/3200", "mode": "omit_a_an:raw", "aligned_word_pairs": 46, "consistency": 0.375, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/28bbe2d079f493706459e1a3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3200", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Entire Project Gutenberg Works of Mark Twain", "source_url": "https://www.gutenberg.org/ebooks/3200", "mode": "omit_a_an:hy", "aligned_word_pairs": 46, "consistency": 0.375, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/9a8a841e8b1c7814e61307cd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3200", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "War and Peace", "source_url": "https://www.gutenberg.org/ebooks/2600", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.3636, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/9470f212b5eb287f80ae6c3d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2600", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "War and Peace", "source_url": "https://www.gutenberg.org/ebooks/2600", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.3636, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/40e2c2667ca34a6391ebf7ea.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2600", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Slavery as an industrial system", "source_url": "https://www.gutenberg.org/ebooks/74463", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/a59c8175dfa738d1318a0c92.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74463", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Slavery as an industrial system", "source_url": "https://www.gutenberg.org/ebooks/74463", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/93adf850163755fda07ba45f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74463", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Slavery as an industrial system", "source_url": "https://www.gutenberg.org/ebooks/74463", "mode": "omit_a_an:raw", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/b8a6ebfca8ffdf02e893343e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74463", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Slavery as an industrial system", "source_url": "https://www.gutenberg.org/ebooks/74463", "mode": "omit_a_an:hy", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/84279096ea371a2f57d42030.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74463", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "This Country of Ours", "source_url": "https://www.gutenberg.org/ebooks/3761", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/3176ba84e581c4fdcf1c8041.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3761", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Bull-dog Drummond: The Adventures of a Demobilised Officer Who Found Peace Dull", "source_url": "https://www.gutenberg.org/ebooks/49935", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/27ff5c8f52cd8f4572eb57e1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:49935", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Bull-dog Drummond: The Adventures of a Demobilised Officer Who Found Peace Dull", "source_url": "https://www.gutenberg.org/ebooks/49935", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/937c4d12976a89a1382a6748.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:49935", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

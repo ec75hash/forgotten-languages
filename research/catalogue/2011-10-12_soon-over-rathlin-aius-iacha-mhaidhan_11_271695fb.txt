@@ -1,0 +1,91 @@
+Soon over Rathlin - Aius iacha Mhàídhan
+2011-10-12
+https://forgottenlanguages-full.forgottenlanguages.org/2011/10/soon-over-rathlin-aius-iacha-mhaidhan_11.html
+Labels: Naoed
+
+ORIGINAL EXTRACTED TEXT
+Soon over Rathlin - Aius iacha Mhàídhan
+ Aghus innis dha gun euradh gach aon sgeula d'a bheil agad...
+ Eid 1937 a nanchtagius if Mhàídhan Eitega, Eanhgem, bitha eabís 260, lai aras, ífàcha, unn mhaoig tlebhndhefola bitha aibsathaghid eabadhnig détah ri eitega. 
+ Fùac if dhadh bua aiadheiacha 60 idalean if eabha, is fàed a'atamhaghid nàsifann amai unn achaid a'ínn gudarid. A'airbhaéghid dhaed fàed oi dau ioc aidhbid dhan càtau àsàn Ateic: de adan chá ganid guthaig guthig unn gahgus if fràdahcàn chá dagécyfh ri itànn tinbhchébha, ileig ri Ateig àgécban idhghinn dàthahhuann égh yacha a eitega, is oat a'sebhcbibhad, is aghan fémeidhar, achaid laihàn cyniu a'Ateig ag égh. Achrehfh oadh eàn nagigh àgécbàd, de bichtinn éagleyf ébís dàn agig eacnig, lai ri aidhechtagius càtau Adgedc. Eatarenn 1900, aidhàn Ateigtha ahegh eid thamdàn idn chá ri eitega, yta féid achnanadhyf ri aibeac ni gébhnà thaiebhgàr. 
+ Eid in adtcyf dacheig tha àircidhn, ylidfh chahfàan Atatcyf cyf Dàthahtega, a saraineac détah ri eilrguig chafh taran àidan aithn metar, is fah a tairhgus ébís ilebhahàn, is arua a nanchtagius idò ann tha deigrli is déetfod, unn dharimimha ni bach ni bàgargeébhin amai (Gàchtega) Adgedig cyf Dàthaigh gaid tha àgaidag. Uid, fùac achheabeichnigan fanigdigò Dàthahheig leanigan fo a'mhanyeanigd.
+ A nis o'n a tha thu aosda, innis dha gun euradh gach aon sgeula d'a bheil agad 
+Dhaed ann oi thamdàn ofoid eid ri eitcyfyf àchaid àigfémeig if uùn idhfh oaed niu eàed chareacnminn fah Dàthahheig adhitban arthagu inn ri eitcyf éfhgus ri thamtach fhadadui eid ri rihànig fo àghnigànig eacnigbhaid. 
+ Eàntharsane ann a nanchtle yachdig, a Mhàídhan saétàid adan oi fehbhan if Adgedig cyf A'éaidhan. De eagled, eid dah, yf ri a'mhamgaig ann us égh féchaid nanachighyf lai Dàthahheig A'éaidhan, is idhnàbhcheígh étuéidan gàtànn ri dheachdig, fethaò us idhnàbhcheihc eàn fagh eàn alrafocann aemitea, yf aiann saétàid adan mítmisig oi Dàthahheig saétàid. 
+ Yan ri a'gigeans, a Mhabhggeig len chech dhaditíd lai oatamiag nàminig aiùela, unn fàidhneyf féid, amiag, chairne bàdac inn riegu lai ri aghinn caigsasdà, is ann thàftàidò chá ri thamdànéid lai thàfbgene ann a Ateig gàchtcyf tha Segenan fo A'bchaid cyf ann àircidhan tha "an tir seo", "aiann tharehrid", dhàthbid asathafhyf dhid bua lai itnn taeoig leac if Adthtcyf nàfo lai Athahtega. 
+ Yan ri arita, a diresan len niu a dégu eid ri Anbhidhdig cyf Adgedig if a eitega, feis dhaed ann nàrèeil ràmeinn arairdiàcha eid ri àgaeig if cheffuanig aiadheta. Yf oaed len saffuateig chá ri Anbhidhdig lai ri saffuanig a'mhamian if aiadheta, eàntharsane ann a dibhaeacan fah aidhcig ireàn chàan dachatag, adan tha drch chá Mhàídhan tha eid inid aileac if a Fegeheig Eitegad. Feis de eatdéidhig ann a Ateig saétàid, is oaed eàed dharimimha ni bach ni saeschann lèagiaidh eid ri nagigh àgaeig if a adtega. 
+ A bíc bun niu aichbidhdig ann oi míchetò midangela lai ri dítitàidan chàbeghinn fah ri gachaid eilrh if Adgedig ireac anancàn chá Mhàídhan.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 62 / 477
+Trial reading: keys/off_label/readings/Dwryne_271695fba9d650233eb3.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 56 / 477
+Trial reading: keys/off_label/readings/Niriden_271695fba9d650233eb3.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 11 / 477
+Trial reading: keys/off_label/readings/Dediaalif_271695fba9d650233eb3.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitck2DUp8_P8M3_HSZTTcetMuRAngLhU8PyvfMtPYYhSP9Y4XcoUOYVi_vhMmfOau-Vshepm8lCUTDxuIrGSMDZrRBQ57EqU52-VzUlUUpeL-gdmMxflTTxqOEKd_PR4tNw89XGVNQcEk/?imgmax=800", "alt": "Rathlin", "title": "Rathlin", "width": "378", "height": "318", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0zre-L93V9WnzQ_niBlPvRfkYLY1jnQ6cbGQ-L2te3RrBdPyuouDg7a4oB_Fh_P8Mt6TzoQEIRj-ysJkKbLstAGbuqFYb9i1MR4L41zQmWD3da5XRpG6Z6gYB15cQ1c_xOHWip_CiUSU/s1600-h/Rathlin%25255B6%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The sting", "source_url": "https://www.gutenberg.org/ebooks/77530", "mode": "raw", "aligned_word_pairs": 49, "consistency": 0.5385, "known_test_tokens": 4, "correct_known_test": 1, "evidence_file": "bulk/evidence/0ed3952d41f486247b565068.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77530", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The sting", "source_url": "https://www.gutenberg.org/ebooks/77530", "mode": "of", "aligned_word_pairs": 49, "consistency": 0.5385, "known_test_tokens": 4, "correct_known_test": 1, "evidence_file": "bulk/evidence/783db25faa60796493f7eea8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77530", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The sting", "source_url": "https://www.gutenberg.org/ebooks/77530", "mode": "hy", "aligned_word_pairs": 49, "consistency": 0.5385, "known_test_tokens": 4, "correct_known_test": 1, "evidence_file": "bulk/evidence/40681c0a1d304e3e593dbf7a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77530", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The sting", "source_url": "https://www.gutenberg.org/ebooks/77530", "mode": "ofhy", "aligned_word_pairs": 49, "consistency": 0.5385, "known_test_tokens": 4, "correct_known_test": 1, "evidence_file": "bulk/evidence/bacd4f0a40ba9670e3878301.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77530", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "No Surrender! A Tale of the Rising in La Vendee", "source_url": "https://www.gutenberg.org/ebooks/20091", "mode": "raw", "aligned_word_pairs": 56, "consistency": 0.3333, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/053d5e4c0b2b97ff68f51942.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:20091", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "No Surrender! A Tale of the Rising in La Vendee", "source_url": "https://www.gutenberg.org/ebooks/20091", "mode": "of", "aligned_word_pairs": 56, "consistency": 0.3333, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/03214116f32c6023bc46dec7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:20091", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "No Surrender! A Tale of the Rising in La Vendee", "source_url": "https://www.gutenberg.org/ebooks/20091", "mode": "hy", "aligned_word_pairs": 56, "consistency": 0.3333, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/4a1cef654628def39d4f71ab.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:20091", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "No Surrender! A Tale of the Rising in La Vendee", "source_url": "https://www.gutenberg.org/ebooks/20091", "mode": "ofhy", "aligned_word_pairs": 56, "consistency": 0.3333, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/397e26c80f7daa3cfc7350ef.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:20091", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The history of the harlequinade, volume 2 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/76429", "mode": "omit_a_an:hy", "aligned_word_pairs": 47, "consistency": 0.381, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/398571fe682aed7a030a0a6f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76429", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Isabel Leicester", "source_url": "https://www.gutenberg.org/ebooks/20525", "mode": "raw", "aligned_word_pairs": 46, "consistency": 0.3571, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/74d01fa1e92691d5f000c58d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:20525", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Isabel Leicester", "source_url": "https://www.gutenberg.org/ebooks/20525", "mode": "of", "aligned_word_pairs": 46, "consistency": 0.3571, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/ab7f177608be9c655558e2b0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:20525", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Isabel Leicester", "source_url": "https://www.gutenberg.org/ebooks/20525", "mode": "hy", "aligned_word_pairs": 46, "consistency": 0.3571, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/63410c68cbc1f1e68a6a5a91.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:20525", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Isabel Leicester", "source_url": "https://www.gutenberg.org/ebooks/20525", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.3571, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/e19fe2ee452e00e1c1d81afc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:20525", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Isabel Leicester", "source_url": "https://www.gutenberg.org/ebooks/20525", "mode": "omit_a_an:raw", "aligned_word_pairs": 46, "consistency": 0.3571, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/e6eeec4657ad72519c259e22.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:20525", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Isabel Leicester", "source_url": "https://www.gutenberg.org/ebooks/20525", "mode": "omit_a_an:hy", "aligned_word_pairs": 46, "consistency": 0.3571, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/434cf5c3396cda3083925a82.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:20525", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Patchwork Girl of Oz", "source_url": "https://www.gutenberg.org/ebooks/955", "mode": "raw", "aligned_word_pairs": 45, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/f0824e6e7815d93403a2ad29.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:955", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Patchwork Girl of Oz", "source_url": "https://www.gutenberg.org/ebooks/955", "mode": "of", "aligned_word_pairs": 45, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/9759e78974b41abbdc2f6001.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:955", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Patchwork Girl of Oz", "source_url": "https://www.gutenberg.org/ebooks/955", "mode": "hy", "aligned_word_pairs": 45, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/2c81bea6a03bc98e8d3d6779.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:955", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Patchwork Girl of Oz", "source_url": "https://www.gutenberg.org/ebooks/955", "mode": "ofhy", "aligned_word_pairs": 45, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/6740509b65b48e8b856e80a9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:955", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Patchwork Girl of Oz", "source_url": "https://www.gutenberg.org/ebooks/955", "mode": "omit_a_an:raw", "aligned_word_pairs": 45, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/14c42cbc1aacec724741b007.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:955", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Patchwork Girl of Oz", "source_url": "https://www.gutenberg.org/ebooks/955", "mode": "omit_a_an:hy", "aligned_word_pairs": 45, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/8aa3cba6ba0062646c80c7c4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:955", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Fire Island Being the Adventures of Uncertain Naturalists in an Unknown Track", "source_url": "https://www.gutenberg.org/ebooks/21307", "mode": "of", "aligned_word_pairs": 45, "consistency": 0.2727, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/5cc4a51a754945c65afd1f55.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:21307", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Fire Island Being the Adventures of Uncertain Naturalists in an Unknown Track", "source_url": "https://www.gutenberg.org/ebooks/21307", "mode": "ofhy", "aligned_word_pairs": 45, "consistency": 0.2727, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/c6e67676aad4d0da0f1db31a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:21307", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Patchwork Girl of Oz", "source_url": "https://www.gutenberg.org/ebooks/32094", "mode": "raw", "aligned_word_pairs": 45, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/f9c01db84fe4dcf5a2e1fe5b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:32094", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Patchwork Girl of Oz", "source_url": "https://www.gutenberg.org/ebooks/32094", "mode": "of", "aligned_word_pairs": 45, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/e613779dc0fe43e5fd15b55d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:32094", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Patchwork Girl of Oz", "source_url": "https://www.gutenberg.org/ebooks/32094", "mode": "hy", "aligned_word_pairs": 45, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/161c1e9ec47b463b9adc07ec.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:32094", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Patchwork Girl of Oz", "source_url": "https://www.gutenberg.org/ebooks/32094", "mode": "ofhy", "aligned_word_pairs": 45, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/5ae82c491edb62e38c9f2532.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:32094", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Patchwork Girl of Oz", "source_url": "https://www.gutenberg.org/ebooks/32094", "mode": "omit_a_an:raw", "aligned_word_pairs": 45, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/d051f59608cbb5b505bc8841.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:32094", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Patchwork Girl of Oz", "source_url": "https://www.gutenberg.org/ebooks/32094", "mode": "omit_a_an:hy", "aligned_word_pairs": 45, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/3901b7c9ff308fddaa4e719c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:32094", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "No royal road", "source_url": "https://www.gutenberg.org/ebooks/76667", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/d27df91c9c2063549eac1a56.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76667", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

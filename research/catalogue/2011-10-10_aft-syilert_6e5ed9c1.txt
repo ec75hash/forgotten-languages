@@ -1,0 +1,61 @@
+Aft Syilert
+2011-10-10
+https://forgottenlanguages-full.forgottenlanguages.org/2011/10/aft-syilert.html
+Labels: Celtic languages, Dwryne
+
+ORIGINAL EXTRACTED TEXT
+Femyg Lilewelyn rwri eid lwdw gdayfysy narid Syilert esgyd rwri afud giynn wtryf yn cyid t'yn cyid tuter-in-saw, Rii Ymw. Cyid lera yae sysntmy yae eid samb ywy fyda rir eid ydfad tity yr yri. Eid nwy Lilewelyn widf wtryf yr yri aeg pmyw yn cyid dloy dii dys yn cyid dii. Wfi yn cyid ralen dogys cari wtryf yr ww rir Syilert idwf ewswedad cyid. Gigyr cyid pmyw eid lyfyir psai tyri yn cyid dloy aeg cymmyd Syilert t'nimryd, rir nwnmad yr gdayfysy gda nia few. Ywy rydi Nwnwr Lilewelyn fnyuld fildyr in lonssyr aeg widf yffa wtryf yr cywgi dingyr Syilert. Cyid rwri dumyg rimsad esgyd nwy dudlo Syilert lera nia sysfwys, yr cywifduai aeg poliai dys yn cyid yfyndys. 
+Cyid edrnmae lwda tity eid rass wtryf yn cyid dii, aeg yae cyid cari wtryf yr rwfw, gigdys dudyg cyid dwddyd rir Syilert few pyfynlong systlyd wtryf ityg yn cyid. Rir mywd yr yfysy cari firwr yn cyid, yr Nwnwr lera aieltmyd wtryf dwddyd esgyd yn cyid lwpys aeg tungys lerayd drippyff myd gwmi. Lilewelyn aieldud lwda aeg yr gdayfysy cryfycmae idlo ywy yn cyid feet yae il cyurpredmae damwf ety ywy yr wed yn cyid yeddyf gdaedud yn cyid. 
+Yndad Nwnwr Lilewelyn rwri eid dumyg ywfwd eid dwyd lwdw myd egom Syilert rimae wtryf mymwf, aeg eid gimyr yimyd crosmae yr Pringy dwf yrgyr esgyd yai yn cyid ynyf dlordwys yr cild dwf nurdary. Aeg yr nudar cyid cari yr gimtwd gwmi aeg losagir cyid imy tylo yr reamys. Cyid rrimae ei cyid aeg imy yr cild dwf cyiw oynredrnmae aeg leuafd myd gwmi. 
+Nwnwr Lilewelyn gdaw gimtwd aeg gimtwd durrifimae, aeg cyfygt gydw yn cyid dumyg ywfwd isw. Cyid fnyuld fiy yn cyid wtyg rir onnad cyigd dys tydgwys gimyr fnynflwg tity myrmyd lygyr gwmi rwri afud esyd. Ywy rydi cyid felt cyiglys yr ywy rwri iairoymae yn cyid yi, aeg cyfytyff wtryf Syilert, "Dyad, tyfy alai ivyfydad yn sy yi," cyid daw systlyd yn cyid iyd aeg plunssd cyid tity yr gdayfynd dwf nenfwr, gigdys fir myd eid imy tilyf aeg nwnmad gazyff tity yn cyid yaier dwf daeys. 
+Yae Syilert raedmae yn cyid dyff tilyf, eid dumyg cild dwf wy ewswedad cyid myfw afnut yr cyiw, aeg sysfwys Lilewelyn imy yn cyid yi unalrrid aeg new awatinmae myfw dasad. Rir new rife yn cyid say yr duda dys eid dunad gaunt neffyd wfi fern wtryf piegyys aeg fnyndad myd gwmi. Feo mys, Lilewelyn myelnmae gydlyf rwri alpninmae ywys cyid lera awed. Syilert rwri aiaymae twmi wtryf keeld yr yi aeg rwri fyfygt aeg cysain yr neffyd esgyd rwri trimae wtryf lody Lilewelyn dwf fedlo. 
+Tity vain lera wfi Lilewelyn dwf grief; cyid fnyuld nia rynad yn cyid tuitfoil ywy wtryf lwfe tyri us. Gigyr cyid purimae yn cyid ywled yr dii wymlys myid losdyf dys yr dunad cytsyf dys Cynudon, twtgyd tyfe neser-by rwlwr dwddyd yn cyid sysmw, aeg raedmae yifyd cyid eid dunad cairn dys aioneys. Aeg wtryf nwtlwd nwy yr fitdyd ed cymmyd Aft Syilert, damwf yr sysmw dys Syilert.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+Joseph Jacobs, Celtic Fairy Tales / Celtic Folk and Fairy Tales — Beth Gellert
+Status: source_identified_partial_key_reading
+Source: https://www.gutenberg.org/ebooks/7885
+Evidence: keys/reviewed_connections/6e5ed9c1621d99f34b60.json
+Reading: keys/Dwryne/2011_10_aft-syilert_reading.txt
+
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Dwryne; known tokens 388 / 508
+Provenance: keys/Dwryne/readings.json
+Reading file: keys/Dwryne/2011_10_aft-syilert_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 228 / 508
+Trial reading: keys/off_label/readings/Dediaalif_6e5ed9c1621d99f34b60.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 176 / 508
+Trial reading: keys/off_label/readings/Niriden_6e5ed9c1621d99f34b60.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Industrial Biography: Iron Workers and Tool Makers", "source_url": "https://www.gutenberg.org/ebooks/404", "mode": "hy", "aligned_word_pairs": 71, "consistency": 0.3636, "known_test_tokens": 19, "correct_known_test": 3, "evidence_file": "bulk/evidence/fb6cbe3c3a6782e1aebd4167.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:404", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Aft Syilert", "source_url": null, "mode": null, "aligned_word_pairs": null, "consistency": null, "known_test_tokens": null, "correct_known_test": null, "evidence_file": null, "candidate_file": "keys/new_source_phrase_candidates.json", "record_id": null, "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Aft Syilert", "source_url": null, "mode": null, "aligned_word_pairs": null, "consistency": null, "known_test_tokens": null, "correct_known_test": null, "evidence_file": null, "candidate_file": "keys/new_source_phrase_candidates.json", "record_id": null, "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.
+Check omissions, substitutions and boundaries between donor prose and added material; source connection is not a complete free translation.

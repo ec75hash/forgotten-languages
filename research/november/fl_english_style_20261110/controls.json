@@ -1,0 +1,2595 @@
+{
+  "source": "texts.jsonl",
+  "rates_per_words": 10000,
+  "periods": {
+    "2014–2022": {
+      "original": {
+        "words": 537693,
+        "phrases": 56,
+        "dashes": 171,
+        "markers": 287,
+        "focal": 29,
+        "posts": 2307,
+        "rates": {
+          "markers": 5.34,
+          "phrases": 1.04,
+          "focal": 0.54,
+          "dashes": 3.18
+        }
+      },
+      "body": {
+        "words": 482642,
+        "phrases": 50,
+        "dashes": 134,
+        "markers": 254,
+        "focal": 28,
+        "posts": 1873,
+        "rates": {
+          "markers": 5.26,
+          "phrases": 1.04,
+          "focal": 0.58,
+          "dashes": 2.78
+        }
+      },
+      "quoted": {
+        "words": 168140,
+        "markers": 116,
+        "dashes": 37,
+        "phrases": 27,
+        "focal": 11,
+        "posts": 551,
+        "rates": {
+          "markers": 6.9,
+          "phrases": 1.61,
+          "focal": 0.65,
+          "dashes": 2.2
+        }
+      },
+      "unquoted": {
+        "words": 314502,
+        "phrases": 23,
+        "dashes": 97,
+        "markers": 138,
+        "focal": 17,
+        "posts": 1767,
+        "rates": {
+          "markers": 4.39,
+          "phrases": 0.73,
+          "focal": 0.54,
+          "dashes": 3.08
+        }
+      },
+      "deduplicated": {
+        "words": 479265,
+        "phrases": 50,
+        "dashes": 130,
+        "markers": 249,
+        "focal": 28,
+        "posts": 1833,
+        "rates": {
+          "markers": 5.2,
+          "phrases": 1.04,
+          "focal": 0.58,
+          "dashes": 2.71
+        }
+      },
+      "trimmed_deduplicated": {
+        "words": 423883,
+        "markers": 247,
+        "dashes": 130,
+        "focal": 28,
+        "phrases": 50,
+        "posts": 1810,
+        "rates": {
+          "markers": 5.83,
+          "phrases": 1.18,
+          "focal": 0.66,
+          "dashes": 3.07
+        }
+      },
+      "without_top_five_marker_posts": {
+        "words": 476074,
+        "markers": 225,
+        "phrases": 50,
+        "focal": 28,
+        "dashes": 130,
+        "posts": 1828,
+        "rates": {
+          "markers": 4.73,
+          "phrases": 1.05,
+          "focal": 0.59,
+          "dashes": 2.73
+        }
+      },
+      "defense": {
+        "words": 203840,
+        "phrases": 23,
+        "dashes": 51,
+        "markers": 150,
+        "focal": 9,
+        "posts": 432,
+        "rates": {
+          "markers": 7.36,
+          "phrases": 1.13,
+          "focal": 0.44,
+          "dashes": 2.5
+        }
+      },
+      "other": {
+        "words": 275425,
+        "dashes": 79,
+        "phrases": 27,
+        "markers": 99,
+        "focal": 19,
+        "posts": 1401,
+        "rates": {
+          "markers": 3.59,
+          "phrases": 0.98,
+          "focal": 0.69,
+          "dashes": 2.87
+        }
+      }
+    },
+    "2023 H1": {
+      "original": {
+        "words": 49247,
+        "markers": 38,
+        "phrases": 9,
+        "dashes": 6,
+        "focal": 4,
+        "posts": 173,
+        "rates": {
+          "markers": 7.72,
+          "phrases": 1.83,
+          "focal": 0.81,
+          "dashes": 1.22
+        }
+      },
+      "body": {
+        "words": 46497,
+        "markers": 33,
+        "phrases": 9,
+        "dashes": 6,
+        "focal": 4,
+        "posts": 150,
+        "rates": {
+          "markers": 7.1,
+          "phrases": 1.94,
+          "focal": 0.86,
+          "dashes": 1.29
+        }
+      },
+      "quoted": {
+        "words": 30806,
+        "markers": 30,
+        "phrases": 9,
+        "dashes": 6,
+        "focal": 3,
+        "posts": 57,
+        "rates": {
+          "markers": 9.74,
+          "phrases": 2.92,
+          "focal": 0.97,
+          "dashes": 1.95
+        }
+      },
+      "unquoted": {
+        "words": 15691,
+        "markers": 3,
+        "focal": 1,
+        "posts": 132,
+        "rates": {
+          "markers": 1.91,
+          "phrases": 0.0,
+          "focal": 0.64,
+          "dashes": 0.0
+        }
+      },
+      "deduplicated": {
+        "words": 45024,
+        "markers": 33,
+        "phrases": 9,
+        "dashes": 6,
+        "focal": 4,
+        "posts": 145,
+        "rates": {
+          "markers": 7.33,
+          "phrases": 2.0,
+          "focal": 0.89,
+          "dashes": 1.33
+        }
+      },
+      "trimmed_deduplicated": {
+        "words": 43342,
+        "markers": 31,
+        "focal": 4,
+        "dashes": 6,
+        "phrases": 8,
+        "posts": 144,
+        "rates": {
+          "markers": 7.15,
+          "phrases": 1.85,
+          "focal": 0.92,
+          "dashes": 1.38
+        }
+      },
+      "without_top_five_marker_posts": {
+        "words": 40360,
+        "markers": 23,
+        "phrases": 7,
+        "dashes": 4,
+        "focal": 3,
+        "posts": 140,
+        "rates": {
+          "markers": 5.7,
+          "phrases": 1.73,
+          "focal": 0.74,
+          "dashes": 0.99
+        }
+      },
+      "defense": {
+        "words": 19534,
+        "markers": 18,
+        "dashes": 2,
+        "focal": 1,
+        "phrases": 6,
+        "posts": 27,
+        "rates": {
+          "markers": 9.21,
+          "phrases": 3.07,
+          "focal": 0.51,
+          "dashes": 1.02
+        }
+      },
+      "other": {
+        "words": 25490,
+        "markers": 15,
+        "phrases": 3,
+        "focal": 3,
+        "dashes": 4,
+        "posts": 118,
+        "rates": {
+          "markers": 5.88,
+          "phrases": 1.18,
+          "focal": 1.18,
+          "dashes": 1.57
+        }
+      }
+    },
+    "2023 H2": {
+      "original": {
+        "words": 45648,
+        "phrases": 9,
+        "dashes": 20,
+        "markers": 60,
+        "focal": 15,
+        "posts": 199,
+        "rates": {
+          "markers": 13.14,
+          "phrases": 1.97,
+          "focal": 3.29,
+          "dashes": 4.38
+        }
+      },
+      "body": {
+        "words": 42937,
+        "phrases": 9,
+        "dashes": 16,
+        "markers": 59,
+        "focal": 15,
+        "posts": 177,
+        "rates": {
+          "markers": 13.74,
+          "phrases": 2.1,
+          "focal": 3.49,
+          "dashes": 3.73
+        }
+      },
+      "quoted": {
+        "words": 32101,
+        "phrases": 9,
+        "dashes": 16,
+        "markers": 55,
+        "focal": 15,
+        "posts": 72,
+        "rates": {
+          "markers": 17.13,
+          "phrases": 2.8,
+          "focal": 4.67,
+          "dashes": 4.98
+        }
+      },
+      "unquoted": {
+        "words": 10836,
+        "markers": 4,
+        "posts": 145,
+        "rates": {
+          "markers": 3.69,
+          "phrases": 0.0,
+          "focal": 0.0,
+          "dashes": 0.0
+        }
+      },
+      "deduplicated": {
+        "words": 42731,
+        "phrases": 9,
+        "dashes": 16,
+        "markers": 59,
+        "focal": 15,
+        "posts": 173,
+        "rates": {
+          "markers": 13.81,
+          "phrases": 2.11,
+          "focal": 3.51,
+          "dashes": 3.74
+        }
+      },
+      "trimmed_deduplicated": {
+        "words": 41467,
+        "markers": 59,
+        "dashes": 16,
+        "focal": 15,
+        "phrases": 9,
+        "posts": 172,
+        "rates": {
+          "markers": 14.23,
+          "phrases": 2.17,
+          "focal": 3.62,
+          "dashes": 3.86
+        }
+      },
+      "without_top_five_marker_posts": {
+        "words": 39034,
+        "markers": 26,
+        "focal": 6,
+        "dashes": 16,
+        "phrases": 5,
+        "posts": 168,
+        "rates": {
+          "markers": 6.66,
+          "phrases": 1.28,
+          "focal": 1.54,
+          "dashes": 4.1
+        }
+      },
+      "defense": {
+        "words": 17910,
+        "phrases": 8,
+        "dashes": 7,
+        "markers": 24,
+        "focal": 1,
+        "posts": 22,
+        "rates": {
+          "markers": 13.4,
+          "phrases": 4.47,
+          "focal": 0.56,
+          "dashes": 3.91
+        }
+      },
+      "other": {
+        "words": 24821,
+        "markers": 35,
+        "dashes": 9,
+        "focal": 14,
+        "phrases": 1,
+        "posts": 151,
+        "rates": {
+          "markers": 14.1,
+          "phrases": 0.4,
+          "focal": 5.64,
+          "dashes": 3.63
+        }
+      }
+    },
+    "2024": {
+      "original": {
+        "words": 116333,
+        "markers": 130,
+        "phrases": 26,
+        "focal": 25,
+        "dashes": 43,
+        "posts": 293,
+        "rates": {
+          "markers": 11.17,
+          "phrases": 2.23,
+          "focal": 2.15,
+          "dashes": 3.7
+        }
+      },
+      "body": {
+        "words": 112424,
+        "markers": 126,
+        "phrases": 26,
+        "focal": 25,
+        "dashes": 42,
+        "posts": 274,
+        "rates": {
+          "markers": 11.21,
+          "phrases": 2.31,
+          "focal": 2.22,
+          "dashes": 3.74
+        }
+      },
+      "quoted": {
+        "words": 92678,
+        "markers": 112,
+        "phrases": 24,
+        "focal": 20,
+        "dashes": 35,
+        "posts": 145,
+        "rates": {
+          "markers": 12.08,
+          "phrases": 2.59,
+          "focal": 2.16,
+          "dashes": 3.78
+        }
+      },
+      "unquoted": {
+        "words": 19746,
+        "markers": 14,
+        "dashes": 7,
+        "phrases": 2,
+        "focal": 5,
+        "posts": 229,
+        "rates": {
+          "markers": 7.09,
+          "phrases": 1.01,
+          "focal": 2.53,
+          "dashes": 3.55
+        }
+      },
+      "deduplicated": {
+        "words": 112014,
+        "markers": 126,
+        "phrases": 26,
+        "focal": 25,
+        "dashes": 42,
+        "posts": 270,
+        "rates": {
+          "markers": 11.25,
+          "phrases": 2.32,
+          "focal": 2.23,
+          "dashes": 3.75
+        }
+      },
+      "trimmed_deduplicated": {
+        "words": 107104,
+        "markers": 126,
+        "dashes": 42,
+        "phrases": 26,
+        "focal": 25,
+        "posts": 268,
+        "rates": {
+          "markers": 11.76,
+          "phrases": 2.43,
+          "focal": 2.33,
+          "dashes": 3.92
+        }
+      },
+      "without_top_five_marker_posts": {
+        "words": 107152,
+        "markers": 100,
+        "phrases": 25,
+        "focal": 20,
+        "dashes": 38,
+        "posts": 265,
+        "rates": {
+          "markers": 9.33,
+          "phrases": 2.33,
+          "focal": 1.87,
+          "dashes": 3.55
+        }
+      },
+      "defense": {
+        "words": 53253,
+        "markers": 65,
+        "dashes": 25,
+        "focal": 12,
+        "phrases": 12,
+        "posts": 55,
+        "rates": {
+          "markers": 12.21,
+          "phrases": 2.25,
+          "focal": 2.25,
+          "dashes": 4.69
+        }
+      },
+      "other": {
+        "words": 58761,
+        "markers": 61,
+        "phrases": 14,
+        "focal": 13,
+        "dashes": 17,
+        "posts": 215,
+        "rates": {
+          "markers": 10.38,
+          "phrases": 2.38,
+          "focal": 2.21,
+          "dashes": 2.89
+        }
+      }
+    },
+    "2025": {
+      "original": {
+        "words": 104339,
+        "markers": 169,
+        "dashes": 66,
+        "phrases": 51,
+        "focal": 38,
+        "posts": 306,
+        "rates": {
+          "markers": 16.2,
+          "phrases": 4.89,
+          "focal": 3.64,
+          "dashes": 6.33
+        }
+      },
+      "body": {
+        "words": 101694,
+        "markers": 166,
+        "dashes": 66,
+        "phrases": 51,
+        "focal": 38,
+        "posts": 288,
+        "rates": {
+          "markers": 16.32,
+          "phrases": 5.02,
+          "focal": 3.74,
+          "dashes": 6.49
+        }
+      },
+      "quoted": {
+        "words": 83478,
+        "markers": 158,
+        "dashes": 61,
+        "phrases": 50,
+        "focal": 37,
+        "posts": 169,
+        "rates": {
+          "markers": 18.93,
+          "phrases": 5.99,
+          "focal": 4.43,
+          "dashes": 7.31
+        }
+      },
+      "unquoted": {
+        "words": 18216,
+        "markers": 8,
+        "focal": 1,
+        "dashes": 5,
+        "phrases": 1,
+        "posts": 219,
+        "rates": {
+          "markers": 4.39,
+          "phrases": 0.55,
+          "focal": 0.55,
+          "dashes": 2.74
+        }
+      },
+      "deduplicated": {
+        "words": 100983,
+        "markers": 166,
+        "dashes": 66,
+        "phrases": 51,
+        "focal": 38,
+        "posts": 280,
+        "rates": {
+          "markers": 16.44,
+          "phrases": 5.05,
+          "focal": 3.76,
+          "dashes": 6.54
+        }
+      },
+      "trimmed_deduplicated": {
+        "words": 92392,
+        "markers": 157,
+        "dashes": 66,
+        "phrases": 48,
+        "focal": 36,
+        "posts": 277,
+        "rates": {
+          "markers": 16.99,
+          "phrases": 5.2,
+          "focal": 3.9,
+          "dashes": 7.14
+        }
+      },
+      "without_top_five_marker_posts": {
+        "words": 95396,
+        "markers": 139,
+        "focal": 34,
+        "dashes": 66,
+        "phrases": 48,
+        "posts": 275,
+        "rates": {
+          "markers": 14.57,
+          "phrases": 5.03,
+          "focal": 3.56,
+          "dashes": 6.92
+        }
+      },
+      "defense": {
+        "words": 34273,
+        "markers": 59,
+        "phrases": 18,
+        "focal": 15,
+        "dashes": 18,
+        "posts": 34,
+        "rates": {
+          "markers": 17.21,
+          "phrases": 5.25,
+          "focal": 4.38,
+          "dashes": 5.25
+        }
+      },
+      "other": {
+        "words": 66710,
+        "dashes": 48,
+        "markers": 107,
+        "focal": 23,
+        "phrases": 33,
+        "posts": 246,
+        "rates": {
+          "markers": 16.04,
+          "phrases": 4.95,
+          "focal": 3.45,
+          "dashes": 7.2
+        }
+      }
+    },
+    "2026": {
+      "original": {
+        "words": 45423,
+        "markers": 59,
+        "focal": 16,
+        "dashes": 78,
+        "phrases": 23,
+        "posts": 187,
+        "rates": {
+          "markers": 12.99,
+          "phrases": 5.06,
+          "focal": 3.52,
+          "dashes": 17.17
+        }
+      },
+      "body": {
+        "words": 44141,
+        "markers": 59,
+        "focal": 16,
+        "dashes": 78,
+        "phrases": 23,
+        "posts": 180,
+        "rates": {
+          "markers": 13.37,
+          "phrases": 5.21,
+          "focal": 3.62,
+          "dashes": 17.67
+        }
+      },
+      "quoted": {
+        "words": 35546,
+        "markers": 55,
+        "focal": 15,
+        "dashes": 73,
+        "phrases": 23,
+        "posts": 109,
+        "rates": {
+          "markers": 15.47,
+          "phrases": 6.47,
+          "focal": 4.22,
+          "dashes": 20.54
+        }
+      },
+      "unquoted": {
+        "words": 8595,
+        "markers": 4,
+        "focal": 1,
+        "dashes": 5,
+        "posts": 138,
+        "rates": {
+          "markers": 4.65,
+          "phrases": 0.0,
+          "focal": 1.16,
+          "dashes": 5.82
+        }
+      },
+      "deduplicated": {
+        "words": 43962,
+        "markers": 59,
+        "focal": 16,
+        "dashes": 76,
+        "phrases": 23,
+        "posts": 178,
+        "rates": {
+          "markers": 13.42,
+          "phrases": 5.23,
+          "focal": 3.64,
+          "dashes": 17.29
+        }
+      },
+      "trimmed_deduplicated": {
+        "words": 42451,
+        "markers": 58,
+        "focal": 16,
+        "dashes": 76,
+        "phrases": 22,
+        "posts": 177,
+        "rates": {
+          "markers": 13.66,
+          "phrases": 5.18,
+          "focal": 3.77,
+          "dashes": 17.9
+        }
+      },
+      "without_top_five_marker_posts": {
+        "words": 40643,
+        "markers": 41,
+        "focal": 10,
+        "dashes": 70,
+        "phrases": 20,
+        "posts": 173,
+        "rates": {
+          "markers": 10.09,
+          "phrases": 4.92,
+          "focal": 2.46,
+          "dashes": 17.22
+        }
+      },
+      "defense": {
+        "words": 12654,
+        "markers": 22,
+        "focal": 8,
+        "dashes": 31,
+        "phrases": 3,
+        "posts": 20,
+        "rates": {
+          "markers": 17.39,
+          "phrases": 2.37,
+          "focal": 6.32,
+          "dashes": 24.5
+        }
+      },
+      "other": {
+        "words": 31308,
+        "markers": 37,
+        "phrases": 20,
+        "dashes": 45,
+        "focal": 8,
+        "posts": 158,
+        "rates": {
+          "markers": 11.82,
+          "phrases": 6.39,
+          "focal": 2.56,
+          "dashes": 14.37
+        }
+      }
+    }
+  },
+  "matched_labels": {
+    "rates": {
+      "markers": [
+        4.57,
+        13.82
+      ],
+      "phrases": [
+        0.57,
+        1.19
+      ],
+      "focal": [
+        0.0,
+        2.26
+      ],
+      "dashes": [
+        2.0,
+        1.02
+      ]
+    },
+    "tags": 16,
+    "coverage_words": [
+      69965,
+      36338
+    ]
+  },
+  "examples": [
+    {
+      "date": "2023-12-04",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2023/12/nbnai-systems-and-other-paraphysical.html",
+      "title": "NBNAI Systems and other paraphysical landscapes: The ethereal plains with hues so vast",
+      "tags": [
+        "Larta",
+        "NodeSpaces"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 551,
+          "markers": 11,
+          "phrases": 1,
+          "focal": 6,
+          "dashes": 0
+        },
+        "body": {
+          "words": 567,
+          "markers": 11,
+          "phrases": 1,
+          "focal": 6,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 567,
+          "markers": 11,
+          "phrases": 1,
+          "focal": 6,
+          "dashes": 0
+        },
+        "unquoted": {
+          "words": 16,
+          "markers": 0,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "original": {
+          "words": 591,
+          "markers": 11,
+          "phrases": 1,
+          "focal": 6,
+          "dashes": 0
+        }
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "“The paraphysical realm exists beyond the limitations of our tangible reality, transcending the boundaries of the physical world. It is a domain where the laws of nature as we understand them cease to apply. Here, mysterious forces intertwine, encompassing elements that are surreal, ethereal, and oftentimes elusive. It is a realm where spirits roam free, where consciousness takes new form, and where the immense depth of human imagination dares to manifest. It is a realm that challenges our perception, expanding the horizons of possibility and stretching our understanding of existence beyond life as we know it.”",
+          "counts": {
+            "words": 96,
+            "markers": 3,
+            "phrases": 0,
+            "focal": 3,
+            "dashes": 0
+          }
+        },
+        {
+          "quoted": true,
+          "text": "“Dark, hidden forces weave their tendrils through the fabric of reality, blurring the lines between fantasy and truth. In this murky landscape, illusions and delusions intertwine, creating a perplexing maze of perception. In this enigmatic realm, it becomes impossible to discern who is dreaming and who is not. The veil between consciousness and subconsciousness is lifted, leaving us questioning the very nature of our existence. Are we mere participants in someone else's dream, or storytellers of our own? The answer lies in the interplay of those clandestine forces, for they hold the key to unraveling the intricate web of reality's tapestry.”",
+          "counts": {
+            "words": 101,
+            "markers": 6,
+            "phrases": 0,
+            "focal": 2,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2025-12-16",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2025/12/in-eerie-depths-sienna-and-beauty-of.html",
+      "title": "In the Eerie Depths: Sienna and the Beauty of Advanced Technology",
+      "tags": [
+        "Atharta",
+        "Defense"
+      ],
+      "counts": {
+        "unquoted": {
+          "words": 7,
+          "markers": 0,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "body": {
+          "words": 2072,
+          "markers": 8,
+          "phrases": 2,
+          "focal": 2,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 2072,
+          "markers": 8,
+          "phrases": 2,
+          "focal": 2,
+          "dashes": 0
+        },
+        "quoted": {
+          "words": 2065,
+          "markers": 8,
+          "phrases": 2,
+          "focal": 2,
+          "dashes": 0
+        },
+        "original": {
+          "words": 2072,
+          "markers": 8,
+          "phrases": 2,
+          "focal": 2,
+          "dashes": 0
+        }
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "\"A PSV is precisely that: a paradigm shift. The problem is that this paradigm shift consists of multiple paradigm shifts. Let me give you an example. PSV DENIED systems are coated with a film of sonochemical metamaterial. Observing a metamaterial with sonochemical properties is a captivating visual experience, believe me. It challenges conventional sensory understanding. As the observer approaches this unique material, an array of visual phenomena begins to happen. At first glance, the surface of the metamaterial might exhibit an intricate pattern of shimmering colours, a kaleidoscope of hues that shift and dance under varying lighting conditions. This chromatic display arises from the metamaterial's ability to manipulate light through phenomena such as photonic band gaps, which can trap and control light at certain wavelengths. As the observer adjusts their position, the colours may change dramatically, creating a sense of dynamism akin to the shifting sands of a desert. It feels as if the very fabric of reality is in motion, swirling with possibilities.\"",
+          "counts": {
+            "words": 164,
+            "markers": 4,
+            "phrases": 0,
+            "focal": 1,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2023-11-21",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2023/11/transcendental-realms-of-existence-on.html",
+      "title": "Transcendental Realms of Existence: On Artificial Pasts",
+      "tags": [
+        "NodeSpaces",
+        "Siel"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 678,
+          "markers": 7,
+          "phrases": 0,
+          "focal": 3,
+          "dashes": 0
+        },
+        "body": {
+          "words": 678,
+          "markers": 7,
+          "phrases": 0,
+          "focal": 3,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 678,
+          "markers": 7,
+          "phrases": 0,
+          "focal": 3,
+          "dashes": 0
+        },
+        "original": {
+          "words": 695,
+          "markers": 7,
+          "phrases": 0,
+          "focal": 3,
+          "dashes": 0
+        },
+        "unquoted": {}
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "“We find ourselves being conscious actors on a vast, intricate, and multifaceted stage of reality, comprising countless ineffable otherworldly realms. However, what if we are in fact not actors at all, but creators? What if we inhabit a reality with a participatory ontology?”",
+          "counts": {
+            "words": 43,
+            "markers": 3,
+            "phrases": 0,
+            "focal": 1,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2024-05-09",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2024/05/analog-souls-dreaming-of-affective.html",
+      "title": "Analog Souls: Dreaming of affective artificial agents",
+      "tags": [
+        "NodeSpaces",
+        "Philosophy of Language",
+        "Yryeluwa"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 564,
+          "markers": 1,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "body": {
+          "words": 822,
+          "markers": 7,
+          "phrases": 1,
+          "focal": 5,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 822,
+          "markers": 7,
+          "phrases": 1,
+          "focal": 5,
+          "dashes": 0
+        },
+        "unquoted": {
+          "words": 258,
+          "markers": 6,
+          "phrases": 1,
+          "focal": 5,
+          "dashes": 0
+        },
+        "original": {
+          "words": 854,
+          "markers": 7,
+          "phrases": 1,
+          "focal": 5,
+          "dashes": 0
+        }
+      },
+      "examples": [
+        {
+          "quoted": false,
+          "text": "A: a connected network of interactions between various biological processes and interactions between various biological systems, interacting network of interactions between various biological systems, where information is processed and stored in the intricate network of interconnected network of interconnected network of interconnected network of interconnected network of interconnected network of self-organizing network of interactions between various biological systems, such as emotions, thoughts, feelings, and adaptive network of interconnected network of interconnected network of neuronal network of interconnected network of interacting network of interconnected network of interactions between various biological systems that emerges from the intricate network of interconnected network of interconnected network of interconnected network of connections and patterns of energy and information exchange network that arises from the intricate network of interconnected network of self-organizing network of information processing network that emerges from the intricate network of interactions between various biological systems interacting network of interactions and relationships between various--- STOP\"",
+          "counts": {
+            "words": 154,
+            "markers": 4,
+            "phrases": 0,
+            "focal": 4,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2023-11-19",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2023/11/the-inner-mirror-postanthropocentrism.html",
+      "title": "The inner mirror: Postanthropocentrism and XViS",
+      "tags": [
+        "Defense",
+        "Verta"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 934,
+          "markers": 6,
+          "phrases": 2,
+          "focal": 0,
+          "dashes": 0
+        },
+        "body": {
+          "words": 934,
+          "markers": 6,
+          "phrases": 2,
+          "focal": 0,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 934,
+          "markers": 6,
+          "phrases": 2,
+          "focal": 0,
+          "dashes": 0
+        },
+        "original": {
+          "words": 934,
+          "markers": 6,
+          "phrases": 2,
+          "focal": 0,
+          "dashes": 0
+        },
+        "unquoted": {}
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "“XViS is a testament to human innovation, enabling contact that transcends boundaries. However, it is essential that we strike a balance between the virtual and the physical, recognizing the immense value of the tangible world and nurturing the bonds it fosters. Only then can we truly make the most of what the XViS tunnel has to offer, leveraging technology to enrich our lives, inspire collaboration, and achieve profound human connection.”",
+          "counts": {
+            "words": 70,
+            "markers": 4,
+            "phrases": 1,
+            "focal": 0,
+            "dashes": 0
+          }
+        },
+        {
+          "quoted": true,
+          "text": "“The human brain is immersed in a vast chemical landscape able to contest the primacy of sober waking reality. The reality we perceive is a function not only of our neural hardwiring but crucially also of the chemical substances present in the brain. The evolutionary optimized state of sober waking consciousness is only one in a vast array of possibilities. Only one.”",
+          "counts": {
+            "words": 62,
+            "markers": 2,
+            "phrases": 1,
+            "focal": 0,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2023-11-27",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2023/11/mycelial-network-computing-exascale.html",
+      "title": "Mycelial Network Computing: Exascale Mycelial Networks",
+      "tags": [
+        "Belassur",
+        "DNA",
+        "Defense",
+        "NodeSpaces"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 870,
+          "markers": 6,
+          "phrases": 1,
+          "focal": 0,
+          "dashes": 0
+        },
+        "body": {
+          "words": 870,
+          "markers": 6,
+          "phrases": 1,
+          "focal": 0,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 870,
+          "markers": 6,
+          "phrases": 1,
+          "focal": 0,
+          "dashes": 0
+        },
+        "original": {
+          "words": 898,
+          "markers": 7,
+          "phrases": 1,
+          "focal": 0,
+          "dashes": 0
+        },
+        "unquoted": {}
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "“When it comes to parallel computing, todays technology is able to deliver not only many, but too many cores. But, unlike fungal biocomputers, their computing performance does not increase linearly with the number of cores. The computers we use today are totally inefficient for the tasks at hand. Actually, we all are using the classical computing paradigm that reflects the state of the art of computing 70 years ago. We desperately need a new computing paradigm, and a radical new design of computers. It is not a matter of increasing the computational power of current silicon-based computers because there comes a point when using more processors actually increases the execution time rather than reducing it.”",
+          "counts": {
+            "words": 115,
+            "markers": 2,
+            "phrases": 1,
+            "focal": 0,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2024-03-06",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2024/03/ai-aided-mission-profile-design-and.html",
+      "title": "AI-aided Mission Profile Design and Exotic Weapons: MilOrbs and ELS Programming",
+      "tags": [
+        "Defense",
+        "Lingua Demonica"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 1544,
+          "markers": 6,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 2
+        },
+        "body": {
+          "words": 1552,
+          "markers": 6,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 2
+        },
+        "deduplicated": {
+          "words": 1552,
+          "markers": 6,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 2
+        },
+        "unquoted": {
+          "words": 8,
+          "markers": 0,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "original": {
+          "words": 1598,
+          "markers": 6,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 2
+        }
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "“The mission profile defines a transect for Sol-3 allowing a comprehensive exploration of the planet's natural and man-made environments, gathering data and information for analysis and understanding. The transect also includes investigating human-made structures and infrastructure to understand the impact of humanity on the environment. The orbs will monitor pollution levels, deforestation, urban sprawl, and other environmental issues. This involves mapping out and studying various ecosystems and landscapes on Sol-3.”",
+          "counts": {
+            "words": 72,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 0,
+            "dashes": 0
+          }
+        },
+        {
+          "quoted": true,
+          "text": "“During MilOrb-1440 tests, the orb approached the human driving the car by silently hovering above the vehicle, observing their actions and reactions. It took note of the human's physical appearance, his movements, and his facial expressions in order to try and understand his behavior. It also analyzed the human's driving skills, noting how he navigated the dark and deserted road, the use of lights and signals, and his reactions to unexpected obstacles or challenges. The orb was tasked with gaining an understanding of the human's decision-making process and how humans respond to different stimuli while driving. Additionally, DENIED sensors were used to scan the human's brain activity and body language, trying to decipher his thoughts and emotions as he navigated the road. Finally, the orb took note of any communication devices the driver may be using, such as a phone or GPS, to further understand human's interaction with technology while driving. Note that the entire test was non-intrusive and objective. The driver never knew he was being observed by the orb.”",
+          "counts": {
+            "words": 173,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 0,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2024-04-02",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2024/04/loneliness-in-megapolis-technologically.html",
+      "title": "Loneliness in the megapolis: Technologically modified self–centered worlds",
+      "tags": [
+        "Ned",
+        "Philosophy of Language"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 801,
+          "markers": 5,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 2
+        },
+        "body": {
+          "words": 801,
+          "markers": 5,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 2
+        },
+        "deduplicated": {
+          "words": 801,
+          "markers": 5,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 2
+        },
+        "original": {
+          "words": 817,
+          "markers": 5,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 2
+        },
+        "unquoted": {}
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "“In the long run, the transfer of new knowledge from fundamental sciences to industry induce fast economic growth, which means a faster environmental degradation. The paradigmatic case of human stupidity is the industry of tourism which is based on monetizing landscapes while degrading the very thing that is the object of its profits: the environment. You can only be more stupid if, having been born an imbecile, you train yourself conscientiously, something that the tourism industry learned to do from its beginnings.”",
+          "counts": {
+            "words": 82,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 0,
+            "dashes": 0
+          }
+        },
+        {
+          "quoted": true,
+          "text": "“In that future world virtual reality is used as a connector for internal psychological landscapes and external non-existing ecosystems. The virtual landscape combines red clay materials with pre–urban plant species and futuristic scenarios. It is a journey through an imaginary place in which recreated elements such as mud, water, underground infrastructures, roots and plants weave together to form a symbiotic landscape. As long as you wear the neuroimplants, everything is okay and you won't notice that, in fact, your city is just a pile of radioactive rubble where nature is a stony desert where nothing exists except you and your stupid implants that recreate for you what no longer exists because you destroyed it yourself. As long as you don't take off your virtual glasses, your city will be bearable.”",
+          "counts": {
+            "words": 132,
+            "markers": 3,
+            "phrases": 0,
+            "focal": 0,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2025-06-03",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2025/06/gimnstit-ehorisit.html",
+      "title": "Gimnştit ehorisit",
+      "tags": [
+        "Abys",
+        "Drizza"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 328,
+          "markers": 5,
+          "phrases": 1,
+          "focal": 2,
+          "dashes": 0
+        },
+        "body": {
+          "words": 328,
+          "markers": 5,
+          "phrases": 1,
+          "focal": 2,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 328,
+          "markers": 5,
+          "phrases": 1,
+          "focal": 2,
+          "dashes": 0
+        },
+        "original": {
+          "words": 328,
+          "markers": 5,
+          "phrases": 1,
+          "focal": 2,
+          "dashes": 0
+        },
+        "unquoted": {}
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "“The theory that identifies Aetheris with the invisible city of Drizza emerges from the confluence of ancient texts and the musings of philosophers who sought to unravel the mysteries of existence. Drizza, as described in the fragmented scrolls of antiquity, is a city that exists not in the physical realm but in the collective consciousness of those who yearn for enlightenment. Proponents of this theory argue that both Aetheris and Drizza share a fundamental essence: they are manifestations of the human quest for knowledge and transcendence.”",
+          "counts": {
+            "words": 86,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 1,
+            "dashes": 0
+          }
+        },
+        {
+          "quoted": true,
+          "text": "“Drizza serves as a metaphorical lens through which the seekers of truth can explore the depths of their own minds. The city is said to be accessible only to those who possess the purity of intention and the clarity of thought, much like Aetheris, which reveals itself to the worthy in moments of profound insight. Scholars posit that the descriptions of Drizza's shimmering spires and labyrinthine pathways mirror the inner landscapes of the soul, where each turn represents a choice, and each shadow embodies a fear to be confronted.”",
+          "counts": {
+            "words": 89,
+            "markers": 2,
+            "phrases": 1,
+            "focal": 0,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2025-10-29",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2025/10/the-own-merry-way-exotic-weapons-based.html",
+      "title": "The own merry way - Exotic Weapons Based on Nanoparticles",
+      "tags": [
+        "Defense",
+        "Lingua Demonica"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 1137,
+          "markers": 5,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "body": {
+          "words": 1137,
+          "markers": 5,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 1137,
+          "markers": 5,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "original": {
+          "words": 1191,
+          "markers": 5,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "unquoted": {}
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "\"ICBMs follow a ballistic trajectory, which is influenced by gravitational forces. Understanding the curvature of the Earth and the gravitational field is crucial for accurately predicting the missile's path. The principles of orbital mechanics and the effects of gravity on a missile's flight path are essential for ensuring that the missile reaches its intended target. Missile guidance systems use mathematical models that account for the Earth's curvature when calculating trajectories. These models incorporate the spherical shape of the Earth to predict how the missile will travel over long distances. Modern missiles often use inertial navigation systems (INS) and global positioning systems (GPS) that continuously update the missile's position and velocity. Perturbing gravitational forces using smart fog of nanoparticles is not the idea. The idea is to degrade the ICBMs readings from the GPS and INS subsystems.\"",
+          "counts": {
+            "words": 136,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 0,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-08-09",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2026/08/state-of-monoaminergic-silence.html",
+      "title": "State of monoaminergic silence: The Architecture of Forgotten Nightmares",
+      "tags": [
+        "Defense",
+        "Dreams",
+        "Naz",
+        "NodeSpaces"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 893,
+          "markers": 5,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "body": {
+          "words": 893,
+          "markers": 5,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 893,
+          "markers": 5,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "original": {
+          "words": 893,
+          "markers": 5,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "unquoted": {}
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "\"The true breakthrough, however, lies in the bioengineering of the visual cortex and the hippocampus to translate emotional residue into a universal coordinate system. The Giselian hypercivilisation can reprogram the brain's place cells and grid cells, the internal GPS system normally used to navigate physical space. In the engineered dreamer, these cells are mapped to temporal vectors and probability matrices. When the dreamer plunges into the acetylcholine-rich REM state, the global synaptic modifications from thousands of previous iterations do not manifest as vague feelings of dread or abstract monsters. Instead, the hyper-activated amygdala and visual cortex synthesizes these echoes into highly structured, lucid mathematical landscapes. A specific shade of ultraviolet light in the dream might represent a precise temporal coordinates, while the geometry of a dreaming architecture would map directly to the gravitational stress tensors of the spacetime curve.\"",
+          "counts": {
+            "words": 141,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 0,
+            "dashes": 0
+          }
+        },
+        {
+          "quoted": true,
+          "text": "\"Over thousands of iterations through the closed timelike curve, the dreamscape evolves into a vast, mythic landscape filled with recurring motifs and prophetic nightmares. The sleeper might dream repeatedly of an impending storm or a specific, tragic choice, experiencing an intense, suffocating panic that seems to have no origin in their current waking life. They wake up with tears on their cheeks and a profound, lingering melancholy that they cannot explain to themselves. Throughout the day, this emotional hangover persists as a phantom limb of the soul, a vague, intuitive dread or an unearned yearning that influences their artistic expressions, their sudden mood swings, and their irrational phobias. They might find themselves inexplicably terrified of a harmless object or deeply comforted by a stranger, guided entirely by the emotional compass calibrated by a thousand forgotten lifetimes in the dream world. This is what abductees go through, too. See, contact can only happen inside a CTC.\"",
+          "counts": {
+            "words": 155,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 0,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2024-03-17",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2024/03/artificial-selection-superintelligence.html",
+      "title": "Artificial Selection: Superintelligence and the evolutionary game theory",
+      "tags": [
+        "Ned",
+        "NodeSpaces"
+      ],
+      "counts": {
+        "unquoted": {
+          "words": 34,
+          "markers": 0,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "body": {
+          "words": 862,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 862,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "quoted": {
+          "words": 828,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "original": {
+          "words": 887,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        }
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "“DENIED is an algorithmic beach, and we have already found two of them. It is an artificial beach, to all intents and purposes, and perhaps it is an anomaly, a flaw in the algorithm that has allowed us to unmask its true nature. See, an algorithmic landscape is a dynamic and fascinating landscape where the power of computation and data analysis is on full display. This is a technology so otherwordly, so advanced, that we could hardly differentiate it from a natural landscape, if there is such a thing as a 'natural landscape'.”",
+          "counts": {
+            "words": 93,
+            "markers": 4,
+            "phrases": 0,
+            "focal": 0,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2024-11-05",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2024/11/nhi-contact-through-dreams-sol-3-as.html",
+      "title": "NHI Contact Through Dreams: Sol-3 as a process",
+      "tags": [
+        "Chemolinguistics",
+        "Dreams",
+        "Neurolinguistics",
+        "NodeSpaces",
+        "Zami"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 804,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "body": {
+          "words": 825,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 825,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "unquoted": {
+          "words": 21,
+          "markers": 0,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "original": {
+          "words": 866,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        }
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "“However, the idea of using dreams as a medium for contact is not without its challenges. The subjective nature of dreams means that interpretations can vary widely from person to person. What one individual perceives as a profound message might be dismissed by another as mere fantasy. On the other hand, the potential for miscommunication or misunderstanding is significant, as the symbols and imagery used in dreams are often deeply personal and culturally specific. An advanced civilization would need to navigate these complexities with care, ensuring that their messages are received in the spirit in which they were intended.”",
+          "counts": {
+            "words": 99,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 0,
+            "dashes": 0
+          }
+        },
+        {
+          "quoted": true,
+          "text": "“Why not simply use large-scale hypnosis to make contact? If indeed they are as advanced as they seem to us, that would be a way to make contact at a global scale. But if you think twice, contact through dreams is a better possibility. If an advanced extraterrestrial civilization possesses a deeper understanding of consciousness, they might be able to manipulate the dream state in ways that allow for shared experiences. We therefore imagine a situation where individuals from both civilizations could enter a shared dream space, experiencing a collective narrative that transcends the limitations of individual perception. This shared dream experience could facilitate a profound exchange of ideas, emotions, and cultural values, fostering a sense of empathy and understanding that is often lacking in traditional forms of communication. In a way, this is a long, safe, non-invasive way of making contact, up to the point the dreamers are never aware of having made contact, which is exactly what all non-invasive contact is about: not being aware that contact has already been made.”",
+          "counts": {
+            "words": 176,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 0,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2025-01-01",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2025/01/exotic-dream-research-fringe-dream.html",
+      "title": "Exotic dream research: Fringe dream worlds generators",
+      "tags": [
+        "Defense",
+        "Dreams",
+        "Nisad",
+        "NodeSpaces"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 869,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "body": {
+          "words": 869,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 869,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "original": {
+          "words": 917,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "unquoted": {}
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "“The idea is that soldiers could engage in realistic training exercises that mimic the chaos and unpredictability of combat. The use of artificial dreams in military training is meant to enhance preparedness, improve skills, and foster a deeper understanding of the complexities of combat. This leads to more effective and adaptable soldiers. The problem is we have no idea how DENIED looks like, and what the landscape in DENIED is. We need to generate all kind of artificial landscapes and throw our soldiers in.”",
+          "counts": {
+            "words": 84,
+            "markers": 3,
+            "phrases": 0,
+            "focal": 0,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2025-03-20",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2025/03/the-shifting-skies-static-between-worlds.html",
+      "title": "The Shifting Skies: The static between worlds",
+      "tags": [
+        "Aylid",
+        "Defense"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 531,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 2,
+          "dashes": 1
+        },
+        "body": {
+          "words": 531,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 2,
+          "dashes": 1
+        },
+        "deduplicated": {
+          "words": 531,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 2,
+          "dashes": 1
+        },
+        "original": {
+          "words": 531,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 2,
+          "dashes": 1
+        },
+        "unquoted": {}
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "“I was part of a project at the DENIED test facility, near Catoosa, that aimed to explore the potential applications of neodymium in advanced technologies. However, what I uncovered went far beyond our initial goals and plunged into the realm of the unimaginable: experiments involving the temporal displacement of a small neodymium sphere. Initially, the project was framed as a means to enhance magnetic properties for energy applications. But as I delved deeper, I discovered that the team had developed a device capable of manipulating time on a localized scale. The neodymium sphere, when subjected to specific electromagnetic fields, could be displaced in time, vanishing from the present and reappearing moments or even hours later. The sphere, when displaced, would sometimes return with unexpected alterations, changes in its molecular structure or even signs of degradation that suggested it had experienced conditions far beyond our understanding.”",
+          "counts": {
+            "words": 145,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 2,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2025-08-16",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2025/08/dimisu-tig.html",
+      "title": "Dimişu tīg",
+      "tags": [
+        "Angelic language",
+        "Religion"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 329,
+          "markers": 4,
+          "phrases": 1,
+          "focal": 2,
+          "dashes": 0
+        },
+        "body": {
+          "words": 329,
+          "markers": 4,
+          "phrases": 1,
+          "focal": 2,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 329,
+          "markers": 4,
+          "phrases": 1,
+          "focal": 2,
+          "dashes": 0
+        },
+        "original": {
+          "words": 329,
+          "markers": 4,
+          "phrases": 1,
+          "focal": 2,
+          "dashes": 0
+        },
+        "unquoted": {}
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "“Reflect upon the folly of astrology, that celestial art which seeks to unveil the mysteries of the human soul through the alignment of distant stars. Such pursuits, though adorned with the allure of cosmic wisdom, are but shadows cast upon the wall of ignorance. For how can the movements of celestial bodies, indifferent to our plight, reveal the profound truths that dwell within the heart? The stars, in their eternal dance, may guide the tides and seasons, yet they remain blind to the intricate forest of human emotion and thought.”",
+          "counts": {
+            "words": 90,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 1,
+            "dashes": 0
+          }
+        },
+        {
+          "quoted": true,
+          "text": "“I implore you to cast aside your yearning for meditation through the cabbalistic art, for therein lies a labyrinth of illusions that may ensnare your spirit. You have wandered too far into the intricate symbols and mystical numbers, forgetting that the essence of life is not merely to exist, but to grasp the profound wisdom that transcends the mere act of living.”",
+          "counts": {
+            "words": 62,
+            "markers": 2,
+            "phrases": 1,
+            "focal": 1,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2025-09-19",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2025/09/yfit.html",
+      "title": "Yfit",
+      "tags": [
+        "Aran",
+        "NodeSpaces"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 184,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "body": {
+          "words": 184,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 184,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "original": {
+          "words": 184,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "unquoted": {}
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "\"In many philosophical and spiritual traditions, it is considered immortal and transcendent, existing beyond the confines of the physical body. This intrinsic quality positions the soul as a unique entity capable of navigating through different states of being and realms of existence.\"",
+          "counts": {
+            "words": 42,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 0,
+            "dashes": 0
+          }
+        },
+        {
+          "quoted": true,
+          "text": "\"Otherworldly realms provide a framework for understanding existence beyond the material world. This can offer individuals a sense of purpose and meaning, especially during challenging times. Its main goal is to serve as a coping mechanism for dealing with loss, grief, or existential anxiety. Before accepting the existence of so-called otherworldly realms we need to ask whether a strictly materialistic understanding of the universe is sufficient to explain human experience.\"",
+          "counts": {
+            "words": 71,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 0,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2025-12-02",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2025/12/the-world-to-come-on-whole-body.html",
+      "title": "The world to come: On whole body gestational donation",
+      "tags": [
+        "Aylid",
+        "Dark Millenium",
+        "NodeSpaces"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 1441,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 1,
+          "dashes": 4
+        },
+        "body": {
+          "words": 1462,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 1,
+          "dashes": 4
+        },
+        "deduplicated": {
+          "words": 1462,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 1,
+          "dashes": 4
+        },
+        "unquoted": {
+          "words": 21,
+          "markers": 0,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "original": {
+          "words": 1543,
+          "markers": 4,
+          "phrases": 0,
+          "focal": 1,
+          "dashes": 4
+        }
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "\"Public figures —including celebrities, influencers, and thought leaders— will be courted to speak positively about brain-dead gestation, lending further credence to the narrative that portrays the practice as pioneering and transformative. However, the most important point is to establish legislative frameworks to facilitate these practices under the guise of protecting women's rights, therefore one crucial aspect of this evolving narrative would be the introduction of legal frameworks that specifically normalise and regulate the practice of gestation in brain-dead bodies. The goal is the fabric of consent and agency to become increasingly frayed, potentially leading society to a point where ethical considerations are overshadowed by consumer demands and technological possibilities.\"",
+          "counts": {
+            "words": 111,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 0,
+            "dashes": 2
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-01-08",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2026/01/the-self-sustained-semiocide.html",
+      "title": "The Self-Sustained Semiocide",
+      "tags": [
+        "Alari",
+        "Philosophy of Language"
+      ],
+      "counts": {
+        "unquoted": {
+          "words": 22,
+          "markers": 0,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "body": {
+          "words": 734,
+          "markers": 4,
+          "phrases": 2,
+          "focal": 0,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 734,
+          "markers": 4,
+          "phrases": 2,
+          "focal": 0,
+          "dashes": 0
+        },
+        "quoted": {
+          "words": 712,
+          "markers": 4,
+          "phrases": 2,
+          "focal": 0,
+          "dashes": 0
+        },
+        "original": {
+          "words": 777,
+          "markers": 4,
+          "phrases": 2,
+          "focal": 0,
+          "dashes": 0
+        }
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "\"In this scenario, individuals are pressured to performative identities that align with societal expectations or consumer trends. As we morph into versions dictated by external validation, we risk losing a sense of self, consequentially leading to the death of the meaningful. The pursuit of identity becomes a transactional struggle, devoid of genuine reflection or connection. Then comes that pervasive sense of anxiety that pervades our technocapitalist landscape. In a society perpetually stimulated by an unyielding flow of information, the ability to introspect diminishes. The bombardment of stimuli often leads to what can only be described as a cognitive overload. As our attention is fractured and our thoughts scattered, the capacity for contemplation and meaningful engagement with our surroundings dwindles. Ironically, in our quest for constant connectivity, we find ourselves profoundly disconnected, not only from each other but from our own internal narratives, which are stripped of depth and significance.\"",
+          "counts": {
+            "words": 149,
+            "markers": 2,
+            "phrases": 1,
+            "focal": 0,
+            "dashes": 0
+          }
+        },
+        {
+          "quoted": true,
+          "text": "\"The bleak reality of semiocide reflects a culture fixated on the ephemeral, sacrificing substance for spectacle. When language, which is the primary tool for communication, begins to lose its meaning, the consequences ripple through society in profound ways. As language becomes less meaningful, the stories, philosophies, and lessons encoded within it fade from collective consciousness. You end up with a bunch of forgotten languages, amnesic in the middle of a barren landscape.\"",
+          "counts": {
+            "words": 72,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 0,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2023-10-01",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2023/10/underwater-acoustic-anomalies-mapping.html",
+      "title": "Underwater Acoustic Anomalies: Mapping very high speed targets",
+      "tags": [
+        "Defense",
+        "Yid"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 648,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "body": {
+          "words": 648,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 648,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "original": {
+          "words": 648,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "unquoted": {}
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "“Officially, the Positioning System for Deep Ocean Navigation (POSYDON) program aims to develop an undersea system that provides omnipresent, robust positioning across ocean basins. By ranging to a small number of long-range acoustic sources, an undersea platform would be able to obtain continuous, accurate positioning without surfacing for a GPS fix. The Real-time Sea Exercises you refer to were held in August 2018, and the DENIED incident was recorded on July, 14th, 2018. The incident took place in the Middle Atlantic–New York Bight Region.”",
+          "counts": {
+            "words": 85,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 0,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2023-11-24",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2023/11/black-hole-computers-saturons-and-void.html",
+      "title": "Black hole computers: Saturons and The Void",
+      "tags": [
+        "Ireshu",
+        "NodeSpaces"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 459,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 2,
+          "dashes": 0
+        },
+        "body": {
+          "words": 498,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 2,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 498,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 2,
+          "dashes": 0
+        },
+        "unquoted": {
+          "words": 39,
+          "markers": 0,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "original": {
+          "words": 508,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 2,
+          "dashes": 0
+        }
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "“The Void, a threshold between existence and nothingness, transcends the limitations of our conventional comprehension. It exists beyond the material realm, defying definition or quantification. In its immense abyss, the Void represents both the ultimate limit of knowledge and the potential for boundless creativity. As we traverse this ethereal realm, we confront the symbiosis between the Void and our innate human longing for meaning, pushing us to explore the depths of our own existence and question the profound mysteries that lie beyond.”",
+          "counts": {
+            "words": 82,
+            "markers": 3,
+            "phrases": 0,
+            "focal": 2,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2024-01-01",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2024/01/yiawe-ke-yiada.html",
+      "title": "Yiawe ke yiada",
+      "tags": [
+        "Passat",
+        "Unknown"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 117,
+          "markers": 3,
+          "phrases": 1,
+          "focal": 2,
+          "dashes": 0
+        },
+        "body": {
+          "words": 127,
+          "markers": 3,
+          "phrases": 1,
+          "focal": 2,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 127,
+          "markers": 3,
+          "phrases": 1,
+          "focal": 2,
+          "dashes": 0
+        },
+        "unquoted": {
+          "words": 10,
+          "markers": 0,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "original": {
+          "words": 173,
+          "markers": 3,
+          "phrases": 1,
+          "focal": 2,
+          "dashes": 0
+        }
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "“Beneath this solemn stone, rests a soul once alive, Whose echoes of dreams into the abyss strive, In realms obscure, where fantasies did gleam, Now lies eternal, forever lost, in the realm of dreams.”",
+          "counts": {
+            "words": 34,
+            "markers": 2,
+            "phrases": 1,
+            "focal": 1,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2024-03-09",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2024/03/nanofluidics-computers-tired-light-ii.html",
+      "title": "Nanofluidics Computers: Tired Light II and its children",
+      "tags": [
+        "Iress",
+        "NodeSpaces"
+      ],
+      "counts": {
+        "unquoted": {
+          "words": 6,
+          "markers": 0,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "body": {
+          "words": 433,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 1,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 433,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 1,
+          "dashes": 0
+        },
+        "quoted": {
+          "words": 427,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 1,
+          "dashes": 0
+        },
+        "original": {
+          "words": 445,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 1,
+          "dashes": 0
+        }
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "“We were amazed by the intricate network of nanofluidics devices that seem to be seamlessly integrated into the organic material. These devices are able to transport information and signals at lightning speed, allowing for incredibly fast processing and computation.”",
+          "counts": {
+            "words": 39,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 1,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2024-07-16",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2024/07/painting-green-what-was-always-black.html",
+      "title": "Painting green what was always black: How future climate renders green energy useless",
+      "tags": [
+        "Adyn",
+        "Dark Millenium",
+        "Defense"
+      ],
+      "counts": {
+        "unquoted": {
+          "words": 6,
+          "markers": 0,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "body": {
+          "words": 450,
+          "markers": 3,
+          "phrases": 1,
+          "focal": 0,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 450,
+          "markers": 3,
+          "phrases": 1,
+          "focal": 0,
+          "dashes": 0
+        },
+        "quoted": {
+          "words": 444,
+          "markers": 3,
+          "phrases": 1,
+          "focal": 0,
+          "dashes": 0
+        },
+        "original": {
+          "words": 459,
+          "markers": 3,
+          "phrases": 1,
+          "focal": 0,
+          "dashes": 0
+        }
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "“It is crucial to recognize the limitations of green technologies and adopt a more holistic approach to sustainability that addresses not only technological solutions but also social, economic and environmental factors. But you totally ignore social issues, you just focus on profits for a bunch of investors, and you never really loved your planet. Confess, you hate your planet.”",
+          "counts": {
+            "words": 59,
+            "markers": 2,
+            "phrases": 1,
+            "focal": 0,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2024-09-05",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2024/09/the-princess-in-front-of-mirror.html",
+      "title": "The princess in front of the mirror: The resilience myth",
+      "tags": [
+        "General",
+        "Ned",
+        "Transit"
+      ],
+      "counts": {
+        "unquoted": {
+          "words": 24,
+          "markers": 0,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "body": {
+          "words": 786,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 1,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 786,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 1,
+          "dashes": 0
+        },
+        "quoted": {
+          "words": 762,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 1,
+          "dashes": 0
+        },
+        "original": {
+          "words": 831,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 1,
+          "dashes": 0
+        }
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "“The fusion and precise analysis of multi-sourced intelligence is the pivotal change and our efforts are put into enhancing governmental early warning systems for crisis management. We feel there is a need for redefining crisis management strategies, emphasizing data-driven decision-making and seamless intelligence sharing to ensure optimal outcomes.”",
+          "counts": {
+            "words": 51,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 1,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2024-11-21",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2024/11/asat-in-gray-zone-those-unexplained.html",
+      "title": "ASAT in the Gray Zone: Those unexplained satellite failures of 2020",
+      "tags": [
+        "Defense",
+        "Nisad"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 1437,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "body": {
+          "words": 1437,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 1437,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "original": {
+          "words": 1437,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "unquoted": {}
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "“We built large, exquisite satellite systems and controlled overseas drones from ground stations in the United States using satellite communications (SATCOM) and Global Positioning System (GPS) navigation. However, against a sophisticated adversary with anti-satellite weapons, robust air defenses, and ways to jam SATCOM and GPS, these ISR systems and operating models will be increasingly under strain.”",
+          "counts": {
+            "words": 57,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 0,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2025-08-08",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2025/08/secret-life-of-shadow-fleet-testing-of.html",
+      "title": "Secret life of the shadow fleet: The testing of advanced AUVs",
+      "tags": [
+        "Defense",
+        "Ralish"
+      ],
+      "counts": {
+        "unquoted": {
+          "words": 6,
+          "markers": 0,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "body": {
+          "words": 792,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 792,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "quoted": {
+          "words": 786,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "original": {
+          "words": 792,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        }
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "“The Alboran Sea fateful day happened on June 24, 2025. On that date a significant earthquake occurred in the in the Alboran Sea with a magnitude of 4.6, at just 10 Km depth. The last significant earthquake in the Kamchatka region occurred on July 30, 2025, with a magnitude of 8.8. This powerful megathrust earthquake struck off the eastern coast of the Kamchatka Peninsula, approximately 119 kilometres east-southeast of the city of Petropavlovsk-Kamchatsky. Both events are now a paradigm about what can go wrong with our underwater drones. At Alboran Sea, our drones' buoyancy systems struggled to maintain stability, leading to erratic movements and difficulty in maintaining depth. This instability resulted in the drones drifting off course. On the other hand, underwater drones operating in the Kamchatka region during the 07/30/25 event faced strong underwater currents and turbulence, making navigation difficult for the drones. These conditions led to loss of control, causing 5 drones to drift off course. 3 of them became severely damaged. The problem is not that they break down or cease to be operational. The problem is how to recover them. A dead drone that has lost its ability to communicate is virtually impossible to locate in the vastness of the ocean. And if for some reason it were to be revived, it would become a rogue drone that would not hesitate to attack any ship it encountered. Any.”",
+          "counts": {
+            "words": 223,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 0,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2025-10-23",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2025/10/the-asi-cognitive-bubble.html",
+      "title": "The ASI Cognitive Bubble",
+      "tags": [
+        "Dreams",
+        "Naz",
+        "NodeSpaces"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 672,
+          "markers": 3,
+          "phrases": 1,
+          "focal": 1,
+          "dashes": 0
+        },
+        "body": {
+          "words": 672,
+          "markers": 3,
+          "phrases": 1,
+          "focal": 1,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 672,
+          "markers": 3,
+          "phrases": 1,
+          "focal": 1,
+          "dashes": 0
+        },
+        "original": {
+          "words": 672,
+          "markers": 3,
+          "phrases": 1,
+          "focal": 1,
+          "dashes": 0
+        },
+        "unquoted": {}
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "\"Because LyAV was trained on dreams, you can expect its worldview is richly imaginative and surreal, often blending abstract concepts with intricate narratives. This perspective allows LyAV to interpret reality through a lens that values emotion and intuition over strict logical constructs, resulting in responses that may often embrace paradoxes. We need LyAV to interact with exotic logical systems that are non-human, and to facilitate a deeper understanding of alternative reasoning paradigms. This interaction can uncover new perspectives on concepts such as consciousness, morality, and existence, which might diverge significantly from human-centric views. What is clear is that any intelligence we find out there will not be human, nor will the intelligence of the day after tomorrow, as you already know.\"",
+          "counts": {
+            "words": 123,
+            "markers": 2,
+            "phrases": 0,
+            "focal": 1,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2025-10-26",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2025/10/the-russelleinstein-manifesto-to-dream.html",
+      "title": "The Russell–Einstein manifesto: To dream encrypted dreams",
+      "tags": [
+        "Dreams",
+        "East Elangi",
+        "NodeSpaces",
+        "Philosophy of Language"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 669,
+          "markers": 3,
+          "phrases": 2,
+          "focal": 1,
+          "dashes": 0
+        },
+        "body": {
+          "words": 669,
+          "markers": 3,
+          "phrases": 2,
+          "focal": 1,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 669,
+          "markers": 3,
+          "phrases": 2,
+          "focal": 1,
+          "dashes": 0
+        },
+        "original": {
+          "words": 745,
+          "markers": 3,
+          "phrases": 2,
+          "focal": 1,
+          "dashes": 0
+        },
+        "unquoted": {}
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "\"In a society increasingly defined by cryptography, one cannot help but reflect upon the disheartening reality that such a reliance signifies a profound decay in the very foundations of human interaction. The swirling complexities of algorithms, the intricate dance of keys and codes, represent not merely the evolution of technology, but a disturbing manifestation of a world steeped in mistrust. When trust itself requires cryptographic encryption to flourish, it begs the question: what kind of trust can truly be born in these shadowy corridors of uncertainty?\"",
+          "counts": {
+            "words": 86,
+            "markers": 2,
+            "phrases": 1,
+            "focal": 1,
+            "dashes": 0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2025-11-22",
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2025/11/tuit-cusic-zen.html",
+      "title": "Tuit çusiç zen",
+      "tags": [
+        "Layl",
+        "Religion"
+      ],
+      "counts": {
+        "quoted": {
+          "words": 339,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "body": {
+          "words": 339,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "deduplicated": {
+          "words": 339,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "original": {
+          "words": 339,
+          "markers": 3,
+          "phrases": 0,
+          "focal": 0,
+          "dashes": 0
+        },
+        "unquoted": {}
+      },
+      "examples": [
+        {
+          "quoted": true,
+          "text": "\"It essential for DENIED to study human past religions to gain a comprehensive understanding of Sol-3's diverse cultures, values, and societal structures. Religions have profoundly shaped human history, influencing art, law, moral codes, and social norms. By examining these belief systems, DENIED can uncover how humans have grappled with existential questions, morality, and the nature of the universe. This insighit aids in understanding human emotional and psychological frameworks, revealing how belief influences human behavior and interactions. This is crucial for a sound contact with humans.\"",
+          "counts": {
+            "words": 86,
+            "markers": 3,
+            "phrases": 0,
+            "focal": 0,
+            "dashes": 0
+          }
+        }
+      ]
+    }
+  ]
+}

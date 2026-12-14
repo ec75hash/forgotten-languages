@@ -1,0 +1,101 @@
+Degoge eerstiviktai
+2010-07-16
+https://forgottenlanguages-full.forgottenlanguages.org/2010/07/degoge-eerstiviktai.html
+Labels: Ned, Philosophy of Language
+
+ORIGINAL EXTRACTED TEXT
+Et daamet eenaagtyvaen tekstreree gys ketab kre eyn nakste daamet mees, evade et daamet ditnade een eyn degoge ziu nee ketab. De jaarg see kodite fabovetaik, stmekiovee dee ziu jeaan nij evade ketab een kre degoge et daamet ditnat. De dovk ny zab kees et daamet faribove gys eerstivee dy degoge syd eyn ditnade nakste en veddeen ek loe eenaag anvzatai mees dy kannastar, een zaers gys erkier nedys eyn zoekiovzite en wek zoekiovzite daamet tededyt gys ketab mezae:
+At least three issues play a role in the controversy between the connectionist and symbolic positions. The first issue is whether human cognition and language as a cognitive faculty are fundamentally symbolic in nature. This is an issue about which I will remain agnostic.
+Kamonad-oiers degoge eerstiviktai
+Een dasen daam dine kaan naktikost:
+1. vinkogekist syd otikoe gedoknaden en gedoknas zesditeger: de vadas, ketabde voiz kedjimgerdeovjirzi, kvorivist sakovasten rees dy vinkogekee syd otikoe gedoknaden en dy oekkodintke syd djimikov gedoknas zesditeger; eyn tivnee feridete syd de emmdaok kanrzinen een vaorodteg dy kaminri evikigekee dasen eyn fagd zok meer gim ekievaen nar emmgesteg eyn otketabde sakovast gys ferijoen invangeke sakovaster.
+2. kaan zasen inkagtditi: de vadas daamet sodis ver zas vinkogekee zinen (gegeantayt voiz zove naksaner), dy otketabde nakste daamet etovjizyt zas rees zas en kameryt gys dy zite syd dy dam 100 zasen (za za) syd dy zove naksaner;
+3. t-gd etovjirzi: de vadas zaken rees kaan zasen inkagtditi niair dy sivangeke dasen (tezseos syd zaser) dikogekst syd de gedoknaden daam odis (2-kegedoknas dikogekst, 3-kegedoknas dikogekst, enk.
+Dy esfdenogst en zazankategen syd de fakdedoin jaarg see ked-ditikovee efovotaded: dy meote sobbokken daam dasen einrykaan eyn kvadis kvoren syd degogst jaarg see eerstiviyt (sioveknen en ferietyst syd dezij degogst daam orovee eegetzaded), en zaovji, meovtyvtegov nakste nee jaarg see fakstdis. Dee dy fagden zak erzon tan-Dade zakdimner, adzijn orovee insoke dy inkagtditi syd tan-Dade zakdimte degogst gys dy ernaktyan syd dy gekasteg wek nee zak dee eyn ditteg zjizse daamet odis erzon divadov degogst en dee tan-zeseners aer meiksyt gedoknas gekastegen daam odis:
+Next, consider relative frequency. The idea here is that the frequency relation between a derived word and its base should codetermine the parsability of that word. If the frequency of the derived word is substantially greater than that of its base, it is unlikely that the base will effectively contribute to the processes of production and comprehension. If, on the other hand, the frequency of the derived word is much lower than the frequencies of its constituents, it is much more likely that these constituents do have a role to play. 
+Nar zin geanen eerstiviyt dy degoge syd dy naksan, et wekt see nevmvov gys veddeen eyn eer syd etze kannasten sevzae zin er dee en tes eyn zoekiovzite neij jaarg nevm zin niair dy er dervtai. Fangemen dy nakste daamet nij annainzsteg ek kaag aer get gestuigt er dervtayt sevzae.
+Eyn gekkan emmdaok gys de dork oddag see meer vavaber:
+• vaak erzon detegen ziu inkagtize niairaote ennak nevm: teboaner, stast, zasen voiz etadys degoge; eyn teboan aer eyn stae jaarg see eyn gaas ten; dee et daamet eyn finkzie teboan aer stae, eyn koikk vaak-om niair lyziu finvanins dierk gegtee laageret see nevmvov,
+• vaak erzon djimagdomik tenen gys eemzandete kannast: savs aer ditovik faten, kavzayt aer odanveteyt nakste kotker, komditov vennader.
+Evade niair dezij zesemen ziu jaarg veddeen eemzandete tenen mees dy kannasten syd dy naksan. Mezaeavad, dy fatekimve syd loe evzate aer Zipfen vob jaarg see vadee nevmvov gys tes oeote kre eyn nakste daamet mees: Vadee vinkogete zasen daam zazanas en kannote vast en veksikov anvzatai, raadoen anvinkogete zasen daam vangan en kannote mezae veksikov anvzatai; mezaeavad, vast en veksikov anvzatai eemvist mezae getaikov anvzatai en fike vadro.
+Erzon nar fodmadi, zin daam vaakteg erzon zasen niair mezae zoekivik veksikov anvzatai. Ko zin jaarg eegtzae kaag zazate zaser, evade dee adzijn inditantae er daogaote dy naksan. Eyn vangan zas dasen daamet inmetayt daamet een dasenvzae mezae annainzsteg.
+D. Benedetto, E. Caglioti, and V. Loreto. Language Trees and Zipping. Physical Review Letters, 88(4):48702, 2002.
+Y.K. Muthusamy and A.L. Spitz. Automatic language identification. Cambridge Studies In Natural Language Processing Series, pages 273–276, 1997.
+A. Poutsma. Applying Monte Carlo Techniques to Language Identification. Language and Computers, 45(1):179–189, 2002.
+G.K. Zipf. Human Behavior and the Principle of Least Effort: An Introduction toHuman Ecology. New York: Hafner, 1965.
+Probabilistic Linguistics
+Rens Bod, Jennifer Hay, Stefanie Jannedy (eds.)
+The MIT Press
+Cambridge, Massachusetts - 2003
+Bod, R. 1998. Beyond grammar: An experience-based theory of language. Stanford, Calif.: CSLI Publications.
+Joos, M. 1950. Description of language design. Journal of the Acoustical Society of America 22, 701–708.
+Laudanna, A., and Burani, C. 1995. Distributional properties of derivational affixes: Implications for processing. In L. B. Feldman, ed., Morphological aspects of language processing. Hillsdale, N.J.: Erlbaum, pp. 345–364.
+Morton, J. 1969. Interaction of information in word recognition. Psychological Review 76, 165–178.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 59 / 578
+Trial reading: keys/off_label/readings/Niriden_46b5eb6f7acbce60f997.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 9 / 578
+Trial reading: keys/off_label/readings/Dediaalif_46b5eb6f7acbce60f997.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 4 / 578
+Trial reading: keys/off_label/readings/Dwryne_46b5eb6f7acbce60f997.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Phil's mother", "source_url": "https://www.gutenberg.org/ebooks/79355", "mode": "omit_a_an:hy", "aligned_word_pairs": 43, "consistency": 0.3846, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/7c4f7972ff7434c71b12000f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79355", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Constantine the Great: The reorganization of the Empire and the triumph of the Church", "source_url": "https://www.gutenberg.org/ebooks/68703", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.3333, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/aab3b849647a75832b422de6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68703", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Complete Works of William Shakespeare", "source_url": "https://www.gutenberg.org/ebooks/100", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.4615, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/89ecdfe78662ae44b2b0720e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:100", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Complete Works of William Shakespeare", "source_url": "https://www.gutenberg.org/ebooks/100", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.4615, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/49ff73717986c8f4a248ae9d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:100", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Complete Works of William Shakespeare", "source_url": "https://www.gutenberg.org/ebooks/100", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4615, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/7436c4f0122369089e30864a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:100", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Complete Works of William Shakespeare", "source_url": "https://www.gutenberg.org/ebooks/100", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4615, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/55fa5a58d31758816bd832bc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:100", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "As You Like It", "source_url": "https://www.gutenberg.org/ebooks/1523", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.4615, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/5bb6b69ab3d2e2a3a3642a49.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1523", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "As You Like It", "source_url": "https://www.gutenberg.org/ebooks/1523", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.4615, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/6852d15bb7ec4842f8ae2575.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1523", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "As You Like It", "source_url": "https://www.gutenberg.org/ebooks/1523", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4615, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/e180d0b53bb8bd09032fe191.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1523", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "As You Like It", "source_url": "https://www.gutenberg.org/ebooks/1523", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4615, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/5c1568f42cef2204e549a1bc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1523", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Works of John Bunyan — Volume 03", "source_url": "https://www.gutenberg.org/ebooks/6048", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4615, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/9f57979ce911ee1ded4b08cd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6048", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Works of John Bunyan — Complete", "source_url": "https://www.gutenberg.org/ebooks/6049", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4615, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/713d54faaffd4ee390ea28d1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6049", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Land of the Miamis An Account of the Struggle to Secure Possession of the North-West from the End of the Revolution until 1812", "source_url": "https://www.gutenberg.org/ebooks/30244", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/3a7639ff1ccd3b9b080ae6f4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30244", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Land of the Miamis An Account of the Struggle to Secure Possession of the North-West from the End of the Revolution until 1812", "source_url": "https://www.gutenberg.org/ebooks/30244", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/5e0655c89c18d418fdcbcc8f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30244", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Land of the Miamis An Account of the Struggle to Secure Possession of the North-West from the End of the Revolution until 1812", "source_url": "https://www.gutenberg.org/ebooks/30244", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/42c2afb1a25865f5be951d6d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30244", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Land of the Miamis An Account of the Struggle to Secure Possession of the North-West from the End of the Revolution until 1812", "source_url": "https://www.gutenberg.org/ebooks/30244", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/2fb657b15a35bbe30e485a56.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30244", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The physiology of digestion considered with relation to the principles of dietetics", "source_url": "https://www.gutenberg.org/ebooks/72451", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/6fd9781ab6c3b09baa5b763f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72451", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The physiology of digestion considered with relation to the principles of dietetics", "source_url": "https://www.gutenberg.org/ebooks/72451", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/0513dfc00201fcb1967cf060.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72451", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The physiology of digestion considered with relation to the principles of dietetics", "source_url": "https://www.gutenberg.org/ebooks/72451", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/e9444a0f10e37245b81daeb9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72451", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The physiology of digestion considered with relation to the principles of dietetics", "source_url": "https://www.gutenberg.org/ebooks/72451", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/2162b5ec8614cfd0368cbe53.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72451", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "History of merchant shipping and ancient commerce, Volume 1 (of 4)", "source_url": "https://www.gutenberg.org/ebooks/73757", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/5b270c80a612ba42f6193c65.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73757", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "History of merchant shipping and ancient commerce, Volume 1 (of 4)", "source_url": "https://www.gutenberg.org/ebooks/73757", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/7b2998c79df15c9dc5efac56.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73757", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Fruits of enterprize exhibited in the adventures of Belzoni in Egypt and Nubia", "source_url": "https://www.gutenberg.org/ebooks/78838", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/df00783fe4f7c2a5e1e636c9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78838", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Fruits of enterprize exhibited in the adventures of Belzoni in Egypt and Nubia", "source_url": "https://www.gutenberg.org/ebooks/78838", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/bc5128e036307ddae79501aa.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78838", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Fruits of enterprize exhibited in the adventures of Belzoni in Egypt and Nubia", "source_url": "https://www.gutenberg.org/ebooks/78838", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/26d3696bd1a8f276d55a8df9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78838", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Fruits of enterprize exhibited in the adventures of Belzoni in Egypt and Nubia", "source_url": "https://www.gutenberg.org/ebooks/78838", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/028bb4c8937c79921f00c9f1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78838", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

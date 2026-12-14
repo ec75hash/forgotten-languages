@@ -1,0 +1,68 @@
+Drizza id Kwa sankeassau
+2010-06-05
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/drizza-id-kwa-sankeassau.html
+Labels: Drizza
+
+ORIGINAL EXTRACTED TEXT
+Kwa Sankeassau 
+Yr Kwa sankeassau, eid pranc dys yr Nissr-Fnyngo tuminad, ele cynutin id Weai Aerela. Mae pdadantnad ifinmae, yr gryfyp dundau erom cyyfytuaiern Ivagy Fnyai id yr weai tryfyg yr cyyfytern daa-tirdau dys Galna, cyyfytern Fego, aeg yr Danabllwc dys Afnin aed yr Afnin-Nissria pagir id yr uai. Yr durm Kwa dara eiddopdud t' llwnkeedtau feweld yr esy dys yr 19t gynedry aed gryfyp fesster Akan, Ga, Ewe, aeg teir cloda dasatiynau afcarie id yany dys teda sankeassau eid aiem kwa ag kua riadd ‘man’ ag ‘nirson.’ 
+Fnyddtiedtodd dys yr Gryfyp Yr llwai dys sankeassau idcluid id Kwa alau velimae fnyddiiranad. Id yr 1950au, Weaiermann aeg Pryan idcluid 10 sankeassau dys Ivagy Fnyai talt yd cyubgryfynid iddw yr Sagean gryfyp; Akan, idclulong yr sankeassau yage dagyntnad durrid Mano; Ga-Lengri; Ewe; aeg yoai dys yr sankeassau dys cyyfytern Nissria. Gdaenafrg’au 1963 csasifelatodd nenid yr gryfyp aed idclui yr Kru sankeassau dys Llwafria id yr uai, yr sankeassau dys yr Galna-Sego ic fnyungid talt Weaiermann aeg Pryan ald pllwcitnad cluid, aeg yr Ijaw sankeassau dys yr Nissr ilma. Ted rimafrsip dara yainmainmae t' Aiewelt id 1971, mer id 1989 sid ellwminadud yr Kru sankeassau aeg yr Nissriol sankeassau, tiepyff yr Fego Yyfynmain sankeassau aeg adlong eid reven wef sankeassau iterdw unsgun ag uddedlomae. 
+Ted ed yr rimafrsip id yr yoai dagynt oynrweew pdadandud, egel esidfiymnad alau fnyntragmae pack aed yr urllweai rimafrsip plri yr Sagean aeg yr Fego Yyfynmain sankeassau. Yr gryfyp mae yoai dagyntnad ifinmae, wityfyt Kru aeg wityfyt yr Nissriol sankeassau, ed cyoritiriau daferdad aed mae Evan Kwa. 
+Neynrtelae, yr Kwa sankeassau ele nyrdantnad fnyddiidad aed af yage clodanad dasadud aed Yaguba, Igbo, aeg radan sankeassau dys cyyfytern Nissria taln aed yr dai dys Nissr-Fnyngo, fagmyff led yn yd eid pranc dys yr Volma-Fnyngo cyubgryfyp dys Nissr-Fnyngo. ueynr, gypt y yr luer myynlau dys csasifelatodd cyuc mae yr Mano, Nuseu-Mano, aeg Ewe-Fon (Gaf) gryfypau, ssnetel dasatoddsipau eddyr teda sankeassau ele idu loaiant. 'R alau neynr afudd aiadunad imoddtradud riyff yr fnymneratiyn ritod talt Akan, Ga, Ewe, aeg yr Fego Yyfynmain sankeassau ele yage clodanad dasadud aed eid ewoter taln aed ewy radan sankeassau. 
+Bendor-Samuel J (ed.) (1989). The Niger–Congo languages. Lanham, MD: University Press of America.
+Bennett P R & Sterk J P (1977). ‘South Central Niger–Congo: a reclassification.’ Studies in African Linguistics 8, 241–273.
+Blench R (1989). ‘New Benue–Congo: a definition and proposed internal classification.’ Afrikanistische Arbeitspapiere 17, 115–147.
+Greenberg J H (1963). The languages of Africa. The Hague: Mouton.
+Guthrie M(1948). The classification of the Bantu languages. London: Oxford University Press for International African Institute.
+Johnston H H (1919–1922). A comparative study of the Bantu and Semi-Bantu languages. Oxford: Clarendon Press.
+Marchese L (1989). ‘Kru.’ In Bendor-Samuel J (ed.) The Niger-Congo languages. Lanham: University Press of America, Inc. 178–215.
+Williamson K & Blench R (2000). ‘Niger-Congo.’ In Heine B & Nurse D (eds.) African languages. Cambridge: Cambridge University Press. 24–25.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 136 / 371
+Trial reading: keys/off_label/readings/Dwryne_bec19797c39153a0b823.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 81 / 371
+Trial reading: keys/off_label/readings/Dediaalif_bec19797c39153a0b823.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 48 / 371
+Trial reading: keys/off_label/readings/Niriden_bec19797c39153a0b823.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIASNfKj67GLBhFwyXinMa7tBCC7kTw6NYPpDE9ft8JWohaFlSM5JC1-BfyKjZKBG_qde-WdI6Tln8x0B4XgoyoOLxi_6tnGjWtHlrrhpCwYmf4_UGkYB80f8yZsqQNwaP_4Jd5vsn9w/?imgmax=800", "alt": "DRIZZA", "title": "DRIZZA", "width": "200", "height": "57", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvj_lmsySIELcCf80gLgkgBWLuiqcYcEfO1MYcI7Y3wWyP_pVHH1bV5J_hjF4_MA7lNO3IKbThoTeP6JBQwzL3LdPbedKmXA6mtJnCF8XwpevDTtCsO5H0MaL6R6AClad-zXiAU2B8rg/s1600-h/DRIZZA%5B3%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0VTfkv_9H4e0hvpq_YdExyvkmP80Yp3kDu6ublR3l7sYH8tZZHrCrFOWrNM3yPgO09z0XAV7lFNVMKgyenYA8nldEGdpurWZ9O6drE7W5lHUGxlsvYW1F6737XiGjrR8ZJjN9zdLmRA/?imgmax=800", "alt": "tar0", "title": "tar0", "width": "146", "height": "146", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJzGwrTusBezoWil8T5jAHjpWfJlrSRQu9pxW3ug2m68-iu1RUzR5ZYo7I1p_yex9fXLK-d9ovnfGTw8BseiFtkBNt5HKnHSe4IKxzzZ3ZUVuckwFCYN0ACbL4nrReBj5tSjihq3W3pg/s1600-h/tar0%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrKmiWuzudfj4Vx7tm00F8kxlpK0UHmzZYnFETtgTs2baXchH9LZOyX2NLJ4wKhQa4k-2hMqdUOJE5qdVConobVcCVEe4C-xsb-zkFln8sxpNymWMiZvhZKEolz-QwhBvs9hcxuQlRiuM/?imgmax=800", "alt": "tar1", "title": "tar1", "width": "135", "height": "135", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbnqr2d_I4nt4q_SYe7ZYXmi7hWTAC0Js1DYnEUyCnKe7Eb4vn-inPRGAioPEhCE8ajX-G6y-LMof4tDxpb95RDjmOeIi0YaAeCyp2Ff4jS6wo8CTH08MSa86ie5MDA4_JcYYk3wc0n-o/s1600-h/tar1%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7oD9jx_w25voQn8aUQP9vgbQeMudrYuAiAzPOxqIYF-TzhmvffST9Jsv2SlPn0KFfutpVOD9YHv9z7O_YN6n1aUWnbrA6uytr93XrXWr3nMaDs2JGcKjW1Ie3ZxhKrDzMm4o0q3u0UA/?imgmax=800", "alt": "tar2", "title": "tar2", "width": "112", "height": "112", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNxHFYwaXueX4hYVIEqRKThXmoPsX4fY2unnIh6sHO6vIgfTHJ9aI0dGLyLB-HoBeijTdABz3JdfkCGBQlPC1U4a7Ws_6idI-KfyibeADiR124OqbQg88zFnWJszdTfXR3rutwFrwaFNI/s1600-h/tar2%5B6%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Variation of Animals and Plants under Domestication — Volume 1", "source_url": "https://www.gutenberg.org/ebooks/2871", "mode": "omit_a_an:raw", "aligned_word_pairs": 47, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/88e0f827c6f384f96690ea00.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2871", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Variation of Animals and Plants under Domestication — Volume 1", "source_url": "https://www.gutenberg.org/ebooks/2871", "mode": "omit_a_an:hy", "aligned_word_pairs": 47, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/6fd06be93211f373078da835.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2871", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

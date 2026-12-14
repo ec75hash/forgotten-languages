@@ -1,0 +1,67 @@
+Aşred mūm aşwok işquwa far
+https://forgottenlanguages-full.forgottenlanguages.org/2021/12/asred-mum-aswok-isquwa-far.html
+STATUS: multi_anchor_source_match
+SOURCE: watts_transcripts
+
+
+Machine source attribution and provisional word mappings; original/source differences require review. This is not a fully reviewed translation.
+
+PARAGRAPH 4 — unresolved_alignment
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Ŗeg atgodoh ūk işkareḑuŗ bāz maiņ aşde, io iahura mazda? Iahura mazda unaniz: qifog bāz işragaż ūk işkareḑuŗ, io işkoduŗ zarażuştra. Şoh işaci cigehniş şoh isovar ide şoh işretog cigehniş şoh iliniy ide mā şoh isiwaķ mūm numaķ icubaţ atliguş inihoż şoh işhiy da cigehniş şoh ide mā şoh isiwaķ mūm numaķ ijovoh, numaķ ijovoh ūk işjey işbiku far, numaķ işhusen nūb, ūk işjey alo.
+SOURCE CANDIDATE: must survive that's the great thing we're all working on and pounding it out day after day in anxiety because this is a description of anxiety and anxiety is the fear that one of the pair of opposites might cancel the other for other and if by any chance by any means you'll find out that that
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [reg] [atgodoh] [uk] [iskaredur] [baz] [main] [asde] [io] terrifying anxiety terrifying anxiety because [qifog] [baz] what [uk] [iskaredur] [io] [iskodur] [zarazustra] the [isaci] is the [isovar] go the [isretog] is the [iliniy] go [ma] the [isiwak] [mum] what [icubat] [atligus] [inihoz] the [ishiy] [da] is the go [ma] the [isiwak] [mum] what [ijovoh] what [ijovoh] [uk] [isjey] [isbiku] [far] what [ishusen] [nub] [uk] [isjey] [alo]
+
+PARAGRAPH 7 — unresolved_alignment
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh isovar ide, ŗeg atgodoh bāz utaheç ūk mīw iqageņ? Iahura mazda unaniz: mīw iqageņ aşnonal mīw nabanazdişta işevet ţot iştuvar işribah aşquseķ. Ę. Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh iliniy ide, ŗeg atgodoh bāz utaheç ūk mīw iqageņ? Iahura mazda unaniz: mīw iqageņ aşnonal mīw nabanazdişta işevet ţot işragaż işribah aşquseķ.
+SOURCE CANDIDATE: if humor is the recognition of a sudden incongruity in things what would be the incongruity that is cosmic that is absolutely fundamental well first of all it does seem doesn't it that one of the things that is fundamental in all life is the polarity of what we call opposites namely for example that you can't have life without death
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] what [iziaz] [ivafon] the [isovar] go [reg] [atgodoh] [baz] [utahec] [uk] [miw] [iqagen] terrifying anxiety because [miw] [iqagen] [asnonal] [miw] [nabanazdista] [isevet] [tot] what will [asqusek] [e] [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] what [iziaz] [ivafon] the [iliniy] go [reg] [atgodoh] [baz] [utahec] [uk] [miw] [iqagen] terrifying anxiety because [miw] [iqagen] [asnonal] [miw] [nabanazdista] [isevet] [tot] what will [asqusek]
+
+PARAGRAPH 8 — unresolved_alignment
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh icubaţ ide, ŗeg atgodoh bāz utaheç ūk mīw iqageņ? Iahura mazda unaniz: mīw iqageņ aşnonal mīw nabanazdişta işevet ţot işsenağ işribah aşquseķ.
+SOURCE CANDIDATE: of anxiety which i got from gregory bateson and that was the electric bell an electric bell is a mechanical anxiety because it vibrates it wobbles it trembles you know
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] what [iziaz] [ivafon] the [icubat] go [reg] [atgodoh] [baz] [utahec] [uk] [miw] [iqagen] terrifying anxiety because [miw] [iqagen] [asnonal] [miw] [nabanazdista] [isevet] [tot] what will [asqusek]
+
+PARAGRAPH 9 — unresolved_alignment
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh inihoż ide, ŗeg atgodoh bāz utaheç ūk mīw iqageņ? Iahura mazda unaniz: mīw iqageņ aşnonal mīw nabanazdişta işevet ţot işez işribah aşquseķ.
+SOURCE CANDIDATE: of anxiety which i got from gregory bateson and that was the electric bell an electric bell is a mechanical anxiety because it vibrates it wobbles it trembles you know
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] what [iziaz] [ivafon] the [inihoz] go [reg] [atgodoh] [baz] [utahec] [uk] [miw] [iqagen] terrifying anxiety because [miw] [iqagen] [asnonal] [miw] [nabanazdista] [isevet] [tot] what will [asqusek]
+
+PARAGRAPH 10 — unresolved_alignment
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh iziaż ide, ŗeg atgodoh bāz utaheç ūk mīw iqageņ? Iahura mazda unaniz: mīw iqageņ aşnonal mīw nabanazdişta işevet ţot işheguş işribah aşquseķ.
+SOURCE CANDIDATE: of anxiety which i got from gregory bateson and that was the electric bell an electric bell is a mechanical anxiety because it vibrates it wobbles it trembles you know
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] what [iziaz] [ivafon] the [iziaz] go [reg] [atgodoh] [baz] [utahec] [uk] [miw] [iqagen] terrifying anxiety because [miw] [iqagen] [asnonal] [miw] [nabanazdista] [isevet] [tot] what will [asqusek]
+
+PARAGRAPH 11 — unresolved_alignment
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh ijovoh ide, ŗeg atgodoh bāz utaheç ūk mīw iqageņ? Iahura mazda unaniz: mīw iqageņ aşnonal mīw nabanazdişta işevet ţot numaķ işzinaż aşquseķ.
+SOURCE CANDIDATE: of anxiety which i got from gregory bateson and that was the electric bell an electric bell is a mechanical anxiety because it vibrates it wobbles it trembles you know
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] what [iziaz] [ivafon] the [ijovoh] go [reg] [atgodoh] [baz] [utahec] [uk] [miw] [iqagen] terrifying anxiety because [miw] [iqagen] [asnonal] [miw] [nabanazdista] [isevet] [tot] what will [asqusek]
+
+PARAGRAPH 12 — source_aligned_candidate
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh isovar ide, arsubub cigehniş şoh iqiriş atdūç ifefeg irkeat ifosuy? Iahura mazda unaniz: iştuvar işribah aşmayo żah şoh asah aştra, iştuvar işribah aşmayo żah şoh israoşo çarana.
+SOURCE CANDIDATE: say other but the fact that we don't realize that self and other go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the so called
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] what [iziaz] [ivafon] the [isovar] go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the [israoso] [carana]
+
+PARAGRAPH 13 — source_aligned_candidate
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh iliniy ide, arsubub cigehniş şoh iqiriş atdūç ifefeg irkeat ifosuy? Iahura mazda unaniz: işragaż işribah aşmayo żah şoh asah aştra, işragaż işribah aşmayo żah şoh israoşo çarana.
+SOURCE CANDIDATE: say other but the fact that we don't realize that self and other go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the so called
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] what [iziaz] [ivafon] the [iliniy] go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the [israoso] [carana]
+
+PARAGRAPH 14 — source_aligned_candidate
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh icubaţ ide, arsubub cigehniş şoh iqiriş atdūç ifefeg irkeat ifosuy? Iahura mazda unaniz: işsenağ işribah aşmayo żah şoh asah aştra, işsenağ işribah aşmayo żah şoh israoşo çarana.
+SOURCE CANDIDATE: say other but the fact that we don't realize that self and other go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the so called
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] what [iziaz] [ivafon] the [icubat] go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the [israoso] [carana]
+
+PARAGRAPH 15 — source_aligned_candidate
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh inihoż ide, arsubub cigehniş şoh iqiriş atdūç ifefeg irkeat ifosuy? Iahura mazda unaniz: işez işribah aşmayo żah şoh asah aştra, işez işribah aşmayo żah şoh israoşo çarana.
+SOURCE CANDIDATE: say other but the fact that we don't realize that self and other go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the so called
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] what [iziaz] [ivafon] the [inihoz] go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the [israoso] [carana]
+
+PARAGRAPH 16 — source_aligned_candidate
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh iziaż ide, arsubub cigehniş şoh iqiriş atdūç ifefeg irkeat ifosuy? Iahura mazda unaniz: işheguş işribah aşmayo żah şoh asah aştra, işheguş işribah aşmayo żah şoh israoşo çarana.
+SOURCE CANDIDATE: say other but the fact that we don't realize that self and other go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the so called
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] what [iziaz] [ivafon] the [iziaz] go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the [israoso] [carana]
+
+PARAGRAPH 17 — source_aligned_candidate
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh ijovoh ide, arsubub cigehniş şoh iqiriş atdūç ifefeg irkeat ifosuy? Iahura mazda unaniz: numaķ işzinaż aşmayo żah şoh asah aştra, numaķ işzinaż aşmayo żah şoh israoşo çarana.
+SOURCE CANDIDATE: say other but the fact that we don't realize that self and other go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the so called
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] what [iziaz] [ivafon] the [ijovoh] go together is the root of an enormous and terrifying anxiety because what will happen when the inside disappears what will happen when the [israoso] [carana]

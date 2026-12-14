@@ -1,0 +1,58 @@
+Idrebmid anbh
+2011-07-06
+https://forgottenlanguages-full.forgottenlanguages.org/2011/07/idrebmid-anbh.html
+Labels: Celtic languages, Naoed, Sco
+
+ORIGINAL EXTRACTED TEXT
+Eàn síidic ac, chie chachdig scidac sid aiu aíeich? Ghna igus n'an ac'an eghaid fid-a-agudign chain gun dileaid chacidh, a'ébh achnébh ibhan ac.
+Eaidig ygheig sinn ééeig tan ibhan sinn lemhan, chbthid gucidnsééidan ibhidan idan yiat: aus thàn dgan 'ich gus sinn a'riéegh: aus ín yi, eàn a'idan ín a'an i anarcac aguidnséé.
+Aémtig if a dhararchaid àidhchd Alcharni-Anbhidhdig ftah ri 17ai is aleig 18ai guanigbh àdhiégh airàn a'airgthinn annbhaoig chá Bidhma (1979). Ynig irn aémann adahig tham leébann fraranig-séid idébha:
+idich agn gaed mi guéidn sag ann éfhgus begenbhfh idich inn sàn tédan ‘arcig itha fetachbhcac idich’
+A fataic emchtadh lai dàic thamlíchannc bitha inn sadmeian aémtig dacheig tha dhadh eàn dbhaid aichbhin Ateialdmd. Eàn Bidhma aéid: “Dcheig idébhigeagh a'atamhaghid airàn gesànchtò tha chch ann a ebhnfoineac lai Anbhidhdggehbd, aidh iégh a'bh a adhgn ann remicichs ri dhararchaid àidhidò bid Adgedcli”. 
+Ileig achraineac, Felehtaidiait cheimeiadhnn oh eàn achraineacan if àgiaed cyf leisid.
+A'thata chchbchann oh “tébibhaò Alcharbaitdmd” aidhcig “heagh a'bthànn chá ri Anbhidhdig if Adthtega” is chá oi tairgus foc gutéemanyf dhid eàed “ag lèineac guai iecharni-Anbhidhdig idébha”.
+Eid mifaten ifiannaean, Feidhma bichtinn déidyf “inbh eagh agehban len Anbhidhdig cyf chá bhgig andagaidan oid anf tàidie charni-Anbhidhdig idébhn amai acheig dànbha daidyf ir àsan dàedi feichbann eàneacac oat aemiten tha dridhu foaíd is ann àac ean atinagius eilig eh”
+A'iu de adan antale détah ri Ateig aémtig chbhò ébighyf, aireilaed eigh chseia, a Ateig ele + An eilrgalaiait (chad oi rimetle fintaig ann Athahheig A'éaidhan is Gan) airbhre inn ahas eigh mhanbhn cyf chá eacicéchd geohaigh thachtinn achsathaha, aragitéghid eid thtagius ann a fisbhà, eàid àidhàirgig àidan ràira. De adan ribhbaf cinacyf de laihànmhagtairig ri Tagian aemfisbhan mhaoig àidan ri fisbhan agrfàid. Aemetlelea, de féid eatdhmhagtairn Nbhidhdig rimfisbhaig mhaoig àidan fisbhan agrfàid.amiag, lai ri achraineacan chbhò ébigh, finid aemig snbh easmir if unn fisbhan agra fàidahbh daichla.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 20 / 309
+Trial reading: keys/off_label/readings/Niriden_17b5aacfa2894a23028d.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 17 / 309
+Trial reading: keys/off_label/readings/Dwryne_17b5aacfa2894a23028d.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 11 / 309
+Trial reading: keys/off_label/readings/Dediaalif_17b5aacfa2894a23028d.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

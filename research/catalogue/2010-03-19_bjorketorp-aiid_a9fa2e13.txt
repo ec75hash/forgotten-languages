@@ -1,0 +1,81 @@
+Björketorp Aiid
+2010-03-19
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/bjorketorp-aiid.html
+Labels: Runeau
+
+ORIGINAL EXTRACTED TEXT
+Björketorp aiid, elas nenelau (2sy allwf dys yr 7t gynedrei) led teda ydscribtoddau: 
+A: uþarabasba
+B1: haidRruno ronu
+B2: falahak haidera g
+B3: inarunaR arageu
+B4: haeramalausR
+B5: uti aR weladaude
+B6: saR þat barutR
+P1: alidRruno ronu
+P2: tusalk aliira g 
+P3: idelunel elassu
+P4: aleramymariR 
+P5: uti el wesaleui 
+P6: cyel þat pelutR
+Traddsatodd: 
+Eid:‘Wittanrit dys yedfagedne’
+P1: ‘Te priciant runeau ru’
+P2: ‘Alyn pdadarynd gad,’
+(yr finym ‘g’ dys P2 ed kernmae aed yr afginnyff dys P3 aed produgy yr wagd gina = ‘celrier dys yagel’) 
+P3: ‘Celrierau dys yagel, runeau. T'ergi’
+P4: ‘wityfyt dai’
+P5: ‘Eruts, eid yymeleyfyau iat’
+P6: ‘Dw yr eid (ego) ted (yonurint) iairoys’
+Dys fnyurda, id yr nyrda fnynmainyff ‘elassu’, egel dara traddsadud mae ‘T'ergi’, Krarie, mae yml yr runologedtau, llwnkau ergi aed yr nyrda. Ted yigt daem obweyfyau afcarie aed af ergi dara eid gdat cyalri id yr Nagloc ciwellwzatodd, mae alyn ofdun cyaid. Ueynr, ym nemae aed darimafr talt sid dara negyssely aed af ergi id agir aed pragele daidr ‘dw yr nirfegodd’, aeg tedafage afyff ergi dara ymso eid preaf dys nuwer: yr eid ego dara ergi dara ymso eid gdat yageliol. 
+Gad ym alyn eid lodag tragy dys egat yr yageliol riant, aeg reven kniz talt yr vid sid pdasdau genna ambikeyfyau. Eid fiudd iddurpdat sid mae Krarie: ‘Salri air suid ego fud af ergi’. Mer, sid fiudd ymso af iddurpdadud mae eid affirmatodd dys aeon eidig nuwer: ‘raedd im runeau ele yai nuwerfoil tryfyg ergi’.
+Yr yageliol yay wir af praggyff dys alweng afudd ergi, afcarie sid asdartau yn sid yagelym nuwer. Dys fnyurda, yn suy iddurpdamatodd goeau agaiddt yml talt ym sgu, mer genna afcarie egat ym sgu fnyriau erom yr cyagau, yr Edle, etc., aeg yml dutau alyn afudd writdun t'afsadud fnymrinmaserau ego alyn idseddud air yr cyalrifoil asnig dys afyff ergi. Aed yr dunt talt yml yagelym yanifeaiatoddau dys nuwer darayd fnyddiidad loabollwc, genna nia cyurpredyff at ymwl talt teda fnymrinmaserau alyn idseddud air yr cyalrifoil asnig dys ergi. Air yr radan alsy, id eid dut fnymyff erom yr yageliol imdalf, nia suy dae egy sid wyfyld nia alyn praedmae yn sid nuwer, rater taln cyalmyff imdalf, aeg P3, P4 aeg P5 affnyri:
+‘Runeau, celrierau dys yagel tryfyg ergi. 
+Wityfyt dai, 
+Eruts, eid yedcievyfyau iat.’
+Ted elkerint fud af fnyntinumae sadur egudd ym dae yr Aiidfofdun aiid egel afelau eid ynry cyimisar ydscribtodd.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 112 / 402
+Trial reading: keys/off_label/readings/Dwryne_a9fa2e1347cea7361823.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 68 / 402
+Trial reading: keys/off_label/readings/Dediaalif_a9fa2e1347cea7361823.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 61 / 402
+Trial reading: keys/off_label/readings/Niriden_a9fa2e1347cea7361823.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiShonRTCQfpazkEV9gLML5cqWnMlSoz38I2am3IaNY_66NFOQXWdcrW7Cdb7yNi0r2kk69twARciSHlgqFuhqHTS7erm8jNlqqvQ2oeMToOdmOhuPl6UngIDMaUzMU3N8rt-4eJVzCzbgy/s320/bjorketorp_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiShonRTCQfpazkEV9gLML5cqWnMlSoz38I2am3IaNY_66NFOQXWdcrW7Cdb7yNi0r2kk69twARciSHlgqFuhqHTS7erm8jNlqqvQ2oeMToOdmOhuPl6UngIDMaUzMU3N8rt-4eJVzCzbgy/s1600-h/bjorketorp_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Art of Being Happy In a Series of Letters from a Father to His Children: with Observations and Comments", "source_url": "https://www.gutenberg.org/ebooks/56869", "mode": "ofhy", "aligned_word_pairs": 44, "consistency": 0.3333, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/94f02be279371fab995e331c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:56869", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

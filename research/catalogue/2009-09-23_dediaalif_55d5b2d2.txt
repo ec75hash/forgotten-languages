@@ -1,0 +1,73 @@
+Dediaalif
+2009-09-23
+https://forgottenlanguages-full.forgottenlanguages.org/2009/09/dediaalif.html
+Labels: Affel's language, Dediaalif
+
+ORIGINAL EXTRACTED TEXT
+Dediaalif (page 213)
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Dediaalif; known tokens 0 / 3
+Provenance: keys/Dediaalif/readings.json
+Reading file: keys/Dediaalif/2009_09_dediaalif_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+No nonzero off-label trial reading recorded.
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 3,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/09/dediaalif.html",
+      "title": "Dediaalif",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhg5FzRtU2r_vw21CtE-P6v2p811sJOcIZhsUASZv-T0AacrjhLQqdrMzH3ptg4XibCaEIEKmvTkmE69N_R2fmlyln9k7N6Qbxw4wKl8_UMZ0nINnNOMwh5G6klaMF4drtO0hxNxhehjIc/s320/dediaalif_213.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhg5FzRtU2r_vw21CtE-P6v2p811sJOcIZhsUASZv-T0AacrjhLQqdrMzH3ptg4XibCaEIEKmvTkmE69N_R2fmlyln9k7N6Qbxw4wKl8_UMZ0nINnNOMwh5G6klaMF4drtO0hxNxhehjIc/s1600-h/dediaalif_213.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhg5FzRtU2r_vw21CtE-P6v2p811sJOcIZhsUASZv-T0AacrjhLQqdrMzH3ptg4XibCaEIEKmvTkmE69N_R2fmlyln9k7N6Qbxw4wKl8_UMZ0nINnNOMwh5G6klaMF4drtO0hxNxhehjIc/s1600-h/dediaalif_213.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_img/APIUysh-d3HQEiZD3XLSChaN29hapzZRtmcSHde7i4vErQu-nL7vUzaxxwxtrQ_m9VjZMEwaq0oHibhuew5X=s1600",
+      "path": "inventory_leads/all_2009_images/03_00.jpg",
+      "sha256": "dd3543f06402499944354afa98f00429f1037499743f3e9e55d5d541ffe91087",
+      "bytes": 55054,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/03_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [
+    {
+      "index_2009": 3,
+      "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2009/09/dediaalif.html",
+      "local_image": "inventory_leads/early_images/03.jpg",
+      "status": "downloaded_ocr_attempted_visually_inspected_partial_transcription_pending",
+      "observation": "Green typeset Latin-script text over manuscript page, heading appears Ereasmal esazas. OCR fragmentary."
+    }
+  ],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": true,
+  "visually_confirmed_transcription_pending": true,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhg5FzRtU2r_vw21CtE-P6v2p811sJOcIZhsUASZv-T0AacrjhLQqdrMzH3ptg4XibCaEIEKmvTkmE69N_R2fmlyln9k7N6Qbxw4wKl8_UMZ0nINnNOMwh5G6klaMF4drtO0hxNxhehjIc/s320/dediaalif_213.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhg5FzRtU2r_vw21CtE-P6v2p811sJOcIZhsUASZv-T0AacrjhLQqdrMzH3ptg4XibCaEIEKmvTkmE69N_R2fmlyln9k7N6Qbxw4wKl8_UMZ0nINnNOMwh5G6klaMF4drtO0hxNxhehjIc/s1600-h/dediaalif_213.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

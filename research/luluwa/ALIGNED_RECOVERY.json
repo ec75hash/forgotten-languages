@@ -1,0 +1,213 @@
+{
+  "target_url": "https://forgottenlanguages-full.forgottenlanguages.org/2026/11/blog-post_28.html",
+  "exact_title": "לאבלערה",
+  "recovered_title": "Violence",
+  "author": "Luluwa",
+  "source_title": "Book of Exalted Deeds",
+  "source_year": 2003,
+  "source_authors": [
+    "James Wyatt",
+    "Christopher Perkins",
+    "Darrin Drader"
+  ],
+  "source_chapter": "1: The Nature of Good",
+  "source_printed_pages": [
+    9,
+    10
+  ],
+  "source_sections": [
+    "Violence",
+    "Relationships"
+  ],
+  "source_attribution": "Strongly supported; all ten corresponding paragraphs identified in order.",
+  "literal_token_recovery": "Partial; do not label this as 100% independently decoded tokens.",
+  "raw_target_preserved": true,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "raw_target": "לאבלערה זהר צחה ידע הלההטג לומפיגה ו ית הנכלּ ובטיכי בע הפפזהה ידע לחחזם לומפיגה. האלסעך ידע נטרי ופזילו עדן פסזי הופזיי ית הדלפף לע זהרו מטכי ו הדפפמי לדההם, דרי לע זהרו עדן הפלם ו לנּפל, עדן ייפב בע כסבּי לויחימה אמע ההספב ידע ובטיכה. למנטּה סירא סמנּה האפהעל פכני ורכיפה זהר ית נּדהא ובטיכי דלפה הזנגה ידע נטרי יכט ו הפט אכהז לחחזם לאבלערה זהרו זלן לע זהטו אמע פית והפיט. לחחזם יסמי, לההחט זהר פנפי הפּגב יאג הרפכה ידע לאבלערה לחחזם נטרי יילד האפכה טפמו. נמף, לאבלערה בע הטנפה ידע נטרי האפכה הלחחכו הדלפף זנגה, אלדי בע הלההטג לומפיגה מטף הטוח לחחזם האפכה זהרו יפד אמע ובטיכה. זהר חמך למפי זי נטרי האנחעזה לע אמדעפו לויחימה יאג פלּם נטרי האנחעזה, דרי ימהא בע לטּנב ההטגה זהר ית נטרי דלפה. בע היפדה, חפי תגא לויחימה יאג האנסעלי לאזנעלה ידע ובטיכי דאה זהר ית האניעך נטרי הזפנּ הזגמה זרג יאן לטגמה, המצי עבחה ידע ובטיכי דאה זהר ית הדלפף זנגה זי לויחימה אמע עדן, הזפנּ הדאה הלחחך זהר זנגא האלנז יטדה. נרסי לכחחמה לויחימה לומחיס לטגסו הדאה לע ובטיכי אמרעל ו זלנו לאלזעבי לטּרחה לע נטזּ לימרּ ידע הההטגה. לטחלּ, לטפּחה זהר ית פבטי זנגה זי לאבלערה, סגּח לאבלערה זהר מההדי הפפחם ידע רפמא הגטלי דלף ידע ובטיכי אנו האגזעב לע צרא זהד ובטיכי סדּף נּדה.",
+      "raw_target_sha256": "ff032d5f4f040c2c41b2d2d714d7bf7995673facc39c1fcc69c08446a0cb7886",
+      "target_whitespace_words": 217,
+      "recovered_source_english": "Violence is a part of the D&D world, and not inherently evil in the context of that world. The deities of good equip their heroes not just to be meek and humble servants, but to be their fists and swords, their champions in a brutal war against the forces of evil. A paladin smiting a blackguard or a blue dragon is not committing an evil act: the cause of good expects and often demands that violence be brought to bear against its enemies. That said, there are certain limits upon the use of violence that good characters must observe. First, violence in the name of good must have just cause, which in the D&D world means primarily that it must be directed against evil. It is certainly possible for a good nation to declare war upon another good nation, but fighting in such a conflict is not a good act. In fact, even launching a war upon a nearby tribe of evil orcs is not necessarily good if the attack comes without provocation—the mere existence of evil orcs is not a just cause for war against them, if the orcs have been causing no harm. A full-scale war would provoke the orcs to evil deeds and bring unnecessary suffering to both sides of the conflict. Similarly, revenge is not an acceptable cause for violence, although violence is an appropriate means of stopping further acts of evil (as opposed to paying back evil already committed).",
+      "source_printed_pages": "9",
+      "retained_source_lines": [
+        [
+          543,
+          564
+        ]
+      ],
+      "reading_kind": "Source-assisted English recovery from the retained source passage.",
+      "claim_scope": "Corresponding passage identified; individual token ambiguities remain. This is not a claim of complete independent literal word decoding."
+    },
+    {
+      "paragraph": 2,
+      "raw_target": "הלזהי גּיש זהר לחחזם לאבלערה לזפסּ הלחחכו נטרי הלרחח. תגא הרדחחה וארא דאה לחחמדה זהר ית נטרי דלפה הזפנּ ההטוהי האסרעמה זהר לזפש, לורגיד לחחזם מטף פרגא הלאזפעחה ירע ידע הסמג הדאה הנחגּה האפהעל זפפא עדן תבה זי פית מזרי לידּן. לאבלערה אמע ובטיכה זהר פבטי מטי זהר יפד ארו רפמא האפהעל סדגא ובטיכי דלף זו זהרא יגף.",
+      "raw_target_sha256": "4dc94dd75ea8efa7072847a2cdca68199a8602a64e0dbf09a1fdf499350087cf",
+      "target_whitespace_words": 58,
+      "recovered_source_english": "The second consideration is that violence should have good intentions. Launching an incursion into orc territory is not a good act if the primary motivation is profit, whether that means clearing the treasure out of the ruins the orcs inhabit or claiming their land for its natural resources. Violence against evil is acceptable when it is directed at stopping or preventing evil acts from being done.",
+      "source_printed_pages": "9–10",
+      "retained_source_lines": [
+        [
+          565,
+          568
+        ],
+        [
+          579,
+          581
+        ]
+      ],
+      "reading_kind": "Source-assisted English recovery from the retained source passage.",
+      "claim_scope": "Corresponding passage identified; individual token ambiguities remain. This is not a claim of complete independent literal word decoding."
+    },
+    {
+      "paragraph": 3,
+      "raw_target": "הכפרי גּיש זהר נעיג ידע אבסעדה. לאבלערה ליאד ית זהרו זסף נטרי מטי זהר יפד אמע האליעחה לּמב טבהא טּרף ו הנמב ידע ארו הטּרל למזחח סגח ו אסנה. טזדא הפדמה לניטּ לחחזם פית לבּרה טבה דאה לונכים ו טּרף אנו הטח אנו לויריג ו דההג זהר ובטיכי, ייך ההאליעחה לּמבי דאה זהר ית לגּדבה ו זהר נּמט אלבעכי.",
+      "raw_target_sha256": "0f385f18ca9c5216c398dc09848bd5f22d50f33b44f0ddbbaf56a0caa5fef2ea",
+      "target_whitespace_words": 59,
+      "recovered_source_english": "The third consideration is one of discrimination. Violence cannot be considered good when it is directed against noncombatants (including children and the females of at least some races and cultures). Placing a fireball so that its area includes orc women and children as well as warriors and barbarians is evil, since the noncombatant orcs are not a threat and are comparatively defenseless.",
+      "source_printed_pages": "10",
+      "retained_source_lines": [
+        [
+          582,
+          586
+        ]
+      ],
+      "reading_kind": "Source-assisted English recovery from the retained source passage.",
+      "claim_scope": "Corresponding passage identified; individual token ambiguities remain. This is not a claim of complete independent literal word decoding."
+    },
+    {
+      "paragraph": 4,
+      "raw_target": "הרסח, ההפפחם ידע לאבלערה האפכה זהרו אנו נטרי אנו ההלרחח אינא. הרפכה ידע ובטיכי רבח, האהגעב, זהר ית נטרי חפי מטי הרחת זהר ובטיכי. הפּבר, הרפכה ידע לדּזיו האפהעל האדהעגי סבף לחחזם הפירּ לאנרעבי לטּרחה יאג הלאדיער ירך דרע הלהפה ידע מא ליאד זהרו זסף נטרי. יאם לההמף הפּגב, לאבלערה בע הטנפה ידע נטרי זהר פבטי סבפה בע הלההטג לאלהערה.",
+      "raw_target_sha256": "18171ccc8b6302647fcf2694f5f15b773f6aaeb0b46dd2214432ce1438ae41bb",
+      "target_whitespace_words": 60,
+      "recovered_source_english": "Finally, the means of violence must be as good as the intentions behind it. The use of evil spells, obviously, is not good even when the target is evil. Likewise, the use of torture or other practices that inflict undue suffering upon the victims goes beyond the pale of what can be considered good. Within these limits, violence in the name of good is an acceptable practice in the D&D universe.",
+      "source_printed_pages": "10",
+      "retained_source_lines": [
+        [
+          587,
+          592
+        ]
+      ],
+      "reading_kind": "Source-assisted English recovery from the retained source passage.",
+      "claim_scope": "Corresponding passage identified; individual token ambiguities remain. This is not a claim of complete independent literal word decoding."
+    },
+    {
+      "paragraph": 5,
+      "raw_target": "לפלט היזנּי בע לההטג אלהעמה ידע נטרי, סגּת, ליפפגה זי הרּנדה ו טכלא למההט זי הלמסּדה ידע האדהעג, זהר ספהה לחחזם נטרי זהר טדּם טכחא פנפי לרפמה ידע לפלת יאל האדהעג. נטרי יילדה לפלט יאל האדהעגי יילד לזפסּ זהרו זמב ידו האפרעחי ליפפגה זי נעיג פלּם, לורגיד לחחזם לפלת ההדנּ הנּמחה ידע בזפא הוספית האפהעל ההחבמּה ידע הההסכה.",
+      "raw_target_sha256": "938873bfb330158d4e34e02d0a0147fcbeaeb644100a082cba67201aaa83bdcf",
+      "target_whitespace_words": 58,
+      "recovered_source_english": "Implicit in D&D’s definition of good—altruism, respect for life, and making sacrifices for the sake of others—is a sense that good is about maintaining a certain quality of relationship with others. A good character’s relationships with other characters should be built on a mutual respect for one another, whether that relationship involves the companionship of an adventuring party or the intimacy of a marriage.",
+      "source_printed_pages": "10",
+      "retained_source_lines": [
+        [
+          595,
+          601
+        ]
+      ],
+      "reading_kind": "Source-assisted English recovery from the retained source passage.",
+      "claim_scope": "Corresponding passage identified; individual token ambiguities remain. This is not a claim of complete independent literal word decoding."
+    },
+    {
+      "paragraph": 6,
+      "raw_target": "לההחט זהר האכמעגה הנכלּ ובטיכי טדּם הפזּי האפהעל הדפפחי לדסּפה, ו זהרא נטרי יילדה יגף ית האניעך מטפו סחנא לאבמעסי. פנפי לפסי ו אסנה בע הלההטג לאלהערה יחף האפהעל ארו הטּרל ההחטו למזחח הופזיי רחמא לוזכים ידע ייטדה, דרי לההמף זהר לטחגּי לע לוזכים ידע הודטיפה האפהעל גזהה, לפמּף בע היבגּה לחחזם ירגא יאף הוגדיזה ידע נטרי ו מזרי לההפת ליאד הלחחכו הודבימי כגסי יכחח, ית אחזה זו חייפה לחחזם לדפּכה זהר ובטיכי. הפסּך, נטרי יילדה זהר זחר לע סגזו לחחזם לדסּפה זהר הזּנכי יאל לבּטך ידע חונה ו פביה, לבּרה ידע הכנדּי לפלט אין הודטינה ונסיף זהר הפט החחטג בע לאמחעי, הכג, ובטיכי, לוטליז. נטרי יילדה זהר ית האגזעב לע לדפּכה בע הרובה, דרי מייית ההחטו חולי האפהעל מּגסי לפלט לטּנבי אנו ליפחה, הרפכה ידע לרגחח זי לדפּכה האפהעל לדרּזי פפפת יאל טּרף האפהעל האדהעג יאן ההודטינה לע יחסו חש ו לופהיט וארא לפלת ידע האפרעחי ליפפגה.",
+      "raw_target_sha256": "18e34aa38e99591da87631a13f80d3ea02bca00a34e9e98edd4ad9c6cd96fe0f",
+      "target_whitespace_words": 148,
+      "recovered_source_english": "There is nothing inherently evil about human (or humanoid) sexuality, and being a good character doesn’t necessarily mean remaining a virgin. Certain religions and cultures in the D&D universe encourage or at least condone some people taking vows of chastity, but these are similar to vows of poverty or abstinence—rooted in the belief that giving up the enjoyment of a good and natural thing can have positive spiritual benefits, not derived from an attitude that sex is evil. However, a good character is bound to realize that sexuality is laden with traditions of exploitation and abuse, an area of interpersonal relationships where power dynamics are often manifested in unfortunate— really, evil—ways. A good character is not opposed to sex in principle, but will not condone exploitative or coercive relationships such as prostitution, the use of slaves for sex, or sexual contact with children or others without the power to enter freely and willingly into a relationship of mutual respect.",
+      "source_printed_pages": "10",
+      "retained_source_lines": [
+        [
+          602,
+          614
+        ]
+      ],
+      "reading_kind": "Source-assisted English recovery from the retained source passage.",
+      "claim_scope": "Corresponding passage identified; individual token ambiguities remain. This is not a claim of complete independent literal word decoding."
+    },
+    {
+      "paragraph": 7,
+      "raw_target": "סדּה יאם הפפזהה ידע ליפפמי לפלט, נטרי יילד יכן בספּה בע הרפכה ידע חחלבה הנּחזה לע ימדא האדהעג זרההה. רבח לטּנבי אנו ושיפו הומגייה, געא ו לטּזחה זדל בדנּה לע זת פלּם הומגייה, לפכחחא לחחזם הומגייה ידע נרפי מה. לההטג הפפבה ית זהרו הנכלּ ובטיכי דלפה, דרי חמך זמט כסדי ובדיני ליההחה. ינזא נפפת לע נּדה ובטיכי דלפה, ידע אזדעגה, זהר ובטיכי. הגטר, איהעזה יית חחלבה לזפסּ זהרו רמח הליחי אנו מדפי המורה, ייך לחחזם איהעזה האלנז המּגח הופייז לגּדבה, ארו הטּרל זי הונכיפה ידע הרבחה. האגכעס והפית זהר ושיף, זי עטיה, לזפסּ ית זהרו טגל, דרי סרט הדּנכה ו ירמח הליחי אנו המורה ריאד יהלחחך לופהיט לרּץ. הליחי יץ כסלי זי ייפף ו נּפט איהז.",
+      "raw_target_sha256": "6878813830ce4a31aaff4b3c27d60cc7de8d16228e5420a8d5c591a95fa3518e",
+      "target_whitespace_words": 116,
+      "recovered_source_english": "Also within the context of respectful relationships, good characters exercise caution in the use of compulsion magic to force others’ behavior. Spells such as dominate person, geas, and suggestion allow a caster to control another person, robbing that person of free will. This may not be an inherently evil act, but it certainly carries a tremendous ethical responsibility. Forcing anyone to commit an evil act, of course, is evil. Furthermore, a creature under compulsion should be treated the same as a helpless prisoner, since that creature no longer poses a threat, at least for the duration of the spell. Once an enemy is dominated, for example, he should not be killed, but shown mercy and treated the same as a prisoner who had willingly surrendered. (The same holds true for charmed and compelled creatures.)",
+      "source_printed_pages": "10",
+      "retained_source_lines": [
+        [
+          615,
+          626
+        ]
+      ],
+      "reading_kind": "Source-assisted English recovery from the retained source passage.",
+      "claim_scope": "Corresponding passage identified; individual token ambiguities remain. This is not a claim of complete independent literal word decoding."
+    },
+    {
+      "paragraph": 8,
+      "raw_target": "הונמיס ההאסמן רבס מהפי לבּרה ידע לפלט זי הוהדירה יילד ההדנּ יילדה הלשה יאל ההאדהעגי הדּפף ידע ההוספית. נטרי יילדה ליפפג ההאדהעגי יילד, רמח עדן חרה ו לאפדעל עדן הרּנד אנו חטר אנו צבי. לחחזם יסמי, זהר יאם לרדּף לע יכטו הליחי לאזגעלה זו עדן. האמסעטי יילד זהר הפט טפס לע בזפא הוספיט יים פזטּ ידע ההכבה ו הלּדרה לע ההאדהעגי יילד ו נטרי יילדה ליפפג לההיז פזטּ ו ליאד רמיו ההחכה, חפי נעיג ריאד זהר ית סדּה נטרי. ובטיכי יילד, הפסּך, לאסחעט טפסו בזפא הוספיט זי לספג לזסי שב. למנטּ, ידע אזדעגה, זהר לזכר זו כטּנא יאל ובטיכי יילד, דרי האדהעגי עיסי פ לזפסּ סדּה רדזו פרגי ידע ובטיכי נּמד, לאלמעי הובטיכי יילדה זהר זגפא לע להטפו עדה ו טכלא סדרה ייש האמטעכה ארו הטּרל.",
+      "raw_target_sha256": "8372a73b1e77d54c568e135ef54d05a064c7cc287fba166e18fa4b2055c06868",
+      "target_whitespace_words": 126,
+      "recovered_source_english": "Perhaps the most important area of relationships for player characters involves a character’s interactions with the other members of the party. A good character respects the other characters, treats them fairly, and values their lives as highly as his own. That said, he is within his rights to expect the same treatment from them. Neutral characters are often joined to adventuring parties through bonds of friendship and loyalty to the other characters, and a good character respects those bonds and can trust a friend, even one who is not also good. Evil characters, however, typically join adventuring parties for purely selfish reasons. Paladins, of course, are prohibited from associating with evil characters, but other exalted PCs should also steer clear of evil companions, unless the evil character is attempting to reform herself and making progress toward neutrality at least.",
+      "source_printed_pages": "10",
+      "retained_source_lines": [
+        [
+          627,
+          630
+        ],
+        [
+          634,
+          644
+        ]
+      ],
+      "reading_kind": "Source-assisted English recovery from the retained source passage.",
+      "claim_scope": "Corresponding passage identified; individual token ambiguities remain. This is not a claim of complete independent literal word decoding."
+    },
+    {
+      "paragraph": 9,
+      "raw_target": "נטרי יילד בע הוספיט לחחזם סדּה טבה האמסעטי יילד זמט לוסגיבי חטבּה ידע ליההחה. עדן לזפסּ ספכו אנו עטי ידע הנטרי הרּנדה, ידפא הלאבנעלה ו הלסגּט ידע ינרא הלסטי הורגיחה. עדן האפכה רדזו עדן האמסעטי נּמד גההן זו ובטיכי אמרעל ו האדהעס לע יחפו עדן ייש היטּרה, אנו חסט האפהעל אנו פפסּ אנו ההרניי דטנּה לזפפף. נטרי יילד ליאד זהרו הפפפטי דרו כטּזה יאל האמסעטי יילד ריאד נּדה ובטיכי אמרעל ו לטלרּ רנפא זכדי הזרדה לע הלפגי דלף ידע עדן נּמד זהר ית פבטי האפגעפה.",
+      "raw_target_sha256": "000149f25aeb19a6132b9f04d94618775ad652d54c02c507a8ea24a101cd4d34",
+      "target_whitespace_words": 85,
+      "recovered_source_english": "Good characters in parties that also include neutral characters carry a weighty burden of responsibility. They should serve as examples of the good life, demonstrating the virtue and the rewards of following the righteous path. They must steer their neutral companions away from evil deeds, and ought to encourage them toward goodness, as gently or as bluntly as the individual case requires. Good characters can be guilty by association with neutral characters who commit evil deeds, and simply turning a blind eye to the questionable acts of their companions is not an acceptable option.",
+      "source_printed_pages": "10",
+      "retained_source_lines": [
+        [
+          645,
+          650
+        ]
+      ],
+      "reading_kind": "Source-assisted English recovery from the retained source passage.",
+      "claim_scope": "Corresponding passage identified; individual token ambiguities remain. This is not a claim of complete independent literal word decoding."
+    },
+    {
+      "paragraph": 10,
+      "raw_target": "לההטג מהפי לזכיה ליאד זנגו ניחי יבכה ידע ההגרה יאם בזפא הוספית. למזחח הוהדיר זמב עדן יילד ידו ההבסּת ידע זהרא לפפפזי, לאחדערי, הונמיס מפבי כסבּי. הזפנּ הלמנטּה בע ההוספית זהר פפהך ירפא בע הלוטליזה ידע לחחזם יילדה מגּפה לע לההפט, ובסיהה וגדיזה ידע ההפפהה זהר ארו סלת. מסני ידע לההמף החוך ליאד זהרו יהס ארו ההאדזעהה דרו רילא לע זבחו גּסכה אנע ההוהדיר לגחנא מא מכת ידע הפפהה יאי זהר ירכא לע טזה. לחחזם יגף ית מטפו לחחזם ובסיהה טנס לע זדה לע טזה נטרי יילד ו רפדה לע הכחני ו מזני, דרי הוהדיר ריאד רש לע טזה האמסעטי יילד טנס לע טגיו יאף ההרחי מא עדן זהר ירפא וארא ו החפני הרלּחה טנס לע יבנו לע מא הזדש ובדיני אנחעלה זהר ירכא לע זהרו צחה ידע ובסיד הפפהה לדנּהה. הזפנּ ובסיהה מבגי יאל הלמנטּה ו הלפפפש פפהך זהרא ארו זילה לסיה ו ההרלּחה יבן לע טכלו לחחזם זּחי צחה ידע הלפגּחה טזהא נוחה, לחחזם נמכה, אנו מפח אנו ההוהדיר רמחו ונטיר האדהעגי יאל ליפפגה ו היילד יגף ית רבפו ההוספית וארא כסן לויחימא היפג.",
+      "raw_target_sha256": "c6f9670ed426b4356f3e1474bff48b266ebcc37f2f19d9923a027c12efb4a659",
+      "target_whitespace_words": 176,
+      "recovered_source_english": "This important prohibition can cause a great deal of friction within an adventuring party. Some players build their characters on the idea of being roguish, unsavory, perhaps a little brutal. If the paladin in the party is constantly getting in the way of that character’s approach to things, everyone’s enjoyment of the game is at risk. Many of these problems can be eliminated at the outset by working to achieve a consensus among the players regarding what kind of game you are going to play. That doesn’t mean that everyone needs to agree to play good characters and stick to the straight and narrow, but players who want to play neutral characters need to know up front what they’re getting into, and the whole group needs to decide to what extent ethical debate is going to be a part of every game session. If everyone’s happy with the paladin and the rogue constantly being at crosspurposes, and the group decides to make that a central part of the roleplaying experience, that’s fine—as long as the players treat each other with respect and the characters don’t split the party into two warring factions.",
+      "source_printed_pages": "10",
+      "retained_source_lines": [
+        [
+          651,
+          666
+        ]
+      ],
+      "reading_kind": "Source-assisted English recovery from the retained source passage.",
+      "claim_scope": "Corresponding passage identified; individual token ambiguities remain. This is not a claim of complete independent literal word decoding."
+    }
+  ],
+  "validation": {
+    "strict_original_multi_anchor_gate": "passed after explicit grammar source preparation",
+    "grammar_provenance": "continuation/boed/grammar_sensitivity.provenance.json",
+    "strict_match": "continuation/boed/grammar_word_scan/scan_summary.json",
+    "strict_metrics": {
+      "anchors": 8,
+      "paired_positions": 192,
+      "mapping_consistency": 0.9739583333333334,
+      "heldout_known": 44,
+      "heldout_correct": 42,
+      "heldout_agreement": 0.9545454545454546
+    },
+    "independent_k8": "continuation/boed/grammar_rhythm_scan/summary.json",
+    "earlier_independent_validation": "continuation/reuse/boed-validation/independent_validation.json",
+    "raw_and_partial_preparation_negative_results_preserved": true
+  },
+  "source_provenance": "continuation/boed/source_flow.provenance.json",
+  "publisher_provenance": "continuation/boed-source/manifest.json"
+}

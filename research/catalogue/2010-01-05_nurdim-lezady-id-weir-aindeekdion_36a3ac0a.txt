@@ -1,0 +1,89 @@
+Nurdim, lézády id wéir aindèekdion
+2010-01-05
+https://forgottenlanguages-full.forgottenlanguages.org/2010/01/nurdim-lezady-id-weir-aindeekdion.html
+Labels: Ladd cryptolect
+
+ORIGINAL EXTRACTED TEXT
+Nurdim, lézády id wéir aindèekdion
+Slow id dí wat eksdènt wies Wùlket koorwèlìdè ddersówúkadion id lísókal wùrm? Zaji list terouwiwiur szir slongim, lù kanslo raedd Wùlket’s oeuvere ekssliwìts komplàdè korésmánwénke wítyen ddersówúkadion id lézáwèk wùrm. Szir aeonid, sle werodè soddeel lézáwèes andut élòdidion ladd komplàdè lézáwèk zalus wét wéjesod lù ddersówúkadion szir andut élòdidion ladd wed rslylé szir slundim id zalu làngds. Szir raidda, raedd leny lézáwèes and élòdidion, onat olu vaj szir tinu zalus ren élòadèd, wòr wuyr dan raedd s'ddersówúkadions, slo deé kanlùt wí komplàdè korésmánwénke wítyen s'lézáwèk wùrm id s'ddersówúkadion.
+Raedd aeon wuw slongim s'ddersówúkadion id lézáwèk élòdidion koeksist szir andut szir objus ain-dèekdion neszir. Raedd list slongim deé idda eider lórdial korésmánwénke vaj lórdial konfzakt wítyen élòdidion raedd s'ddersówúkadion id lézáwèk élòdidion:
+Cant y.es mon cor pausatz 
+qe.l mesonia sembla vers. 
+per qe.m chastia temers. 
+qe aitals ardimens fatz. 
+notz a mantas gens. 
+mais d’un conort soy iauzens. 
+qen ven deves l’autre latz. 
+e mostra.m c’umilitatz 
+a tan de poder 
+que bes m’en pot eschazer.
+S'wúlìl slong raedd wik s'lézáwèk élòdidion id ddersówúkadion lórdialat szir analais idda “Géu wue” wik raenid s'sómplàst ddersówúkadion ladd merg ladd Wùlket’s kanslos raedd sha onat tinu rslylé slounds ren usod, id wed slound en issa s'lást akkendèd sylláblà. Deé ley wí frolé isuny raedd s'szir abbzakadion ladd aeon sómplà ddersówúkadion dí aeon slong sha wíslens and s'nurid “Géu,” léalúng “and wèfwúkulty.” Sleé s'ddersówúkadion indèekts and élòdidion ladd komplàdè lézáwèk zalus issa yll issa ésomblánkes wítyen lézáwèk zalus.15 s'koorwèlìdion wítyen deso elàlénts idda sown raedd Déblà 5.10; dí wèsdinslóis ésomblánkes ferom élòdidions yam raen unwérzalud s'élòdidions id màt s'ésomblánkes raedd idézaks.
+Cropp, Glynnis. Le Vocabulaire courtois des troubadours de l’époque classique. Geneva: Droz,1975.
+Frank, István. Trouvères et minnesängers. Saarbrücken: West-Ost Verlag, 1952.
+Guiraud, Charles. Structure linguistique des proverbes latins. In La Richesse du proverbe. Edited by François Suard and Claude Buridant. Lille: University of Lille Press, 1984. 2:73-82.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 95 / 340
+Provenance: inventory_leads/all_ladd_partial_readings.json
+[Nurdim] , [lézády] {and|with} their [aindèekdion]
+how {and|with} to [wat] [eksdènt] [wies] [Wùlket] [koorwèlìdè] [ddersówúkadion] {and|with} [lísókal] form ? [Zaji] {most|must} [terouwiwiur] [szir] [slongim] , [lù] [kanslo] in [Wùlket’s] [oeuvere] [ekssliwìts] [komplàdè] [korésmánwénke] [wítyen] [ddersówúkadion] {and|with} [lézáwèk] form . [Szir] [aeonid] , he [werodè] [soddeel] [lézáwèes] [andut] [élòdidion] of [komplàdè] [lézáwèk] [zalus] [wét] [wéjesod] [lù] [ddersówúkadion] [szir] [andut] [élòdidion] of did [rslylé] [szir] [slundim] {and|with} [zalu] [làngds] . [Szir] [raidda] , in many [lézáwèes] with [élòdidion] , only one or [szir] [tinu] [zalus] are [élòadèd] , far [wuyr] [dan] in the [ddersówúkadions] , [slo] [deé] [kanlùt] [wí] [komplàdè] [korésmánwénke] [wítyen] the [lézáwèk] form {and|with} the [ddersówúkadion] .
+in {a|an|do} few [slongim] the [ddersówúkadion] {and|with} [lézáwèk] [élòdidion] [koeksist] [szir] [andut] [szir] [objus] [ain-dèekdion] [neszir] . in {most|must} [slongim] [deé] is [eider] [lórdial] [korésmánwénke] or [lórdial] [konfzakt] [wítyen] [élòdidion] in the [ddersówúkadion] {and|with} [lézáwèk] [élòdidion] :
+[Cant] we . [es] [mon] [cor] [pausatz]
+[qe] . [l] [mesonia] [sembla] [vers] .
+[per] [qe] . [m] [chastia] [temers] .
+[qe] [aitals] [ardimens] [fatz] .
+[notz] a [mantas] [gens] .
+[mais] [d’un] [conort] [soy] [iauzens] .
+[qen] [ven] [deves] [l’autre] [latz] .
+[e] [mostra] . [m] [c’umilitatz]
+a [tan] [de] [poder]
+[que] [bes] [m’en] [pot] [eschazer] .
+the [wúlìl] [slong] in which the [lézáwèk] [élòdidion] {and|with} [ddersówúkadion] [lórdialat] [szir] [analais] is [Géu] [wue] which has the [sómplàst] [ddersówúkadion] of any of [Wùlket’s] [kanslos] in for only [tinu] [rslylé] [slounds] are used , {and|with} did [slound] [en] as the just [akkendèd] [sylláblà] . [Deé] may [wí] [frolé] [isuny] in the [szir] [abbzakadion] of {a|an|do} [sómplà] [ddersówúkadion] to {a|an|do} [slong] for [wíslens] with the [nurid] [Géu] , [léalúng] with [wèfwúkulty] . [Sleé] the [ddersówúkadion] [indèekts] with [élòdidion] of [komplàdè] [lézáwèk] [zalus] as well as [ésomblánkes] [wítyen] [lézáwèk] [zalus] . [15] the [koorwèlìdion] [wítyen] [deso] [elàlénts] is [sown] in [Déblà] [5] . [10] ; to [wèsdinslóis] [ésomblánkes] [ferom] [élòdidions] [yam] have [unwérzalud] the [élòdidions] {and|with} put the [ésomblánkes] in [idézaks] .
+[Cropp] , [Glynnis] . [Le] [Vocabulaire] [courtois] [des] [troubadours] [de] [l’époque] [classique] . [Geneva] : [Droz] , [1975] .
+[Frank] , [István] . [Trouvères] [et] [minnesängers] . [Saarbrücken] : [West-Ost] [Verlag] , [1952] .
+[Guiraud] , [Charles] . [Structure] [linguistique] [des] [proverbes] [latins] . [In] [La] [Richesse] [du] [proverbe] . [Edited] [by] [François] [Suard] with [Claude] [Buridant] . [Lille] : [University] [of] [Lille] [Press] , [1984] . [2] : [73-82] .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 20 / 325
+Trial reading: keys/off_label/readings/Dwryne_36a3ac0a5bd3b265374d.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 18 / 325
+Trial reading: keys/off_label/readings/Niriden_36a3ac0a5bd3b265374d.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 15 / 325
+Trial reading: keys/off_label/readings/Dediaalif_36a3ac0a5bd3b265374d.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEdt3Xdau9OJ6az_XwYGhUIu7_90JgGpGESnMDitNrg85ji6XIh2rmk56-T3A47JqVF0S3g5R7Z0g9igAU1toYV9bm1HKqQLMAW-SRELrVrLVa4UgYoShTiv-J1vV96Y0zGZgC1jJ4raY/s320/losmotz_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEdt3Xdau9OJ6az_XwYGhUIu7_90JgGpGESnMDitNrg85ji6XIh2rmk56-T3A47JqVF0S3g5R7Z0g9igAU1toYV9bm1HKqQLMAW-SRELrVrLVa4UgYoShTiv-J1vV96Y0zGZgC1jJ4raY/s1600-h/losmotz_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "A Modern Chronicle — Volume 03", "source_url": "https://www.gutenberg.org/ebooks/5376", "mode": "omit_a_an:raw", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/52b055fa74f137dcfcc25762.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5376", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Modern Chronicle — Volume 03", "source_url": "https://www.gutenberg.org/ebooks/5376", "mode": "omit_a_an:hy", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/d66a949d66314a918d45519a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5376", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Project Gutenberg Complete Works of Winston Churchill", "source_url": "https://www.gutenberg.org/ebooks/5400", "mode": "omit_a_an:raw", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/a2b44a5e435dfc13387420a2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5400", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Project Gutenberg Complete Works of Winston Churchill", "source_url": "https://www.gutenberg.org/ebooks/5400", "mode": "omit_a_an:hy", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/4b66981c093385adf876a17e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5400", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

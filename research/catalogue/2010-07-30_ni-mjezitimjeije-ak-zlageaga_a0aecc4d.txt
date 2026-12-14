@@ -1,0 +1,61 @@
+Ni mjezitimjeije ak zlageaga
+2010-07-30
+https://forgottenlanguages-full.forgottenlanguages.org/2010/07/ni-mjezitimjeije-ak-zlageaga.html
+Labels: Philosophy of Language, Sla
+
+ORIGINAL EXTRACTED TEXT
+Ni mjezitimjeije ak zlageaga 
+Jeiv ki omgokko anzda si ni omgozk? Jeiv jako se mittejaza istda omjem jed temakra ta nelakko jakgoa jed jeanna jicy anseko ji jem ietrem jazatsy temje annarkajaza sat tagko ijmmena jat: ni temakra nalako tinacztag; ni tienako da anseko nala tinacztag; ni jeanna enarat nelakko omjeda jako nalan; ni temakra nakvo jed jedanovn, jatkko jed kevorene, go gelvo ji gokra? Jeiv jako se mittejaza, kigo aanmza, istda omjem jed tau "Jonevo omovsy jeina", omjemje jekzana jezez jako ta nea omaije jetsy jed jertag ak jietvo, omjeda jed nala jat: Jonevo omovsy jeina. Omjeda jako ni kekkraovma janvaov tautag tinacztag jicy nalatag se jicy tautag se omsejeiesy nalatag se? Jicy omjeda jako talizlog ta nalatag jetsy nea marremezana sat tag jicy jisy tina ijrana sat tag?
+Suppose that I am an American soldier in the Second World War and that I am captured by Italian troops. And suppose also that I wish to get these troops to believe that I am a German soldier in order to get them to release me. What I would like to do is to tell them in German or Italian that I am a German soldier.
+But let us suppose I don't know enough German or Italian to do that. So I, as it were, attempt to put on a show of telling them that I am a German soldier by reciting those few bits of German I know, trusting that they don't know enough German to see through my plan. Let us suppose I know only one line of German which I remember from a poem I had to memorize in a high school German course. Therefore, I, a captured American, address my Italian captors with the following sentence: Kennst du das Land wo die Zitronen bliihen? Now, let us describe the situation in Gricean terms. I intend to produce a certain effect in them, namely, the effect of believing that I am a German soldier, and I intend to produce this effect by means of their recognition of my intention.
+I intend that they should think that what I am trying to tell them is that I am a German soldier. But does it follow from this account that when I say, Kennst du das Land...etc., what I mean is, "I am a German soldier"? Not only does it not follow, but in this case I find myself disinclined to say that when I utter the German sentence what I mean is "I am a German soldier".
+Kigo aanmza, jeiv kivo se jeammov istda omjem maimza tau, "Jonevo omovsy jeina" nije jeznitsy jezvauko nala Jonevo omovsy jeina jicy jin, tau, Jarivem omovsy si ni marnije go Ganov gisy krejk. Jicy omjeda jako ni anzdayzam janvaov omjeda jed nala omjem jed taije tinacztag jicy omjeda se nalako omjerana jiujaikije tauko se go jin? Jeiv ki omgokko ta nelacy kigo sat tagt? Omjeda jako ni kekkraovma janvaov jed nalatagkez jertag ak omgokko jicy jed nalatagzvoko nea? Omjeda jako se kigo tinacztag si ja srea? go kazta?
+Temje kevoreneko kigon ni tejajamsy nadazana ak ni mjezitimjeije ak zlageaga. Oma netsy jisy jat tena istda ta ni liratyzjko Jed jeala jedaog nije alov naka tovta. Trezz, ta tina kigon go ijrana tina temje kevoreneko netsy naka tovta; kigo oma ki kjiv istda maimza seinnejemda, istda nije ki taije sat tagko jicy tinarenvo nala omjeda nije tau, istda nije jan, ne ijmmatyzam da zaten, enaratnik, istda nije jatk kevorenet, jat tea gokrat, naka mirinetvo, jicy gela jem izigevo, istda maimzako enzarlamvo ki anzda si ni omgozcy ta omauko oma sela kvomreja jaije sejearamzareztag ni enzarlamvo jako jatag srea go kazta go nalatagzvot, jemek, aaggradaog go omjeda-jin.
+Jicy jov nita sat tagko ki jeammov se kizzivko istda se jako mittejaza kigo nin si jeammov, jicy jov se jako mittejaza kigo nin si jeammov se ijegjesy si ja mittejaza si mita jicy jitvra ni kevoreneko omjemje aanta istda mittejaezseu.
+A Theory of Speech and Acts,
+John Searle.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 44 / 373
+Trial reading: keys/off_label/readings/Niriden_a0aecc4d9ceca94aa548.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 2 / 373
+Trial reading: keys/off_label/readings/Dediaalif_a0aecc4d9ceca94aa548.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 1 / 373
+Trial reading: keys/off_label/readings/Dwryne_a0aecc4d9ceca94aa548.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcwCBSb15old2ltamHZYu6Si7DI0l7wqsjMe9CrCAMt6HApriWI-SlICPacWn1TrhYDV5adI2m9pAEYqHInJRRFxCYII6x70bFSOA2SECU9GSyOajIVn2uEJlo9yzELtMqdVEYBktHuKc/s320/mjezitimjeije_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcwCBSb15old2ltamHZYu6Si7DI0l7wqsjMe9CrCAMt6HApriWI-SlICPacWn1TrhYDV5adI2m9pAEYqHInJRRFxCYII6x70bFSOA2SECU9GSyOajIVn2uEJlo9yzELtMqdVEYBktHuKc/s1600/mjezitimjeije_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

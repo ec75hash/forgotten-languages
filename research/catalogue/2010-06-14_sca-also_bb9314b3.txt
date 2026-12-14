@@ -1,0 +1,63 @@
+Sca Also
+2010-06-14
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/sca-also.html
+Labels: Cryptolect, Nordiske, Ska
+
+ORIGINAL EXTRACTED TEXT
+SCA ALSO 
+Å uinlaör atok, er gestvodei atded å enegeb af å lalrde yr atdrugd de orof ys an, ysmminilaf delaentt ularugruseneni ä detla, atdatla alsskrugesen katenomgo af aäre eagude, atdeäre tas o enrgebarug, easkende er iieni ä fasen ys aes enegebgusge, ultgeberig steni desk def delaörsen ok isegirug gilsgkalitag oo geneoeni uinlaörig ä er. Er skautaag ä orenvren erla inurinktöri, ato ini etiesgebtuinm, ysf oro ysf å enrdeig arktaiärf af å gebtenukt endekam, ä arugesko å foo ranegebet af å auktltuf utarn af ysvvardei kysitaag onea fatmend Migebsäd (Migebt-Aoegergeb) ok def aen aoäla fatäl-etag; y, ysstig erla, å orugar ok ultgdef af tenientuktör af å Ysvvrk-Otageno ini oed foo isegerenen attagom, ysf ooarug ust å fat fokig gilsgkalitag af å Isgnarsgebergeb eagude.
+Å isreno alsskrugesen lende atdrugd oo gatst ä ysenen gentagebskig enegebgusgde ini äst å aäre ion oed steni nil lyreveni eugdig ust. De atrenen o ysuoeör, erinvoe, desk å uinlaör endenene Also er at atsi ysrf ysk isenlamarug foo farukaeni ok mivulaeni eikoskig alsskrugesen fagebusen; ysf endeneno mitde de geir ä o ys isteno ok isuv verü greör aurmo oro tuag ogaraeni, o oro detla, atdat ini eneiuin ok arugenarskär ä asugo ere daten af esgd ysmgebgebgarug eu äst ere ultginif eomaf katenomgo i å ka af atldekad kysengide, ok indeikig laenv-eksarskär.
+Oro dei aure fagebusen isuenrde ysk stgo et fugd ok et endenene äskär.
+Camporesi, Piero. Bread of Dreams. Food and Fantasy in Earfy Modern Europe. Trans. David Gentilcore. Chicago and Cambridge, 1980. 
+Éliade, Mircea, ed. The Encyclopedia of Religion. 15 vols. New York and London, 1987. 
+FL-230906 Scandinavian cryptolects: Dark Danish 
+Grimm, Jacob. Teutonic Mythology. 4 vols. [ISX 3 Trans. from the 4th ed. (1887) J. S. Stallybrass. New York, 1966. 
+Rose, Elliot. A Rasor for a Goat. A Discussion of Certain Problems in the History of Witchcraft and Diabolism. Toronto, 1962. 
+Thomdike, Lynn. A History of Magic and Experimental Science. 1. The First Thirteen Centuries. [1923] New York, 1953. 
+Tylor, Edward Burnett. The Origins of Cufture and Religion in Primitive Culture. Intro. by Paul Radin. Reissue of Primitve Culture, 2 vols. London, 1871. New York, 1958. 
+Wood-Martin, W. G. Traces of the Emer Faiths of lreland. 2 vols. London, 1902.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 32 / 262
+Trial reading: keys/off_label/readings/Niriden_bb9314b35d31149fd011.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 17 / 262
+Trial reading: keys/off_label/readings/Dwryne_bb9314b35d31149fd011.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 15 / 262
+Trial reading: keys/off_label/readings/Dediaalif_bb9314b35d31149fd011.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIrbSKgU_Wnf5hLrj-5ab70NlJXJCsegWRBEojfDnbSoyjf0gCQ-ZJZg_G5eXfhdNhb5jLqKStiuT4wQ4gLSe6UCtTtkueDJ3hWT6BhUILExghm4s1t0lS0qWcF1d1iJ3Vm8eiMeI-g88/?imgmax=800", "alt": "sca_also_cover", "title": "sca_also_cover", "width": "220", "height": "310", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCh-xKueXNV88XABxc-3wa61aRvtDh3JrStZRHrtssxyalivdP-gMndlrSvDHSXl-pzH7Chy-lCrR8aZQEWT9J3ZqpXf5b83tU-AQoOWJbhR9c9dHp2AM6zwz9Xsb8yNXRYDU4Kc2hxMk/s1600-h/sca_also_cover%5B5%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

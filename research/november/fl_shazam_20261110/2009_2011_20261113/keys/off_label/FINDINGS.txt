@@ -1,0 +1,81 @@
+Off-label early FL key applications
+13 November 2026 UTC
+
+All three unchanged frozen keys were applied to every one of the 1,158 target
+posts: 3,474 applications, including 3,251 applications outside the key's
+original language label. All scores remain in all_scores.json and
+off_label_scores.json. There are 2,969 nonempty off-label reading views.
+
+The useful result is four additional checked source connections, all absent
+from the old diary. They are in additional_source_connections.json using the
+same schema as the earlier reviewed registry, with individual evidence cards.
+
+Forgotten Languages Vol 1., 24 September 2010
+  A fragment reproduces the Bedros Tourian biography and opening three stanzas
+  of Little Lake from Alice Stone Blackwell's Armenian Poems (1896). The
+  blacksmith of Scutari, 1851 birth, poverty, death of consumption in 1872,
+  and the ensuing lake poem occur in the same order. An independent scan of
+  the fetched public-domain IA text gives 90 matched word pairs and 11/11
+  known test identities. Only this fragment of the large multi-source
+  anthology is attributed; its other excerpts remain separate leads.
+
+Dweyinah eirag, rerein gwin inga, 6 November 2010
+  Scanning the new Orange Fairy Book donor exposed The Magic Mirror, from
+  the Senna. It matches 589 word pairs, with 139/148 known test identities.
+  Latin encoded paragraphs alternate with Arabic-script paragraphs; the
+  direct source alignment checks the Latin portion. The Arabic parallel
+  text has not been independently decoded by the frozen key.
+
+Yr Twmw Dyau Yr Goldsmit, 3 January 2011
+  A Weddag-labeled text reads under the Dwryne key as The Goldsmith's Fortune
+  from Andrew Lang's Orange Fairy Book (1906). The distinctive sequence of
+  the goldsmith, reluctant cowherd, proposed quarrel, and killing of the wife
+  matches the source. No punctuation-rhythm anchor was retrieved for this
+  post. This is an inspected frozen-key/source-content identification with
+  unknown words retained, not a fully literal independent translation.
+
+Cyuniraitodau tylo kuid, 23 February 2011
+  Another Weddag-labeled text reads under the Dwryne key as chapter XXIII,
+  Superstitions About Women, of Thiselton-Dyer's Folk-Lore of Women (1906).
+  The opening verse, cradle-to-grave introduction, May-born children, Sunday
+  births and following sequence match the source. No rhythm anchor was
+  retrieved from its OCR text. The source-content connection is checked;
+  the partial key reading still marks unknown words.
+
+The three public-domain donor books were saved only in this off_label/sources
+directory with fetch timestamps and hashes. Their original and article-
+omission rhythm scans across all target posts are retained in donor_scans/.
+Other machine candidates there are not promoted to reviewed connections.
+Two theology101 hostnames failed TLS certificate validation; no validation
+was disabled. The Folk-Lore source used here is the public-domain IA scan.
+
+Other useful transfers
+
+inspected_readings.json records twelve additional coherent or partial key
+views with existing source information. The Niriden key reads five Niriden2
+posts drawing on Eugene Field, plus two unlabeled Norse posts. The Dwryne key
+reads the Weddag-labeled Ludwig and Eloise narrative. Dediaalif vocabulary
+also reads substantial Kedwuylil/Bible of the Adversary passages, although
+orthographic variants and the exact source edition remain unresolved.
+
+The exercise also explains a misleading kind of apparent cross-language
+transfer. Both March 2011 chapter3 copies are actually Dwryne Kybalion text
+despite their Dediaalif label. They put a small Dwryne vocabulary component
+into the existing Dediaalif-tag-derived key. See mixed_training_component.json.
+Consequently its low-coverage matches on other Dwryne narratives are not
+evidence for a universal encoding key. The existing frozen keys and their
+holdout files were left unchanged, as requested. The independent Drizzel
+finding continues to use the ordinary Dediaalif vocabulary.
+
+Language labels therefore help organize the archive but do not delimit every
+encoding: some labels are missing, some refer to related variants, and at
+least the chapter3 labels disagree with the text. The saved views allow
+these cases to be inspected without forcing a shared grammar.
+
+Ranking uses IDF-weighted known-token mass multiplied by squared coverage,
+solely to order manual inspection. Every application score is retained;
+there is no confidence cutoff that silently discards the other results.
+Common-word overlaps remain distinguishable from coherent decoded phrases.
+
+All four new reviewed cards and source hashes were verified, and all three
+key hashes still match the hashes recorded before this extension.

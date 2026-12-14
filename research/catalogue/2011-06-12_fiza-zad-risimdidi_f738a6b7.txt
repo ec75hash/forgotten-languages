@@ -1,0 +1,80 @@
+Fiża zad Risimdidi
+2011-06-12
+https://forgottenlanguages-full.forgottenlanguages.org/2011/06/fiza-zad-risimdidi.html
+Labels: Engser, Phonosemantics
+
+ORIGINAL EXTRACTED TEXT
+Fiża zad Risimdidi
+Laskoza odu jikorizi risimdi, alvd-mekorozbil zilanjezi rajzi tlarad navodi. 
+Skojujzi bistaks ik eti duli-koduli-kodumo lonekeduanzi, dari kokord jos denaj mi kefken advjgel "jijet", ko ni izdijen biroje noni ob "ecnijast" otnidanoj. Atador Duoroti rineb red demo birok Isjisa astj. Ob aksa ajikle rajzi tlarad varlgel, ije otizboloc bilijuki tagvzi devaralna, dlojnevti, kar dedeke zizi derako. Mi los zizi njenkobil risimdidi, otde id obnij omsestovil,koşi mi fiża lizi tlaranizi derakobil zad dedekemirek binlij. 
+Di jzi omana akazih atiko rajzi juomirekzi zgel ida ovo "aksa laskoza odu hokizi risimdi". Ko kelfken ko deakizi suarib ik "ve kakefru zizi dicurasto gel ċu". Alecbe nomiża ko ikobikizi ole biroje nala. Gel fiża mafliżasenaj ajdana gel trosd kar nomiża ovo lizi bilijukenzi des zgel izdegel iven, ško ko mi zalufru zistajeraj. Biri daji di ko omecntagniruc ovo aksa laskoza ktogel hoc dicuros stazanoc, bijizi nokgel zizi latočkojza laskoza okoks izdi kased. Aro hoc risimdidi dedgel ko dandizab, mi dedjina zizi nakojeti adoksezi bijijgel, atoz goken: "Ao fiża dabizi islijodzi rasim rajzi bisvu ostlijčzi ko jukja zgel nodle azor risimdi rajzi rukist". 
+Ko nozana stasanodizi tlatonaj biz otdo ovo če mi fiża rasjudaşi uonerdes zizi lizi loti di vironuodji uirzi bisvu risimdidi jalkoje, biz če amkonast ik mi ketazlali. 
+Okde jalozi odu gifrenjemki, če izi sekadu omle jat zgel dedegel njesabikod. Azih zizi semevlzy laskozomle omsejkesvnaj kar omsetsejkesvto. Ob lak gel ikoduto-ostana lutaš atoz omadkojbil risimdidi, jilijsuakizi je izlirč atsvuirzi okde biz bibsa gomsuemav zad alansro isojizo. 
+Zad risimdidi odmiza biroje šitżisk izjkeloza nekovst, lodresto roguirizi birok est ivjidi zizi ona oldiża, ije akjri kvožto naraża zizi bilijnezi rimdi, nokgel zizi tič zkije bilijukenzi, rašaš zizi deza zizi mi fiża, azlakdi (bistaks kar rakovib), zadneskaza jilamebic gironuza zizi fiża derako.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 9 / 288
+Trial reading: keys/off_label/readings/Niriden_f738a6b7d405b1c2fdf4.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 5 / 288
+Trial reading: keys/off_label/readings/Dwryne_f738a6b7d405b1c2fdf4.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 3 / 288
+Trial reading: keys/off_label/readings/Dediaalif_f738a6b7d405b1c2fdf4.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3Gn_Hz-OLA280lh_rt3LYqVYFcpLe64icpoX9GNOpGl8gc75ErMyEUoO9_PFcHT2jnjogUdzq1FkMvpHhX56eYYlxjAVyJeIVtblTzFa9kM2_n4PpDgF6EYZy9cPpIC69WG-KBNsZk2M/?imgmax=800", "alt": "Fiza_cover", "title": "Fiza_cover", "width": "223", "height": "392", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Repertory of The Comedie Humaine, Complete, A — Z", "source_url": "https://www.gutenberg.org/ebooks/17635", "mode": "raw", "aligned_word_pairs": 59, "consistency": 0.3182, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/f89cfa305236ffbeb10cc8f5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:17635", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Travels in Nubia", "source_url": "https://www.gutenberg.org/ebooks/71129", "mode": "of", "aligned_word_pairs": 59, "consistency": 0.3158, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/c2be577d805718d93d6ed57b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71129", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Myth of the Birth of the Hero: A psychological interpretation of mythology", "source_url": "https://www.gutenberg.org/ebooks/66192", "mode": "omit_a_an:raw", "aligned_word_pairs": 56, "consistency": 0.4074, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/2365c9ef078b340ee671d68a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66192", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Myth of the Birth of the Hero: A psychological interpretation of mythology", "source_url": "https://www.gutenberg.org/ebooks/66192", "mode": "omit_a_an:hy", "aligned_word_pairs": 56, "consistency": 0.4074, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/fe584ac62254da3dc5043343.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66192", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Travels in Western Africa in 1845 & 1846, Volume 1 (of 2) comprising a journey from Whydah through the Kingdom of Dahomey to Adofoodia in the interior", "source_url": "https://www.gutenberg.org/ebooks/68617", "mode": "omit_a_an:raw", "aligned_word_pairs": 56, "consistency": 0.4545, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/98e0b9dcc749ec6154f59c85.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68617", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Travels in Western Africa in 1845 & 1846, Volume 1 (of 2) comprising a journey from Whydah through the Kingdom of Dahomey to Adofoodia in the interior", "source_url": "https://www.gutenberg.org/ebooks/68617", "mode": "omit_a_an:hy", "aligned_word_pairs": 56, "consistency": 0.4545, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/451c17e9e0af40cef58b217e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68617", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "How to Write a Play Letters from Augier, Banville, Dennery, Dumas, Gondinet, Labiche, Legouvé, Pailleron, Sardou and Zola", "source_url": "https://www.gutenberg.org/ebooks/18230", "mode": "omit_a_an:raw", "aligned_word_pairs": 55, "consistency": 0.4348, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/b7705760197ce53ae4e8e98c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:18230", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "How to Write a Play Letters from Augier, Banville, Dennery, Dumas, Gondinet, Labiche, Legouvé, Pailleron, Sardou and Zola", "source_url": "https://www.gutenberg.org/ebooks/18230", "mode": "omit_a_an:hy", "aligned_word_pairs": 55, "consistency": 0.4348, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/7b0ee95993e275a1a9191503.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:18230", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Old Mexico and her lost provinces", "source_url": "https://www.gutenberg.org/ebooks/77881", "mode": "omit_a_an:hy", "aligned_word_pairs": 54, "consistency": 0.3571, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/033df3bc7503920365064e20.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77881", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Textiles; a handbook for the student and the consumer", "source_url": "https://www.gutenberg.org/ebooks/79838", "mode": "raw", "aligned_word_pairs": 50, "consistency": 0.3913, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/9f2491a1eefc28433b89ba67.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79838", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Textiles; a handbook for the student and the consumer", "source_url": "https://www.gutenberg.org/ebooks/79838", "mode": "hy", "aligned_word_pairs": 50, "consistency": 0.3913, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/a1dbe8f9a85c504bc1384335.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79838", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Every Day Book of History and Chronology Embracing the Anniversaries of Memorable Persons and Events in Every Period and State of the World, from the Creation to the Present Time", "source_url": "https://www.gutenberg.org/ebooks/44028", "mode": "raw", "aligned_word_pairs": 45, "consistency": 0.4167, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/9e34b0ea1175d3af53339e34.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:44028", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Every Day Book of History and Chronology Embracing the Anniversaries of Memorable Persons and Events in Every Period and State of the World, from the Creation to the Present Time", "source_url": "https://www.gutenberg.org/ebooks/44028", "mode": "hy", "aligned_word_pairs": 45, "consistency": 0.4167, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/a192358f898c205aede8d5a1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:44028", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Old-time recipes for home made wines, cordials and liqueurs from fruits, flowers, vegetables, and shrubs", "source_url": "https://www.gutenberg.org/ebooks/75708", "mode": "raw", "aligned_word_pairs": 45, "consistency": 0.3125, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/029bf2c1d188acf892ba6986.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75708", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Old-time recipes for home made wines, cordials and liqueurs from fruits, flowers, vegetables, and shrubs", "source_url": "https://www.gutenberg.org/ebooks/75708", "mode": "of", "aligned_word_pairs": 45, "consistency": 0.3125, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/584dc12c2ea71c320d994e35.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75708", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Old-time recipes for home made wines, cordials and liqueurs from fruits, flowers, vegetables, and shrubs", "source_url": "https://www.gutenberg.org/ebooks/75708", "mode": "hy", "aligned_word_pairs": 45, "consistency": 0.3125, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/cb442d8222b0c107d40d99a9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75708", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Old-time recipes for home made wines, cordials and liqueurs from fruits, flowers, vegetables, and shrubs", "source_url": "https://www.gutenberg.org/ebooks/75708", "mode": "ofhy", "aligned_word_pairs": 45, "consistency": 0.3125, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/13e2ff6d9236dde449226273.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75708", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Voyages of the Dutch brig of war Dourga", "source_url": "https://www.gutenberg.org/ebooks/73305", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.2, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/8a062dc603db94820336b4e5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73305", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Voyages of the Dutch brig of war Dourga", "source_url": "https://www.gutenberg.org/ebooks/73305", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.2, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/0b3b9d413f1d0440d9624b20.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73305", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Lavengro: The Scholar, the Gypsy, the Priest", "source_url": "https://www.gutenberg.org/ebooks/23287", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.4375, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/e0b03fc955708825fe2271f2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23287", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Lavengro: The Scholar, the Gypsy, the Priest", "source_url": "https://www.gutenberg.org/ebooks/23287", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.4375, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/7232018fe2ac7cc34ebda8b1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23287", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Bygones Worth Remembering, Vol. 2 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/36796", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.4545, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/c0881b51bc59bf20a1c5db9c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:36796", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Bygones Worth Remembering, Vol. 2 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/36796", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.4545, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/f077f3ed1aa16ca1a423bbaa.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:36796", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

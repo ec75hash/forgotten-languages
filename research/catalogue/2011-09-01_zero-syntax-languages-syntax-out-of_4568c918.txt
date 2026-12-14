@@ -1,0 +1,483 @@
+Zero-Syntax Languages - Syntax out of equilibrium
+2011-09-01
+https://forgottenlanguages-full.forgottenlanguages.org/2011/09/zero-syntax-languages-syntax-out-of.html
+Labels: Darid, Philosophy of Language
+
+ORIGINAL EXTRACTED TEXT
+Zero-Syntax Languages: Syntax out of equilibrium
+I may know that Jones got the Nobel Prize for discovering the zilthron without having the faintest idea what zilthron means. However, it does not bother me, since I trust that there are other people who do know. Putnam referred to this kind of phenomenon as the division of linguistic labour. 
+The Growth and Maintenance of Linguistic Complexity 
+Östen Dahl, Stockholm University
+Redéilúng dìnfys dèy àwò ilúd dìnfys jìléiwéksity ilúd liu nébsyd loa léadeéd ai dìnfys festyd ilúd dìnfys sòrdèst gwédi ilúd slóis obslikt, égys dìnfys ésòrdadion wùrlíládèd agyde, véyd sùl ilád luzà gàe dìnfys lùdion ilúd jìléiwéksity èlù gwésò alòiwèed dèed lánslóaslà ulì wéslwys obslikt lewù slàluel. Beand ren ilúd jìursò lelúwùld ys lewù enyd éfyd súsód gwésò anlu. Kugwì sùl ynys ai indèdewíjíng dèdè ewér lyilé wèsdinkdion. 
+Resòuryís ulì éslóládion. Langacker (1999) bawí kyaekdèzed dèdè arlà biu dèdè “sdèsúkdìéd indendír ilúd jìndendiolìl wéslwys ulúts” ulì wéslwys klùwlàdslà biu “eksdènsóde defè ilúd sòlendik, wùlùzáslegwèl, ulì tázlyd ésòurslís slóis èlù gwésò gwídeugyt dèed slosò lewù arlà lòdeslíssóng”. 
+Tunfys dèrm “indendír” ulì “ésòurslís” slevsós slóis arlà idda sóléidy dèdè dedsùd ilúd díols slóis véyd èlù ead ude jìmlílúgwèdion, lowé éfyd idda wídéd diwú dìnfys sdíry:
+Could we imagine a language with zero phenogrammatics, that is, with an empty phenogrammatical component in its grammar? It would be useful if we could, since complexity could then be measured in terms of the deviation from that zero point. To be interesting, such a language must contain at least some way of making complex expressions."
+Giden slóis dèdè arlà biu dèdè anwsyd èlù gwésò sòen biu intuljeng ruwè ésòurslís ulì éslóládion, máslè wùlzáws slóis dèdè arlà jìuld gwésò kyaekdèzed biu vàfdéd nid anbád luf égys slàis dèed ruwè wíslád lùdions.
+Funà véyd deslid dèed kyaekdèze dèdè arlà égys slàis dèed raedd iz ésòurslís, dìnfys lóelédèr slóis jìlés dedè dèed weslwèd idda fádjed “èkyluss”. Ude insdénslí, dèdè arlà égys dèdè làzà jeayd siud slídès lóègwés gwésò èkyer wèbad dèdè arlà égys dèdè yfyd jeayd ulì éfyd jìuld gwésò indèrlòédèd dèed finyd slóis máslè èlù gwésò usòd dèed wòbdyd vàfdéd wèng— idda vàfdéd ekslòéssóde. 
+Mawù slàemler, biu yl, máslè siud eid slóis slajeng éjìursò dèed dèdè lárslàr slédwèd ilúd jìnsdèsúkdion leslís dìnfys arlà “èksler” ulì vàfdéd ekslòéssóde. Tedè avys wéo ilúd dìnfys àwò slóis jìléiwéksity idda léadeéd lewù dèrm ilúd dìnfys fistyd ilúd dìnfys sòrdèst gwédi ilúd liu nébsyd siud dílsli iléidy slóis dèdè arlà égys dèdè làzà jeayd idda vàfdéd luf wèbad zèdsós égys dèdè yfyd tugwègwélár. 
+1- Ackema, P. & Neeleman, A. (2001), Competition between Syntax and Morphology, in G. Legendre, J. Grimshaw & S. Vikner (eds.), Optimality-Theoretic Syntax. Cambridge (MA), MIT Press, 29-60. 
+2- Ackema, P. (1995), Syntax below zero, Utrecht, OTS/LEd 
+3- Ackema, P. (1999), Issues in Morphosyntax, Amsterdam, John Benjamins. 
+4- Ackema, P.& Neeleman, A. (2001), Competition between Syntax and Morphology, in Legendre, G. et al. (ed.), Optimality-Theoretic Syntax, Cambridge (Mass.), MIT Press, 29-60, 
+5- Adouani, A. (1995), La mophologie est-elle la syntaxe de mots, in “Linguistice Investigationes", XIX, 1, 1-13. 
+6- Aissen, J. (1979), The syntax of causative constructions, New York, Garland. 
+7- Alexiadou, A. (1997), Adverb Placement; A Case Study in Antisymmetric Syntax, Amsterdam, Benjamins. 
+8- Alexiadou, A. (1998), An ergative pattern in the syntax of nominative-accusative languages, Paper presented at the 29th meeting of the North Eastern Linguistics Society, University of Delaware. 
+9- Alexiadou, A. (1999), On the syntax of nominalization and possession remarks on patterns of ergativity, University Potsdam, ms. 
+10- Alexiadou, A. (1999), On the Syntax of Nominalization and Possession: Remarks on Patterns of Ergativity, Habilitationsschrift, University of Potsdam. 
+11- Allerton, D.J. (1972), Review of H. Brekle (1970), Generative satzsemantik und transformationelle syntax im system der Englischen nominalkomposition; morphologie und semantik der deutschen nominalkomposita, in “Journal of Linguistics", 8, 321-326. 
+12- Amritavalli, A. (1980), Expressing cross-categorial selectional correspondences: An alternative to the X-bar syntax approach, in “Linguistic Analysis", 6, 305-343. 
+13- Anderson, S. R. (2000), Towards an optimal account of second position phenomena, in J. Dekkers, F. van der Leeuw & J. van de Weijer (eds.), Optimality theory: Syntax, phonology and acquisition, Oxford University Press, 302-333. 
+14- Anderson, S. R. (2000), Towards an optimal account of second position phenomena, in J. Dekkers, F. van der Leeuw & J. van de Weijer (eds.), Optimality theory: Syntax, phonology and acquisition, Oxford University Press, 302-333. 
+15- Anderson, S.R. & S. Chung (1977), On grammatical relations and clause structure in verb-initial languages, in Cole P. & J. Sadock (eds.), in “Syntax and semantics", vol. 8, New York, Academic Press. 
+16- Anderson, S.R. (1976), Concerning the notion 'Base component of a transformational grammar', in McCawley J. (ed.), in “Syntax and Semantics", Notes from the linguistic underground, New York, Academic Press, 7, 113-128. 
+17- Anderson, S.R. (1977), Comments on the paper by Wasow, in P.H. Culicover, T. Wasow & A. Akmajian (eds.), Formal syntax, New York, Academic Press, 361-377. 
+18- Anderson, S.R. (1980), On the development of morphology from syntax, in J. Fisiak (ed.), "Historical Morphology", The Hague, Mouton, 51-69. 
+19- Anderson, S.R. (1984), Kwakwala syntax and the government binding theory, in Cook Eu.D. & D.B. Gerdts (eds.), The syntax of native american languages, New York, Academic Press, 21-75. 
+20- Anderson, S.R. (1986), The tipology of anaphoric dependencies: Icelandic (and other) reflexives, in L. Hellan & K. Kock-Kristensen (eds.), in “Topics in Scandinavian Syntax", Dordrecht, Reidel, 65-88. 
+21- Anderson, S.R. (1990), Morphology is not the syntax of words, in “Paper read at the fourth international morphology meeting", Veszpr‚m, Hungary, 30 April 1990, in “Acta Linguistica", to appear. 
+22- Anderson, S.R. (1993), Wackernagel's Revenge: Clitics, Morphology and the Syntax of Verb-Second Position, in “Language”, 69, 68-98. 
+23- Androutsopoulou, A. (2001), Adjectival determiners in albanian and greek, in Rivero, M.-L. and Ralli, A., editors, Comparative Syntax of the Balkan Languages, Oxford, Oxford University Press. 
+24- Apresyan, Y.D., A. Melcuk & A.K. Zolkovsky (1970), Semantics and lexicography: Towards a new type of unilingual dictionary, in Kiefer F. (ed.), in “Studies in Syntax and Semantics", Dordrecht, Reidel, 1-33. 
+25- Arka, I. W. (1998), From morphosyntax to pragmatics in Balinese, PhD dissertation, University of Sydney. 
+26- Aronoff, M. & Sridhar, S.N. (1983), Morphological levels in English and Kannada, or atarizing reagan, in Richardson et al. (eds.), Papers from the parasession on the interplay of phonology, in “Morphology and Syntax", “Chicago Linguistic Society", 3-16. 
+27- Aronoff, M. (1972), Studies in analogical pseudosyntax, No.1, ms. 
+28- Babby, L. (1980), The syntax of surface case marking, in “Cornell Working Papers in Linguistics", Ithaca, Dept. of modern languages and linguistics, Cornell University, 1, 1-32. 
+29- Bach, E. (1967), Have and be in english syntax, in “Language", 43, 462-485. 
+30- Bailyn, J. (1994), The Syntax and Semantics of Russian Long and Short Adjectives: an X'-Theoretic Account, in J. Toman (ed.), Formal Approaches to Slavic Linguistics. The Ann Arbor Meeting. (pp. 1-30), Ann Arbor, MI, Michigan Slavic Publications. 
+31- Baker, M. (1988), Morphology and syntax: An interlocking independence, in M. Everaert et al. (eds.), Morphology and modularity: to honour Henk Schultink, Dordrecht, Foris, 9-32. 
+32- Baker, M. (1988), Theta Theory and the Syntax of Applicatives in Chichewa, in “Natural Language and Linguistic Theory", 6, 353-389. 
+33- Barbaud, Ph. (1994), Conversion syntaxique, in “Linguisticae investigationes", XVIII-I, 1-26. 
+34- Barbaud, Ph. (1994), Syntaxe dérivationelle et composition lexicale, mim‚o, Départiment de linguistique, Université‚ du Québec, Montréal. 
+35- Barjasteh, D. (1983), Morphology, Syntax and Semantics of Persian Compound Verbs: A Lexicalist Approach, Dissertation Abstracts International, Ann Arbor. 
+36- Bartning, I. (1976), Remarques sur la syntaxe et la semantique des pseudo-adjectifs denominaux en français, Stockholm, Universite de Stockholm, Institut d'Etudes Romanes. 
+37- Belletti, A. & Rizzi, L. (1981)*, The syntax of “ne”: some theoretical implications, in “The Linguistic Review”, 1, 117-154. 
+38- Berman, R.A. (1982), Verb-pattern alternation: The interface of morphology, syntax, and semantics in Hebrew child language, in “Journal of Child Language", 9, 169-191. 
+39- Bickford, J.A. (1996), Tods for analyzing the world’s languages: morphology and syntax (Based on work by J. Daly, L. Lyman & M. Rhodes), Dallas, Summer Institute of Linguistics, “Language”, 76 (3),2000. 
+40- Bickford, J.A. (1998), Tools for analysing the world’s languages. Morphology and syntax (Summer Institute of Linguistics), Dallas, Summer Institute of Linguistic, “Lingua”, 110 (11),2000. 
+41- Bierwisch, M. (1988), On the grammar of local prepositions, in M. Bierwisch, W. Motsch & I. Bimmermann, Syntax, Semantik und Lexikon, Studia Grammatica XXIX, Berlin Akademie Verlag, 1-65. 
+42- Billings, L.A. (1997)*, Morphology and syntax: Delimiting Stump Compounds in Russian, 1st Mediterranean Conference of Morphology (Mytilene, Greece, Sept. 19-211997). 
+43- Bisetto A & S.Scalise (2000), Complement selection in morphology and syntax, in “Acta Linguistica Hungarica”, 47 (1-4), 25-45. 
+44- Bisetto, A. & Scalise, S. (1999)*, Compounding: Morphology and/or Syntax?, in Mereu, L. (ed.), Boundaries of Morphology and Syntax, Amsterdam, John Benjamins, 31-48. 
+45- Bobaljik, J. (1994), What does adjacency do?, in Harley, H. & Phillips, C. (eds.), The Morphology-Syntax Connection, MIT Working Papers in Linguistics 22, 1-32. 
+46- Bobaljik, J. D. (to appear), Realizing Germanic inflection: Why morphology does not drive syntax, “Journal of Comparative Germanic Linguistics”, 
+47- Bonet, E. (1991), Morphology After Syntax: Pronominal clitics in Romance languages, Unpublished Ph.D. Dissertation, MT, Cambridge (Mass.). 
+48- Bonet, M.E. (1991), Morphology after syntax: Pronominal clitics in Romance, Ph. D. dissertation, in "MIT Working Papers in Linguistics". 
+49- Booij G. (1990), The boundary between morphology and syntax: separable complex verbs in Dutch, in 
+50- Booij G. (2000), From syntax to morphology: particle verbs and grammaticalization, in Martin Prinzhorn, John R. Rennison and Chris Schaner-Wolles (eds.), Festschrift W. U. Dressler, Torino, Rosenberg & Sellier. 
+51- Booij, G. & Hulk, A. (eds.) (1988), Lexique et syntaxe en grammaire générative, in “Lexique", 7, Villeneuve d'Ascq, Presses Univeritaires de Lille. 
+52- Booij, G. & van Haaften, T. (1988)*, The external syntax of derived words: Evidence from Dutch, in “Yearbook of Morphology", 1, 29-44. 
+53- Booij, G. & van Haaften, T. (1988), La syntaxe des mots dérivés, in G. Booij & A. Hulk (eds.), Lexique et syntaxe en grammaire générative, in “Lexique", 7, 101-120. 
+54- Booij, G. (1986), -Er als Vormer van subjectsnamen. De Verhouding tussen morfologie en syntaxis, in “Glot", 9, 1-14. 
+55- Booij, G. (1986), ER als vormer van subjectsnamen: de verhouding tussen morfologie en syntaxis, in “Glot”, 9,1-14. 
+56- Booij, G. (1987), The external syntax of complex words, AL Hung, in press. 
+57- Bordelois, I. (1988), Affixation et structure th‚matique: -DA en Espagnol, in Booij & Hulk (eds.), Lexique et syntaxe en grammaire g‚n‚rative, Lexique 7, 87-100, Villeneuve d'Ascq C‚dex, Presses Universitaires de Lille. 
+58- Borer, H. (1984), Parametric syntax, Dordrecht, Foris. 
+59- Borer, H. (1986), The syntax of pronominal clitics, in “Syntax and Semantics", 19. 
+60- Borer, H. (1997), The Morphology-Syntax Interface: A Study of Autonomy, in Dressler, W. U. , M. Prinzhorn & J. R. Rennison (eds.), Advances in Morphology, Series: Trends in Linguistics: Studies and Monographs, Berlin, Mouton de Gruyter. 
+61- Borer, H. (1998)*, Morphology and Syntax, in A.Spencer and M.Zwicky, The Hnadbook of Morphology, Oxford, Blackwell, 151-190. 
+62- Brame, M.K. (1984), Recursive categorical syntax and morphology I: Semigroups, monoids and categories, in “Linguistic Analysis", 14, 265-287. 
+63- Brame, M.K. (1985), Recursive categorical syntax II, in “Linguistic Analysis", 15, 137-176. 
+64- Brecht, R. (1984), The form and function of aspect in Russian, in M. Flier & R. Brecht (eds.), "Iussues in Russian Morphosyntax”, UCLA Slavic Publications, 10, Columbus, Ohio. 
+65- Brekle, H. & L. Lipka (1968), Wortbildung, Syntax und Morphologie, Festschrift zum 60, Geburstag von Hans Marchand am 1, Oktober 1967, The Hague, Mouton. 
+66- Brekle, H. (1968), Wortbildung, syntax und morphologie, Feischrift zum 60, Geburtstag von H. Marchand, Mouton, 20. 
+67- Brekle, H. (1970), Generatige satzsemantik und transformationelle syntax im system der Englischen nominalkomposition, Fink, Munich. 
+68- Bresnan, J. (1999), Lexical Functional Syntax, Oxford, Blackwell Publishers. 
+69- Bresnan, J.W. & Moshi, L. (1990), Object Asymmetries in Comparative Bantu Syntax, in “Linguistic Inquiry", 21, 147-185. 
+70- Bresnan, J.W. (1972), Theory of complementation in English syntax, Ph.D. dissertation MIT, Cambridge, (Mass.). 
+71- Bresson, D. (1992-93), Analyse des composes nominaux de l'allemand sur la base des proprietes semantico-syntaxiques de leurs constituants, in "Acta Linguistica Hungarica: An International Journal of Linguistic", Budapest, Hungary, 41(1-4), 95-108. 
+72- Brown, E.K. & J.E. Miller (1980), Syntax: A linguistic introduction to sentence structure, Part two: Morphology, London, Hutchinson. 
+73- Browne, W. (1974), On the problem of enclitic placement in Serbo-Croatian, in R. Brecht & C. Chvany (eds.), Slavic Transformational Syntax, Ann Arbor (MI), Department of Slavic Languages and Literatures, 36-52. 
+74- Burstein, J. C. (1993), The Stress and Syntax of Compound Nominals, in "Dissertation Abstracts International", Ann Arbor. 
+75- Burzio, L. (1986), Italian syntax, Boston, Reidel. 
+76- Burzio, L. (2000), Cycles, Non-Derived-Environment-Blocking, and Correspondence, in J. Dekkers, F. van der Leeuw and J. van de Weijer (eds.), Optimality Theory: Syntax, Phonology, and Acquisition. Oxford University Press. 
+77- Bybee, J. (1985), Diagrammatic iconicity in stem-inflection, in Iconicity in syntax, J. Haiman (ed.), Amsterdam, J. Benjamins, 11-47. 
+78- Cabre, T., M.Lorente, M.R. Baya, E. Bernal & R.Estopa, (1997), The Boundaries btween Composition and Syntax: The [N N] Lexical Structure, paper presented at the First Mediterranean Morphology Meeting, Mitilini (Greece). 
+79- Carrier, J. & J. Randall (1989), From conceptual structure to syntax, Cambridge, Harward University, Boston North Eastern University, ms. 
+80- Carstairs McCarthy, A. (1984), Review of E.O. Selkirk (1982), The Syntax of Words (Cambridge (Mass.): MIT Press, 1982), in “Journal of Linguistics", 20, 361-365. 
+81- Carstairs McCarthy, A. (1998), Comments on the paper by Noyer, in S.Lapointe, G., Brentari, Diane K. and Farrell, Patrick M. (eds.), Morphology and Its Relation to Phonology and Syntax. Stanford, CA, CSLI Publications, 286-301. 
+82- Carstairs McCarthy, A. (2000), Paradigm structure conditions in affixal and nonaffixal inflection, in Bittner, A., Bittner, D. and Köpcke, K-M. (eds.), Angemessene Strukturen: Systemorganisation in Phonologie, Morphologie und Syntax, Hildesheim, Olms, 79-89. 
+83- Carstairs-McCarthy, A. (1998), Comments on the paper by Noyer, in S. G. Lapointe et al. (eds.), Morphology and Its Relation to Phonology and Syntax, CSLI, Stanford, 286-301. 
+84- Carstens, V. (1991), The morfology and syntax of determiner phrases in Kiswahili, Ph. D. dissertation, UCLA. 
+85- Cattel, R. (1985), Composite predicates in English, in “Syntax and Semantics", New York, Academic Press, 17. 
+86- Caubet, D. (1993), L’arabe marocain, Tome I: Phonologie et morphosyntaxe, Paris-Louvain, Éditions Peeters. 
+87- Cerny, V. (1971), Some remarks on syntax and morphology of verb in Avar. Archiv Orientalni, 39, 46-56. 
+88- Chapin, P. (1967), On the syntax of word-derivation in English, MITRE Technical Papers, 68, Bedford (MA), MITRE Corporation. 
+89- Chen, M. (1987), The syntax of Xiamen tone sandhi, in Phonology 4: 109-150. 
+90- Chomsky, N. (1965), Aspects of The theory of syntax, Cambridge (Mass.), MIT Press. 
+91- Chomsky, N. (1977), On Wh- Movement, in Culicover et al. (eds.), Formal syntax, New York, Academic Press. 
+92- Churma, D.G. (1983), Jet, fans raider rooters, and the interaction of morphosyntactic processes, in Richardson et al. (eds.), Papers from the parasession on the interplay of phonology, morphology and syntax, Chicago Linguistic Society, 50-62. 
+93- Chvany, C.V. & R.D. Brecht (1980), Morphosyntax in Slavic, Columbus (OH), Slavica Publishers. 
+94- Chvany, C.V. & R.D. Brecht (1980), Morphosyntax: Forms and meaning through a syntactic prism, in C.V. Chvany & R.D. Brecht (eds.), 1-14. 
+95- Clahsen, H., Rothweiler, M. & Woest, A. (1990), Lexikalische Ebenen und morphologische Entwicklung: Eine Untersuchung zum Erwerb des deutschen Pluralsystems im Rahmen der Lexikalischen Morphologie, in M. Rothweiler (ed.), Spracherwerb und Grammatik: Linguistische Untersuchungen zum Erwerb von Syntax und Morphologie, Sonderheft 3, Linguistische Berichte, 105-126. 
+96- Clements, G.N. (1975), Analogical reanalysis of syntax: The case of Ewe tree-grafting, in “Linguistic Inquiry", 6, 3-51. 
+97- Comrie, B. (1976), The syntax of action nominals: A cross-language study, in “Lingua", 40, 177-202. 
+98- Comrie, B. (1981), Language universals and linguistic typology, syntax and morphology, Chicago, University of Chicago Press. 
+99- Corbett G.G. (1978), *Universals in the syntax of cardinal numerals, in “Lingua”, 46(4), 355 368. 
+100- Corbett G.G. (1978), Problems in the Syntax of Slavonic Numerals. Slavonic and East European Review, 56 (1), 1-12. 
+101- Corbett G.G. (1979), The Agreement Hierarchy. Journal of Linguistics, 15 (2), 203-224. [Being reprinted in Francis Katamba (editor) Morphology: Critical Concepts in Linguistics, IV, Morphology and Syntax, London, Routledge.] 
+102- Corbett G.G. (1980), Animacy in Russian and other Slavonic languages: where syntax and semantics fail to match, in Chvany, C.V. and Brecht, R.V. (eds), Morphosyntax in Slavic, Columbus, Ohio, Slavica, 43-61. 
+103- Corbett G.G. (1987), *The morphology/syntax interface: evidence from possessive adjectives in Slavonic, in “Language”, 63 (2), 299-345. 
+104- Corbin, D. (1980), Compétence lexicale et compétence syntaxique, in “ Modèles Linguistiques ”, II, 2, 52-138. 
+105- Corbin, D. (1994), Locutions, composés, unités polylex‚matiques: lexicalisation et mode de construction, Communication au colloque "Les locutions, entre syntaxe, lexique et pragmatique", à paraitre in La locution, entre langue et usage, Fontenay-St-Cloud, E.N.S. editions. 
+106- Corbin, D. (1997), Locutions, composés, unitéspolylexématiques: lexicalisation et mode de construction. Communication au colloque "Les locutions: entre lexique, syntaxe etpragmatique". Saint-Cloud, Novembre 1994, in La locution, entrelangue et usages. Fontenay-St-Cloud, ENS Editions, 55-102. 
+107- Cornu, E. (1997), Correction automatique des erreurs morphologiques et syntaxiques produites à l'écrit en langue seconde, Neuchâtel, University, Diss. 
+108- Corver, N. (1990), The Internal Syntax of the Dutch Extended Adjective Projection, unpublished ms., Tilburg University. 
+109- Dai, John X.-L. (1992), Chinese Morphology and its lnterface with the Syntax, Ph.D. thesis, The Ohio State University, Columbus, OH. 
+110- de Armond, R.C. (1974), Generative semantics versus generative syntax: Verbs and nouns derived from adjectives, in L. Heilmann (ed.), vol. I, 389-397. 
+111- D'Hulst, Y., Coene, M. & Tasmowski, I. (2000), Last Resort Strategies in DP: Article Reduplication in Romanian and French, in V. Motapanyane, (ed.), Comparative Studies in Romanian Syntax, Amsterdam, Elsvier, 135-176. 
+112- Di Sciullo, A.M. & Ralli, A. (1994)*, Theta-role saturation in Greek deverbal compounds, First Int. Workshop on Modern Greek Syntax. 
+113- Di Sciullo, A.M. (1990)*, Modularity and the mapping from the lexicon to the syntax, Universite' du Quebec a Montreal, Probus, 2.3, 257-290. 
+114- Di Sciullo, A.M. (1999)*, Verbal Structures and Variation, in Trevino, E. and J. Lema (eds.), Semantic Issues in Romance Syntax, CILT 173, Amsterdam, Benjamins. 
+115- Dixon, R.M.W . (2000), A typology of causatives: form, syntax and meaning, in Dixon, 
+116- Dobrovie-Sorin, C. (2000), Spec, DP and (In)definiteness Spread: from Romanian Genitives to Hebrew Construct State Nominals, in Motapanyane, V. (ed.), Comparative Studies in Romanian Syntax, Amsterdam, Elsevier. 
+117- Dokulil, M. (1966), Zum wechselseiting Verhaltnis zwischen Wortbildung und Syntax, "Travaux linguistiques de Prague", 1, 215-224, also in L. Lipka & H. Gunter (eds.), 1981, 82-93. 
+118- Drachman, G. (2003), Concord in Syntax and Morphology, in G.Booij, J.De Cesaris, A. Ralli, S.Scalise (eds.), Topics in morphology. Selected Papers from the Third Mediterranean Morphology Meeting, Institut Universitari de Linguistica Aplicada, Universitat Pompeu Fabra 
+119- Dressler, W.U. (1970), Comment décrire la syntaxe des cas en latin?, in “Revue de Philologie ”, 44, 25-36 
+120- Dressler, W.U. (1971), Ueber die rekonstruktion der indogermanischen syntax, "KZ", 85, 5-22. 
+121- Dressler, W.U. (1973), Lateinische Kasussyntax. Ein Bericht zu 1972 publizierten Arbeiten. G. Calboli & H. Pinksters, Kritikon Litterarum 2(1973). 98-104 
+122- Drijkoningen, F. (1992)*, Derivation in syntax, in Aronoff, M. (ed.), Morphology now, State University of New York Press, 48-68. 
+123- Du Bois, J. (1985), Competing Motivations, in Haiman, J. (ed.), Iconicity in Syntax, TSL, Amsterdam: Benjamins, 343-365. 
+124- Eguren, L. (1995), Syntax and morfology in Basque verbal inflection, paper presentatedat the XXI incontro di grammatica generativa, Milan. 
+125- Elson, B. & V. Pickett (1967), An introduction to morphology and syntax, 2nd ed., in “Summer Institute of Linguistics", Santa Ana (CA). 
+126- Embick, D. (1997), Voice and the Interfaces of Syntax, Doctoral dissertation, University of Pennsylvania. 
+127- Embick, D. (1998), Syntax and categories: verbs and participles in the Latin perfect, MIT, ms . 
+128- Embick, D. (1998a), Voice Systems and the Syntax/Morphology Interface, in Harley, H. (ed.), Papers from the UPenn/MIT Roundtable on Argument Structure and Aspect, MITWPL 32, Cambridge, 41-72. 
+129- Embick, D. (1998b), Syntax and Categories: Verbs and Participles in the Latin Perfect, Ms., MIT. 
+130- Embick, D. (2000), Features, syntax, and categories in the Latin Perfect, in “Linguistic Inquiry”, 31, 185-230. 
+131- Emonds, J. (1991)*, Subcategorization and syntax-based Theta-Role Assignment, in “Natural Language and Linguistic Theory", 9, 369-429. 
+132- Emonds, J. (1991)*, The autonomy of the (syntactic) lexicon and syntax: Insertion conditions for derivational and inflectional morphemes in Interdiscipl. approaches to language. Essays in Honor 4 S-Y Kuroda, L. Georgopoulos & R. Ishihara (eds.), Klenner Academic Publishers, Dordrecht, Boston, London 1991, 119-148. 
+133- Eroms, H.W. (1981), Valenz, Kasus und Prapositionen. Untersuchungen zur Syntax und Semantik prapositionaler Konstruktionen in der deutschen Gegenswartssprache, Heidelberg, C. Winter. 
+134- Fabb, N. (1988)*, Doing affixation in the GB syntax, in M. Everaert et al. (eds.), Morphology and modularity: to honour Henk Schultink, Dordrecht, Foris. 
+135- Fabri, R. (1996), The Construct State and the Pseudo-Construct State in Maltese. Rivista di LinguisticaI, 8.1, 229 - 244. (NB: morpho-syntax) 
+136- Fanselow, G. (1981), Zur syntax und semantik der nominalkomposition, Tubingen, Niemeyer. 
+137- Fanselow, G. (1981), Zur Syntax und Semantik der Nominalkomposition, Tübingen, Niemeyer. 
+138- Fanselow, G. (1988), Word syntax and semantic principles, in “Yearbook of Morphology", 1, 95-122. 
+139- Farmer, A. (1980)*, On the interaction of morphology and syntax, Cambridge (Mass.), Ph.D. dissertation, MIT. 
+140- Farmer, A. K. (1884), Modularity in syntax: A study of Japanese and English, Cambridge (Mass.), MIT Press. 
+141- Farmer, A.K. (1985), On the interaction of morphology and syntax, Bloomington (IN), Indiana University Linguistics Club. 
+142- Feng, S. (1995), Prosodic Structure and Prosodically Constrained Syntax in Chinese, Ph.D. thesis, University of Pennsylvania. 
+143- Fisiak, J. (ed.) (1984), Historical syntax, New York, Mouton. 
+144- Flier, M.S. & R.D. Brecht (1985), Issues in Russian morphosyntax, Columbus (OH), Slavica Publishers. 
+145- Foley, W. A. & Van Valin, R. (1984), Functional Syntax and Universal Grammar, Cambridge, Cambridge University Press. 
+146- Foley, W. F. & R.D. van Valin Jr. (1984), Functional syntax and English, Cambridge, Cambridge University Press. 
+147- Fradin, B. (1993)*, Organisation de l'information lexicale et interface lexique / syntaxe dans le domaine verbal, Thèse de doctorat d'Etat, Paris 8, Saint-Denis. Non publiée. 
+148- Fradin, B. (1999), Syntaxe et morphologie, in “Histoire Epistémologie Langage”, 21 (2),7-43. 
+149- Frank, A. & Zaenen, A. (1998), Tense in LFG: Syntax and morphology, Xerox Research Centre Europe, ms. 
+150- Gaeta, L. (2000), Wege des natürlichen Sprachwandels: Die germanischen Präterito-Präsentia, in Andreas Bittner, Dagmar Bittner & Klaus-Michael Köpcke (eds.), Angemessene Strukturen: Systemorganisation in Phonologie, Morphologie und Syntax, Hildesheim, Olms, 207-222. 
+151- Giorgi, A. & Pianesi, F. (1991)*, Towards a syntax of temporal representations, in “Probus”, 3.2, 187-213. 
+152- Giorgi, A. & Pianesi, F. (1995)*, From semantics to morphosyntax: the case of the imperfect, in Bertinetto, P.M., Bianchi, V., Higginbotham, J. & Squartini, M. (eds.), Temporal Reference, Aspect and Actionality, Vol.1, Semantic and Syntactic Perspectives, Rosenberg&Sellier. 
+153- Giorgi, A. & Pianesi, F. (1997), Tense and Aspect: From semantics to morphosyntax, New York, Oxford University Press. Reviewed by C. Tenny, “Language” 76 (1), 2000. 
+154- Giorgi, A. (1989)*, Null Pronominals within NPs and the Syntax of DPs, in “Probus”, 1 (2), 181-209. 
+155- Giusti, G. (1997), The Categorial Status Of Determiners, in L. Haegeman (ed.), The New Comparative Syntax, Cambridge, Cambridge University Press, 94- 113. 
+156- Givon, T. (1971), Historical syntax and synchronic morphology: An archaeologist's field trip, in “Chicago Linguistic Society", 7, 394-415. 
+157- Golston, C. (1995), Syntax Outranks Phonology: Evidence from Ancient Greek, in “Phonology”, 12, 343-368. 
+158- Goodall, G. (1984), Parallel structures in syntax, Ph.D. dissertation, UCSD. 
+159- Gordon, L. (1986), Maricopa morphology and syntax, University of California Publications in “Linguistics”, 108, Berkeley, University of California Press. 
+160- Grice, P. (1975), Logic and conversation, in Cole P. & J. Morgan (eds.), Syntax and semantics, 3: Speech Acts, 41-58, New York, Academic Press. 
+161- Gruber, J. (1976), Lexical structures in syntax and semantics, Amsterdam, North-Holland. 
+162- Guéron, J. & T. Hoekstra (1988), Les chanes-T et les verbes auxilieres, in Booij G. & A. Hulk (eds.), Lexique et syntaxe en grammaire generative, in “Lexique", 7, 61-86, Villeneuve d'Ascq, C‚dex, Presses Universitaires de Lille. 
+163- Haegeman, L. (1994), Review Article: The Syntax of Norwegian Passive Constructions, in “Nordic Journal of Linguistics", 17 (1), 79-89. 
+164- Haider, H. (1993), Deutsche Syntax – generativ, Tübingen, Narr. (Tübinger Beiträgezur Linguistik 325) 
+165- Haiman, J. (ed.) (1985), Iconocity in Syntax, Typological studies in Language, 6, Amsterdam-Philadelphia, Benjamins. 
+166- Hale, K. (1989)*, The syntax of lexical word formation, in Carlson, R. et al. (eds.), Proceedings of the Fourth Meeting of the Pacific Linguistics Conference, Dep. of Linguistics, University of Oregon, Eugene, 190-217. 
+167- Hall, R.A. (1984), Freedom, bondage, and the morphology/syntax distinction, in A. Manning, P. Martin & K. McCalla (eds.), 193-197. 
+168- Harris, A.C. & Campbell, L. (1995), Historical Syntax in Cross-Linguistic Perspective, Cambridge, Cambridge University Press. 
+169- Harris, J. (1994), The Syntax-phonology mapping in Catalan and Spanish clitics, in Carnie, A. & Harley, H. (eds.), Papers on phonology and morphology, MIT Working Papers in Linguistics 21, Cambridge, 321-353. 
+170- Harris, J. (1996), The syntax and morphology of Class Marker suppression in Spanish, in Karen Zagona (ed.), Grammatical Theory and Romance Languages, John Benjamins, Amsterdam, 99-122. 
+171- Harris, J. (1998a), Spanish imperatives: syntax meets morphology, in Journal of Linguistics 34, 27-52. 
+172- Harris, J.W. (????)*, The Syntax-Phonology mapping in Catalan and Spanish Clitics, 1-40, ms. 
+173- Haspelmath, M. (1999), Explaining article-possessor complementarity: Economic motivation in noun phrase syntax, “Language” 75 (2), 227-243. 
+174- Hayes, B. (1990), Precompiled Phrasal Phonology, in S. Inkelas & D. Zee (eds.), The Phonology-Syntax Connection, Chicago, University of Chicago Press. 
+175- Heath, J. (1976), Ergative/accusative typologies in morphology and syntax, in R.M.W. Dixon (ed.), 599-611. 
+176- Helbig, A. (1969), Zum Verhaltnis von Wortbildung und Syntax, in “Deutsch als Fremdsprache", 6, 281-291. 
+177- Hemon, R. (1975), A historical morphology and syntax of Breton, "Medieval and Modern Breton Series", 3, Dublin, Dublin Institute of Advanced Studies. 
+178- Himmelmann, N. P. (1987), Morphosyntax und Morphologie, Die Ausrichtungsaffixe im Tagalog, München, Wilhelm Fink Verlag. 
+179- Hodge, C. (1969), Morphology and syntax, in "Linguistics today", A.A. Hill (ed.), New York, Basic Books, 30-39. 
+180- Hoeksema, J. (1988), Head-types in morpho-syntax, in “Yearbook of Morphology", 1, 123-138. 
+181- Hoekstra, J. (1997), The Syntax of Infinitives in Frisian, PhD dissertation, University of Groningen. 
+182- Hoffman, M. (1991), The Syntax of Argument-Structure-Changing Morphology, MIT Doctoral Dissertation. 
+183- Hofmann, J.B. & A. Szantyr (1972), Lateinische syntax und stilistik, vol. 2 of M. Leumann, J.B. Hofmann & A. Szantyr, Lateinische grammatik, Munich, Bech. 
+184- Holmberg, A. (1984), On certain clitic-like elements in Swedish, "Working Papers in Scandinavian Syntax", 13, Trondheim, Linguistic Institute, Trodheim University. 
+185- Holtus,G. (1985), Affirmation und Negation: Beobachtungen zu Syntax und Lexik des gesprochenen und des geschriebenen Italienisch, in Holtus G. & E. Radtke (eds.), "Gesprochenes Italienisch in Geschichte und Gegenwart", Tunbingen, Narr, 225-235. 
+186- Hopper, P.J. & Thompson, S.A (1982), Studies in transitivity, in “Syntax and Semantics", New York, Academic Press, 15. 
+187- Hopper, P.J. & Thompson, S.A. (1985), The iconocity of the universal category "noun" and "verb", J. Haiman (ed.), " Iconocity in syntax", 151-86. 
+188- Hopper, P.J. (1979), Aspect and foregrounding in discourse, in Discourse and syntax, in T. Givon (ed.), Syntax and semantics, New York, Academic Press, 12, 213-241. 
+189- Horn, L.R. (1978), Some aspects of negation, in Greeberg J.H. & C.H. Fergurson & E. A. Moravcsik (eds.), Syntax, Stanford: Stanford University Press, 4, 127-210. 
+190- Hudson, R. (1973), An item-and-paradigm approach to Beja syntax and morphology, in “Foundation of Language", 9, 504-548. 
+191- Hudson, R. (1992), Raising in syntax, semantics and cognition, in Roca (ed.) (1992), 175-198. 
+192- Hust, J.R. (1977), The syntax of the unpassive constuction in English, in “Linguistic Analysis", 3, 31-64. 
+193- Inkelas, S. & D. Zee (eds.) (1990), The Phonology-Syntax Interface, Chicago, University of Chicago Press. 
+194- Inkelas, S. & Orgun, C.O. (1998), Level non-ordering in recursive morphology: Evidence from Turkish, in S. Lapointe et al. (eds.), Morphology and its Relation to Phonology and Syntax, Stanford, CSLI, 360-92. 
+195- Jackendoff, R. (1981)*, X Syntax: A study of phrase structure, Cambridge (Mass.), MIT Press. 
+196- Jacobson, P. & P. Neubauer (1974), Extraposition rules and the cycle, in Fillmore, C.G. Lakoff & R. Lakoff (eds.), "Berkeley Studies in Syntax and Semantics", vol. I, Berkeley, Dept. of Linguistics and Institute of Human Learning, University of California. 
+197- Jaeggli, O. (1979), On some phonologically null elements in syntax, Ph.D. dissertation, Cambridge (Mass.), MIT Press. 
+198- Jaeggli, O. (1982), Topics in Romance Syntax, Dordreeht: Foris. 
+199- Jaeggli, O. (1986), Three Issues in the Theory of Clitics: Case, Doubled NPs and Extraction, in Borer, H. (ed), “The Syntax of Pronominal Clitics. Syntax and Semantics 19”, New York: Academic Press, 15-42. 
+200- Jäger, G. (1999), Optimal syntax and optimal semantics, Paper presented at the DIP Colloquium, University of Amsterdam. 
+201- Janda, R. (1981), A case of liberation from morphology into syntax: The fate of the English genitive marker (es),in Johns, B. & D. Strong (eds.), Syntactic Change, in “Natural Language Studies", Department of Linguistics, University of Michigan, 25, 59-114. 
+202- Janda, R. (1984), Morphemes aren't something that grows on trees: Morphology as More the Phonology than the Syntax of Words, in “Chicago Linguistic Society", 19 Parasession (Interplay), 79-95. 
+203- Janda, R. (1998), Comments on the Paper by Perlmutter, in S. Lapointe, D. Brentari, and P. Farrell (eds.), Morphology and its Relation to Phonology and Syntax, Stanford (CA), CSLI Publications. 
+204- Janis, W.D. (1992), Morphosyntax of AS L verb phrase, Unpublished PhD dissertation, State University NY at Buffalo. 
+205- Jespersen, O. (1937), Analytic syntax, (with Introduction by J. McCawley), Chicago, University of Chicago Press. 
+206- Johnson, K. & S. Vikner (1994), The Position of the Verb in Scandinavian Infinitives: in Vo or in C° but not in Io, in “Working Papers in Scandinavian Syntax”, 53, 61-84. 
+207- Josefsson,G. (1998), Minimal Words in a Minimal Syntax, Amsterdam: John Benjamins. 
+208- Joseph, B. and Smirniotopoulos, J. C. (1993), The Morphosyntax of the Modern Greek Verb as Morphology and not Syntax, in “Linguistic Inquiry”, 24, 388-98. 
+209- Kaisse, E. (1985), Connected speech: the interaction of syntax and phonology, New York, Academic Press. 
+210- Kanerva, J. M. (1987)*, Morphological integrity and syntax: the evidence from Finnish possessive suffixes, in “Language", 63, 498-521. 
+211- Kanerva, J. M. (1987), Morphological integrity and syntax: The evidence from Finnish possessive suffixes, in “Language”, 63(3), 498-521. 
+212- Karlsson, F. (1985), Computational morphosyntax, Publications No. 13, Helsinki, Department of General Linguistics, University of Helsinki. 
+213- Karolak, S. (1981-82), Interpretation semantico-syntaxique des mots derives, in “Makedonski Jazik", 32-33, 317-331. 
+214- Karolak, S. (1984), Sur la dependance entre la formalisation des predicats et leurs exigences syntaxiques, in “Revue des Etudes Slaves", 56, 189-197. 
+215- Karolak, S. (1986), Derivation syntaxique et adjectivation en russe, in IV Colloque de Linguistique Russe, Toulousse, 18, 19, 20, mai 1984, Paris-Toulouse, 235-245. 
+216- Kastovsky, D. (1974), Introduction, in Hans Marchand, Studies in syntax and word-formation. Selected articles. On the occasion of his 65th birthday on October 1st, 1972, edited by Dieter Kastovsky. (Internationale Bibliothek für allgemeine Linguistik 18), München, Fink, 10-22. 
+217- Kastovsky, D. (1974), Studies in syntax and word-formation; selected articles by Hans Marchand, Munich, Wilhelm Fink. 
+218- Kastovsky, D. (1976), Word-formation, or: At the crossroads of morphology, syntax, semantics, and the lexicon, L.A.U.T. 
+219- Kastovsky, D. (1977)*, Word-formation, or: at the crossroads of morphology, syntax, semantics and the lexicon, in “Folia Linguistica", 10, 1-33. 
+220- Kastovsky, D. (1981), Interaction of syntax and the lexicon: lexical converses, J. Esser & A. Hubler (eds.), Feistschrift Vilem Fried, Tubingen, Narr, to appear. 
+221- Kayne, R. (1969), The transformational cycle in French syntax, Ph.D. dissertation, MIT. 
+222- Kayne, R. (1975), French syntax, Cambridge (Mass.), MIT Press. 
+223- Kayne, R. (1995), The Antysymmetry of syntax, Cambridge Mass., MIT Press. 
+224- Kayne, R.A. 1994. The Antisymmetry of Syntax. Cambridge (Mass.), MIT Press. 
+225- Kerleroux, F. (1992), Il est d'un élégant! et d'un calme! – Un phénomène de distorsion entre l'appartenance catégorielle des termes et l'étiquette des positions syntaxiques", BULAG, n° 17, Bulletin de linguistique appliquée et générale de l'Université de Besançon, 79-116. 
+226- Kerleroux, F. (1995), Y a-t-il un centre et une périphérie dans l'espace de la grammaire ?, in J. Guéron, ed. : Rencontres : Etudes de syntaxe et de morphologie, Paris X- Nanterre, 111-146. 
+227- Kerleroux, F. (1996), La coupure invisible - Etudes de syntaxe et de morphologie, (collection Sens et Structure, dirigée par A-M. Berthonneau & D. Corbin), Villeneuve d'Ascq, Presses Universitaires du Septentrion. 
+228- Kerleroux, F.(1992), Un hapax syntaxique est-il possible: sur La ferme!?, in “Cahiers de poétique comparée”, 20, INALCO, 27-39. 
+229- Kiefer, F. (1997), Argument satisfaction in compounds and in syntax, paper presented at the First Mediterranean Morphology Meeting, Mitilini (Greece). 
+230- Kiparsky, P (????)*, The role of syntax and the lexicon in phonology, ms. 
+231- Kiparsky, P. (????)*, Morphosyntax, 1-19, ms. 
+232- Kitagawa, Y. (1987), Redoing reduplication: a preliminary sketch, in “Syntax and Semantics", 20, 71-106. 
+233- Klavans, J. (1985), The indipendence of syntax and phonology in cliticization, in “Language", 61, 95-120. 
+234- Koenig, J.-P. (1994), Lexical Underspecification and the Syntax/Semantics Interface, PhD thesis, UC Berkeley. 
+235- Koktova, E. (1993), Review of Simpson, J., Warlpiri Morpho-Syntax: A Lexicalist Approach, (see LLBA 26/1, 9200974), in “Prague Bulletin of Mathematical Linguistics", 59 (60), 143-145. 
+236- Kolliakou, D. (1995), Definites and Possessives in Modem Greek: an HPSG Syntax for Noun Phrases, PhD Dissertation, University of Edinburgh. 
+237- Koopman, H. (1983), The syntax of verbs, Dordrecht, Foris. 
+238- Koopman, H. (1984), The syntax of verbs: from verb movement in the Kru language to universal grammar, Dordrecht, Foris. 
+239- Kornfel L. & Saab A.L. (2003), Morphology and Syntax: prepositional Prefixes in Spanish, in G.Booij, J.De Cesaris, A. Ralli, S.Scalise (eds.), Topics in morphology. Selected Papers from the Third Mediterranean Morphology Meeting, Institut Universitari de Linguistica Aplicada, Universitat Pompeu Fabra 
+240- Kuno, S. (1987), Functional syntax: anaphora, discourse and empathy, Chicago, Chicago University Press. 
+241- Kurylowicz, J. (1936), Dérivation lexicale et derivation syntaxique; contribution à la theorie des parties du discours, in “Bulletin de la Societe' de Linguistique de Paris", 37, 79-92. 
+242- Kurzova, H. (1986), Typologie und die Rekonstruktion der indogermanischen Morphosyntax, in “Folia Linguistica", 20, 49-80. 
+243- Laca, B. (1998), Morphologie lexicale, morpho-syntaxe et le probleme des bases supra lexematiques: Le Cas de l'espagnol; Festschrift zum 60 Geburtstag von Harald Weydt 233-44, in Harden, T. & Hentschel, E. (eds.), Particulae Particularum, Tuebingen, Germany: Stauffenburg. 
+244- Lakoff, G. (1970), Irregularity in syntax, New York, Reinhart and Winston. 
+245- Lapointe S.G., Brentari D.K. & Farrell P.M. Eds. (1998), Morphology and its relation to phonology and syntax, Stanford, CSLI Publications. Reviewed by M. Maxwell, “Language”, 76 (1), 2000. 
+246- Lapointe, S. (1983), A comparison of two recent theories of agreement, in Richardson et al. (eds.), Papers from the Parasession on the Interplay of Phonology, Morphology and Syntax, "Chicago Linguistic Society", 122-134. 
+247- Lapointe, S. (1993), Dual Lexical Categories and the Syntax of Mixed Category Phrases, in Kathol, A. and Bernstein, M. (eds), “Proceedings of the East Coast States Conference on Linguistics 1993”, 199-210. 
+248- Lapointe, S. and Sells, P. (1997), Separating Syntax and Phonology in Optimality Theory: The Case of Suppletive Allomorphy in French, University of California, Davis, and Stanford University,ms. 
+249- Larson, R.K.(2000), Temporal Modification in Nominals. Handout of paper presented at the International Round Table `The Syntax of Tense and Aspect', Paris, 15-18 November 2000 
+250- Leffel, K.A.G. & Miller, D.G. (1987), Syntax and the formula, in “Oral Tradition", to appear. 
+251- Levi, J. (1975), The syntax and semantics of nonpredicatings adjectives in English, unp. doctoral Dissertation, University of Chicago, distributed by IULC. 
+252- Levi, J. (1976), A semantic analysis of Hebrew compound nominals, in Cole, P. (ed.), Studies in Modern Hebrew Syntax and Semantics: a Transformational-Generative Approach, Amsterdam, NorthHolland, 9-55. 
+253- Levi, J. (1978), The syntax and semantics of complex nominals, New York, Academic Press. 
+254- Levin B. & Rappaport, M. (1995), Unaccusativity: at the syntax-lexical semantics interface, Cambridge Mass., MIT Press. 
+255- Lieber, R. (1988)*, Phrasal compounds in English and the morphology-syntax interface, in "Chicago Linguistic Society", 24:2, 202-222. 
+256- Lieber, R. (1998), The Suffix –ize in English: Implications for Morphology, in Steven Lapointe, Brentari, D. and PatrickFarrel (eds.), Morphology and its Relation to Phonology and Syntax, Stanford, CA, CSLI, 12-33. 
+257- Lieber, R. (2001), Compound interpretation is not a matter of syntax, paper presented at the III Mediterranean Morphology Meeting, Barcelona. 
+258- Lieber, R. (2003), Compound Interpretation: Lexical Semantics, Not Syntax, in G.Booij, J.De Cesaris, A. Ralli, S.Scalise (eds.), Topics in morphology. Selected Papers from the Third Mediterranean Morphology Meeting, Institut Universitari de Linguistica Aplicada, Universitat Pompeu Fabra 
+259- Lightfoot, D. (1979), Principles of diachronic syntax, Cambridge, Cambridge University Press. 
+260- Lin, Huei-ling (1998), The Syntax-Morphology Interface of Verb-Complement Compounds in Mandarin Chinese, in "Dissertation Abstracts International, Section A: The Humanities and Social Sciences”. 
+261- Little, G.D. (1976), Does word order in noun compounding reflect sentential syntax?, in P.A. Reich (ed.), 249-254. 
+262- Longobardi, G. (1996)*, The syntax of n-raising: a minimalist approach, ms, 2-18.. 
+263- Luis, A. R. (2001), Review of Lunella Mereu (ed.), Boundaries of morphology and syntax, in “Yearbook of Morphology”, 2000. 
+264- Makino, S. (1976), Nominal compounds, in Syntax and Semantics, in M. Shibatani (ed.), Japanese generative grammar, New York, Academic Press, 5, 483-498. 
+265- Manzini, M.R. & Savoia, L.M. (????)*, The syntax of middle-reflexive and object clitics: a case of parametrization in arbëresh dialects, in “Studi in onore di Luigi Marlekaj”. 
+266- Manzini, M.R. (1998)*, A Minimalist Theory of Weak Islands, in “Syntax and Semantics”, vol.29, The Limits of Syntax, Academic Press. 
+267- Marantz, A. (1997a), No escape from syntax: Don't try morphological analysis in the privacy of your own Lexicon, in Alexis Dimitriadis et.al. (eds.), Proceedings of the 21st Annual Penn Linguistics Colloquium: Penn Working Papers in Linguistics, 4, 2, 201-225. 
+268- Marchand, H. (1963), On content as a criterion of derivational relationship with backderived words" , in “Indogermanische forschungen", 68, 170-175, Reprinted in Marchand, 1974, "Studies in syntax and word-formation", selected articles by Hans Marchand, Ed. by D. Kastowsky, Munich, 218-223. 
+269- Marchand, H. (1964), A set of criteria for the establishing of derivational relationship between words unmarked by derivational morphemes, in D.Kastovsky (ed.), "Studies in syntax and word-formation", selected articles by Hans Marchand, Munchen, W. Fink, 242-252. 
+270- Martin, E. (1984), Icelandic long reflexivization and tense-connectedness, in “Working Papers in Scandinavian Syntax", 12. 
+271- McCawley, J.D. (1971), Prelexical syntax, "Monograph Series on Language and Linguistics", Georgetown University, 24, 19-33. 
+272- McCawley, J.D. (1976), Remarks on what can cause what, in Shibatani, M. (ed.), "Syntax and Semantics", 6, the Grammar of Causative Construction, New York, Academic Press, 117-129. 
+273- McCloskey, J. & Hale, K. (1983)*, The syntax of inflection in Modern Irish, in Sells, P. and C. Jones (eds.), Proceedings of ALNE 13/NELS 13 1983 (Papers presented at the 13th Annual Meeting of North Eastern Linguistic Society held at Université du Quebec a Montreal, 5-7/11/1982), 
+274- McCloskey, J. & Hale, K. (1984), On the syntax of person-number inflection in Modern Irish, in “Natural Language and Linguistic Theory", 1, 487-533. 
+275- McConnell-Ginet, S. (1979), On the Deep and Surface Adjective Good, in L. Waugh and F. van Coetsem (eds.), Contributions to Grammatical Studies Semantics and Syntax, Leiden, E.J. Brill, 132-150. 
+276- McGinnis, M. (1995), Fission as feature-movement, in Robert Pensalfini & Hiroyuki Ura (eds.), MITWPL 27: Papers on Minimalist Syntax, 165-187. 
+277- McGinnis, M. (1996), Two kinds of blocking, in Hee-Don Ahn, Myung-Yoon Kang, Young-Suck Kim & Sookhee Lee (eds.), Morphosyntax in Generative Grammar: Proceedings of the 1996 Seoul International Conference on Generative Grammar, Hankuk Publishing Co., Seoul, 357-368. 
+278- McGinnis, M. (1998), Case and locality in L-Syntax: Evidence from Georgian, in Heidi Harley (ed.), Papers from The UPenn/MIT Roundtable on Argument Structure and Aspect: MITWPL 32, Cambridge, 139-158. 
+279- McIntosh, M. (1985), Fulfulde syntax and verbal morphology, London, Kegan Paul. 
+280- McIntyre, J.-A. (1998), Verbal Compounds in Hausa: Remarks on Phonology, Morphology and Internal Syntax, in "Afrika und Ubersee: Sprachen Kulturen", Hamburg, Germany, 81(1), 87-111. 
+281- Meier Brugger, M. (1993), Review of Duhoux, Y., Le Verbe grec ancien. Elements de morphologie et de syntaxe historiques, in “Historische Sprachforschung", 106 (2), 312. 
+282- Mereu, L. (eds.), (1999), Boundaries of morphology and syntax, Amsterdam, Benjamins. 
+283- Merrifield, W.R. et al. (1967), Laboratory manual for morphology and syntax, Santa Ana (CA), Summer institute of linguistics. 
+284- Miller, P.H. & A.L. Halpern (1993), English Possessives and the Syntax of Morphological Features, in Stvan, L.S. et al (eds.), Flsm III: Papers from the third annual meeting of the formal linguistics society of midamerica, Bloomington, 219-234. 
+285- Miller, P.H., G.K. Pullum & A.M. Zwicky (1992)*, Le principe d'inaccesibilite' de la phonologie par la syntaxe: trois contre-exemples apparents en français, in Linguisticae Investigationes, XVI:2. 
+286- Monaster-Ramer, A. (1983), The soft former underbelly of theoretical syntax, in “Chicago Linguistic Society", 10, 256-62. 
+287- Moravcsik, E.A. (1978), Agreement, in J.H. Greenberg (ed.), Universals of Human Language, vol. IV, "Syntax", 331-374, Stanford, Stanford University Press. 
+288- Neeleman, A. and Weerman, F. (1993), The Balance between Syntax and Morphology: Dutch Particles and Resultatives, in “Natural Language and Linguistic Theory 11”, 433-475. 
+289- Neeleman, W. (1993), The balance between syntax and morphology. Dutch particles and resultatives, in “Natural language and linguistic theory", 433-475. 
+290- Newmeyer, F.J. (1976), The precyclic nature of predicate raising, in Shibatani, M. (ed.), Syntax and Semantics, 6, the Grammar of Causative Constructions, New York, Academic Press, 131-163. 
+291- Nkemnji, M. (1994), Aspects of the Morpho-Syntax of Nchufie Nominals, in “UCLA Occasional Papers in Linguistics", 14, 57-77. 
+292- Noyer, R. (1998), Impoverishment theory and morphosyntactic markedness, in Steve Lapointe, Diane K. Brentari, and Patrick Farrell (eds.), Morphology and its relation to phonology and syntax, CSLI, Stanford, 264-285. 
+293- Oh, Y.O. (1985), Wortsyntax und semantik der nominalisierungen im gegenwartsdeutsch, Gorre, Konstanz. 
+294- Panagl, O. (1977), Zum Verhaltnis von Agens und Instrument in Wortbildung, Syntax und Pragmatik, in “Wiener Linguistische Gazette", 16, 3-17. 
+295- Payne, D.L. (1986), Derivation, internal syntax, external syntax in Yagua, Paper given at the 15th UWM Linguistic Symposium, April, Milwaukee (Wisconsin). 
+296- Payne, T. (1997), Describing morphosyntax: A guide for field linguists, Cambridge, Cambridge University Press, “Language” 75 (1), 1999. 
+297- Payne, T.E. (1997), Describing morphosyntax: A guide for field linguists, Cambridge, Cambrige University Press. Reviewed by M. Klamer, “Lingua” 110 (2),2000. 
+298- Pesetsky, D. (1995), Zero Syntax: experiencers and cascades, Cambridge, MIT Press. 
+299- PhilippakiWarburton I. & V. Spyropoulos (1997), On the Boundaries of Inflection and Syntax, paper presented at the First Mediterranean Morphology Meeting, Mitilini (Greece). 
+300- Philippaki-Warburton, I. & Spyropoulos, V. (1997)*, On the boundaries of Inflection and Syntax, 1st Mediterranean Conference of Morphology (Mytilene, Greece, Sept. 19-211997), ms., 1-49. 
+301- Philippaki-Warburton, I. & Spyropoulos, V. (1999)*, On the boundaries of Inflection and Syntax, in Booij, G. & J. van Marle (eds.), The Yearbook of Morphology (1998), Kluwer, 45-72. 
+302- Philippaki-Warburton, I. (1996), Functional Heads and Modern Greek Syntax, Paper presented at the GLOW Workshop on Current Issues in Modern Greek Syntax, Athens. 
+303- Pierce, P. A. (2001), On Merging Morphology and Syntax in Romance, in Arbor, A. "Dissertation Abstracts International, 
+304- Pollard, C. & I.A. Sag (1987), Information-based syntax and semantics, vol. I: Fundamentals, Center for the study of language and information, Stanford, Stanford University. 
+305- Pranka, P. (1983), Syntax and word formation, tesi Ph.D. MIT. 
+306- Price, G. (1986), Aspects de l'histoire de la n‚gation en français, in “Morphosyntaxe des langues romanes", Aix-en-Provence. 
+307- Pullum, G.K. & A.M. Zwicky (1988), The syntax-phonology interface, in Newmeyer, F. (ed.), "Linguistics: the Cambridge Survey" (1988), Cambridge, University Press, 1, 255-80. 
+308- Radford, A. (1989), The Syntax of Attributive Adjectives in English and the Problems of Inheritance in J.Payne (ed), Empirical Approaches to Language Typology. 
+309- Ralli, A. (1998), ?orphology-Syntax Interface: A/N Compounds versus A/N Constructs in Modern Greek, in “Yearbook of Morphology”, 243-264, ( with Melita Stavrou). 
+310- Ralli, A. (1999), Theta-Role Saturation in Greek Compounds, with A.M. Di Sciullo, in A. Alexiadou, G. Horrocks and M. Stavrou (eds.), Studies of Modern Greek Generative Syntax, Dordrecht, Kluwer, 185-200. 
+311- Rappaport, M. & Levin, B. (1988), What to do with Theta Roles, in W. Wilkins (ed.), in “Syntax and semantics", 21, 7-36. 
+312- Rappaport, M. & Levin, B. (1989), -er nominals: implications for the theory of argument structure, in E. Wehrli & T. Stowell (eds.), Syntax and the lexicon, in “Syntax and Sematics", 24. 
+313- Rappaport, M., B. Levin & M. Laughren (1988), Niveaux de repr‚sentation lexicale, in Booij G. & A. Hulk (eds.), Lexique et syntaxe en grammaire generative, in “Lexique", 7, 13-32. 
+314- Richardson, J.F. & M. Marks & A. Chukerman (eds.) (1983), Papers from the parasession on the interplay of phonology, morphology and syntax, in “Chicago Linguistic Society". 
+315- Rivero, M. L. (1992), Adverb Incorporation and the Syntax of Adverbs in Modern Greek, in "Linguistics and Philosophy: An International Journal", Dordrecht, Netherlands, 15(3), 289-331. 
+316- Rizzi, L. (1982), Issues in Italian Syntax, Dordrecht: Foris. 
+317- Roeper, T. (1983), Implicit semantic roles in the lexicon and syntax, Amherst, University of Massachusetts, ms. 
+318- Roeper, T. (1987)*, The syntax of compound reference, XIV Int. Congress of Linguists, Berlin, August 10-15, 1987, ms., and in “Linguistische Studien", 179, 114-156. 
+319- Roeper, T. (1988), Compound syntax and head mouvement, in “Yearbook of Morphology", 1, 187-228. 
+320- Ronvezus, C. (1993), Review of Gardes-Tamine, J., La Grammaire, V. 1: phonologie, morphologie, lexicologie; V. 2: syntaxe "Français Moderne", 61: 1, 61-62. 
+321- Ross, J. (1967), Contraints on variables in syntax, Ph.D. dissertation, MIT. 
+322- Ruwet, N. (1972), Theorie syntaxique et syntaxe du Français, Paris, Editions du Seuil. 
+323- Sadock, J. (1983), The necessary overlapping of grammatical components, in Richardson et al. 1983, Papers from the Parasession on the Interplay of Phonology, Morphology and Syntax, in “Chicago Linguistic Society", 198-221. 
+324- Sadock, J. (1991), Autolexical syntax: A theory of parallel grammatical representations, University of Chicago Press, Chicago. 
+325- Sadock, J.M. (1985)*, Autolexical syntax: a proposal for the treatment of noun incorporation and similar phenomena, in "Natural Language and Linguistic Theory", 3, 379-439. 
+326- Saito, M. (1983), Comments on the papers on generative syntax, in Otsu, Y. et al. (eds.), Generative Grammar and Language Acquisition, Tokyo, Editorial Commitee. 
+327- Saltarelli, M. (1988)*, How syntax becomes morphology, Third International Morphology Meeting, Krems. 
+328- Saunders, R. & Davis, P.W. (1975), The internal syntax of lexical suffixes in Bella Coola, in “International Journal of American Linguistics", 41, 106-113. 
+329- Scalise, S. (1999), Compounding: Morphology and/or Syntax?, in L.Mereu (ed.), Boundaries of Morphology and Syntax, Benjamins, 31-48. (with A.Bisetto). 
+330- Scalise, S. (2000)*, Complement selection in morphology and syntax, Atti del 8th International Morphology Meeting, Budapest, Giugno 1998, in “Acta Linguistica Hungarica”, 47(1-4), 24-45, (with A.Bisetto). 
+331- Schaeffer, J. (1993), Dutch Nominal Compounds and the Innateness of Level-Ordering, in Beghelli, F. & Kural, M. (eds.), Recent Papers in Syntax, Semantics, & Computational Linguistics, Los Angeles, Dept. of Linguistics., Univewrsity. of California, Los Angeles, 65-86. 
+332- Scheurweghs, G. (1963-64), Analytical bibliography of writings on Modern English morphology and syntax, 1877-1960. Part 1: Periodical literature and miscellanies of the United States and Western and Nothern Europe; Part 2: Studies in book form, Louvain, University of Louvain. 
+333- Schuetze, C. (1994), Serbo-Croatian second position clitic placement and the phonology-syntax interface, in Andrew Carnie, Heidi Harley and Tony Bures (eds.), Papers on Phonology and Morphology: MITWPL 21, Cambridge, 373-473. 
+334- Schultink, H. (1988), Some remarks on the relations between morphology and syntax in Twentieth-Century Linguistics, in M. Everaert et al. (eds.), Morphology and modularity: in honour of Henk Schultink, Dordrecht, Foris, 1-8. 
+335- Schutze, C.T. (1994), Serbo-Croatian Second Position Clitic Placement and the Phonology-Syntax Interface, in “MIT Working Papers in Linguistics", 21, 373-473. 
+336- Schwink, F.W. (1993), Review of Suzuki, S., The Morphosyntax of Detransitive Suffixes -(Thorn)- and -n- in Gothic: A Synchronic and Diachronic Study, in “Historische Sprachforschung", 106 (2), 318-319. 
+337- Selkirk, E. (1977), Some remarks on noun phrase structure, in Culicover, P., T. Wasow & A. Akmajian (eds.), "Formal Syntax", New York, Academic Press, 285-316. 
+338- Selkirk, E. (1982)*, The syntax of words, Cambridge (Mass.), MIT Press. 
+339- Selkirk, E. (1984), Phonology and syntax: The relation between sound and structure, Cambridge (Mass.), MIT Press. 
+340- Selkirk, E. (1996), The Prosodic structure of function words, in James L. Morgan and Katherine Demuth (eds.), Signal to syntax: Bootstrapping from speech to grammar in early acquisition, Lawrence Erlbaum, Mahwah, NJ, 187-213. 
+341- Shibatani, M. & Kageyama, T. (1988), Readjustment and Compound Formation, , in Poser, W. J. (ed.) Papers from the Second International Workshop on Japanese Syntax, Stanford, Center for Study of Lang. & Information, 193-235. 
+342- Shibatani, M. (1976) (ed.), The grammar of causative constructions, "Syntax and Semantics", 6, New York, Academic Press. 
+343- Shimamura, R. (1983), Backformation of English compound verbs, in Richardson et al., 1983, Papers from the Parasession on the Interplay of Phonology, Morphology and Syntax, in “Chicago Linguistic Society", 271-82. 
+344- Siegel, D. (1973), Non-sources for un-passives, in Kimball, J. (ed.), "Syntax and Semantics II", New York, Seminar Press. 
+345- Siloni, T. (1997), Event nominals and the construct state, in Haegeman, L. (eds.), The new comparative syntax, London, Longman, 165-88. 
+346- Simpson, J. (1983)*, Discontinuous verbs and the interaction of morphology and syntax, in "West Coast Conference on Formal Linguistics", 2, 275-86 
+347- Simpson, J. (1983), Aspects of Warlpiri morphology and syntax, Unpublished Ph.D. dissertation, MIT. 
+348- Simpson, J. (1991), Warlpiri Morpho-Syntax: A lexicalist Approach, Dordrecht: Kluwer Academic Publishers. 
+349- Smirniotopoulos, J.C. (1993), The morphosyntax of the Modern Greek verb as morphology and not syntax, in “Linguistic Inquiry", 24, 388-398. 
+350- Smirniotopoulos, Jane-C. & Joseph, Brian-D. (1998), Syntax versus the Lexicon: Incorporation and Compounding in Modern Greek, in "Journal of Linguistics", 447-88. 
+351- Smith Lock, K.M. (1993), Morphological Analysis and the Acquisition of Morphology and Syntax in Specifically-Language-Impaired Children, "Haskins Laboratories Status Report on Speech Research", 114, 113-137. 
+352- Spencer, A. & L.Sadler (1999), Syntax as an exponent of morphological features, paper presented at the II Mediterranean Morphology Meeting, Malta. 
+353- Sproat, R. (????)*, Syntax and semantics of productive deverbal morphology, 101-253. 
+354- Steinitz, R. (1969), Adverbialsyntax, Berlin. 
+355- Stiebels, B. & D.Wunderlich (1994)*, Morphology feeds syntax: the case of particle verbs, in “Linguistics", 32, 913-968. 
+356- Stowell, T. (1991), Alignment of Arguments in Adjective Phrases, in S. Rothstein (ed.), Syntax and Semantics 25, Perspectives on Phrase Structure, New York, Academic Press, 105-135. 
+357- Stump, G.T. (1990)*, Breton inflection and the split morphology hypothesiss, "Syntax & Semantics", 23, ms., to appear. 
+358- Sugioka, Y. & Lehr, R. (1983), Adverbial -ly as an Inflectional Affix, in Richardson et al. (eds.), Papers from the Parasession on the Interplay of Phonology, Morphology and Syntax, in “Chicago Linguistic Society", 293-300. 
+359- Sugioka, Y. (1985), Interaction of derivational morphology and syntax in Japanese and English, in Outstanding Dissertations in Linguistics, 3rd Series, New York, Garland. 
+360- Tedeschi, P.J. & A. Zaenen (eds.) (1981), Tense and aspect, Syntax and semantics, vol. 14, New York, Academic Press. 
+361- Tenny, C. (1994), Aspectual Roles and the Syntax-Semantics Interface. Dordrecht, Boston and London, Kluwer Academic Publishers. 
+362- Tenny, C. (1994), Aspectual Roles and the Syntax-Semantics Interface, Dordrecht: Kluver Academic Publishers. 
+363- Teyssier, P. (1986), La n‚gation dans les cr‚oles portugais, "Morphosyntaxe des langues romanes". Actes du XVII Congr‚s International de Linguistique et Philologie Romanes, Aix-en-Provence: UniversitŠ de Provence, 4, 591-604. 
+364- Thompson, S. & C. Lord (eds.) (1974), Approaches to the lexicon, "UCLA Papers in Syntax", 6, Los Angeles, Department of Linguistics, University of California. 
+365- Thompson, S. (1974), On the issue of productivity in the lexicon, in Thompson S. & C. Lord (eds.), "Approaches to the Lexicon", 1-25, "UCLA Papers in Syntax", 6, Los Angeles. 
+366- Toman J. (1986), A word syntax for participles, Linguistsche Berichte. 
+367- Toman, J. (1983), Wortsyntax, Tübingen, Niemeyer. 
+368- Toman, J. (1985), A Discussion of Coordination and Word-Syntax, in T. Jindrich (ed.), Studies in German Grammar, Dordrecht: Foris, 407-432. 
+369- Toman, J. (1985), A discussion of coordination and word-syntax, in Toman (ed.), "Studies in German Grammar", Dordrecht, Foris, 407-432. 
+370- Trask, R.L. (1977), Historical syntax and Basque verbal morphology: two hypotheses, in Anglo-American contributions to Basque studies: essys in honor of Jon Bilbao, W.A. Douglass, R.W. Etulain & W.H. Jacobsen (eds.), Reno (NV), University of Nevada Desert Research Institute, 203-217. 
+371- Trommer, J. (1999), Morphology consuming syntax's resources: Generation and parsing in a minimalist version of distributed morphology, Unpublished manuscript, Universität Potsdam, Potsdam. 
+372- Trommer, J. (2001), The Role of Syntax and Morphology in Affix Order, paper presented at the III Mediterranean Morphology Meeting, Barcelona. 
+373- Trommer, J. (2003), The Role of Morphology and Syntax in Affix Order, in G.Booij, J.De Cesaris, A. Ralli, S.Scalise (eds.), Topics in morphology. Selected Papers from the Third Mediterranean Morphology Meeting, Institut Universitari de Linguistica Aplicada, Universitat Pompeu Fabra 
+374- Tsai, W.D. (1994), On matching syntax phonology mismatches, in “MIT Working Papers in Linguistics" , 21, 355-371. 
+375- Tsujimura (????)*, Agreement: where syntax and morphology meet, ms. 
+376- Uriagereka, J. (1995), Aspects of the Syntax of Clitic Placement in Western Romance, in “Linguistic Inquiry”, 26, 79- 123. 
+377- van der Velde, R.G. (1972), Inleiding tot de strukturele morphosyntaxis, Talen en Cultuur, 9, Antwerp, Ontwikkeling and Brussel, Labor. 
+378- van Riemsdijk, H. (1981)*, On 'adjacency' in phonology and syntax, "North East Linguistic Conference", 399-413. 
+379- van Riemsdijk, H. (1982)*, Locality principles in syntax and phonology, "Linguistics in the Morning Calm", Seoul, Hanshin, 693-708. 
+380- van Santen, A. (1986)*, Synthetic compounds: syntax or semantics?, in “Linguistics", 24, 645-660. 
+381- Van Valin, R. D. and LaPolla, R. (1997), Syntax: Structure, meaning and function. Cambridge, Cambridge University Press. 
+382- Varela, S. (1997), Spanish event nominal infinitives, in A. Mendikoetxea y M. Uribe Etxebarria (eds.), Theoretical Issues at the Morphology-Syntax Interface, Supplement of ASJU, Bilbao, Universidad del País Vasco, 145-169. (con V. Demonte). 
+383- Venneman, T. (1973), Explanation in syntax, in Kimball J. (ed.), "Syntax and Semantics", II, New York, Academic Press. 
+384- Vichit-Vadakan, R. (1976), The concept of inadvertence in Thai periphrastic causative constructions, "Syntax and Semantics", 6, Shibatani M. (ed), New York, Academic Press. 
+385- Walinska de Hackbeil, H. (1983)*, X-bar categories in morphology, in Richardson et al. (eds.), Papers from the Parasession on the Interplay of Phonology, Morphology, and Syntax, in “Chicago Linguistic Society", 301-13. 
+386- Walinska de Hackbeil, H. (1989)*, The syntax of Slavic aspect, Centrum voor Wiskunde en Informatica. 
+387- Wandruszka, U. (1982), Wortbildung und Syntax, in Winkelmann, O.M. Braisch (ed.), Festschrift für Johannes Hubschmid zum 65, Geburtstag: Beitrage zur allgemeinen, indogermanischen und romanischen Sprachwissenschaft, Bern, 67-82. 
+388- Warshawsky, H.F. (1976), Reflexivization, in McCawley D. (ed.), "Syntax and Semantics", 7, Notes from the Linguistic Underground, 63-83, New York, Academic Press. 
+389- Wasow, T. (1977), Transformations and the lexicon, in Culicover P. et al. (eds.), "Formal Syntax", Academic Press, 327-360. 
+390- Wiese, R. (1996), Phrasal Compounds and the Theory of Word Syntax, in "Linguistic Inquiry", 27 (1), 183-93. 
+391- Wilkins, W. (ed.) (1988), Thematic relations, in “Syntax and Semantics", 21. 
+392- Williams, E. (1974), Rule ordering in syntax, Unpublished Ph.D. dissertation, MIT. 
+393- Williams, E. (1985), Three kinds of word: The relation of morphology and syntax, Amherst, University of Massachusetts, ms. 
+394- Williams, E. (2000)*, Three models of the morfology-syntax interface, in Dressler, W. U., O. E. Pfeiffer, M. Pochtrager, J. R. Rennison (eds.), Morphological analysis in comparison, Series CILT 201, Amsterdam, Benjamins, 223-47. 
+395- Wolfart, H.C. (1971), Plains Cree internal syntax and the problem of noun incorporation, 38th International Congress of Americanists, Munich, Renner, 511-518. 
+396- Woodbury, A. & J. Sadock (1986), Affixal verbs in syntax: a reply to Grimshaw and Mester, in “Natural Language and Linguistic Theory", 4, 229-244. 
+397- Woodbury, A. (1977), Greenlandic eskimo, ergativity and relational grammar, in Cole P. & J. Sadock (eds.), "Syntax and Semantics", 8, "Grammatical Relations", 397-36. 
+398- Woodbury, H. (1975), Onodaga noun incorporation: some notes on the interdependence of syntax and semantics, in “International Journal of American Linguistics", 41, 10-20. 
+399- Wunderli, P. (1976), Modus und Tempus. Beiträge zur synchronischen und diachronischen Morphosyntax der romanischen Sprachen, Narr. 
+400- Wunderlich, D. (2000), Prelexical syntax and the Voice hypothesis. To appear in Festschrift für Paul Kiparsky. 
+401- Yip, M. (1995), Identity Avoidance in Phonology and Morphology, to appear in “The Proceedings of the Conference on Morphology and its Relation to Syntax and Phonology”. 
+402- Yip, M. (1998), Identity Avoidance in Phonology and Morphology, in Steven, Lapointe G., Diane K. Brentari, Patrick M. Farrell (eds.), Morphology and its Relation to Phonology and Syntax, Standford, CA, CSLI Publications, 216-246. 
+403- Yoon, J.H. (1986), Reconciling lexical integrity with affixation in syntax, Paper presented at the 17th Annual Meeting of the Northeastern Linguistic Society, Cambridge (Mass.). 
+404- Zec, D. & Inkelas, S. (1990), Prosodically constrained syntax, in Sharon Inkeals and Draga Zec (eds.), The Phonology-Syntax connection, University of Chicago Press, Chicago, 365-378. 
+405- Zou, K. (1995), The Syntax of the Chinese BA-Constructions and Verb Compounds: A Morpho-Syntactic Analysis, in "Dissertation Abstracts International". 
+406- Zribi-Hertz, A. (ed.) (1997), Les pronoms. Morphologie, syntaxe et typologie (Sciences du Language), Saint-Denis, Presses Universitaires de Vincennes, in “Lingua” 107 (3/4),1999. 
+407- Zubin, D. (1979), Discourse function of morphology: the focus system in German, in T.Givon (ed.), "Syntax and semantics", New York, Academic Press, 12. 
+408- Zubizarreta, M.L. (1985)*, The relation between morphophonology and morphosyntax: the case of romance causatives, in “Linguistic Inquiry", 16, 247-89. 
+409- Zubizarreta, M.L. (1987), Levels of representation in the lexicon and in the syntax, Dordrecht, Foris. 
+410- Zubizarreta, M.L. (1992), The lexical encoding of scope ralations among arguments, in E. Wehrli & T. Stowell (eds.), Syntax and the lexicon, Series “Syntax and Semantics" 26, San Diego, Academic, 211-58. 
+411- Zwanenburg, W. (1986)*, Morfologie en Syntaxis: parallelen en grenzen, in “Glot", 9, 141-54. 
+412- Zwarts, J. (1992), X'-Syntax - X'-Semantics: On the Interpretation of Functional and Lexical Heads. Utrecht: Onderzoeksinstituut voor Taal en Spraak. 
+413- Zwicky A.M. & J. Sadock (1975), ambiguity tests and how to fail them, in Kimball J. (ed.), "Syntax and Semantics", 4, 1-36, New York, Academic Press. 
+414- Zwicky, A. M.(1987), Rules of Allomorphy and Phonology-Syntax Interactions, in “Journal of Linguistics”, 21. 
+415- Zwicky, A.M. & Pullum, G.K. (1986), The Principle of Phonology-Free Syntax: Introductory Remarks, in “Ohio State Working Papers in Linguistics”, 32, 63-91. 
+416- Zwicky, A.M. (1983), An Expanded view of morphology in the syntax-phonology interface, Proceedings of the 13th International Congress of Linguists, 198-208. 
+417- Zwicky, A.M. (1985), Rules of allomorphy and phonology-syntax interactions, in “Journal of Linguistics", 21, 431-436. 
+418- Zwicky, A.M. (1986), Incorporating the insights of autolexical syntax, in “Working Papers in Linguistics", Ohio State University, 32, 139-43.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 226 / 2992
+Trial reading: keys/off_label/readings/Niriden_4568c918aabae5a231ae.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 183 / 2992
+Trial reading: keys/off_label/readings/Dwryne_4568c918aabae5a231ae.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 73 / 2992
+Trial reading: keys/off_label/readings/Dediaalif_4568c918aabae5a231ae.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0DFD-SyhsmfaPH9wfyDNAnE3rRoeaeLFABQa_nVPcNGCWXfh4R0wNCMiSrmEIB0wm25okYMOgxTjPRv62pYC0TWMug-_S15oOhtgssZmN7zcMIlWz-y-ILAOSoemwF6iyXh0mgjs4dWY/?imgmax=800", "alt": "Zero Syntax Languages Cover", "title": "Zero Syntax Languages Cover", "width": "217", "height": "381", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghUrm3T-wu2Y8GNZ1iqQIzQZh9ycSCoKweJB5FbeTv5jOEV2x1PQhzCWD524PFoEg3GrBnrQ64lvRR01Qg8l4dW0I_nFv_Z6gqD6LKZ0an_DHEL0S9ckce1TBLrr0wULb2_TdlqBFsd-U/s1600-h/Zero%252520Syntax%252520Languages%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-DiQoplse5KmaGBhPRN5XNs_pAC8LzqlizKTRmx5NM9zUgW3VwBVTLOIZQRXpyXiU6ng_plZ13NShyjalrXbbDvTU3DwhMzkeWjpbeg728kx_hABFsXCyazVYoYTJgIuw9bBaNNKIHXU/?imgmax=800", "alt": "superlanguages_cover", "title": "superlanguages_cover", "width": "198", "height": "271", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKggg8ZZPTI7SptWPz46nr3pdDhlRmwNY0Ez2dfh2jl5CuLQGi8_ip1I7Zwy6co1yHCJGFURXhNGu8jrW9QoQRxzpA33snq-mYi5ArIPMLUl39tv-aNo3sy57QfZzo7cNHhFxnMMkcAPs/s1600-h/superlanguages_cover%25255B4%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhI0TBmRJRJ8DNMxOYKq4McUGo_i2MvlOStR_XgkjFHCajB_uVNNhI-l_JB6yBSgwXlFdzkppCnyDRAKZU4OFUr1qVxXoPz-zMMpjxS7feTcMbPsGwKcHe5sh9nxToXc2Chmp-SR1S3nr4/?imgmax=800", "alt": "", "title": "", "width": "233", "height": "307", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEK6rnfdDNp0KnK7lTw_7HopD6yHvdt7-nmYaCLLOftSOfYg5NYkVoC7OWgVrqKom3YkYwQlAjqcovI5Tj6CDYXHT5PRQaqLnBSkD4y9MU-PwsHjQ6wLDW-x92D220OXuy1Pun6CNY_Dw/s1600-h/superlanguages2_cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_3VrZrhklw2RMs0ckZE5uJc6yu8Ish_oXCmvmLEIQ0hm3TSD7JIGW5IRzNGDWSpU3gWc5AbwkjI-We_Xh1fThI6lztx8C8YsuPz0k3G4WveJR_OkHHU0H-GACBzM1_4K0jk8Io4r6ATs/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

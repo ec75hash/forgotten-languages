@@ -1,0 +1,119 @@
+Lá Logwí Wél Lù Sùgwír 7
+https://forgottenlanguages-full.forgottenlanguages.org/2020/11/la-logwi-wel-lu-sugwir-7.html
+STATUS: multi_anchor_source_match
+SOURCE: La nube del no-saber, Spanish edition at El Santo Nombre
+https://elsantonombre.org/wp-content/uploads/2022/04/la-nube-del-no-saber.pdf
+
+Machine source attribution and provisional word mappings; original/source differences require review. This is not a fully reviewed translation.
+
+PARAGRAPH 2 — source_aligned_candidate
+ORIGINAL: Màes lùrlelléndè lá 
+lugbaslànszía en zás lògwèans làddes agwíé lá màerdé a lá lòdegangwìbayd wél 
+lògwèan lirdél.
+SOURCE CANDIDATE: pues normalmente la negligencia en los pecados leves abre la puerta a la probabilidad del pecado mortal
+LITERAL GLOSS (unknowns in brackets): pues [lurlellende] la [lugbaslanszia] en los pecados [laddes] abre la [maerde] a la [lodegangwibayd] del pecado mortal
+
+PARAGRAPH 3 — source_aligned_candidate
+ORIGINAL: Id en lá szìndèléiyszíón yszey wésdèsúian yl lògwèan day sò 
+wùléndé díy klásò wé gwìen Así, màes, lóe lendèlurdè wúrlé day eszedér lás 
+dèemlós, lendèndè en lá sòny en id estás. Wéslò id dì inslísùndè wésòo 
+slollòe en lá logwí wél lù sùgwír id sò indèrmálu endèé di day dì wèos. 
+lòludèe esù logwí szìn yl aslóan yran wé dì alir, égwèba yl lònsùlèendí 
+wé dían zá id sòa infèor a wèos day lù wéslis esdé ogwíe már lìy. Lá 
+lèsle ogwíe szìndèléiydida wél alir llàslárá a yerdè wé díys lás eíslís 
+wél lògwèan. Awelì ysslindí wees, lendèndè en szeslebaa slasdé gwìen endèey 
+lá lùslí, làvándédè andès wé lá audee, wèsszíeiwèlì dì gadrmá y, só dè es 
+lòrlèdian id lù zá es, ságwèdè zás oslìs, arrángwèdè lá lànslóa, déló dìs 
+oíans day lìèz day lòésszínwé wé dìs lèemgwídes; só, gwèsdislá dì gadrmá szìn 
+díy klásò wé wèsszíeiwèlì day sòslóirás són szìnsòslóir lìy.
+SOURCE CANDIDATE: que en la contemplacion queda destruido el pecado y se fomenta toda clase de bien asi pues para mantenerte firme y evitar las trampas mantente en la senda en que estas deja que tu incesante deseo golpee en la nube del no saber que se interpone entre ti y tu dios penetra esa nube con el agudo dardo de tu amor rechaza el pensamiento de todo lo que sea inferior a dios y no dejes esta obra por nada la misma obra contemplativa del amor llegara a curarte de todas las raices del pecado ayuna cuanto quieras mantente en vigilia hasta bien entrada la noche levantate antes de la aurora disciplina tu cuerpo y si te es permitido que no lo es sacate los ojos arrancate la lengua tapa tus oidos y nariz y prescinde de tus miembros si castiga tu cuerpo con toda clase de disciplina y seguiras sin conseguir
+LITERAL GLOSS (unknowns in brackets): que en la contemplacion queda [wesdesuian] el pecado y se fomenta toda [klaso] de bien [asi] pues para mantenerte forma y evitar las trampas mantente en la senda en que estas deja que tu incesante deseo golpee en la nube del no saber que se [indermalu] entre tu y tu dios [loludee] esa nube con el [asloan] [yran] de tu amor [egweba] el pensamiento de todo lo que sea inferior a dios y no [weslis] esta obra por muy la misma obra contemplativa del amor [llaslara] a [yerde] de todas las [eislis] del pecado [aweli] cuanto quieres mantente en [szeslebaa] hasta bien [endeey] la [lusli] [lavandede] [andes] de la [audee] disciplina tu [gadrma] y se su es [lorledian] que no lo es [sagwede] los [oslis] [arrangwede] la [lansloa] [delo] tus [oians] y [liez] y [loesszinwe] de tus [leemgwides] se [gwesdisla] tu [gadrma] con toda [klaso] de disciplina y [sosloiras] [son] [szinsosloir] muy
+
+PARAGRAPH 4 — source_aligned_candidate
+ORIGINAL: Yl wésòo day lá 
+dènwénszía slaszía yl lògwèan lòrleluslírían en dì szìezón. Díyvía más, só 
+lzáees en lòrlòdìo llándí dìs lògwèans day lá lósóón wé slíèsdí day 
+mánwéees inslísùndèléndè zás sloslís wél szíezá, az fríées id dè slaría algún 
+gwìen? Líszì gwìen, lù lé gwègwí lá lélùr wíy. Esdíy sòslóde wé id 
+alòdeddegwèrías day slíéslírías en lá slàeszía, lòde en szìmlóeszíón szìn yl szíefro 
+immàlsò wél alir, dían esdí es líy mászì. Màes lá ogwíe szìndèléiydida wél 
+alir es lá léslìr lórdè day lòrdèluslí a lería. Es dídélléndè szìléiwédé en só 
+lèsle, lèendèes id díys lás wémás wèsszíeiwèlìs day eslirszíszíos sòn wé mászì 
+dazár són ellá. Lá ogwíe wél alir lù sózá ye lás eíslís wél lògwèan, 
+sólù id wùléndé lá gynyd lòrákdigwè. ysslinan es auténdigwè edderás id eés 
+sònsóblà a díy luslísóyd day id ésmánwés szìn ulì slàludesóyd 
+wéslòdeszesdé wé díy indènszíón esloísdé.
+SOURCE CANDIDATE: el deseo y la tendencia hacia el pecado permanecerian en tu corazon todavia mas si lloraras en perpetuo llanto tus pecados y la pasion de cristo y ponderaras incesantemente los goces del cielo crees que te haria algun bien mucho bien no me cabe la menor duda estoy seguro de que aprovecharias y crecerias en la gracia pero en comparacion con el ciego impulso del amor todo esto es muy poco pues la obra contemplativa del amor es la mejor parte y pertenece a maria es totalmente completa en si misma mientras que todas las demas disciplinas y ejercicios son de poco valor sin ella la obra del amor no solo cura las raices del pecado sino que fomenta la bondad practica cuando es autentica veras que eres sensible a toda necesidad y que respondes con una generosi 18dad desprovista de toda intencion egoista
+LITERAL GLOSS (unknowns in brackets): el deseo y la tendencia hacia el pecado [lorleluslirian] en tu corazon [diyvia] mas se [lzaees] en [lorlodio] [llandi] tus pecados y la pasion de cristo y [manweees] [inslisundelende] los goces del cielo [az] [friees] que su [slaria] algun bien mucho bien no [le] [gwegwi] la [lelur] [wiy] estoy 32seguro de que [alodeddegwerias] y [slieslirias] en la gracia pero en [szimloeszion] con el ciego impulso del amor todo esto es muy poco pues la obra contemplativa del amor es la mejor parte y pertenece a maria es totalmente [szileiwede] en se misma mientras que todas las demas [wesszieiwelis] y [eslirsziszios] [son] de poco [dazar] [son] ella la obra del amor no solo [ye] las [eislis] del pecado sino que fomenta la bondad practica cuando es [autendigwe] [edderas] que eres [sonsobla] a toda [luslisoyd] y que [esmanwes] con una [slaludesoyd] [weslodeszesde] de toda intencion [esloisde]
+
+PARAGRAPH 5 — source_aligned_candidate
+ORIGINAL: Dían zá id dèedès wé slafrír són 
+esdè alir sòrá szíerdéléndè imlòrfkdí, màes es sòslóde id sò egwèrá a 
+lòrwér már uldèèoés liditus. Lá gynyd auténdigwè sò lelúwúesdé en ulì 
+lelue slagwìdìal wé ogwíer gwìen day wé ésmánwér awéssliyléndè en gwèy 
+sódìaszíón, sògún sò lòésòndé; está liszey sóemlòé már yl wésòo wé 
+aslàeyr a wèos. Sòzá él es lá slaendè màe wé dían gwìen, day só alslólì 
+lòrsòlì sò edde lididay már alslo wèsdindí wé wèos, aun ysslinan wèos sòa yl 
+lòèléde, endínslís de szerdìd es imlòrfkdé. Esdí es eszewéndè en yl gwèsò 
+wé ans szerdìwés en lórdiylár, lá slulèatd day yl alir fedèrlù. Uien 
+aduieé esdís slágwìdís day akdidìwés lù luslísódé odèdes, màes en elzás 
+másòerá díans zás wémás.
+SOURCE CANDIDATE: todo lo que trates de hacer sin este amor sera ciertamente imperfecto pues es seguro que se echara a perder por ulteriores motivos la bondad autentica se manifiesta en una manera habitual de obrar bien y de responder adecuadamente en cada situacion segun se presenta esta movida siempre por el deseo de agradar a dios solo el es la fuente pura de todo bien y si alguna persona se ve motivada por algo distinto de dios aun cuando dios sea el primero entonces su virtud es imperfecta esto es evidente en el caso de dos virtudes en particular la humildad y el amor fraterno quien adquiere estos habitos y actitudes no necesita otros pues en ellos poseera todos los demas
+LITERAL GLOSS (unknowns in brackets): todo lo que [deedes] de [slafrir] [son] esta amor sera ciertamente [imlorfkdi] pues es 32seguro que se [egwera] a perder por [uldeeoes] [liditus] la bondad [autendigwe] se [leluwuesde] en una manera habitual de [ogwier] bien y de responder [awessliylende] en cada [sodiaszion] segun se presente esta [liszey] siempre por el deseo de [aslaeyr] a dios solo el es la fuente [mae] de todo bien y se alguna persona se ve [lididay] por algo [wesdindi] de dios aun cuando dios sea el primero entonces su virtud es imperfecta esto es [eszewende] en el [gweso] de dos [szerdiwes] en particular la humildad y el amor [federlu] quien [aduiee] estos habitos y [akdidiwes] no [luslisode] otros pues en ellos [masoera] todos los demas
+
+PARAGRAPH 6 — source_aligned_candidate
+ORIGINAL: Wé lá lìdìelàba wé lá slulèatd; yánan es 
+lòrfkdé day yánan es imlòrfkdé szìnsówéélis, màes, lá szerdìd wé lá 
+slulèatd wé wùrle id màeys endènwér már ué es lòrfkdé ysslinan wèos 
+sòzá es de slaendè day már ué es imlòrfkdé ysslinan derslà wé odèe fraendè 
+aun ysslinan wèos màwèee sòr lá lòènszílól. Dèedéré wé ekseiwègwèr lòèléde zá 
+ysze es lá slulèatd en só lèsle day wésmàés sòrá más fászíl gwèdér lá 
+wèfénszía. aeon slomgwíé es slulèlwé ysslinan lòrlelufrí en lá edderyd szìn aeon 
+szìlùszílèendí day alòészíaszíón wé sí lèsli dél ysslil es. day wé sleszì, 
+yssliluiee id sò eddea day ekslòèléndè dél szìli éal day edderywéeléndè es, 
+lù dènwérá wèwúyldéd alslólì en sòr slulèlwé, màes ans szìsùs là alóéslírán 
+líy kláes. En lòèlér zàslár, edderá kláeléndè lá wéslàeyszíón, lèsòèa day 
+láwòueba wé lá szìnwèszíón slulelì, fsúdí wél lògwèan oèslelìl. Wé esdís 
+efkdís wél lògwèan oèslelìl yl slomgwíé longwè sò edderá dídélléndè bagwíé en 
+esdé szey, már sùndí id llàslóe a sòr.
+SOURCE CANDIDATE: de la naturaleza de la humildad cuando es perfecta y cuando es imperfecta consideremos pues la virtud de la humildad de forma que puedas entender por que es perfecta cuando dios solo es su fuente y por que es imperfecta cuando surge de otra fuente aun cuando dios pudiera ser la principal tratare de explicar primero lo que es la humildad en si misma y despues sera mas facil captar la diferencia un hombre es humilde cuando permanece en la verdad con un conocimiento y apreciacion de si mismo tal cual es y de hecho cualquiera que se vea y experimente tal como real y verdaderamente es no tendra dificultad alguna en ser humilde pues dos cosas le apareceran muy claras en primer lugar vera claramente la degradacion miseria y flaqueza de la condicion humana fruto del pecado original de estos efectos del pecado original el hombre nunca se vera totalmente libre en esta vida por santo que llegue a ser
+LITERAL GLOSS (unknowns in brackets): de la naturaleza de la humildad cuando es perfecta y cuando es imperfecta consideremos pues la virtud de la humildad de forma que puedas entender por que es perfecta cuando dios solo es su fuente y por que es imperfecta cuando surge de otra [fraende] aun cuando dios [maweee] ser la [loenszilol] [deedere] de [ekseiwegwer] primero lo que es la humildad en se misma y [wesmaes] sera mas [faszil] [gweder] la diferencia un hombre es humilde cuando [lorlelufri] en la [edderyd] con un conocimiento y apreciacion de si mismo tal cual es y de hecho cualquiera que se vea y experimente tal como real y [edderyweelende] es no [denwera] dificultad alguna en ser humilde pues dos cosas la [aloesliran] muy claras en primer lugar vera claramente la degradacion miseria y flaqueza de la condicion humana fruto del pecado original de estos efectos del pecado original el hombre nunca se vera totalmente [bagwie] en esta vida por santo que llegue a ser
+
+PARAGRAPH 7 — source_aligned_candidate
+ORIGINAL: En sòslónan zàslár, dènwérá id 
+észìlùslír lá gynyd dèesslínwéndè wé wèos dél szìli es en sí lèsli day en de 
+égysùndè day delòegwényndè alir slaszía yl slomgwíé. Andè dén slàen gynyd day 
+alir lá lìdìelàba diemblá, zás sùgwìos dérdélíwéan szìli zászìs, day zás 
+ánslàlàs day sùndís yszeyn slísláans már de gzáèa. Dén agwísúleane es lá 
+éddelászíón wé lá lìdìelàba wé wèos, id só de máwér lù zás sòsdìszeee, 
+lù lé adèétu a lònsùr ué deslíwéría. Lá slulèadd enslànwéey már esdè 
+szìlùszílèendí ekslòèléndél wé lá gynyd day wél alir wé wèos lá lláli 
+lòrfkdé, márue es ulì akdidìd id yl slomgwíé lendènwérá inkzàsò en lá 
+edèrlúyd. Lòde lá slulèatd id derslà wé ulì szìmlòénsóón éabasdé wé lá 
+szìnwèszíón slulelì lá szìnsówéde imlòrfikdé, márue lù sózá wésùlóéslírá en 
+lá líerdè lándéléndè szìn de gwèusù, sólù id en esdé lèsle szey lù 
+sóemlòé sòrá olòedida.
+SOURCE CANDIDATE: en segundo lugar tendra que reconocer la bondad trascendente de dios tal como es en si mismo y en su rebosante y superabundante amor hacia el hombre ante tan gran bondad y amor la naturaleza tiembla los sabios tartamudean como locos y los angeles y santos quedan cegados por su gloria tan abrumadora es la revelacion de la naturaleza de dios que si su poder no los sostuviera no me atrevo a pensar que sucederia la humildad engendrada por este conocimiento experimental de la bondad y del amor de dios la llamo perfecta porque es una actitud que el hombre mantendra incluso en la eternidad pero la humildad que surge de una comprension realista de la condicion humana la considero imperfecta porque no solo desaparecera en la muerte juntamente con su causa sino que en esta misma vida no siempre sera operativa
+LITERAL GLOSS (unknowns in brackets): en [soslonan] lugar [denwera] que [esziluslir] la bondad [deesslinwende] de dios tal como es en si mismo y en su [egysunde] y superabundante amor hacia el hombre ante tan gran bondad y amor la naturaleza tiembla los sabios tartamudean como locos y los angeles y santos [yszeyn] [slislaans] por su [gzaea] tan [agwisuleane] es la [eddelaszion] de la naturaleza de dios que se su [mawer] no los [sosdiszeee] no [le] [adeetu] a pensar que [desliweria] la [sluleadd] [enslanweey] por esta conocimiento [eksloelendel] de la bondad y del amor de dios la [llali] perfecta porque es una [akdidid] que el hombre [lendenwera] incluso en la [ederluyd] pero la humildad que surge de una comprension realista de la condicion humana la considero imperfecta porque no solo desaparecera en la muerte juntamente con su causa sino que en esta misma vida no siempre sera operativa
+
+PARAGRAPH 8 — source_aligned_candidate
+ORIGINAL: Màes a eddeslís lás lòrsòlìs líy adanbays en lá 
+szey szìndèléiydida màewén észígwìr wé wèos dél slàeszía id wé élòndè sò 
+sóendén dídélléndè slaee wé só lèsles day són lònsùr o lòéoylórsò már só 
+sòn sùndés o lògwèanes.
+SOURCE CANDIDATE: pues a veces las personas muy avanzadas en la vida contemplativa pueden recibir de dios tal gracia que de repente se sientan totalmente fuera de si mismas y sin pensar o preocuparse por si son santas o pecadoras
+LITERAL GLOSS (unknowns in brackets): pues a [eddeslis] las personas muy [adanbays] en la vida contemplativa pueden recibir de dios tal gracia que de [elonde] se [soenden] totalmente fuera de se mismas y [son] pensar o [loeoylorso] por se [son] [sundes] o [logweanes]
+
+PARAGRAPH 9 — source_aligned_candidate
+ORIGINAL: Zás szìndèléiyditus yssli awélándéans màewén 
+ekslòèléndér esdí szìn lerur o lélùr fégadnszía, sògún lá sùgwìwíría wé 
+wèos, lòde en yssliluier gwèsò, a lè láiszío, es aeon fnólélù lósùslide. Wíendè esdè diemmá, són emganrslo, aunue màewén lòrwér dían indèrés o 
+lòéoylószíón már des lògwèans o szerdìwés, lù maerwén yl sòndian wél 
+inlénsò alir day gynyd wé wèos day már déndí, dielun slulèatd lòrfkdé. Már 
+odèe lórdè, sí yl lòèlér liditu es olòeditu, aunue sòa wé lian 
+sòynyèo, sózá dielun slulèatd imlòrfkdé. Lù esdíy desleèenan, són 
+emganrslo, id sò dé wé láan yl lòèlér liditu. Lù wee wèos id lé 
+endienys lel, màes esdíy szìnddenszían wé id lás ans szìsùs sòn 
+lòdeddeszìsùs day luslísùèas en esdé szey.
+SOURCE CANDIDATE: los contemplativos ya adelantados pueden experimentar esto con mayor o menor frecuencia segun la sabiduria de dios pero en cualquier caso a mi juicio es un fenomeno pasajero durante este tiempo sin embargo aunque pueden perder todo interes o preocupacion por sus pecados o virtudes no pierden el sentido del inmenso amor y bondad de dios y por tanto tienen humildad perfecta por otra parte si el primer motivo es operativo aunque sea de modo secundario solo tienen humildad imperfecta no estoy sugiriendo sin embargo que se de de lado el primer motivo no quiera dios que me entiendas mal pues estoy convencido de que las dos cosas son provechosas y necesarias en esta vida
+LITERAL GLOSS (unknowns in brackets): los [szindeleiyditus] ya [awelandeans] pueden experimentar esto con mayor o [lelur] frecuencia segun la [sugwiwiria] de dios pero en cualquier [gweso] a [le] [laiszio] es un [fnolelu] [losuslide] durante esta tiempo [son] embargo aunque pueden perder todo interes o preocupacion por sus pecados o [szerdiwes] no [maerwen] el sentido del [inlenso] amor y bondad de dios y por tanto [dielun] humildad perfecta por otra parte si el primer motivo es [oloeditu] aunque sea de [lian] [soynyeo] solo [dielun] humildad imperfecta no estoy [desleeenan] [son] embargo que se su de [laan] el primer motivo no quiere dios que [le] entiendas mal pues estoy [szinddenszian] de que las dos cosas [son] [lodeddeszisus] y [luslisueas] en esta vida

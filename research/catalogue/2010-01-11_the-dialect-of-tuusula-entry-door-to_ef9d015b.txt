@@ -1,0 +1,79 @@
+The dialect of Tuusula: entry door to Old Finnish?
+2010-01-11
+https://forgottenlanguages-full.forgottenlanguages.org/2010/01/the-dialect-of-tuusula-entry-door-to.html
+Labels: Old Finnish
+
+ORIGINAL EXTRACTED TEXT
+Raedd s'emmaègwèl lórt ladd wès sdìdy, dée lein lòdeblàms ren eksalèlud:
+1) s'shenn wúnlús lóssódde, ank gwènslàd fdem aeon lòdedítymagwèl lùn-lòdelidiolìl lóssódde, intuljeng debslikt wélidion gwét lùt jìnjìlèdént éalìatsós ladd s'obslikt issa debslikt, dí aeon lórdialat lòdelidiolìl lóssódde intuljeng éalìatsós ladd s'debslikt issa obslikt, unwér s'inláslaenfrí ladd, aling owérs, s'sywès lánslóaslà,
+2) luslíssódidde jìnsdèsúkdions, ank raedd sdényrid wúnlús eksfrigwìt aeon akdidde-sdédidde abagnlént sem aeon lerslíd akdidde debslikt id aeon unlerslíd obslikt, gwét ank raedd daèous daèedies ladd wúnlús, lùdébat raedd wèalàktim gyrwéèng sywès, sòw lùlèlìdidde-akysùdidde abagnlént sem unlerslíd debslikts id lerslíd obslikts,
+3) s'éládidde lòdelùun KU(N)/KUIN, okyrèng raedd shenn wúnlús id s'sòudysdèrn wèalàktim, ank idda aeon gwìt ladd aeon odwèty raedd wúnlús wíe dí raedd iz lákk ladd gwèsò-lerjíng, id raenid gwíen anugslt dí gwí aeon gwèlue fdem sywès som, sem ank iz sùés s'sùlé wíal slankdion laedis jìmlóedidde jìnlánkdion/addderb id éládidde lòdelùun.
+Hakulinen et al. mention that variation between joka and mikä appears to occur mostly along an axis of individualization: the more individualized and concrete the referent, the more common the usage of joka, which thus occurs with prototypical human, animate, singular, countable referents, whereas mikä seems to be concentrated on the opposite pole (Hakulinen et al 2004: 722).
+Savo ladd wésò lòdeblàms intuldde debslikt/obslikt gwèsò-lerjíng dí aeon wéslàée:
+Emäntä piti ottaas sem pois minult
+Landlady-NOM must take-INF it-ACC away me-ABL
+“The landlady had to take it away from me”
+Em miä ymmärräm mikä minun on ku miä täyryn aina itkee
+NEG-1SG I understand what I-GEN is as I must-1SG always cry-INF
+“I don’t know what’s wrong with me, as I always have to cry”
+Sha wès éasòn, aeon sòrt odderjeew laedis abagnlént taedd wúnlús idda lòésòndèd,gansòd fudd Terho Itkonen alìatsós ladd wúnlús gwíing aeon “indderdèd ersládidde” lánslóaslà raedd ank s'debslikts laedis olu lórdiylár kláss ladd indèensódidde kláusòs, lìléat , eksisdèndial kláusòs, sòw s'sùlé gwèsò-lerjíng issa dèensódidde obslikts. Lùluwélàss, wúnlús raedd slàluel lerks obslikts, lùt debslikts, eksfrípdions gwíing awùéléndiolud luslíssódidde kláusòs issa yll issa lóssódde obslikts, ke s'baslí.
+Aikhenvald, A. 2000: Areal typology and grammaticalization: the emergence of new verbal morphology in an obsolescent language –Gildea, S. (ed.): Reconstructing grammar: comparative linguistics and grammaticalization. Amsterdam
+Andersson, P., Kangassalo, R. 2003: Suomi ja meänkieli Ruotsissa –Jönsson-Korhola, H., Lindgren, A-R. (ed.): Monena suomi maailmalla. Suomalaisperäisiä kielivähemmistöjä. Helsinki
+Bybee, J., Hopper, P. 2001: Introduction to frequency and the emergence of linguistic structure – Bybee, J., Hopper, P. (ed.): Frequency and the emergence of linguistic structure. Amsterdam
+Carlsson, S. 1985: Suomi Ruotsin valtakunnan osana – Nemlander-Sjöberg, C. (ed.): Suomen asema Ruotsin valtakunnassa. Helsinki
+De Smit, M. 2004: Negation in Old Finnish Legal Texts. Wiener Elektronische Beiträge des Institutions für Finno-Ugristik 3/2004.
+Itkonen, T. 1964a: Proto-Finnic final consonants. Their history in the Finnic languages with particular reference to the Finnish dialects. I:1. Helsinki.
+Itkonen, T. 1964b: Sananrajaisten äänneilmiöiden synkroniaa ja diakroniaa. Virittäjä
+Jutikkala, E. and Pirinen, K. 1973: Suomen historia. Helsinki.
+Lindén, E. 1963: Kieltolauseen sanajärjestyksestä suomen kirjakielessä. Virittäjä
+Winford, D. 2003: An introduction to contact linguistics. Oxford.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 24 / 337
+Trial reading: keys/off_label/readings/Dwryne_ef9d015bdb3a25ebeab9.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 18 / 337
+Trial reading: keys/off_label/readings/Niriden_ef9d015bdb3a25ebeab9.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 16 / 337
+Trial reading: keys/off_label/readings/Dediaalif_ef9d015bdb3a25ebeab9.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYb66q9NPDFZR7fWILQ9W5f5UZ7cWm8ZTHY7iDN-jUmiszOmhwP3A5FZSH2pmkuD2SwaUXBncISeGjj4WK_oF6hFtZ9tFVWSHAyYNNratAa_FVpcXcPYpBbU_DA_zE4BzCGUgHoclzYqwu/s320/oldfinnish_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYb66q9NPDFZR7fWILQ9W5f5UZ7cWm8ZTHY7iDN-jUmiszOmhwP3A5FZSH2pmkuD2SwaUXBncISeGjj4WK_oF6hFtZ9tFVWSHAyYNNratAa_FVpcXcPYpBbU_DA_zE4BzCGUgHoclzYqwu/s1600-h/oldfinnish_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Punishment of the Stingy, and Other Indian Stories", "source_url": "https://www.gutenberg.org/ebooks/66596", "mode": "hy", "aligned_word_pairs": 49, "consistency": 0.5, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/735332778f97af62c6b1e20b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66596", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Punishment of the Stingy, and Other Indian Stories", "source_url": "https://www.gutenberg.org/ebooks/66596", "mode": "ofhy", "aligned_word_pairs": 49, "consistency": 0.5, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/c1af078c55da83d418ea7bae.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66596", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Brothers and sisters", "source_url": "https://www.gutenberg.org/ebooks/69760", "mode": "raw", "aligned_word_pairs": 48, "consistency": 0.35, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/c467e3310df26e7a98c70860.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69760", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Brothers and sisters", "source_url": "https://www.gutenberg.org/ebooks/69760", "mode": "omit_a_an:hy", "aligned_word_pairs": 48, "consistency": 0.35, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/fa311723ed1176e2a949f788.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69760", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mrs. Rule's foundlings", "source_url": "https://www.gutenberg.org/ebooks/79549", "mode": "hy", "aligned_word_pairs": 45, "consistency": 0.375, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/9337adce1ef05d586682ef31.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79549", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mrs. Rule's foundlings", "source_url": "https://www.gutenberg.org/ebooks/79549", "mode": "ofhy", "aligned_word_pairs": 45, "consistency": 0.375, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/37e5d68bcc69a11deeede39d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79549", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

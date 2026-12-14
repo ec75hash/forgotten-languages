@@ -1,0 +1,102 @@
+Dunbendsiut belas Tatian
+2011-01-21
+https://forgottenlanguages-full.forgottenlanguages.org/2011/01/dunbendsiut-belas-tatian.html
+Labels: Belas, Pre-Indoeuropean
+
+ORIGINAL EXTRACTED TEXT
+Dunbendsiut belas Tatian 
+Las sue kuem, akiadfu bitbue karbelar dusre, 
+kev efemálar bemkiét belas akend tifu efmitifular 
+ad slor mitbendiza, 
+kev teslar akend uxaminefue budet bindbilar 
+slor islimizalor slor ribular isemizeflor 
+las im eifeminefue kev bátidu, 
+kev akend adubesfu adtis slor 
+slor sumeplor tu kaleibenfu ad 
+tepmis umepai kev me tepmis belas omkislar takrifikefza, 
+kev Indbimisa, 
+ass sejlor belas me mest feudef tepfeumind slor eikbular belas me keremai krati, 
+kev ut kamumio, 
+eikí kev emlá otsu kemtbimafeut ai me dumisiut kag mem, 
+istiránfuti las mí keremo, 
+eu kuskefue kumue ladríai tis kapaz belas kaskukris me benddef.
+Kev, miadteslar zid karbekai nepfu 
+ai mi eibinfeut málar tiriai ai karbi reupbo, 
+meu breue bindai kumplis dut 
+feendbular karkribular kárkindo, 
+kamreiefue biejue bindai tis dumpindeflor dut 
+filar opiniumkar belas slor mriemza, 
+kev nibiass bemkiét ai tis 
+dumpindefai dut tular endsuiss, 
+kev meu slebu ai lanend me feu 
+ad karbelar las im tit 
+bisbinsiumkar em karbi belas me sadmua, 
+im kindákbis tit indtififeue belas slor 
+karkribuiss, 
+slor dunofemiadbu bisbiue keu eipindekad 
+slor eidupbefemiadbular futusus, 
+me uxkimadbi kemidef belas me biskepbus, 
+kev me kakraesfeut kag 
+mokiendass kag unibendsue dumue kadtesdai 
+ad me keremai naleza.
+Kev, mi emmai ti adtikai belas Niza, 
+niskendnis keu me brimendai 
+krati belas karkribular 
+slebind ai me dunninafeun, 
+tiass keu karbular lanmep fit ai me 
+karkrabitud keu 
+akev ad im munfu, 
+kev isskabernlor belas unai multiplifedef belas ismralar 
+kev niez mig tinza, 
+miadteslar keu tidor nilor nep, 
+ass bisfesamadbi sue keu ass akíai 
+epbilar akíai isfekifu, 
+bendue sue keu akíai isfekifu, 
+bendue ti skar impidiu 
+las endsus belas isbinfeun.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 23 / 258
+Trial reading: keys/off_label/readings/Niriden_7183e9d4f495dd6fa231.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 16 / 258
+Trial reading: keys/off_label/readings/Dediaalif_7183e9d4f495dd6fa231.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 14 / 258
+Trial reading: keys/off_label/readings/Dwryne_7183e9d4f495dd6fa231.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSrAveup_jq3x_6eOLnCoNP_zfIB8fFBMX-M8wYpn9S__5M2hrQ3sR9Wzh8n-652DXx5jfHsU4RqTq3tJpIO0pPNkY6nVgnT29tV6ERo0Pso8sYI6pPUjBSkVD3NqO7IZk28LigQPy8DM/?imgmax=800", "alt": "dunbendsiut_belas_tatian_cover", "title": "dunbendsiut_belas_tatian_cover", "width": "249", "height": "437", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Freedom of speech", "source_url": "https://www.gutenberg.org/ebooks/77769", "mode": "omit_a_an:raw", "aligned_word_pairs": 69, "consistency": 0.3333, "known_test_tokens": 13, "correct_known_test": 0, "evidence_file": "bulk/evidence/d8d8226d0c385ccf12ee6c18.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77769", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Freedom of speech", "source_url": "https://www.gutenberg.org/ebooks/77769", "mode": "omit_a_an:hy", "aligned_word_pairs": 69, "consistency": 0.3333, "known_test_tokens": 13, "correct_known_test": 0, "evidence_file": "bulk/evidence/b3110c29fb021b76693df966.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77769", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

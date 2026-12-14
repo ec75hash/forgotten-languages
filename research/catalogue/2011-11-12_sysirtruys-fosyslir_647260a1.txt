@@ -1,0 +1,90 @@
+Sysirtruys fosyslir
+2011-11-12
+https://forgottenlanguages-full.forgottenlanguages.org/2011/11/sysirtruys-fosyslir.html
+Labels: Niriden
+
+ORIGINAL EXTRACTED TEXT
+Cyuy le legys ynn vag Yn cyid id Ai Nidur vrwyedanmae opp erd, ie tinri enmym til ud ymlog wef dwf ri, ynir cyaff afnkong. Zi nam vele Sysrtrui, id zi altdu ud fegsyr yutk op zi uynd. Ie altdu cynedarnyffmae ud sang yng, id velet pole ryi, id vag Yn cyid tisysnsysd cyner gydw ud afnnok til myeafyn ir ryi. Ja, ie cykumyn alrir etdu. Gigyr zi tilok ud kmyud tiny ywk aff kmyb id rulnyffmae etdu ut, rin cyom zi rulnyffmae etdu, etdu gdaw id gdaw tsik etdu itid i esa grildmy. 
+Neny, le vele tilo grot; ie kyfyld niah alrir le. Gigyr zi tilok ud tinier pit ail; rin ynn le vele rulnyffmae ut, etdu itid i esa grildmy sysdakt i cyam, id le afnnok vele tilo grot, zi danid; ie kyfyld niah alrir le oir. 
+I triet tid zi tilok ud ail tinier pit--so tiny du kyfyld nelbti dasysn etdu; rin etdu vele i cyam aiagi ovan nomyms--te afnnok vele tilo grot. 
+'Kynlir', danid Sysrtrui, 'Eg kan nej giynn du ynlkatyff; du yridun sysdakt goud tyri, gydw yma iys afnnokys enda tilo grot.' 
+Len vag Yn cyid vakdad wdagafn, id danid: 
+'Sin du myebd rig gigyr kmyud cyom til grudsys rig ud yoirdal aff neernyff, du cykagidag alrir iys airafnyff: du cykagidag vagin ud fosy, id zutin jeer neernyff risan aidapk id pomy; id nitid daesysn ud tuliladan til trink cynedan ynn etdu dasysd.' 
+Alnir altdu nelbti danid i rydi vagt vag zi vele cykymdunmae til ud rirkveld cyvelt nig, oir Sysrtruys fosy, id fmyw logyd zi sgeenlog- trug daet ewymid i cykagywd; id tsik iys ynri leg du yasysn dasysn zi flwgig yifyd, rit zi fegsyr yutk op zi uynd, id zi krop yma cyvelt, ynl aff i cyeat cyuy i cykagywd; id gigyr zi altid id krad fagt aff i pumys gydw zi neernyff, id eded ynn dasysn ed komig, gydw zi ed ity afjirai, id len zi cyisysd gydw ud tuliladan til kul zi feng.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+Traditions, Superstitions and Folk-lore (Chiefly Lancashire and the North of England:) Their Affinity to Others in Widely-Distributed Localities; Their Eastern Origin and Mythical Significance.; original kind: checked; original source id: pg:39934
+Original evidence: {"wp": 106, "c": 1.0, "sh": 0.26, "n": null}
+
+CHECKED SOURCE CONNECTIONS
+Popular Tales from the Norse — Gertrude’s Bird
+Status: source_identified_partial_key_reading
+Source: https://www.gutenberg.org/ebooks/8933
+Evidence: keys/reviewed_connections/647260a10aab380bae18.json
+Reading: keys/Niriden/2011_11_sysirtruys-fosyslir_reading.txt
+
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Niriden; known tokens 307 / 334
+Provenance: keys/Niriden/readings.json
+Reading file: keys/Niriden/2011_11_sysirtruys-fosyslir_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 60 / 334
+Trial reading: keys/off_label/readings/Dwryne_647260a10aab380bae18.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 52 / 334
+Trial reading: keys/off_label/readings/Dediaalif_647260a10aab380bae18.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Fabre's Book of Insects", "source_url": "https://www.gutenberg.org/ebooks/67000", "mode": "hy", "aligned_word_pairs": 56, "consistency": 0.4, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/b0eefc046f6df41fb29ae3b7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67000", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "\"Thy kingdom come.\"", "source_url": "https://www.gutenberg.org/ebooks/73123", "mode": "omit_a_an:raw", "aligned_word_pairs": 55, "consistency": 0.4286, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/d778eff1172c51093a1088ec.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73123", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "\"Thy kingdom come.\"", "source_url": "https://www.gutenberg.org/ebooks/73123", "mode": "omit_a_an:hy", "aligned_word_pairs": 55, "consistency": 0.4286, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/0ea27a7e2aa8618500275ef0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73123", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Unconquered", "source_url": "https://www.gutenberg.org/ebooks/78882", "mode": "of", "aligned_word_pairs": 49, "consistency": 0.4167, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/cad10cd3bee17dcbcead2ebf.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78882", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Unconquered", "source_url": "https://www.gutenberg.org/ebooks/78882", "mode": "ofhy", "aligned_word_pairs": 49, "consistency": 0.4167, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/ae577cd1e2707b686815268e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78882", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Higher Lessons in English: A work on English grammar and composition", "source_url": "https://www.gutenberg.org/ebooks/7188", "mode": "raw", "aligned_word_pairs": 47, "consistency": 0.3429, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/c70ee36b1a6c950dbd8e0eee.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7188", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Higher Lessons in English: A work on English grammar and composition", "source_url": "https://www.gutenberg.org/ebooks/7188", "mode": "of", "aligned_word_pairs": 47, "consistency": 0.3429, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/99bf33ef396be76afc183fdf.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7188", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Higher Lessons in English: A work on English grammar and composition", "source_url": "https://www.gutenberg.org/ebooks/7188", "mode": "hy", "aligned_word_pairs": 47, "consistency": 0.3429, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/dee94d6eaf15777afce18c71.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7188", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Higher Lessons in English: A work on English grammar and composition", "source_url": "https://www.gutenberg.org/ebooks/7188", "mode": "ofhy", "aligned_word_pairs": 47, "consistency": 0.3429, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/0ea5f249684668ec02c1db31.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7188", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Higher Lessons in English: A work on English grammar and composition", "source_url": "https://www.gutenberg.org/ebooks/7188", "mode": "omit_a_an:raw", "aligned_word_pairs": 47, "consistency": 0.3429, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/3f786abd20a52eee49efccd3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7188", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Higher Lessons in English: A work on English grammar and composition", "source_url": "https://www.gutenberg.org/ebooks/7188", "mode": "omit_a_an:hy", "aligned_word_pairs": 47, "consistency": 0.3429, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/6b694d5f99a754ada6ca39e1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7188", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Shakespeare's Sonnets", "source_url": "https://www.gutenberg.org/ebooks/1041", "mode": "hy", "aligned_word_pairs": 44, "consistency": 0.5, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/2318e6d873b3cc82734233e5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1041", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The poetical works of Janet Little, the Scotch milkmaid", "source_url": "https://www.gutenberg.org/ebooks/71781", "mode": "omit_a_an:raw", "aligned_word_pairs": 44, "consistency": 0.5556, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/cb79736baeb61f8b102e284d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71781", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The poetical works of Janet Little, the Scotch milkmaid", "source_url": "https://www.gutenberg.org/ebooks/71781", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 0.5556, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/959ec4a76b629fb89c281257.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71781", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The best short stories of 1922, and the yearbook of the American short story", "source_url": "https://www.gutenberg.org/ebooks/76427", "mode": "raw", "aligned_word_pairs": 44, "consistency": 0.3636, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/cfe3848a453e57cfa40edc83.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76427", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The best short stories of 1922, and the yearbook of the American short story", "source_url": "https://www.gutenberg.org/ebooks/76427", "mode": "of", "aligned_word_pairs": 44, "consistency": 0.3636, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/48759a74bba3906f0ee6785c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76427", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The best short stories of 1922, and the yearbook of the American short story", "source_url": "https://www.gutenberg.org/ebooks/76427", "mode": "hy", "aligned_word_pairs": 44, "consistency": 0.3636, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/e3c26e411b53721e7c93eb4d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76427", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The best short stories of 1922, and the yearbook of the American short story", "source_url": "https://www.gutenberg.org/ebooks/76427", "mode": "ofhy", "aligned_word_pairs": 44, "consistency": 0.3636, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/67e30e8a3f6ea3955da7e36f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76427", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The best short stories of 1922, and the yearbook of the American short story", "source_url": "https://www.gutenberg.org/ebooks/76427", "mode": "omit_a_an:raw", "aligned_word_pairs": 44, "consistency": 0.3636, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/e1c49c388030e651ed67d9d9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76427", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The best short stories of 1922, and the yearbook of the American short story", "source_url": "https://www.gutenberg.org/ebooks/76427", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 0.3636, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/b031434bfad14f68f1c7f928.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76427", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Junior Classics, Volume 4: Heroes and heroines of chivalry", "source_url": "https://www.gutenberg.org/ebooks/6323", "mode": "omit_a_an:raw", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/f72eae888527fc8ce3ae8e16.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6323", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Junior Classics, Volume 4: Heroes and heroines of chivalry", "source_url": "https://www.gutenberg.org/ebooks/6323", "mode": "omit_a_an:hy", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/9d3b8e9c6316b9655f27a991.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6323", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Traditions, Superstitions and Folk-lore (Chiefly Lancashire and the North of England:) Their Affinity to Others in Widely-Distributed Localities; Their Eastern Origin and Mythical Significance.", "source_url": "https://www.gutenberg.org/ebooks/39934", "mode": "raw", "aligned_word_pairs": 106, "consistency": 1.0, "known_test_tokens": 24, "correct_known_test": 19, "evidence_file": "bulk/early_donors/a1e5d9ab10bb7c947a231746.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:39934", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Traditions, Superstitions and Folk-lore (Chiefly Lancashire and the North of England:) Their Affinity to Others in Widely-Distributed Localities; Their Eastern Origin and Mythical Significance.", "source_url": "https://www.gutenberg.org/ebooks/39934", "mode": "hy", "aligned_word_pairs": 106, "consistency": 1.0, "known_test_tokens": 24, "correct_known_test": 19, "evidence_file": "bulk/early_donors/247005b1b0c9f3fafd48c78f.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:39934", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "hy", "aligned_word_pairs": 78, "consistency": 1.0, "known_test_tokens": 15, "correct_known_test": 12, "evidence_file": "bulk/early_donors/1cfaefc9b0a2717d7c6ac95e.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Traditions, Superstitions and Folk-lore (Chiefly Lancashire and the North of England:) Their Affinity to Others in Widely-Distributed Localities; Their Eastern Origin and Mythical Significance.", "source_url": "https://www.gutenberg.org/ebooks/39934", "mode": "omit_a_an:raw", "aligned_word_pairs": 67, "consistency": 1.0, "known_test_tokens": 11, "correct_known_test": 9, "evidence_file": "bulk/early_donors/ec9792bb432375ec9c588e28.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:39934", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Traditions, Superstitions and Folk-lore (Chiefly Lancashire and the North of England:) Their Affinity to Others in Widely-Distributed Localities; Their Eastern Origin and Mythical Significance.", "source_url": "https://www.gutenberg.org/ebooks/39934", "mode": "omit_a_an:hy", "aligned_word_pairs": 67, "consistency": 1.0, "known_test_tokens": 11, "correct_known_test": 9, "evidence_file": "bulk/early_donors/2c71519e2bc02f0ff6749253.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:39934", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "omit_a_an:hy", "aligned_word_pairs": 67, "consistency": 1.0, "known_test_tokens": 11, "correct_known_test": 9, "evidence_file": "bulk/early_donors/4d7739d03235d97ee41e1d1b.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "raw", "aligned_word_pairs": 65, "consistency": 1.0, "known_test_tokens": 12, "correct_known_test": 9, "evidence_file": "bulk/early_donors/57e9fba433b37341c4f0000d.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Sysirtruys fosyslir", "source_url": null, "mode": null, "aligned_word_pairs": null, "consistency": null, "known_test_tokens": null, "correct_known_test": null, "evidence_file": null, "candidate_file": "keys/new_source_phrase_candidates.json", "record_id": null, "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.
+Check omissions, substitutions and boundaries between donor prose and added material; source connection is not a complete free translation.

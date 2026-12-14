@@ -1,0 +1,165 @@
+South Gewa / Fables about keyholes and bugs — reading progress
+
+Status: PARTIAL. This is not a completed decode of the 24 paragraphs.
+The finance passage below is a sustained working reading. Several lexical
+choices and grammatical links remain provisional. The technical extracts are
+partial readings, not translations of every word in their paragraphs.
+
+Source: input_paragraphs.json, copied from Jeffrey's locally archived post.
+https://forgottenlanguages-full.forgottenlanguages.org/2026/06/fables-about-keyholes-and-bugs-palantir.html
+
+The statements below belong to the post. This work does not establish that the
+described incidents, stock-price movements, or attacks occurred.
+
+PARAGRAPH 15 — WORKING ENGLISH READING
+
+The leak and subsequent confirmation of this critical vulnerability triggered
+an immediate financial earthquake for Palantir and led to one of the most
+volatile trading sessions in the recent history of Wall Street's technology
+and defense sector. When the markets opened after the news, the company's
+share price plunged by more than twenty percent, wiping out billions of
+dollars in market capitalization. Institutional investment funds that had
+strongly supported the company and the supposed impenetrability of its
+software executed automated sell orders as panic spread. The core of the
+business — absolute confidence in data integrity — had been irreversibly
+damaged.
+
+Translation notes:
+- This is a natural-English working reconstruction, not a certified literal
+  back-transcription of the original German. The paragraph's opening and
+  trailing verb forms are still less clear than its distinctive nouns.
+- bahsulson fits volatilsten (most volatile). Earlier working dictionaries
+  assigned beispiellosen (unprecedented); retire that assignment here.
+- wuasiuterson fits automatisierten (automated). Do not report this word as
+  establishing that the sell orders were specifically AI-controlled.
+- The named trading event and the market loss are claims in the encoded text.
+  The adjacent English quote gives a much more general description of price
+  volatility and does not state the twenty-percent drop.
+
+Distinctive anchors, joined across artificial spaces:
+heak                         Leak                         leak
+fekahhasitna                  nachfolgende                 subsequent
+lesatäsabnag                  Bestätigung                  confirmation
+mit sikih ne                  kritischen                   critical
+kahawkahisloeh                Schwachstelle                vulnerability
+tofewelim redelelan           finanzielles Erdbeben        financial earthquake
+bahsulson                     volatilsten                  most volatile
+hanadlesittevaniran           Handelssitzungen             trading sessions
+waltamete                     Wall Street                  Wall Street
+kasuneumras                   Aktienkurs                   share price
+türziso                       stürzte                      plunged
+zahar laas wanwog muzenat      mehr als zwanzig Prozent     more than twenty percent
+zealraidan bon dulida          Milliarden von Dollar        billions of dollars
+siraktamkesihteranag           Marktkapitalisierung         market capitalization
+nisatwiesofileh               institutionelle              institutional
+nibetaznittunidsa              Investmentfonds              investment funds
+beramnitihkihe                vermeintliche                supposed
+nuatkahidmingihkihmeit         Undurchdringlichkeit         impenetrability
+suagfeührat                   ausgeführt                   executed
+wuasiuterson                  automatisierten              automated
+beramuffuaträri               Verkaufsaufträge             sell orders
+hifyak                       Panik                        panic
+berabmisot                    verbreitet                   spread
+meran                        Kern                         core
+risakhäftas                   Geschäfts                    business
+beratmuen                     Vertrauen                    confidence / trust
+desoyanisgomität              Datenintegrität              data integrity
+nuwidirafihkah                unwiderruflich               irreversibly
+leitaräkhisguat               beeinträchtigt               damaged / impaired
+
+These are working lexical alignments with differing evidential strength.
+The number/price/capitalization run is especially clear. Do not promote this
+list wholesale into a verified one-to-one dictionary.
+
+PARAGRAPH 4 — PARTIAL TECHNICAL READING
+
+The readable clauses concern changing relationships between entities inside
+the software. A sophisticated attacker is mentioned. Later clauses concern
+the platform overlooking critical indicators of compromise and generating
+associations between innocent variables. The intervening verbs, qualifications,
+and some opening nouns remain unresolved. Do not silently fill them from the
+article's English rhetoric.
+
+Useful anchors:
+lewoheuniran wiskihne nesutäson     Beziehungen zwischen Entitäten
+berabniatniran berànidrat           Verbindungen verändert
+suagkelürilit nagarfide             ausgeklügelt[er] Angreifer
+moapmezsitneodamwamen               Kompromissindikatoren
+ületahen                           übersehen
+rifimemen                          generieren
+satiwasofin                        Assoziation
+nusakhulodiran bamibaehan           unschuldigen Variablen
+
+PARAGRAPH 6 — PARTIAL TECHNICAL READING
+
+One passage concerns a foreign adversary, compromised logistical target data
+in the system, and defense networks allocating resources incorrectly during
+a crisis. The next sentence discusses software/data integrity, destruction of
+data, the software's operational status becoming unreliable, and operators
+noticing (or failing to notice) manipulation. The exact introductory scenario,
+some verbs, and the integrity-alteration noun are not yet recovered.
+
+Useful anchors:
+sualänodsikhde rigin                ausländischer Gegner
+moapmeztisreso                      kompromittierte
+saorsusikhne tieddeson              logistischen Zieldaten
+beratoidabnigsfiże                  Verteidigungsnetze
+mesruken vawitan                    Ressourcen zuweisen
+wähmenad nide mita                  während einer Krise
+herabroirhelan                      hervorgehoben
+zerastöranag bon deson              Zerstörung von Daten
+nisomität                          Integrität
+reemnatify sita                    operativen Status
+nuvaberlästeg                      unzuverlässig
+zareman                            merken
+sifaykiherat wuridan               manipuliert wurden
+
+PARAGRAPH 9 — SOURCE-PARALLEL READING
+
+This paragraph closely tracks the clear English block about disclosure of a
+vulnerability, a diplomatic crisis among Western intelligence allies, the
+Five Eyes alliance, manipulation of core logic, and loss of confidence in
+digital supremacy. This is useful parallel text; recovering it is not an
+independent discovery of those claims.
+
+PARAGRAPH 24 — PARTIAL CLOSING READING
+
+The clear contrast is between the secrecy of an algorithm and verifiable
+resistance/resilience. The paragraph links this to market value and the
+technology/defense sector. The term wuahaz and the final qualification remain
+ambiguous. Do not claim to have decoded wuahaz as AI-hack: that was a tempting
+but unverified hypothesis; the forward model also proposes autonome.
+
+RESEARCH / VALIDATION
+
+An independent source lead for sibling Lürian is the Lying/Cheating and later
+evil-act discussions in Book of Vile Darkness, also reproduced in the later
+Chivalry & Sorcery Red Book PDF saved here. This constrains word meanings but
+does not provide the original German intermediary. The Google translation
+saved here is a candidate aid only, not that missing intermediary.
+
+Three exploratory decoder families were tested on withheld working word pairs:
+- variable orthographic pieces: 12/24 top candidate, 13/24 within first six;
+- phonetic strings: 5/24 top candidate, 6/24 within first six;
+- fixed letter pairs with initial-vowel metathesis: 21/24 within first eight.
+These tests use manually proposed working pairs, not an independently verified
+gold corpus. They measure candidate retrieval, NOT percent of the article read.
+
+The phonetic approach performed worse and is not the active route.
+Many machine sentence outputs are still wrong. Foreign names and plausible
+German words can be false matches. All automatic readings are retained as
+proposals with alignment flags; none is a final translation.
+
+Files:
+input_paragraphs.json              all 24 source paragraphs and English blocks
+working_pairs_v10.json             latest working hypotheses, NOT a verified key
+pair_candidate_readings.json       all 24 automated candidates, NOT translations
+pair_model_validation_onsets.json  withheld-working-word search test
+phonetic_comparison.json           phonetic vs orthographic comparison
+source_constrained_pairs.json      source-aided German proposals, partly wrong
+
+NEXT WORK
+Resolve the remaining full words and compounds, especially paragraphs 4/6,
+using source-constrained alternatives and explicit cross-paragraph checks.
+Audit the other 20 paragraphs clause by clause. Do not infer a complete
+translation from the coherent finance paragraph or from the model's scores.

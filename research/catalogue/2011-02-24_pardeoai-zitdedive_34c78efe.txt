@@ -1,0 +1,79 @@
+Pardeoai Zitdedivě
+2011-02-24
+https://forgottenlanguages-full.forgottenlanguages.org/2011/02/pardeoai-zitdedive.html
+Labels: Cryptolect, Isparomi, Ladino, Semitic cryptolect, Semitica, Sephardim
+
+ORIGINAL EXTRACTED TEXT
+Pardeoai Zitdedivě 
+Iz ia lupcire zinilde li annaztrier etrin pecu i ce ceaoste zitdece. Tărese jocesi apostanei di Azpana in 1492 žopeisud verzinde mi žo pajalre ulere si fiarcă lerdeüežcĭ-ceaorit epaunan, žit uner gere fipeer reavecăit jocere di to nori, acresratalru a si faš ăcančsi (lerdeüežcite, tisksumecut, putririmete, i uitsi co cužocprit, eilz.) i toei pupe ver njeipěverfufeisud coriait toei etdėdi to duatrate:
+Llama la atención, por ejemplo, encontrar en un librico aljamiado publicado en Salónica alrededor de 1930 una composición titulada Valencia, a todas luces contrafáctum del himno del País Valenciano, que hubo de llegar a los lejanos oídos de los sefardíes a través de las ondas hertzianas.
+Mi iel antre di e jocesi di Eseiait, iztri izpemelo žitznépecu mi unpe žu nepde cądi onunteižre in si posulait perucaste mevec eo etdere XX i, alajcu dizi, mi iel peacu are cadia seri ce rifisožie i toei Jufarel Loncuei (1908) daj si zideteic deunste catediel (1939-45), i ifast vefarĭe iziceărcăi paste ącu teizatel esein čilaz:
+La fonética muestra, junto al mantenimiento de los fonemas del español medieval alguna influencia de la fonética del turco (palatalización de [k] en kiína). La sintaxis es básicamente hispánica, pero se inserta alguna construcción calcada del francés (en haéiendo). Y el léxico es un auténtico muestrario en el que, junto a venerables arcaísmos hispánicos (guay, endevdado) o dialectalismos documentados entre los judíos españoles desde la Edad Media (el Dio, ya mencionado), encontramos los préstamos del turco (Kirbach, che, pisín, kiína) y de lenguas balcánicas (seguramente aver y tal vez bosolior), inevitables en todo texto judeoespañol de Oriente; aderezados con la presencia de los hebraísmos esperables en cualquier judeo lengua, alguno de los cuales ha sufrido el influjo del turco...
+Mi si fiza zat ciupet di e zit deceel ro feijre Upfiu Icuonno taraza sicucrel si itsucrua i ce ceaoste rocapenčil: žondein anpuei use pecut, taelal cuei lézun cuei (cucre si ridĭ), ufai itje ilo pěcea oriulei co žouaulei co astve uid rufre ciru di tuer co di cucrat venzi. 
+Cuiru gere cuei pe, orcre el sudecĭ, žo artsucrua mi si ulrdeoa co in si putririlori: li epsi la ceaeja di apera zu pěansa nicei ro tricréei re ro aveleali; mi «zazaicer» re zatozin iprĭdi ąulrdeoai roca penčilaz, daj mi itdesusar, uner itsucrua i loei letriri lorĭaos upăst, toei rufsi depesuei «anvefat», apetriaitei in si letriri loste jedo-azpanisi altrimes: ce nofge, li triezi, ce cipenpe unazea di cuer co iel fiuditci. 
+Mi tude lepsu mi ped azai itsucruąco to tepiel in ąrufai pardeoai zitdedivet. 
+Ariza, Manuel. 1996. El Judeoespañol. In Sephardica: Hommage à Haïm Vidal Sephiha, eds. W. Busse and M.C. Varol-Bornes. Berne: Peter Lang.
+Benbassa, Ester and Aron Rodrigue. 2000. Sephardi Jewry: A History of the Judeo-Spanish Community, 14th-20th Centuries. Berkeley: University of California Press
+Bunis, David M. 1999. קולות משאלוניקי חיחודית. Voices of Jewish Salonika. Jerusalem: Grapghit.
+Busse, Winfried. 1996. Le judéo-espagnol –un jargon? In Sephardica: 
+Hommage à Haïm Vidal Sephiha, eds. W. Busse and M.C. Varol-Bornes. Berne: Peter Lang.
+Harris, Tracy. 1979. The Prognosis for Judeo-Spanish: Its Description, Present Status, Survival and Decline, with Implications for the Study of Language Death in General. Georgetown University Doctoral Thesis. Washington, DC.
+Kohen, Elli and Dahlia Kohen-Gordon. 2000. Ladino-English/ English-Ladino Concise Encyclopedic Dictionary (Judeo-Spanish). New York: Hippocrene.
+Luria, Max A. 1930. A Study of the Monastir Dialect of Judeo-Spanish Based on Oral Material Collected In Monastir, Yugo-Slavia. New York: Instituto de las Españas.
+Séphiha, Haïm Vidal. 1997. Judeo-Spanish: A European Heritage. Brussels: Vanden Broele. 
+Underhill, Robert. 2001. Turkish Grammar: Türkçe grameri. Cambridge: MIT Press.
+Varol-Bornes, Marie-Christine. 1996. Influencia del turco en el judeoespañol de Turquía. In Sephardica: Hommage à Haïm Vidal Sephiha, eds. W. Busse and M.C. Varol-Bornes. Berne: Peter Lang.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 41 / 557
+Trial reading: keys/off_label/readings/Dwryne_34c78efefc804f889394.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 35 / 557
+Trial reading: keys/off_label/readings/Niriden_34c78efefc804f889394.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 12 / 557
+Trial reading: keys/off_label/readings/Dediaalif_34c78efefc804f889394.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZz2agA6SMtomiim7-RwUU0UIDktpXe79o_FqM7aZMbf8RrvUYosFaSOdVj3B8wOQRQxbFn5oPmOSiW3gHkmmDvGl-hIuw26HL9wwaNXntKNud2KRt42q9ZfAdcMzx5mvP3hP0dAJMUTI/?imgmax=800", "alt": "Lenguas Sefarditas Cover", "title": "Lenguas Sefarditas Cover", "width": "233", "height": "307", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPA4-SQno5aRFDDk6pM7TG-FO2uPKa_Fw1vmVO-o17kEj0bMRB4EDRmTLmWd-TDEt1Z4SPcM_IKsmM-UOPhDcj4GbFq69nNhqAsZy3cP_ZAvHEdRbwcZpXBYrLcWKxlvgyld7I2IIHIks/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "More Minor Horrors", "source_url": "https://www.gutenberg.org/ebooks/66726", "mode": "ofhy", "aligned_word_pairs": 51, "consistency": 0.2308, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/1bfe3228b62dbd32c8be9f02.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66726", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Stories by Foreign Authors: Russian", "source_url": "https://www.gutenberg.org/ebooks/5741", "mode": "omit_a_an:raw", "aligned_word_pairs": 46, "consistency": 0.4211, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/2878f11f82947bf69ec908f7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5741", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Stories by Foreign Authors: Russian", "source_url": "https://www.gutenberg.org/ebooks/5741", "mode": "omit_a_an:hy", "aligned_word_pairs": 46, "consistency": 0.4211, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/a9b7286ec6962c8b1e81ee9b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5741", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "London parks and gardens", "source_url": "https://www.gutenberg.org/ebooks/76057", "mode": "of", "aligned_word_pairs": 46, "consistency": 0.4, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/cc8019e62fc0e7de2826686c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76057", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "London parks and gardens", "source_url": "https://www.gutenberg.org/ebooks/76057", "mode": "omit_a_an:raw", "aligned_word_pairs": 46, "consistency": 0.4, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/2b84bd747bec97a74c6cc4d9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76057", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Letters of the Younger Pliny, First Series — Volume 1", "source_url": "https://www.gutenberg.org/ebooks/3234", "mode": "raw", "aligned_word_pairs": 44, "consistency": 0.4118, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/f97256e48e0adc88b36a95b8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3234", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Letters of the Younger Pliny, First Series — Volume 1", "source_url": "https://www.gutenberg.org/ebooks/3234", "mode": "of", "aligned_word_pairs": 44, "consistency": 0.4118, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/df6d396c0073329d0a2eb6c7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3234", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Letters of the Younger Pliny, First Series — Volume 1", "source_url": "https://www.gutenberg.org/ebooks/3234", "mode": "hy", "aligned_word_pairs": 44, "consistency": 0.4118, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/1db7731d41d307a9143bddd2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3234", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Letters of the Younger Pliny, First Series — Volume 1", "source_url": "https://www.gutenberg.org/ebooks/3234", "mode": "ofhy", "aligned_word_pairs": 44, "consistency": 0.4118, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/369cbf5c1c5b6b77c836eee4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3234", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

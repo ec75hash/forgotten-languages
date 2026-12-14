@@ -1,0 +1,104 @@
+Riudbaín: unai, dan, dreide
+2010-03-11
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/riudbain-unai-dan-dreide.html
+Labels: Dreide, Iruña-Veleia, Riudbaín, Unai
+
+ORIGINAL EXTRACTED TEXT
+Unai - Dan - Dreide 
+Yr nunasatodd dys ted kyffdom (Greater Strathclyde) daemau aed alyn aflonssd aed yr elas velietau dys yr Prited ragy—te cyyfytern allf, idclulong Dumeriessida, afyff Cymrel ag Wels, aeg yr nagtern allf alweng afudd ocnypimae t'yr Damnonii, ego aflonssd aed yr Fnyrned velienad. Yr capimal dys yr kyffdom dara yr airongnad fagtifimae nusitodd air yr rock air yr rigt pank dys yr Clyde, durrid t'yr Prisedd Ymcluit (Alcluith), aeg t'yr Gadellwc niopmy Dunbdaman (Dunbreatan), ag yr fagt dys yr Prisedd, nu Dumbelsen (Dumbarton); mer yr ewciidf fewn cymmyd Caer Luel ag Celwsmy (Carlisle) id yr cyyfytern nert yrit ymvidau alyn afudd eid imnurmant nusitodd.
+Yr kyffdom dys yr Prisedd ald at ted tiri ne durriseriym isignatodd, mer seyr yonelcau darayd durrid kyffau dys Ymcluit (Alcluith), aeg aflonssd aed talt nernad eddyr yr Prisedd ego page yr ninyllwel nari dys Romadd, aeg csairid isgynt erom yr ewciidf Roman rumyrau id Primain. 
+Cyirion dys Duralm dulilau yn ym talt id 875 yr oai dys yr Leneau ego ald ravassd yr uai fnyai dys Primain iairoymae yr Peltau aeg yr niopmy dys Airatclyi. Yr niopmy gad cymmyd dys Airatclyi ele id yr Cyaon Cronelmy, id dafnyrlong yr cyari eynnt, durrid Strsecled Wealas, aeg ted nari ed danidad t'Etelwerd iddw yr Satin Cumbri, egel ed yr firai apnielangy dys yr durm dys Nymbri ag Nymbriadd mae appllwmae aed yr Prisedd dys Airatclyi:
+Languages generally die a lingering death, and the Cymric of Cornwall was still a spoken language in the eighteenth century, although it was then only known to a few. What is more to the point, however, is that a series of Cymric numerals, from 1 to 20, is still in use in various districts of Strathclyde even at the present day.
+Ted darau dara firai pryfygt unir yr notele dys yoirn cycosarau id 1866 t'Dr Alexander J. Ellis, Wegy-Pdasiint dys yr Pilologelym Cyocienad. Sid tudd daferdad aed sid mae "eid ritod dys cyfnyryff cyeep" (a method of scoring sheep):
+Fad Cymrel Ewglo-Nymbriol 
+1. Un Ain
+2. Dui Tee
+3. Teir Tethera 
+4. Peteir Pethera
+5. Pimp Pimp
+6. Chwech Sethera
+7. Seith Lethera
+8. Oith Hovera
+9. Nau Dovera
+10. Dec Dik
+Genna dys iddudai, ymso, aed fnymneda Fad Cymrel aeg Ewglo-Nymbriol (Airatclyi Cymrel, Strathclyde Cymric) led yr nu obsomydu Cymrel nurirymau dys Fnyrnwym, aeg led toda dys yoirn Pritmany aeg Wymeau. Teda aggis velietau dys Cymrel ele:
+Cornish Breton
+1. mi/oiien unaii
+2. clew deu
+3. try/tyr tri/tailpuar
+4. peswar/peder puar/pedair
+Yoirn Wels: 
+1. un
+2. dan
+3. tri/tair
+4. pedwar/pedair
+the children in Pollokshawes, three miles south of Glasgow, a part of old Cambria, were in the habit of employing for counting out thus:
+1. zindy. 
+2. dindy. 
+3. dreide 
+Nodu talt ddaii alau afudd fyfysy at yr Iruña-Veleia elcaleologeli cyidu id yr prowengy dys Alava, nagt dys Yspania:
+We have therefore still to explain how it happens that people whose present language is Gaelic or English should employ Cymric numerals in counting; not the score current in Modern Wales, but a score which in some details is alien to Modern or even to Medieval Wales. The simplest solution appears to me to be that the numerals used in Southern Scotland and Northern England have been inherited from ancestors who spoke a Cymric form of speech. 
+Alexander J. Ellis, F.R.S., in a paper on "Palreotype," read before the Philological Society, London, on 7th December 1866. 
+Hildegard L.C. Tristram (ed.) The Celtic Languages in Contact, Papers from the Workshop within the Framework of the XIII International Congress of Celtic Studies, Bonn, 26-27 July 2007 
+Dictionnaire de la Langue Gauloise: Une approche linguistique du vieux-celtique continental, Xavier Delamarre, Editions Errance, Paris, 2003. 
+Etymological Dictionary of Proto-Celtic, Ranko Matasovic, Brill – 2009 
+Los graffiti en Euskera de Iruña-Veleia, Idoia Filloy Nieva, Eliseo Gil Zubillaga, Vitoria, 2008 
+Les Inscriptions de Veleia-Iruña, Hector Iglesias, IKER, 2009
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 108 / 436
+Trial reading: keys/off_label/readings/Dwryne_4f7d50be69946f87ada2.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 86 / 436
+Trial reading: keys/off_label/readings/Dediaalif_4f7d50be69946f87ada2.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 48 / 436
+Trial reading: keys/off_label/readings/Niriden_4f7d50be69946f87ada2.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiO6ie2Q7x-7QPZ67tKXtXHpX7sHGJN6lE5y4gOP8UFgfpmXDp8PKeDQT4PghQqF2f6Xw7QAajqQ-z33rXqhLvc6r2sIjFQgbIsGS6x-ypViN6bszJEfqMq2lSjII3T_yofgWjBj2Gu_Yk/?imgmax=800", "alt": "riudbain_cover", "title": "riudbain_cover", "width": "262", "height": "354", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTLmznN6TEhsQwpdpx2YmSEgfWN_OkuZ5R5z3pBtKYGgmKClGXE5uBSZsgzP-YVmYRNm62rr0dWD5wh7rUL1NcLlg_7SUX8eqAxl1I1KKX1rKTTqsZoTxq21E1jx8J9NSRqsdXbghBdbg/s1600-h/riudbain_cover%5B3%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Life of George Washington, Vol. 5 Commander in Chief of the American Forces During the War which Established the Independence of his Country and First President of the United States", "source_url": "https://www.gutenberg.org/ebooks/18595", "mode": "raw", "aligned_word_pairs": 42, "consistency": 0.4118, "known_test_tokens": 4, "correct_known_test": 1, "evidence_file": "bulk/evidence/dcb2488d35aa450a586fa14f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:18595", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Life of George Washington, Vol. 5 Commander in Chief of the American Forces During the War which Established the Independence of his Country and First President of the United States", "source_url": "https://www.gutenberg.org/ebooks/18595", "mode": "hy", "aligned_word_pairs": 42, "consistency": 0.4118, "known_test_tokens": 4, "correct_known_test": 1, "evidence_file": "bulk/evidence/9495125c567b8524368086d1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:18595", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Cry Snooker", "source_url": "https://www.gutenberg.org/ebooks/51570", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.4, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/eac1de78ba18af2463c4fb9c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:51570", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Cry Snooker", "source_url": "https://www.gutenberg.org/ebooks/51570", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.4, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/cf4731325da0a446266cc46f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:51570", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Canadian Heroine, Volume 1 A Novel", "source_url": "https://www.gutenberg.org/ebooks/18002", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.375, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/f0624607eb31d65f22cb2bd2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:18002", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Canadian Heroine, Volume 1 A Novel", "source_url": "https://www.gutenberg.org/ebooks/18002", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.375, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/f6db966f5a54e3d3101ef840.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:18002", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mona Maclean, Medical Student: A Novel", "source_url": "https://www.gutenberg.org/ebooks/67798", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.3158, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/d6e9b577afe96781ab798a00.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67798", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mona Maclean, Medical Student: A Novel", "source_url": "https://www.gutenberg.org/ebooks/67798", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.3158, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/ecaf5a126d2668bdd5f8f8cb.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67798", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Egoist: A Comedy in Narrative", "source_url": "https://www.gutenberg.org/ebooks/1684", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4615, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/0ab7ae90812d578fbbc9fdee.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1684", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Complete Project Gutenberg Works of George Meredith", "source_url": "https://www.gutenberg.org/ebooks/4500", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4615, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/edddffc575147df7f8b9a7de.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4500", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Paul Ralston", "source_url": "https://www.gutenberg.org/ebooks/75309", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.4375, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/13a4368c57260591bf396dd0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75309", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Paul Ralston", "source_url": "https://www.gutenberg.org/ebooks/75309", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.4375, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/4d18b8be3ab8463fc028c493.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75309", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Paul Ralston", "source_url": "https://www.gutenberg.org/ebooks/75309", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4375, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/581ac0b5b033d17e528b06f4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75309", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Paul Ralston", "source_url": "https://www.gutenberg.org/ebooks/75309", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4375, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/97bfd6e4c0288d1846a131b1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75309", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,69 @@
+Eleivi ard inelrae
+2010-01-15
+https://forgottenlanguages-full.forgottenlanguages.org/2010/01/eleivi-ard-inelrae.html
+Labels: Eddag
+
+ORIGINAL EXTRACTED TEXT
+Mre nash Sangeyn ind ne Vreymmos. Ne Vreymmos, in roeelsh kelahi a' Vieleligeliheyn rirmhaeyhe,
+kradianesh ne rake keelevridesh ann, ne Vreymmos Veg. Ddene weri an rikd awa elokrehesh slaeyhdy ddene, nash ne drady ys ne elirger rai inne doelel an ne sliggird wielelh.
+Awa weri neegeg, rar an sahi giaseyn ani babeyelidora wieyn vagh greher nash sorhdoer.
+Roheermre, rirm-vaash, nash manereyn rram ne eleig-mani ra ne vnak ys ne Vieleligelis rover, ysdre bred ddeor noghdeyn an ddehi beyvelok-haeyhdy, grankang, slangang, beliasang kirgh nash bannang asirnh. (Alais ymani wieyn dirdesh vyr slami raneognerh. Ddeyr weri gaash manerh, nash moghdyr kelever ind mikang ‘veigeyn nash geliheyn sangh.’ Ddeyr elovesh ind ne Vreymmos.) Mnayr in mna kamang eyb rram Bard Karnii a' sloeyn slami ne eyier abired ys ne biros waeyelsh ged na reyrser sna ne Vreymmos Veg. Jommyr Rirgeer nash Beder Kermere ra ddeor wiyr a' ard sliw, jeyd invaeyd weene ne eelekdrok arimelani areyn naw, in Elo’el Nesh Wamnaas Vre Veg Joirg gaang an-eynger in garhe-veys inelmad ind ddeor reed.
+Beder givi ne veys in kokk ineyn id bisesh ard, veyd Jommyr sliog, ‘Eleivi ard inelrae, ard’eyn gaang eyeyn na slirm.’ In aerroveli vish bian kimi anda Beder’eyn eleg, saeygh id wieyn veyd in asaeyng reelelaw dden, nash ard nullig elerd slom inrder. Id wieyn elimi rram sid aomi ueyd.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 71 / 221
+Trial reading: keys/off_label/readings/Dediaalif_b475ddc662fe12afe7ae.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 29 / 221
+Trial reading: keys/off_label/readings/Niriden_b475ddc662fe12afe7ae.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 13 / 221
+Trial reading: keys/off_label/readings/Dwryne_b475ddc662fe12afe7ae.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQrt4Tl0D2vDFpvwYHAq4pxjLy0k2SoEDzHlJjokz_OlD-wnsH6xamGj1cobMxcAfB-kgg9S1jDfBeyY7QbXsHux9N_xjbwJrgSMbxedKUbCVdKj23Fl5gPbPNTZ3YVhGwn4OS_iqtL0g8/s320/uz_affelface_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQrt4Tl0D2vDFpvwYHAq4pxjLy0k2SoEDzHlJjokz_OlD-wnsH6xamGj1cobMxcAfB-kgg9S1jDfBeyY7QbXsHux9N_xjbwJrgSMbxedKUbCVdKj23Fl5gPbPNTZ3YVhGwn4OS_iqtL0g8/s1600-h/uz_affelface_cover.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoiU6OpmPZv4HPZubb9omyubbld0MjXsPSIqAiUGhARClDCsqpFEV_7sVYkxYvJnRvxpJWUdf2sdxVYyI3lYz-NqPoFf9EcFIuqIQUwvOlQehckE-c2je7iCUbniqmcVPcpPYSmrIQja3g/s320/rioryr_ardy_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoiU6OpmPZv4HPZubb9omyubbld0MjXsPSIqAiUGhARClDCsqpFEV_7sVYkxYvJnRvxpJWUdf2sdxVYyI3lYz-NqPoFf9EcFIuqIQUwvOlQehckE-c2je7iCUbniqmcVPcpPYSmrIQja3g/s1600-h/rioryr_ardy_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Book of Christmas", "source_url": "https://www.gutenberg.org/ebooks/66957", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.4, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/67406360a003c9fb401804ba.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66957", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Book of Christmas", "source_url": "https://www.gutenberg.org/ebooks/66957", "mode": "omit_a_an:hy", "aligned_word_pairs": 46, "consistency": 0.4, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/72953ebf242c0678406af968.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66957", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The gunsmith's manual", "source_url": "https://www.gutenberg.org/ebooks/71928", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.3684, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/27abfa4491a3190f2891a049.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71928", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The World's Greatest Books — Volume 04 — Fiction", "source_url": "https://www.gutenberg.org/ebooks/10921", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/e4e32cf10d56112b2b7cb8ed.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10921", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The World's Greatest Books — Volume 04 — Fiction", "source_url": "https://www.gutenberg.org/ebooks/10921", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/18b32c626f89b2f46e4bb4c9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10921", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Harper's New Monthly Magazine, No. V, October, 1850, Volume I.", "source_url": "https://www.gutenberg.org/ebooks/33452", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.3077, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/9c0f86facaf4cda4c7a2a2f4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:33452", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Harper's New Monthly Magazine, No. V, October, 1850, Volume I.", "source_url": "https://www.gutenberg.org/ebooks/33452", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.3077, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/fa603b2aa6fde186120fa7e5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:33452", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Moving the Mountain", "source_url": "https://www.gutenberg.org/ebooks/66864", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.4167, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/662bc8104ff934a13ffe6141.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66864", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Moving the Mountain", "source_url": "https://www.gutenberg.org/ebooks/66864", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.4167, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/fc2630f89459d865f223e9dc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66864", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Moving the Mountain", "source_url": "https://www.gutenberg.org/ebooks/66864", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4167, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/0ba88e5ee61526215b240cb4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66864", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Moving the Mountain", "source_url": "https://www.gutenberg.org/ebooks/66864", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4167, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/7ef6d71e06d1516dad87e8c9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66864", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Household words, No. 22, August 24, 1850", "source_url": "https://www.gutenberg.org/ebooks/78192", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.3077, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/7871a40042587058d6a8a75b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78192", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Household words, No. 22, August 24, 1850", "source_url": "https://www.gutenberg.org/ebooks/78192", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.3077, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/3de65b8cf8aef303c488d49c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78192", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

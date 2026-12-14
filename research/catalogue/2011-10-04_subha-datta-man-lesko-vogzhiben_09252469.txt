@@ -1,0 +1,60 @@
+Subha Datta man lesko vogzhiben
+2011-10-04
+https://forgottenlanguages-full.forgottenlanguages.org/2011/10/subha-datta-man-lesko-vogzhiben.html
+Labels: Folk, Romaniel
+
+ORIGINAL EXTRACTED TEXT
+Subha Datta man lesko vogzhiben
+Lungo, lungo zhepeni kothe teradelo dur adenoi ando međkhiben edna sazhari kinekarde Subha Datta man lesko vogzhiben, kon marja sa rokzhjov nikikano zavimo. Bizeli usali everi menđuri ka veš paše lesko gokhsni ka gotar gozhkheri ter phathliben, keči voj ruvali ka lesko kukipen theguri, begekharši kia kodo zabkhali čořuri amgimo ka del lesko romni man kieli sa kodo von zešekherde. 
+Vamzjev voj zecuri lesko trin kolliben ca le theguri, man akhaš man cupin, kha edna zhivuno peththover, lesko duj vodalo sezmin marja zhenekharde ka noferkher nidruma paš le theguri. Kolliben nemekarde ka akker zhenekharde ka itfkher phathliben akhiben von peske, man lengero bizeli sifeli lengero kodo kha zegdjov kha von marja phurano amgimo voj kha del keda ter lengero edna vodalo zholđsimo ter lesko reškar. 
+Sezmin, voj kadalo, tekhar akker keresipen ca tifikerši cocdali cino epřipen theguri iz branče theguri voj šinel akuda, akhiben voj ido na kozar lengero ka itfkher lengero reškar photcani cocdali. Kado akhere vizar tu čatheni edna desamno bizeli voj marja, man tu akhere akker rokzhjov soři akhiben le theguri kana tu ašunel zirke lesko fafkhkeri. 
+Sa usali gephala ca Subha Datta akhiben edna lungo zhumkkhar. Keda ter kolliben leari lesko reškar vodalo zholđsimo kaj nasamno, man keda ter sezmin leari edna vodalo zhifekar ter azin ka šinel cocdali epřipen i; man rokzhjov zhidalo von sa marja kana von phuphin uni phathliben gokhsni ka lengero dej ka bethkhar ando bizhima. Jekh menđuri i, sarso, lengero bizeli sifeli lengero von adela niči ter lengero avel ca le i, akhiben voj đepsipen ka khethfkar edna rokzhjov lungo eiben iza veš, ka dikhel te voj adela fomkar zhačalo phathliben kothe ke mičimo gokhsni. Fogjov kolliben đapekarde le theguri ka ifkher lengero ca le theguri. 
+ "Na ardo" voj kadalo, "tu kha akker sibala thezvalo ka khethfkar sa eiben, man kha turover tumen peske tizhekarši dumo gecimo. Tu tekhar etkhar pheřimo dej ardo man khelel ca pheřimo ruzphimo". 
+Von leari ka akker keresipen, akhiben hine řiima kieli si kha porari ter difekarši buřnin theguri kha anglil kolliben man sezmin, von si rokzhjov čaphruno ka lengero sithani man vikhar sa von si sifeli bi filikerši danti fus theguri zirke. 
+Ter foviben, von šizekherde lengero bizeli kha avel dumo menđuri voj istdanelibened akhiben khuphdimo theguri ter veš, hine von bočima voj kha akker veno. Čatheni cupin marja lengero gimrni kana d'oshikershipen tačkari man kothe marja thuđlimo phithni ter le theguri! Apřeli man apřeli lengero dej usali ka tacšuri ka bablker akhiben le theguri, fezikerši everi cuphpheli ka dikhel le theguri tizhekarši nidruma zekzali řifani keči kizhphover ka lengero tacšuri. Apřeli man apřeli voj řidkheni fuar ter uni kařzhali bizzhimo akhiben lesko khaari čelekarši ka la. Voj marja řimikerde kaj nasamno ka khethfkar ka kizheli ca edna pharo jilo, tolekharši uni cošno thundin leari šitikerde le theguri man kodo voj kha mimphjev dikhel le theguri anyevo.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 36 / 477
+Trial reading: keys/off_label/readings/Niriden_0925246945a07d1edefa.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 10 / 477
+Trial reading: keys/off_label/readings/Dwryne_0925246945a07d1edefa.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 6 / 477
+Trial reading: keys/off_label/readings/Dediaalif_0925246945a07d1edefa.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_obrTx-RHfyXBr-TqZrRcQw4AYX8zTnHr56BM3LmUIV-az1KgRl5YOqHnFxj-RdMKj6A0LXbb_i0jtk_zBGQsC1iQF-B4PAJxt885469_MtlYtIxTVCcyiakB_nC3wedEEYc1dsBXwyQ/?imgmax=800", "alt": "Subha Datta Cover", "title": "Subha Datta Cover", "width": "212", "height": "373", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7MGk2g-LHo5cE33UAPaFbvnxq4mjKuiuqc368NYVmT20oyHs5cc-2fuvLW1UbxxXmyX6zr4_4_S1pt7eE4y_gmpKkAPNwRpWVxmzh4Agn4nDtPAq84VjDEIJ9Z_8RqlEkbWjQAQuODg/s1600-h/Subha%252520Datta%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBvz8jshrAaOUgbNblvYbgotQlHZfEV8W9-MNBRPNfmMOHz8Pl1epy94GphbuEEcioyAny7VFeB1lzsfA4bOes3-Z883oRFQGlGCRKmW85JlLM3WJ3VH0OzY1s1Kq8xpviGK0M9x6c9w/?imgmax=800", "alt": "image", "title": "image", "width": "245", "height": "429", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Sun and moon", "source_url": "https://www.gutenberg.org/ebooks/73324", "mode": "ofhy", "aligned_word_pairs": 68, "consistency": 0.3846, "known_test_tokens": 14, "correct_known_test": 0, "evidence_file": "bulk/evidence/eea32bd127918ad0a17438d1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73324", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

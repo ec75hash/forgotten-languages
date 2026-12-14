@@ -1,0 +1,363 @@
+{
+ "by_year": {
+  "2010": {
+   "posts": 237,
+   "words": 41881,
+   "markers_per_10k": 7.9,
+   "phrases_per_10k": 2.39,
+   "dashes_per_10k": 17.9
+  },
+  "2011": {
+   "posts": 263,
+   "words": 163552,
+   "markers_per_10k": 8.7,
+   "phrases_per_10k": 0.55,
+   "dashes_per_10k": 10.4
+  },
+  "2012": {
+   "posts": 367,
+   "words": 109153,
+   "markers_per_10k": 4.9,
+   "phrases_per_10k": 0.37,
+   "dashes_per_10k": 8.3
+  },
+  "2013": {
+   "posts": 337,
+   "words": 58000,
+   "markers_per_10k": 7.2,
+   "phrases_per_10k": 1.21,
+   "dashes_per_10k": 11.9
+  },
+  "2014": {
+   "posts": 375,
+   "words": 59338,
+   "markers_per_10k": 5.9,
+   "phrases_per_10k": 1.35,
+   "dashes_per_10k": 6.2
+  },
+  "2015": {
+   "posts": 293,
+   "words": 53706,
+   "markers_per_10k": 4.5,
+   "phrases_per_10k": 0.56,
+   "dashes_per_10k": 5.6
+  },
+  "2016": {
+   "posts": 259,
+   "words": 56943,
+   "markers_per_10k": 4.9,
+   "phrases_per_10k": 0.35,
+   "dashes_per_10k": 4.2
+  },
+  "2017": {
+   "posts": 171,
+   "words": 46703,
+   "markers_per_10k": 5.1,
+   "phrases_per_10k": 1.07,
+   "dashes_per_10k": 1.7
+  },
+  "2018": {
+   "posts": 166,
+   "words": 53922,
+   "markers_per_10k": 6.5,
+   "phrases_per_10k": 1.3,
+   "dashes_per_10k": 3.7
+  },
+  "2019": {
+   "posts": 194,
+   "words": 55923,
+   "markers_per_10k": 4.8,
+   "phrases_per_10k": 0.72,
+   "dashes_per_10k": 1.4
+  },
+  "2020": {
+   "posts": 202,
+   "words": 63874,
+   "markers_per_10k": 5.3,
+   "phrases_per_10k": 1.57,
+   "dashes_per_10k": 1.7
+  },
+  "2021": {
+   "posts": 383,
+   "words": 76689,
+   "markers_per_10k": 5.6,
+   "phrases_per_10k": 1.3,
+   "dashes_per_10k": 2.1
+  },
+  "2022": {
+   "posts": 264,
+   "words": 70601,
+   "markers_per_10k": 5.2,
+   "phrases_per_10k": 0.99,
+   "dashes_per_10k": 2.4
+  },
+  "2023": {
+   "posts": 372,
+   "words": 94901,
+   "markers_per_10k": 10.3,
+   "phrases_per_10k": 1.9,
+   "dashes_per_10k": 2.7
+  },
+  "2024": {
+   "posts": 293,
+   "words": 116333,
+   "markers_per_10k": 11.2,
+   "phrases_per_10k": 2.23,
+   "dashes_per_10k": 3.7
+  },
+  "2025": {
+   "posts": 306,
+   "words": 104339,
+   "markers_per_10k": 16.2,
+   "phrases_per_10k": 4.89,
+   "dashes_per_10k": 6.3
+  },
+  "2026": {
+   "posts": 187,
+   "words": 45423,
+   "markers_per_10k": 13.0,
+   "phrases_per_10k": 5.06,
+   "dashes_per_10k": 17.2
+  }
+ },
+ "by_half_year": {
+  "2010a": {
+   "posts": 117,
+   "words": 15079,
+   "markers_per_10k": 5.3,
+   "phrases_per_10k": 2.65,
+   "dashes_per_10k": 23.9
+  },
+  "2010b": {
+   "posts": 120,
+   "words": 26802,
+   "markers_per_10k": 9.3,
+   "phrases_per_10k": 2.24,
+   "dashes_per_10k": 14.6
+  },
+  "2011a": {
+   "posts": 81,
+   "words": 12390,
+   "markers_per_10k": 6.5,
+   "phrases_per_10k": 0.81,
+   "dashes_per_10k": 9.7
+  },
+  "2011b": {
+   "posts": 182,
+   "words": 151162,
+   "markers_per_10k": 8.9,
+   "phrases_per_10k": 0.53,
+   "dashes_per_10k": 10.5
+  },
+  "2012a": {
+   "posts": 224,
+   "words": 75505,
+   "markers_per_10k": 5.0,
+   "phrases_per_10k": 0.26,
+   "dashes_per_10k": 9.8
+  },
+  "2012b": {
+   "posts": 143,
+   "words": 33648,
+   "markers_per_10k": 4.5,
+   "phrases_per_10k": 0.59,
+   "dashes_per_10k": 5.1
+  },
+  "2013a": {
+   "posts": 110,
+   "words": 19992,
+   "markers_per_10k": 11.5,
+   "phrases_per_10k": 0.0,
+   "dashes_per_10k": 15.5
+  },
+  "2013b": {
+   "posts": 227,
+   "words": 38008,
+   "markers_per_10k": 5.0,
+   "phrases_per_10k": 1.84,
+   "dashes_per_10k": 10.0
+  },
+  "2014a": {
+   "posts": 190,
+   "words": 28326,
+   "markers_per_10k": 7.1,
+   "phrases_per_10k": 1.77,
+   "dashes_per_10k": 9.2
+  },
+  "2014b": {
+   "posts": 185,
+   "words": 31012,
+   "markers_per_10k": 4.8,
+   "phrases_per_10k": 0.97,
+   "dashes_per_10k": 3.5
+  },
+  "2015a": {
+   "posts": 138,
+   "words": 28665,
+   "markers_per_10k": 4.2,
+   "phrases_per_10k": 1.05,
+   "dashes_per_10k": 6.3
+  },
+  "2015b": {
+   "posts": 155,
+   "words": 25041,
+   "markers_per_10k": 4.8,
+   "phrases_per_10k": 0.0,
+   "dashes_per_10k": 4.8
+  },
+  "2016a": {
+   "posts": 126,
+   "words": 26077,
+   "markers_per_10k": 3.5,
+   "phrases_per_10k": 0.0,
+   "dashes_per_10k": 4.2
+  },
+  "2016b": {
+   "posts": 133,
+   "words": 30866,
+   "markers_per_10k": 6.2,
+   "phrases_per_10k": 0.65,
+   "dashes_per_10k": 4.2
+  },
+  "2017a": {
+   "posts": 118,
+   "words": 29080,
+   "markers_per_10k": 5.8,
+   "phrases_per_10k": 1.03,
+   "dashes_per_10k": 0.7
+  },
+  "2017b": {
+   "posts": 53,
+   "words": 17623,
+   "markers_per_10k": 4.0,
+   "phrases_per_10k": 1.13,
+   "dashes_per_10k": 3.4
+  },
+  "2018a": {
+   "posts": 77,
+   "words": 29242,
+   "markers_per_10k": 6.5,
+   "phrases_per_10k": 1.03,
+   "dashes_per_10k": 3.1
+  },
+  "2018b": {
+   "posts": 89,
+   "words": 24680,
+   "markers_per_10k": 6.5,
+   "phrases_per_10k": 1.62,
+   "dashes_per_10k": 4.5
+  },
+  "2019a": {
+   "posts": 83,
+   "words": 24593,
+   "markers_per_10k": 4.5,
+   "phrases_per_10k": 1.22,
+   "dashes_per_10k": 1.2
+  },
+  "2019b": {
+   "posts": 111,
+   "words": 31330,
+   "markers_per_10k": 5.1,
+   "phrases_per_10k": 0.32,
+   "dashes_per_10k": 1.6
+  },
+  "2020a": {
+   "posts": 99,
+   "words": 35725,
+   "markers_per_10k": 3.4,
+   "phrases_per_10k": 1.68,
+   "dashes_per_10k": 1.7
+  },
+  "2020b": {
+   "posts": 103,
+   "words": 28149,
+   "markers_per_10k": 7.8,
+   "phrases_per_10k": 1.42,
+   "dashes_per_10k": 1.8
+  },
+  "2021a": {
+   "posts": 255,
+   "words": 53206,
+   "markers_per_10k": 4.9,
+   "phrases_per_10k": 0.75,
+   "dashes_per_10k": 1.9
+  },
+  "2021b": {
+   "posts": 128,
+   "words": 23483,
+   "markers_per_10k": 7.2,
+   "phrases_per_10k": 2.56,
+   "dashes_per_10k": 2.6
+  },
+  "2022a": {
+   "posts": 126,
+   "words": 21926,
+   "markers_per_10k": 6.4,
+   "phrases_per_10k": 0.46,
+   "dashes_per_10k": 3.2
+  },
+  "2022b": {
+   "posts": 138,
+   "words": 48675,
+   "markers_per_10k": 4.7,
+   "phrases_per_10k": 1.23,
+   "dashes_per_10k": 2.1
+  },
+  "2023a": {
+   "posts": 173,
+   "words": 49253,
+   "markers_per_10k": 7.7,
+   "phrases_per_10k": 1.83,
+   "dashes_per_10k": 1.2
+  },
+  "2023b": {
+   "posts": 199,
+   "words": 45648,
+   "markers_per_10k": 13.1,
+   "phrases_per_10k": 1.97,
+   "dashes_per_10k": 4.4
+  },
+  "2024a": {
+   "posts": 136,
+   "words": 52110,
+   "markers_per_10k": 12.1,
+   "phrases_per_10k": 1.73,
+   "dashes_per_10k": 4.4
+  },
+  "2024b": {
+   "posts": 157,
+   "words": 64223,
+   "markers_per_10k": 10.4,
+   "phrases_per_10k": 2.65,
+   "dashes_per_10k": 3.1
+  },
+  "2025a": {
+   "posts": 161,
+   "words": 51404,
+   "markers_per_10k": 13.6,
+   "phrases_per_10k": 2.14,
+   "dashes_per_10k": 6.0
+  },
+  "2025b": {
+   "posts": 145,
+   "words": 52935,
+   "markers_per_10k": 18.7,
+   "phrases_per_10k": 7.56,
+   "dashes_per_10k": 6.6
+  },
+  "2026a": {
+   "posts": 142,
+   "words": 37125,
+   "markers_per_10k": 12.4,
+   "phrases_per_10k": 5.93,
+   "dashes_per_10k": 19.4
+  },
+  "2026b": {
+   "posts": 45,
+   "words": 8298,
+   "markers_per_10k": 15.7,
+   "phrases_per_10k": 1.21,
+   "dashes_per_10k": 7.2
+  }
+ }
+}

@@ -1,0 +1,221 @@
+LULUWA — 28 NOVEMBER 2026 — PRIOR-METHOD SOURCE INVESTIGATION
+
+Result
+
+The new post is strongly linked to a composite of earlier Yudai'ic passages from
+January, February and June 2023. This finding came from reusing the prior corpus
+and its original structural/codebook tools. No tested external source meets the
+previous source-verification standard, so this run does not supply a source-verified
+English translation of the hidden prose.
+
+1. Exact target and acquisition
+
+Canonical title: לאבלערה
+The supplied title לאבלעערה contains an additional ע.
+Canonical URL:
+https://forgottenlanguages-full.forgottenlanguages.org/2026/11/blog-post_28.html
+Author: Luluwa
+HTML publication: 2026-11-28T08:38:00+01:00
+Tags: Theosophy; Yudai'ic
+Body: 10 prose paragraphs, 1,103 whitespace words, plus its one-word heading.
+
+The canonical page returned HTTP 200. The independently fetched feed confirms
+the same title, permalink and date. The date archive and all three cited pages
+were also retrieved. The original body is available; the earlier Wayback 403 is
+not a body-availability limitation.
+
+Raw responses, timestamps, status, headers, full original text, DOM paragraphs,
+body HTML and hashes are under acquisition/. The exact prior corpus extractor
+was imported through AST to avoid its acquisition side effects. See
+acquisition/ACQUISITION.md and acquisition/manifest.json.
+
+2. Prior runs and unchanged criteria
+
+Reviewed source-recovery run:
+fl_archive_decode_20261109/
+  FINDINGS.txt:9-34 — reviewed scope and the complete Uamaynane precedent.
+  build_report.py:55-72 — leave-one-paragraph-out lexical validation;
+    mappings from other paragraphs need at least 90% modal agreement.
+  reviewed_validation.json — retained validation results.
+
+Strict multi-anchor run:
+fl_decode_2017_2024_overnight_20261109/
+  code/overnight.py:344-409 — repeated-word signatures, nonoverlapping anchors,
+    alternating training/test anchors, source provenance and acceptance gate.
+  Required: >=3 selected anchors, >=90 word pairs, >=0.95 mapping consistency,
+    >=20 held-out known tokens, and >=0.93 held-out agreement.
+  code/overnight.py:411-461 — evaluated paragraphs do not train the frozen key.
+
+Punctuation-rhythm and codebook run:
+fl_shazam_20261110/code/
+  rhythm.py:17-24,61-72 — eight consecutive punctuation gaps, at least 40 words
+    and five distinct gap counts; raw/of/hy/ofhy source variants.
+  verify.py:39-113 — matched stretches, repeated-word consistency, shuffle.
+  diary.py:105-106 — checked rule: >=20 repeated-token positions and >=0.8
+    consistency.
+  ../2015_2018_20261113/recover.py:65-90 — disjoint whole-stretch held-out tests.
+
+Prior encoded-text reuse tools:
+fl_bibliographies_20261109/skeleton/
+  skeleton.py and twin_align.py — retained body/skel/sw/segwords/pairs_from/
+    consistency functions, minscore=12 and minocc=3.
+
+Exact line citations, thresholds, execution precautions and script hashes:
+precedent/METHOD_AUDIT.txt and precedent/provenance.json.
+
+3. Successful precedent replay
+
+The unchanged Uamaynane / A Wanderer in the Spirit Lands pair passes again:
+  raw: 9 anchors, 473 word pairs, mapping consistency 0.997886,
+       113 held-out known tokens, held-out agreement 0.991150.
+  fused-of: 5 anchors, 120 pairs, consistency 1.0,
+       24 held-out known tokens, held-out agreement 1.0.
+The fixed-seed shuffled source produces zero candidates. All eight reviewed
+cross-paragraph validation records reproduce their retained results exactly.
+
+The independent Shazam replay also passes: 31 raw / 32 hyphen-variant K8 hits;
+477 / 487 repeated-token positions; consistency 1.0, compared with shuffled
+consistency 0.2453 / 0.2279. The reversed decoy produces zero hits.
+
+Artifacts: precedent/replayed_multi_anchor.json,
+precedent/replayed_reviewed_validation.json,
+precedent/clean-source-rhythm-check.json.
+
+4. Prior results materially reused
+
+All 35 retained Yudai'ic posts were compared using the original twin code.
+The strongest relationships are:
+
+  Target P1 -> /2023/01/blog-post.html, final hidden paragraph.
+    175 aligned word pairs; repeated-word consistency 1.0.
+  Target P2-P9 -> /2023/02/blog-post.html, eight hidden paragraphs.
+    Whole-post comparison: 74 segments, 644 word pairs, 317 repeated-pivot
+    tokens; consistency 0.9905362776.
+  Target P10 -> /2023/06/blog-post_25.html, first hidden paragraph.
+    176 aligned word pairs; repeated-word consistency 1.0.
+
+Nine target paragraphs produce positive individual matches at the unchanged
+minscore=12. There are 968 aligned pairs across those comparisons. This is a
+pair count, not an English-translation coverage percentage.
+
+P3 is the explicit short-paragraph exception: no match reaches minscore=12.
+The threshold was not lowered. A separate frozen cross-script map, learned from
+the other high-scoring segments, predicts 31/59 P3 tokens; all 31 occur in order
+in the older February paragraph 2. That paragraph contains 63 tokens including
+four literal -lrb/-rb markers. This test assigns prior Arabic-script tokens,
+not English meanings, and uses the separately recorded NFKC/whitespace regime.
+
+Aligned excerpt, target P2:
+  הלזהי גּיש זהר לחחזם לאבלערה לזפסּ הלחחכו נטרי הלרחח
+Older February passage:
+  هلزهی جیش زهر لححزم لابلعره لزفس هلححکو نطری هلرحح
+The complete 58-pair paragraph and all other aligned originals are retained in
+reference-reuse/paragraph_reuse.json. Full cross-script evidence and script
+hashes are in target_yudai_reuse.json and paragraph3_heldout_crossscript.json.
+
+Thus the useful prior finding is encoded-passage/codebook reuse. None of the
+35 retained Yudai'ic posts has an accepted English decode/source match in the
+imported catalogue. Older broad Gutenberg hits have approximately 0.37-0.43
+lexical consistency, below the 0.8 checked rule and near their shuffled scores.
+They do not provide an English dictionary for this target. Prior Yudai-related
+positive twin pairs (12, consistency 0.8939-1.0) do support the reuse detector.
+
+5. The three requested references
+
+FL-310725: /2025/07/blog-post_31.html
+  Luluwa; Sufism and Yudai'ic. Bibliography names López-Anguita 2021 on Ibn
+  'Arabi, Monroe's review of Austin's Sufis of Andalusia, and Shafik 2012 on
+  Abu Madyan. The target comparison yields 74 pairs but only 9 repeated-pivot
+  tokens and consistency 0.333333; it fails the checked rule.
+
+FL-311224: /2024/12/blog-post_31.html
+  Dashidd; Sufism and Yudai'ic. No qualifying target-aligned segments.
+
+FL-140924: /2024/09/blog-post_14.html
+  Lyrtit; Sufism, Theosophy and Yudai'ic. Bibliography includes Judeo-Persian
+  manuscript studies, McGinn on Cabala and Wolfson on vision/imagination.
+  No qualifying target-aligned segments.
+
+All three are real, relevant ranking leads; none is a verified donor. The much
+stronger 2023 passage relationships were found by the retained-corpus search,
+rather than supplied by the target's three references.
+
+6. External source tests
+
+Final pool: 1,141 retained source files plus three newly acquired clean texts.
+The retained files include full texts, abstracts, excerpts and landing-page
+text; this is not a claim that 1,141 complete books were searched. All 1,141
+retained text hashes still match their recorded prior-source hashes.
+
+Final original-method scan: 1,144 scanned, zero skipped, zero errors,
+116 source/mode candidate records, ZERO accepted multi-anchor matches.
+Every weak hit has exactly one 24-word anchor and zero held-out known tokens.
+Those hits do not approach the prior acceptance gate.
+
+The three new clean versions are:
+  - López-Anguita 2021: complete publisher JATS body, 73 paragraphs / 8,694 words.
+    https://mdpi-res.com/d_attachment/religions/religions-12-00040/article_deploy/religions-12-00040.xml
+  - Shafik 2012: complete Spanish paper from the University of Cádiz repository.
+    https://rodin.uca.es/bitstream/handle/10498/15495/379_412.pdf?isAllowed=y&sequence=1
+  - Austin, Sufis of Andalusia: authorized Beshara excerpt, not the whole book.
+    https://beshara.org/publications-sufis-of-andalusia-21/
+
+All three return zero repeated-word source candidates. They also return zero
+exact punctuation-rhythm hits against the target's 98 eligible K8 windows,
+across raw/of/hy/ofhy. Including the target heading changes neither result.
+No source-conditioned English reading was generated from these zero-hit tests.
+
+The negative result applies to these available versions. It does not test the
+remainder of Austin's book, every Ibn 'Arabi translation, or an unidentified
+donor outside the retained pool. These are acquisition bounds, not a reason to
+promote an unmatched thematic lead into a translation.
+
+Final scan: final-source-scan/scan_summary.json.
+Direct clean tests: clean-direct-candidate-scan/scan_summary.json.
+Source URLs, retrieval status, raw/derived hashes and extraction notes:
+sources/acquisition-candidates/manifest.json.
+
+7. Deviations and failed acquisition paths
+
+All matching/acceptance thresholds and original word tokenization were kept.
+The old Worker constructor/setup were bypassed, with an in-memory SQLite state
+and new output directory, to preserve the historical checkpoint and allow a
+November 2026 target. Only the new target was indexed rather than the old
+3,797-post batch; the <=30-signature frequency filter therefore uses a smaller
+population. Downstream acceptance gates were unchanged.
+
+The raw legacy target text has single line breaks; the old parser sees one
+1,120-token paragraph including small metadata lines. A separately documented
+DOM-paragraph analysis version has 10 prose paragraphs / 1,103 tokens. Raw and
+DOM versions returned identical candidate sets and all validation metrics on
+the 1,142-file initial pool. No qualifying match was created or hidden by this
+segmentation change. See target_preprocessing.json and
+precedent/raw_vs_html_segmentation.json.
+
+The unchanged old tokenizer runs its word regex before NFD normalization within
+each token. Whole-text NFKC before that regex would split dagesh-bearing tokens
+and change the baseline count to 1,223; it was not used for the external scan.
+The separate twin/held-out cross-script sensitivity checks are labeled in their
+own artifacts and do not claim to be English held-out validation.
+
+The first López-Anguita PDFs render but have a corrupt/duplicated text layer.
+Their 18 MB layout extraction is not a reliable full-text candidate. The
+exploratory scan is preserved, but the FINAL pool replaces that file with the
+clean official XML body. MDPI HTML/XML endpoint 403 responses and the successful
+static publisher XML are recorded, not silently conflated.
+
+8. Plain-English account
+
+The November post repackages older Yudai'ic prose in Hebrew script, drawing its
+opening, middle and ending from three 2023 posts. There are localized changes
+between versions; the codebook/paragraph relationships are strongly supported.
+
+The religious and mystical framing is visible in its labels, links and earlier
+bibliographies. The actual English donor and a source-verified English account
+of the hidden prose remain unidentified. Calling it a passage from Ibn 'Arabi
+or Abu Madyan, or supplying a fluent mystical translation, would go beyond the
+measured result. The concrete advance is a cross-script passage genealogy and
+an exact, reproducible record of which source tests failed the prior standard.
+
+Only this new research folder was written. The earlier corpus, research files,
+matching scripts, checkpoint and existing FL library site were left intact.

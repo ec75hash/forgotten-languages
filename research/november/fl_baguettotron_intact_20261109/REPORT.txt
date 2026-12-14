@@ -1,0 +1,12 @@
+Baguettotron corrected rerun completed.
+All 2588 tensors, including 2256 expert tensors, verified exactly against checkpoint cast to float16.
+20 behavior probes without errors; 43 paragraph captures, 47 layers; 298 candidates.
+Original overnight Baguettotron results invalid due to missing/newly initialized expert weights.
+
+Condition | Invalid original mean Top-5 | Corrected mean Top-5 | Corrected best Top-5 layer
+Authentic FL | 31.7397% | 6.0826% | L44: 15.6863%
+Shuffled FL | 11.3809% | 5.2733% | L44: 12.1569%
+Parallel anchor | 10.8135% | 0.6258% | L44: 2.3529%
+
+These scores measure externally fitted held-out-word retrieval, not unaided translation.
+Original artifacts preserved. All new behavior and representation measurements were generated afresh.

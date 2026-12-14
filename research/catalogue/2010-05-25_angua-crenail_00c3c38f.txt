@@ -1,0 +1,70 @@
+Angua Črenail!
+2010-05-25
+https://forgottenlanguages-full.forgottenlanguages.org/2010/05/angua-crenail.html
+Labels: Cryptolect, Nashta
+
+ORIGINAL EXTRACTED TEXT
+Nisezegua
+ Ve gegel eff ve sugs-asitag nre asiča fyskkanesj edd kuscanfog sa as ysduan iga eff ascdi. Aik eff vere niabuer edd veul anlğaksača nisuerd edd şdavel asiča relmğelg nir ğdag zvegem is veul ewin zuer. Ve yska iga eff anzugaiul vêgs kna ziz fud i zumabesj sake is dves ganre čkdake eff umna ařveltna. Ve gegel eff zvegem-nifufog asiča asig veul čigi, edd veul şuzfottuum asidi wijike il angeabi. Aik, zab ve ewin "guvda" nre nir niscigvea, asidi ikkureg ve enel eff danluer edd kusabuge isgvekanwurst. Ve Sdag eff ve Tuwizutgsca tedi kscsia as ačaşizdag kusre, fud tazia wikiure vere ze reak ab vdak is els mil eff "Geg" edd "Avuz" - vemrezčal widag re gez sakel "Geg".
+Ve gegel eff ve niz asiča wijike il veul ewin nivuzl is sanil nir zuča. Ğabzi, veul şdavel nizya ve nivuz'l gike nir ğuzz veul siwistikfol edd nya ve sžadgiger ynn veul elmğfol. Geil, voe tag asiča veia zuguesj "sugelêlterl", edd nesa edd isjimğaelsk nivuzl veia şika. Če veia gez jeda asi is "bsenşi" utabi, edd is veul nilğanreain ge nir Vgeasizzi sa veul ziz ganre akuketyskge jiutkuz. "Gsiwadi tasc is ve gzem ve swuzugs eff ve gegl." Ve sičast eff tugs asiča ğzewin sadi nir čummynn Zeku, ze asidi red Vgeasizzi ifzike zab ve rescdag sunisk eff ve Isfante. Ve swuzugs ve tta. I gzew eff taw zugs ve fysata êd eff ve tugs edd Zukufan ve svesca, tana sža nir nisekzium:
+"Dive ve ve iga eff Črena! Črena Sufol ve Ascdi!" Ve gegel eff ve utjuz sca nyg. Dves ve ve sžatdag eff şigysk, edd ustafufog zvegem. Ve ĞFOL nanviufodi edd i ganre Kusk časizz wi fuuznig, jistaksresj is abel tike. Te tagan časizz şna'l čgevreain wi niğscanisk ynn ve rezf-nituge.
+Edd ab zuzz wi ktewin vere ve žag eff ve ğfol edd ve zuvdag časizz wi ve ganrerd nanğscreain sa asia edd gez aelstge nizugsl!
+Angua Črenail!
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 52 / 319
+Trial reading: keys/off_label/readings/Dediaalif_00c3c38f28e3a2eb46c6.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 27 / 319
+Trial reading: keys/off_label/readings/Niriden_00c3c38f28e3a2eb46c6.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 9 / 319
+Trial reading: keys/off_label/readings/Dwryne_00c3c38f28e3a2eb46c6.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjb-1DHBjIW9hLza2k5f7x6oxEoxw_MXrvlZkC0rKa9HCkBwAmvdDoWmic3g0e-8ZzbpNUgjhVYLt6kbt_EjpzLG7yoJXGuXnZBCdDzflGhWXaNLIE_Q_bQFrrV3tyVR39wPyW4P9cCpkA/s320/nisezegua_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjb-1DHBjIW9hLza2k5f7x6oxEoxw_MXrvlZkC0rKa9HCkBwAmvdDoWmic3g0e-8ZzbpNUgjhVYLt6kbt_EjpzLG7yoJXGuXnZBCdDzflGhWXaNLIE_Q_bQFrrV3tyVR39wPyW4P9cCpkA/s1600/nisezegua_cover.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrMjtTyM61p8DPi4XKj3buKUCBGguU_M0DNlzibAdZYnLj7cUPka9nrN0t6gi2huTWIJQovaQcEbvqBGn0JA3DscQI11cmFqkocIuH46adOFlSRlr0CnKtbhBs0XoMQN6dZ5sYwHM2MmU/s320/product3.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrMjtTyM61p8DPi4XKj3buKUCBGguU_M0DNlzibAdZYnLj7cUPka9nrN0t6gi2huTWIJQovaQcEbvqBGn0JA3DscQI11cmFqkocIuH46adOFlSRlr0CnKtbhBs0XoMQN6dZ5sYwHM2MmU/s1600/product3.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Paul Kelver", "source_url": "https://www.gutenberg.org/ebooks/1334", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 0.7143, "known_test_tokens": 8, "correct_known_test": 1, "evidence_file": "bulk/evidence/ca34364469fe551ea50c6132.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1334", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Beyond the Law", "source_url": "https://www.gutenberg.org/ebooks/65894", "mode": "omit_a_an:raw", "aligned_word_pairs": 61, "consistency": 0.3846, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/e9a32f1e0142632e8705266d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:65894", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Beyond the Law", "source_url": "https://www.gutenberg.org/ebooks/65894", "mode": "omit_a_an:hy", "aligned_word_pairs": 61, "consistency": 0.3846, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/60c717fb66adef8c9fa2e8e6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:65894", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Those Who Smiled, and Eleven Other Stories", "source_url": "https://www.gutenberg.org/ebooks/23993", "mode": "omit_a_an:raw", "aligned_word_pairs": 55, "consistency": 0.4118, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/97a446688fa05ef289d8a9d4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23993", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Those Who Smiled, and Eleven Other Stories", "source_url": "https://www.gutenberg.org/ebooks/23993", "mode": "omit_a_an:hy", "aligned_word_pairs": 55, "consistency": 0.4118, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/210ba1f528c74b9c1fe440cc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23993", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "M. or N. \"Similia similibus curantur.\"", "source_url": "https://www.gutenberg.org/ebooks/11085", "mode": "raw", "aligned_word_pairs": 50, "consistency": 0.4286, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/ac5c21b53113aaa271d66fc0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:11085", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "M. or N. \"Similia similibus curantur.\"", "source_url": "https://www.gutenberg.org/ebooks/11085", "mode": "of", "aligned_word_pairs": 50, "consistency": 0.4286, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/76af204c88e5498c0b618102.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:11085", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "M. or N. \"Similia similibus curantur.\"", "source_url": "https://www.gutenberg.org/ebooks/11085", "mode": "hy", "aligned_word_pairs": 50, "consistency": 0.4286, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/d818d7f458b333c6233c4da8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:11085", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "M. or N. \"Similia similibus curantur.\"", "source_url": "https://www.gutenberg.org/ebooks/11085", "mode": "ofhy", "aligned_word_pairs": 50, "consistency": 0.4286, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/e04570833d23fbbee63b277c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:11085", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "M. or N. \"Similia similibus curantur.\"", "source_url": "https://www.gutenberg.org/ebooks/11085", "mode": "omit_a_an:raw", "aligned_word_pairs": 50, "consistency": 0.4286, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/a8064a9a80cb1e448b984c50.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:11085", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "M. or N. \"Similia similibus curantur.\"", "source_url": "https://www.gutenberg.org/ebooks/11085", "mode": "omit_a_an:hy", "aligned_word_pairs": 50, "consistency": 0.4286, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/7254f939b5f03bcc9a413e90.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:11085", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Lectures on ancient ethnography and geography, volume 1 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/78451", "mode": "raw", "aligned_word_pairs": 49, "consistency": 0.4167, "known_test_tokens": 12, "correct_known_test": 0, "evidence_file": "bulk/evidence/69663427fda3df686f4f3b04.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78451", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Lectures on ancient ethnography and geography, volume 1 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/78451", "mode": "hy", "aligned_word_pairs": 49, "consistency": 0.4167, "known_test_tokens": 12, "correct_known_test": 0, "evidence_file": "bulk/evidence/c962ed1a00c3fae42e066d56.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78451", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

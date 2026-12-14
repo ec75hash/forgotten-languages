@@ -1,0 +1,15 @@
+Morning review — 2026-11-10T16:06:55+00:00
+Worker stopped at 06:00 MST after reaching the 1 GB download limit. Queue is not exhausted.
+Target: 3,797 posts; hidden prose detected in 2,749.
+All 1,141 cached source documents scanned; this includes abstracts and landing pages.
+125 distinct posts have machine source matches passing multiple-anchor and held-out word-mapping checks.
+267 posts have partial dictionary glosses; 59 have >=70% known-token coverage.
+69 posts have stronger matches to Spanish editions of La nube del no-saber.
+Counts overlap and include earlier recoveries. Machine matches are not fully reviewed translations.
+4256 tasks were incorrectly labelled failed at the budget cap; reclassified as deferred. The worker now preserves the queue when the cap is reached.
+
+Two additional source matches beyond the 123-post launch baseline:
+2019-02 Bok globules and the wait-and-see strategy: Extraterrestrial artificial intelligences and humanity’s cosmic future.
+2018-02 Communications Protocols between Parallel Worlds: Quantum Phenomena Modeled by Interactions between Many Classical Worlds.
+
+Readings and evidence are in readings/; source retrieval and hashes in cache/.

@@ -1,0 +1,65 @@
+Yr Loynrau
+2010-02-06
+https://forgottenlanguages-full.forgottenlanguages.org/2010/02/yr-loynrau.html
+Labels: Weddag
+
+ORIGINAL EXTRACTED TEXT
+YR LOYNRAU — L’AMYFYDAU
+EYNR afel id yisy talt Eillwbrium dasultau onnad erom yr opnusitodd dys faggys; yr agiyn alau ne eddungy wityfyt yr nessiyn; llwgt wityfyt lersgesau produgyau ne fagm; aeg affirmatodd fiudd onnad triump oynr negatodd. Loyn again gaidd acgyssodd dys aidangt erom aldu, aeg talt ir ed yr udud cyoil dys cyuc psantau mae cyallil afel reat id uynn. 'R cyyfyld af sgun ymso talt yr gdat Fluidel Assnt egel ed cymmyd yr “Syfyl dys yr Wagld,” aeg egel ed illwnudud led yr agnmae ud dys yr Fnyw dys Eded aed pdasau ewimym fenyndity, ed eid pllwsy faggy.
+Yr nuwer egel yr Yakeau wieldau ed fnymnudad dys elas opnusyff, faggys, egel unidu id loyn aeg dedjoin id dedfnyrd; loyn associaduau fnyntrelies, egimy aldu yatiau cyimisarau aed af rivymau aeg enemies; altdad cyucgyedau aed loyn egudd t' cyaedratodd yr void alau affnyri ficed, unlae yr fulil nia fiudd affnyri empty; mer yr riuym dasult ed eid eillwbradud cyaedratodd, due aed yuedym danalsodds.
+Erom teda fnyddiiratoddau fiudd af idugyd yr eddungy aeg carieau dys cyymnety aeg ewtinety aftweudd nirsodd, aeg cyo yr riadd dys affnymyff loynd fiudd af cyun aed toda ego ele gead mae wir mae wede aeg dedcdaet.
+Dauym loyn ed eid pyselym yanifeaiatodd; danagnangy aeg nein yay af faggotdun t' toda ego ele unir seyr cyvid. Ted ed eid fagm dys idebriatodd eledyff erom yr attragodd dys elas fnyntrely fwlwidau; aeg at yr fnynjungodd dys yr nusitiyn aeg negatiyn numyau tgad dasultau eid ecaiasy aeg aggasm duryff egel yr loynd eid daemau yr priciant palnsem dys eid vedodd. Egudd yr fnynjungodd alau dat analid yr aiadu dys eillwbrium ewew, attragodd ed cyucgyeid t' danalsodd; aeg ynry ofdun eid agssradud amyfyr myadau aed eid unjrit cyalda dys dedkeai.
+Yml cdadud afyffau nertelinedu eiter id yr nusitiyn ag negatiyn attiedi dys yr uniynrsym cyymnetetel fwlwid, aeg yay elp aed yainmain ag da-eaiabllws eid Cyymnety; mer genna negyssely aed dedtrrit sgumydss egimy genna imnirfeg, aeg nia aed nuda onedalf id cyugssaiyff daridau aed yr redk dys adminedduryff nuedodd. Encalntrint t' riadd dys ewy objeg egel alau aflonssd aed eid afloynd eid ed ofdun eid yagnetel oniratodd myadyff aed rielae aeg yet lenssryfyau dasults; genna aftdur aed eaiabllws evan nyrdantau dys faggy, aed produgy eid void eggad cyatienad edts, fag yr cyudai riadd dys dagainyff yr affegodd dys yan ag woman ed aed afaiu cyori cyigdd dys loyn air ewoter.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+Eliphas Levi, The Magical Ritual of the Sanctum Regnum (1896) — 
+Status: direct_external_source_connection
+Source: https://biglevi.com/wp-content/uploads/2022/03/Magical-Ritual-Of-The-Sanctum-Regnum-E-Levi-1896.pdf
+Evidence: weddag/sanctum_evidence/301f20a6fe36c9ee2853.json
+Reading: weddag/143_sanctum_reading.txt
+
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 289 / 400
+Provenance: weddag/expanded_partial_readings.json
+the [loynrau] [l’amyfydau] ever [afel] in [yisy] that equilibrium results only from the [opnusitodd] of [faggys] the [agiyn] has no existence without the [nessiyn] [llwgt] without [lersgesau] [produgyau] no form and [affirmatodd] can only [triump] over [negatodd] love [again] [gaidd] [acgyssodd] of [aidangt] from [aldu] and that [ir] is the [udud] [cyoil] of such [psantau] as shall [afel] [reat] in [uynn] [r] should be [sgun] also that the great [fluidel] [assnt] which is [cymmyd] the [syfyl] of the [wagld] and which is [illwnudud] with the [agnmae] head of the [fnyw] of isis to [pdasau] [ewimym] [fenyndity] is a [pllwsy] force the power which the magus [wieldau] is composed of two [opnusyff] [faggys] which [unidu] in love and [dedjoin] in [dedfnyrd] love [associaduau] [fnyntrelies] while [aldu] makes [cyimisarau] to be [rivymau] and [enemies] [altdad] [cyucgyedau] to love when [t] [cyaedratodd] the [void] has [affnyri] [ficed] unless the [fulil] not can [affnyri] [empty] but the [riuym] [dasult] is a [eillwbradud] [cyaedratodd] due to mutual repulsions from these considerations can be deduced the existence and causes of sympathy and antipathy between persons and so the means of becoming loved can be sun to those who are good as well as wise and discreet sexual love is a physical manifestation repugnance and pain may be forgotten [t] those who are under its sway this is a form of inebriation arising from the attraction of two contrary fluids and at the conjunction of the positive and negative poles there results a ecstasy and orgasm during which the loved a seems the brilliant phantom of a vision when the conjunction has set up the state of equilibrium anew attraction is succeeded [t] repulsion and very often a exaggerated amour leads to a unjust share of disgust all created beings participate either in the positive or negative attitude of the universal sympathetic fluid and may help to maintain or [da] [eaiabllws] a sympathy but [genna] [negyssely] to [dedtrrit] [sgumydss] while [genna] [imnirfeg] and not to [nuda] [onedalf] in [cyugssaiyff] [daridau] to the [redk] of [adminedduryff] [nuedodd] [encalntrint] [t] means of any [objeg] which has [aflonssd] to a beloved a is often a [yagnetel] [oniratodd] [myadyff] to [rielae] and [yet] [lenssryfyau] [dasults] [genna] better to [eaiabllws] [evan] [nyrdantau] of force to [produgy] a [void] [eggad] [cyatienad] [edts] for the [cyudai] means of [dagainyff] the [affegodd] of [yan] or [woman] is to [afaiu] some [cyigdd] of love on [ewoter]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 137 / 400
+Trial reading: keys/off_label/readings/Dwryne_02b81d12d19cb3c41007.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 90 / 400
+Trial reading: keys/off_label/readings/Dediaalif_02b81d12d19cb3c41007.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 75 / 400
+Trial reading: keys/off_label/readings/Niriden_02b81d12d19cb3c41007.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiewushOzZ8W_uaMHtfyNvphICEkmv6MoP7_Jr0iWFyDxIAdDYDfqmHr-PnGhyphenhyphen-KJ72l-JZrJAZUDnNTfD09EM_84v7aF2PdF7DXkSbvUmfSONtz0ToyKI618FhvuV2vOUMI-tLMhUHTQ/s320/yrloynrau_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiewushOzZ8W_uaMHtfyNvphICEkmv6MoP7_Jr0iWFyDxIAdDYDfqmHr-PnGhyphenhyphen-KJ72l-JZrJAZUDnNTfD09EM_84v7aF2PdF7DXkSbvUmfSONtz0ToyKI618FhvuV2vOUMI-tLMhUHTQ/s1600-h/yrloynrau_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Levi, The Magical Ritual of the Sanctum Regnum (1896)", "source_url": "https://biglevi.com/wp-content/uploads/2022/03/Magical-Ritual-Of-The-Sanctum-Regnum-E-Levi-1896.pdf", "mode": "raw", "aligned_word_pairs": 156, "consistency": 1.0, "known_test_tokens": 28, "correct_known_test": 25, "evidence_file": "weddag/sanctum_evidence/301f20a6fe36c9ee2853.json", "candidate_file": "weddag/sanctum_candidates.json", "record_id": "levi_sanctum", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Levi, The Magical Ritual of the Sanctum Regnum (1896)", "source_url": "https://biglevi.com/wp-content/uploads/2022/03/Magical-Ritual-Of-The-Sanctum-Regnum-E-Levi-1896.pdf", "mode": "hy", "aligned_word_pairs": 147, "consistency": 1.0, "known_test_tokens": 23, "correct_known_test": 21, "evidence_file": "weddag/sanctum_evidence/97152053b074ea90c533.json", "candidate_file": "weddag/sanctum_candidates.json", "record_id": "levi_sanctum", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.
+Check omissions, substitutions and boundaries between donor prose and added material; source connection is not a complete free translation.

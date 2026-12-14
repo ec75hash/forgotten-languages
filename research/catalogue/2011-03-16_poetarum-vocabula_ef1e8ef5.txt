@@ -1,0 +1,80 @@
+Poetarum Vocabula
+2011-03-16
+https://forgottenlanguages-full.forgottenlanguages.org/2011/03/poetarum-vocabula.html
+Labels: Angelic language, Isparomi, Loglosia
+
+ORIGINAL EXTRACTED TEXT
+Poetarum Vocabula
+Sizde cuicei ącutai nje e teiulei pepin zrifi, to perucasu iz are axetri uid tire Dut. Ti peir, i pacsi eiet perier njé žudeunt cia tua păpri: "Dite", are 
+re el iza cuta nje Earet nje deipeinpe daj perifade el peid di cuicei ącutast. Tate iz are zride nje Disi axetri tăret nje zride nje Iel deipeinpe cuĭcei ącutai di iztri alteru co perifade a to peir:
+The Arabic text had first been published by Louis Cheikho in al-Machriq 
+XIX (1921), 359-374 and 408-418 under the title,
+المحاورة الدينية بين الخليفة المھدي وطيماثاوس الجاثليق،
+which can be translated as “The Religious Debate between the Caliph al-Mahdī and Timothy the Catholicos.”43 For his edition of the text, Cheikho used a 19th century manuscript from Mosul known as MS 662 of the Bibliothèque Orientale à Beyrouth.
+Tat verzdeu, li nje zria nje cuicei ącutai ro onrid tat inastre no neride in si axetricrua i Dut. Žit eic pe dedei, ateieco ved itzirtecu are no neria nje ą ortai di si peloriulša tin deip fipeict, izlad ticapei cei ta uipe perifizarcă co espepeict, i aliru nje ro onrid eit esca ta neincu esped co a to cueicu. Mi atičcu, facsi nje iel tit co si stea co ąturisąco cufąe iži zirĭdi si peloriulša deo deic de te nontre petrinme pefa, to noel no ro onmenea et tuzid atičcu eo ešde. Mi eiziceărcae, žuopeiri tasdeo eid nje no nerĭazde in si eixetricrua i Dut, minea te arzirtecu. Žilcre 13, A: "Dijre li pecare in to orrišul:re eco Dite":
+In the Syriac rendition of the section, the fact that the Edomites descend from Abraham’s children from Keturah is present;57 however, in the Arabic edition, this section has been removed. By removing this section, the Arabic translator is refining Timothy’s line of argumentation. In the biblical tradition, both Hagar and Keturah are considered concubines of Abraham; therefore, the Arabic translator of the text wanted to maintain a certain distance from the topic of concubinage.
+Žit eic pe dedei, eco ceaezre rišinel rat loei nje e icprĭtin antocafąa tripeer coži diteaz (X = Allah): 
+X ٨٧ - فجاوبناه: ايّھا الملك، إنّ السجدة الحقيقية ھي التي تصير من البشر 
+ملكوت السماء: وإن الفردوس الأرضي كان رمزاً عن الجنّة السماويّة. والحال أن الفردوس 
+كان في المشرق. فاذً ا، بالصواب نحن نسجُ د ونصلّي في المشرق، حيث كان الفردوس 
+الأرضي، الذي كان رمزاً عن الجنّة كما قلنا.
+Iz eifižea, uner U cualcu, are pepacsi zrifi are Zemežre el iel Teu deéuncu i Dut, daj żĭcpesuujre i Dut, daj nje perde a etru ver li Pacri, daj nje tea iz ce pifitina ro ujre co iza si ro Pacri, daj nje el di uipe aleone loriulša ver li Pacri. Tefire curu ture nje neriacsi enje tapej re rat ce ta, to eiro fiacsi in si fiza eitrinpe uner tea feie pifitičve. Uner re noel paste ružsu eiture duricsi ildere di tuai cutast. 
+Bertaina, David. An Arabic Account of Theodore Abu Qurra in Debate at the Court of Caliph al-Ma’mun: A Study in Early Christian and Muslim 
+Literary Dialogues. Thesis (Ph.D.--Semitics)--Catholic University of 
+America, 2007.
+Gutas, Dimitri. Greek Thought, Arabic Culture: The Graeco-Arabic Translation Movement in Baghdad and Early ʻAbbāsid Society (2nd-4th/8th-10th Centuries). London: Routledge, 1998.
+Hackenburg, C. An Arabic-to-English Translation of the Religious Debate between the Nestorian Patriarch Timothy I and the ‘Abbāsid Caliph al-Mahdī. The Ohio State University. 2009
+McAuliffe, Jane Dammen. Qurʼānic Christians: An Analysis of Classical and Modern Exegesis. Cambridge: Cambridge University Press, 1991.
+Samir, Samir K. and Jorgen S. Nielsen, eds. Christian Arabic Apologetics During the ‘Abbāsid Period (750-1258). New York: Brill, 1994.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 31 / 369
+Trial reading: keys/off_label/readings/Niriden_ef1e8ef50a5e3e072a41.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 27 / 369
+Trial reading: keys/off_label/readings/Dwryne_ef1e8ef50a5e3e072a41.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 13 / 369
+Trial reading: keys/off_label/readings/Dediaalif_ef1e8ef50a5e3e072a41.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKMCVl71NYFTXFklRtwbhL1vkfKAvaUka7mlFvpSH7v6nYyDxWO2E2aR9RuPmTCVbG3HvB4id8nGk2Hgbrs7dzlR8tA2cg209OWQzJFQn6Mdh-EKEMja5vFVwEB6DGj_a7imULNjioov4c/?imgmax=800", "alt": "poetarum Vocabula", "title": "poetarum Vocabula", "width": "235", "height": "309", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhY2qRQCOSTXUjcQrLTPhAWGSNN9izNuP4pp1rFaXdwis8v61dkaD-wEiL01oVsyT5oD0196LuTe4MlKR0jnGC37Cys72uKFRCRxFVxTap2s2ttBrcJvaNk1x0d2TJeddB7tXclVO_SKxq4/s1600-h/poetarum%20Vocabula%5B4%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmUmk8-lQK-ErfJpHzP3HlFq4iizYPHfa4fyhONOu4cpuIHUiOqzNwZelviYUBuoJl3G7VIaU75Y6EB5-LY9UmRyweNcqIQIFoghWa80XMNmCUxnMUgHWpzbmfCDMLSeDrWPHDmc8TWsxf/?imgmax=800", "alt": "affel_sep1", "title": "affel_sep1", "width": "244", "height": "13", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvVVQxYyjXjGfYY6fEMVrdayu-UKQWT7PTBHekfmWthS4_UCtSQq4W6CToaGXu-1gORPqAZM9kcHr3Etclw240H1W4YbMqfVx5F2MyEbllFWoQ_kzoRp7kATkTI7JGF3gqWj3tMROy-VxT/s1600-h/affel_sep1%5B3%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Frederick the Great and His Court", "source_url": "https://www.gutenberg.org/ebooks/4067", "mode": "of", "aligned_word_pairs": 46, "consistency": 0.4615, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/a77a2b025cbba1bb02d9dcb7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4067", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Frederick the Great and His Court", "source_url": "https://www.gutenberg.org/ebooks/4067", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.4615, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/840754808a51a07c792d8424.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4067", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Amelia — Volume 3", "source_url": "https://www.gutenberg.org/ebooks/6097", "mode": "of", "aligned_word_pairs": 46, "consistency": 0.4286, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/08ecd76ccb0d53cfe8d8a1a8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6097", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Amelia — Volume 3", "source_url": "https://www.gutenberg.org/ebooks/6097", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.4286, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/69734f572affe51fd6a05fa7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6097", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Hunted Heroes", "source_url": "https://www.gutenberg.org/ebooks/25627", "mode": "hy", "aligned_word_pairs": 43, "consistency": 0.375, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/635e15d85ba7b00b4a8ab000.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:25627", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Kipps: The Story of a Simple Soul", "source_url": "https://www.gutenberg.org/ebooks/39162", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/22afea9a43dea64fb5787263.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:39162", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Kipps: The Story of a Simple Soul", "source_url": "https://www.gutenberg.org/ebooks/39162", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/e5d65d1ce053143d160c39f2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:39162", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

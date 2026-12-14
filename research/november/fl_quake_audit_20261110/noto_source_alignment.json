@@ -1,0 +1,1150 @@
+{
+  "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2024/01/clajeti-kiru.html",
+  "source_title": "James Wyatt, Christopher Perkins, and Darrin Drader, Book of Exalted Deeds (2003), chapter 1",
+  "source_url": "https://ardaf.neocities.org/ddbooks/bookofexalteddeeds.pdf",
+  "source_file": "exalted_deeds_source_normal.txt",
+  "variant": "hy",
+  "total_anchors": 525,
+  "repeated_word_consistency": 0.9908536585365854,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "encoded_words": 72,
+      "aligned_words": 0,
+      "source_segment_range": null
+    },
+    {
+      "paragraph": 2,
+      "encoded_words": 48,
+      "aligned_words": 0,
+      "source_segment_range": null
+    },
+    {
+      "paragraph": 3,
+      "encoded_words": 68,
+      "aligned_words": 0,
+      "source_segment_range": null
+    },
+    {
+      "paragraph": 4,
+      "encoded_words": 67,
+      "aligned_words": 0,
+      "source_segment_range": null
+    },
+    {
+      "paragraph": 5,
+      "encoded_words": 117,
+      "aligned_words": 100,
+      "source_segment_range": [
+        360,
+        368
+      ]
+    },
+    {
+      "paragraph": 6,
+      "encoded_words": 57,
+      "aligned_words": 57,
+      "source_segment_range": [
+        369,
+        374
+      ]
+    },
+    {
+      "paragraph": 7,
+      "encoded_words": 104,
+      "aligned_words": 104,
+      "source_segment_range": [
+        375,
+        380
+      ]
+    },
+    {
+      "paragraph": 8,
+      "encoded_words": 52,
+      "aligned_words": 52,
+      "source_segment_range": [
+        381,
+        388
+      ]
+    },
+    {
+      "paragraph": 9,
+      "encoded_words": 85,
+      "aligned_words": 66,
+      "source_segment_range": [
+        390,
+        394
+      ]
+    },
+    {
+      "paragraph": 10,
+      "encoded_words": 87,
+      "aligned_words": 87,
+      "source_segment_range": [
+        395,
+        404
+      ]
+    },
+    {
+      "paragraph": 11,
+      "encoded_words": 77,
+      "aligned_words": 0,
+      "source_segment_range": null
+    },
+    {
+      "paragraph": 12,
+      "encoded_words": 86,
+      "aligned_words": 59,
+      "source_segment_range": [
+        419,
+        426
+      ]
+    },
+    {
+      "paragraph": 13,
+      "encoded_words": 97,
+      "aligned_words": 0,
+      "source_segment_range": null
+    }
+  ],
+  "lexicon": {
+    "hasişa": {
+      "it": 7
+    },
+    "weçeul": {
+      "naturally": 1
+    },
+    "klaşēs": {
+      "follows": 1
+    },
+    "xeği": {
+      "that": 10
+    },
+    "al": {
+      "the": 35
+    },
+    "faiçē": {
+      "cause": 1
+    },
+    "aly": {
+      "of": 24
+    },
+    "xigu": {
+      "good": 5
+    },
+    "fujuah": {
+      "involves": 1
+    },
+    "guqiti": {
+      "rekindling": 1
+    },
+    "kiŗu": {
+      "hope": 9
+    },
+    "ner": {
+      "in": 9
+    },
+    "kraçi": {
+      "face": 1
+    },
+    "xoço": {
+      "despair": 3
+    },
+    "toyis": {
+      "this": 3
+    },
+    "grala": {
+      "might": 6
+    },
+    "ayafei": {
+      "be": 8
+    },
+    "gawrē": {
+      "most": 2
+    },
+    "bageius": {
+      "nebulous": 1
+    },
+    "zuy": {
+      "all": 2
+    },
+    "leidōds": {
+      "deeds": 2
+    },
+    "sisie": {
+      "hard": 1
+    },
+    "cragino": {
+      "to": 15
+    },
+    "hohinū": {
+      "define": 1
+    },
+    "zei": {
+      "or": 4
+    },
+    "glaķū": {
+      "measure": 1
+    },
+    "tuv": {
+      "but": 5
+    },
+    "baudē": {
+      "also": 2
+    },
+    "lożō": {
+      "heart": 1
+    },
+    "fuh": {
+      "and": 11
+    },
+    "xasiēns": {
+      "essence": 1
+    },
+    "xumē": {
+      "other": 2
+    },
+    "blakēiţ": {
+      "discussed": 1
+    },
+    "gewosie": {
+      "section": 1
+    },
+    "claçusie": {
+      "addition": 1
+    },
+    "jużi": {
+      "their": 2
+    },
+    "dradai": {
+      "often": 1
+    },
+    "layiu": {
+      "concrete": 1
+    },
+    "beżeyyl": {
+      "physical": 2
+    },
+    "jupis": {
+      "benefits": 1
+    },
+    "ūçeu": {
+      "people": 1
+    },
+    "fesdaod": {
+      "need": 1
+    },
+    "givo": {
+      "have": 2
+    },
+    "claçuyl": {
+      "additional": 1
+    },
+    "glamadyd": {
+      "intangible": 1
+    },
+    "jupi": {
+      "benefit": 1
+    },
+    "ašapişoti": {
+      "increasing": 1
+    },
+    "ny": {
+      "a": 18
+    },
+    "xegi": {
+      "man": 1
+    },
+    "tratie": {
+      "whose": 1
+    },
+    "prağa": {
+      "body": 3
+    },
+    "şi": {
+      "is": 9
+    },
+    "cutdauti": {
+      "wasting": 1
+    },
+    "frażino": {
+      "away": 1
+    },
+    "cif": {
+      "from": 3
+    },
+    "megēu": {
+      "disease": 2
+    },
+    "edoul": {
+      "actually": 1
+    },
+    "xug": {
+      "has": 1
+    },
+    "sonē": {
+      "two": 1
+    },
+    "ekiah": {
+      "illnesses": 1
+    },
+    "yosōah": {
+      "consumes": 1
+    },
+    "rog": {
+      "his": 5
+    },
+    "klatilo": {
+      "flesh": 1
+    },
+    "ciçes": {
+      "gnaws": 1
+    },
+    "luk": {
+      "at": 1
+    },
+    "quŗi": {
+      "soul": 2
+    },
+    "craşineti": {
+      "healing": 2
+    },
+    "rēlō": {
+      "him": 1
+    },
+    "wew": {
+      "not": 4
+    },
+    "ĭşi": {
+      "only": 2
+    },
+    "craşines": {
+      "heals": 1
+    },
+    "ąsuah": {
+      "restores": 1
+    },
+    "dralo": {
+      "lost": 1
+    },
+    "žakie": {
+      "woman": 1
+    },
+    "tuq": {
+      "who": 1
+    },
+    "handās": {
+      "throws": 1
+    },
+    "vrasilo": {
+      "herself": 1
+    },
+    "xude": {
+      "on": 3
+    },
+    "paykākar": {
+      "paladin’s": 2
+    },
+    "solē": {
+      "mercy": 2
+    },
+    "žagos": {
+      "turns": 1
+    },
+    "veţi": {
+      "her": 6
+    },
+    "blafe": {
+      "evil": 5
+    },
+    "trasaws": {
+      "ways": 2
+    },
+    "cramuah": {
+      "struggles": 1
+    },
+    "yul": {
+      "along": 2
+    },
+    "ēbu": {
+      "difficult": 2
+    },
+    "traha": {
+      "road": 2
+    },
+    "blażesie": {
+      "redemption": 4
+    },
+    "brakōs": {
+      "forgiveness": 1
+    },
+    "heye": {
+      "offer": 1
+    },
+    "dramēyt": {
+      "important": 1
+    },
+    "sasēens": {
+      "assistance": 1
+    },
+    "tazosie": {
+      "vision": 1
+    },
+    "dedu": {
+      "reward": 2
+    },
+    "dapaws": {
+      "lies": 1
+    },
+    "difişu": {
+      "ahead": 1
+    },
+    "kag": {
+      "its": 1
+    },
+    "tradaw": {
+      "truest": 1
+    },
+    "vrakie": {
+      "form": 1
+    },
+    "glaşili": {
+      "more": 3
+    },
+    "pohea": {
+      "than": 2
+    },
+    "yira": {
+      "just": 1
+    },
+    "ašadu": {
+      "vague": 1
+    },
+    "kraţa": {
+      "wish": 1
+    },
+    "leş": {
+      "for": 1
+    },
+    "craḑoty": {
+      "things": 2
+    },
+    "drajakar": {
+      "better": 1
+    },
+    "vifē": {
+      "they": 2
+    },
+    "nur": {
+      "are": 3
+    },
+    "geżā": {
+      "taste": 2
+    },
+    "gud": {
+      "as": 2
+    },
+    "ašayila": {
+      "when": 2
+    },
+    "eyn": {
+      "an": 5
+    },
+    "eguiţ": {
+      "exalted": 1
+    },
+    "īna": {
+      "bard": 2,
+      "bard’s": 1
+    },
+    "ĭros": {
+      "comes": 1
+    },
+    "žaşau": {
+      "city": 2
+    },
+    "xodas": {
+      "groans": 1
+    },
+    "pradey": {
+      "under": 2
+    },
+    "usiym": {
+      "oppressive": 1
+    },
+    "yehilu": {
+      "rule": 2
+    },
+    "brarino": {
+      "pit": 2
+    },
+    "nudu": {
+      "fiend": 1,
+      "fiend’s": 1
+    },
+    "praçu": {
+      "he": 2
+    },
+    "craçaw": {
+      "may": 1
+    },
+    "fażēu": {
+      "inspire": 1
+    },
+    "zax": {
+      "by": 3
+    },
+    "žaķati": {
+      "singing": 1
+    },
+    "halis": {
+      "tales": 1
+    },
+    "grapāsie": {
+      "liberation": 1
+    },
+    "wobawti": {
+      "demonstrating": 1
+    },
+    "qarēti": {
+      "force": 2
+    },
+    "prasās": {
+      "arms": 2
+    },
+    "zev": {
+      "against": 2
+    },
+    "prahēys": {
+      "diabolic": 1
+    },
+    "raleas": {
+      "minions": 1
+    },
+    "caçina": {
+      "best": 1
+    },
+    "brabōdyd": {
+      "available": 1
+    },
+    "usīţ": {
+      "oppressed": 1
+    },
+    "himayn": {
+      "residents": 1
+    },
+    "klafe": {
+      "simply": 1
+    },
+    "wiçās": {
+      "shows": 1
+    },
+    "ašaçu": {
+      "them": 5
+    },
+    "ŭsis": {
+      "kindness": 2
+    },
+    "ferire": {
+      "thereby": 1
+    },
+    "bemoti": {
+      "reminding": 1
+    },
+    "loķu": {
+      "what": 1
+    },
+    "nic": {
+      "was": 1
+    },
+    "ky": {
+      "like": 1
+    },
+    "xaķu": {
+      "live": 1
+    },
+    "zişaw": {
+      "benign": 1
+    },
+    "crayeyty": {
+      "brings": 1
+    },
+    "moçilekar": {
+      "together": 1
+    },
+    "cahaid": {
+      "community": 1
+    },
+    "bişilas": {
+      "whereas": 1
+    },
+    "bradēs": {
+      "devils": 2
+    },
+    "qapē": {
+      "been": 1
+    },
+    "žagoti": {
+      "turning": 1
+    },
+    "clalino": {
+      "each": 1
+    },
+    "birawti": {
+      "sowing": 1
+    },
+    "frağe": {
+      "distrust": 1
+    },
+    "blaţeu": {
+      "alongside": 1
+    },
+    "boyineti": {
+      "experiencing": 1
+    },
+    "blaco": {
+      "freedom": 2
+    },
+    "biğikar": {
+      "however": 3
+    },
+    "draraw": {
+      "small": 1
+    },
+    "brasos": {
+      "citizens": 1
+    },
+    "fażēiţ": {
+      "inspired": 1
+    },
+    "wub": {
+      "with": 2
+    },
+    "grapikari": {
+      "empowers": 1
+    },
+    "dori": {
+      "resist": 1
+    },
+    "awa": {
+      "without": 2
+    },
+    "clajeti": {
+      "bringing": 1
+    },
+    "teygōkar": {
+      "character": 2,
+      "character’s": 1
+    },
+    "cinā": {
+      "see": 1
+    },
+    "brakilu": {
+      "error": 1
+    },
+    "zuhās": {
+      "stops": 1
+    },
+    "ŏdo": {
+      "preying": 1
+    },
+    "žaçişeyt": {
+      "innocent": 1
+    },
+    "bogēs": {
+      "victims": 1
+    },
+    "qaçēs": {
+      "helps": 2
+    },
+    "ayabe": {
+      "well": 1
+    },
+    "lahāti": {
+      "winning": 1
+    },
+    "leka": {
+      "place": 1
+    },
+    "blatuiţ": {
+      "blessed": 1
+    },
+    "trakayu": {
+      "afterlife": 1
+    },
+    "ųbo": {
+      "upper": 1
+    },
+    "āşos": {
+      "planes": 1
+    },
+    "ųbu": {
+      "instead": 1
+    },
+    "pofad": {
+      "eternity": 1
+    },
+    "gratāyt": {
+      "torment": 1
+    },
+    "lepōsie": {
+      "damnation": 1
+    },
+    "meyhō": {
+      "lower": 1
+    },
+    "kraţe": {
+      "while": 1
+    },
+    "frakays": {
+      "acts": 1
+    },
+    "žamayd": {
+      "charity": 1
+    },
+    "qaçē": {
+      "help": 1
+    },
+    "blağe": {
+      "person’s": 1
+    },
+    "iroti": {
+      "redeeming": 1
+    },
+    "draneiti": {
+      "holding": 1
+    },
+    "tiżi": {
+      "sword": 2
+    },
+    "çeygōiţ": {
+      "captured": 1
+    },
+    "çietā": {
+      "villain’s": 1
+    },
+    "hebayat": {
+      "throat": 1
+    },
+    "žaşoti": {
+      "shouting": 1
+    },
+    "kraru": {
+      "worship": 1
+    },
+    "ayakō": {
+      "heironeous": 1
+    },
+    "hoku": {
+      "die": 1
+    },
+    "traneys": {
+      "means": 1
+    },
+    "blaţi": {
+      "point": 1
+    },
+    "qefāsie": {
+      "conversion": 1
+    },
+    "ąhayff": {
+      "useful": 1
+    },
+    "ayapişiyl": {
+      "political": 1
+    },
+    "ašakei": {
+      "tool": 1
+    },
+    "klakai": {
+      "almost": 1
+    },
+    "yuwu": {
+      "entirely": 1
+    },
+    "tramei": {
+      "impact": 1
+    },
+    "quŗis": {
+      "souls": 1
+    },
+    "peros": {
+      "converts": 1
+    },
+    "mera": {
+      "worse": 1
+    },
+    "teilās": {
+      "stinks": 1
+    },
+    "bralawti": {
+      "robbing": 1
+    },
+    "bogē": {
+      "victim": 1
+    },
+    "klaņou": {
+      "choose": 1
+    },
+    "ăseti": {
+      "echoing": 1
+    },
+    "ąha": {
+      "use": 1
+    },
+    "legeyu": {
+      "torture": 1
+    },
+    "bişa": {
+      "extract": 1
+    },
+    "kuneyiţ": {
+      "desired": 1
+    },
+    "kimey": {
+      "behavior": 1
+    },
+    "vraşo": {
+      "true": 1
+    },
+    "baża": {
+      "much": 1
+    },
+    "fujuiţ": {
+      "involved": 2
+    },
+    "krapōs": {
+      "process": 1
+    },
+    "jebe": {
+      "truly": 1
+    },
+    "hiçilous": {
+      "virtuous": 1
+    },
+    "teygōkari": {
+      "characters": 1
+    },
+    "liżiekar": {
+      "consider": 1
+    },
+    "vragei": {
+      "worth": 1
+    },
+    "vodi": {
+      "effort": 1
+    },
+    "blazou": {
+      "remote": 1
+    },
+    "pranēyn": {
+      "opponents": 1
+    },
+    "qażo": {
+      "some": 1
+    },
+    "clami": {
+      "day": 1
+    },
+    "glarayiţ": {
+      "transformed": 1
+    },
+    "lota": {
+      "into": 1
+    },
+    "alige": {
+      "allies": 1
+    },
+    "hoçōah": {
+      "creatures": 1
+    },
+    "yoyeyig": {
+      "usually": 1
+    },
+    "taz": {
+      "can": 2
+    },
+    "iroiţ": {
+      "redeemed": 1
+    },
+    "taçiru": {
+      "say": 1
+    },
+    "praso": {
+      "first": 1
+    },
+    "praginu": {
+      "thought": 1
+    },
+    "yaşina": {
+      "ambush": 1
+    },
+    "graxa": {
+      "should": 1
+    },
+    "coz": {
+      "how": 1
+    },
+    "xuşi": {
+      "i": 1
+    },
+    "iro": {
+      "redeem": 1
+    },
+    "fuşō": {
+      "these": 1
+    },
+    "xutō": {
+      "poor": 1
+    },
+    "gralēah": {
+      "orcs": 1
+    },
+    "pedu": {
+      "if": 1
+    },
+    "yaşinati": {
+      "ambushing": 1
+    },
+    "dawa": {
+      "orcs": 1
+    },
+    "ēti": {
+      "end": 1
+    },
+    "yuk": {
+      "up": 1
+    },
+    "copiti": {
+      "surrendering": 1
+    },
+    "żaidē": {
+      "there": 1
+    },
+    "prafa": {
+      "ample": 1
+    },
+    "cakod": {
+      "opportunity": 1
+    },
+    "rişa": {
+      "seek": 1
+    }
+  },
+  "paragraph_alignment_using_anchor_key": [
+    {
+      "paragraph": 1,
+      "source_extraction": "raw",
+      "encoded_words": 72,
+      "source_words": 40,
+      "aligned_words": 40,
+      "known_words": 41,
+      "agreement": 0.17073170731707318,
+      "score": -31.44999999999436,
+      "source_start": 4639,
+      "source_end": 4679
+    },
+    {
+      "paragraph": 2,
+      "source_extraction": "raw",
+      "encoded_words": 48,
+      "source_words": 38,
+      "aligned_words": 38,
+      "known_words": 19,
+      "agreement": 0.3157894736842105,
+      "score": -4.549999999994725,
+      "source_start": 4457,
+      "source_end": 4495
+    },
+    {
+      "paragraph": 3,
+      "source_extraction": "raw",
+      "encoded_words": 68,
+      "source_words": 32,
+      "aligned_words": 31,
+      "known_words": 42,
+      "agreement": 0.16666666666666666,
+      "score": -34.799999999995634,
+      "source_start": 2917,
+      "source_end": 2949
+    },
+    {
+      "paragraph": 4,
+      "source_extraction": "raw",
+      "encoded_words": 67,
+      "source_words": 36,
+      "aligned_words": 36,
+      "known_words": 40,
+      "agreement": 0.25,
+      "score": -21.299999999995634,
+      "source_start": 3403,
+      "source_end": 3439
+    },
+    {
+      "paragraph": 5,
+      "source_extraction": "raw",
+      "encoded_words": 117,
+      "source_words": 116,
+      "aligned_words": 116,
+      "known_words": 110,
+      "agreement": 0.9545454545454546,
+      "score": 301.8500000000013,
+      "source_start": 3061,
+      "source_end": 3177
+    },
+    {
+      "paragraph": 6,
+      "source_extraction": "raw",
+      "encoded_words": 57,
+      "source_words": 57,
+      "aligned_words": 57,
+      "known_words": 57,
+      "agreement": 0.9649122807017544,
+      "score": 159.0,
+      "source_start": 3177,
+      "source_end": 3234
+    },
+    {
+      "paragraph": 7,
+      "source_extraction": "raw",
+      "encoded_words": 104,
+      "source_words": 104,
+      "aligned_words": 104,
+      "known_words": 104,
+      "agreement": 0.9807692307692307,
+      "score": 300.0,
+      "source_start": 3234,
+      "source_end": 3338
+    },
+    {
+      "paragraph": 8,
+      "source_extraction": "raw",
+      "encoded_words": 52,
+      "source_words": 52,
+      "aligned_words": 52,
+      "known_words": 52,
+      "agreement": 0.9615384615384616,
+      "score": 144.0,
+      "source_start": 3338,
+      "source_end": 3390
+    },
+    {
+      "paragraph": 9,
+      "source_extraction": "raw",
+      "encoded_words": 85,
+      "source_words": 85,
+      "aligned_words": 85,
+      "known_words": 78,
+      "agreement": 1.0,
+      "score": 234.35000000000127,
+      "source_start": 3392,
+      "source_end": 3477
+    },
+    {
+      "paragraph": 10,
+      "source_extraction": "raw",
+      "encoded_words": 87,
+      "source_words": 87,
+      "aligned_words": 87,
+      "known_words": 87,
+      "agreement": 1.0,
+      "score": 261.0,
+      "source_start": 3477,
+      "source_end": 3564
+    },
+    {
+      "paragraph": 11,
+      "source_extraction": "raw",
+      "encoded_words": 77,
+      "source_words": 77,
+      "aligned_words": 77,
+      "known_words": 47,
+      "agreement": 0.9574468085106383,
+      "score": 130.50000000000546,
+      "source_start": 3575,
+      "source_end": 3652
+    },
+    {
+      "paragraph": 12,
+      "source_extraction": "raw",
+      "encoded_words": 86,
+      "source_words": 86,
+      "aligned_words": 86,
+      "known_words": 75,
+      "agreement": 0.9466666666666667,
+      "score": 205.50000000000182,
+      "source_start": 3652,
+      "source_end": 3738
+    },
+    {
+      "paragraph": 13,
+      "source_extraction": "raw",
+      "encoded_words": 97,
+      "source_words": 98,
+      "aligned_words": 97,
+      "known_words": 55,
+      "agreement": 0.9454545454545454,
+      "score": 147.60000000000764,
+      "source_start": 3869,
+      "source_end": 3967
+    }
+  ],
+  "title_mapping": {
+    "Clajeti": "bringing",
+    "kiŗu": "hope"
+  },
+  "opening_source": {
+    "title": "Monte Cook, Book of Vile Darkness (2002), chapter 1, Defining Evil",
+    "url": "https://housegriffon.com/RPG/Games/DnD/dd3.x/3.0eCore/BookVileDarkness.pdf",
+    "paragraph_alignment_using_exalted_deeds_key": [
+      {
+        "known": 41,
+        "known_agreement": 0.975609756097561,
+        "start": 1719,
+        "end": 1791,
+        "score": 118.55000000000564,
+        "paragraph": 1,
+        "source_extraction": "raw",
+        "encoded_words": 72,
+        "aligned_words": 72,
+        "source_words": 72
+      },
+      {
+        "known": 19,
+        "known_agreement": 0.9473684210526315,
+        "start": 1791,
+        "end": 1839,
+        "score": 52.450000000005275,
+        "paragraph": 2,
+        "source_extraction": "raw",
+        "encoded_words": 48,
+        "aligned_words": 48,
+        "source_words": 48
+      },
+      {
+        "known": 42,
+        "known_agreement": 0.9285714285714286,
+        "start": 1839,
+        "end": 1906,
+        "score": 110.80000000000473,
+        "paragraph": 3,
+        "source_extraction": "raw",
+        "encoded_words": 68,
+        "aligned_words": 67,
+        "source_words": 67
+      },
+      {
+        "known": 40,
+        "known_agreement": 0.9,
+        "start": 1906,
+        "end": 1972,
+        "score": 98.85000000000491,
+        "paragraph": 4,
+        "source_extraction": "raw",
+        "encoded_words": 67,
+        "aligned_words": 66,
+        "source_words": 66
+      }
+    ]
+  }
+}

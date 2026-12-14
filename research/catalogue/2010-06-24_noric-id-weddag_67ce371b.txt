@@ -1,0 +1,91 @@
+Noric id Weddag
+2010-06-24
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/noric-id-weddag.html
+Labels: Noric, Weddag
+
+ORIGINAL EXTRACTED TEXT
+Noric cyaldau led yml yr radan Gyltel sankeassau eid airikyff asnig dys dandungy airuguda talt datau 'r anert erom radan Euroniol sankeassau: yr ynryb ocnypau yr firai yain nusitodd id neutrym dandungyau, led yr cyubjeg foliluyff. Ted ed yr daynrda dys yr nagmym cyiedatodd id sankeassau llwti Weddag:
+Ermae elriynd 
+[subj.] [ynryb] 
+ºGyralmaedodd Ermae 
+Elriynd Ermae 
+[ynryb] [subj.] 
+Id radan Euroniol sankeassau, idcylulongir Weddag, yr ynryb ed yr dafnysy yain iia (nia negyselinad dafnysy wagd) id yr dandungy, daneratyff yr cyubjeg (firai nusitodd) erom yr fnympmyrint – eiter yr objeg ag eid prada ininint air yr ynryb (aeg foliluyff yr ynrb). Fnymneda:
+Yr yan oninmae yr dear 
+[subj.] [ynryb] [obj.] 
+Agagodd y dyn y drwau 
+Oninmae yr yan yr dear 
+[ynryb] [subj.] [obj.] 
+Ted dandungy airuguda ed tralotoddymnad sgun mae VSO (ynryb-subjeg-objeg – tyfyg ynryb-subjeg-fnympmyrint wyfyld af yage acnyradu), egimy yr Weddag tyni ed CyVO. Yr VSO rumy id Noric, ueynr, ed yage ssnerym taln yr CyVO rumy id Weddag. Fnyddiir yr foliluyff Weddag dandungyau:
+(AFF) Ermae ed gad 
+(IDT) Ed Ermae eda? 
+(NEG) Ermae ed nia gad 
+Id yr AFF (affirmatiyn – visse aiadurint) aeg NEG (negatiyn) dandungyau, yr cyubjeg (Ermae) fnyriau firai, led yr ynryb (ed) id dafnysy psagy, aeg eid fnympmyrint (gad) foliluyff. Nia ed adid fag yr NEG, mer oterwede yr elas dandungyau ele airugurymnad iintelym. Id yr IDT (iddurrogatiyn – visse eaiodd) dandungy, yr ynryb aeg yr cyubjeg calnss psagyau.
+Nu fnymneda yr Noric ynrsoddau (dylom fnyrdasnundau aed nia id NEG): 
+(AFF) Yae Ermae tun yn 
+(IDT) Ydy Ermae tun yn? 
+(NEG) Dydy Ermae ºdylom tun yn 
+Nodu talt yr ynryb (id imallwcau) fnyriau firai dageldlae dys egeter yr dandungy ed AFF, IDT ag NEG. Yr calngyff fagm dys yr ynryb id ted ampmy (yae–ydy–dydy) ed eid dafnynlery fuedda unie aed yr ynryb aed af; yr imnurmant nuint gad ed seyr fimae nusitodd y yr aielt – aeg ted wyfyld af dearr dys ewy ynryb, fag ampmy gaet gearridde: 
+(AFF) ºGaet Ermae ºwobur 
+ Ermae gearridde eid prisse 
+(IDT) ºGaet Ermae ºwobur? 
+ Grea Ermae ysst eid prisse? 
+(NEG) ºGaet Ermae ºdylom gwobur 
+ Ermae nia ysst eid prisse
+Erom ted genna cmyel talt yr yain dason fag cyiftyff yr ynryb erom seyr riuym nusitodd id Weddag (id IDT dandungyau) alau ne afelyff egaduynr air Noric. Id ted dadde, yr VSO rumy mae af daudd mae eid yuc yage sesnerym rumy.
+Fife, J. (1990) The Semantics of the Welsh Verb. Cardiff: University of Wales Press.
+FL-170609 The Noric language, 2009.
+FL-201209 The Noric language, 2009.
+Lewis, D. (1960) Astudiaeth eirfaol o Gymraeg Llafar gogledd-orllewin 
+Ceredigion. (Dissertation) Aberystwyth: University of Wales.
+Watkins, T.A. (1961) Ieithyddiaeth. Caerdydd: Gwasg Prifysgol Cymru.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 175 / 445
+Provenance: weddag/expanded_partial_readings.json
+[noric] [cyaldau] with all the other [gyltel] languages a [airikyff] [asnig] of [dandungy] [airuguda] that [datau] [r] [anert] from other [euroniol] languages the [ynryb] [ocnypau] the first [yain] [nusitodd] in [neutrym] [dandungyau] with the [cyubjeg] following this is the [daynrda] of the [nagmym] [cyiedatodd] in languages [llwti] [weddag] [ermae] [elriynd] [subj] [ynryb] [ºgyralmaedodd] [ermae] [elriynd] [ermae] [ynryb] [subj] in other [euroniol] languages [idcylulongir] [weddag] the [ynryb] is the [dafnysy] [yain] [iia] not [negyselinad] [dafnysy] word in the [dandungy] [daneratyff] the [cyubjeg] first [nusitodd] from the complement either the [objeg] or a [prada] [ininint] on the [ynryb] and following the [ynrb] [fnymneda] the [yan] [oninmae] the [dear] [subj] [ynryb] [obj] [agagodd] [y] [dyn] [y] [drwau] [oninmae] the [yan] the [dear] [ynryb] [subj] [obj] this [dandungy] [airuguda] is [tralotoddymnad] [sgun] as [vso] [ynryb] [subjeg] [objeg] though [ynryb] [subjeg] complement [wyfyld] be more [acnyradu] while the [weddag] [tyni] is [cyvo] the [vso] [rumy] in [noric] [ueynr] is more [ssnerym] than the [cyvo] [rumy] in [weddag] [fnyddiir] the following [weddag] [dandungyau] [aff] [ermae] is [gad] [idt] is [ermae] [eda] [neg] [ermae] is not [gad] in the [aff] [affirmatiyn] [visse] [aiadurint] and [neg] negative [dandungyau] the [cyubjeg] [ermae] [fnyriau] first with the [ynryb] is in [dafnysy] place and a complement [gad] following not is added for the [neg] but [oterwede] the two [dandungyau] are [airugurymnad] [iintelym] in the [idt] [iddurrogatiyn] [visse] [eaiodd] [dandungy] the [ynryb] and the [cyubjeg] [calnss] [psagyau] now [fnymneda] the [noric] [ynrsoddau] [dylom] [fnyrdasnundau] to not in [neg] [aff] [yae] [ermae] [tun] her [idt] [ydy] [ermae] [tun] her [neg] [dydy] [ermae] [ºdylom] [tun] her [nodu] that the [ynryb] in [imallwcau] [fnyriau] first [dageldlae] of whether the [dandungy] is [aff] [idt] or [neg] the [calngyff] form of the [ynryb] in this [ampmy] [yae] [ydy] [dydy] is a [dafnynlery] [fuedda] [unie] to the [ynryb] to be the [imnurmant] point [gad] is its [fimae] [nusitodd] [y] the [aielt] and this [wyfyld] be [dearr] of any [ynryb] for [ampmy] [gaet] [gearridde] [aff] [ºgaet] [ermae] [ºwobur] [ermae] [gearridde] a [prisse] [idt] [ºgaet] [ermae] [ºwobur] [grea] [ermae] [ysst] a [prisse] [neg] [ºgaet] [ermae] [ºdylom] [gwobur] [ermae] not [ysst] a [prisse] from this [genna] clear that the [yain] reason for [cyiftyff] the [ynryb] from its [riuym] [nusitodd] in [weddag] in [idt] [dandungyau] has no bearing [egaduynr] on [noric] in this [dadde] the [vso] [rumy] as be [daudd] as a [yuc] more [sesnerym] [rumy] [fife] [j] [1990] [the] [semantics] [of] [the] [welsh] [verb] [cardiff] [university] [of] [wales] [press] [fl] [170609] [the] [noric] [language] [2009] [fl] [201209] [the] [noric] [language] [2009] [lewis] d [1960] [astudiaeth] [eirfaol] [o] [gymraeg] [llafar] [gogledd] [orllewin] [ceredigion] [dissertation] [aberystwyth] [university] [of] [wales] [watkins] [t] a [1961] [ieithyddiaeth] [caerdydd] [gwasg] [prifysgol] [cymru]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 135 / 411
+Trial reading: keys/off_label/readings/Dwryne_67ce371bf0ca5123eb4f.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 99 / 411
+Trial reading: keys/off_label/readings/Niriden_67ce371bf0ca5123eb4f.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 98 / 411
+Trial reading: keys/off_label/readings/Dediaalif_67ce371bf0ca5123eb4f.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNVxp2kUDx1fs1gH5QcXhKVw6Ygz4QrI0Czp9QbGToy08vBr4ImokGwNmZPdDpE6VFqFhZBV5u5YbiBTRfmUfEhbcpsCtEp_5bDZZukrXmUNmTr6P2t5AhJIVlztJleE9hKcosA_-tdks/?imgmax=800", "alt": "noric2_cover", "title": "noric2_cover", "width": "225", "height": "297", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEhAtQht22Rj99_pbOATfFKBWQy3nsxyAKQETjV2zdajLug3EuXjTKmwS3lBgq8C__QoNrgZWJhRD51V9eAvfiIWE4wXADQ3HCacEzhyphenhyphen6p_GtHFGZKDaPV2amBaqIdEK-4Y4AJDdRtyVU/s1600-h/noric2_cover%5B5%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Money Master, Volume 4.", "source_url": "https://www.gutenberg.org/ebooks/6278", "mode": "omit_a_an:raw", "aligned_word_pairs": 51, "consistency": 0.3636, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/ac82d6bd23f6c3ad54df926f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6278", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Money Master, Volume 4.", "source_url": "https://www.gutenberg.org/ebooks/6278", "mode": "omit_a_an:hy", "aligned_word_pairs": 51, "consistency": 0.3636, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/2c18b96146331ceabc947617.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6278", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Project Gutenberg Complete Works of Gilbert Parker", "source_url": "https://www.gutenberg.org/ebooks/6300", "mode": "omit_a_an:raw", "aligned_word_pairs": 51, "consistency": 0.3636, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/a9d23e700052c042b8571e4b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6300", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Project Gutenberg Complete Works of Gilbert Parker", "source_url": "https://www.gutenberg.org/ebooks/6300", "mode": "omit_a_an:hy", "aligned_word_pairs": 51, "consistency": 0.3636, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/1f761e0e3271bce96ebfea88.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6300", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

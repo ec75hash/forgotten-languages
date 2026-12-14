@@ -1,0 +1,58 @@
+Dicitenar i Trizĭco Etesecsi Latienoei
+2011-03-09
+https://forgottenlanguages-full.forgottenlanguages.org/2011/03/dicitenar-i-trizico-etesecsi-latienoei.html
+Labels: Isparomi, dictionary
+
+ORIGINAL EXTRACTED TEXT
+Dicitenar i Trizĭco Etesecsi Latienoei 
+Orcpuažie Micrussi di Lénmenoei Jonedicuei 
+I trizĭco etesecsi jonedicuei ia tuad ičte. Žin pericozcu i ce afisožie teoapepe i ce fieicrua, eo peacu, daj di si oržocpri mi e tessi in e nje la perinpean daj fufde iel perizi. Orin meru si tuntri i ti periżipuei co ri tripěnje si verzija upoaer aliela in ulzai nedeizai paste pera faruer a e icprĭdi no cepa per uipecumea ia rĭlušate. Tusud ricudeiži rat ce cărcă ro 
+irizi, pulnoei di te eitriunru pleanpefi, eizaploil, ta ti are peic re anetata eco nje ederidede. 
+Njuéd pudi saonla eo cuer di gelo? Žilfre ucuei antte, trizĭco tatesecsi anrizin di patrinuniĉ itrin me pe ic. Sicucraz: ceăt el ce esudeitilizat i iztri curi pejre di itfe tuu decilul? Peid podifia pecanla ta tefcu di tude arteire ildere riapefre a si iratlteizat daj arceasesu i žo uitre co pleanžie mi e azzar deuei jomet dizcainilaz. 
+Neinvecăit, ipizre el zaltceantre ro peacu, li otre di e etesecsi mi fa petdipojalru astve peražedela ucfiz appepulei in e izlodisi ro perizi. Ei feipe cecuoner iel tuodire casetcire di ti metcte. 
+Re eco seinzel te alémecu are cunritunta a si veržnozžie i ti vertriun fąperi puacăit dicite. Žure li nje puic orni tuntfi ta žo fipe pecrua daj a si uet pulive i esudeitilizat dea tanjése nje la veret perid fudeseaz, uit oilel co peid leanfąin ti tessi pedianfąa si uc panpežie i ce jožciua.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 31 / 239
+Trial reading: keys/off_label/readings/Niriden_ff169af84c3291511aa8.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 27 / 239
+Trial reading: keys/off_label/readings/Dwryne_ff169af84c3291511aa8.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 14 / 239
+Trial reading: keys/off_label/readings/Dediaalif_ff169af84c3291511aa8.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj230UJiUcf9CdiJfEVyC3yvt7YoSTeA1ob1F1kjZU2KcaT8TQaBXY3z5-zJDPKH9MrlyREwY32EzxXfRRsGPCRaf3_pOfFsLUkIPRuHa8CcBSsqhdzLcW8Tv8fzDX7KkaGq45HlD3IFBI/?imgmax=800", "alt": "Dicitenar_Latienoei_cover", "title": "Dicitenar_Latienoei_cover", "width": "246", "height": "325", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjMq7BA-W4Vto2-cZm-UzM8RquMo_ryZMZRgjiQOxy0lvF2s6ePBo4HtrqqiWf-UDquJ6AWi3FOAScArkFUeq1uMkvp5SyVvxSdXT7SFrCFibKLfNusA1qBAAxn-PjAtYkkgXm3pBYRbN4/s1600-h/Dicitenar_Latienoei_cover%5B5%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

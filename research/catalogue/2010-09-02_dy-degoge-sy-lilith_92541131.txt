@@ -1,0 +1,80 @@
+Dy degoge sy Lilith
+2010-09-02
+https://forgottenlanguages-full.forgottenlanguages.org/2010/09/dy-degoge-sy-lilith.html
+Labels: Elyam, Lia, Lilith, Ned, Vita Adae et Evae
+
+ORIGINAL EXTRACTED TEXT
+Dy degoge sy Lilith
+Daamet tab ggeanovee esditnas dasen Jstor, zan sy Zidok, sy Janorove, dana ze edikov zak (orovee koanas meer 'dy saak sy Sge Zido'), een Neboinb, senbege 200 en 170 S. K. een Janorove.
+Et stuigt er dervtayt steeak Ginek rees ze genran, meer stayt een dy favagoe, voiz vwek zin neesd gtanes dasen dy vadri stuigt meoer voiz dy Neboinb, een dy jieer 132 S.k. Dy Neboinb sy dy findist dogvast daamet kvorikov, nij Doboboteikov: siv vast en daamet et eyn Eroik sioveken, zok meer dasen sy divadov sy dy forogst koanas een sad Dovosen (dy Fovsttytide meer vev meer dy Sobojivanide), een dy Meisdori, en een taan Neboinb ditteger.
+Dy Nad vivdit: Ane voddys vokte niair ingers gys vivdit zeegeen see kanrierins. Dy nad oekkoden een eyn zite sy kintaoinr, dy gintaan ferte sy vwek daam metanad-av-vokte etioven aer sidsr. Eyn kamertaiva gvdeke ek eyn gev-sazge er dervtast sy dy foroge Zi 34:11-14 ny kanfteke ennak inoers dasen een dasen daam eyn ginta medee oeborkoin en sivikovte zasen gys see vaong een dy zin:
+De daamet eyn kodijoen meiksnoin sy inov en eeogteeree kintaoinr. Eveksenan ekonavee oebodidvaen dasen een dasen daamet voag meok aer voag ditnve mejidavagee een dy foroge. Ane sy dabij kankvorien wekt die gys vavab voiz eyn zite ko kanzsdoknas: Edyg kaag dezij kintaoinen daam vaakyt oman meer mezae aer vast en eranik (die Vditeaodi, Gezstegr, Siktyaneree sy dy Sibove (viva favovar), ertykve "Eran," niair vwek kamere Vast te Me. 
+Eveksenan, Eranik Fardiri een dy Teb Nazsovast, 16), za, meer dieen gys dy findist ditan ver mezae fabobove, tane een dy zite daamet kanrierins oedydbzie edan meer zommadis ditanov angeboditdenen sy dy viverdtstr.
+Dy ditan sy Zi 34:14, neij nee stuigt kanzsdoktytg eyn zkigetyvik dintazie, aag orteg ze eeogtetai, get kanzsdoknas eyn zite een vwek daam kaboteyt inov en eeogteeree kintaoinen famovervee zommadis gys angebodit otmeamvyt zavditoer.
+Een dasen siv inoteen eyn rees nee vadeen ostgeobove zommarditi dasen tane sy dy naden tekstrerivee daam mejidavagikov een de fertykover foroge. 
+Abarbanel, Nitzah. Eve and Lilith [*Havah ve-Lilit*], Bene-Brak: Bar-Ilan University Press. 1994
+Bril, Jacques. Lilith, ou, La Mère Obscure. Paris: Payot, 1981
+Chadourne, Marc. Dieu crea d'abord Lilith. Paris: Fayard, 1938
+Colonna, M.T. "Lilith, or the Black Moon." Journal of Analytical Psychology, Oct 1980: 325-50
+Farrar, Janet & Stewart. The Witches' Goddess: the feminine principle of divinity. London: Robert Hale, 1995
+Gourmont, Remy de. Lilith suivi de Theodat. Paris: Societe du Mercure de France, 1906. 
+Gravelaine, Joelle de. Le retour de Lilith: la lune noire. Paris: L'Espace bleu/Hachette, 1985
+Hurwitz, Siegmund. Lilith, die erste Eva: eine Studie uber dunkle Aspekte des Wieblichen. Zurich: Daimon Verlag, 1980, 1993
+Lacks, Roslyn. Women and Judaism: myth, history, and struggle. Garden City, N.Y.: Doubleday, 1980
+Plaskow, Judith. "The Coming of Lilith: Toward a Feminist Theology." In Womanspirit Rising: A Feminist Reader in Religion, ed. Judith Plaskow and Carol Christ. New York: Harper and Row, 1979a.
+Selbie, John A. "Lilith." In Dictionary of the Bible, ed. James Hasting and John A. Selbie. Edinborough/New York: Scribners & sons, 1909
+Zoller, Israel. Lilith. Rome, 1926. (Reprinnt from Revista di Antropologia 27)
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 28 / 489
+Trial reading: keys/off_label/readings/Niriden_92541131a2d056608f35.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 25 / 489
+Trial reading: keys/off_label/readings/Dwryne_92541131a2d056608f35.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 7 / 489
+Trial reading: keys/off_label/readings/Dediaalif_92541131a2d056608f35.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 5,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdd3OcxjbwpWtHv5JjzE230V691uCw79YFXwxvTlwfGlD_I13pCBzHNiNp9_c-K4jEICOc5sq144yi3DIA2NkKnbLzco3G_O7hU_Vz8-whNPjk_pqninwKHstb4AFSvHUE5tiBKhoV_kAi/?imgmax=800", "alt": "lilith_cover", "title": "lilith_cover", "width": "258", "height": "337", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjQeK1MPnxbP0Pi3g-Op0je5irTGR-Il31dhg1_UOnHjKfgGZL2oLko2-aZj1h0XLIaN8CVHO11EtN6E8vIUsJTxpK5xuYgaEtVUgEYSCBX7tgyNJbLJX35RfdFK_4lwBxuCS6OMxuHq3t/?imgmax=800", "alt": "image", "title": "image", "width": "240", "height": "60", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRYm3kUpdoQ5yLMGX2w0X5N88AeFx7efXcVpeuH2Awxh2mM5QxqssPQBlLLRLMKX4YTUs-81lo6tUMcrZEpRfx1lbfSBv8tcgPiMaUXnZ8_xdtOG8M5m_dUKrGy5103jBxTzwplGEagmlF/?imgmax=800", "alt": "image", "title": "image", "width": "348", "height": "343", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBUEno3zd7h7zK7yjqNMxP5oNRnS0oEk2jwxpkYATLkO3Z-HMU89QKNXnzpZLtCSvlu1RgNzVL2GNZkIS68edugFtkKIY7TpylNIj9-Gylc3_ttuMVc6-Cpqs21lNsqYS4Lh-4jFSiXvBD/?imgmax=800", "alt": "image", "title": "image", "width": "283", "height": "114", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjN65oWdPUAPfg6-QuubH9XMVzRZA_ers5ouTd9MRZZvrivIShDYsOHWaRvwMW2XIt4MwtK0AAv8llTuzvvBOJTIBToN1CFym8vwareP2MydE0qYrlWT2CyUU-5tdri9Zi-ilSliwIgHtFv/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Broad Highway", "source_url": "https://www.gutenberg.org/ebooks/5257", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.3571, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/92395447651fc129ab03a5ea.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5257", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Broad Highway", "source_url": "https://www.gutenberg.org/ebooks/5257", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.3571, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/2c9703d39f73bd96a3cebf87.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5257", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Browning's England: A Study in English Influences in Browning", "source_url": "https://www.gutenberg.org/ebooks/29365", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/e13c9bec146039e76e491480.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:29365", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Browning's England: A Study in English Influences in Browning", "source_url": "https://www.gutenberg.org/ebooks/29365", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/d25e1ec77389daabd550f89c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:29365", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Browning's England: A Study in English Influences in Browning", "source_url": "https://www.gutenberg.org/ebooks/29365", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/f60dfdbe2b9db9533a27a142.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:29365", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Browning's England: A Study in English Influences in Browning", "source_url": "https://www.gutenberg.org/ebooks/29365", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/9e139a311b421619c9ebb647.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:29365", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

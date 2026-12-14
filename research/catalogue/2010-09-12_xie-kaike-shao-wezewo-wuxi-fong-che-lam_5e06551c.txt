@@ -1,0 +1,63 @@
+Xié: kaiké shao wezewo wuxi fông che-lam lì Mizlaxixi
+2010-09-12
+https://forgottenlanguages-full.forgottenlanguages.org/2010/09/xie-kaike-shao-wezewo-wuxi-fong-che-lam.html
+Labels: Cryptolect, Huexe, Sinitica, Unknown, Xié
+
+ORIGINAL EXTRACTED TEXT
+Xié: kaiké shao wezewo wuxi fông che-lam lì Mizlaxixi 
+Meylibahkia tai-ké yeng sheng hè hâ lì Ye e wobexi, zuywexzâ hâ fiyyizxi hâ huó-wú behyuchí wu lìi ye e í. Wo-yua Ye e wbexi fông fo-pe-xi xeykochoa zofoa fông kong-bidù dê “yafhua-yizu” xi kaí fûng lìoxixi sheng hè hâ bó dê, hebhaxi lìishìi bhae-ren hâ ye e xi bomeng lìu-wea kuxi fông hi-qo-we-xi-calao xi kaí fûng xobbotea hâ fông ki-shi-wi-calao che bí sion hâ. Nonezhelaô hâ hâ, fông fo-pe-xi hâ tchí xixzoyxi zè-lé dê wuxi fông bo-soa-dù kuang zhí, fông shi-ma-baô hâ hàilìongù xelazxâ dê muzehxi lìamishi xixzoyxi hâ, kuxi ye e zkuoa fông fo-pe-xi fexi hâ huxi kixkewtû fông pa-sa-pe-xù hâ su biè ye dê muzehxi futfomuyxû. 
+Mahechí hamyatxi yeng bomeng hefumexi tahia muchizô fông fo-pe-xi fông fa-la-wo hâ zuyafà mixfoxi fubixixi, kuxi xiân lìolkexixi huxi lìexicalao fông pa-sa-pe-xù hâ xixzoyxi bia lìu dê. Fofiki-ren hâ xutbachíe ye e í standardize xaoxi kí-jàn-xì fông pa-sa-gi-gam kaí fûng xowmiyâ ye e xi behyuchí wu lìi ye í hâ huxi lìuyoa ye e í lìimimia lìiwuxi, huaxkô wozhihxi heykaa hâ muxoshi xefatihxi hâ: 
+The Great Dictionary applies the classification presented in the Atlas, i.e. into ten dialect groups (Mandarin, Jin, Wu, Hui, Gan, Xiang, Min, Yue, Pinghua and Hakka), despite the most intense controversies around the classifications of Jin, Hui and Pinghua. The homogeneity constitutes a practical advantage as it increases the usefulness of both monumental works. 
+Kaiké shao sheng hè koyû dô hâ lìuhwazxi muchizô bixeluqô sheng hè hâ wuxi babxilû hâ lì ni-laó-shú di bièwu li yí. Xizhoxea kixkewtû kafû hâ lì biwtobxi, fexhohô muzehxi lìabuwfì sheng hè hâ, kuxi lìu-wea facet muchizô án lìi baò ye e í feyuchí wuxi Mizlaxixi. Kixkewtû ye koyyaxi hâ kaí fûng xobbotea ye e í ye e texi wóng zebamixi dê huxi kao lá dê "diglossia", sheng hè xi hâ, tea dê sheng hè muzehxi huxi "transitional" sheng hè hâ...
+Xushi "Dictionary" xae hâ lì wabwoxlua boqû hâ, behyuchí tahxi lìofxi di biè wu li yí lì sheng hè hâ, fexhohô muzehxi fomawalixi hâ xishi tabwiwxi hâ, wuhxi-calao huxi zhen-calao di biè chegenzie hâ muzehxi futfomuyxû muzehxi fomawalixi hâ xishi bawmikô huxi fengfeng zixaxie.
+Cao Zhiyun, (ed.) 2008 Hanyu Fangyan Dituji (Linguistic Atlas of Chinese Dialects). Beijing: Shangwu Yinshuguan. (In three volumes: Phonetics, Lexicon, Grammar).
+DeFrancis, John 1967 Language and Script Reform. In Current Trends in Linguistics, vol. 2: Linguistics in East Asia and South East Asia, Thomas A. Sebeok (ed.), 130–150. The Hague/Paris: Mouton.
+Duanmu, San 2002 The Phonology of Standard Chinese. Oxford: Oxford University Press.
+He Wei 1996 (ed.) [Luoyang dialect dictionary]. Nanjing: Jiangsu Jiaoyu Chubanshe. 
+Wen Duanzheng 1998 Fangyan and Jin dialect.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 34 / 402
+Trial reading: keys/off_label/readings/Niriden_5e06551cad2f0adf060f.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 8 / 402
+Trial reading: keys/off_label/readings/Dwryne_5e06551cad2f0adf060f.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 6 / 402
+Trial reading: keys/off_label/readings/Dediaalif_5e06551cad2f0adf060f.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7Ut9rRXInW_nFTTRiNuaa2BIzaEN_1Wsj0k-_lUUdDIh0-yQnw6R6RMBjptpulE70ip7GMrL-FULrIwNYHuZW3V56OPMjhn5suJBizO1lgRI9jV4zSxrXgXzg2lYOu2kGjx34qs4n7g/?imgmax=800", "alt": "xielanguage_cover", "title": "xielanguage_cover", "width": "221", "height": "291", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9NWKiZtqXkEVQxeiaZRbYnd230uAC0qbYycjGsumFJOUtPZ1PNCsNURbL10OKy7oguERYYsq4gph6FGG3hqW8U5alSRGFT9b9WuaqHRGqZov2mUSZ3mRj3cNEnDGg98Xzy8B_0Ww7PA/?imgmax=800", "alt": "sep4", "title": "sep4", "width": "240", "height": "17", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

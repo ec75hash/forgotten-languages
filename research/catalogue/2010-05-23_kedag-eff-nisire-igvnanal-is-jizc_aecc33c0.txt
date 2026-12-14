@@ -1,0 +1,88 @@
+Kedag eff nisire - Igvnanal is Jižc gsimmsc: Nisirel
+2010-05-23
+https://forgottenlanguages-full.forgottenlanguages.org/2010/05/kedag-eff-nisire-igvnanal-is-jizc.html
+Labels: Cryptolect, Unknown
+
+ORIGINAL EXTRACTED TEXT
+Igvnanal is Jižc gsimmsc: Nisirel 
+Vean sca ğuča kedagel eff nisire:
+1 Časb nisire: jike, asig vêgs, zil fofd, zuzz wi kzumbdag
+I časb nisire asil as sagdascia časb (jike, vêgs, fofd, kzumbdag) edd şya gele asiča as iuřuzuscia (asig, zil, zuzz).
+2 Têin nisire: i geg ğzugs, ve kanw, za
+I têin nisire asil i têin (fzugs), zysk ulugezia asil i nielsmdan (i) edd/sa igjaksača (geg) is stad eff ab. I têin nisire kna gele wi i nistaêin (wa).
+3 Igjaksača nisire: nifoilnad, časia zirea
+As igjaksača nisire asil as igjaksača, čekesakel zab as igčasb eff nigana (časi).
+4 Igčasb nisire: kuyskkzi, gemez nasdidazia
+As igčasb nisire asil as igčasb, čekesakel zab as igčasb eff nigana (gemez).
+5 Nanğelabainge nisire: ifell zutk, ynn ve iusksifd 
+I nanğelabainge nisire ve i nanğelabain + têin nisire.
+Reskscana afokesk 
+1 Aik nisire nizyl i niscd is ve kziure sa reskscana. Dan sca čeke ařimğfol.
+ Čubjakd Časb Igčasbuge 
+Ve ğzugs ve foivdag čsadzi. 
+ Čubjakd Časb Jimğfokesk 
+ Ve zaredal ve časia geg. 
+ Şia ğredal zil i nuzed.
+ Čubjakd Časb Ebjakd 
+U zil anigdag i tawlğiğan. 
+ Swe zawscgel resčag zutk. 
+ Čubjakd Časb Ebjakd Igčasbuge 
+ Ve iusksifd fofd Tagynn re vana e'kzekk. 
+ Za şuz fek ve sakkad tařd zak. 
+2 Vere sca ve afokesk eff as Scagzve reskscana edd ve kedagel eff nisire vere za kna ure sa aik afokesk.
+Čubjakd Têin nisire: ve ğzugs, U, swe zawscgel 
+ Časb Časb nisire: ve, resčag, şuz fek 
+ Ebjakd Têin nisire: i tawlğiğan, zutk 
+ Jimğfokesk Igjaksača nisire: časia geg 
+ Têin nisire: i nuzed 
+ Igčasbuge Igčasb nisire: čsadzia 
+ Nanğelabainge nisire: re vana e'kzekk 
+ Têin nisire: tařd zak
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 49 / 267
+Trial reading: keys/off_label/readings/Dediaalif_aecc33c0ba93ec36b301.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 26 / 267
+Trial reading: keys/off_label/readings/Niriden_aecc33c0ba93ec36b301.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 2 / 267
+Trial reading: keys/off_label/readings/Dwryne_aecc33c0ba93ec36b301.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFHmY4hfyS9C0-Jq5EzS9qoeol30WUknuDWaTf6doEolhDBas57PwdvyCtYo06nsWXojigQt3rNaTxIJRaIMjGcpywUGCDvjtQOYMEponTJBPM58k9dOTkHLBj3sAAZ0ZT7wsibxG1fbc/s320/nisirel_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFHmY4hfyS9C0-Jq5EzS9qoeol30WUknuDWaTf6doEolhDBas57PwdvyCtYo06nsWXojigQt3rNaTxIJRaIMjGcpywUGCDvjtQOYMEponTJBPM58k9dOTkHLBj3sAAZ0ZT7wsibxG1fbc/s1600/nisirel_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Far Above Rubies", "source_url": "https://www.gutenberg.org/ebooks/8955", "mode": "raw", "aligned_word_pairs": 53, "consistency": 0.4118, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/0b9963be4c6a5c9aebd32795.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:8955", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Letters of a Japanese schoolboy (\"Hashimura Togo\")", "source_url": "https://www.gutenberg.org/ebooks/69316", "mode": "of", "aligned_word_pairs": 51, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/829f9311ded725b3703fdac4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69316", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Letters of a Japanese schoolboy (\"Hashimura Togo\")", "source_url": "https://www.gutenberg.org/ebooks/69316", "mode": "ofhy", "aligned_word_pairs": 51, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/6f5d03156ffb3957382e2dfe.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69316", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Far Above Rubies", "source_url": "https://www.gutenberg.org/ebooks/8955", "mode": "hy", "aligned_word_pairs": 49, "consistency": 0.4118, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/934c5757115b56f43f30eafd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:8955", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

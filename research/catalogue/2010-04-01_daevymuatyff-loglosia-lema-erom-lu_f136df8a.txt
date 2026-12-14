@@ -1,0 +1,64 @@
+Daevymuatyff Loglosia: Lema erom Lu Sasrman
+2010-04-01
+https://forgottenlanguages-full.forgottenlanguages.org/2010/04/daevymuatyff-loglosia-lema-erom-lu.html
+Labels: Loglosia, Weddag
+
+ORIGINAL EXTRACTED TEXT
+Daevymuatyff Loglosia: Lema erom Lu Sasrman
+Eynr cyingy Ferkeson nabllwsmae yn sid daminym nenir Loglosia id 1959 'r alau afudd yr cyubjeg dys yuc losnysodd. Tgad alau afudd wii agdaerint eddyr dadaelcerau abyfyt yr negysinad dys yr fnyngypt dys loglosia id cyocyw-llwnkeedtelau mae eid durm talt ifineau elas velietau dys yr cyari sankeass cynutin id yr cyari sankeass fnymmuninad. Agg, id cypidu ag yayaf afcarie dys yr ssnerym acgypmangy dys Ferkeson fnyngypt 'r alau afudd yage ofdun yolofimae, daifinmae, aeg dunid taln ymmoai ewy radan iia id cyocyw-llwnkeedtelau.
+Id tug, mae Kaye nuintau yfyt, ne radan fepel alau ssneradud cyuc bulogywri dadaelc id cyocyw-llwnkeedtelau oynr yr sai fiyn icaiau:
+Although Low German research has gone to great lengths to document the many different varieties of Platt in northern Germany, there does not yet exist a comprehensive, contemporary sociolinguistic study in this field. Moreover, no study on Low German has ever extensively taken the concept of diglossia into account. 
+Yuc dys yr losnysodd gyndurau elyfysy yr tug talt yr fnyngypt dys loglosia ed rimae rater llwafrymnad id cyocywllwnkeedtelau aeg ed ofdun dunid aed sankeass cyiedatoddau talt ele nia trunad loglosel id yr Ferkesoniol dadde. Furtermage, loglosel dadaelc dys yr neai aeg pdadant alau nia agg budugyd eid ifinidu, fnyndumnurely teagetelym yfytllwin dys loglosia, tri myaweng yr field onin aed pot evan imniedau aeg oynrrie. 
+Yr narnuda dys ted wagk ed aed dases Ferkeson agiginym ifinitodd dys loglosia t'aminyff yr dasultau dys eid cyocywllwnkeedtel field aiudy air Lu Sasrman (Platt) talt Suy fnyndugmae id cypryff 2003 id yr Garfscalft Afnteim (nagtweai Luer Cyaony).
+Reevaluating Diglossia: Data from Low German
+Heiko Wiggers
+The University of Texas at Austin, 2006
+Fasold, R.W. (1987). Introduction to Sociolinguistics. Cambridge: B.Blackwell.
+Noble, C.A.M. (1983). Modern German dialects. New York: P.Lang.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 114 / 301
+Provenance: weddag/expanded_partial_readings.json
+[daevymuatyff] [loglosia] [lema] from [lu] [sasrman] ever [cyingy] [ferkeson] [nabllwsmae] her he [daminym] [nenir] [loglosia] in [1959] [r] has been the [cyubjeg] of [yuc] [losnysodd] there has been [wii] [agdaerint] [eddyr] [dadaelcerau] [abyfyt] the [negysinad] of the [fnyngypt] of [loglosia] in [cyocyw] [llwnkeedtelau] as a term that [ifineau] two [velietau] of the same language spoken in the same language [fnymmuninad] [agg] in [cypidu] or [yayaf] because of the [ssnerym] [acgypmangy] of [ferkeson] [fnyngypt] [r] has been more often [yolofimae] [daifinmae] and [dunid] than [ymmoai] any other [iia] in [cyocyw] [llwnkeedtelau] in [tug] as [kaye] [nuintau] out no other [fepel] has [ssneradud] such [bulogywri] [dadaelc] in [cyocyw] [llwnkeedtelau] over the last [fiyn] [icaiau] [although] [low] [german] [research] [has] [gone] [to] [great] [lengths] [to] [document] [the] [many] [different] [varieties] [of] [platt] a [northern] [germany] [there] [does] [not] [yet] [exist] a [comprehensive] [contemporary] [sociolinguistic] [study] a [this] [field] [moreover] [no] [study] [on] [low] [german] [has] [ever] [extensively] [taken] [the] [concept] [of] [diglossia] [into] [account] [yuc] of the [losnysodd] [gyndurau] around the [tug] that the [fnyngypt] of [loglosia] is used rather [llwafrymnad] in [cyocywllwnkeedtelau] and is often [dunid] to language [cyiedatoddau] that are not [trunad] [loglosel] in the [ferkesoniol] [dadde] [furtermage] [loglosel] [dadaelc] of the past and [pdadant] has not [agg] [budugyd] a [ifinidu] [fnyndumnurely] [teagetelym] [yfytllwin] of [loglosia] thus [myaweng] the [field] [onin] to both [evan] [imniedau] and [oynrrie] the purpose of this work is to [dases] [ferkeson] original [ifinitodd] of [loglosia] [t'aminyff] the results of a [cyocywllwnkeedtel] [field] [aiudy] on [lu] [sasrman] [platt] that [suy] [fnyndugmae] in [cypryff] [2003] in the [garfscalft] [afnteim] [nagtweai] [luer] [cyaony] [reevaluating] [diglossia] [data] [from] [low] [german] [heiko] [wiggers] [the] [university] [of] [texas] at [austin] [2006] [fasold] [r] [w] [1987] [introduction] [to] [sociolinguistics] [cambridge] [b] [blackwell] [noble] [c] a [m] [1983] [modern] [german] [dialects] [new] [york] [p] [lang]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 68 / 226
+Trial reading: keys/off_label/readings/Dwryne_f136df8add84424eadae.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 43 / 226
+Trial reading: keys/off_label/readings/Dediaalif_f136df8add84424eadae.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 36 / 226
+Trial reading: keys/off_label/readings/Niriden_f136df8add84424eadae.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwwD1OKuYEKhxTKw0XK17OPAZtyysBhkcXHe7emsD4T8u117OPL1nXMgfsJf4QcMUY6Ba3K7KAIhO8x8jOaJralWsF30POPg65hIs0gtW4hh_0dH7lDVCqzTPYj230ep3pRuVwiJ97_g/s320/daevymuattyff_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwwD1OKuYEKhxTKw0XK17OPAZtyysBhkcXHe7emsD4T8u117OPL1nXMgfsJf4QcMUY6Ba3K7KAIhO8x8jOaJralWsF30POPg65hIs0gtW4hh_0dH7lDVCqzTPYj230ep3pRuVwiJ97_g/s1600/daevymuattyff_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

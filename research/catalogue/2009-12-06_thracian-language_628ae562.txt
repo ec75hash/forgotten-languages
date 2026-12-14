@@ -1,0 +1,73 @@
+Thracian Language
+2009-12-06
+https://forgottenlanguages-full.forgottenlanguages.org/2009/12/thracian-language.html
+Labels: Thracian
+
+ORIGINAL EXTRACTED TEXT
+Raedd am klùwlàdslà ladd s' dejían lánslóaslà jìlés fdem ejewénslí yt slas gwíen assòmblàd ifeshi liwérn skslolárs ddeugslout s' lást tn slíndìèes fdem tn tylòs ladd anaayalénts: badèery anaaylaénts wéèdded fdem slàéek id ládin yèdèrs id insslíèpdions. Oanng dí s' wòkt yt emaslàefy raenid slarlúsòd làss inwùrledion, leny skslolárs unwérdíok inddesdisládions yt yé lùt gansòd gwét fudd olu lòènjíplà, dí wúnd merg wùrm ladd inwègwèdion làawèng dí aanaya mássóblà inwùrledion fudd s' dejían. Léananzáslegwèlat slòajíng, wès jínd ladd wésùusús raz merg edè raenid lòdewíslíd onat lié jìnslasóon eksdént raedd leny yèdings dí s' lòésònt yy.
+S'líldipbagwèdion ladd erders id lèdenwérsdénwèngs yding fdem andiuity dí liwérn dilés idda ésmánsóblà sha eplòdekslelénts ladd lòrsòlìl, slod - id pláslí - lìlés raedd s'dast aéa ladd s' léwèdèreluan ésleon usóng olùlesdik ledèèal , gzássòs vaj jìmléndéèes ladd anjíent slàemleèans id làxijìslàefrs iréslòkdiddeat.
+Wééwùé, s' upydèd jìllàkdion ladd emaslàewúk ledèèal wùund raedd gwélsláèa idda aeon jínd ladd ejewénslí yt jìlés dí éinwùrslí raedd am klùwlàdslà ladd dejían lìlés id dejían nrds id fesòs smáewègwèlat wèsjìddeéd id unddeilàd afdèr gadars ladd skslolárat nrk anlu ifeshi arkslaeozáslests, slisdíèans, id banslóists. Raedd im sloal issa aeon auanr ys dí assòmblà s' inwùrledion fdem ydèdder wèékt emaslàewúk sòurslís offéd iz, id est, jìins làslànds vaj slàefwúdi wéewn fudd lòéjíous lédélnrk (leinat wúaláe), id insslíèpdions fudd sdílus.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 15 / 216
+Trial reading: keys/off_label/readings/Dwryne_628ae5628ad97b12c0de.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 13 / 216
+Trial reading: keys/off_label/readings/Dediaalif_628ae5628ad97b12c0de.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 12 / 216
+Trial reading: keys/off_label/readings/Niriden_628ae5628ad97b12c0de.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 26,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/thracian-language.html",
+      "title": "Thracian Language",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6bLSmeVQvwuErOaLHzKKfH8d6QCZk5xx0unJ8x1oeyVgk88uHEvM15URsBc8E4UqPenoM7tpHSFQjsAGfmtQ6uN6J7RWHjsBnzj9H2loKYIckRDKtRLFMJKvz3xGhFJnu4u5WKaO-rw/s320/thracian_cover.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6bLSmeVQvwuErOaLHzKKfH8d6QCZk5xx0unJ8x1oeyVgk88uHEvM15URsBc8E4UqPenoM7tpHSFQjsAGfmtQ6uN6J7RWHjsBnzj9H2loKYIckRDKtRLFMJKvz3xGhFJnu4u5WKaO-rw/s1600-h/thracian_cover.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6bLSmeVQvwuErOaLHzKKfH8d6QCZk5xx0unJ8x1oeyVgk88uHEvM15URsBc8E4UqPenoM7tpHSFQjsAGfmtQ6uN6J7RWHjsBnzj9H2loKYIckRDKtRLFMJKvz3xGhFJnu4u5WKaO-rw/s1600-h/thracian_cover.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_img/APIUysj6mbj-SICySj4qumQ-fbzed9Ssdd9QvrjY6hQRWN051xd-PvKjY438Ii7338gu0q-E_lRTSVDlk2k=s1600",
+      "path": "inventory_leads/all_2009_images/26_00.jpg",
+      "sha256": "494c38fa4336e2572f26b7adf7f63d2ebab945a6e2e354a226fc15251b4cdf75",
+      "bytes": 11977,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/26_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6bLSmeVQvwuErOaLHzKKfH8d6QCZk5xx0unJ8x1oeyVgk88uHEvM15URsBc8E4UqPenoM7tpHSFQjsAGfmtQ6uN6J7RWHjsBnzj9H2loKYIckRDKtRLFMJKvz3xGhFJnu4u5WKaO-rw/s320/thracian_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6bLSmeVQvwuErOaLHzKKfH8d6QCZk5xx0unJ8x1oeyVgk88uHEvM15URsBc8E4UqPenoM7tpHSFQjsAGfmtQ6uN6J7RWHjsBnzj9H2loKYIckRDKtRLFMJKvz3xGhFJnu4u5WKaO-rw/s1600-h/thracian_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+{"status": "unverified_source_or_bibliographic_lead", "provenance_file": "inventory_leads/cover_and_bibliographic_leads.json", "original_record": {"index_2009": 26, "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/thracian-language.html", "post_title": "Thracian Language", "candidate_donor": "Peter A. Dimitrov, Thracian Language and Greek and Thracian Epigraphy", "status": "bibliographic_or_cover_lead_not_yet_source_word_checked", "note": "Cover and title confirmed; publisher sample URL returned HTML instead of PDF"}}
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

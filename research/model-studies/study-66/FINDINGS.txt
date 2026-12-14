@@ -1,0 +1,54 @@
+Exact-prompt and context-sensitivity audit, 2026-11-07
+Astra / Codex gpt-6.1-sol
+
+Outcome
+The newly supplied Neuronpedia continuation is reproducible locally at temperature zero. The earlier eight-word match is also reproduced after rewording all four earlier sentences while preserving their meaning and exact word counts. Both results describe a repeatable response to context. They do not identify whether the particular FL page was in Gemma's training data, or which learned sources caused the wording.
+
+New screenshot: actual cutoff and reproduction
+The 14:11:49 screenshot's visible input ends 'It was as if we were speaking'. The eight-word phrase 'communicated with me through a series of images' is already in this new input; it is not a newly withheld match in this run. It was withheld in the earlier CSV row 09, a different prompt ending 'washing over me, like'.
+
+After the new cutoff, source and output share four words:
+Source:    a universal language that bypassed words and concepts, reaching directly into the core of our consciousness.
+Generated: a universal language that transcended the limitations of human communication. The experience was both ...
+
+Cached greedy generation with local Gemma reproduces the generated sentence exactly with no initial quote and with either initial curly-quote form. The quote is ambiguous in the screenshot, so all three were preserved as separate conditions. Later generated words vary slightly with the quote.
+
+At the first divergence, source ' bypassed' is rank 2 with probability 0.160-0.188 across these variants. The generated first subtoken ' transc' is rank 1 with probability 0.213-0.248. These are probabilities of the stated tokens, not statistical significance levels or complete-sentence match probabilities. Source bypassed is therefore a substantial alternative here, not an example of an extremely surprising source word.
+
+Earlier eight-word match: matched context edits
+Every condition below has the same final sentence ('I could feel its thoughts and emotions washing over me, like') and the same appended model-generated lead-in (' waves of pure consciousness. The non-human intelligence'). The target is the full eight-word sequence ' communicated with me through a series of images'. Its conditional sequence probability is the product of the successive probabilities from teacher forcing. This is not the probability of obtaining the original observation by chance, which would require a sampling and selection protocol.
+
+Case                         Prefix tokens  Target sequence probability
+Original                     120            3.5166%
+Sentence 1 reworded           120            2.2486%
+Sentence 2 reworded           120            2.2977%
+Sentence 3 reworded           120            2.9095%
+Sentence 4 reworded           120            1.6009%
+All four reworded             120            0.4835%
+colors -> colours            120            2.7758%
+swirling -> whirling         120            2.5202%
+Only final sentence retained 23             0.000197%
+
+Each of the four replacement sentences preserves its original word count (24, 30, 15, 15), and the resulting tokenized prefixes also match the original length. In all eight full-context conditions, every token of the target is the highest-probability next token under teacher forcing. Independent cached greedy decoding verifies the actual original and all-four-reworded outputs:
+Original: communicated with me through a series of images and symbols, which I interpreted as a
+Reworded: communicated with me through a series of images and sensations, which I interpreted as a
+
+This does not require the exact copied earlier sentences. It remains compatible with a broadly learned narrative pattern, fuzzy retrieval, or a mixture. Four constructed paraphrases are a sensitivity check, not a calibrated nonmembership sample.
+
+The first, broader paraphrase controls changed length and style and reduced the target probability by thousands of times. The matched-sentence controls give a much smaller reduction (all-four rewrite: 7.27-fold), while preserving the same greedy target. Those better matched controls govern the interpretation; the broad-rewrite effect should not be advertised as evidence of source-specific memorization. Renaming XViS to Marela alone leaves target probability 2.7158% in the initial pass.
+
+Correction to the earlier probability run
+Fable's r10_perspective item used the entire XViS paragraph from its start. CSV row 10's complete visible input begins 'Through this connection'. Using that exact shorter input gives P(' expanded')=0.552 rather than 0.726 from the longer prefix. The source suffix's perplexity becomes 2.233 rather than 2.05. The favored next word remains expanded; the earlier number was not an exact screenshot replication.
+
+Interpretation boundary
+High likelihood or greedy reproduction does not distinguish memorization from generalization by itself. Conversely, failure to reproduce every distinctive source word does not rule out prior exposure or partial memory. The observed source/output divergence weakens a claim of verbatim recovery of the whole passage, but it does not establish a training-data cause. The prior report's 'measured cause is shared LLM register' and hypothetical never-exposed-model comparison go beyond the measurements. No known-nonmember reference model was evaluated in either run.
+
+Artifacts and validation
+- Original user attachments copied to captures/source_141131.png and captures/model_141149.png with SHA256 in capture_manifest.json; original temporary files preserved.
+- Model: local mlx-community/gemma-3-12b-pt-8bit snapshot 8baf0492e7d18e273fef6d47d2de74994dce62de, already downloaded by Fable. Same source revision as the earlier run; exact Neuronpedia weight revision remains uninspected.
+- BOS=2, raw PT input, no chat template. Packages: mlx0.32.2, mlx-lm0.31.3, transformers5.17.0. No sampling in the new local checks.
+- items.json/results.json: 11 exact-cutoff, quote and broad-context cases; 20.6s including load.
+- sensitivity_items.json/sensitivity/results.json: nine matched-edit conditions; 6.5s including load.
+- greedy_check_items.json/greedy_check_results.json: separate cached greedy decoding of original and all-four-reworded cases, both reproduce the target.
+- score_audit.py independently computes fp32 log-softmax, per-token ranks, and sequence probabilities. Joint tokenization boundaries and decode/re-encode identities are asserted, with no silent fallback. Prefix-only versus teacher-forced first-token probabilities are retained; the broad generic condition has a small numerical difference, while the matched controls' first-token values agree.
+- Script and item hashes plus model path and package versions are retained in result JSON. Fable's original scripts, results and interpretation files were not modified.

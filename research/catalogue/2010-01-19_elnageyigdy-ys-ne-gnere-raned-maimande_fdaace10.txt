@@ -1,0 +1,77 @@
+Elnageyigdy ys ne Gnere Raned: Maimande
+2010-01-19
+https://forgottenlanguages-full.forgottenlanguages.org/2010/01/elnageyigdy-ys-ne-gnere-raned-maimande.html
+Labels: Amerindia, Eddag
+
+ORIGINAL EXTRACTED TEXT
+Elnageyigdy ys ne Gnere Raned: Maimande
+Ne airged graeyb ys soeyn deygyr inne ne beikereyn ys ne Mamainde elnageyigi ys wdyd kredriel slaagid Vrizoel (soeyn elnageyigi slieyn vere nerernes a' vyr slami neeirkeer, ankeleygang dde Esnaelageye, ineyn Narsers Nambikwara). Soeyn esnok graeyb slieyn vere knaws rar uver in kredeyryr a' ueydogereyn ineyn ne Mimiangê. Ddeor nimi areyn nad na ineydraasm, veyd ne Bardeygeydyi viroidora ys in nimi insognes a' ddem vyr in neogvarang Narsern Nambikwara arove, bneeymivelyr ne Negiradê (Negaroté), wog zam ddeyr arigodoraielelyr wirneg.
+Ne uroganiel aerm wieyn /mamain-si-tu/, ‘as beabeli ys ne /mamais-tu/ wib’, zok areyn in reines anekd an ne negora geyi a' ardeyn slivod ys reegang ra geis reldy, sey vekamang in slasmvael ys ne Mimiangê’eyn wirrang brawdy. Ne wars ‘mimiangê’ rord inieireyn an ardeyn Bardeygeydyi rarm an ne wrodangeyn ys Rondon nas Farias (1910, 1922, 1946, 1947). Ne Mimiangê (Mamaindê) inne inela nerernes a' ineyn /waint?esu/ vyr ne Slaeysern Nimvokwiri (Nambikwara) nas /itamolo/ vyr ne Slivnaê (Sabané) (Price, 1972:70):
+As for the Lakondê, it is interesting that even the oldest Mamaindê have no name or even knowledge of them (although it is possible they could have at one time used either Yalakalodu or Yalapmundu to refer to them, since they are all from the same general area). They do, however, have vernacular names for some of the non-Nambikwara groups in the area. The Aikanã are known as the /mahalothi-tu/ (no known meaning), and the Cinta Larga are called the /saleun-tu/ (no known meaning).
+In mane emok wiyr ys kelisorasang elnageyigdy areyn vyr wiyr ys ne vernikeyelir aermeyn inelneigyr invioeliveli an n'elnageyigdy an reydydora. Ne Mimiangê kelisoryr ne gorrerred Nimvokwiri elnageyigdy, eyang ddeor uws gdyognidora, inelrag ne slkieli ys ande elelogovoelodyr wog Mimiangê bravoges veelaw. Wi meyd keeb an mang, slawever, sid ne uroganiel nimang ys graeyb, inmrag ne Nimvokwiri nas inmrag mnayr user arigodoraiel beabeldy, areyn aasbokielelyr in veivoar brikdokes vyr ueydoger, nad anoger.
+Within the Mamaindê community of today, there are descendents of five different speech varieties: Mamaindê, Negarotê, Tawendê, Sabanê, and Manduka (a Southern Nambikwara language). Until only a few years back, the community also included individual speakers of Kithãulhu (another Southern Nambikwara language) and Parecis (an Arawak language), each of which had married into the Mamaindê community, before eventually moving away. Besides the predominant speech variety, Mamaindê, which is spoken by all community members, the other lects are not spoken by any significant groups of people living together within the largercommunity.
+David Mark Eberhard
+Mamaindê Grammar: A Northern Nambikwara language and its cultural context
+de Vrije Universiteit Amsterdam,
+608 bladsy - PDF
+Kingston, Peter. 1971b. Mamaindê Verbs. Ms. SIL
+Kingston, Peter. 1971c. The Conjunction in Mamaindê. Ms. SIL.
+Kingston, Peter. 1973. Phenomena of Morpheme Juxtaposition in Mamaindê. Ms. SIL.
+Kingston, Peter. 1974. Referential Suffixes and the Nominal Piece in Mamaindê. Masters thesis. Reading, UK: Reading University.
+Moore, Denny A. 1984. Syntax of the language of the Gavião Indians of Rondonia, Brazil, PhD dissertation, CUNY.
+Price, David. 1989. Before the Bulldozer. The Nambiquara Indians and the World Bank. Bethesda, MD: Seven Locks Press.
+Rodrigues, Aryon. 1999b. Tupi. In The Amazonian Languages, ed. by R.M.W. Dixon and Alexandra Aikhenvald, 165-206. Cambridge: Cambridge University Press.
+Roquette-Pinto, Edgar. 1913. Os índios Nhambiquara do Brasil-central. Proceedings of the 18th International Congress of Americanists, 382-387. London: Harrison and Sons.
+Rosendall, Heidi James. 1992. A Phonological Study of the Gwari Lects. Dallas: Summer Institute of Linguistics.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 57 / 331
+Trial reading: keys/off_label/readings/Dediaalif_fdaace102915d37d5637.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 40 / 331
+Trial reading: keys/off_label/readings/Niriden_fdaace102915d37d5637.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 17 / 331
+Trial reading: keys/off_label/readings/Dwryne_fdaace102915d37d5637.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRvKnlnfpvnse8W3Yk3lnzIXEJBUYJTyimiZ11ywnviUHnetJj6wCsnQ5TzLl-CKivb0g5UYkWId1nuG72qNvK18J3saqI99vLyVrTS5ggCtrD6RYES3djlc5aOqT5gt6vAvJLVdQtf-s/s320/maimande_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRvKnlnfpvnse8W3Yk3lnzIXEJBUYJTyimiZ11ywnviUHnetJj6wCsnQ5TzLl-CKivb0g5UYkWId1nuG72qNvK18J3saqI99vLyVrTS5ggCtrD6RYES3djlc5aOqT5gt6vAvJLVdQtf-s/s1600-h/maimande_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Bible, King James Version, Complete", "source_url": "https://www.gutenberg.org/ebooks/30", "mode": "of", "aligned_word_pairs": 53, "consistency": 0.2647, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/c175232831322c93e038efb8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Bible, King James Version, Complete", "source_url": "https://www.gutenberg.org/ebooks/30", "mode": "ofhy", "aligned_word_pairs": 53, "consistency": 0.2647, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/ba842afd01ea749d59286678.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Bible, King James version, Book 13: 1 Chronicles", "source_url": "https://www.gutenberg.org/ebooks/8013", "mode": "of", "aligned_word_pairs": 53, "consistency": 0.2647, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/9870d593566b736fc858b805.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:8013", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Bible, King James version, Book 13: 1 Chronicles", "source_url": "https://www.gutenberg.org/ebooks/8013", "mode": "ofhy", "aligned_word_pairs": 53, "consistency": 0.2647, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/b9bc4316ee0183586fb162bb.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:8013", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Bible, King James Version, Complete Contents", "source_url": "https://www.gutenberg.org/ebooks/7999", "mode": "of", "aligned_word_pairs": 53, "consistency": 0.2647, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/6c71d0cbb98f6e4c34039d6a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7999", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Bible, King James Version, Complete Contents", "source_url": "https://www.gutenberg.org/ebooks/7999", "mode": "ofhy", "aligned_word_pairs": 53, "consistency": 0.2647, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/0eef3616a738c0c443f465db.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7999", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Uncle Tom's Cabin", "source_url": "https://www.gutenberg.org/ebooks/203", "mode": "raw", "aligned_word_pairs": 42, "consistency": 0.3333, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/3d411541685bc214f645f2b1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:203", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Uncle Tom's Cabin", "source_url": "https://www.gutenberg.org/ebooks/203", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.3333, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/1cdfcbb880c2f68e7b8e7367.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:203", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

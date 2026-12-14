@@ -1,0 +1,71 @@
+Ky Anal Kaudisazas
+2009-09-22
+https://forgottenlanguages-full.forgottenlanguages.org/2009/09/ky-anal-kaudisazas.html
+Labels: Affel's language
+
+ORIGINAL EXTRACTED TEXT
+Ky Anal Kaudisazas (Folio III)
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+No nonzero off-label trial reading recorded.
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 2,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/09/ky-anal-kaudisazas.html",
+      "title": "Ky Anal Kaudisazas",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxnCiZPTqjegV_P8aF3y_OCkSOavqu0NVKB_PsGvcW63L_AIvaQXriwsCDnBVHfaUIMywMH_ssGgb6lwmk8Wvj956RRV_zmYl_Ek7SJtCmQb7mvSrrA3Th28VTnC98KRXplSnlgp6COw/s320/kyanal_folio.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxnCiZPTqjegV_P8aF3y_OCkSOavqu0NVKB_PsGvcW63L_AIvaQXriwsCDnBVHfaUIMywMH_ssGgb6lwmk8Wvj956RRV_zmYl_Ek7SJtCmQb7mvSrrA3Th28VTnC98KRXplSnlgp6COw/s1600-h/kyanal_folio.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxnCiZPTqjegV_P8aF3y_OCkSOavqu0NVKB_PsGvcW63L_AIvaQXriwsCDnBVHfaUIMywMH_ssGgb6lwmk8Wvj956RRV_zmYl_Ek7SJtCmQb7mvSrrA3Th28VTnC98KRXplSnlgp6COw/s1600-h/kyanal_folio.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_img/APIUysggUZGTlokzQe_ew_QWy2sCqaWR_nvvrGsDDSk2V5QNZS0sAkQ0AuuZ5akxMa9yoYszowwzmHswyf8=s1600",
+      "path": "inventory_leads/all_2009_images/02_00.jpg",
+      "sha256": "7e9ea9396551577448d3c6c940004f455e4bbe1bf5225b18b810c00d2796ea53",
+      "bytes": 70917,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/02_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [
+    {
+      "index_2009": 2,
+      "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2009/09/ky-anal-kaudisazas.html",
+      "local_image": "inventory_leads/early_images/02.jpg",
+      "status": "downloaded_ocr_attempted_visually_inspected_partial_transcription_pending",
+      "observation": "Cursive Latin-script paragraph page, numbered sections3and4. Some letterforms readable, no source recovered."
+    }
+  ],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": true,
+  "visually_confirmed_transcription_pending": true,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxnCiZPTqjegV_P8aF3y_OCkSOavqu0NVKB_PsGvcW63L_AIvaQXriwsCDnBVHfaUIMywMH_ssGgb6lwmk8Wvj956RRV_zmYl_Ek7SJtCmQb7mvSrrA3Th28VTnC98KRXplSnlgp6COw/s320/kyanal_folio.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxnCiZPTqjegV_P8aF3y_OCkSOavqu0NVKB_PsGvcW63L_AIvaQXriwsCDnBVHfaUIMywMH_ssGgb6lwmk8Wvj956RRV_zmYl_Ek7SJtCmQb7mvSrrA3Th28VTnC98KRXplSnlgp6COw/s1600-h/kyanal_folio.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

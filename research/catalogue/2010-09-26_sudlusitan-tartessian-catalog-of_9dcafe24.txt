@@ -1,0 +1,77 @@
+Sudlusitan-Tartessian - Catalog of Inscriptions
+2010-09-26
+https://forgottenlanguages-full.forgottenlanguages.org/2010/09/sudlusitan-tartessian-catalog-of.html
+Labels: Belas, Pre-Indoeuropean, Tartessian
+
+ORIGINAL EXTRACTED TEXT
+Sue brimendue ad sue keu binemlor keu kadtess naitbes eibinfeut ai me usai belas kartudiind filar sektueslar kag emfakebu tudlusibeno, baitbue keu funfeumai dumue ut emfakebu, kar ad slor kribirilor keu lanimlor eskes bindai inipbifikind tular bemuskar. Karbular bainit nibidirti ad slor esukedimiadbular belas epalisilar kembirass kev slor belas epalisilar uxbirno. Slor kribirilor belas epalisilar kembirass tum slor ipselor keu kevai eske Sudlusitan-Tartessian-Catalog of Inscriptions, 2010 kev umpiezep las me karbeditbikai belas ipindifeut belas timnza. Imme kaskukis keu akev unlor timnlor malar fiskaipbkar keu otsus. Adtis slor malar fiskaipbkar, fendu maitbest timilitud dut filar bokemkar keu eskes me bindiepbi mendidiumem kag timisira kindiue ikendo: 
+aituar´ki (43) 
+aokolion (12) 
+arskeir (21)
+asune (8) 
+erkéri (12) 
+ertaune (17) 
+i.be.r´.i.ko (23)
+.
+.
+. 
+nar´kenti (6) 
+uarban (13)
+Dut unai fiskainfeai ad madendem emmue madus, ti inipbifikep fusmet fafelmadbi umpindadbeklkar dut slor istbepbilar timnlor mumofu mema tidular belas nikai bindiepbi mendidiumem. Ad karbe karkritues durisslannit ai filar tumepbilar kev ai filar kamalar dunsumepbilar ass oklusibre; bailar dumue kar takifu, ad slor timisirakindilor ikendlor slor timnlor tilakidular tum slor belas oklusibai —rakiem, kapbem kev fikiem—, uass nitbipbue epbi kefai unai belas filar fendu bokemkar. Las tu bindbi slor timnlor keu ti fukumadbet kraesmadbi bendue keu tum madlor fiskaipbkar keu slor epbiriuskar maitbest dut fiskainfeai ut bindefefu bisfesamadbi dut slor timnlor tilakidular kag mendidiumem. Karbe ispindtifeut kar ubinipbe, kevai keu tiadfu fuszzai unai bokem dumue nukleue tilakidu kev akiadfu tulue fendu, etbet ep belas binnis ai tis malar fiskaipbkar keu filar dunsumepbis. 
+Narinke, ad me makevus bindbi belas filar kemskripfeumkar dut karbi birkend mrula belas timnza, keu tum slor btiufusirakomesmre, ti oktirbai ut kurizaue fadumadue keu fai im biras belas me kartesbimiai kadudifikefusai belas FL-010910: me seramefai isdundepfeai bokalika.
+Dunsitbeu ad keu ai ut ipsue timass belas karbi birkend mirula seu timai lendas, ue krei lendas, ut ipsue lendas bokalidu. 
+Correa, J.A. (1992). La epigrafía tartesia. Forum Ibero-Americanum.
+Hoz, J. de (1985). El origen de la escritura del S.O. Actas del III Coloquio sobre Lenguas y Culturas Paleohispánicas (Lisboa 1980). Salamanca.
+Jufer, N., & Th. Luginbühl (2001) Les dieux gaulois: répertoire des noms de divinités celtiques connus par l’épigraphie, les textes antiques et la toponymie. Paris.
+Marco Simón, F. (2005) Religion and Religious Practices of the Ancient Celts of the Iberian Peninsula, e-Keltoi 6: The Celts in the Iberian Peninsula.
+Olmsted, G. S., (1988): Gaulish and Celtiberian Poetic Inscriptions, The Mankind Quaterly, 28.
+Rodriguez Ramos, J. (1997). Análisis de Epigrafía Ibera. Baspedas, 1, Barcelona.
+Rodríguez Ramos, J. (2002) Las inscripciones sudlusitano-tartesias: su función, lengua y contexto socio-económico, Complutum 13.
+Schmoll, U. (1961) Die südlusitanischen Inschriften. Wiesbaden, Harrassowitz.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 25 / 411
+Trial reading: keys/off_label/readings/Niriden_9dcafe2475e4e550c4d1.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 17 / 411
+Trial reading: keys/off_label/readings/Dwryne_9dcafe2475e4e550c4d1.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 11 / 411
+Trial reading: keys/off_label/readings/Dediaalif_9dcafe2475e4e550c4d1.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJK3_ufmGM8jx2TItdmWPwEZIIH9aXBkAEVxklOtwtRIFZAsfdrzOpJhGuu03HsjoKFoWf0VIDS3xHzK8lBfKGLa50yL-urvULknN5Dw3MfwyZRP4VesnJ1FKNqUv27IZWwPpsynDlt7k/?imgmax=800", "alt": "sudlusitan-tartessian_cover", "title": "sudlusitan-tartessian_cover", "width": "239", "height": "315", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrbGy6O55dkfSrC6fW2V4QdWup7BNvVrzjsel1h4LjIaYNeSLaGrCZhNy8jyZ2F4YvpHjBg5DpsuR_-bqNvKvD994PJuCRH9gD1fduXakNvt2CNYCwCv5dbSPApRcse-Q7hoOMqeZJL54/?imgmax=800", "alt": "sep3", "title": "sep3", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Trial of the major war criminals before the International Military Tribunal, Nuremburg, 14 November 1945-1 October 1946, Volume 19", "source_url": "https://www.gutenberg.org/ebooks/79545", "mode": "of", "aligned_word_pairs": 50, "consistency": 0.4667, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/5b94cfb84d4d9a23cf4a98f4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79545", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Trial of the major war criminals before the International Military Tribunal, Nuremburg, 14 November 1945-1 October 1946, Volume 19", "source_url": "https://www.gutenberg.org/ebooks/79545", "mode": "ofhy", "aligned_word_pairs": 50, "consistency": 0.4667, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/07e3211bc1a0cc5399dbe066.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79545", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

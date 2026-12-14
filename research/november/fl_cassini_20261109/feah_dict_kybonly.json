@@ -1,0 +1,14828 @@
+{
+"codebook": {
+"feah": {
+"en": "the",
+"n": 3239,
+"of": 3243,
+"kind": "c",
+"alts": [
+[
+"the",
+3239
+]
+]
+},
+"shuish'ai": {
+"en": "of",
+"n": 2004,
+"of": 2004,
+"kind": "c",
+"alts": [
+[
+"of",
+2004
+]
+]
+},
+"yudu'ain": {
+"en": "and",
+"n": 1335,
+"of": 1335,
+"kind": "c",
+"alts": [
+[
+"and",
+1335
+]
+]
+},
+"widath": {
+"en": "to",
+"n": 814,
+"of": 814,
+"kind": "c",
+"alts": [
+[
+"to",
+814
+]
+]
+},
+"gwidiahin": {
+"en": "in",
+"n": 650,
+"of": 652,
+"kind": "c",
+"alts": [
+[
+"in",
+650
+]
+]
+},
+"dweyinah": {
+"en": "a",
+"n": 479,
+"of": 479,
+"kind": "c",
+"alts": [
+[
+"a",
+479
+]
+]
+},
+"kis": {
+"en": "that",
+"n": 467,
+"of": 475,
+"kind": "c",
+"alts": [
+[
+"that",
+467
+]
+]
+},
+"fakainis": {
+"en": "as",
+"n": 343,
+"of": 343,
+"kind": "c",
+"alts": [
+[
+"as",
+343
+]
+]
+},
+"duish": {
+"en": "which",
+"n": 284,
+"of": 284,
+"kind": "c",
+"alts": [
+[
+"which",
+284
+]
+]
+},
+"seah": {
+"en": "or",
+"n": 268,
+"of": 269,
+"kind": "c",
+"alts": [
+[
+"or",
+268
+]
+]
+},
+"gwuleisish": {
+"en": "be",
+"n": 251,
+"of": 251,
+"kind": "c",
+"alts": [
+[
+"be",
+251
+]
+]
+},
+"kikaylyl": {
+"en": "by",
+"n": 227,
+"of": 227,
+"kind": "c",
+"alts": [
+[
+"by",
+227
+]
+]
+},
+"nudais": {
+"en": "it",
+"n": 279,
+"of": 279,
+"kind": "c",
+"alts": [
+[
+"it",
+279
+]
+]
+},
+"yirilil": {
+"en": "this",
+"n": 276,
+"of": 276,
+"kind": "c",
+"alts": [
+[
+"this",
+276
+]
+]
+},
+"faseim": {
+"en": "we",
+"n": 221,
+"of": 221,
+"kind": "c",
+"alts": [
+[
+"we",
+221
+]
+]
+},
+"shuayne'ait": {
+"en": "have",
+"n": 176,
+"of": 176,
+"kind": "c",
+"alts": [
+[
+"have",
+176
+]
+]
+},
+"gwaleisit": {
+"en": "all",
+"n": 300,
+"of": 300,
+"kind": "c",
+"alts": [
+[
+"all",
+300
+]
+]
+},
+"dunuahis": {
+"en": "but",
+"n": 240,
+"of": 240,
+"kind": "c",
+"alts": [
+[
+"but",
+240
+]
+]
+},
+"liylit": {
+"en": "not",
+"n": 165,
+"of": 165,
+"kind": "c",
+"alts": [
+[
+"not",
+165
+]
+]
+},
+"difiyl": {
+"en": "for",
+"n": 151,
+"of": 151,
+"kind": "c",
+"alts": [
+[
+"for",
+151
+]
+]
+},
+"weit": {
+"en": "may",
+"n": 139,
+"of": 139,
+"kind": "c",
+"alts": [
+[
+"may",
+139
+]
+]
+},
+"dwaimah": {
+"en": "from",
+"n": 150,
+"of": 150,
+"kind": "c",
+"alts": [
+[
+"from",
+150
+]
+]
+},
+"ayneishin": {
+"en": "on",
+"n": 144,
+"of": 144,
+"kind": "c",
+"alts": [
+[
+"on",
+144
+]
+]
+},
+"dwuit": {
+"en": "so",
+"n": 148,
+"of": 148,
+"kind": "c",
+"alts": [
+[
+"so",
+148
+]
+]
+},
+"teinim": {
+"en": "principle",
+"n": 198,
+"of": 198,
+"kind": "c",
+"alts": [
+[
+"principle",
+198
+]
+]
+},
+"gwusuitim": {
+"en": "with",
+"n": 132,
+"of": 132,
+"kind": "c",
+"alts": [
+[
+"with",
+132
+]
+]
+},
+"seyl": {
+"en": "their",
+"n": 120,
+"of": 120,
+"kind": "c",
+"alts": [
+[
+"their",
+120
+]
+]
+},
+"sekaishim": {
+"en": "into",
+"n": 104,
+"of": 104,
+"kind": "c",
+"alts": [
+[
+"into",
+104
+]
+]
+},
+"dareitil": {
+"en": "will",
+"n": 112,
+"of": 113,
+"kind": "c",
+"alts": [
+[
+"will",
+112
+]
+]
+},
+"duylish": {
+"en": "has",
+"n": 102,
+"of": 102,
+"kind": "c",
+"alts": [
+[
+"has",
+102
+]
+]
+},
+"shakein": {
+"en": "an",
+"n": 114,
+"of": 176,
+"kind": "c",
+"alts": [
+[
+"an",
+114
+],
+[
+"no",
+62
+]
+]
+},
+"feinin": {
+"en": "at",
+"n": 111,
+"of": 111,
+"kind": "c",
+"alts": [
+[
+"at",
+111
+]
+]
+},
+"suinah": {
+"en": "being",
+"n": 105,
+"of": 133,
+"kind": "c",
+"alts": [
+[
+"being",
+105
+],
+[
+"fact",
+28
+]
+]
+},
+"fatiylis": {
+"en": "you",
+"n": 108,
+"of": 108,
+"kind": "c",
+"alts": [
+[
+"you",
+108
+]
+]
+},
+"tuit": {
+"en": "there",
+"n": 139,
+"of": 142,
+"kind": "c",
+"alts": [
+[
+"there",
+139
+]
+]
+},
+"duylim": {
+"en": "who",
+"n": 87,
+"of": 87,
+"kind": "c",
+"alts": [
+[
+"who",
+87
+]
+]
+},
+"nain": {
+"en": "one",
+"n": 94,
+"of": 94,
+"kind": "c",
+"alts": [
+[
+"one",
+94
+]
+]
+},
+"feilis": {
+"en": "other",
+"n": 85,
+"of": 85,
+"kind": "c",
+"alts": [
+[
+"other",
+85
+]
+]
+},
+"teylin": {
+"en": "these",
+"n": 100,
+"of": 100,
+"kind": "c",
+"alts": [
+[
+"these",
+100
+]
+]
+},
+"tait": {
+"en": "his",
+"n": 83,
+"of": 83,
+"kind": "c",
+"alts": [
+[
+"his",
+83
+]
+]
+},
+"aynuyeish'ai": {
+"en": "same",
+"n": 80,
+"of": 80,
+"kind": "c",
+"alts": [
+[
+"same",
+80
+]
+]
+},
+"sinim": {
+"en": "he",
+"n": 95,
+"of": 95,
+"kind": "c",
+"alts": [
+[
+"he",
+95
+]
+]
+},
+"tikeimyl": {
+"en": "they",
+"n": 107,
+"of": 107,
+"kind": "c",
+"alts": [
+[
+"they",
+107
+]
+]
+},
+"aynithil": {
+"en": "must",
+"n": 68,
+"of": 68,
+"kind": "c",
+"alts": [
+[
+"must",
+68
+]
+]
+},
+"nith": {
+"en": "many",
+"n": 72,
+"of": 111,
+"kind": "c",
+"alts": [
+[
+"many",
+72
+],
+[
+"science",
+39
+]
+]
+},
+"tit": {
+"en": "upon",
+"n": 61,
+"of": 61,
+"kind": "c",
+"alts": [
+[
+"upon",
+61
+]
+]
+},
+"as": {
+"en": "the",
+"n": 130,
+"of": 130,
+"kind": "c",
+"alts": [
+[
+"the",
+130
+]
+]
+},
+"waishim": {
+"en": "between",
+"n": 69,
+"of": 69,
+"kind": "c",
+"alts": [
+[
+"between",
+69
+]
+]
+},
+"dwinaitin": {
+"en": "great",
+"n": 76,
+"of": 76,
+"kind": "c",
+"alts": [
+[
+"great",
+76
+]
+]
+},
+"kukeishim": {
+"en": "even",
+"n": 55,
+"of": 55,
+"kind": "c",
+"alts": [
+[
+"even",
+55
+]
+]
+},
+"fele'aiah": {
+"en": "mind",
+"n": 87,
+"of": 87,
+"kind": "c",
+"alts": [
+[
+"mind",
+87
+]
+]
+},
+"sudinish": {
+"en": "such",
+"n": 59,
+"of": 59,
+"kind": "c",
+"alts": [
+[
+"such",
+59
+]
+]
+},
+"dweyaish": {
+"en": "plane",
+"n": 88,
+"of": 88,
+"kind": "c",
+"alts": [
+[
+"plane",
+88
+]
+]
+},
+"shein": {
+"en": "those",
+"n": 48,
+"of": 48,
+"kind": "c",
+"alts": [
+[
+"those",
+48
+]
+]
+},
+"wigwethish": {
+"en": "swing",
+"n": 47,
+"of": 47,
+"kind": "c",
+"alts": [
+[
+"swing",
+47
+]
+]
+},
+"rewaylim": {
+"en": "two",
+"n": 48,
+"of": 48,
+"kind": "c",
+"alts": [
+[
+"two",
+48
+]
+]
+},
+"sha'aim": {
+"en": "can",
+"n": 48,
+"of": 48,
+"kind": "c",
+"alts": [
+[
+"can",
+48
+]
+]
+},
+"aynewuil": {
+"en": "then",
+"n": 75,
+"of": 75,
+"kind": "c",
+"alts": [
+[
+"then",
+75
+]
+]
+},
+"tuishish": {
+"en": "own",
+"n": 46,
+"of": 46,
+"kind": "c",
+"alts": [
+[
+"own",
+46
+]
+]
+},
+"gwekiahah": {
+"en": "than",
+"n": 44,
+"of": 44,
+"kind": "c",
+"alts": [
+[
+"than",
+44
+]
+]
+},
+"shadwimth": {
+"en": "degree",
+"n": 44,
+"of": 44,
+"kind": "c",
+"alts": [
+[
+"degree",
+44
+]
+]
+},
+"wawilis": {
+"en": "was",
+"n": 43,
+"of": 43,
+"kind": "c",
+"alts": [
+[
+"was",
+43
+]
+]
+},
+"ayneri'ail": {
+"en": "us",
+"n": 42,
+"of": 42,
+"kind": "c",
+"alts": [
+[
+"us",
+42
+]
+]
+},
+"kiruitim": {
+"en": "always",
+"n": 42,
+"of": 42,
+"kind": "c",
+"alts": [
+[
+"always",
+42
+]
+]
+},
+"yaahis": {
+"en": "do",
+"n": 42,
+"of": 66,
+"kind": "c",
+"alts": [
+[
+"do",
+42
+],
+[
+"go",
+18
+]
+]
+},
+"fefisin": {
+"en": "certain",
+"n": 41,
+"of": 41,
+"kind": "c",
+"alts": [
+[
+"certain",
+41
+]
+]
+},
+"wilis": {
+"en": "ancient",
+"n": 46,
+"of": 46,
+"kind": "c",
+"alts": [
+[
+"ancient",
+46
+]
+]
+},
+"tudwitth": {
+"en": "if",
+"n": 60,
+"of": 60,
+"kind": "c",
+"alts": [
+[
+"if",
+60
+]
+]
+},
+"fish": {
+"en": "what",
+"n": 50,
+"of": 50,
+"kind": "c",
+"alts": [
+[
+"what",
+50
+]
+]
+},
+"sheilim": {
+"en": "universe",
+"n": 58,
+"of": 58,
+"kind": "c",
+"alts": [
+[
+"universe",
+58
+]
+]
+},
+"wit": {
+"en": "each",
+"n": 43,
+"of": 46,
+"kind": "c",
+"alts": [
+[
+"each",
+43
+]
+]
+},
+"aynisah": {
+"en": "them",
+"n": 40,
+"of": 40,
+"kind": "c",
+"alts": [
+[
+"them",
+40
+]
+]
+},
+"shiya'ai": {
+"en": "nothing",
+"n": 47,
+"of": 47,
+"kind": "c",
+"alts": [
+[
+"nothing",
+47
+]
+]
+},
+"setein": {
+"en": "our",
+"n": 41,
+"of": 41,
+"kind": "c",
+"alts": [
+[
+"our",
+41
+]
+]
+},
+"ruitis": {
+"en": "truth",
+"n": 45,
+"of": 48,
+"kind": "c",
+"alts": [
+[
+"truth",
+45
+]
+]
+},
+"yuil": {
+"en": "ever",
+"n": 38,
+"of": 38,
+"kind": "c",
+"alts": [
+[
+"ever",
+38
+]
+]
+},
+"nuish": {
+"en": "matter",
+"n": 75,
+"of": 75,
+"kind": "c",
+"alts": [
+[
+"matter",
+75
+]
+]
+},
+"kaseit": {
+"en": "more",
+"n": 38,
+"of": 38,
+"kind": "c",
+"alts": [
+[
+"more",
+38
+]
+]
+},
+"gwin": {
+"en": "while",
+"n": 44,
+"of": 44,
+"kind": "c",
+"alts": [
+[
+"while",
+44
+]
+]
+},
+"shewuim": {
+"en": "well",
+"n": 37,
+"of": 37,
+"kind": "c",
+"alts": [
+[
+"well",
+37
+]
+]
+},
+"aynain": {
+"en": "your",
+"n": 37,
+"of": 37,
+"kind": "c",
+"alts": [
+[
+"your",
+37
+]
+]
+},
+"duil": {
+"en": "any",
+"n": 36,
+"of": 38,
+"kind": "c",
+"alts": [
+[
+"any",
+36
+]
+]
+},
+"sidwuilyl": {
+"en": "thing",
+"n": 36,
+"of": 36,
+"kind": "c",
+"alts": [
+[
+"thing",
+36
+]
+]
+},
+"shitish": {
+"en": "law",
+"n": 58,
+"of": 58,
+"kind": "c",
+"alts": [
+[
+"law",
+58
+]
+]
+},
+"fain": {
+"en": "call",
+"n": 34,
+"of": 40,
+"kind": "c",
+"alts": [
+[
+"call",
+34
+]
+]
+},
+"wakuimil": {
+"en": "use",
+"n": 39,
+"of": 39,
+"kind": "c",
+"alts": [
+[
+"use",
+39
+]
+]
+},
+"tithit": {
+"en": "everything",
+"n": 35,
+"of": 38,
+"kind": "c",
+"alts": [
+[
+"everything",
+35
+]
+]
+},
+"suim": {
+"en": "energy",
+"n": 55,
+"of": 55,
+"kind": "c",
+"alts": [
+[
+"energy",
+55
+]
+]
+},
+"sasheilim": {
+"en": "above",
+"n": 38,
+"of": 38,
+"kind": "c",
+"alts": [
+[
+"above",
+38
+]
+]
+},
+"saitth": {
+"en": "when",
+"n": 35,
+"of": 35,
+"kind": "c",
+"alts": [
+[
+"when",
+35
+]
+]
+},
+"dwilit": {
+"en": "yet",
+"n": 32,
+"of": 32,
+"kind": "c",
+"alts": [
+[
+"yet",
+32
+]
+]
+},
+"ta'aish": {
+"en": "some",
+"n": 36,
+"of": 38,
+"kind": "c",
+"alts": [
+[
+"some",
+36
+]
+]
+},
+"fikaitis": {
+"en": "still",
+"n": 31,
+"of": 31,
+"kind": "c",
+"alts": [
+[
+"still",
+31
+]
+]
+},
+"siseisish": {
+"en": "only",
+"n": 35,
+"of": 35,
+"kind": "c",
+"alts": [
+[
+"only",
+35
+]
+]
+},
+"gwainth": {
+"en": "nature",
+"n": 36,
+"of": 36,
+"kind": "c",
+"alts": [
+[
+"nature",
+36
+]
+]
+},
+"leitit": {
+"en": "point",
+"n": 30,
+"of": 30,
+"kind": "c",
+"alts": [
+[
+"point",
+30
+]
+]
+},
+"wuil": {
+"en": "along",
+"n": 30,
+"of": 51,
+"kind": "c",
+"alts": [
+[
+"along",
+30
+],
+[
+"without",
+21
+]
+]
+},
+"nuisim": {
+"en": "become",
+"n": 30,
+"of": 30,
+"kind": "c",
+"alts": [
+[
+"become",
+30
+]
+]
+},
+"sadwuah": {
+"en": "nor",
+"n": 32,
+"of": 32,
+"kind": "c",
+"alts": [
+[
+"nor",
+32
+]
+]
+},
+"gwilish'ai": {
+"en": "state",
+"n": 29,
+"of": 29,
+"kind": "c",
+"alts": [
+[
+"state",
+29
+]
+]
+},
+"rusit'ai": {
+"en": "around",
+"n": 28,
+"of": 28,
+"kind": "c",
+"alts": [
+[
+"around",
+28
+]
+]
+},
+"yuim": {
+"en": "rate",
+"n": 28,
+"of": 30,
+"kind": "c",
+"alts": [
+[
+"rate",
+28
+]
+]
+},
+"dweylyl": {
+"en": "means",
+"n": 28,
+"of": 28,
+"kind": "c",
+"alts": [
+[
+"means",
+28
+]
+]
+},
+"yereahish": {
+"en": "part",
+"n": 28,
+"of": 28,
+"kind": "c",
+"alts": [
+[
+"part",
+28
+]
+]
+},
+"tifuisish": {
+"en": "able",
+"n": 28,
+"of": 28,
+"kind": "c",
+"alts": [
+[
+"able",
+28
+]
+]
+},
+"taahish": {
+"en": "process",
+"n": 27,
+"of": 28,
+"kind": "c",
+"alts": [
+[
+"process",
+27
+]
+]
+},
+"gweylah": {
+"en": "idea",
+"n": 27,
+"of": 27,
+"kind": "c",
+"alts": [
+[
+"idea",
+27
+]
+]
+},
+"de'ai": {
+"en": "thus",
+"n": 35,
+"of": 35,
+"kind": "c",
+"alts": [
+[
+"thus",
+35
+]
+]
+},
+"gwiayna'aiyl": {
+"en": "under",
+"n": 28,
+"of": 28,
+"kind": "c",
+"alts": [
+[
+"under",
+28
+]
+]
+},
+"weishyl": {
+"en": "very",
+"n": 26,
+"of": 26,
+"kind": "c",
+"alts": [
+[
+"very",
+26
+]
+]
+},
+"gwainin": {
+"en": "far",
+"n": 26,
+"of": 26,
+"kind": "c",
+"alts": [
+[
+"far",
+26
+]
+]
+},
+"aynainth": {
+"en": "also",
+"n": 26,
+"of": 26,
+"kind": "c",
+"alts": [
+[
+"also",
+26
+]
+]
+},
+"waitil": {
+"en": "advanced",
+"n": 26,
+"of": 26,
+"kind": "c",
+"alts": [
+[
+"advanced",
+26
+]
+]
+},
+"suishil": {
+"en": "never",
+"n": 25,
+"of": 25,
+"kind": "c",
+"alts": [
+[
+"never",
+25
+]
+]
+},
+"daruyl": {
+"en": "instead",
+"n": 26,
+"of": 26,
+"kind": "c",
+"alts": [
+[
+"instead",
+26
+]
+]
+},
+"kuilth": {
+"en": "were",
+"n": 25,
+"of": 25,
+"kind": "c",
+"alts": [
+[
+"were",
+25
+]
+]
+},
+"tuaynit": {
+"en": "true",
+"n": 25,
+"of": 25,
+"kind": "c",
+"alts": [
+[
+"true",
+25
+]
+]
+},
+"dwuyaahish": {
+"en": "see",
+"n": 24,
+"of": 24,
+"kind": "c",
+"alts": [
+[
+"see",
+24
+]
+]
+},
+"gwudweish": {
+"en": "much",
+"n": 24,
+"of": 24,
+"kind": "c",
+"alts": [
+[
+"much",
+24
+]
+]
+},
+"wil": {
+"en": "student",
+"n": 25,
+"of": 25,
+"kind": "c",
+"alts": [
+[
+"student",
+25
+]
+]
+},
+"tawe'ai": {
+"en": "outside",
+"n": 23,
+"of": 23,
+"kind": "c",
+"alts": [
+[
+"outside",
+23
+]
+]
+},
+"sait": {
+"en": "material",
+"n": 30,
+"of": 30,
+"kind": "c",
+"alts": [
+[
+"material",
+30
+]
+]
+},
+"leim": {
+"en": "different",
+"n": 23,
+"of": 29,
+"kind": "c",
+"alts": [
+[
+"different",
+23
+],
+[
+"hard",
+6
+]
+]
+},
+"niaynu'ais": {
+"en": "back",
+"n": 25,
+"of": 25,
+"kind": "c",
+"alts": [
+[
+"back",
+25
+]
+]
+},
+"ayneitim": {
+"en": "word",
+"n": 23,
+"of": 23,
+"kind": "c",
+"alts": [
+[
+"word",
+23
+]
+]
+},
+"aynuluishis": {
+"en": "know",
+"n": 22,
+"of": 22,
+"kind": "c",
+"alts": [
+[
+"know",
+22
+]
+]
+},
+"kidweis": {
+"en": "find",
+"n": 22,
+"of": 22,
+"kind": "c",
+"alts": [
+[
+"find",
+22
+]
+]
+},
+"gwaim": {
+"en": "every",
+"n": 26,
+"of": 26,
+"kind": "c",
+"alts": [
+[
+"every",
+26
+]
+]
+},
+"aynudeth'ai": {
+"en": "pole",
+"n": 28,
+"of": 28,
+"kind": "c",
+"alts": [
+[
+"pole",
+28
+]
+]
+},
+"dishaitit": {
+"en": "most",
+"n": 22,
+"of": 22,
+"kind": "c",
+"alts": [
+[
+"most",
+22
+]
+]
+},
+"wuilis": {
+"en": "man",
+"n": 42,
+"of": 42,
+"kind": "c",
+"alts": [
+[
+"man",
+42
+]
+]
+},
+"ledisth": {
+"en": "scale",
+"n": 24,
+"of": 24,
+"kind": "c",
+"alts": [
+[
+"scale",
+24
+]
+]
+},
+"raisyl": {
+"en": "change",
+"n": 21,
+"of": 24,
+"kind": "c",
+"alts": [
+[
+"change",
+21
+]
+]
+},
+"ruish": {
+"en": "various",
+"n": 21,
+"of": 40,
+"kind": "c",
+"alts": [
+[
+"various",
+21
+],
+[
+"power",
+19
+]
+]
+},
+"gwuyithim": {
+"en": "had",
+"n": 20,
+"of": 20,
+"kind": "c",
+"alts": [
+[
+"had",
+20
+]
+]
+},
+"shuylth": {
+"en": "infinite",
+"n": 31,
+"of": 31,
+"kind": "c",
+"alts": [
+[
+"infinite",
+31
+]
+]
+},
+"dweth": {
+"en": "up",
+"n": 20,
+"of": 36,
+"kind": "c",
+"alts": [
+[
+"up",
+20
+],
+[
+"philosophy",
+16
+]
+]
+},
+"gwi'ai": {
+"en": "creation",
+"n": 26,
+"of": 28,
+"kind": "c",
+"alts": [
+[
+"creation",
+26
+]
+]
+},
+"ayniyuim": {
+"en": "like",
+"n": 20,
+"of": 20,
+"kind": "c",
+"alts": [
+[
+"like",
+20
+]
+]
+},
+"gegne": {
+"en": "degree",
+"n": 20,
+"of": 20,
+"kind": "c",
+"alts": [
+[
+"degree",
+20
+]
+]
+},
+"aynaish": {
+"en": "think",
+"n": 21,
+"of": 21,
+"kind": "c",
+"alts": [
+[
+"think",
+21
+]
+]
+},
+"sheaynuin": {
+"en": "something",
+"n": 20,
+"of": 20,
+"kind": "c",
+"alts": [
+[
+"something",
+20
+]
+]
+},
+"we'ail": {
+"en": "time",
+"n": 19,
+"of": 19,
+"kind": "c",
+"alts": [
+[
+"time",
+19
+]
+]
+},
+"lathis": {
+"en": "against",
+"n": 19,
+"of": 19,
+"kind": "c",
+"alts": [
+[
+"against",
+19
+]
+]
+},
+"saylis": {
+"en": "absolute",
+"n": 24,
+"of": 24,
+"kind": "c",
+"alts": [
+[
+"absolute",
+24
+]
+]
+},
+"tish": {
+"en": "old",
+"n": 18,
+"of": 18,
+"kind": "c",
+"alts": [
+[
+"old",
+18
+]
+]
+},
+"kish": {
+"en": "human",
+"n": 25,
+"of": 25,
+"kind": "c",
+"alts": [
+[
+"human",
+25
+]
+]
+},
+"niwaim": {
+"en": "low",
+"n": 18,
+"of": 18,
+"kind": "c",
+"alts": [
+[
+"low",
+18
+]
+]
+},
+"segwuitish": {
+"en": "first",
+"n": 19,
+"of": 19,
+"kind": "c",
+"alts": [
+[
+"first",
+19
+]
+]
+},
+"shirailit": {
+"en": "form",
+"n": 20,
+"of": 20,
+"kind": "c",
+"alts": [
+[
+"form",
+20
+]
+]
+},
+"yuit": {
+"en": "now",
+"n": 21,
+"of": 21,
+"kind": "c",
+"alts": [
+[
+"now",
+21
+]
+]
+},
+"gweah": {
+"en": "reason",
+"n": 21,
+"of": 23,
+"kind": "c",
+"alts": [
+[
+"reason",
+21
+]
+]
+},
+"daaynainim": {
+"en": "out",
+"n": 17,
+"of": 17,
+"kind": "c",
+"alts": [
+[
+"out",
+17
+]
+]
+},
+"ni'ai'ai": {
+"en": "new",
+"n": 17,
+"of": 17,
+"kind": "c",
+"alts": [
+[
+"new",
+17
+]
+]
+},
+"deilim": {
+"en": "before",
+"n": 17,
+"of": 17,
+"kind": "c",
+"alts": [
+[
+"before",
+17
+]
+]
+},
+"reahish": {
+"en": "vibration",
+"n": 20,
+"of": 21,
+"kind": "c",
+"alts": [
+[
+"vibration",
+20
+]
+]
+},
+"fuimim": {
+"en": "himself",
+"n": 17,
+"of": 17,
+"kind": "c",
+"alts": [
+[
+"himself",
+17
+]
+]
+},
+"nuit": {
+"en": "physical",
+"n": 28,
+"of": 28,
+"kind": "c",
+"alts": [
+[
+"physical",
+28
+]
+]
+},
+"gwuit": {
+"en": "manifest",
+"n": 16,
+"of": 16,
+"kind": "c",
+"alts": [
+[
+"manifest",
+16
+]
+]
+},
+"aynisyl": {
+"en": "rise",
+"n": 16,
+"of": 28,
+"kind": "c",
+"alts": [
+[
+"rise",
+16
+],
+[
+"spirit",
+12
+]
+]
+},
+"keylyl": {
+"en": "way",
+"n": 16,
+"of": 26,
+"kind": "c",
+"alts": [
+[
+"way",
+16
+],
+[
+"hate",
+10
+]
+]
+},
+"dituth": {
+"en": "both",
+"n": 16,
+"of": 16,
+"kind": "c",
+"alts": [
+[
+"both",
+16
+]
+]
+},
+"fe'ain": {
+"en": "make",
+"n": 17,
+"of": 17,
+"kind": "c",
+"alts": [
+[
+"make",
+17
+]
+]
+},
+"saahah": {
+"en": "little",
+"n": 16,
+"of": 16,
+"kind": "c",
+"alts": [
+[
+"little",
+16
+]
+]
+},
+"aynuis": {
+"en": "show",
+"n": 16,
+"of": 16,
+"kind": "c",
+"alts": [
+[
+"show",
+16
+]
+]
+},
+"shufim": {
+"en": "important",
+"n": 16,
+"of": 16,
+"kind": "c",
+"alts": [
+[
+"important",
+16
+]
+]
+},
+"wuinah": {
+"en": "until",
+"n": 16,
+"of": 16,
+"kind": "c",
+"alts": [
+[
+"until",
+16
+]
+]
+},
+"gwim'ai": {
+"en": "him",
+"n": 16,
+"of": 16,
+"kind": "c",
+"alts": [
+[
+"him",
+16
+]
+]
+},
+"duthish": {
+"en": "positive",
+"n": 18,
+"of": 18,
+"kind": "c",
+"alts": [
+[
+"positive",
+18
+]
+]
+},
+"wufith": {
+"en": "come",
+"n": 15,
+"of": 15,
+"kind": "c",
+"alts": [
+[
+"come",
+15
+]
+]
+},
+"rerein": {
+"en": "long",
+"n": 15,
+"of": 15,
+"kind": "c",
+"alts": [
+[
+"long",
+15
+]
+]
+},
+"gwa'ai": {
+"en": "work",
+"n": 15,
+"of": 16,
+"kind": "c",
+"alts": [
+[
+"work",
+15
+]
+]
+},
+"leruish'ai": {
+"en": "effect",
+"n": 22,
+"of": 22,
+"kind": "c",
+"alts": [
+[
+"effect",
+22
+]
+]
+},
+"shefiylin": {
+"en": "say",
+"n": 15,
+"of": 15,
+"kind": "c",
+"alts": [
+[
+"say",
+15
+]
+]
+},
+"ridweish": {
+"en": "itself",
+"n": 16,
+"of": 16,
+"kind": "c",
+"alts": [
+[
+"itself",
+16
+]
+]
+},
+"yayain'ai": {
+"en": "escape",
+"n": 15,
+"of": 15,
+"kind": "c",
+"alts": [
+[
+"escape",
+15
+]
+]
+},
+"taleitit": {
+"en": "general",
+"n": 15,
+"of": 15,
+"kind": "c",
+"alts": [
+[
+"general",
+15
+]
+]
+},
+"ya'ain": {
+"en": "universal",
+"n": 27,
+"of": 27,
+"kind": "c",
+"alts": [
+[
+"universal",
+27
+]
+]
+},
+"seishyl": {
+"en": "cause",
+"n": 24,
+"of": 24,
+"kind": "c",
+"alts": [
+[
+"cause",
+24
+]
+]
+},
+"dweahis": {
+"en": "meaning",
+"n": 17,
+"of": 17,
+"kind": "c",
+"alts": [
+[
+"meaning",
+17
+]
+]
+},
+"deduishyl": {
+"en": "seven",
+"n": 30,
+"of": 30,
+"kind": "c",
+"alts": [
+[
+"seven",
+30
+]
+]
+},
+"faisyl": {
+"en": "whose",
+"n": 14,
+"of": 14,
+"kind": "c",
+"alts": [
+[
+"whose",
+14
+]
+]
+},
+"shukil": {
+"en": "because",
+"n": 15,
+"of": 15,
+"kind": "c",
+"alts": [
+[
+"because",
+15
+]
+]
+},
+"yin": {
+"en": "follow",
+"n": 14,
+"of": 14,
+"kind": "c",
+"alts": [
+[
+"follow",
+14
+]
+]
+},
+"lith": {
+"en": "unless",
+"n": 14,
+"of": 14,
+"kind": "c",
+"alts": [
+[
+"unless",
+14
+]
+]
+},
+"reweilit": {
+"en": "name",
+"n": 14,
+"of": 14,
+"kind": "c",
+"alts": [
+[
+"name",
+14
+]
+]
+},
+"saitim": {
+"en": "give",
+"n": 14,
+"of": 14,
+"kind": "c",
+"alts": [
+[
+"give",
+14
+]
+]
+},
+"weim": {
+"en": "term",
+"n": 14,
+"of": 15,
+"kind": "c",
+"alts": [
+[
+"term",
+14
+]
+]
+},
+"shutuahim": {
+"en": "thought",
+"n": 14,
+"of": 14,
+"kind": "c",
+"alts": [
+[
+"thought",
+14
+]
+]
+},
+"yagwimish": {
+"en": "apply",
+"n": 14,
+"of": 14,
+"kind": "c",
+"alts": [
+[
+"apply",
+14
+]
+]
+},
+"rithim": {
+"en": "people",
+"n": 14,
+"of": 14,
+"kind": "c",
+"alts": [
+[
+"people",
+14
+]
+]
+},
+"eysh": {
+"en": "however",
+"n": 14,
+"of": 14,
+"kind": "c",
+"alts": [
+[
+"however",
+14
+]
+]
+},
+"weril": {
+"en": "although",
+"n": 14,
+"of": 14,
+"kind": "c",
+"alts": [
+[
+"although",
+14
+]
+]
+},
+"shil": {
+"en": "ordinary",
+"n": 14,
+"of": 14,
+"kind": "c",
+"alts": [
+[
+"ordinary",
+14
+]
+]
+},
+"weitth": {
+"en": "object",
+"n": 14,
+"of": 14,
+"kind": "c",
+"alts": [
+[
+"object",
+14
+]
+]
+},
+"deim": {
+"en": "real",
+"n": 17,
+"of": 17,
+"kind": "c",
+"alts": [
+[
+"real",
+17
+]
+]
+},
+"wuilth": {
+"en": "let",
+"n": 21,
+"of": 21,
+"kind": "c",
+"alts": [
+[
+"let",
+21
+]
+]
+},
+"aynail": {
+"en": "measure",
+"n": 13,
+"of": 13,
+"kind": "c",
+"alts": [
+[
+"measure",
+13
+]
+]
+},
+"dwayishah": {
+"en": "gender",
+"n": 13,
+"of": 14,
+"kind": "c",
+"alts": [
+[
+"gender",
+13
+]
+]
+},
+"tuis": {
+"en": "end",
+"n": 13,
+"of": 15,
+"kind": "c",
+"alts": [
+[
+"end",
+13
+]
+]
+},
+"yifa'ait": {
+"en": "after",
+"n": 14,
+"of": 14,
+"kind": "c",
+"alts": [
+[
+"after",
+14
+]
+]
+},
+"gwileityl": {
+"en": "about",
+"n": 13,
+"of": 13,
+"kind": "c",
+"alts": [
+[
+"about",
+13
+]
+]
+},
+"dikuahyl": {
+"en": "majority",
+"n": 13,
+"of": 13,
+"kind": "c",
+"alts": [
+[
+"majority",
+13
+]
+]
+},
+"yenish'ai": {
+"en": "constant",
+"n": 13,
+"of": 13,
+"kind": "c",
+"alts": [
+[
+"constant",
+13
+]
+]
+},
+"sidwiah": {
+"en": "minor",
+"n": 13,
+"of": 13,
+"kind": "c",
+"alts": [
+[
+"minor",
+13
+]
+]
+},
+"yunuilah": {
+"en": "else",
+"n": 12,
+"of": 12,
+"kind": "c",
+"alts": [
+[
+"else",
+12
+]
+]
+},
+"liylis": {
+"en": "exist",
+"n": 12,
+"of": 12,
+"kind": "c",
+"alts": [
+[
+"exist",
+12
+]
+]
+},
+"leimil": {
+"en": "just",
+"n": 17,
+"of": 17,
+"kind": "c",
+"alts": [
+[
+"just",
+17
+]
+]
+},
+"kaishah": {
+"en": "reach",
+"n": 12,
+"of": 12,
+"kind": "c",
+"alts": [
+[
+"reach",
+12
+]
+]
+},
+"suimil": {
+"en": "mean",
+"n": 12,
+"of": 12,
+"kind": "c",
+"alts": [
+[
+"mean",
+12
+]
+]
+},
+"laishis": {
+"en": "understand",
+"n": 12,
+"of": 12,
+"kind": "c",
+"alts": [
+[
+"understand",
+12
+]
+]
+},
+"dwithyl": {
+"en": "how",
+"n": 20,
+"of": 20,
+"kind": "c",
+"alts": [
+[
+"how",
+20
+]
+]
+},
+"kuylah": {
+"en": "opposite",
+"n": 12,
+"of": 13,
+"kind": "c",
+"alts": [
+[
+"opposite",
+12
+]
+]
+},
+"tiylit": {
+"en": "difference",
+"n": 12,
+"of": 12,
+"kind": "c",
+"alts": [
+[
+"difference",
+12
+]
+]
+},
+"dunuth": {
+"en": "love",
+"n": 12,
+"of": 12,
+"kind": "c",
+"alts": [
+[
+"love",
+12
+]
+]
+},
+"dinin": {
+"en": "rhythm",
+"n": 23,
+"of": 23,
+"kind": "c",
+"alts": [
+[
+"rhythm",
+23
+]
+]
+},
+"tifaishim": {
+"en": "courage",
+"n": 12,
+"of": 12,
+"kind": "c",
+"alts": [
+[
+"courage",
+12
+]
+]
+},
+"dwimil": {
+"en": "recognize",
+"n": 11,
+"of": 11,
+"kind": "c",
+"alts": [
+[
+"recognize",
+11
+]
+]
+},
+"gwiraitah": {
+"en": "force",
+"n": 16,
+"of": 16,
+"kind": "c",
+"alts": [
+[
+"force",
+16
+]
+]
+},
+"kadait'ai": {
+"en": "where",
+"n": 15,
+"of": 15,
+"kind": "c",
+"alts": [
+[
+"where",
+15
+]
+]
+},
+"gwuwais": {
+"en": "feeling",
+"n": 11,
+"of": 11,
+"kind": "c",
+"alts": [
+[
+"feeling",
+11
+]
+]
+},
+"yikait": {
+"en": "world",
+"n": 11,
+"of": 11,
+"kind": "c",
+"alts": [
+[
+"world",
+11
+]
+]
+},
+"aynadwaitit": {
+"en": "within",
+"n": 11,
+"of": 11,
+"kind": "c",
+"alts": [
+[
+"within",
+11
+]
+]
+},
+"fisheah": {
+"en": "often",
+"n": 11,
+"of": 11,
+"kind": "c",
+"alts": [
+[
+"often",
+11
+]
+]
+},
+"teah": {
+"en": "note",
+"n": 11,
+"of": 11,
+"kind": "c",
+"alts": [
+[
+"note",
+11
+]
+]
+},
+"shinyl": {
+"en": "act",
+"n": 17,
+"of": 17,
+"kind": "c",
+"alts": [
+[
+"act",
+17
+]
+]
+},
+"k": {
+"en": "c",
+"n": 11,
+"of": 11,
+"kind": "r",
+"alts": [
+[
+"c",
+11
+]
+]
+},
+"nafin": {
+"en": "further",
+"n": 11,
+"of": 11,
+"kind": "c",
+"alts": [
+[
+"further",
+11
+]
+]
+},
+"lait": {
+"en": "high",
+"n": 11,
+"of": 11,
+"kind": "c",
+"alts": [
+[
+"high",
+11
+]
+]
+},
+"kasu'ait": {
+"en": "place",
+"n": 10,
+"of": 10,
+"kind": "c",
+"alts": [
+[
+"place",
+10
+]
+]
+},
+"kainah": {
+"en": "consider",
+"n": 12,
+"of": 12,
+"kind": "c",
+"alts": [
+[
+"consider",
+12
+]
+]
+},
+"sailth": {
+"en": "question",
+"n": 10,
+"of": 10,
+"kind": "c",
+"alts": [
+[
+"question",
+10
+]
+]
+},
+"shadwuisish": {
+"en": "speak",
+"n": 10,
+"of": 10,
+"kind": "c",
+"alts": [
+[
+"speak",
+10
+]
+]
+},
+"here": {
+"en": "seen",
+"n": 10,
+"of": 10,
+"kind": "r",
+"alts": [
+[
+"seen",
+10
+]
+]
+},
+"fuyeilil": {
+"en": "full",
+"n": 10,
+"of": 10,
+"kind": "c",
+"alts": [
+[
+"full",
+10
+]
+]
+},
+"dwuluin": {
+"en": "necessary",
+"n": 10,
+"of": 10,
+"kind": "c",
+"alts": [
+[
+"necessary",
+10
+]
+]
+},
+"aynuthim": {
+"en": "found",
+"n": 10,
+"of": 10,
+"kind": "c",
+"alts": [
+[
+"found",
+10
+]
+]
+},
+"teishim": {
+"en": "over",
+"n": 10,
+"of": 10,
+"kind": "c",
+"alts": [
+[
+"over",
+10
+]
+]
+},
+"yafeahil": {
+"en": "move",
+"n": 10,
+"of": 10,
+"kind": "c",
+"alts": [
+[
+"move",
+10
+]
+]
+},
+"dwuyein": {
+"en": "rapid",
+"n": 10,
+"of": 10,
+"kind": "c",
+"alts": [
+[
+"rapid",
+10
+]
+]
+},
+"gweilit": {
+"en": "themselves",
+"n": 10,
+"of": 10,
+"kind": "c",
+"alts": [
+[
+"themselves",
+10
+]
+]
+},
+"ragweishim": {
+"en": "almost",
+"n": 10,
+"of": 10,
+"kind": "c",
+"alts": [
+[
+"almost",
+10
+]
+]
+},
+"yaisish": {
+"en": "negative",
+"n": 13,
+"of": 13,
+"kind": "c",
+"alts": [
+[
+"negative",
+13
+]
+]
+},
+"aynaye'ai": {
+"en": "several",
+"n": 9,
+"of": 9,
+"kind": "c",
+"alts": [
+[
+"several",
+9
+]
+]
+},
+"tefaim": {
+"en": "beyond",
+"n": 9,
+"of": 9,
+"kind": "c",
+"alts": [
+[
+"beyond",
+9
+]
+]
+},
+"shadwainil": {
+"en": "report",
+"n": 9,
+"of": 9,
+"kind": "c",
+"alts": [
+[
+"report",
+9
+]
+]
+},
+"dagwiylah": {
+"en": "anything",
+"n": 11,
+"of": 11,
+"kind": "c",
+"alts": [
+[
+"anything",
+11
+]
+]
+},
+"se'aiah": {
+"en": "claim",
+"n": 9,
+"of": 9,
+"kind": "c",
+"alts": [
+[
+"claim",
+9
+]
+]
+},
+"aynuwiahit": {
+"en": "conclusion",
+"n": 9,
+"of": 9,
+"kind": "c",
+"alts": [
+[
+"conclusion",
+9
+]
+]
+},
+"ayneweinish": {
+"en": "examine",
+"n": 9,
+"of": 9,
+"kind": "c",
+"alts": [
+[
+"examine",
+9
+]
+]
+},
+"gweduin": {
+"en": "create",
+"n": 9,
+"of": 9,
+"kind": "c",
+"alts": [
+[
+"create",
+9
+]
+]
+},
+"tiayneilin": {
+"en": "case",
+"n": 9,
+"of": 9,
+"kind": "c",
+"alts": [
+[
+"case",
+9
+]
+]
+},
+"shalaimil": {
+"en": "seem",
+"n": 9,
+"of": 9,
+"kind": "c",
+"alts": [
+[
+"seem",
+9
+]
+]
+},
+"faimis": {
+"en": "study",
+"n": 10,
+"of": 10,
+"kind": "c",
+"alts": [
+[
+"study",
+10
+]
+]
+},
+"riteishim": {
+"en": "art",
+"n": 16,
+"of": 16,
+"kind": "c",
+"alts": [
+[
+"art",
+16
+]
+]
+},
+"nilth": {
+"en": "public",
+"n": 9,
+"of": 13,
+"kind": "c",
+"alts": [
+[
+"public",
+9
+],
+[
+"cold",
+4
+]
+]
+},
+"shilin": {
+"en": "less",
+"n": 9,
+"of": 9,
+"kind": "c",
+"alts": [
+[
+"less",
+9
+]
+]
+},
+"yelaishin": {
+"en": "action",
+"n": 11,
+"of": 11,
+"kind": "c",
+"alts": [
+[
+"action",
+11
+]
+]
+},
+"shidwuahit": {
+"en": "three",
+"n": 12,
+"of": 12,
+"kind": "c",
+"alts": [
+[
+"three",
+12
+]
+]
+},
+"nu'aim": {
+"en": "fall",
+"n": 9,
+"of": 9,
+"kind": "c",
+"alts": [
+[
+"fall",
+9
+]
+]
+},
+"ke'ai": {
+"en": "turn",
+"n": 9,
+"of": 9,
+"kind": "c",
+"alts": [
+[
+"turn",
+9
+]
+]
+},
+"yiylis": {
+"en": "return",
+"n": 9,
+"of": 9,
+"kind": "c",
+"alts": [
+[
+"return",
+9
+]
+]
+},
+"aynufeylil": {
+"en": "explain",
+"n": 9,
+"of": 9,
+"kind": "c",
+"alts": [
+[
+"explain",
+9
+]
+]
+},
+"shedwaim": {
+"en": "except",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"except",
+8
+]
+]
+},
+"resuahah": {
+"en": "condition",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"condition",
+8
+]
+]
+},
+"risuth": {
+"en": "christian",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"christian",
+8
+]
+]
+},
+"kinil": {
+"en": "answer",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"answer",
+8
+]
+]
+},
+"tailit": {
+"en": "consideration",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"consideration",
+8
+]
+]
+},
+"dwe'aim": {
+"en": "again",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"again",
+8
+]
+]
+},
+"dwayuimyl": {
+"en": "once",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"once",
+8
+]
+]
+},
+"futeisin": {
+"en": "usually",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"usually",
+8
+]
+]
+},
+"nawis": {
+"en": "order",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"order",
+8
+]
+]
+},
+"wireimin": {
+"en": "purpose",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"purpose",
+8
+]
+]
+},
+"eoghd": {
+"en": "height",
+"n": 8,
+"of": 8,
+"kind": "r",
+"alts": [
+[
+"height",
+8
+]
+]
+},
+"taahis": {
+"en": "sense",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"sense",
+8
+]
+]
+},
+"luit": {
+"en": "rather",
+"n": 10,
+"of": 13,
+"kind": "c",
+"alts": [
+[
+"rather",
+10
+],
+[
+"father",
+3
+]
+]
+},
+"dwadwaahin": {
+"en": "heat",
+"n": 10,
+"of": 10,
+"kind": "c",
+"alts": [
+[
+"heat",
+10
+]
+]
+},
+"feinth": {
+"en": "take",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"take",
+8
+]
+]
+},
+"yuitil": {
+"en": "finally",
+"n": 10,
+"of": 10,
+"kind": "c",
+"alts": [
+[
+"finally",
+10
+]
+]
+},
+"nuylin": {
+"en": "light",
+"n": 14,
+"of": 14,
+"kind": "c",
+"alts": [
+[
+"light",
+14
+]
+]
+},
+"shasishyl": {
+"en": "influence",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"influence",
+8
+]
+]
+},
+"rith": {
+"en": "image",
+"n": 10,
+"of": 10,
+"kind": "c",
+"alts": [
+[
+"image",
+10
+]
+]
+},
+"winish": {
+"en": "begin",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"begin",
+8
+]
+]
+},
+"yis": {
+"en": "difficult",
+"n": 8,
+"of": 9,
+"kind": "c",
+"alts": [
+[
+"difficult",
+8
+]
+]
+},
+"aynail'ai": {
+"en": "substance",
+"n": 10,
+"of": 10,
+"kind": "c",
+"alts": [
+[
+"substance",
+10
+]
+]
+},
+"keish": {
+"en": "average",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"average",
+8
+]
+]
+},
+"gweilish": {
+"en": "wish",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"wish",
+8
+]
+]
+},
+"shuisish": {
+"en": "equal",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"equal",
+8
+]
+]
+},
+"ayneit'ai": {
+"en": "chain",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"chain",
+8
+]
+]
+},
+"shufish": {
+"en": "consciousness",
+"n": 10,
+"of": 10,
+"kind": "c",
+"alts": [
+[
+"consciousness",
+10
+]
+]
+},
+"fuis": {
+"en": "pass",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"pass",
+7
+]
+]
+},
+"1": {
+"en": "1",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"1",
+7
+]
+]
+},
+"2": {
+"en": "2",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"2",
+7
+]
+]
+},
+"3": {
+"en": "3",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"3",
+7
+]
+]
+},
+"shafuylyl": {
+"en": "blind",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"blind",
+7
+]
+]
+},
+"aynarait'ai": {
+"en": "either",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"either",
+7
+]
+]
+},
+"kuahis": {
+"en": "actual",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"actual",
+7
+]
+]
+},
+"seisim": {
+"en": "few",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"few",
+7
+]
+]
+},
+"yeitim": {
+"en": "master",
+"n": 14,
+"of": 24,
+"kind": "c",
+"alts": [
+[
+"master",
+14
+],
+[
+"natural",
+10
+]
+]
+},
+"feisish": {
+"en": "best",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"best",
+7
+]
+]
+},
+"shesimin": {
+"en": "seek",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"seek",
+7
+]
+]
+},
+"waduitish": {
+"en": "attention",
+"n": 10,
+"of": 10,
+"kind": "c",
+"alts": [
+[
+"attention",
+10
+]
+]
+},
+"rugwilah": {
+"en": "among",
+"n": 9,
+"of": 9,
+"kind": "c",
+"alts": [
+[
+"among",
+9
+]
+]
+},
+"tesi'ait": {
+"en": "person",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"person",
+7
+]
+]
+},
+"waluilit": {
+"en": "careful",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"careful",
+7
+]
+]
+},
+"tathish": {
+"en": "teach",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"teach",
+7
+]
+]
+},
+"sheishin": {
+"en": "present",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"present",
+7
+]
+]
+},
+"fathim": {
+"en": "result",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"result",
+7
+]
+]
+},
+"takis": {
+"en": "dark",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"dark",
+7
+]
+]
+},
+"sheteah": {
+"en": "might",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"might",
+7
+]
+]
+},
+"shiteishyl": {
+"en": "direction",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"direction",
+7
+]
+]
+},
+"aynainit": {
+"en": "through",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"through",
+7
+]
+]
+},
+"fuilit": {
+"en": "express",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"express",
+7
+]
+]
+},
+"yuisil": {
+"en": "affect",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"affect",
+7
+]
+]
+},
+"tiylin": {
+"en": "race",
+"n": 7,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"race",
+7
+]
+]
+},
+"shunisit": {
+"en": "play",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"play",
+8
+]
+]
+},
+"ayneis": {
+"en": "chapter",
+"n": 12,
+"of": 19,
+"kind": "c",
+"alts": [
+[
+"chapter",
+12
+],
+[
+"permit",
+4
+]
+]
+},
+"dwuinin": {
+"en": "fear",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"fear",
+7
+]
+]
+},
+"duahin": {
+"en": "pain",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"pain",
+7
+]
+]
+},
+"sishish": {
+"en": "die",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"die",
+7
+]
+]
+},
+"eah": {
+"en": "the",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"the",
+7
+]
+]
+},
+"sushe'ain": {
+"en": "secret",
+"n": 13,
+"of": 13,
+"kind": "c",
+"alts": [
+[
+"secret",
+13
+]
+]
+},
+"aynudwiah'ai": {
+"en": "otherwise",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"otherwise",
+6
+]
+]
+},
+"dweaynaylit": {
+"en": "basis",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"basis",
+6
+]
+]
+},
+"na": {
+"en": "no",
+"n": 6,
+"of": 6,
+"kind": "r",
+"alts": [
+[
+"no",
+6
+]
+]
+},
+"nelaish": {
+"en": "poor",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"poor",
+6
+]
+]
+},
+"nuylim": {
+"en": "kind",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"kind",
+6
+]
+]
+},
+"keish'ai": {
+"en": "similar",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"similar",
+6
+]
+]
+},
+"yath": {
+"en": "help",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"help",
+6
+]
+]
+},
+"kithim": {
+"en": "away",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"away",
+6
+]
+]
+},
+"deis": {
+"en": "mention",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"mention",
+6
+]
+]
+},
+"shuyeilah": {
+"en": "possess",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"possess",
+6
+]
+]
+},
+"tini'aith": {
+"en": "worthy",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"worthy",
+6
+]
+]
+},
+"kuinah": {
+"en": "example",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"example",
+6
+]
+]
+},
+"leish": {
+"en": "carry",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"carry",
+6
+]
+]
+},
+"suth": {
+"en": "tendency",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"tendency",
+6
+]
+]
+},
+"gwikeylyl": {
+"en": "examination",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"examination",
+6
+]
+]
+},
+"gweshaish": {
+"en": "familiar",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"familiar",
+6
+]
+]
+},
+"finth": {
+"en": "religious",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"religious",
+6
+]
+]
+},
+"wa'ai'ai": {
+"en": "century",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"century",
+6
+]
+]
+},
+"yodathut": {
+"en": "knowledge",
+"n": 9,
+"of": 9,
+"kind": "c",
+"alts": [
+[
+"knowledge",
+9
+]
+]
+},
+"dwi'ain": {
+"en": "right",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"right",
+6
+]
+]
+},
+"naayneilis": {
+"en": "tend",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"tend",
+6
+]
+]
+},
+"dwaneah": {
+"en": "reference",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"reference",
+6
+]
+]
+},
+"yiahil": {
+"en": "beginning",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"beginning",
+8
+]
+]
+},
+"fitin": {
+"en": "belong",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"belong",
+6
+]
+]
+},
+"v": {
+"en": "b",
+"n": 7,
+"of": 7,
+"kind": "r",
+"alts": [
+[
+"b",
+7
+]
+]
+},
+"gwereishth": {
+"en": "key",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"key",
+8
+]
+]
+},
+"aynaisin": {
+"en": "balance",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"balance",
+6
+]
+]
+},
+"weel": {
+"en": "wheel",
+"n": 6,
+"of": 6,
+"kind": "r",
+"alts": [
+[
+"wheel",
+6
+]
+]
+},
+"ruthish": {
+"en": "electricity",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"electricity",
+6
+]
+]
+},
+"fuaynaahish": {
+"en": "musical",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"musical",
+6
+]
+]
+},
+"degwuilyl": {
+"en": "good",
+"n": 9,
+"of": 9,
+"kind": "c",
+"alts": [
+[
+"good",
+9
+]
+]
+},
+"gwidwiyl'ai": {
+"en": "pleasure",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"pleasure",
+6
+]
+]
+},
+"radweah": {
+"en": "appetite",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"appetite",
+6
+]
+]
+},
+"seit": {
+"en": "number",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"number",
+6
+]
+]
+},
+"weish": {
+"en": "during",
+"n": 5,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"during",
+5
+],
+[
+"probably",
+2
+]
+]
+},
+"wedwaitin": {
+"en": "since",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"since",
+5
+]
+]
+},
+"yaimin": {
+"en": "field",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"field",
+5
+]
+]
+},
+"rishth": {
+"en": "theory",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"theory",
+6
+]
+]
+},
+"gwareil'ai": {
+"en": "superior",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"superior",
+5
+]
+]
+},
+"gwereishah": {
+"en": "second",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"second",
+6
+]
+]
+},
+"gaang": {
+"en": "doing",
+"n": 5,
+"of": 6,
+"kind": "r",
+"alts": [
+[
+"doing",
+5
+]
+]
+},
+"dwe'ai": {
+"en": "proper",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"proper",
+5
+]
+]
+},
+"fufethit": {
+"en": "original",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"original",
+5
+]
+]
+},
+"keilim": {
+"en": "psychology",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"psychology",
+5
+]
+]
+},
+"aynikais": {
+"en": "chemical",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"chemical",
+8
+]
+]
+},
+"yeitit": {
+"en": "phase",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"phase",
+5
+]
+]
+},
+"shegwu'aiyl": {
+"en": "believe",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"believe",
+5
+]
+]
+},
+"kuth": {
+"en": "desire",
+"n": 9,
+"of": 10,
+"kind": "c",
+"alts": [
+[
+"desire",
+9
+]
+]
+},
+"aynuil": {
+"en": "inquiry",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"inquiry",
+5
+]
+]
+},
+"aynaylish": {
+"en": "caution",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"caution",
+5
+]
+]
+},
+"yuluilth": {
+"en": "entire",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"entire",
+5
+]
+]
+},
+"faylis": {
+"en": "short",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"short",
+5
+]
+]
+},
+"suisin": {
+"en": "position",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"position",
+5
+]
+]
+},
+"fetuilyl": {
+"en": "pair",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"pair",
+5
+]
+]
+},
+"ruin": {
+"en": "sometimes",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"sometimes",
+5
+]
+]
+},
+"tayl": {
+"en": "whether",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"whether",
+7
+]
+]
+},
+"kin'ai": {
+"en": "possible",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"possible",
+5
+]
+]
+},
+"sha'ais": {
+"en": "therefore",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"therefore",
+5
+]
+]
+},
+"aogdy": {
+"en": "tides",
+"n": 7,
+"of": 7,
+"kind": "r",
+"alts": [
+[
+"tides",
+7
+]
+]
+},
+"keahim": {
+"en": "flow",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"flow",
+5
+]
+]
+},
+"nainin": {
+"en": "advance",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"advance",
+5
+]
+]
+},
+"til": {
+"en": "remember",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"remember",
+7
+]
+]
+},
+"feishah": {
+"en": "eye",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"eye",
+5
+]
+]
+},
+"luishin": {
+"en": "aspect",
+"n": 10,
+"of": 10,
+"kind": "c",
+"alts": [
+[
+"aspect",
+10
+]
+]
+},
+"kagwaimth": {
+"en": "mystery",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"mystery",
+5
+]
+]
+},
+"gwuahis": {
+"en": "stage",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"stage",
+5
+]
+]
+},
+"noshea": {
+"en": "known",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"known",
+5
+]
+]
+},
+"lainah": {
+"en": "next",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"next",
+6
+]
+]
+},
+"gwaimis": {
+"en": "animal",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"animal",
+8
+]
+]
+},
+"yushailish": {
+"en": "intelligent",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"intelligent",
+5
+]
+]
+},
+"delishil": {
+"en": "produce",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"produce",
+5
+]
+]
+},
+"tiyaylah": {
+"en": "correct",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"correct",
+5
+]
+]
+},
+"anag": {
+"en": "hand",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"hand",
+5
+]
+]
+},
+"sheimth": {
+"en": "distance",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"distance",
+5
+]
+]
+},
+"gwefithim": {
+"en": "i",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"i",
+6
+]
+]
+},
+"li'ain": {
+"en": "practice",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"practice",
+5
+]
+]
+},
+"gwale'ai": {
+"en": "active",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"active",
+6
+]
+]
+},
+"gwain": {
+"en": "her",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"her",
+4
+]
+]
+},
+"naitish": {
+"en": "greece",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"greece",
+4
+]
+]
+},
+"direin": {
+"en": "store",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"store",
+4
+]
+]
+},
+"fishit": {
+"en": "accept",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"accept",
+4
+]
+]
+},
+"wain'ai": {
+"en": "evolve",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"evolve",
+4
+]
+]
+},
+"lugweit": {
+"en": "get",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"get",
+4
+]
+]
+},
+"lusein'ai": {
+"en": "none",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"none",
+4
+]
+]
+},
+"yafain'ai": {
+"en": "wonder",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"wonder",
+4
+]
+]
+},
+"keruthah": {
+"en": "down",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"down",
+4
+]
+]
+},
+"disuth": {
+"en": "mistake",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"mistake",
+4
+]
+]
+},
+"graws": {
+"en": "grown",
+"n": 4,
+"of": 6,
+"kind": "r",
+"alts": [
+[
+"grown",
+4
+],
+[
+"growth",
+2
+]
+]
+},
+"rein": {
+"en": "constitution",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"constitution",
+4
+]
+]
+},
+"vreigh": {
+"en": "beneath",
+"n": 4,
+"of": 4,
+"kind": "r",
+"alts": [
+[
+"beneath",
+4
+]
+]
+},
+"rae'eyn": {
+"en": "one's",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"one's",
+4
+]
+]
+},
+"faimit": {
+"en": "behind",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"behind",
+4
+]
+]
+},
+"gwi'ait": {
+"en": "view",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"view",
+4
+]
+]
+},
+"rike": {
+"en": "race",
+"n": 6,
+"of": 6,
+"kind": "r",
+"alts": [
+[
+"race",
+6
+]
+]
+},
+"sagweish": {
+"en": "strong",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"strong",
+4
+]
+]
+},
+"dweilis": {
+"en": "church",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"church",
+4
+]
+]
+},
+"4": {
+"en": "4",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"4",
+4
+]
+]
+},
+"5": {
+"en": "5",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"5",
+4
+]
+]
+},
+"6": {
+"en": "6",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"6",
+4
+]
+]
+},
+"7": {
+"en": "7",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"7",
+4
+]
+]
+},
+"neilim": {
+"en": "enter",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"enter",
+4
+]
+]
+},
+"shaayna'ait": {
+"en": "application",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"application",
+4
+]
+]
+},
+"birigaeydy": {
+"en": "paradoxes",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"paradoxes",
+4
+]
+]
+},
+"arhn'd": {
+"en": "isn't",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"isn't",
+4
+]
+]
+},
+"yefithish": {
+"en": "middle",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"middle",
+4
+]
+]
+},
+"kityl": {
+"en": "impossible",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"impossible",
+4
+]
+]
+},
+"saimyl": {
+"en": "forward",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"forward",
+4
+]
+]
+},
+"kiahish": {
+"en": "chance",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"chance",
+6
+]
+]
+},
+"yaisit": {
+"en": "space",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"space",
+5
+]
+]
+},
+"laylis": {
+"en": "stone",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"stone",
+5
+]
+]
+},
+"dwilis": {
+"en": "live",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"live",
+5
+]
+]
+},
+"yeis": {
+"en": "agreement",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"agreement",
+4
+]
+]
+},
+"fayailth": {
+"en": "serve",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"serve",
+5
+]
+]
+},
+"dewein": {
+"en": "early",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"early",
+6
+]
+]
+},
+"kayait": {
+"en": "expression",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"expression",
+5
+]
+]
+},
+"rayeimin": {
+"en": "internal",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"internal",
+4
+]
+]
+},
+"dweishyl": {
+"en": "root",
+"n": 4,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"root",
+4
+],
+[
+"foot",
+2
+]
+]
+},
+"yifailyl": {
+"en": "set",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"set",
+4
+]
+]
+},
+"feahah": {
+"en": "interest",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"interest",
+4
+]
+]
+},
+"kuis'ai": {
+"en": "subtle",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"subtle",
+4
+]
+]
+},
+"nefeyl": {
+"en": "belonging",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"belonging",
+4
+]
+]
+},
+"yailin": {
+"en": "plant",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"plant",
+5
+]
+]
+},
+"rigwail'ai": {
+"en": "mineral",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"mineral",
+6
+]
+]
+},
+"sheylth": {
+"en": "invisible",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"invisible",
+4
+]
+]
+},
+"taylyl": {
+"en": "kingdom",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"kingdom",
+4
+]
+]
+},
+"nukais": {
+"en": "black",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"black",
+4
+]
+]
+},
+"yithth": {
+"en": "white",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"white",
+4
+]
+]
+},
+"gedaaneleggi": {
+"en": "knowledge",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"knowledge",
+4
+]
+]
+},
+"yuinin": {
+"en": "terrible",
+"n": 4,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"terrible",
+4
+],
+[
+"policy",
+2
+]
+]
+},
+"gwefa'ait": {
+"en": "sound",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"sound",
+4
+]
+]
+},
+"siweitth": {
+"en": "speed",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"speed",
+4
+]
+]
+},
+"yilain": {
+"en": "final",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"final",
+4
+]
+]
+},
+"laisyl": {
+"en": "register",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"register",
+4
+]
+]
+},
+"latail'ai": {
+"en": "red",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"red",
+6
+]
+]
+},
+"gwasuis": {
+"en": "off",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"off",
+4
+]
+]
+},
+"weilah": {
+"en": "side",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"side",
+4
+]
+]
+},
+"neyeit": {
+"en": "notice",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"notice",
+4
+]
+]
+},
+"weyl'ai": {
+"en": "period",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"period",
+4
+]
+]
+},
+"aynenaylin": {
+"en": "conscious",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"conscious",
+5
+]
+]
+},
+"dwuahish": {
+"en": "rule",
+"n": 6,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"rule",
+6
+]
+]
+},
+"gwathil": {
+"en": "independent",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"independent",
+4
+]
+]
+},
+"gwainish": {
+"en": "suggestion",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"suggestion",
+5
+]
+]
+},
+"kisu'ail": {
+"en": "wisdom",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"wisdom",
+6
+]
+]
+},
+"dunuish": {
+"en": "fundamental",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"fundamental",
+6
+]
+]
+},
+"rikdy": {
+"en": "races",
+"n": 3,
+"of": 3,
+"kind": "r",
+"alts": [
+[
+"races",
+3
+]
+]
+},
+"dwuylyl": {
+"en": "four",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"four",
+3
+]
+]
+},
+"yeneisah": {
+"en": "wise",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"wise",
+6
+]
+]
+},
+"nuinit": {
+"en": "destroy",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"destroy",
+3
+]
+]
+},
+"te'aiah": {
+"en": "eternal",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"eternal",
+5
+]
+]
+},
+"aynuaynuish'ai": {
+"en": "stop",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"stop",
+4
+]
+]
+},
+"id": {
+"en": "he",
+"n": 7,
+"of": 9,
+"kind": "c",
+"alts": [
+[
+"he",
+7
+],
+[
+"at",
+2
+]
+]
+},
+"faah": {
+"en": "generation",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"generation",
+3
+]
+]
+},
+"gag": {
+"en": "god",
+"n": 5,
+"of": 7,
+"kind": "r",
+"alts": [
+[
+"god",
+5
+],
+[
+"shakespeare",
+2
+]
+]
+},
+"riser": {
+"en": "father",
+"n": 4,
+"of": 4,
+"kind": "r",
+"alts": [
+[
+"father",
+4
+]
+]
+},
+"nusuylish": {
+"en": "apart",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"apart",
+3
+]
+]
+},
+"shiah'ai": {
+"en": "prefer",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"prefer",
+3
+]
+]
+},
+"dwewaah": {
+"en": "relative",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"relative",
+6
+]
+]
+},
+"hame": {
+"en": "home",
+"n": 4,
+"of": 4,
+"kind": "r",
+"alts": [
+[
+"home",
+4
+]
+]
+},
+"leityl": {
+"en": "rest",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"rest",
+3
+]
+]
+},
+"dwudwainil": {
+"en": "ignorant",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"ignorant",
+3
+]
+]
+},
+"deit": {
+"en": "suppose",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"suppose",
+3
+]
+]
+},
+"seduimyl": {
+"en": "connection",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"connection",
+3
+]
+]
+},
+"eokh": {
+"en": "which",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"which",
+3
+]
+]
+},
+"genned": {
+"en": "known",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"known",
+3
+]
+]
+},
+"dwuyahish": {
+"en": "see",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"see",
+3
+]
+]
+},
+"nainil": {
+"en": "practical",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"practical",
+3
+]
+]
+},
+"dawaylyl": {
+"en": "enough",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"enough",
+3
+]
+]
+},
+"he": {
+"en": "see",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"see",
+3
+]
+]
+},
+"lalis": {
+"en": "control",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"control",
+3
+]
+]
+},
+"yahis": {
+"en": "do",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"do",
+3
+]
+]
+},
+"gwika'ail": {
+"en": "read",
+"n": 6,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"read",
+6
+]
+]
+},
+"taisil": {
+"en": "essential",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"essential",
+3
+]
+]
+},
+"edka": {
+"en": "etc",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"etc",
+3
+]
+]
+},
+"silil": {
+"en": "soul",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"soul",
+3
+]
+]
+},
+"yithyl": {
+"en": "agree",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"agree",
+3
+]
+]
+},
+"taim'ai": {
+"en": "warning",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"warning",
+3
+]
+]
+},
+"ayneil'ai": {
+"en": "reality",
+"n": 8,
+"of": 8,
+"kind": "c",
+"alts": [
+[
+"reality",
+8
+]
+]
+},
+"aynilin": {
+"en": "gross",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"gross",
+3
+]
+]
+},
+"weit'ai": {
+"en": "depend",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"depend",
+3
+]
+]
+},
+"nayith'ai": {
+"en": "look",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"look",
+3
+]
+]
+},
+"tuilish": {
+"en": "shade",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"shade",
+3
+]
+]
+},
+"aoge": {
+"en": "tide",
+"n": 3,
+"of": 3,
+"kind": "r",
+"alts": [
+[
+"tide",
+3
+]
+]
+},
+"luyl": {
+"en": "obedient",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"obedient",
+3
+]
+]
+},
+"taraish": {
+"en": "throw",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"throw",
+3
+]
+]
+},
+"gwuitis": {
+"en": "body",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"body",
+3
+]
+]
+},
+"nideyne'eyn": {
+"en": "nature's",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"nature's",
+3
+]
+]
+},
+"mone": {
+"en": "mire",
+"n": 3,
+"of": 3,
+"kind": "r",
+"alts": [
+[
+"mire",
+3
+]
+]
+},
+"wi'aish": {
+"en": "lesson",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"lesson",
+5
+]
+]
+},
+"aynisit": {
+"en": "want",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"want",
+3
+]
+]
+},
+"sharailyl": {
+"en": "circular",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"circular",
+3
+]
+]
+},
+"riaynuishit": {
+"en": "ideal",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"ideal",
+3
+]
+]
+},
+"gwailil": {
+"en": "though",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"though",
+3
+]
+]
+},
+"tituilah": {
+"en": "need",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"need",
+3
+]
+]
+},
+"kitim": {
+"en": "learn",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"learn",
+3
+]
+]
+},
+"greyr": {
+"en": "deny",
+"n": 3,
+"of": 3,
+"kind": "r",
+"alts": [
+[
+"deny",
+3
+]
+]
+},
+"gwisth": {
+"en": "avoid",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"avoid",
+3
+]
+]
+},
+"shithin": {
+"en": "memory",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"memory",
+3
+]
+]
+},
+"e": {
+"en": "he",
+"n": 3,
+"of": 6,
+"kind": "r",
+"alts": [
+[
+"he",
+3
+],
+[
+"e",
+3
+]
+]
+},
+"ayneinin": {
+"en": "division",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"division",
+3
+]
+]
+},
+"ladith": {
+"en": "spring",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"spring",
+3
+]
+]
+},
+"yuitit": {
+"en": "already",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"already",
+3
+]
+]
+},
+"ta'ai": {
+"en": "dare",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"dare",
+3
+]
+]
+},
+"dweish": {
+"en": "allow",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"allow",
+3
+]
+]
+},
+"leteth": {
+"en": "standard",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"standard",
+3
+]
+]
+},
+"gwakeinin": {
+"en": "vibrate",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"vibrate",
+3
+]
+]
+},
+"fukiyl": {
+"en": "medium",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"medium",
+3
+]
+]
+},
+"ayneil": {
+"en": "possession",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"possession",
+3
+]
+]
+},
+"aynuimish": {
+"en": "class",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"class",
+3
+]
+]
+},
+"duisth": {
+"en": "detail",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"detail",
+3
+]
+]
+},
+"saahim": {
+"en": "bear",
+"n": 3,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"bear",
+3
+]
+]
+},
+"shudwayl'ai": {
+"en": "relation",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"relation",
+3
+]
+]
+},
+"yudweahah": {
+"en": "sufficient",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"sufficient",
+3
+]
+]
+},
+"tuliahin": {
+"en": "task",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"task",
+3
+]
+]
+},
+"ar": {
+"en": "i",
+"n": 5,
+"of": 6,
+"kind": "r",
+"alts": [
+[
+"i",
+5
+]
+]
+},
+"shuth": {
+"en": "arise",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"arise",
+3
+]
+]
+},
+"daish": {
+"en": "greek",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"greek",
+3
+]
+]
+},
+"sareishil": {
+"en": "sight",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"sight",
+3
+]
+]
+},
+"ne": {
+"en": "re",
+"n": 4,
+"of": 4,
+"kind": "r",
+"alts": [
+[
+"re",
+4
+]
+]
+},
+"yaluis": {
+"en": "proof",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"proof",
+3
+]
+]
+},
+"yuishis": {
+"en": "due",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"due",
+3
+]
+]
+},
+"insh": {
+"en": "ad",
+"n": 3,
+"of": 3,
+"kind": "r",
+"alts": [
+[
+"ad",
+3
+]
+]
+},
+"gedaans": {
+"en": "known",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"known",
+3
+]
+]
+},
+"med": {
+"en": "meet",
+"n": 3,
+"of": 4,
+"kind": "r",
+"alts": [
+[
+"meet",
+3
+]
+]
+},
+"gweim": {
+"en": "reverse",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"reverse",
+3
+]
+]
+},
+"edek": {
+"en": "etc",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"etc",
+3
+]
+]
+},
+"erekdesh": {
+"en": "effected",
+"n": 3,
+"of": 3,
+"kind": "r",
+"alts": [
+[
+"effected",
+3
+]
+]
+},
+"gwaish": {
+"en": "yourself",
+"n": 3,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"yourself",
+3
+],
+[
+"receive",
+2
+]
+]
+},
+"yainim": {
+"en": "vice",
+"n": 3,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"vice",
+3
+]
+]
+},
+"verhi": {
+"en": "versa",
+"n": 3,
+"of": 3,
+"kind": "r",
+"alts": [
+[
+"versa",
+3
+]
+]
+},
+"naordydesh": {
+"en": "manifested",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"manifested",
+3
+]
+]
+},
+"filithah": {
+"en": "history",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"history",
+3
+]
+]
+},
+"gwineilim": {
+"en": "birth",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"birth",
+4
+]
+]
+},
+"weshuitim": {
+"en": "circle",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"circle",
+3
+]
+]
+},
+"tuwilth": {
+"en": "firm",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"firm",
+3
+]
+]
+},
+"kail": {
+"en": "mood",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"mood",
+3
+]
+]
+},
+"aynuylish": {
+"en": "earth",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"earth",
+3
+]
+]
+},
+"gwish": {
+"en": "capable",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"capable",
+3
+]
+]
+},
+"yaleil": {
+"en": "penny",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"penny",
+3
+]
+]
+},
+"seimil": {
+"en": "free",
+"n": 7,
+"of": 7,
+"kind": "c",
+"alts": [
+[
+"free",
+7
+]
+]
+},
+"dwadaitish": {
+"en": "clear",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"clear",
+3
+]
+]
+},
+"gwa'ain": {
+"en": "concentrate",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"concentrate",
+3
+]
+]
+},
+"ril": {
+"en": "self",
+"n": 5,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"self",
+5
+]
+]
+},
+"filth": {
+"en": "union",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"union",
+3
+]
+]
+},
+"yuitim": {
+"en": "thousand",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"thousand",
+2
+]
+]
+},
+"sa'ai": {
+"en": "land",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"land",
+4
+]
+]
+},
+"elane": {
+"en": "lore",
+"n": 2,
+"of": 4,
+"kind": "r",
+"alts": [
+[
+"lore",
+2
+],
+[
+"line",
+2
+]
+]
+},
+"dwais": {
+"en": "lodge",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"lodge",
+2
+]
+]
+},
+"reahah": {
+"en": "ready",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"ready",
+2
+]
+]
+},
+"lafiahis": {
+"en": "owe",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"owe",
+2
+]
+]
+},
+"fishim": {
+"en": "remove",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"remove",
+2
+]
+]
+},
+"limyl": {
+"en": "disturb",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"disturb",
+2
+]
+]
+},
+"armmeydivel": {
+"en": "immutable",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"immutable",
+2
+]
+]
+},
+"dwish": {
+"en": "respect",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"respect",
+2
+]
+]
+},
+"dwim": {
+"en": "lead",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"lead",
+2
+]
+]
+},
+"saylim": {
+"en": "cover",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"cover",
+2
+]
+]
+},
+"dudais": {
+"en": "foundation",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"foundation",
+2
+]
+]
+},
+"tin": {
+"en": "alive",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"alive",
+2
+]
+]
+},
+"wakeitit": {
+"en": "tell",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"tell",
+2
+]
+]
+},
+"shuish": {
+"en": "pronounce",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"pronounce",
+2
+]
+]
+},
+"aynita'ai": {
+"en": "whole",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"whole",
+3
+]
+]
+},
+"aynuah": {
+"en": "neither",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"neither",
+2
+]
+]
+},
+"luluim": {
+"en": "lose",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"lose",
+2
+]
+]
+},
+"nish": {
+"en": "here",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"here",
+2
+]
+]
+},
+"aynashaish'ai": {
+"en": "addition",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"addition",
+2
+]
+]
+},
+"dwiruah": {
+"en": "hear",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"hear",
+2
+]
+]
+},
+"inkyodathutsh": {
+"en": "acknowledged",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"acknowledged",
+2
+]
+]
+},
+"naisis": {
+"en": "feel",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"feel",
+2
+]
+]
+},
+"didayl": {
+"en": "close",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"close",
+2
+]
+]
+},
+"ayniwaitin": {
+"en": "calm",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"calm",
+2
+]
+]
+},
+"rim": {
+"en": "building",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"building",
+2
+]
+]
+},
+"kimyl": {
+"en": "admit",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"admit",
+2
+]
+]
+},
+"yu'ait": {
+"en": "base",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"base",
+2
+]
+]
+},
+"sedwe'ail": {
+"en": "render",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"render",
+2
+]
+]
+},
+"veloega": {
+"en": "belief",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"belief",
+2
+]
+]
+},
+"gem": {
+"en": "deem",
+"n": 2,
+"of": 2,
+"kind": "r",
+"alts": [
+[
+"deem",
+2
+]
+]
+},
+"ne'aith": {
+"en": "basic",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"basic",
+3
+]
+]
+},
+"warelg'eyn": {
+"en": "world's",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"world's",
+2
+]
+]
+},
+"reth": {
+"en": "wheel",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"wheel",
+2
+]
+]
+},
+"wiyl'ai": {
+"en": "religion",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"religion",
+2
+]
+]
+},
+"duth'ai": {
+"en": "office",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"office",
+2
+]
+]
+},
+"hioelesh": {
+"en": "hailed",
+"n": 2,
+"of": 2,
+"kind": "r",
+"alts": [
+[
+"hailed",
+2
+]
+]
+},
+"latiahit": {
+"en": "story",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"story",
+2
+]
+]
+},
+"sureylis": {
+"en": "jewish",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"jewish",
+2
+]
+]
+},
+"shefeilin": {
+"en": "hundred",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"hundred",
+2
+]
+]
+},
+"sas": {
+"en": "thoth",
+"n": 2,
+"of": 2,
+"kind": "r",
+"alts": [
+[
+"thoth",
+2
+]
+]
+},
+"eri": {
+"en": "era",
+"n": 2,
+"of": 2,
+"kind": "r",
+"alts": [
+[
+"era",
+2
+]
+]
+},
+"nuah": {
+"en": "hand",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"hand",
+2
+]
+]
+},
+"sikathis": {
+"en": "blanket",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"blanket",
+2
+]
+]
+},
+"gwashait": {
+"en": "essence",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"essence",
+2
+]
+]
+},
+"niylth": {
+"en": "touch",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"touch",
+2
+]
+]
+},
+"daitit": {
+"en": "why",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"why",
+2
+]
+]
+},
+"suweilim": {
+"en": "today",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"today",
+2
+]
+]
+},
+"ineyoamh": {
+"en": "axioms",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"axioms",
+2
+]
+]
+},
+"berbeleeyesh": {
+"en": "perplexed",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"perplexed",
+2
+]
+]
+},
+"eeydnemdy": {
+"en": "extremes",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"extremes",
+2
+]
+]
+},
+"feishim": {
+"en": "discover",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"discover",
+2
+]
+]
+},
+"rufeitish": {
+"en": "indicate",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"indicate",
+2
+]
+]
+},
+"diwuinth": {
+"en": "leave",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"leave",
+2
+]
+]
+},
+"shiweah": {
+"en": "radical",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"radical",
+2
+]
+]
+},
+"gwimim": {
+"en": "loss",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"loss",
+2
+]
+]
+},
+"armbardnak": {
+"en": "importance",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"importance",
+2
+]
+]
+},
+"gwagwinah": {
+"en": "possibility",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"possibility",
+2
+]
+]
+},
+"seisth": {
+"en": "evil",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"evil",
+4
+]
+]
+},
+"dwa'ai'ai": {
+"en": "cease",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"cease",
+2
+]
+]
+},
+"shit": {
+"en": "consist",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"consist",
+2
+]
+]
+},
+"dwu'ai": {
+"en": "environment",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"environment",
+2
+]
+]
+},
+"fidil'ai": {
+"en": "obey",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"obey",
+2
+]
+]
+},
+"duylil": {
+"en": "fantastic",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"fantastic",
+2
+]
+]
+},
+"tuth": {
+"en": "weapon",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"weapon",
+2
+]
+]
+},
+"disuah": {
+"en": "dream",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"dream",
+2
+]
+]
+},
+"salimin": {
+"en": "sure",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"sure",
+2
+]
+]
+},
+"di'ail": {
+"en": "half",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"half",
+3
+]
+]
+},
+"sil'ai": {
+"en": "vision",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"vision",
+2
+]
+]
+},
+"deinth": {
+"en": "progress",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"progress",
+2
+]
+]
+},
+"hbreker'eyn": {
+"en": "spencer's",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"spencer's",
+2
+]
+]
+},
+"fethith": {
+"en": "philosopher",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"philosopher",
+2
+]
+]
+},
+"kuah": {
+"en": "line",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"line",
+2
+]
+]
+},
+"rushuin": {
+"en": "bring",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"bring",
+2
+]
+]
+},
+"nigwuylish": {
+"en": "impress",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"impress",
+2
+]
+]
+},
+"lu'ais": {
+"en": "spite",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"spite",
+2
+]
+]
+},
+"kedwuah": {
+"en": "road",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"road",
+2
+]
+]
+},
+"mikhom": {
+"en": "maxim",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"maxim",
+2
+]
+]
+},
+"sugweitah": {
+"en": "exact",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"exact",
+2
+]
+]
+},
+"liruahil": {
+"en": "author",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"author",
+2
+]
+]
+},
+"kinis": {
+"en": "painter",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"painter",
+2
+]
+]
+},
+"sereim'ai": {
+"en": "sculptor",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"sculptor",
+2
+]
+]
+},
+"inerd": {
+"en": "art",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"art",
+2
+]
+]
+},
+"lalaisah": {
+"en": "represent",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"represent",
+2
+]
+]
+},
+"gweitth": {
+"en": "perhaps",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"perhaps",
+2
+]
+]
+},
+"dwisheyl": {
+"en": "evolutionary",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"evolutionary",
+2
+]
+]
+},
+"dwayuin": {
+"en": "describe",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"describe",
+2
+]
+]
+},
+"aynutuilah": {
+"en": "gain",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"gain",
+2
+]
+]
+},
+"yi'aiah": {
+"en": "weak",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"weak",
+2
+]
+]
+},
+"kuinil": {
+"en": "correspond",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"correspond",
+2
+]
+]
+},
+"nuin": {
+"en": "satisfaction",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"satisfaction",
+3
+]
+]
+},
+"ayninathyl": {
+"en": "opinion",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"opinion",
+2
+]
+]
+},
+"dwidaylah": {
+"en": "convenience",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"convenience",
+2
+]
+]
+},
+"sith": {
+"en": "discussion",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"discussion",
+2
+]
+]
+},
+"aynuinit": {
+"en": "description",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"description",
+2
+]
+]
+},
+"keyl": {
+"en": "dimension",
+"n": 4,
+"of": 6,
+"kind": "c",
+"alts": [
+[
+"dimension",
+4
+],
+[
+"night",
+2
+]
+]
+},
+"raahim": {
+"en": "straight",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"straight",
+2
+]
+]
+},
+"kuil": {
+"en": "common",
+"n": 2,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"common",
+2
+]
+]
+},
+"vas": {
+"en": "both",
+"n": 2,
+"of": 2,
+"kind": "r",
+"alts": [
+[
+"both",
+2
+]
+]
+},
+"leylil": {
+"en": "head",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"head",
+2
+]
+]
+},
+"waah": {
+"en": "link",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"link",
+2
+]
+]
+},
+"wiku'aiyl": {
+"en": "interesting",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"interesting",
+2
+]
+]
+},
+"hosgh": {
+"en": "sixth",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"sixth",
+3
+]
+]
+},
+"sudwaylis": {
+"en": "door",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"door",
+2
+]
+]
+},
+"veyelwer'eyn": {
+"en": "bulwer's",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"bulwer's",
+2
+]
+]
+},
+"tugwaylim": {
+"en": "pure",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"pure",
+3
+]
+]
+},
+"wuyeil": {
+"en": "elder",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"elder",
+2
+]
+]
+},
+"dweilish": {
+"en": "dangerous",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"dangerous",
+2
+]
+]
+},
+"gwimit": {
+"en": "torture",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"torture",
+2
+]
+]
+},
+"newuthin": {
+"en": "opportunity",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"opportunity",
+2
+]
+]
+},
+"litu'ain": {
+"en": "remind",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"remind",
+2
+]
+]
+},
+"fuylin": {
+"en": "harmony",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"harmony",
+2
+]
+]
+},
+"shis": {
+"en": "third",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"third",
+3
+]
+]
+},
+"aynaishis": {
+"en": "additional",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"additional",
+2
+]
+]
+},
+"lafeish": {
+"en": "hold",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"hold",
+2
+]
+]
+},
+"linethim": {
+"en": "central",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"central",
+2
+]
+]
+},
+"sne": {
+"en": "three",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"three",
+2
+]
+]
+},
+"eir": {
+"en": "ear",
+"n": 2,
+"of": 2,
+"kind": "r",
+"alts": [
+[
+"ear",
+2
+]
+]
+},
+"saylah": {
+"en": "deep",
+"n": 2,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"deep",
+2
+]
+]
+},
+"ayne'ai": {
+"en": "ear",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"ear",
+2
+]
+]
+},
+"din'ai": {
+"en": "perception",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"perception",
+2
+]
+]
+},
+"dwaruish": {
+"en": "dull",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"dull",
+4
+]
+]
+},
+"kuit": {
+"en": "orange",
+"n": 2,
+"of": 5,
+"kind": "c",
+"alts": [
+[
+"orange",
+2
+],
+[
+"soon",
+2
+]
+]
+},
+"abesh": {
+"en": "sped",
+"n": 2,
+"of": 2,
+"kind": "r",
+"alts": [
+[
+"sped",
+2
+]
+]
+},
+"dwudailil": {
+"en": "resolve",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"resolve",
+2
+]
+]
+},
+"yeil": {
+"en": "disappear",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"disappear",
+2
+]
+]
+},
+"gwelethish": {
+"en": "wide",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"wide",
+2
+]
+]
+},
+"gwitith": {
+"en": "accomplish",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"accomplish",
+2
+]
+]
+},
+"lityl": {
+"en": "west",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"west",
+2
+]
+]
+},
+"sheah": {
+"en": "travel",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"travel",
+3
+]
+]
+},
+"aynuimin": {
+"en": "board",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"board",
+2
+]
+]
+},
+"neg": {
+"en": "red",
+"n": 2,
+"of": 2,
+"kind": "r",
+"alts": [
+[
+"red",
+2
+]
+]
+},
+"yeimim": {
+"en": "large",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"large",
+3
+]
+]
+},
+"aynaahit": {
+"en": "noise",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"noise",
+2
+]
+]
+},
+"wisuinim": {
+"en": "soft",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"soft",
+2
+]
+]
+},
+"yuinyl": {
+"en": "bad",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"bad",
+2
+]
+]
+},
+"feitis": {
+"en": "faint",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"faint",
+2
+]
+]
+},
+"gwim": {
+"en": "distinguish",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"distinguish",
+2
+]
+]
+},
+"lirain": {
+"en": "east",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"east",
+2
+]
+]
+},
+"kuin": {
+"en": "hot",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"hot",
+2
+]
+]
+},
+"kikisish": {
+"en": "energetic",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"energetic",
+2
+]
+]
+},
+"weishish": {
+"en": "individual",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"individual",
+2
+]
+]
+},
+"rhassmemvagody": {
+"en": "rhythm",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"rhythm",
+2
+]
+]
+},
+"mi": {
+"en": "is",
+"n": 2,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"is",
+2
+]
+]
+},
+"tite'ait": {
+"en": "establish",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"establish",
+2
+]
+]
+},
+"weis": {
+"en": "polar",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"polar",
+2
+]
+]
+},
+"nethil": {
+"en": "dead",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"dead",
+2
+]
+]
+},
+"neil'ai": {
+"en": "grow",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"grow",
+2
+]
+]
+},
+"yeisin": {
+"en": "day",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"day",
+2
+]
+]
+},
+"yayuylin": {
+"en": "summer",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"summer",
+2
+]
+]
+},
+"niahin": {
+"en": "annoying",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"annoying",
+2
+]
+]
+},
+"gwein": {
+"en": "participate",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"participate",
+2
+]
+]
+},
+"ur": {
+"en": "or",
+"n": 2,
+"of": 2,
+"kind": "r",
+"alts": [
+[
+"or",
+2
+]
+]
+},
+"yuinth": {
+"en": "enthusiasm",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"enthusiasm",
+2
+]
+]
+},
+"deaynuisish": {
+"en": "precedent",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"precedent",
+2
+]
+]
+},
+"fe'ai": {
+"en": "experienced",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"experienced",
+2
+]
+]
+},
+"shikuit": {
+"en": "problem",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"problem",
+3
+]
+]
+},
+"sefis'ai": {
+"en": "experience",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"experience",
+2
+]
+]
+},
+"winim": {
+"en": "pleasant",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"pleasant",
+2
+]
+]
+},
+"luylyl": {
+"en": "rich",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"rich",
+2
+]
+]
+},
+"leyeyl": {
+"en": "secure",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"secure",
+2
+]
+]
+},
+"deyishil": {
+"en": "plain",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"plain",
+2
+]
+]
+},
+"leyl": {
+"en": "food",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"food",
+2
+]
+]
+},
+"hideysh": {
+"en": "hate",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"hate",
+3
+]
+]
+},
+"rithil": {
+"en": "ability",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"ability",
+2
+]
+]
+},
+"geenadd": {
+"en": "knowledge",
+"n": 4,
+"of": 4,
+"kind": "c",
+"alts": [
+[
+"knowledge",
+4
+]
+]
+},
+"yetith": {
+"en": "remain",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"remain",
+2
+]
+]
+},
+"liwiyl": {
+"en": "late",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"late",
+2
+]
+]
+},
+"kim": {
+"en": "popularity",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"popularity",
+2
+]
+]
+},
+"aseim": {
+"en": "we",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"we",
+2
+]
+]
+},
+"shethyl": {
+"en": "trouble",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"trouble",
+2
+]
+]
+},
+"lath": {
+"en": "distinct",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"distinct",
+2
+]
+]
+},
+"inim": {
+"en": "he",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"he",
+2
+]
+]
+},
+"dwegwishah": {
+"en": "method",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"method",
+2
+]
+]
+},
+"dwitth": {
+"en": "sex",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"sex",
+3
+]
+]
+},
+"rigwaishth": {
+"en": "mother",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"mother",
+3
+]
+]
+},
+"raah": {
+"en": "definition",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"definition",
+1
+]
+]
+},
+"deahit": {
+"en": "satisfy",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"satisfy",
+1
+]
+]
+},
+"eydydora": {
+"en": "question",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"question",
+1
+]
+]
+},
+"teish": {
+"en": "aware",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"aware",
+1
+]
+]
+},
+"shideit": {
+"en": "air",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"air",
+1
+]
+]
+},
+"inem": {
+"en": "am",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"am",
+2
+]
+]
+},
+"wena'ait": {
+"en": "service",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"service",
+1
+]
+]
+},
+"dyden": {
+"en": "then",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"then",
+2
+]
+]
+},
+"tuin": {
+"en": "subtract",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"subtract",
+1
+]
+]
+},
+"sathyl": {
+"en": "multiply",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"multiply",
+1
+]
+]
+},
+"kayl": {
+"en": "multiplication",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"multiplication",
+1
+]
+]
+},
+"woh": {
+"en": "which",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"which",
+1
+]
+]
+},
+"gwayl'ai": {
+"en": "fix",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"fix",
+1
+]
+]
+},
+"geveelabred": {
+"en": "development",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"development",
+1
+]
+]
+},
+"natuah": {
+"en": "decline",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"decline",
+1
+]
+]
+},
+"wideit": {
+"en": "death",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"death",
+2
+]
+]
+},
+"sedeish": {
+"en": "million",
+"n": 1,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"million",
+1
+]
+]
+},
+"wamev": {
+"en": "womb",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"womb",
+1
+]
+]
+},
+"faneilin": {
+"en": "whenever",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"whenever",
+1
+]
+]
+},
+"shidi'ait": {
+"en": "jump",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"jump",
+1
+]
+]
+},
+"weail": {
+"en": "time",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"time",
+1
+]
+]
+},
+"dydem": {
+"en": "them",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"them",
+1
+]
+]
+},
+"hdynagh": {
+"en": "stands",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"stands",
+1
+]
+]
+},
+"wohy": {
+"en": "which",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"which",
+1
+]
+]
+},
+"aynuahah": {
+"en": "simple",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"simple",
+1
+]
+]
+},
+"yiruim": {
+"en": "poetic",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"poetic",
+1
+]
+]
+},
+"reilit": {
+"en": "figure",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"figure",
+1
+]
+]
+},
+"gweahish": {
+"en": "solve",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"solve",
+1
+]
+]
+},
+"fugweishin": {
+"en": "instinctive",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"instinctive",
+1
+]
+]
+},
+"layeyl": {
+"en": "grain",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"grain",
+1
+]
+]
+},
+"sisil": {
+"en": "dust",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"dust",
+1
+]
+]
+},
+"ti'ai": {
+"en": "system",
+"n": 1,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"system",
+1
+]
+]
+},
+"gagh'": {
+"en": "gods'",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"gods'",
+1
+]
+]
+},
+"sheth": {
+"en": "destiny",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"destiny",
+1
+]
+]
+},
+"safiah": {
+"en": "grand",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"grand",
+1
+]
+]
+},
+"shaim": {
+"en": "safe",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"safe",
+1
+]
+]
+},
+"khynage": {
+"en": "change",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"change",
+1
+]
+]
+},
+"aynis": {
+"en": "special",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"special",
+1
+]
+]
+},
+"ayniteit": {
+"en": "design",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"design",
+1
+]
+]
+},
+"nein": {
+"en": "physics",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"physics",
+1
+]
+]
+},
+"a": {
+"en": "to",
+"n": 1,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"to",
+1
+]
+]
+},
+"limis": {
+"en": "alone",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"alone",
+1
+]
+]
+},
+"shuyl'ai": {
+"en": "chemistry",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"chemistry",
+1
+]
+]
+},
+"lukahis": {
+"en": "production",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"production",
+1
+]
+]
+},
+"hlukahis": {
+"en": "production",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"production",
+1
+]
+]
+},
+"leitah": {
+"en": "path",
+"n": 3,
+"of": 3,
+"kind": "c",
+"alts": [
+[
+"path",
+3
+]
+]
+},
+"eyodi": {
+"en": "quite",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"quite",
+1
+]
+]
+},
+"faduil": {
+"en": "lack",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"lack",
+1
+]
+]
+},
+"gennedleggi": {
+"en": "knowledge",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"knowledge",
+1
+]
+]
+},
+"sahah": {
+"en": "little",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"little",
+1
+]
+]
+},
+"lah'ai": {
+"en": "book",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"book",
+1
+]
+]
+},
+"dwait": {
+"en": "ask",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"ask",
+1
+]
+]
+},
+"riyuthit": {
+"en": "instant",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"instant",
+1
+]
+]
+},
+"fekityl": {
+"en": "permanent",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"permanent",
+1
+]
+]
+},
+"neis'ai": {
+"en": "necessity",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"necessity",
+1
+]
+]
+},
+"keseitil": {
+"en": "assert",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"assert",
+1
+]
+]
+},
+"datain": {
+"en": "squirrel",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"squirrel",
+1
+]
+]
+},
+"sakuilis": {
+"en": "me",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"me",
+1
+]
+]
+},
+"gwuishin": {
+"en": "relationship",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"relationship",
+1
+]
+]
+},
+"sath'ai": {
+"en": "assumption",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"assumption",
+1
+]
+]
+},
+"mre''": {
+"en": "men''",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"men''",
+1
+]
+]
+},
+"laimis": {
+"en": "support",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"support",
+1
+]
+]
+},
+"fimit": {
+"en": "insist",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"insist",
+1
+]
+]
+},
+"shuneim": {
+"en": "invite",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"invite",
+1
+]
+]
+},
+"homheelry": {
+"en": "himself",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"himself",
+1
+]
+]
+},
+"ledathyl": {
+"en": "magic",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"magic",
+1
+]
+]
+},
+"waish'ai": {
+"en": "fly",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"fly",
+1
+]
+]
+},
+"lishth": {
+"en": "occupy",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"occupy",
+1
+]
+]
+},
+"yawuish": {
+"en": "discovery",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"discovery",
+1
+]
+]
+},
+"inred": {
+"en": "art",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"art",
+1
+]
+]
+},
+"ev": {
+"en": "ebb",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"ebb",
+1
+]
+]
+},
+"mire": {
+"en": "men",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"men",
+1
+]
+]
+},
+"veeloega": {
+"en": "belief",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"belief",
+1
+]
+]
+},
+"eyieloddy": {
+"en": "qualities",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"qualities",
+1
+]
+]
+},
+"nufeil'ai": {
+"en": "element",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"element",
+1
+]
+]
+},
+"dwidiylish": {
+"en": "solution",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"solution",
+1
+]
+]
+},
+"sheyl": {
+"en": "ruin",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"ruin",
+1
+]
+]
+},
+"dwathyl": {
+"en": "meditation",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"meditation",
+2
+]
+]
+},
+"dwira'ai": {
+"en": "keep",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"keep",
+1
+]
+]
+},
+"kushuah'ai": {
+"en": "watch",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"watch",
+1
+]
+]
+},
+"laishil": {
+"en": "god",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"god",
+1
+]
+]
+},
+"teimyl": {
+"en": "feature",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"feature",
+1
+]
+]
+},
+"raish": {
+"en": "hurt",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"hurt",
+1
+]
+]
+},
+"daish'ai": {
+"en": "comfort",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"comfort",
+1
+]
+]
+},
+"shuis": {
+"en": "security",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"security",
+1
+]
+]
+},
+"fu'ai": {
+"en": "peaceful",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"peaceful",
+1
+]
+]
+},
+"fawu'ain": {
+"en": "cradle",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"cradle",
+1
+]
+]
+},
+"tuthit": {
+"en": "ocean",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"ocean",
+1
+]
+]
+},
+"kaylish": {
+"en": "should",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"should",
+1
+]
+]
+},
+"gweduthah": {
+"en": "ignore",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"ignore",
+1
+]
+]
+},
+"dweinth": {
+"en": "least",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"least",
+1
+]
+]
+},
+"dewil": {
+"en": "acquire",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"acquire",
+1
+]
+]
+},
+"nunit": {
+"en": "hierarchy",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"hierarchy",
+1
+]
+]
+},
+"yuitis": {
+"en": "fault",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"fault",
+1
+]
+]
+},
+"500": {
+"en": "500",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"500",
+1
+]
+]
+},
+"nis": {
+"en": "preparation",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"preparation",
+1
+]
+]
+},
+"gwinish": {
+"en": "six",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"six",
+1
+]
+]
+},
+"dwashiylish": {
+"en": "search",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"search",
+1
+]
+]
+},
+"ni'aith": {
+"en": "advantage",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"advantage",
+1
+]
+]
+},
+"dyaw": {
+"en": "know",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"know",
+1
+]
+]
+},
+"lail": {
+"en": "yield",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"yield",
+1
+]
+]
+},
+"shireis": {
+"en": "wander",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"wander",
+1
+]
+]
+},
+"waaynail": {
+"en": "authority",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"authority",
+1
+]
+]
+},
+"aynuyeah": {
+"en": "business",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"business",
+1
+]
+]
+},
+"dyaws": {
+"en": "known",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"known",
+1
+]
+]
+},
+"angeg": {
+"en": "if",
+"n": 1,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"if",
+1
+]
+]
+},
+"shaaynayl'ai": {
+"en": "evidence",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"evidence",
+1
+]
+]
+},
+"aynin": {
+"en": "frequent",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"frequent",
+1
+]
+]
+},
+"hielrit": {
+"en": "half",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"half",
+1
+]
+]
+},
+"kaimit": {
+"en": "forget",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"forget",
+1
+]
+]
+},
+"ribed": {
+"en": "rapt",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"rapt",
+1
+]
+]
+},
+"sethin": {
+"en": "frequently",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"frequently",
+1
+]
+]
+},
+"winath": {
+"en": "latin",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"latin",
+2
+]
+]
+},
+"fanaisim": {
+"en": "stretch",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"stretch",
+1
+]
+]
+},
+"mna'eyn": {
+"en": "man's",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"man's",
+2
+]
+]
+},
+"wayeylyl": {
+"en": "inform",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"inform",
+1
+]
+]
+},
+"kutait'ai": {
+"en": "twinkle",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"twinkle",
+1
+]
+]
+},
+"fuyl": {
+"en": "allude",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"allude",
+1
+]
+]
+},
+"ritaylth": {
+"en": "together",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"together",
+2
+]
+]
+},
+"shakuimyl": {
+"en": "whatever",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"whatever",
+1
+]
+]
+},
+"gwilil": {
+"en": "add",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"add",
+1
+]
+]
+},
+"yitim": {
+"en": "combination",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"combination",
+1
+]
+]
+},
+"aynunuylin": {
+"en": "fast",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"fast",
+1
+]
+]
+},
+"laah'ai": {
+"en": "book",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"book",
+1
+]
+]
+},
+"luyeit'ai": {
+"en": "measurement",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"measurement",
+1
+]
+]
+},
+"waitit": {
+"en": "arbitrary",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"arbitrary",
+1
+]
+]
+},
+"shesa'ais": {
+"en": "unit",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"unit",
+1
+]
+]
+},
+"luli'ai'ai": {
+"en": "instruct",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"instruct",
+1
+]
+]
+},
+"nudisah": {
+"en": "available",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"available",
+1
+]
+]
+},
+"shuth'ai": {
+"en": "animate",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"animate",
+1
+]
+]
+},
+"genaad": {
+"en": "known",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"known",
+1
+]
+]
+},
+"wishyl": {
+"en": "differ",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"differ",
+1
+]
+]
+},
+"gwithyl": {
+"en": "argue",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"argue",
+1
+]
+]
+},
+"kulaisil": {
+"en": "usual",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"usual",
+1
+]
+]
+},
+"fedwuis": {
+"en": "development",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"development",
+1
+]
+]
+},
+"eyngenaad": {
+"en": "unknown",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"unknown",
+1
+]
+]
+},
+"yuyl": {
+"en": "drama",
+"n": 1,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"drama",
+1
+]
+]
+},
+"kiayneinah": {
+"en": "intelligence",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"intelligence",
+1
+]
+]
+},
+"elnadh": {
+"en": "plants",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"plants",
+1
+]
+]
+},
+"uer": {
+"en": "over",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"over",
+1
+]
+]
+},
+"gedaan": {
+"en": "know",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"know",
+1
+]
+]
+},
+"hideilish": {
+"en": "hate",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"hate",
+1
+]
+]
+},
+"hidelish": {
+"en": "hate",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"hate",
+1
+]
+]
+},
+"nuisah": {
+"en": "advise",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"advise",
+1
+]
+]
+},
+"gennad": {
+"en": "know",
+"n": 1,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"know",
+1
+]
+]
+},
+"inxedy": {
+"en": "axes",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"axes",
+1
+]
+]
+},
+"leyn": {
+"en": "as",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"as",
+1
+]
+]
+},
+"eiwen": {
+"en": "when",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"when",
+1
+]
+]
+},
+"teaynuahish": {
+"en": "trend",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"trend",
+1
+]
+]
+},
+"kaisil": {
+"en": "room",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"room",
+1
+]
+]
+},
+"runi'ai": {
+"en": "plunge",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"plunge",
+1
+]
+]
+},
+"dwutaimit": {
+"en": "chaotic",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"chaotic",
+1
+]
+]
+},
+"fathit": {
+"en": "revolution",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"revolution",
+1
+]
+]
+},
+"nakein": {
+"en": "amount",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"amount",
+1
+]
+]
+},
+"dwewuim": {
+"en": "muscular",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"muscular",
+1
+]
+]
+},
+"aynekain": {
+"en": "cast",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"cast",
+1
+]
+]
+},
+"deahth": {
+"en": "single",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"single",
+1
+]
+]
+},
+"shira'ai": {
+"en": "confusion",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"confusion",
+1
+]
+]
+},
+"tuinth": {
+"en": "mountain",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"mountain",
+1
+]
+]
+},
+"yagwein'ai": {
+"en": "roof",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"roof",
+1
+]
+]
+},
+"fiylis": {
+"en": "rain",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"rain",
+1
+]
+]
+},
+"telailish": {
+"en": "piece",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"piece",
+1
+]
+]
+},
+"widwiah'ai": {
+"en": "rock",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"rock",
+1
+]
+]
+},
+"gwulishil": {
+"en": "ourselves",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"ourselves",
+1
+]
+]
+},
+"dwiahit": {
+"en": "strive",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"strive",
+1
+]
+]
+},
+"dimil": {
+"en": "eight",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"eight",
+1
+]
+]
+},
+"neitah": {
+"en": "run",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"run",
+1
+]
+]
+},
+"seitah": {
+"en": "easy",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"easy",
+1
+]
+]
+},
+"ane": {
+"en": "tree",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"tree",
+1
+]
+]
+},
+"gwigwuis": {
+"en": "series",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"series",
+1
+]
+]
+},
+"ke'aim": {
+"en": "write",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"write",
+1
+]
+]
+},
+"fuish'ai": {
+"en": "direct",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"direct",
+1
+]
+]
+},
+"dath": {
+"en": "centre",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"centre",
+1
+]
+]
+},
+"siriahil": {
+"en": "preference",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"preference",
+1
+]
+]
+},
+"laayneimis": {
+"en": "environmental",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"environmental",
+1
+]
+]
+},
+"gwuilis": {
+"en": "resistance",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"resistance",
+1
+]
+]
+},
+"digwe'ai": {
+"en": "exercise",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"exercise",
+1
+]
+]
+},
+"duditah": {
+"en": "suffer",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"suffer",
+1
+]
+]
+},
+"aynimit": {
+"en": "foolish",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"foolish",
+1
+]
+]
+},
+"wugweis": {
+"en": "fortunate",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"fortunate",
+1
+]
+]
+},
+"laim": {
+"en": "desirable",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"desirable",
+1
+]
+]
+},
+"aynutiyl": {
+"en": "put",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"put",
+1
+]
+]
+},
+"lis": {
+"en": "kill",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"kill",
+2
+]
+]
+},
+"yeish'ai": {
+"en": "waste",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"waste",
+1
+]
+]
+},
+"wikis'ai": {
+"en": "quality",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"quality",
+1
+]
+]
+},
+"areleleydridora": {
+"en": "illustration",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"illustration",
+1
+]
+]
+},
+"aynuitin": {
+"en": "sweep",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"sweep",
+1
+]
+]
+},
+"nagweimin": {
+"en": "patience",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"patience",
+1
+]
+]
+},
+"krahkoaeyndyh": {
+"en": "consciousness",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"consciousness",
+1
+]
+]
+},
+"inym": {
+"en": "am",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"am",
+1
+]
+]
+},
+"shifuilyl": {
+"en": "overthrow",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"overthrow",
+1
+]
+]
+},
+"1893": {
+"en": "1893",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"1893",
+1
+]
+]
+},
+"kayaimis": {
+"en": "passive",
+"n": 2,
+"of": 2,
+"kind": "c",
+"alts": [
+[
+"passive",
+2
+]
+]
+},
+"feitim": {
+"en": "smile",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"smile",
+1
+]
+]
+},
+"dwatimin": {
+"en": "school",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"school",
+1
+]
+]
+},
+"aynenisit": {
+"en": "test",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"test",
+1
+]
+]
+},
+"dweit": {
+"en": "experiment",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"experiment",
+1
+]
+]
+},
+"kaliyl": {
+"en": "assimilate",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"assimilate",
+1
+]
+]
+},
+"gwis": {
+"en": "instruction",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"instruction",
+1
+]
+]
+},
+"irilil": {
+"en": "this",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"this",
+1
+]
+]
+},
+"ye'ain": {
+"en": "split",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"split",
+1
+]
+]
+},
+"weyinah": {
+"en": "a",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"a",
+1
+]
+]
+},
+"liyethah": {
+"en": "clothing",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"clothing",
+1
+]
+]
+},
+"fisyl": {
+"en": "stick",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"stick",
+1
+]
+]
+},
+"dwethyl": {
+"en": "conceive",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"conceive",
+1
+]
+]
+},
+"fuinth": {
+"en": "effort",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"effort",
+1
+]
+]
+},
+"deyl'ai": {
+"en": "contents",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"contents",
+1
+]
+]
+},
+"duylin": {
+"en": "employ",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"employ",
+1
+]
+]
+},
+"tuisth": {
+"en": "content",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"content",
+1
+]
+]
+},
+"yaleishth": {
+"en": "develop",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"develop",
+1
+]
+]
+},
+"widais'ai": {
+"en": "stream",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"stream",
+1
+]
+]
+},
+"dashuinim": {
+"en": "offspring",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"offspring",
+1
+]
+]
+},
+"nitis": {
+"en": "normal",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"normal",
+1
+]
+]
+},
+"berhra'eyn": {
+"en": "person's",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"person's",
+1
+]
+]
+},
+"wagwuishil": {
+"en": "display",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"display",
+1
+]
+]
+},
+"dineahil": {
+"en": "strength",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"strength",
+1
+]
+]
+},
+"lufeimah": {
+"en": "manage",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"manage",
+1
+]
+]
+},
+"deahyl": {
+"en": "magnetic",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"magnetic",
+1
+]
+]
+},
+"yanuah": {
+"en": "actor",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"actor",
+1
+]
+]
+},
+"gweneimish": {
+"en": "weep",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"weep",
+1
+]
+]
+},
+"ragweisah": {
+"en": "cry",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"cry",
+1
+]
+]
+},
+"aynuylah": {
+"en": "customary",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"customary",
+1
+]
+]
+},
+"widiahin": {
+"en": "in",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"in",
+1
+]
+]
+},
+"dithyl": {
+"en": "main",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"main",
+1
+]
+]
+},
+"tiwuit": {
+"en": "chaos",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"chaos",
+1
+]
+]
+},
+"weilis": {
+"en": "account",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"account",
+1
+]
+]
+},
+"anageyn": {
+"en": "hands",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"hands",
+1
+]
+]
+},
+"fiyeilis": {
+"en": "library",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"library",
+1
+]
+]
+},
+"ru'ai": {
+"en": "melt",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"melt",
+1
+]
+]
+},
+"shutuin": {
+"en": "comment",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"comment",
+1
+]
+]
+},
+"kuwitah": {
+"en": "submit",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"submit",
+1
+]
+]
+},
+"gregeremvagody": {
+"en": "gender",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"gender",
+1
+]
+]
+},
+"mamred'eyn": {
+"en": "moment's",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"moment's",
+1
+]
+]
+},
+"aynunuilil": {
+"en": "identify",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"identify",
+1
+]
+]
+},
+"shim'ai": {
+"en": "wild",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"wild",
+1
+]
+]
+},
+"araeyn": {
+"en": "ions",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"ions",
+1
+]
+]
+},
+"lukaisin": {
+"en": "assume",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"assume",
+1
+]
+]
+},
+"dwaseisth": {
+"en": "phenomenon",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"phenomenon",
+1
+]
+]
+},
+"yaim": {
+"en": "emerge",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"emerge",
+1
+]
+]
+},
+"yakiahyl": {
+"en": "wonderful",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"wonderful",
+1
+]
+]
+},
+"shuinin": {
+"en": "strange",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"strange",
+1
+]
+]
+},
+"tisheitis": {
+"en": "property",
+"n": 1,
+"of": 1,
+"kind": "c",
+"alts": [
+[
+"property",
+1
+]
+]
+}
+},
+"rule_rate": {
+"experiences": 1.0,
+"eye": 0.375,
+"part": 0.17647058823529413,
+"contains": 1.0,
+"bad": 0.5,
+"vibrational": 1.0,
+"affairs": 1.0,
+"transmuting": 1.0,
+"vibrations": 1.0,
+"sure": 0.3333333333333333,
+"assert": 0.0,
+"astrologers": 1.0,
+"illusory": 1.0,
+"prisoner": 1.0,
+"lust": 1.0,
+"projected": 1.0,
+"something": 0.16666666666666666,
+"increased": 1.0,
+"concerned": 1.0,
+"soul": 0.7,
+"petty": 1.0,
+"additional": 0.0,
+"slothful": 1.0,
+"ancient": 0.041666666666666664,
+"painter": 0.5,
+"refers": 1.0,
+"pleasure": 0.4,
+"fully": 1.0,
+"quoted": 1.0,
+"impart": 1.0,
+"skilled": 1.0,
+"persia": 1.0,
+"clothed": 1.0,
+"emanates": 1.0,
+"appetite": 0.0,
+"true": 0.13793103448275862,
+"work": 0.25,
+"respective": 1.0,
+"detached": 1.0,
+"organism": 1.0,
+"jaded": 1.0,
+"slave": 1.0,
+"previously": 1.0,
+"instinctive": 0.0,
+"seated": 1.0,
+"described": 1.0,
+"shows": 1.0,
+"arise": 0.0,
+"us": 0.17647058823529413,
+"for": 0.013071895424836602,
+"seeing": 1.0,
+"almost": 0.0,
+"clothing": 0.0,
+"seasons": 1.0,
+"environmental": 0.0,
+"generations": 1.0,
+"swimmer": 1.0,
+"strictly": 1.0,
+"unless": 0.0,
+"but": 0.1111111111111111,
+"apart": 0.0,
+"500": 0.0,
+"ethers": 1.0,
+"shovel": 1.0,
+"discarded": 1.0,
+"caused": 1.0,
+"certainly": 1.0,
+"eight": 0.0,
+"counteracting": 1.0,
+"occult": 1.0,
+"unlock": 1.0,
+"degenerated": 1.0,
+"shriek": 1.0,
+"deified": 1.0,
+"ignoring": 1.0,
+"rendered": 1.0,
+"blanket": 0.0,
+"extension": 1.0,
+"refuse": 1.0,
+"entire": 0.0,
+"emerge": 0.5,
+"flattery": 1.0,
+"westward": 1.0,
+"efforts": 1.0,
+"union": 0.25,
+"impressing": 1.0,
+"anew": 1.0,
+"combined": 1.0,
+"away": 0.5384615384615384,
+"desiring": 1.0,
+"steadfastly": 1.0,
+"religious": 0.25,
+"governing": 1.0,
+"interesting": 0.0,
+"4": 0.0,
+"occasional": 1.0,
+"degrees": 1.0,
+"locked": 1.0,
+"period": 0.0,
+"heat": 0.7297297297297297,
+"powers": 1.0,
+"birth": 0.5555555555555556,
+"recognized": 1.0,
+"restrain": 1.0,
+"then": 0.10465116279069768,
+"store": 0.0,
+"rome": 1.0,
+"successful": 1.0,
+"since": 0.0,
+"throw": 0.25,
+"records": 1.0,
+"related": 1.0,
+"readily": 1.0,
+"paying": 1.0,
+"gain": 0.0,
+"recognizing": 1.0,
+"connected": 1.0,
+"poles": 1.0,
+"statements": 1.0,
+"divine": 1.0,
+"classification": 1.0,
+"pleasant": 0.0,
+"above": 0.36666666666666664,
+"supporting": 1.0,
+"exerting": 1.0,
+"lack": 0.6666666666666666,
+"pervading": 1.0,
+"nervous": 1.0,
+"evolutionary": 0.0,
+"everything": 0.4444444444444444,
+"swayed": 1.0,
+"intensity": 1.0,
+"muscular": 0.0,
+"x": 1.0,
+"dead": 0.0,
+"repeated": 1.0,
+"actual": 0.125,
+"sides": 1.0,
+"owing": 1.0,
+"superstition": 1.0,
+"temptation": 1.0,
+"hospitably": 1.0,
+"melts": 1.0,
+"hurled": 1.0,
+"seem": 0.0,
+"perceptible": 1.0,
+"implant": 1.0,
+"uncovered": 1.0,
+"perplex": 1.0,
+"beelzebub": 1.0,
+"hailed": 1.0,
+"sayings": 1.0,
+"wrote": 1.0,
+"himself": 0.21739130434782608,
+"gets": 1.0,
+"no": 1.0,
+"off": 0.3333333333333333,
+"adventures": 1.0,
+"co": 1.0,
+"namely": 1.0,
+"heredity": 1.0,
+"earthquakes": 1.0,
+"pry": 1.0,
+"relating": 1.0,
+"deem": 1.0,
+"bewildering": 1.0,
+"dies": 1.0,
+"savages": 1.0,
+"already": 0.0,
+"consist": 0.0,
+"mass": 1.0,
+"multiplication": 0.0,
+"analogy": 1.0,
+"render": 0.0,
+"loses": 1.0,
+"library": 0.0,
+"stick": 0.0,
+"occupies": 1.0,
+"relations": 1.0,
+"preparation": 0.0,
+"gravitation": 1.0,
+"had": 0.0,
+"kingdoms": 1.0,
+"observatory": 1.0,
+"beyond": 0.1,
+"all": 0.3103448275862069,
+"other": 0.21296296296296297,
+"attain": 1.0,
+"incarnated": 1.0,
+"sixth": 0.25,
+"gave": 1.0,
+"relegate": 1.0,
+"sixteen": 1.0,
+"mineral": 0.25,
+"attribute": 1.0,
+"realize": 1.0,
+"ruined": 1.0,
+"number": 0.14285714285714285,
+"sane": 1.0,
+"neophytes": 1.0,
+"knows": 1.0,
+"normal": 0.0,
+"peculiar": 1.0,
+"sphinx": 1.0,
+"humorously": 1.0,
+"acts": 1.0,
+"yellow": 1.0,
+"affords": 1.0,
+"everywhere": 1.0,
+"insist": 0.0,
+"formulas": 1.0,
+"truthfully": 1.0,
+"effort": 0.0,
+"out": 0.2916666666666667,
+"feminine": 1.0,
+"would": 1.0,
+"ancients": 1.0,
+"study": 0.16666666666666666,
+"producing": 1.0,
+"consciousness": 0.35294117647058826,
+"perplexing": 1.0,
+"principal": 1.0,
+"deals": 1.0,
+"search": 0.0,
+"nearer": 1.0,
+"scepter": 1.0,
+"philosophical": 1.0,
+"massive": 1.0,
+"instincts": 1.0,
+"fear": 0.6111111111111112,
+"host": 1.0,
+"clearly": 1.0,
+"foundations": 1.0,
+"witnessed": 1.0,
+"fantastic": 0.0,
+"fill": 1.0,
+"poetic": 0.0,
+"properties": 1.0,
+"whereupon": 1.0,
+"stronger": 1.0,
+"appear": 1.0,
+"reveals": 1.0,
+"dark": 0.125,
+"apparently": 1.0,
+"opportunity": 0.0,
+"restrict": 1.0,
+"unpleasant": 1.0,
+"mood": 0.25,
+"eastward": 1.0,
+"axes": 0.5,
+"intuitions": 1.0,
+"manifestation": 1.0,
+"viewing": 1.0,
+"enabled": 1.0,
+"gross": 0.25,
+"spring": 0.0,
+"writer": 1.0,
+"intuitional": 1.0,
+"turns": 1.0,
+"sent": 1.0,
+"forget": 0.0,
+"speak": 0.09090909090909091,
+"outer": 1.0,
+"seven": 0.03225806451612903,
+"energy": 0.40217391304347827,
+"energizing": 1.0,
+"quotations": 1.0,
+"how": 0.23076923076923078,
+"thermometer": 1.0,
+"diametrically": 1.0,
+"occurred": 1.0,
+"scale": 0.35135135135135137,
+"dim": 1.0,
+"throws": 1.0,
+"patient": 1.0,
+"space": 0.6666666666666666,
+"accept": 0.2,
+"others": 1.0,
+"understandingly": 1.0,
+"minerals": 1.0,
+"reasons": 1.0,
+"needs": 1.0,
+"solids": 1.0,
+"counter": 1.0,
+"fit": 1.0,
+"scientists": 1.0,
+"controversy": 1.0,
+"typesetter": 1.0,
+"ran": 1.0,
+"possibility": 0.0,
+"made": 1.0,
+"fourth": 1.0,
+"unreconcilable": 1.0,
+"grown": 1.0,
+"ascribe": 1.0,
+"low": 0.3333333333333333,
+"finds": 1.0,
+"varied": 1.0,
+"prepared": 1.0,
+"dislikes": 1.0,
+"subplanes": 1.0,
+"securely": 1.0,
+"suggestions": 1.0,
+"allude": 0.0,
+"boundaries": 1.0,
+"connecting": 1.0,
+"valid": 1.0,
+"need": 0.0,
+"vastly": 1.0,
+"bear": 0.0,
+"contrary": 1.0,
+"moreover": 1.0,
+"continuity": 1.0,
+"belong": 0.0,
+"kind": 0.3333333333333333,
+"greece": 0.2,
+"finding": 1.0,
+"underlies": 1.0,
+"quotation": 1.0,
+"seed": 1.0,
+"cylinder": 1.0,
+"races": 1.0,
+"folly": 1.0,
+"accompanied": 1.0,
+"care": 1.0,
+"surpassed": 1.0,
+"individuals": 1.0,
+"thinks": 1.0,
+"begin": 0.2,
+"awakening": 1.0,
+"jargon": 1.0,
+"said": 1.0,
+"state": 0.12121212121212122,
+"wander": 0.0,
+"define": 1.0,
+"annoying": 0.0,
+"afterward": 1.0,
+"weep": 0.0,
+"features": 1.0,
+"instruments": 1.0,
+"distinguished": 1.0,
+"comes": 1.0,
+"closely": 1.0,
+"ionization": 1.0,
+"hairs": 1.0,
+"sees": 1.0,
+"appearances": 1.0,
+"acting": 1.0,
+"experienced": 0.0,
+"sufficient": 0.0,
+"chapter": 0.0,
+"animated": 1.0,
+"later": 1.0,
+"hot": 0.0,
+"generate": 1.0,
+"actually": 1.0,
+"idea": 0.25,
+"implies": 1.0,
+"strongly": 1.0,
+"making": 1.0,
+"outgoing": 1.0,
+"prefer": 0.4,
+"discern": 1.0,
+"showing": 1.0,
+"lucifer": 1.0,
+"including": 1.0,
+"axioms": 0.6,
+"student": 0.2857142857142857,
+"higher": 1.0,
+"add": 0.0,
+"analysis": 1.0,
+"statesman": 1.0,
+"workers": 1.0,
+"wild": 0.0,
+"metaphysicians": 1.0,
+"works": 1.0,
+"pernicious": 1.0,
+"to": 0.021608643457382955,
+"rightful": 1.0,
+"depends": 1.0,
+"remains": 1.0,
+"involution": 1.0,
+"creation": 0.3157894736842105,
+"watch": 0.0,
+"show": 0.0,
+"instant": 0.0,
+"strange": 0.0,
+"sources": 1.0,
+"read": 0.0,
+"attributes": 1.0,
+"era": 1.0,
+"and": 0.040948275862068964,
+"remember": 0.4166666666666667,
+"ebb": 0.8,
+"begun": 1.0,
+"temperaments": 1.0,
+"touch": 0.0,
+"living": 1.0,
+"includes": 1.0,
+"too": 1.0,
+"penalty": 1.0,
+"into": 0.009523809523809525,
+"states": 1.0,
+"preacher": 1.0,
+"dreams": 1.0,
+"grow": 0.5,
+"distant": 1.0,
+"emphatic": 1.0,
+"better": 1.0,
+"majority": 0.0,
+"fro": 1.0,
+"ordinarily": 1.0,
+"procreate": 1.0,
+"effects": 1.0,
+"ordinate": 1.0,
+"explains": 1.0,
+"special": 0.0,
+"indrawing": 1.0,
+"green": 1.0,
+"exclusive": 1.0,
+"advance": 0.0,
+"disintegrated": 1.0,
+"freedom": 1.0,
+"fashions": 1.0,
+"grouping": 1.0,
+"problem": 0.4,
+"calm": 0.3333333333333333,
+"leave": 0.0,
+"plays": 1.0,
+"die": 0.36363636363636365,
+"deny": 1.0,
+"detachment": 1.0,
+"purposes": 1.0,
+"breaking": 1.0,
+"intermediate": 1.0,
+"feasting": 1.0,
+"can": 0.04,
+"extreme": 1.0,
+"equilibrium": 1.0,
+"love": 0.5862068965517241,
+"dull": 0.5,
+"tend": 0.0,
+"keen": 1.0,
+"have": 0.0,
+"behind": 0.0,
+"designs": 1.0,
+"iii": 1.0,
+"come": 0.0625,
+"unknowable": 1.0,
+"favorite": 1.0,
+"postulated": 1.0,
+"experiments": 1.0,
+"devil": 1.0,
+"manifest": 0.1111111111111111,
+"bringing": 1.0,
+"difference": 0.25,
+"enthusiasm": 0.0,
+"average": 0.1111111111111111,
+"cannot": 1.0,
+"office": 0.0,
+"thesis": 1.0,
+"measured": 1.0,
+"confounded": 1.0,
+"ending": 1.0,
+"discussed": 1.0,
+"elements": 1.0,
+"ways": 1.0,
+"laughs": 1.0,
+"lore": 1.0,
+"invisible": 0.0,
+"reasoning": 1.0,
+"instruction": 0.6666666666666666,
+"create": 0.4,
+"tastes": 1.0,
+"relative": 0.625,
+"archangel": 1.0,
+"doing": 1.0,
+"who": 0.03333333333333333,
+"pass": 0.0,
+"envies": 1.0,
+"frightened": 1.0,
+"foolish": 0.0,
+"indeed": 1.0,
+"birthplace": 1.0,
+"up": 0.09090909090909091,
+"does": 1.0,
+"hard": 1.0,
+"opposing": 1.0,
+"absurd": 1.0,
+"instinct": 1.0,
+"ascend": 1.0,
+"strong": 0.2,
+"larger": 1.0,
+"rising": 1.0,
+"causation": 1.0,
+"involved": 1.0,
+"opposite": 0.14285714285714285,
+"reason": 0.3,
+"exercise": 0.0,
+"during": 0.0,
+"mastery": 1.0,
+"opinion": 0.3333333333333333,
+"chemistry": 0.8333333333333334,
+"indicate": 0.0,
+"unions": 1.0,
+"exact": 0.0,
+"lives": 1.0,
+"compensates": 1.0,
+"perform": 1.0,
+"light": 0.5172413793103449,
+"lesson": 0.375,
+"adopted": 1.0,
+"use": 0.11363636363636363,
+"game": 1.0,
+"3": 0.0,
+"latter": 1.0,
+"stream": 0.0,
+"cause": 0.3333333333333333,
+"inclination": 1.0,
+"reconciler": 1.0,
+"reproduce": 1.0,
+"ignorant": 0.0,
+"particular": 1.0,
+"7": 0.0,
+"dust": 0.0,
+"answer": 0.3333333333333333,
+"hermetics": 1.0,
+"impressions": 1.0,
+"allows": 1.0,
+"by": 0.0043859649122807015,
+"alive": 0.0,
+"method": 0.0,
+"entitled": 1.0,
+"practices": 1.0,
+"dreamed": 1.0,
+"men": 0.9583333333333334,
+"taught": 1.0,
+"mean": 0.25,
+"south": 1.0,
+"wide": 0.0,
+"refuge": 1.0,
+"enough": 0.0,
+"usual": 0.0,
+"played": 1.0,
+"so": 0.10843373493975904,
+"agree": 0.0,
+"nations": 1.0,
+"unable": 1.0,
+"evidence": 0.75,
+"distance": 0.0,
+"rapt": 0.0,
+"generated": 1.0,
+"canvas": 1.0,
+"what": 0.0,
+"bow": 1.0,
+"roof": 0.0,
+"believed": 1.0,
+"cast": 0.0,
+"basic": 0.0,
+"directing": 1.0,
+"stimulating": 1.0,
+"deity": 1.0,
+"using": 1.0,
+"walker": 1.0,
+"pain": 0.46153846153846156,
+"mortal": 1.0,
+"hypothesis": 1.0,
+"amusement": 1.0,
+"directly": 1.0,
+"three": 0.0,
+"discoveries": 1.0,
+"appropriate": 1.0,
+"elemental": 1.0,
+"energism": 1.0,
+"transmutable": 1.0,
+"vital": 1.0,
+"thickness": 1.0,
+"assuming": 1.0,
+"retreat": 1.0,
+"among": 0.0,
+"polarized": 1.0,
+"describe": 0.0,
+"reluctantly": 1.0,
+"familiarize": 1.0,
+"perhaps": 0.5,
+"progressed": 1.0,
+"retrace": 1.0,
+"groping": 1.0,
+"paradoxes": 0.42857142857142855,
+"longer": 1.0,
+"small": 1.0,
+"rather": 0.0,
+"thomson": 1.0,
+"advise": 0.0,
+"mind": 0.4662576687116564,
+"teachers": 1.0,
+"extended": 1.0,
+"adhering": 1.0,
+"hurt": 0.0,
+"china": 1.0,
+"hands": 0.0,
+"erroneous": 1.0,
+"disorder": 1.0,
+"discussion": 0.0,
+"travel": 0.4,
+"affinity": 1.0,
+"manner": 1.0,
+"satan": 1.0,
+"philosophy": 1.0,
+"pressing": 1.0,
+"riddles": 1.0,
+"individual": 0.7142857142857143,
+"unknown": 0.6666666666666666,
+"direct": 0.5,
+"suppose": 0.0,
+"rich": 0.5,
+"secret": 0.1875,
+"remembered": 1.0,
+"herbert": 1.0,
+"beware": 1.0,
+"activities": 1.0,
+"hermetic": 1.0,
+"wondered": 1.0,
+"fragments": 1.0,
+"cry": 0.0,
+"comprising": 1.0,
+"knowledge": 0.47058823529411764,
+"detail": 0.0,
+"elementary": 1.0,
+"5": 0.0,
+"i": 0.7857142857142857,
+"main": 0.0,
+"referred": 1.0,
+"demi": 1.0,
+"necessity": 0.5,
+"division": 0.625,
+"cradle": 0.0,
+"trifling": 1.0,
+"represent": 0.0,
+"though": 0.0,
+"dominating": 1.0,
+"whenever": 0.0,
+"paradox": 1.0,
+"swung": 1.0,
+"discover": 0.0,
+"meat": 1.0,
+"male": 1.0,
+"view": 0.6,
+"wished": 1.0,
+"uniting": 1.0,
+"compared": 1.0,
+"reality": 0.7142857142857143,
+"comment": 0.0,
+"decipher": 1.0,
+"pawns": 1.0,
+"assumption": 0.0,
+"immutable": 0.3333333333333333,
+"containing": 1.0,
+"substantiality": 1.0,
+"remove": 0.0,
+"hypnotism": 1.0,
+"dream": 0.6666666666666666,
+"develop": 0.0,
+"proof": 0.25,
+"blind": 0.36363636363636365,
+"flights": 1.0,
+"intelligent": 0.0,
+"recognize": 0.0,
+"forward": 0.2,
+"returns": 1.0,
+"transcend": 1.0,
+"accompanying": 1.0,
+"straight": 0.0,
+"discovery": 0.0,
+"man": 0.36363636363636365,
+"fly": 0.0,
+"continuous": 1.0,
+"seventh": 1.0,
+"foregone": 1.0,
+"concluding": 1.0,
+"instructs": 1.0,
+"important": 0.058823529411764705,
+"obtain": 1.0,
+"cold": 1.0,
+"affording": 1.0,
+"cohesion": 1.0,
+"female": 1.0,
+"corpuscles": 1.0,
+"brain": 1.0,
+"denying": 1.0,
+"convenience": 0.0,
+"authority": 0.5,
+"basis": 0.0,
+"goddess": 1.0,
+"evolution": 1.0,
+"things": 1.0,
+"ancestors": 1.0,
+"mystery": 0.2857142857142857,
+"undesirable": 1.0,
+"misused": 1.0,
+"divisions": 1.0,
+"claiming": 1.0,
+"law": 0.3409090909090909,
+"gaps": 1.0,
+"trying": 1.0,
+"circumference": 1.0,
+"alchemy": 1.0,
+"infinite": 0.29545454545454547,
+"head": 0.0,
+"acquire": 0.0,
+"solar": 1.0,
+"comments": 1.0,
+"principles": 1.0,
+"little": 0.15,
+"exist": 0.14285714285714285,
+"with": 0.022222222222222223,
+"history": 0.625,
+"firmness": 1.0,
+"postulating": 1.0,
+"ear": 0.5,
+"illumined": 1.0,
+"seldom": 1.0,
+"possibilities": 1.0,
+"evident": 1.0,
+"unlike": 1.0,
+"crossed": 1.0,
+"monad": 1.0,
+"deep": 0.3333333333333333,
+"six": 0.0,
+"partially": 1.0,
+"yet": 0.2558139534883721,
+"struck": 1.0,
+"operations": 1.0,
+"exquisite": 1.0,
+"vanish": 1.0,
+"subjective": 1.0,
+"attempt": 1.0,
+"soft": 0.6666666666666666,
+"hierophants": 1.0,
+"moved": 1.0,
+"started": 1.0,
+"advantage": 0.0,
+"places": 1.0,
+"being": 0.21641791044776118,
+"nineteenth": 1.0,
+"creeds": 1.0,
+"avoided": 1.0,
+"chemical": 0.0,
+"has": 0.0,
+"energies": 1.0,
+"regions": 1.0,
+"perceived": 1.0,
+"accepting": 1.0,
+"imply": 1.0,
+"commonly": 1.0,
+"grasps": 1.0,
+"participate": 0.0,
+"ineffective": 1.0,
+"cultivate": 1.0,
+"objects": 1.0,
+"careful": 0.0,
+"webster": 1.0,
+"miracles": 1.0,
+"sun": 1.0,
+"overthrow": 0.0,
+"degree": 0.1111111111111111,
+"understood": 1.0,
+"speech": 1.0,
+"growth": 1.0,
+"melodies": 1.0,
+"security": 0.0,
+"veil": 1.0,
+"person's": 0.0,
+"finite": 1.0,
+"atomic": 1.0,
+"identification": 1.0,
+"musical": 0.0,
+"electricity": 0.5384615384615384,
+"upon": 0.016129032258064516,
+"meanings": 1.0,
+"ascribing": 1.0,
+"noticed": 1.0,
+"presumption": 1.0,
+"centuries": 1.0,
+"modern": 1.0,
+"me": 0.9285714285714286,
+"do": 0.1346153846153846,
+"opposites": 1.0,
+"passed": 1.0,
+"viewpoint": 1.0,
+"moment": 1.0,
+"in": 0.025449101796407185,
+"discussing": 1.0,
+"shall": 1.0,
+"this": 0.03484320557491289,
+"succeeded": 1.0,
+"unscientific": 1.0,
+"quiet": 1.0,
+"aspects": 1.0,
+"teach": 0.125,
+"suppress": 1.0,
+"cults": 1.0,
+"accounts": 1.0,
+"dominates": 1.0,
+"likes": 1.0,
+"elder": 0.0,
+"religion": 0.5,
+"happenings": 1.0,
+"precious": 1.0,
+"indivisible": 1.0,
+"instilled": 1.0,
+"equaled": 1.0,
+"befogged": 1.0,
+"attributed": 1.0,
+"price": 1.0,
+"thought": 0.48148148148148145,
+"tenuity": 1.0,
+"career": 1.0,
+"organic": 1.0,
+"silence": 1.0,
+"ruled": 1.0,
+"judgment": 1.0,
+"transition": 1.0,
+"pays": 1.0,
+"slowly": 1.0,
+"bulwer's": 0.0,
+"strength": 0.0,
+"itself": 0.5,
+"maxims": 1.0,
+"proposition": 1.0,
+"schools": 1.0,
+"force": 0.5789473684210527,
+"says": 1.0,
+"resistance": 0.0,
+"influence": 0.3333333333333333,
+"disturb": 0.0,
+"useless": 1.0,
+"thinkable": 1.0,
+"1893": 0.0,
+"heights": 1.0,
+"universes": 1.0,
+"white": 0.3333333333333333,
+"chains": 1.0,
+"flows": 1.0,
+"claims": 1.0,
+"revolution": 0.0,
+"placing": 1.0,
+"obedient": 0.0,
+"feature": 0.0,
+"room": 0.5,
+"east": 0.5,
+"influencing": 1.0,
+"aggregation": 1.0,
+"black": 0.3333333333333333,
+"manifested": 0.75,
+"experiment": 0.0,
+"maid": 1.0,
+"whereas": 1.0,
+"parents": 1.0,
+"outflow": 1.0,
+"short": 0.5,
+"satisfaction": 0.0,
+"event": 1.0,
+"followers": 1.0,
+"wanting": 1.0,
+"dissemination": 1.0,
+"transmuted": 1.0,
+"conditioned": 1.0,
+"diminished": 1.0,
+"wandered": 1.0,
+"problems": 1.0,
+"justify": 1.0,
+"act": 0.2916666666666667,
+"resulting": 1.0,
+"asunder": 1.0,
+"tore": 1.0,
+"maturity": 1.0,
+"oh": 1.0,
+"servant": 1.0,
+"materially": 1.0,
+"both": 0.1111111111111111,
+"desires": 1.0,
+"reaches": 1.0,
+"succeeding": 1.0,
+"expounding": 1.0,
+"those": 0.02040816326530612,
+"the": 0.0,
+"parts": 1.0,
+"dimensions": 1.0,
+"subject": 1.0,
+"speculations": 1.0,
+"means": 0.0967741935483871,
+"property": 0.5,
+"understand": 0.07692307692307693,
+"harmony": 0.6,
+"keep": 0.6666666666666666,
+"on": 0.10559006211180125,
+"suffer": 0.0,
+"describing": 1.0,
+"bit": 1.0,
+"million": 0.0,
+"conditions": 1.0,
+"dual": 1.0,
+"infinitum": 1.0,
+"squirrel": 0.0,
+"dominate": 1.0,
+"quite": 0.8,
+"feel": 0.0,
+"tradition": 1.0,
+"body": 0.5,
+"verify": 1.0,
+"seek": 0.0,
+"large": 0.4,
+"undefinable": 1.0,
+"held": 1.0,
+"originating": 1.0,
+"sect": 1.0,
+"pro": 1.0,
+"impact": 1.0,
+"employment": 1.0,
+"school": 0.0,
+"clear": 0.0,
+"wrapped": 1.0,
+"ii": 1.0,
+"admit": 0.0,
+"represents": 1.0,
+"allowed": 1.0,
+"scriptures": 1.0,
+"lingering": 1.0,
+"terms": 1.0,
+"pet": 1.0,
+"helpers": 1.0,
+"effect": 0.4358974358974359,
+"attraction": 1.0,
+"pronounce": 0.0,
+"circles": 1.0,
+"condition": 0.5294117647058824,
+"depending": 1.0,
+"pendulum": 1.0,
+"clearer": 1.0,
+"advanced": 0.0,
+"keenly": 1.0,
+"superimposed": 1.0,
+"capable": 0.0,
+"manifestations": 1.0,
+"plausible": 1.0,
+"informed": 1.0,
+"change": 0.2903225806451613,
+"course": 1.0,
+"imagined": 1.0,
+"sex": 0.5714285714285714,
+"mortals": 1.0,
+"illusionary": 1.0,
+"learn": 0.0,
+"learned": 1.0,
+"personal": 1.0,
+"sweet": 1.0,
+"internal": 0.5555555555555556,
+"animating": 1.0,
+"abandoned": 1.0,
+"along": 0.0625,
+"from": 0.038461538461538464,
+"destroyed": 1.0,
+"crowds": 1.0,
+"gladly": 1.0,
+"inclinations": 1.0,
+"lips": 1.0,
+"studying": 1.0,
+"sensible": 1.0,
+"mental": 1.0,
+"dwell": 1.0,
+"working": 1.0,
+"dice": 1.0,
+"dislike": 1.0,
+"discoverer": 1.0,
+"stage": 0.375,
+"inevitable": 1.0,
+"faculties": 1.0,
+"passively": 1.0,
+"conducts": 1.0,
+"correspondence": 1.0,
+"lies": 1.0,
+"least": 0.0,
+"furthest": 1.0,
+"outlines": 1.0,
+"indirect": 1.0,
+"mysteries": 1.0,
+"fetched": 1.0,
+"whole": 0.4,
+"unchangeable": 1.0,
+"race": 0.46153846153846156,
+"inhabiting": 1.0,
+"carefully": 1.0,
+"put": 0.0,
+"scarcely": 1.0,
+"root": 0.0,
+"superiority": 1.0,
+"here": 0.8181818181818182,
+"details": 1.0,
+"hand": 0.125,
+"words": 1.0,
+"souls": 1.0,
+"turn": 0.18181818181818182,
+"unfoldment": 1.0,
+"beliefs": 1.0,
+"close": 0.0,
+"millionaire": 1.0,
+"brahm": 1.0,
+"brought": 1.0,
+"form": 0.2857142857142857,
+"fortunate": 0.0,
+"whatever": 0.0,
+"countless": 1.0,
+"substantial": 1.0,
+"shrill": 1.0,
+"lodge": 0.0,
+"writers": 1.0,
+"borrowed": 1.0,
+"half": 0.7894736842105263,
+"present": 0.3,
+"nor": 0.0,
+"vibration": 0.7142857142857143,
+"unreality": 1.0,
+"these": 0.009900990099009901,
+"hates": 1.0,
+"xii": 1.0,
+"refusing": 1.0,
+"positive": 0.18181818181818182,
+"endeavor": 1.0,
+"radiant": 1.0,
+"intense": 1.0,
+"consideration": 0.1111111111111111,
+"casualty": 1.0,
+"compensated": 1.0,
+"statement": 1.0,
+"melted": 1.0,
+"practitioner": 1.0,
+"creatures": 1.0,
+"radium": 1.0,
+"fail": 1.0,
+"inactive": 1.0,
+"environment": 0.8,
+"people": 0.3,
+"greatest": 1.0,
+"luxuries": 1.0,
+"increases": 1.0,
+"antecedent": 1.0,
+"crashes": 1.0,
+"protection": 1.0,
+"creations": 1.0,
+"calculated": 1.0,
+"whom": 1.0,
+"sub": 1.0,
+"discovered": 1.0,
+"fixing": 1.0,
+"middle": 0.2,
+"control": 0.0,
+"versa": 1.0,
+"wonder": 0.2,
+"invariable": 1.0,
+"secure": 0.3333333333333333,
+"human": 0.038461538461538464,
+"writings": 1.0,
+"results": 1.0,
+"imagine": 1.0,
+"realising": 1.0,
+"notice": 0.0,
+"two": 0.1724137931034483,
+"partaking": 1.0,
+"upward": 1.0,
+"valley": 1.0,
+"conclusion": 0.18181818181818182,
+"justified": 1.0,
+"only": 0.0,
+"permanent": 0.5,
+"possessor": 1.0,
+"tallies": 1.0,
+"systems": 1.0,
+"task": 0.25,
+"tends": 1.0,
+"author": 0.6,
+"liberated": 1.0,
+"conjunction": 1.0,
+"abnormal": 1.0,
+"passive": 0.0,
+"dramatist": 1.0,
+"figures": 1.0,
+"way": 0.36,
+"person": 0.5,
+"generation": 0.5714285714285714,
+"safely": 1.0,
+"night": 1.0,
+"temples": 1.0,
+"mighty": 1.0,
+"removed": 1.0,
+"invasion": 1.0,
+"piano": 1.0,
+"stopped": 1.0,
+"neophyte": 1.0,
+"fallen": 1.0,
+"postulates": 1.0,
+"forever": 1.0,
+"sleep": 1.0,
+"grows": 1.0,
+"infamous": 1.0,
+"thoughts": 1.0,
+"movements": 1.0,
+"minds": 1.0,
+"children": 1.0,
+"thereof": 1.0,
+"jumped": 1.0,
+"revolve": 1.0,
+"winter": 1.0,
+"point": 0.3333333333333333,
+"waste": 0.0,
+"chaos": 0.0,
+"licentiousness": 1.0,
+"invite": 0.0,
+"naught": 1.0,
+"invariably": 1.0,
+"vested": 1.0,
+"acquired": 1.0,
+"same": 0.2523364485981308,
+"passes": 1.0,
+"remaining": 1.0,
+"them": 0.47435897435897434,
+"courage": 0.2,
+"survivals": 1.0,
+"apparent": 1.0,
+"deaf": 1.0,
+"report": 0.0,
+"piece": 0.5,
+"considered": 1.0,
+"mentality": 1.0,
+"biggest": 1.0,
+"balance": 0.14285714285714285,
+"characters": 1.0,
+"indications": 1.0,
+"bodies": 1.0,
+"ruin": 0.0,
+"could": 1.0,
+"fleeting": 1.0,
+"impulses": 1.0,
+"fault": 0.0,
+"determining": 1.0,
+"instead": 0.0,
+"matters": 1.0,
+"may": 0.007142857142857143,
+"attracted": 1.0,
+"applied": 1.0,
+"convulsions": 1.0,
+"praise": 1.0,
+"process": 0.03571428571428571,
+"differing": 1.0,
+"case": 0.3076923076923077,
+"causes": 1.0,
+"determinism": 1.0,
+"indicated": 1.0,
+"his": 0.0,
+"land": 0.3333333333333333,
+"kept": 1.0,
+"becomes": 1.0,
+"overcoming": 1.0,
+"enjoys": 1.0,
+"relegated": 1.0,
+"constant": 0.07142857142857142,
+"incapable": 1.0,
+"ready": 0.3333333333333333,
+"proper": 0.0,
+"destiny": 0.0,
+"units": 1.0,
+"derived": 1.0,
+"purely": 1.0,
+"astrology": 1.0,
+"twinkle": 0.0,
+"late": 0.3333333333333333,
+"shades": 1.0,
+"reddish": 1.0,
+"obscure": 1.0,
+"polarity": 1.0,
+"perplexed": 0.3333333333333333,
+"colder": 1.0,
+"mankind": 1.0,
+"ceases": 1.0,
+"somewhat": 1.0,
+"admitted": 1.0,
+"transform": 1.0,
+"weapon": 0.0,
+"violet": 1.0,
+"hath": 1.0,
+"uttered": 1.0,
+"should": 0.0,
+"annul": 1.0,
+"hermes": 1.0,
+"lazy": 1.0,
+"uppermost": 1.0,
+"forced": 1.0,
+"her": 0.2,
+"sorrow": 1.0,
+"called": 1.0,
+"assertion": 1.0,
+"doors": 1.0,
+"priests": 1.0,
+"abolished": 1.0,
+"secrecy": 1.0,
+"attempted": 1.0,
+"presence": 1.0,
+"vibrate": 0.25,
+"independent": 0.0,
+"separation": 1.0,
+"torn": 1.0,
+"entirely": 1.0,
+"escapes": 1.0,
+"radical": 0.0,
+"existed": 1.0,
+"laws": 1.0,
+"defied": 1.0,
+"fifth": 1.0,
+"liquids": 1.0,
+"serving": 1.0,
+"secreted": 1.0,
+"effective": 1.0,
+"directed": 1.0,
+"varying": 1.0,
+"order": 0.2,
+"gains": 1.0,
+"rises": 1.0,
+"pains": 1.0,
+"hold": 0.5,
+"babes": 1.0,
+"selfish": 1.0,
+"hypotheses": 1.0,
+"life": 1.0,
+"successively": 1.0,
+"accordingly": 1.0,
+"rhythm": 0.24242424242424243,
+"corners": 1.0,
+"loudness": 1.0,
+"balanced": 1.0,
+"written": 1.0,
+"between": 0.014285714285714285,
+"therefore": 0.2857142857142857,
+"sanoni": 1.0,
+"am": 0.625,
+"star": 1.0,
+"pure": 0.4,
+"allow": 0.0,
+"path": 0.75,
+"hundreds": 1.0,
+"affect": 0.0,
+"hear": 0.0,
+"progress": 0.6,
+"aeons": 1.0,
+"ranks": 1.0,
+"intervention": 1.0,
+"offerings": 1.0,
+"acquaint": 1.0,
+"reconcilable": 1.0,
+"toss": 1.0,
+"dominant": 1.0,
+"rest": 0.8235294117647058,
+"place": 0.3333333333333333,
+"once": 0.0,
+"observers": 1.0,
+"characterized": 1.0,
+"textbooks": 1.0,
+"entities": 1.0,
+"carries": 1.0,
+"nest": 1.0,
+"concealed": 1.0,
+"speaking": 1.0,
+"serene": 1.0,
+"players": 1.0,
+"assure": 1.0,
+"possessed": 1.0,
+"magnetized": 1.0,
+"or": 0.007407407407407408,
+"reports": 1.0,
+"grades": 1.0,
+"pay": 1.0,
+"comprehend": 1.0,
+"negative": 0.48,
+"followed": 1.0,
+"persons": 1.0,
+"reading": 1.0,
+"views": 1.0,
+"shadows": 1.0,
+"occupying": 1.0,
+"agrees": 1.0,
+"paradoxical": 1.0,
+"aside": 1.0,
+"art": 0.2692307692307692,
+"plane": 0.3383458646616541,
+"importance": 0.0,
+"makes": 1.0,
+"enduring": 1.0,
+"position": 0.375,
+"phallicism": 1.0,
+"door": 0.0,
+"each": 0.12244897959183673,
+"seen": 1.0,
+"back": 0.0,
+"twentieth": 1.0,
+"tasted": 1.0,
+"metaphysical": 1.0,
+"tide": 1.0,
+"end": 0.0,
+"masses": 1.0,
+"onward": 1.0,
+"multitude": 1.0,
+"been": 1.0,
+"inner": 1.0,
+"revolutionizes": 1.0,
+"submit": 0.0,
+"denial": 1.0,
+"verified": 1.0,
+"one": 0.06930693069306931,
+"developed": 1.0,
+"pervades": 1.0,
+"ideal": 0.0,
+"were": 0.07407407407407407,
+"descent": 1.0,
+"tightly": 1.0,
+"neutralize": 1.0,
+"circle": 0.25,
+"lately": 1.0,
+"energetic": 0.0,
+"repudiate": 1.0,
+"futility": 1.0,
+"centers": 1.0,
+"gyrating": 1.0,
+"consisting": 1.0,
+"feelings": 1.0,
+"molecule": 1.0,
+"footsteps": 1.0,
+"some": 0.07692307692307693,
+"constituted": 1.0,
+"stretch": 0.0,
+"another": 1.0,
+"esoteric": 1.0,
+"forces": 1.0,
+"grandparents": 1.0,
+"softened": 1.0,
+"harmoniously": 1.0,
+"right": 0.45454545454545453,
+"succession": 1.0,
+"uses": 1.0,
+"avoid": 0.0,
+"expression": 0.0,
+"worm": 1.0,
+"startling": 1.0,
+"knocks": 1.0,
+"fascination": 1.0,
+"pole": 0.2222222222222222,
+"text": 1.0,
+"object": 0.46153846153846156,
+"names": 1.0,
+"divested": 1.0,
+"possession": 0.25,
+"hierarchies": 1.0,
+"published": 1.0,
+"asking": 1.0,
+"india": 1.0,
+"power": 1.0,
+"underlying": 1.0,
+"feels": 1.0,
+"rise": 0.0,
+"occasion": 1.0,
+"expedient": 1.0,
+"relation": 0.0,
+"super": 1.0,
+"indestructible": 1.0,
+"escaping": 1.0,
+"dislodged": 1.0,
+"compelled": 1.0,
+"test": 0.5,
+"spirit": 1.0,
+"compensate": 1.0,
+"mere": 1.0,
+"controller": 1.0,
+"fundamentally": 1.0,
+"again": 0.4666666666666667,
+"examine": 0.0,
+"explained": 1.0,
+"source": 1.0,
+"red": 0.25,
+"seeming": 1.0,
+"cover": 0.0,
+"impress": 0.0,
+"willing": 1.0,
+"necessarily": 1.0,
+"kingdom": 0.42857142857142855,
+"also": 0.16129032258064516,
+"spiritward": 1.0,
+"sinking": 1.0,
+"childish": 1.0,
+"composed": 1.0,
+"about": 0.0,
+"against": 0.0,
+"original": 0.0,
+"denials": 1.0,
+"tales": 1.0,
+"thereto": 1.0,
+"known": 0.5185185185185185,
+"establish": 0.0,
+"endeavoring": 1.0,
+"emotion": 1.0,
+"beget": 1.0,
+"distinction": 1.0,
+"mountain": 0.5,
+"egypt": 1.0,
+"proven": 1.0,
+"development": 0.5,
+"material": 0.0625,
+"drops": 1.0,
+"attracting": 1.0,
+"lacks": 1.0,
+"theologian": 1.0,
+"subconscious": 1.0,
+"break": 1.0,
+"great": 0.14606741573033707,
+"within": 0.45,
+"grouped": 1.0,
+"glimpse": 1.0,
+"vibrating": 1.0,
+"answers": 1.0,
+"correspondingly": 1.0,
+"disappeared": 1.0,
+"failed": 1.0,
+"days": 1.0,
+"want": 0.4,
+"wish": 0.0,
+"phase": 0.0,
+"amidst": 1.0,
+"titles": 1.0,
+"mixed": 1.0,
+"rhythmic": 1.0,
+"established": 1.0,
+"students": 1.0,
+"think": 0.125,
+"man's": 0.0,
+"stone": 0.16666666666666666,
+"woe": 1.0,
+"establishing": 1.0,
+"supposed": 1.0,
+"him": 0.38461538461538464,
+"devoid": 1.0,
+"tendency": 0.0,
+"flesh": 1.0,
+"earth": 0.7857142857142857,
+"paid": 1.0,
+"box": 1.0,
+"application": 0.42857142857142855,
+"teaches": 1.0,
+"trouble": 0.0,
+"ether": 1.0,
+"worship": 1.0,
+"fall": 0.35714285714285715,
+"highness": 1.0,
+"fearlessness": 1.0,
+"archangels": 1.0,
+"treadmill": 1.0,
+"emitted": 1.0,
+"milk": 1.0,
+"remind": 0.0,
+"precedent": 0.3333333333333333,
+"rarely": 1.0,
+"projects": 1.0,
+"call": 0.0,
+"fundamental": 0.0,
+"plants": 0.75,
+"atoms": 1.0,
+"neither": 0.5,
+"system": 0.0,
+"grain": 0.0,
+"meet": 1.0,
+"ago": 1.0,
+"fix": 0.0,
+"obeys": 1.0,
+"ages": 1.0,
+"effected": 1.0,
+"polarizing": 1.0,
+"christians": 1.0,
+"standing": 1.0,
+"iron": 1.0,
+"inactivity": 1.0,
+"desire": 0.18181818181818182,
+"respectively": 1.0,
+"outflows": 1.0,
+"isn't": 0.0,
+"proficiency": 1.0,
+"assumed": 1.0,
+"now": 0.27586206896551724,
+"sealed": 1.0,
+"instance": 1.0,
+"cosmic": 1.0,
+"corroboration": 1.0,
+"concentrate": 0.0,
+"however": 0.0,
+"most": 0.0,
+"rapid": 0.0,
+"casting": 1.0,
+"abraham": 1.0,
+"metaphysician": 1.0,
+"swing": 0.09615384615384616,
+"nay": 1.0,
+"base": 0.6,
+"gods'": 0.0,
+"universe": 0.4727272727272727,
+"entity": 1.0,
+"hid": 1.0,
+"portion": 1.0,
+"disputes": 1.0,
+"polar": 0.0,
+"term": 0.3333333333333333,
+"metals": 1.0,
+"arrives": 1.0,
+"futile": 1.0,
+"thereby": 1.0,
+"experience": 0.3333333333333333,
+"performed": 1.0,
+"backward": 1.0,
+"an": 0.0,
+"scientific": 1.0,
+"guesses": 1.0,
+"where": 0.0,
+"move": 0.0,
+"transmission": 1.0,
+"direction": 0.36363636363636365,
+"utterly": 1.0,
+"dangerous": 0.0,
+"habits": 1.0,
+"incoming": 1.0,
+"retrogression": 1.0,
+"warning": 0.0,
+"measure": 0.13333333333333333,
+"thus": 0.07894736842105263,
+"comprises": 1.0,
+"under": 0.06666666666666667,
+"endures": 1.0,
+"swings": 1.0,
+"develops": 1.0,
+"creative": 1.0,
+"desirable": 0.5,
+"closed": 1.0,
+"fell": 1.0,
+"conscious": 0.375,
+"alchemists": 1.0,
+"bidden": 1.0,
+"assume": 0.0,
+"enter": 0.2,
+"image": 0.0,
+"spencer": 1.0,
+"knowing": 1.0,
+"whether": 0.0,
+"advancing": 1.0,
+"unthinkable": 1.0,
+"regeneration": 1.0,
+"wheel": 0.75,
+"countries": 1.0,
+"attempting": 1.0,
+"popularity": 0.0,
+"dares": 1.0,
+"regulated": 1.0,
+"hudson": 1.0,
+"which": 0.04304635761589404,
+"amount": 0.0,
+"possess": 0.14285714285714285,
+"pearls": 1.0,
+"caught": 1.0,
+"comprise": 1.0,
+"more": 0.17391304347826086,
+"scales": 1.0,
+"employed": 1.0,
+"giving": 1.0,
+"tails": 1.0,
+"satisfy": 0.0,
+"moves": 1.0,
+"sharp": 1.0,
+"enforced": 1.0,
+"four": 0.0,
+"occultists": 1.0,
+"carelessly": 1.0,
+"bidding": 1.0,
+"theology": 1.0,
+"broader": 1.0,
+"a": 0.02636916835699797,
+"actively": 1.0,
+"serve": 0.0,
+"passage": 1.0,
+"wants": 1.0,
+"causers": 1.0,
+"exert": 1.0,
+"poorly": 1.0,
+"subordinate": 1.0,
+"confining": 1.0,
+"argue": 0.0,
+"infinitely": 1.0,
+"urge": 1.0,
+"forming": 1.0,
+"one's": 0.0,
+"engraved": 1.0,
+"reverse": 0.625,
+"orator": 1.0,
+"wonders": 1.0,
+"borrowing": 1.0,
+"willed": 1.0,
+"world": 0.35294117647058826,
+"very": 0.0,
+"superior": 0.0,
+"cake": 1.0,
+"dwelling": 1.0,
+"confined": 1.0,
+"he": 0.028037383177570093,
+"repulsion": 1.0,
+"greek": 0.0,
+"bearing": 1.0,
+"never": 0.0,
+"operative": 1.0,
+"governs": 1.0,
+"element": 0.5,
+"divided": 1.0,
+"ever": 0.02564102564102564,
+"anxious": 1.0,
+"imagination": 1.0,
+"types": 1.0,
+"psychic": 1.0,
+"operation": 1.0,
+"gnostics": 1.0,
+"destroys": 1.0,
+"several": 0.0,
+"possesses": 1.0,
+"possible": 0.375,
+"home": 1.0,
+"electrical": 1.0,
+"century": 0.0,
+"neutralizing": 1.0,
+"inflows": 1.0,
+"supposes": 1.0,
+"chapters": 1.0,
+"smattering": 1.0,
+"please": 1.0,
+"carrying": 1.0,
+"perception": 0.0,
+"loves": 1.0,
+"get": 0.0,
+"outpouring": 1.0,
+"support": 0.0,
+"throughout": 1.0,
+"indignantly": 1.0,
+"susceptibility": 1.0,
+"register": 0.0,
+"sought": 1.0,
+"west": 0.6666666666666666,
+"greater": 1.0,
+"intended": 1.0,
+"insecure": 1.0,
+"constitution": 0.0,
+"angelic": 1.0,
+"concerning": 1.0,
+"masterminds": 1.0,
+"ventured": 1.0,
+"facts": 1.0,
+"common": 0.5,
+"certain": 0.0,
+"false": 1.0,
+"addition": 0.0,
+"6": 0.0,
+"thrown": 1.0,
+"consciously": 1.0,
+"holy": 1.0,
+"childhood": 1.0,
+"processes": 1.0,
+"periods": 1.0,
+"duality": 1.0,
+"waves": 1.0,
+"initiates": 1.0,
+"endeavored": 1.0,
+"motherless": 1.0,
+"kindly": 1.0,
+"chaldea": 1.0,
+"suffers": 1.0,
+"aphorisms": 1.0,
+"increasing": 1.0,
+"converted": 1.0,
+"constitute": 1.0,
+"vibratory": 1.0,
+"causing": 1.0,
+"play": 0.0,
+"answered": 1.0,
+"disappear": 0.3333333333333333,
+"regarded": 1.0,
+"manifesting": 1.0,
+"final": 0.0,
+"arouses": 1.0,
+"powerfully": 1.0,
+"furnishing": 1.0,
+"observed": 1.0,
+"really": 1.0,
+"happens": 1.0,
+"well": 0.11904761904761904,
+"finer": 1.0,
+"borders": 1.0,
+"know": 0.07407407407407407,
+"ceased": 1.0,
+"materiality": 1.0,
+"transferred": 1.0,
+"description": 0.0,
+"illusion": 1.0,
+"wonderful": 0.0,
+"at": 0.008928571428571428,
+"different": 0.20689655172413793,
+"overcome": 1.0,
+"notwithstanding": 1.0,
+"struggling": 1.0,
+"whose": 0.06666666666666667,
+"recognition": 1.0,
+"reference": 0.0,
+"chamber": 1.0,
+"possessors": 1.0,
+"gaze": 1.0,
+"reaction": 1.0,
+"kybalion": 1.0,
+"absolute": 0.3333333333333333,
+"much": 0.14285714285714285,
+"organized": 1.0,
+"extricate": 1.0,
+"emotions": 1.0,
+"elasticity": 1.0,
+"belonging": 0.0,
+"avoiding": 1.0,
+"starting": 1.0,
+"trismegistus": 1.0,
+"wisdom": 0.5,
+"gathered": 1.0,
+"merely": 1.0,
+"opportunities": 1.0,
+"music": 1.0,
+"variety": 1.0,
+"intelligently": 1.0,
+"spite": 0.0,
+"hate": 0.7222222222222222,
+"even": 0.0,
+"old": 0.14285714285714285,
+"revolving": 1.0,
+"lowest": 1.0,
+"thoroughly": 1.0,
+"memory": 0.0,
+"compensation": 1.0,
+"echoes": 1.0,
+"elementals": 1.0,
+"figure": 0.0,
+"write": 0.0,
+"ones": 1.0,
+"informs": 1.0,
+"founder": 1.0,
+"persistent": 1.0,
+"conflict": 1.0,
+"science": 1.0,
+"bears": 1.0,
+"grasped": 1.0,
+"numbers": 1.0,
+"placed": 1.0,
+"suns": 1.0,
+"partakes": 1.0,
+"keys": 1.0,
+"cathode": 1.0,
+"grecian": 1.0,
+"chess": 1.0,
+"conceptions": 1.0,
+"either": 0.0,
+"safe": 0.0,
+"reconciliation": 1.0,
+"help": 0.0,
+"it": 0.16716417910447762,
+"transmute": 1.0,
+"wills": 1.0,
+"quicksands": 1.0,
+"multiply": 0.0,
+"naming": 1.0,
+"meaning": 0.0,
+"wealth": 1.0,
+"many": 0.04,
+"rooted": 1.0,
+"born": 1.0,
+"chain": 0.0,
+"exhibitions": 1.0,
+"dr": 1.0,
+"changed": 1.0,
+"nevertheless": 1.0,
+"largely": 1.0,
+"reincarnation": 1.0,
+"reproduces": 1.0,
+"enjoyment": 1.0,
+"tosses": 1.0,
+"essence": 0.8,
+"leaps": 1.0,
+"methods": 1.0,
+"further": 0.45,
+"temple": 1.0,
+"slaves": 1.0,
+"points": 1.0,
+"sounded": 1.0,
+"rocks": 1.0,
+"unconsciously": 1.0,
+"easy": 0.0,
+"ideas": 1.0,
+"overcomes": 1.0,
+"there": 0.06711409395973154,
+"stored": 1.0,
+"formation": 1.0,
+"joy": 1.0,
+"twinkling": 1.0,
+"gold": 1.0,
+"are": 1.0,
+"travels": 1.0,
+"losing": 1.0,
+"thoth": 1.0,
+"transforming": 1.0,
+"trunk": 1.0,
+"characteristics": 1.0,
+"brahmans": 1.0,
+"plainly": 1.0,
+"smothered": 1.0,
+"entangled": 1.0,
+"xv": 1.0,
+"evolve": 0.0,
+"plain": 0.0,
+"sacred": 1.0,
+"spot": 1.0,
+"everyday": 1.0,
+"rolled": 1.0,
+"argued": 1.0,
+"appears": 1.0,
+"comparison": 1.0,
+"cage": 1.0,
+"particles": 1.0,
+"than": 0.0,
+"temperament": 1.0,
+"understands": 1.0,
+"materialists": 1.0,
+"aware": 0.0,
+"similar": 0.0,
+"begetting": 1.0,
+"definitions": 1.0,
+"formed": 1.0,
+"available": 0.0,
+"produces": 1.0,
+"corpuscle": 1.0,
+"gist": 1.0,
+"unit": 0.8,
+"laborer": 1.0,
+"practically": 1.0,
+"recording": 1.0,
+"received": 1.0,
+"theologians": 1.0,
+"conquering": 1.0,
+"rains": 1.0,
+"reeds": 1.0,
+"obtaining": 1.0,
+"cottage": 1.0,
+"ocean": 0.0,
+"generating": 1.0,
+"inherited": 1.0,
+"truths": 1.0,
+"links": 1.0,
+"catches": 1.0,
+"firm": 0.0,
+"lessons": 1.0,
+"venerable": 1.0,
+"haphazard": 1.0,
+"board": 0.3333333333333333,
+"sweep": 0.0,
+"involuntary": 1.0,
+"leaves": 1.0,
+"trained": 1.0,
+"japan": 1.0,
+"contemporary": 1.0,
+"still": 0.08823529411764706,
+"moment's": 0.0,
+"follows": 1.0,
+"supposing": 1.0,
+"absorption": 1.0,
+"pursuing": 1.0,
+"substance": 0.375,
+"resolve": 0.0,
+"previous": 1.0,
+"note": 0.08333333333333333,
+"pleasing": 1.0,
+"meditation": 0.6666666666666666,
+"cessation": 1.0,
+"exactly": 1.0,
+"gone": 1.0,
+"proportionately": 1.0,
+"formations": 1.0,
+"outward": 1.0,
+"fortuity": 1.0,
+"inadequate": 1.0,
+"subtle": 0.0,
+"full": 0.0,
+"balancing": 1.0,
+"rate": 0.06666666666666667,
+"opening": 1.0,
+"thinnest": 1.0,
+"long": 0.0,
+"unconscious": 1.0,
+"time": 0.5454545454545454,
+"warnings": 1.0,
+"adepts": 1.0,
+"weakness": 1.0,
+"philosophers": 1.0,
+"sheeplike": 1.0,
+"attention": 0.4444444444444444,
+"surrounding": 1.0,
+"evolved": 1.0,
+"identified": 1.0,
+"outstripped": 1.0,
+"chaotic": 0.0,
+"growing": 1.0,
+"orange": 0.5,
+"projectile": 1.0,
+"grasp": 1.0,
+"according": 1.0,
+"frequent": 0.0,
+"pettiest": 1.0,
+"efficacious": 1.0,
+"antithesis": 1.0,
+"they": 0.06956521739130435,
+"doctrines": 1.0,
+"faint": 0.0,
+"moving": 1.0,
+"thousand": 0.0,
+"particle": 1.0,
+"violates": 1.0,
+"set": 0.0,
+"angels": 1.0,
+"plans": 1.0,
+"occupy": 0.0,
+"bruised": 1.0,
+"frantically": 1.0,
+"offered": 1.0,
+"maintain": 1.0,
+"acquainted": 1.0,
+"unfortunately": 1.0,
+"leads": 1.0,
+"master": 0.48148148148148145,
+"clothes": 1.0,
+"beginning": 0.1111111111111111,
+"striving": 1.0,
+"through": 0.0,
+"child": 1.0,
+"regarding": 1.0,
+"visionary": 1.0,
+"gender": 0.44,
+"anti": 1.0,
+"urged": 1.0,
+"carry": 0.0,
+"al": 1.0,
+"become": 0.0,
+"impulse": 1.0,
+"precisely": 1.0,
+"equal": 0.1111111111111111,
+"polarizes": 1.0,
+"provided": 1.0,
+"depression": 1.0,
+"lustful": 1.0,
+"unrelated": 1.0,
+"age": 1.0,
+"j": 1.0,
+"hermetist": 1.0,
+"noise": 0.5,
+"claimed": 1.0,
+"dare": 0.0,
+"unfitted": 1.0,
+"thing": 0.5443037974683544,
+"spoken": 1.0,
+"suffering": 1.0,
+"differ": 0.6666666666666666,
+"feeling": 0.3125,
+"intelligence": 0.5,
+"earnest": 1.0,
+"instinctively": 1.0,
+"earthworm": 1.0,
+"able": 0.06666666666666667,
+"series": 0.0,
+"descend": 1.0,
+"separate": 1.0,
+"quality": 0.8571428571428571,
+"jewish": 0.0,
+"terminates": 1.0,
+"activity": 1.0,
+"highest": 1.0,
+"hidden": 1.0,
+"inbreathing": 1.0,
+"leading": 1.0,
+"its": 1.0,
+"re": 1.0,
+"temperature": 1.0,
+"inquiry": 0.2857142857142857,
+"sight": 0.0,
+"latin": 0.0,
+"teaching": 1.0,
+"brains": 1.0,
+"mystics": 1.0,
+"acknowledged": 0.0,
+"lands": 1.0,
+"perversion": 1.0,
+"good": 0.55,
+"evil": 0.5555555555555556,
+"reborn": 1.0,
+"unnoticed": 1.0,
+"transmutation": 1.0,
+"prevail": 1.0,
+"allowing": 1.0,
+"depend": 0.0,
+"electron": 1.0,
+"farthest": 1.0,
+"astronomical": 1.0,
+"shade": 0.0,
+"differences": 1.0,
+"induction": 1.0,
+"link": 0.0,
+"materials": 1.0,
+"atom": 1.0,
+"ignore": 0.5,
+"disintegrate": 1.0,
+"must": 0.0,
+"correctness": 1.0,
+"arisen": 1.0,
+"solution": 0.0,
+"ego": 1.0,
+"laid": 1.0,
+"your": 0.0,
+"as": 0.04709141274238227,
+"seclusion": 1.0,
+"poise": 1.0,
+"embodied": 1.0,
+"aspect": 0.16666666666666666,
+"notes": 1.0,
+"proofs": 1.0,
+"lest": 1.0,
+"line": 0.0,
+"warmer": 1.0,
+"designate": 1.0,
+"country": 1.0,
+"motionless": 1.0,
+"domain": 1.0,
+"phantasmagoria": 1.0,
+"hosts": 1.0,
+"relates": 1.0,
+"consists": 1.0,
+"highly": 1.0,
+"axiom": 1.0,
+"live": 0.2857142857142857,
+"led": 1.0,
+"absurdity": 1.0,
+"maxim": 0.0,
+"stragglers": 1.0,
+"ignorance": 1.0,
+"familiarized": 1.0,
+"theory": 0.0,
+"verily": 1.0,
+"interrupted": 1.0,
+"grope": 1.0,
+"shield": 1.0,
+"solving": 1.0,
+"taking": 1.0,
+"digestion": 1.0,
+"following": 1.0,
+"relationship": 0.0,
+"unreal": 1.0,
+"jealousy": 1.0,
+"automaton": 1.0,
+"begins": 1.0,
+"starts": 1.0,
+"field": 0.16666666666666666,
+"physics": 0.6666666666666666,
+"illustrate": 1.0,
+"totally": 1.0,
+"reversed": 1.0,
+"pyramids": 1.0,
+"magic": 0.5,
+"around": 0.0,
+"moments": 1.0,
+"understanding": 1.0,
+"is": 0.9973009446693657,
+"arising": 1.0,
+"closer": 1.0,
+"third": 0.25,
+"inclined": 1.0,
+"creates": 1.0,
+"liberally": 1.0,
+"became": 1.0,
+"grasping": 1.0,
+"start": 1.0,
+"books": 1.0,
+"irreverence": 1.0,
+"peoples": 1.0,
+"virtue": 1.0,
+"like": 0.4117647058823529,
+"considering": 1.0,
+"years": 1.0,
+"weary": 1.0,
+"millions": 1.0,
+"attempts": 1.0,
+"assimilate": 0.0,
+"pair": 0.2857142857142857,
+"weak": 0.0,
+"gases": 1.0,
+"split": 0.0,
+"revolutionized": 1.0,
+"smile": 0.0,
+"helping": 1.0,
+"embodies": 1.0,
+"self": 0.6428571428571429,
+"bring": 0.0,
+"indicating": 1.0,
+"lawlessness": 1.0,
+"anything": 0.3888888888888889,
+"ecstasy": 1.0,
+"magnetism": 1.0,
+"return": 0.18181818181818182,
+"thousands": 1.0,
+"promulgated": 1.0,
+"poor": 0.0,
+"pairs": 1.0,
+"cuckoo": 1.0,
+"every": 0.1875,
+"correspond": 0.0,
+"disentangle": 1.0,
+"motherhood": 1.0,
+"conduct": 1.0,
+"christian": 0.0,
+"north": 1.0,
+"rapidly": 1.0,
+"electrons": 1.0,
+"concepts": 1.0,
+"dying": 1.0,
+"bestowing": 1.0,
+"unto": 1.0,
+"central": 0.0,
+"stated": 1.0,
+"action": 0.26666666666666666,
+"shown": 1.0,
+"scrap": 1.0,
+"degraded": 1.0,
+"pile": 1.0,
+"instructions": 1.0,
+"reached": 1.0,
+"bleeding": 1.0,
+"principally": 1.0,
+"counterbalances": 1.0,
+"affecting": 1.0,
+"faith": 1.0,
+"devote": 1.0,
+"evolving": 1.0,
+"mechanical": 1.0,
+"found": 0.0,
+"plunge": 0.0,
+"masters": 1.0,
+"actions": 1.0,
+"speaks": 1.0,
+"contemplation": 1.0,
+"treatments": 1.0,
+"acquires": 1.0,
+"believe": 0.0,
+"distinctions": 1.0,
+"few": 0.0,
+"reproducing": 1.0,
+"lines": 1.0,
+"ignored": 1.0,
+"proceed": 1.0,
+"sages": 1.0,
+"risen": 1.0,
+"men''": 0.0,
+"spencer's": 0.0,
+"blue": 1.0,
+"conception": 1.0,
+"not": 0.040697674418604654,
+"open": 1.0,
+"magnetic": 0.0,
+"visions": 1.0,
+"tearing": 1.0,
+"sped": 1.0,
+"filled": 1.0,
+"therefrom": 1.0,
+"committed": 1.0,
+"reverently": 1.0,
+"bosom": 1.0,
+"groups": 1.0,
+"expressed": 1.0,
+"saying": 1.0,
+"rays": 1.0,
+"strive": 0.0,
+"example": 0.3333333333333333,
+"resolving": 1.0,
+"distinct": 0.0,
+"book": 0.5,
+"masculine": 1.0,
+"changing": 1.0,
+"ordinary": 0.0,
+"flowing": 1.0,
+"stands": 0.8,
+"mentally": 1.0,
+"mistaken": 1.0,
+"referring": 1.0,
+"astronomy": 1.0,
+"rule": 0.5,
+"operates": 1.0,
+"subtracted": 1.0,
+"proceeds": 1.0,
+"especially": 1.0,
+"1": 0.0,
+"respect": 0.6666666666666666,
+"branches": 1.0,
+"inevitably": 1.0,
+"presumptuous": 1.0,
+"takes": 1.0,
+"nature's": 0.0,
+"abiding": 1.0,
+"defined": 1.0,
+"expressing": 1.0,
+"directions": 1.0,
+"merge": 1.0,
+"ethereal": 1.0,
+"preference": 0.0,
+"neutralizes": 1.0,
+"business": 0.0,
+"accepted": 1.0,
+"inflow": 1.0,
+"foot": 1.0,
+"advancement": 1.0,
+"beings": 1.0,
+"surface": 1.0,
+"sound": 0.0,
+"over": 0.08333333333333333,
+"grosser": 1.0,
+"except": 0.0,
+"included": 1.0,
+"offspring": 0.0,
+"consequent": 1.0,
+"nowhere": 1.0,
+"ideals": 1.0,
+"rounds": 1.0,
+"positions": 1.0,
+"employing": 1.0,
+"wherewith": 1.0,
+"inmost": 1.0,
+"of": 0.006937561942517344,
+"was": 0.044444444444444446,
+"ears": 1.0,
+"definition": 0.0,
+"planets": 1.0,
+"actor": 0.0,
+"heard": 1.0,
+"striven": 1.0,
+"tides": 1.0,
+"isis": 1.0,
+"emanating": 1.0,
+"illuminating": 1.0,
+"firmly": 1.0,
+"unindividualized": 1.0,
+"remain": 0.5,
+"teacher": 1.0,
+"always": 0.06666666666666667,
+"c": 1.0,
+"left": 1.0,
+"mesh": 1.0,
+"inform": 0.0,
+"believing": 1.0,
+"food": 0.0,
+"together": 0.5,
+"torture": 0.0,
+"ignores": 1.0,
+"question": 0.45,
+"seems": 1.0,
+"obstacles": 1.0,
+"active": 0.25,
+"theories": 1.0,
+"analogies": 1.0,
+"endorses": 1.0,
+"pressed": 1.0,
+"xi": 1.0,
+"latest": 1.0,
+"having": 1.0,
+"practice": 0.5,
+"lost": 1.0,
+"fact": 1.0,
+"qualities": 0.8888888888888888,
+"planes": 1.0,
+"kinds": 1.0,
+"movement": 1.0,
+"shutters": 1.0,
+"doctrine": 1.0,
+"ends": 1.0,
+"slight": 1.0,
+"own": 0.11538461538461539,
+"revivals": 1.0,
+"sculptor": 0.6,
+"ad": 1.0,
+"reach": 0.0,
+"examined": 1.0,
+"agreement": 0.2,
+"realizing": 1.0,
+"realization": 1.0,
+"freely": 1.0,
+"revered": 1.0,
+"growl": 1.0,
+"forms": 1.0,
+"minor": 0.0,
+"employ": 0.0,
+"clustering": 1.0,
+"friends": 1.0,
+"story": 0.0,
+"let": 0.0,
+"accomplished": 1.0,
+"combination": 0.6666666666666666,
+"circular": 0.0,
+"outbreathing": 1.0,
+"unseen": 1.0,
+"electrified": 1.0,
+"separated": 1.0,
+"sometimes": 0.0,
+"partake": 1.0,
+"lodged": 1.0,
+"babe": 1.0,
+"argument": 1.0,
+"mystical": 1.0,
+"distortion": 1.0,
+"look": 0.0,
+"you": 0.12195121951219512,
+"treated": 1.0,
+"whatsoever": 1.0,
+"philosopher": 0.6,
+"telepathy": 1.0,
+"gods": 1.0,
+"exists": 1.0,
+"reproduced": 1.0,
+"ask": 0.8,
+"synonymous": 1.0,
+"manifests": 1.0,
+"particularly": 1.0,
+"forthcoming": 1.0,
+"yours": 1.0,
+"jump": 0.0,
+"mode": 1.0,
+"hoarding": 1.0,
+"constantly": 1.0,
+"dimension": 0.5555555555555556,
+"degrading": 1.0,
+"given": 1.0,
+"consequently": 1.0,
+"akin": 1.0,
+"classified": 1.0,
+"wrongly": 1.0,
+"contradictory": 1.0,
+"rightly": 1.0,
+"vibrates": 1.0,
+"corresponding": 1.0,
+"classes": 1.0,
+"molecules": 1.0,
+"extend": 1.0,
+"length": 1.0,
+"mile": 1.0,
+"recesses": 1.0,
+"grossest": 1.0,
+"prostitution": 1.0,
+"foundation": 0.0,
+"decline": 0.5,
+"creating": 1.0,
+"inward": 1.0,
+"examines": 1.0,
+"existent": 1.0,
+"external": 1.0,
+"therewith": 1.0,
+"ties": 1.0,
+"applicable": 1.0,
+"less": 0.5263157894736842,
+"contents": 0.0,
+"name": 0.17647058823529413,
+"beneath": 1.0,
+"womb": 0.5,
+"experiencing": 1.0,
+"occultism": 1.0,
+"god": 0.8333333333333334,
+"our": 0.0,
+"mutually": 1.0,
+"opinions": 1.0,
+"considers": 1.0,
+"heads": 1.0,
+"arouse": 1.0,
+"familiar": 0.0,
+"classify": 1.0,
+"just": 0.05555555555555555,
+"aid": 1.0,
+"vain": 1.0,
+"decade": 1.0,
+"protected": 1.0,
+"orderly": 1.0,
+"yourself": 0.25,
+"applying": 1.0,
+"awaiting": 1.0,
+"themselves": 0.4117647058823529,
+"animal": 0.0,
+"located": 1.0,
+"neutralized": 1.0,
+"else": 0.14285714285714285,
+"entered": 1.0,
+"moods": 1.0,
+"account": 0.0,
+"deliberately": 1.0,
+"imaginings": 1.0,
+"today": 0.3333333333333333,
+"instruct": 0.0,
+"ascending": 1.0,
+"sugar": 1.0,
+"proofreader": 1.0,
+"tenaciously": 1.0,
+"alone": 0.5,
+"general": 0.0,
+"agent": 1.0,
+"ours": 1.0,
+"illustrated": 1.0,
+"tiny": 1.0,
+"coming": 1.0,
+"readers": 1.0,
+"heraclitus": 1.0,
+"etc": 0.6666666666666666,
+"creed": 1.0,
+"mother": 0.5714285714285714,
+"assyria": 1.0,
+"psychologists": 1.0,
+"destroy": 0.0,
+"subsequent": 1.0,
+"belief": 0.0,
+"impossible": 0.5,
+"phenomenal": 1.0,
+"traveled": 1.0,
+"modest": 1.0,
+"second": 0.0,
+"past": 1.0,
+"named": 1.0,
+"events": 1.0,
+"substituting": 1.0,
+"undifferentiated": 1.0,
+"conceive": 0.0,
+"legends": 1.0,
+"frequently": 0.0,
+"supersede": 1.0,
+"simple": 0.0,
+"mire": 1.0,
+"taken": 1.0,
+"consider": 0.0,
+"difficulties": 1.0,
+"correct": 0.375,
+"plant": 0.2857142857142857,
+"circumstances": 1.0,
+"earliest": 1.0,
+"word": 0.11538461538461539,
+"modes": 1.0,
+"incarnations": 1.0,
+"finally": 0.23076923076923078,
+"vice": 0.0,
+"lay": 1.0,
+"tempests": 1.0,
+"real": 0.22727272727272727,
+"soot": 1.0,
+"yes": 1.0,
+"likewise": 1.0,
+"acceptance": 1.0,
+"lose": 0.0,
+"cease": 0.0,
+"dwelt": 1.0,
+"numbered": 1.0,
+"forty": 1.0,
+"psychology": 0.5,
+"class": 0.0,
+"say": 0.16666666666666666,
+"falls": 1.0,
+"existence": 1.0,
+"various": 0.0,
+"distinctively": 1.0,
+"speed": 0.3333333333333333,
+"whence": 1.0,
+"before": 0.10526315789473684,
+"came": 1.0,
+"extremes": 0.8181818181818182,
+"shipwreck": 1.0,
+"examining": 1.0,
+"flight": 1.0,
+"fanciful": 1.0,
+"suggestion": 0.4444444444444444,
+"reconciled": 1.0,
+"creator": 1.0,
+"debt": 1.0,
+"distinguish": 0.0,
+"objective": 1.0,
+"rock": 0.0,
+"reaching": 1.0,
+"attained": 1.0,
+"conflicting": 1.0,
+"asked": 1.0,
+"early": 0.0,
+"gives": 1.0,
+"b": 1.0,
+"checkerboard": 1.0,
+"runs": 1.0,
+"truly": 1.0,
+"while": 0.022222222222222223,
+"created": 1.0,
+"chance": 0.4,
+"comfort": 0.0,
+"that": 0.07524752475247524,
+"seemingly": 1.0,
+"decadence": 1.0,
+"rates": 1.0,
+"thinkers": 1.0,
+"meantime": 1.0,
+"transitory": 1.0,
+"melt": 0.0,
+"grade": 1.0,
+"whereby": 1.0,
+"changeable": 1.0,
+"authorities": 1.0,
+"geometry": 1.0,
+"after": 0.125,
+"interruption": 1.0,
+"easily": 1.0,
+"upheaval": 1.0,
+"find": 0.0,
+"claim": 0.0,
+"caution": 0.0,
+"indwelling": 1.0,
+"why": 0.6,
+"motion": 1.0,
+"suspected": 1.0,
+"extremely": 1.0,
+"production": 0.0,
+"fixed": 1.0,
+"identify": 0.0,
+"single": 0.0,
+"photographing": 1.0,
+"affirming": 1.0,
+"worlds": 1.0,
+"rules": 1.0,
+"tenuous": 1.0,
+"simply": 1.0,
+"interest": 0.0,
+"fool": 1.0,
+"hesitated": 1.0,
+"ability": 0.0,
+"fellows": 1.0,
+"psychical": 1.0,
+"raiment": 1.0,
+"might": 0.0,
+"artist": 1.0,
+"preceding": 1.0,
+"death": 0.7142857142857143,
+"rests": 1.0,
+"key": 0.3333333333333333,
+"necessary": 0.16666666666666666,
+"make": 0.0,
+"phenomena": 1.0,
+"inquiries": 1.0,
+"impression": 1.0,
+"until": 0.0,
+"survival": 1.0,
+"reverence": 1.0,
+"arbitrary": 0.6666666666666666,
+"partook": 1.0,
+"images": 1.0,
+"next": 0.0,
+"perish": 1.0,
+"trend": 0.0,
+"women": 1.0,
+"rapidity": 1.0,
+"rain": 0.5,
+"best": 0.125,
+"semi": 1.0,
+"explaining": 1.0,
+"cycle": 1.0,
+"cherished": 1.0,
+"darkness": 1.0,
+"fount": 1.0,
+"breast": 1.0,
+"shouts": 1.0,
+"take": 0.0,
+"tree": 0.0,
+"chessboard": 1.0,
+"hypnotized": 1.0,
+"road": 0.0,
+"worthy": 0.25,
+"dainties": 1.0,
+"will": 0.19424460431654678,
+"neutralization": 1.0,
+"raising": 1.0,
+"shading": 1.0,
+"egyptians": 1.0,
+"did": 1.0,
+"stumbles": 1.0,
+"outside": 0.0,
+"apply": 0.0,
+"solve": 0.0,
+"subtract": 0.0,
+"vision": 0.0,
+"thrice": 1.0,
+"dwells": 1.0,
+"meant": 1.0,
+"personality": 1.0,
+"transcendental": 1.0,
+"manage": 0.0,
+"mistake": 0.0,
+"design": 0.0,
+"eyes": 1.0,
+"coal": 1.0,
+"forcibly": 1.0,
+"reported": 1.0,
+"difficulty": 1.0,
+"any": 0.02702702702702703,
+"letting": 1.0,
+"display": 0.0,
+"conclusively": 1.0,
+"counterbalance": 1.0,
+"obtained": 1.0,
+"obey": 0.0,
+"perceive": 1.0,
+"consequence": 1.0,
+"connection": 0.25,
+"customary": 0.0,
+"phases": 1.0,
+"stones": 1.0,
+"causeth": 1.0,
+"identical": 1.0,
+"enable": 1.0,
+"practical": 0.0,
+"transformed": 1.0,
+"combinations": 1.0,
+"draw": 1.0,
+"corroborates": 1.0,
+"high": 0.3888888888888889,
+"height": 1.0,
+"returning": 1.0,
+"swine": 1.0,
+"workings": 1.0,
+"standard": 0.4,
+"raises": 1.0,
+"processional": 1.0,
+"none": 0.0,
+"based": 1.0,
+"sharpness": 1.0,
+"last": 1.0,
+"orders": 1.0,
+"resting": 1.0,
+"teachings": 1.0,
+"see": 0.09090909090909091,
+"journey": 1.0,
+"stages": 1.0,
+"destruction": 1.0,
+"confusion": 0.0,
+"seeks": 1.0,
+"attendant": 1.0,
+"measurement": 0.5,
+"movers": 1.0,
+"ix": 1.0,
+"motions": 1.0,
+"escaped": 1.0,
+"hermetists": 1.0,
+"philosophies": 1.0,
+"run": 0.0,
+"patience": 0.0,
+"practitioners": 1.0,
+"realizes": 1.0,
+"hierarchy": 0.0,
+"senses": 1.0,
+"purpose": 0.1111111111111111,
+"lodges": 1.0,
+"metaphysics": 1.0,
+"imprisoned": 1.0,
+"mentalism": 1.0,
+"essential": 0.0,
+"intends": 1.0,
+"physical": 0.15151515151515152,
+"religions": 1.0,
+"corresponds": 1.0,
+"medium": 0.0,
+"if": 0.0,
+"2": 0.0,
+"lowering": 1.0,
+"animate": 0.0,
+"ecclesiastical": 1.0,
+"steps": 1.0,
+"attains": 1.0,
+"cycles": 1.0,
+"scientist": 1.0,
+"nothing": 0.3188405797101449,
+"governments": 1.0,
+"produce": 0.16666666666666666,
+"tell": 0.0,
+"free": 0.0,
+"loss": 0.0,
+"operating": 1.0,
+"discloses": 1.0,
+"divinities": 1.0,
+"traditions": 1.0,
+"we": 0.03879310344827586,
+"sparrows": 1.0,
+"side": 0.0,
+"far": 0.16129032258064516,
+"fixity": 1.0,
+"insisting": 1.0,
+"unison": 1.0,
+"piercing": 1.0,
+"laying": 1.0,
+"dissolve": 1.0,
+"pages": 1.0,
+"lower": 1.0,
+"enables": 1.0,
+"penny": 0.0,
+"times": 1.0,
+"inherent": 1.0,
+"universal": 0.12903225806451613,
+"running": 1.0,
+"result": 0.0,
+"father": 1.0,
+"centre": 0.5,
+"fatherless": 1.0,
+"carried": 1.0,
+"rocked": 1.0,
+"truth": 0.27419354838709675,
+"added": 1.0,
+"attainment": 1.0,
+"notably": 1.0,
+"reads": 1.0,
+"explore": 1.0,
+"affected": 1.0,
+"transcends": 1.0,
+"impressed": 1.0,
+"drama": 0.0,
+"becoming": 1.0,
+"disappears": 1.0,
+"compactly": 1.0,
+"fatherhood": 1.0,
+"color": 1.0,
+"hundred": 0.0,
+"volition": 1.0,
+"thinking": 1.0,
+"spiritual": 1.0,
+"secondly": 1.0,
+"inventor": 1.0,
+"down": 0.2,
+"lived": 1.0,
+"indigo": 1.0,
+"mention": 0.0,
+"influences": 1.0,
+"first": 0.05,
+"studied": 1.0,
+"melancholy": 1.0,
+"below": 1.0,
+"grand": 0.0,
+"medea": 1.0,
+"usually": 0.0,
+"explanation": 1.0,
+"day": 0.8333333333333334,
+"accordance": 1.0,
+"triumph": 1.0,
+"acknowledging": 1.0,
+"otherwise": 0.14285714285714285,
+"brethren": 1.0,
+"existing": 1.0,
+"playing": 1.0,
+"infallible": 1.0,
+"presses": 1.0,
+"toward": 1.0,
+"changes": 1.0,
+"title": 1.0,
+"altogether": 1.0,
+"finest": 1.0,
+"eternal": 0.2857142857142857,
+"mystic": 1.0,
+"iv": 1.0,
+"resolved": 1.0,
+"commit": 1.0,
+"give": 0.0,
+"speculation": 1.0,
+"subdivisions": 1.0,
+"imperfect": 1.0,
+"sparrow": 1.0,
+"roots": 1.0,
+"ions": 0.8,
+"brighter": 1.0,
+"expended": 1.0,
+"because": 0.11764705882352941,
+"possessing": 1.0,
+"continuously": 1.0,
+"flow": 0.5833333333333334,
+"equally": 1.0,
+"untrue": 1.0,
+"accomplish": 0.0,
+"harmonies": 1.0,
+"speck": 1.0,
+"displays": 1.0,
+"gradually": 1.0,
+"regard": 1.0,
+"witnesses": 1.0,
+"inasmuch": 1.0,
+"scorn": 1.0,
+"demonstration": 1.0,
+"illustration": 0.9285714285714286,
+"matter": 0.43609022556390975,
+"intents": 1.0,
+"examination": 0.0,
+"lead": 0.0,
+"bound": 1.0,
+"solely": 1.0,
+"often": 0.0,
+"such": 0.06349206349206349,
+"broken": 1.0,
+"assistance": 1.0,
+"service": 0.0,
+"writing": 1.0,
+"opposed": 1.0,
+"fast": 0.0,
+"materialism": 1.0,
+"church": 0.0,
+"ourselves": 0.8,
+"thereupon": 1.0,
+"breadth": 1.0,
+"principle": 0.15021459227467812,
+"although": 0.0,
+"aeon": 1.0,
+"withdraws": 1.0,
+"unites": 1.0,
+"top": 1.0,
+"table": 1.0,
+"yield": 0.0,
+"confine": 1.0,
+"traveling": 1.0,
+"extent": 1.0,
+"capacity": 1.0,
+"molecular": 1.0,
+"summer": 0.0,
+"follow": 0.2631578947368421,
+"couple": 1.0,
+"used": 1.0,
+"wise": 0.45454545454545453,
+"animals": 1.0,
+"stop": 0.0,
+"lapse": 1.0,
+"passing": 1.0,
+"tools": 1.0,
+"knowable": 1.0,
+"new": 0.19047619047619047,
+"kill": 0.3333333333333333,
+"phenomenon": 0.5,
+"air": 0.5,
+"polarization": 1.0,
+"their": 0.0,
+"owe": 0.0,
+"content": 0.0,
+"escape": 0.11764705882352941,
+"examples": 1.0,
+"imminent": 1.0,
+"crystallized": 1.0,
+"public": 0.0,
+"due": 0.0,
+"non": 1.0,
+"subjects": 1.0,
+"incarnation": 1.0,
+"daring": 1.0,
+"styled": 1.0,
+"lowly": 1.0,
+"constantine": 1.0,
+"peaceful": 0.0,
+"thinker": 1.0,
+"terrible": 0.0,
+"be": 0.052830188679245285,
+"explain": 0.0,
+"generally": 1.0,
+"directs": 1.0,
+"fairly": 1.0,
+"tried": 1.0,
+"revolt": 1.0,
+"sense": 0.5555555555555556,
+"world's": 0.0,
+"when": 0.05263157894736842,
+"nature": 0.5324675324675324,
+"illustrations": 1.0,
+"wishes": 1.0,
+"exercises": 1.0,
+"limit": 1.0,
+"influenced": 1.0,
+"difficult": 0.0,
+"express": 0.0,
+"labyrinth": 1.0,
+"traverse": 1.0,
+"circling": 1.0,
+"relativity": 1.0,
+"recent": 1.0,
+"tendencies": 1.0,
+"desired": 1.0,
+"affirmations": 1.0,
+"arises": 1.0,
+"immanent": 1.0,
+"building": 0.0,
+"happening": 1.0,
+"cases": 1.0,
+"reprehensible": 1.0,
+"voluntary": 1.0,
+"lesser": 1.0,
+"practiced": 1.0,
+"falling": 1.0,
+"comprehensive": 1.0,
+"enunciated": 1.0,
+"tempted": 1.0
+}
+}

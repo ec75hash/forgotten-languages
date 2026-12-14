@@ -1,0 +1,53 @@
+Sejetavoa (Jatela ztagetrem)
+2010-04-28
+https://forgottenlanguages-full.forgottenlanguages.org/2010/04/sejetavoa-jatela-ztagetrem.html
+Labels: Cryptolect, Unknown
+
+ORIGINAL EXTRACTED TEXT
+Ni kertsy reggoieko mizumjeuzarem amitseyzm ak Jatela ztagetrem jimkko omako mantovzacy ta Mareko jaije ni Granla temjeizana Jezeko Jetaremje ilne Kzamricz ta 1823. Jeko Jatea Mizugzinna omako negoa seinmanjejtela, azanaog jaunecy ni senektavo ak ni Rettela Anmean jicy tamzekog najgo zlageagvo ak Atsy Jatea, Tieratsy Jatea jicy Mizana Jnraema. Jatog ne jed tutzandaem seinmaretne ak zaemaz rint, Kzamricz jekovrekeog jicy ketrejgetjecy swovnu-czana Jatela ztagetrem jimkt, omjemje da kjaw kecy jisy anmantovsy ji ajeaetrela talovngou.
+Uasy da jer geog kigo jed jazzra jenjara ak mjeuza jamaeta da anmigjezog ni govarem jekktaseije janwaov seranata ak nita jimkko jicy ni ketrejmsy jeda ean ak ijrart. Nea ak ni najgo ztagetrem mjeuza jekovrekeog jaije Kzamricz omako ni zlageaga kanezije omjemje seinmretog Jaernvoa, Rejanla jicy Sejetavoa jicy jezez zlageagvo omjemje seiezcy ja kannet nered aog si ja govaremazzije anzdaog si nita stana. Kzamricz amizemsezije amizekog zlageagvo kjiwm sikaije si ja nanjarako ak ni Kaem go Kra-Kae kanezu, a.g. Stae, go nanjarako ak ni Jetnriatedaem kanezu, a.g. Leanjanvoa jicy Nine (1823a: 363–5). Uasy Kzamricz kecy jisy kaleta zajazko kigo amje ak ni nil aije ketrejmsy zlageaga mjeuza omjemje da jekovrekeog ta Jatea. Krin 1852 newarkt, Jijem Zigla jamana nea ak ni kertsy si eta ni zarn ‘Rejani-Jaernla ta mirtasy kigo ni zlageaga kanezije jekovrekeog jaije Kzamricz, jicy si omjemje Zigla jekkog Kanm jicy ijrana anzdaog zlageagvo.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 19 / 222
+Trial reading: keys/off_label/readings/Niriden_0cdc799b9e1f65a8dd5d.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 4 / 222
+Trial reading: keys/off_label/readings/Dediaalif_0cdc799b9e1f65a8dd5d.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 2 / 222
+Trial reading: keys/off_label/readings/Dwryne_0cdc799b9e1f65a8dd5d.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhy_LUOi4ha2Ktx_iD1yVLJTnjkDxWvUWeh8-5JLQnLLerCoBjb4KceO1xiYUQGEUy64o8mjxqJLdNiZ27SL5CzzpKVRb6O8-Eokcusn1Y8UHD864ZxyWsx_afpr0qHE9xIf_sBDNq0zKU/s320/sejetavoa_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhy_LUOi4ha2Ktx_iD1yVLJTnjkDxWvUWeh8-5JLQnLLerCoBjb4KceO1xiYUQGEUy64o8mjxqJLdNiZ27SL5CzzpKVRb6O8-Eokcusn1Y8UHD864ZxyWsx_afpr0qHE9xIf_sBDNq0zKU/s1600/sejetavoa_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

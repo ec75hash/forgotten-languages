@@ -1,0 +1,67 @@
+Te inkig sysnig
+2011-11-26
+https://forgottenlanguages-full.forgottenlanguages.org/2011/11/te-inkig-sysnig.html
+Labels: Niriden
+
+ORIGINAL EXTRACTED TEXT
+Ud vadur auserier enmym wid til i flud til komidan vadur. Zi ininnid cyuy zi tinsaboask, id provt ut ud kralo-fedik. I kralo-fedik tisysnud nalsig ald krymys op i tinsaboask, id duadursatid gigyr ud cykon edin, le i rimae tisysnud inkig, id kyfyld neet aldun. 
+I dyflud aff i sysnig vunidad velfag zi gida neet korin, id dant enrwygad til dasysn na zi. Ynn zi tinri, zi tilo tisysnud til led. Gigyr i dyflud dant enrwygad, ynir og tisysnud til led ynn zi agesy i yrik id i kralo-fedik cyffenig: 
+Ynnitsi, Ynnitsi, O cyulili Vag. Myeafyn gydw os, myeafyn gydw os, ur sang wel du myeafyn gydw ri? 
+Len i dyflud dant enrwygad id enrwygad, tysik alnir altdu dant i esa sysnig. 
+Aff rydi alnir wid aldelvir, id ynn alnir fonin i esa sysnig inkig, alnir tilo tisysnud til led; id ie yma ledd tysik nakt, ynn i kralo- fedik wid paka til i vadur; id ymys ie alrir niah doenin inkig, ie enda inkig ail.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+Popular Tales from the Norse; original kind: checked; original source id: pg:8933
+Original evidence: {"wp": 129, "c": 0.9881, "sh": 0.79, "n": null}
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Niriden; known tokens 163 / 166
+Provenance: keys/Niriden/readings.json
+Reading file: keys/Niriden/2011_11_te-inkig-sysnig_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 38 / 166
+Trial reading: keys/off_label/readings/Dediaalif_c1568eac2de9df6e949b.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 28 / 166
+Trial reading: keys/off_label/readings/Dwryne_c1568eac2de9df6e949b.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Lolóma, or two years in cannibal-land: A story of old Fiji", "source_url": "https://www.gutenberg.org/ebooks/61740", "mode": "omit_a_an:raw", "aligned_word_pairs": 48, "consistency": 0.3125, "known_test_tokens": 9, "correct_known_test": 1, "evidence_file": "bulk/evidence/494b9133b0a76d528da78c6f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:61740", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Lolóma, or two years in cannibal-land: A story of old Fiji", "source_url": "https://www.gutenberg.org/ebooks/61740", "mode": "omit_a_an:hy", "aligned_word_pairs": 48, "consistency": 0.3125, "known_test_tokens": 9, "correct_known_test": 1, "evidence_file": "bulk/evidence/401848a460eaee88a4adcf83.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:61740", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Old Indian trails", "source_url": "https://www.gutenberg.org/ebooks/68074", "mode": "raw", "aligned_word_pairs": 54, "consistency": 0.4118, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/3f786ff8e78c88abf352ceb4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68074", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Old Indian trails", "source_url": "https://www.gutenberg.org/ebooks/68074", "mode": "hy", "aligned_word_pairs": 54, "consistency": 0.4118, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/785388e8cdb4404dd5bef233.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68074", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Paradisi in sole paradisus terrestris, or, A garden of all sorts of pleasant flowers which our English ayre will permitt to be noursed vp a kitchen garden of all manner of herbes, rootes & fruites for meate or sauce vsed with vs, and, an orchard of all sorte of fruitbearing trees and shrubbes fit for our land, together with the right orderinge, planting & preseruing of them and their vses & vertues", "source_url": "https://www.gutenberg.org/ebooks/69425", "mode": "raw", "aligned_word_pairs": 51, "consistency": 0.4118, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/d4ec49f9d19b28c2a833add5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69425", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Paradisi in sole paradisus terrestris, or, A garden of all sorts of pleasant flowers which our English ayre will permitt to be noursed vp a kitchen garden of all manner of herbes, rootes & fruites for meate or sauce vsed with vs, and, an orchard of all sorte of fruitbearing trees and shrubbes fit for our land, together with the right orderinge, planting & preseruing of them and their vses & vertues", "source_url": "https://www.gutenberg.org/ebooks/69425", "mode": "hy", "aligned_word_pairs": 51, "consistency": 0.4118, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/1b453a6885461b5ddeabca3d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69425", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Ross's Adventures of the first settlers on the Oregon or Columbia River, 1810-1813", "source_url": "https://www.gutenberg.org/ebooks/73930", "mode": "omit_a_an:raw", "aligned_word_pairs": 48, "consistency": 0.3333, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/5faf8021dfeae5f415647e21.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73930", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Life of a Pioneer: Being the Autobiography of James S. Brown", "source_url": "https://www.gutenberg.org/ebooks/54331", "mode": "raw", "aligned_word_pairs": 46, "consistency": 0.4, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/de21e3672457dc1a7c488405.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:54331", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Life of a Pioneer: Being the Autobiography of James S. Brown", "source_url": "https://www.gutenberg.org/ebooks/54331", "mode": "of", "aligned_word_pairs": 46, "consistency": 0.4, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/e80c0abfa089b7399288afab.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:54331", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "raw", "aligned_word_pairs": 129, "consistency": 0.9881, "known_test_tokens": 39, "correct_known_test": 37, "evidence_file": "bulk/early_donors/82bc451306bef7f819bb1db2.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "omit_a_an:raw", "aligned_word_pairs": 104, "consistency": 0.9855, "known_test_tokens": 34, "correct_known_test": 33, "evidence_file": "bulk/early_donors/78494304f4acb889c49b868a.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "hy", "aligned_word_pairs": 103, "consistency": 0.9846, "known_test_tokens": 25, "correct_known_test": 21, "evidence_file": "bulk/early_donors/a0b224daec8b0d8bdf26183a.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "ofhy", "aligned_word_pairs": 57, "consistency": 0.9688, "known_test_tokens": 10, "correct_known_test": 10, "evidence_file": "bulk/early_donors/117bab46759fb9452d3efed5.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "omit_a_an:hy", "aligned_word_pairs": 57, "consistency": 0.9688, "known_test_tokens": 10, "correct_known_test": 10, "evidence_file": "bulk/early_donors/e483ea4d401d707654af89a8.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "of", "aligned_word_pairs": 48, "consistency": 0.9615, "known_test_tokens": 9, "correct_known_test": 9, "evidence_file": "bulk/early_donors/1c014e07ed63b5585e20990e.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

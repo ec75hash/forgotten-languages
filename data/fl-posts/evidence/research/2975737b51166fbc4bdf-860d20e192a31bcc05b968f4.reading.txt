@@ -1,0 +1,132 @@
+Şudi darşaitir ńi aydċaimir
+https://forgottenlanguages-full.forgottenlanguages.org/2020/09/sudi-darsaitir-ni-aydcaimir.html
+STATUS: multi_anchor_source_match
+SOURCE: christisis
+
+
+Machine source attribution and provisional word mappings; original/source differences require review. This is not a fully reviewed translation.
+
+PARAGRAPH 4 — unresolved_alignment
+ORIGINAL: Şudi tarseašiš şoaš şudi tarseašiš diši lyrfuath zirşeiudšo 
+ńuş išçaimişir. Şudi çuyadai sadçusiš ńi tirńiudiš 
+ištethšu fadšeiš laršim danthaigandai dīr şudi zirşeimişiš 
+ńiş athfaiçir aše rasmit mifrianšu laršim ńiş lyrbeaniš ńi 
+tawyniš zirşeimişiš. Zirjeişu ńadi zirşeimişiš, šabeiayl, 
+garhatiš ċaiš şudi fammūdiš zirraiz tartuyašu şudi zadçamiš, 
+kadthaińiš. Şudi athfaiçir zirşeiudši şudi širmuniziš ńi 
+kadthaińiš, şudi farnūdiš aše rassaīmiš ńi ńadi fartardai 
+ċaş aynfaeddiš şonu şudi debseathiš ńi karnaiziš.
+SOURCE CANDIDATE: the sun as the sun was never worshipped by the inthe christian religion of to day is far itiates of egypt more complicated than the worship of the egyptians and really partakes more of the nature of symbol worship we all worship seek hunger for the force which sustains the universe life the egyptians worshipped the source of life the giver and receiver of all good from the birth to the death of man
+LITERAL GLOSS (unknowns in brackets): the [tarseasis] as the [tarseasis] [disi] [lyrfuath] [zirseiudso] [nus] [iscaimisir] the [cuyadai] [sadcusis] of [tirniudis] is [fadseis] [larsim] [danthaigandai] [dir] the worship [nis] egyptians [ase] [rasmit] [mifriansu] [larsim] [nis] nature of symbol worship we all worship seek hunger for the force which sustains the universe [kadthainis] the egyptians worshipped the source of [kadthainis] the [farnudis] [ase] [rassaimis] of all [fartardai] [cas] [aynfaeddis] [sonu] the [debseathis] of [karnaizis]
+
+PARAGRAPH 5 — unresolved_alignment
+ORIGINAL: Tirmaimişdi ištethšu lyrhuab denreamdai ċa didi lyrşuńdai 
+zirşeimişiš ńi tirńiudiš. Ńoe zirjeişu zirşiath dišhei laršim 
+ċaiš şudi tarhiduniš, zirjeişu zirşiath tirçāth ċeiru deir 
+lyrtha şonu zirşeimiş tirmaimişdi širmuniziš, ńoe şonu faigan 
+aše denlewyn išthišu şa gantiyau.
+SOURCE CANDIDATE: is this different from any other worship of to day but we would do more for the student we would teach him not only to worship this source but to find and develop it within himself
+LITERAL GLOSS (unknowns in brackets): this is [lyrhuab] [denreamdai] [ca] [didi] [lyrsundai] worship of [tirniudis] but we [zirsiath] [dishei] [larsim] for the [tarhidunis] we [zirsiath] [tircath] him not only [sonu] [zirseimis] this source but [sonu] [faigan] [ase] [denlewyn] it [sa] himself
+
+PARAGRAPH 6 — source_aligned_candidate
+ORIGINAL: Zirjeişu zirşiath šaraedd 
+ċeiru da şonu denlewyn tirmaimişdi fammūdiš širhaiš tirjuniz eńu 
+deir lyrtha ċe kadfeiayl išthišu ńoe karċaiayn alziaid aydšeir 
+alçaiċdai şonu zadseid išthišu. Zirnuth zirjeişu dišheiur 
+tirmaimişdi zirjeişu tirçāthur ċeiru lyrhuabdi fadlaidirdai 
+lyrċeīme athredai sadçusiš. Zirjeişu tirçāthur ċeiru adi 
+thadiriš ńi kaianiš, aše tirmaimişdi ċe karmākh ċeiru saddadai. 
+Išthišu ċe karmākh ċeiru adi mirgitiš, aše išthišu ċe karmākh 
+ċeiru adi sartaińiš, ċaiš zirnuth ńadi tirlinişir ńiş 
+dišċińdai kadthaińiš ganmeiaynur mifseīddšo aydgām tirmaimişdi 
+tirlimiziš saddezšu şa ċeiru, išthišu ištethšu tirkur farşiayn, 
+ńu fadšeiš, dīr didi širhaiš barkatšo sartaīthiš ńi 
+dišċińdai keaynir.
+SOURCE CANDIDATE: we would show him how to develop this force so that he not only will know it but may also be able to use it when we do this we teach him no external or arbitrary religion we teach him a system of living and this will make him religious it will make him a philosopher and it will make him a scientist for when all things of the earth life have passed away this thing remains with him it is therefore greater by far than any so called science of earth men
+LITERAL GLOSS (unknowns in brackets): we [zirsiath] [saraedd] him [da] [sonu] [denlewyn] this force [sirhais] [tirjuniz] he not only will know it but [karcaiayn] also [aydseir] [alcaicdai] [sonu] use it when we do this we teach him no external or arbitrary [sadcusis] we teach him a system of living [ase] this will make him religious it will make him a philosopher [ase] it will make him a scientist for when all [tirlinisir] [nis] [discindai] [kadthainis] [ganmeiaynur] [mifseiddso] [aydgam] this [tirlimizis] [saddezsu] [sa] him it is [tirkur] [farsiayn] in [fadseis] [dir] [didi] [sirhais] [barkatso] philosophy of [discindai] [keaynir]
+
+PARAGRAPH 7 — unresolved_alignment
+ORIGINAL: Kadfeiayl tirjuniz garnāċ şitu šabeiaylur kadthaińiš lyrċeīme 
+tarnaiš lyrċeīme sadçusiš, zirjeişu farnunur kadthaińiš, ċaiš 
+zirjeişu karċaiayn aydńual darşaitir ńi aydċaimir.
+SOURCE CANDIDATE: it life 37 is it success is it re ligion we give life for we may become creators of beings
+LITERAL GLOSS (unknowns in brackets): know [tirjuniz] [garnac] [situ] [sabeiaylur] [kadthainis] or success or [sadcusis] we [farnunur] [kadthainis] for we [karcaiayn] [aydnual] [darsaitir] of [aydcaimir]
+
+PARAGRAPH 8 — unresolved_alignment
+ORIGINAL: Zirjeişu tartuiddai kadthaińiš, aydńiaċ zirjeişu fadthairur išthišu. 
+Zirjeişu darzayaur išthišu, tirma ċaiš išthišu, aše targeth 
+ċaiš išthišu ċaiš māċu. Tirmaimişdi daitag kadthaińiš, şudi 
+fammūdiš tirjuniz farkaċšu išthišu aše farrašu išthišu, 
+zirjeişu barkanişur farńeniš, şudi zadçaihdai kadthaińiš.
+SOURCE CANDIDATE: we sustain life because we feed we crave thirst for it it and strive for it for ourselves it this immortal life the force that generates it and gives it we call god the uni versal
+LITERAL GLOSS (unknowns in brackets): we [tartuiddai] [kadthainis] [aydniac] we [fadthairur] it we [darzayaur] it [tirma] for it [ase] [targeth] for it for [macu] this immortal [kadthainis] the force [tirjuniz] [farkacsu] it [ase] [farrasu] it we [barkanisur] [farnenis] the [zadcaihdai] [kadthainis]
+
+PARAGRAPH 9 — source_aligned_candidate
+ORIGINAL: Şudi zadçaihdai kadthaińiš aydńiatši dištidundai ńuş guabiš. 
+Zirjeişu ċe deir lyrtha aydċewyn ńu išthišu, ńoe zirjeişu ċe 
+kadfeiayl išthišu, yartez išthišu, zadseid išthišu. Kadthaińiš, 
+zirthautiš, sartaīthiš, mirguaniš aše sadçusiš ċūr ńadi şaş 
+širmeińiš ńi karnaiziš. Şudi širmeińiš ištethšu şudi 
+famsuçiš, şudi kadthaińiš farnūdiš. Şudi širmeińiš ištethšu 
+şudi nemiziš aše fammūdiš ńi kadthaińiš. Şudi yarfithdai 
+karnaiziš, şudi tarnāldai karnaiziš, şudi saddadai karnaiziš, 
+şudi sartaindai karnaiziš, larşuš kadfeiayl u miffuyedai 
+širmeińiš, aše eńu larşuš rasši u neudir aše kadfeiayl da 
+şonu zadseid tirkaċu.
+SOURCE CANDIDATE: the new time call it christisis because we will not only believe in it but we will know it understand it use it wisdom science philosophy and religion are all within the soul of man the soul is the fountain the life life the soul is the power and force of life the true giver man the successful man the religious man the scientific man must know his own soul and he must recognize its powers and know how to use them
+LITERAL GLOSS (unknowns in brackets): the [zadcaihdai] [kadthainis] [aydniatsi] [distidundai] [nus] because we will not only believe in it but we will know it understand it use it [kadthainis] science philosophy and [ase] [sadcusis] all all [sas] soul of [karnaizis] the soul is the [famsucis] the [kadthainis] [farnudis] the soul is the [nemizis] [ase] force of [kadthainis] the [yarfithdai] [karnaizis] the [tarnaldai] [karnaizis] the religious [karnaizis] the [sartaindai] [karnaizis] [larsus] know his [miffuyedai] soul [ase] he [larsus] [rassi] his [neudir] [ase] know [da] [sonu] use [tirkacu]
+
+PARAGRAPH 10 — unresolved_alignment
+ORIGINAL: Şudi tarhiduniš dišjaithšu deir nieyth gantiyau, lyrkae famfeith u 
+zirthautiš aše kadfeišiš dāš şudi aynjayaiš, daitag fadmunir ńi 
+şudi nurkuçiš, šaçeieddiš šabeil karheċ zirşaiaidiš. Eńu 
+kadfetšu aydşid dīr tirjuniz, ċaiš eńu ištethšu kaian karheċ 
+şudi kadthaińiš ńiş farkaud karheċ aydċailiš.
+SOURCE CANDIDATE: the universal ocean as there are differentiated classes of thought on these subjects god contains only the positive true everlasting thoughts for he is the creator the earth his spouse contains all
+LITERAL GLOSS (unknowns in brackets): the [tarhidunis] [disjaithsu] not [nieyth] himself [lyrkae] [famfeith] his science [ase] [kadfeisis] [das] the [aynjayais] immortal [fadmunir] of the [nurkucis] [saceieddis] [sabeil] [karhec] [zirsaiaidis] he [kadfetsu] [aydsid] [dir] [tirjuniz] for he is [kaian] [karhec] the [kadthainis] [nis] [farkaud] [karhec] [aydcailis]
+
+PARAGRAPH 11 — unresolved_alignment
+ORIGINAL: Ńuş zirzeieddiš ńi lyrsaian karheċ gannuthiš, tarnaiš, mifteiddiš ńi lardueyliš, 
+lyrċeīme zirneir şitu šabeiaylur, ńadi tirlauddi tirlinişir 
+larşuš aydšeir theidšo ńi darfīš, ċaiš şudi tarhiduniš 
+larşuš sadfāth tirjuniz şudi zadun sarmeimizdai kadlīthiš tirjuniz 
+karmaialšu ċaiš tarnaiš ńu u çuššo fadziriš, ċeiš alziaid 
+farnun ċeiru gannuthiš, išthišu ċeiš farnun ċeiru gankeyaiš aše 
+mifteiddiš ńi lardueyliš, aše išthišu ištethšu aynšuymšo şonu 
+aydšeir u sadçusiš ńuş yarfithdai šafāyliš. Ńadi tirlauddi 
+tirlinişir ċūr şed ašu sarmeimizdai tirlimiziš.
+SOURCE CANDIDATE: the work of obtaining health success peace of mind or whatever you seek all these things must be taken into consideration for the student must remember that the very same law that makes for success in his chosen field can also give him health it can give him harmony and peace of mind and it is bound to be his religion in the true sense all these things are one and the
+LITERAL GLOSS (unknowns in brackets): [nus] work of [lyrsaian] [karhec] health success peace of mind or [zirneir] [situ] [sabeiaylur] all [tirlauddi] [tirlinisir] [larsus] [aydseir] [theidso] of [darfis] for the [tarhidunis] [larsus] [sadfath] [tirjuniz] the [zadun] [sarmeimizdai] [kadlithis] [tirjuniz] makes for success in his chosen field can also give him health it can give him harmony [ase] peace of mind [ase] it is [aynsuymso] [sonu] [aydseir] his [sadcusis] [nus] [yarfithdai] [safaylis] all [tirlauddi] [tirlinisir] all [sed] [asu] [sarmeimizdai] [tirlimizis]
+
+PARAGRAPH 12 — source_aligned_candidate
+ORIGINAL: Şudi tarhiduniš kadneieyššu şonu yartez şudi nemiziš ńi u 
+lardueyliš, tirkeid eńu kadneieyššu da şonu zadseid u lardueyliš 
+ńuş denliatiš ńi tirjuniz gantheieyth aše farşiayn nemiziš şa 
+gantiyau, şudi širmeińiš, şudi daitag mifreċiš ńi u lyrbeaniš. 
+Aše şoaš eńu algeiamšu tirmaimişdi zirzeieddiš, garraiċiš 
+ištethšu şudi sadsesiš, aše tirmaimişdi ištethšu şudi 
+farşeuddai nemiziš tirjunizdi ċe eyšjiab ċeiru şonu lyrsaç ńadi 
+tirlinişir lyrçeuddai.
+SOURCE CANDIDATE: the student learns to understand the power of his mind then he learns how to use his mind in the development of that higher and greater power within himself the soul the immortal part of his nature and as he accomplishes this work illumination is the result and this is the great power that will enable him to obtain all things needful
+LITERAL GLOSS (unknowns in brackets): the [tarhidunis] [kadneieyssu] [sonu] understand the [nemizis] of his mind [tirkeid] he [kadneieyssu] [da] [sonu] use his mind [nus] [denliatis] of [tirjuniz] [gantheieyth] [ase] [farsiayn] [nemizis] [sa] himself the soul the immortal part of his nature [ase] as he accomplishes this work illumination is the result [ase] this is the great [nemizis] [tirjunizdi] will [eysjiab] him [sonu] [lyrsac] all [tirlinisir] [lyrceuddai]
+
+PARAGRAPH 13 — unresolved_alignment
+ORIGINAL: Fartun şudi sadsesiš ńi tarnaim adi tuatiš 
+aydńuçšu gandīš: ašu farşeuddai tirlimiziš şonu dišhei 
+ištethšu şonu eyšċuç sadşaiyedai gandithir ńuş tirmeiuddai 
+zirşaiaidiš. Išthišu dišjaithšu deir sadlaz adi karçuatdai 
+tirseyeiš şonu eyšċuç sadşaiyedai gandithir: deir fadraiš 
+sadşaiyedai gandithir ńi tirmeiudiš.
+SOURCE CANDIDATE: gradually the result of such a training becomes habit and the great thing to do is to establish right habits in the 38 chjiistlsls christisis 39 thought world it does not require a long time to estab lish right habits not even right habits of thought
+LITERAL GLOSS (unknowns in brackets): [fartun] the result of [tarnaim] a [tuatis] [aydnucsu] [gandis] [asu] great [tirlimizis] [sonu] [dishei] is [sonu] [eyscuc] [sadsaiyedai] [gandithir] [nus] [tirmeiuddai] [zirsaiaidis] it [disjaithsu] not [sadlaz] a [karcuatdai] [tirseyeis] [sonu] [eyscuc] [sadsaiyedai] [gandithir] not [fadrais] [sadsaiyedai] [gandithir] of [tirmeiudis]
+
+PARAGRAPH 14 — unresolved_alignment
+ORIGINAL: Zirnuth darseieythdai 
+tirmeiudiš aydbeiš ištethšu eyšċudšo tirkeid sadşaiyedai 
+tirluiš aše darfeaċ sadşaiyedai barçeganiš ńi beiaidiš 
+aydńualšo gandudai aše karnaiziš barçeišu adi larçaīthdai aše 
+nenişdai aynmeiziš, lardueyliš aše širmeińiš dāš eńu 
+ištethšu aydfušdai ńi ganmeiš karheċ algeialšo širhaiš 
+farşeuddai adi zirzeieddiš.
+SOURCE CANDIDATE: when correct thought attitude is established then right thinking and consequently right building of character become habitual and man builds a mighty and powerful body mind and soul before he is aware of having accomplished so great a work
+LITERAL GLOSS (unknowns in brackets): when [darseieythdai] [tirmeiudis] [aydbeis] is [eyscudso] [tirkeid] [sadsaiyedai] [tirluis] [ase] [darfeac] [sadsaiyedai] [barceganis] of [beiaidis] [aydnualso] [gandudai] [ase] [karnaizis] [barceisu] a [larcaithdai] [ase] [nenisdai] [aynmeizis] mind [ase] soul [das] he is [aydfusdai] of [ganmeis] [karhec] [algeialso] [sirhais] great a work

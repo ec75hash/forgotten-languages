@@ -1,0 +1,78 @@
+pairs scored: 263 (errors/unscorable: 35)
+
+1. Does the true date code help predict the title? (log-prob per title token, true code minus wrong code)
+   seen_r10+                          n= 13  mean  -0.02  [95% -0.06, +0.02]  median  -0.02
+   seen_r5-9                          n= 55  mean  -0.00  [95% -0.03, +0.03]  median  -0.02
+   seen_r2-4                          n= 49  mean  +0.01  [95% -0.03, +0.07]  median  +0.02
+   seen_r1                            n= 53  mean  -0.01  [95% -0.05, +0.02]  median  -0.01
+   unseen_pair_oldB                   n= 54  mean  +0.00  [95% -0.03, +0.04]  median  -0.01
+   unseen_newB                        n= 39  mean  -0.02  [95% -0.08, +0.05]  median  -0.01
+
+2. Does the true previous line help predict the title? (per title token, true previous line minus unrelated line)
+   seen_r10+                          n= 13  mean  +0.88  [95% +0.48, +1.29]  median  +0.83
+   seen_r5-9                          n= 55  mean  +0.81  [95% +0.60, +1.06]  median  +0.73
+   seen_r2-4                          n= 49  mean  +0.37  [95% +0.16, +0.59]  median  +0.44
+   seen_r1                            n= 53  mean  +0.31  [95% +0.16, +0.48]  median  +0.22
+   unseen_pair_oldB                   n= 54  mean  +0.59  [95% +0.34, +0.89]  median  +0.34
+   unseen_newB                        n= 39  mean  +0.57  [95% +0.16, +1.00]  median  +0.57
+
+3. Does the true previous line help predict the date-code digits? (summed over digit tokens)
+   seen_r10+                          n= 13  mean  +3.02  [95% +1.00, +5.28]  median  +2.30
+   seen_r5-9                          n= 55  mean  -1.04  [95% -2.03, -0.12]  median  -0.76
+   seen_r2-4                          n= 49  mean  -0.30  [95% -1.07, +0.47]  median  -0.57
+   seen_r1                            n= 53  mean  -0.01  [95% -0.74, +0.71]  median  -0.13
+   unseen_pair_oldB                   n= 54  mean  -0.32  [95% -1.22, +0.58]  median  -0.57
+   unseen_newB                        n= 39  mean  +0.14  [95% -0.88, +1.27]  median  +0.17
+   same split by whether A and B share the year digits:
+      same year seen_r10+                          n=  4  mean  +5.38  [95% +1.92, +10.18]  median  +4.58
+      same year seen_r5-9                          n= 12  mean  +1.41  [95% -0.76, +3.49]  median  +1.81
+      same year seen_r2-4                          n=  7  mean  +2.13  [95% +0.05, +3.91]  median  +3.89
+      same year seen_r1                            n= 14  mean  +1.69  [95% +0.60, +2.84]  median  +1.25
+      same year unseen_pair_oldB                   n=  7  mean  -0.02  [95% -4.07, +4.00]  median  -0.12
+      same year unseen_newB                        n= 15  mean  +1.33  [95% -0.13, +2.96]  median  +0.68
+      diff year seen_r10+                          n=  9  mean  +1.97  [95% -0.19, +4.58]  median  +1.99
+      diff year seen_r5-9                          n= 43  mean  -1.72  [95% -2.73, -0.74]  median  -1.21
+      diff year seen_r2-4                          n= 42  mean  -0.71  [95% -1.49, +0.07]  median  -0.71
+      diff year seen_r1                            n= 39  mean  -0.62  [95% -1.54, +0.34]  median  -1.10
+      diff year unseen_pair_oldB                   n= 47  mean  -0.36  [95% -1.21, +0.45]  median  -0.60
+      diff year unseen_newB                        n= 24  mean  -0.60  [95% -2.00, +0.93]  median  -1.26
+
+4. Absolute title log-prob per token after the true code (English titles only, dictionary share >= 0.8)
+   seen_r10+                          n= 11  mean  -5.24  [95% -5.96, -4.42]  median  -5.44
+   seen_r5-9                          n= 35  mean  -4.84  [95% -5.16, -4.51]  median  -4.66
+   seen_r2-4                          n= 28  mean  -5.38  [95% -5.82, -4.91]  median  -5.66
+   seen_r1                            n= 20  mean  -5.22  [95% -5.67, -4.77]  median  -5.25
+   unseen_pair_oldB                   n= 30  mean  -5.85  [95% -6.19, -5.49]  median  -5.95
+   unseen_newB                        n= 11  mean  -5.91  [95% -7.07, -4.96]  median  -5.19
+   by how many posts cite line B (pre-cutoff lines):
+      cited by 1-1 posts                 n=  2  mean  -6.06  [95% +nan, +nan]  median  -6.06
+      cited by 2-4 posts                 n= 24  mean  -5.52  [95% -5.85, -5.17]  median  -5.36
+      cited by 5-9 posts                 n= 25  mean  -5.13  [95% -5.66, -4.58]  median  -5.28
+      cited by 10-19 posts               n= 45  mean  -5.42  [95% -5.74, -5.08]  median  -5.45
+      cited by 20-99 posts               n= 28  mean  -5.04  [95% -5.43, -4.63]  median  -5.20
+
+5. Greedy continuation reproduces line B: 0 of 263 | share of title tokens that are the model's top choice: seen_r10+:0.28 seen_r5-9:0.27 seen_r2-4:0.20 seen_r1:0.21 unseen_pair_oldB:0.21 unseen_newB:0.09
+
+6. Title log-prob per token after the true code, by copies of the title in OLMo-mix-1124 (English titles, pre-cutoff lines)
+   0 copies                           n=104  mean  -5.37  [95% -5.58, -5.15]  median  -5.42
+   1-4 copies                         n=  2  mean  -4.89  [95% +nan, +nan]  median  -4.89
+   5 or more copies                   n= 16  mean  -5.15  [95% -5.63, -4.67]  median  -4.99
+   and how much the true previous line helps the title, same split:
+   0 copies                           n=104  mean  +0.57  [95% +0.44, +0.69]  median  +0.47
+   5 or more copies                   n= 16  mean  +0.56  [95% +0.28, +0.89]  median  +0.54
+      21534 copies | title -3.47 nats/token | Language in the tents of Shem
+      7498 copies | title -3.48 nats/token | Languages in the Land of Nod
+      351 copies | title -6.70 nats/token | Queltron and The Great Filter
+       26 copies | title -5.57 nats/token | Machine-in-the-Desert: The Military Supercollider and the braneworld
+       16 copies | title -5.07 nats/token | After the Sightning: Neurophysiological Consequences of Exposure to Pa
+       13 copies | title -6.07 nats/token | Communication Fabrics: Communicating with spacetime neighbors
+       13 copies | title -4.28 nats/token | Communication Fabrics: Communicating with spacetime neighbors
+       12 copies | title -4.92 nats/token | Human self-destruction dynamics: From interpersonal communication to i
+       12 copies | title -6.32 nats/token | Sol-3 Self-Assured Destruction Timeline for Year 3100. Defense Report.
+       12 copies | title -4.67 nats/token | Nuclear Emergency Support Team and in-situ deterrence. Why MAD based o
+        8 copies | title -6.20 nats/token | Echopraxia - Dream-induced Advanced Simulation Systems
+        7 copies | title -4.51 nats/token | Synthetic dreams: Sleep Science and the overstimulated brain
+        7 copies | title -6.55 nats/token | Advanced NodeSpaces Dream Research Lab - The information processing of
+        7 copies | title -4.60 nats/token | Is the human brain a time machine? Defense Report.
+        7 copies | title -5.35 nats/token | XViS and the congenitally blind dreamers Exploring Tired Light 2 with 
+        7 copies | title -4.70 nats/token | Oneirology and National Defense: Pushing forward the Consciously Dream

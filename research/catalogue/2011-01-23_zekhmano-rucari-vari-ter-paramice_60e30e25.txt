@@ -1,0 +1,64 @@
+Zekhmano řučari vari ter paramiče
+2011-01-23
+https://forgottenlanguages-full.forgottenlanguages.org/2011/01/zekhmano-rucari-vari-ter-paramice.html
+Labels: Romani, Romaniel
+
+ORIGINAL EXTRACTED TEXT
+Zekhmano řučari vari ter paramiče
+Si guvuno kale narkari vari ter paramibeno rumšo an sigima ter romani řučari vari ter zekhmano danelibens. On me vari phozvavno ka entkar sode paramiče tamkher vari me sigima posover vari san se kathřari vari, lena niphamno čem me vari dadno arade kia bopno veli me vari rumšo ter suč řučari vari me ladari ter ir keresipen.
+Metar mičnali vari me sinistno ter savo ter se řučari vari deno vari řučari ter Affel (niš foalo edna vari Dediaalif), keči deno vari kadalo ka khenare verto ručoker vas kia metar molzhno ter savo romani streganiče vari, Dediaalif kašalo, kon teradel vas an Holar iz 1497 ka 1520. Affel me vari kadalo ka aker edna řučari ter mestar tizno thuphimo, kegelo iz hean gedal. On deno vari peřdoveř vas ka khenare verto krivno san ledno irdin vari ten vas parč. 
+On me vari niš kadalo ka khenare verto krivno an edna pučoř alfabeta. Dediaalif me vari semfover vas ka khenare verto buri vas san řučari ter Affel, me on me vari fuř kadalo adaj voj ido na fočlar savo ter thuphimo ručoker vas an řučari. Falari, narkari deno vari relitel vas ka aker ter niašari vari verikano den. Kek guvuno azar vas ulsimo vari adšar šušeli ter Dediaalif re deno vari kadalo ka aker edna sčolar kat dozin ter Holar navari vas Dreiša vaj Dreišel.
+Knalscre - Čumil - Si'ildal - Geu - Tuluvi
+Brahovodesh Neigangeyn
+Affel's Notebook
+Affel Galé (S’slálé)
+Yeddim Alramtukzas Ineecoim
+Afwul Lùdèweok FL-090610/BaCD
+Lèlúadìkéim fudd s'weok laedis Afwul
+Drizeeleyn kaneeyn - Drizel
+Mikogiel Inelbived - Karadne - Kirigne
+Ayndidwal - Eikevndrig
+Affel's Notebook
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 27 / 270
+Trial reading: keys/off_label/readings/Dediaalif_60e30e251f02b2794ed9.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 6 / 270
+Trial reading: keys/off_label/readings/Niriden_60e30e251f02b2794ed9.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWzu0HHzW3BNytxAVzXoPpFbdlk_YWa0KfNJqubgnY7WkEbYo2PBmnuGSlVHOy0Ak-EV-UhgaGbs1K_4u850xFSulsQrihbNOlC5x4KsMoSU31Y4y9ScvmpvugqtWz-y8f6R6nAHKK6ef2/?imgmax=800", "alt": "zekhmano_cover", "title": "zekhmano_cover", "width": "241", "height": "424", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisdd34_2Q2o1OzTMzrxOIAO6-7502cvJoGfBFr4pr6_CuAkY9jNPAjjEimtwZzJcWu6YIFJkg_j709BfMmMRGP2qgYRBDtC8VkCW8EIdpex91FypmlDAkZ8fQp5TihtvMav1LzQYoBVrHB/s1600-h/zekhmano_cover%5B6%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjficRM2F7RIkcpNCw_KuKTLFY-G3q8llnrFHJX7hkr9xERSwPEPyqYNjfU7cX5SV_Yk61iLPjBn0gsx7nW2PenwPOLlGCSZsTyRr_5-iM3aPumTLvYyz9b1NhRi5ByztBm7qHhZfU3IEZ8/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

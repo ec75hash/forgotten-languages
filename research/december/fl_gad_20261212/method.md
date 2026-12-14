@@ -1,0 +1,5 @@
+Our strongest evidence is that a proposed decoding predicts where words recur. We first count words between punctuation marks and search published texts for matching sequences. Then we check whether repeated words in the proposed source correspond to repeated forms in the FL passage, including sentences where a word occurs twice.
+
+For the December 12 article, we tested the match to *Book of Vile Darkness* retrospectively. Using only the first 33 aligned sentences, we identified 20 candidate word pairs. Fourteen English words appeared again in the remaining 34 sentences. Thirteen predicted the exact count in every sentence, including all 13 occurrences of “evil.” The exception was “his.” Its proposed counterpart appeared once more than expected. Shifting the FL sentences through all 33 other possible circular alignments eliminated every exact match.
+
+That gives us strong evidence for the source and specific word correspondences while leaving room for uncertainty about individual translations.

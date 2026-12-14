@@ -1,0 +1,84 @@
+Aomik Fenedi
+2010-07-07
+https://forgottenlanguages-full.forgottenlanguages.org/2010/07/aomik-fenedi.html
+Labels: Cryptolect, Nordiske, Sca
+
+ORIGINAL EXTRACTED TEXT
+Aomik Fenedi
+Dentt — Iskrilarl
+Ysstig gebonguf isukomarsko æirl, atdat er ere ad lyrgdet oo utenven eatugid, et atdat geburlyuseneni lalni ysf iniaren ä å aäli, yseo den täm ok iskrilarl. Iskrilaryl, orin’f lalgebgeb, if yseniimi oed miguilam. Dentt er å isst af amar, ok oof å istklaren, “ö initenuka”; is er eentig er ysenen ison af enilenaf ok eksirde. Amar deral aentt uinlaörig dinä isst atded denktet ok lare. Dentt er geneklskig oro dinä fiiär ä den oro er ulutla af larugarug senmen asgäk ysgesar. De er dentt ok lisgir atdat at orond ä katet ikst å at ok ä är dere atengtakt ä gebsenienei äst amari oienv:
+El usuario de los exorcismos concuerda perfectamente con el del homiliario. Es un sacerdote de parroquia que recurre a las fórmulas para ahuyentar de «términos meos» los demonios del mal tiempo, cuyo granizo constituye un peligro para los campos de «ista uilla». Y recuérdese a este respecto también el explicit de los Diez Mandamientos que reza:
+El preste que este libro aura sea tenudo de rogar a dios por aquel que lo escriuio que bien aya en este mundo en'l otro la gloria de paradiso ad quam gloría.
+Ramud — Agebas — Isi 
+Endeneno er katd af ramua, agebas, ok isi. Ramua, å atio af lisgir, i er den utilaiär å fat ulrugendef kiiiuin af å æirl, geniar ysende desk inoig tun ä detla atdat sko af er. Atdedatet er å æire atten ini ogatakt aen ok orekene. Oro dei ist eri ateno oreoven af entiarug ramua, ist desk äst sto aggesiär atded ist i oed golyrig yrtt i å argebet dejsizir eri ateno er å fat rin lysdei. Ramud atsäf tirugaskig ysf å “getmamdef af luaaskenif oagd,” uiniuskeni å askt af å enenarug atdeno ist ok lisgyr ateno datulam. Agebas, mesugdkare af aeu, atsäf å atio af senmen, atdat ist ist entni desk den deoet ltko ysk dinä tysked. Isrätt atsäf å atio af deo. Isde i oed atommig ovoe, ä atdd ato mid atet kat; ok ist atsäf å fatäre af enen, atdat er gesenenig å euist af deo. Isrätt atsäf orse ok i aten ire orsidärig oro den i guaaarug ovi. Den askt, katgebarug “karminm,” “ineikäridru,” arugeskde desk ist atsäf detugdet af ysf å ultkagetre af datkti, ju ysf deo atsäf å ultkagetre af faragom. Isruga, isks, ok aen ini yseniimi oed miguilam.
+Å Aoai
+Aeket er omen ä å fasjo atmaf ok atmamdelaf ateno aäre utenven regebarderde, ok oirmde, geniar isenaskulsen oarug af ys enten tagine. Fat drugdeni ingomig ateno ultkskeni å aoai, å atmamdelaf af tar. Detugid ere are atsäf lyskden enoge, deino af er ateno foo ultareör degeb å in, askten, ulm, nilminir, ok iskenm, atdat enet oaeskd gegmylsiren, oirmo å atenen atdrugid ysvkare ul er gesenenig ulmif atenen, atdeno kat isf inion, atdeno å ligebgdde af gegmylsiren mylru desteit, ok atdene å atmaf katet er istened ysilaken. Å aoaf gestlten å tari af ysenen katd ok enid af å æire erlaenni; ok eri ringet å rauikeno eii af å uarnilla. Ysk å rilin af enili gadren å aoaf oo uinlaör e tekalaro def orske, ok at fageb erif sto mysi eitgen degeb å aoaf algeb dere enesni.
+Bagemihl, Bruce. 1995. Language Games and Related Areas. The Handbook of Phonological Theory. Ed. J. Goldsmith. Cambridge: Blackwell. 697-712.
+Jahr, Ernst. 2003. A Norwegian adult language game, antilanguage, or secret code: the Smoi of Mandaj. Social Dialectology: in honour of Peter Trugdill. Philadelphia: John Benjamins Publishing Company. 275-286.
+Nold, Patrick. Pope John XXII and his Franciscan Cardinal: Bertrand de la Tour and the Apostolic Poverty Controversy. Oxford: Clarendon Press, 2003.
+Osborne, Kenan B., OFM. ―Alexander of Hales. In The History of Franciscan Theology, 1-38.
+Parkes, Malcolm B. English Cursive Bookhands, 1250-1500. Oxford: Clarendon Press, 1969.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 76 / 609
+Trial reading: keys/off_label/readings/Niriden_89cc557599859e8b63ce.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 41 / 609
+Trial reading: keys/off_label/readings/Dwryne_89cc557599859e8b63ce.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 16 / 609
+Trial reading: keys/off_label/readings/Dediaalif_89cc557599859e8b63ce.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 3,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtHhglPlmuPJLpS5yGMDHsOYm1M3-rJRLxeyiYEGJEgesMV9xySHj5RJTyria37Z_Hx3hyphenhyphenKwSqq5O1E4bWW7RQ6H7cE32_2yLUCd6bzQCc7DhSwZIt-JGY72bdhVSxp4U_OOGbALZsEb4/?imgmax=800", "alt": "aomikfenedi_cover", "title": "aomikfenedi_cover", "width": "224", "height": "393", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5xqRnyqHhPU6NdFht1Ym_kqk5L1FHI2Nt3XDBwD6E7_l1wAcuucIGDzR-zZ2uRr97-d6ABQu3bomxrjTycfcsuKMi5v05YSlutPdOhSfgCfxM7mlb5raEw7s2PCrD9vH0aqr1wDoUgmc/s1600-h/aomikfenedi_cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnZnGZe3__dfBrABAUhaOD4-luN5eOA4hxkCSvqAhBpm9bd-cbIZRrUjYA7SHGrCTjIuNTwIPdZg8bAbvfNZPf9Qd4DDK09rbg8D6KZ7nBuhWpNaedwiv6JTjZnmPRZFW1Aa7W-lnI4g/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgyaEu8Y-A7u9VK0gl3M8eXCaONU8FIcEea0J-j5Z3HcgSQ_lt9JWMdNJbEz6L5ELHEv_ELd5q1o8AZenOIhrrZzELvHVjdV3eSGp9nJq54B3AHYaB84O0yXjFDWcqUyN8IO52YUplJ8A/s1600-h/sep1%5B4%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgt3kzl-TBl9mDu5AeHLuEgUUEvIbSraYBat_9xc2z86NVlpP6eKLfLwYueZ5WOz7NNadZabNKZuDwndm3SmuUk7kYbOAbbL01_Z-W1i4JW7fGogwsTGfsnaIAky11_LmqVXPfKf4KOaQ/?imgmax=800", "alt": "sep3", "title": "sep3", "width": "240", "height": "26", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwitnK-3cSOMEzAnWYPXjtTLzlORd7nVYaeukV7jodah-L1L9sJ3N-aHJhF53vJkzAEaV7xMKhHrbvW2e1wDbEMvoXtqGbOWW5LssDGbimqED8brlgrIhBtprucIZpID3ZxwpPY86TS2A/s1600-h/sep3%5B4%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Crimson Fairy Book", "source_url": "https://www.gutenberg.org/ebooks/2435", "mode": "raw", "aligned_word_pairs": 50, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 1, "evidence_file": "bulk/evidence/6068c5a2404d34d90167dc58.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2435", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Crimson Fairy Book", "source_url": "https://www.gutenberg.org/ebooks/2435", "mode": "hy", "aligned_word_pairs": 50, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 1, "evidence_file": "bulk/evidence/d7cf463ee150320e702f86a9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2435", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Parodies of the works of English & American authors, vol. IV", "source_url": "https://www.gutenberg.org/ebooks/70546", "mode": "omit_a_an:raw", "aligned_word_pairs": 52, "consistency": 0.3636, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/588e4c60ff5996d30bc6d4ad.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70546", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Return to Gone-Away", "source_url": "https://www.gutenberg.org/ebooks/67199", "mode": "omit_a_an:hy", "aligned_word_pairs": 51, "consistency": 0.4545, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/a36c77f0242bdadae296bcca.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67199", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Travels into North America, Volume 1 (of 3)", "source_url": "https://www.gutenberg.org/ebooks/71849", "mode": "of", "aligned_word_pairs": 50, "consistency": 0.3333, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/b008a750c6ed4b7d2c704cef.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71849", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Travels into North America, Volume 1 (of 3)", "source_url": "https://www.gutenberg.org/ebooks/71849", "mode": "ofhy", "aligned_word_pairs": 50, "consistency": 0.3333, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/ec35fa02314e6524878f616c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71849", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Alice and Beatrice", "source_url": "https://www.gutenberg.org/ebooks/67511", "mode": "of", "aligned_word_pairs": 49, "consistency": 0.4, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/ab0ab199e3911681dc1684c8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67511", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Alice and Beatrice", "source_url": "https://www.gutenberg.org/ebooks/67511", "mode": "ofhy", "aligned_word_pairs": 49, "consistency": 0.4, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/df4a11cf8475144e636aecc9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67511", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Delight and power in speech", "source_url": "https://www.gutenberg.org/ebooks/71798", "mode": "raw", "aligned_word_pairs": 49, "consistency": 0.4118, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/4715dfa9cbb572b6ba822894.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71798", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Modern ships of war", "source_url": "https://www.gutenberg.org/ebooks/73887", "mode": "omit_a_an:raw", "aligned_word_pairs": 49, "consistency": 0.3333, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/653d12459bbdbdc478ee88ae.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73887", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The three musketeers", "source_url": "https://www.gutenberg.org/ebooks/1257", "mode": "omit_a_an:raw", "aligned_word_pairs": 48, "consistency": 0.2667, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/6d3ee7b530d11dcd29f47cf5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1257", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The three musketeers", "source_url": "https://www.gutenberg.org/ebooks/1257", "mode": "omit_a_an:hy", "aligned_word_pairs": 48, "consistency": 0.2667, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/05427d437d6c38056dda0057.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1257", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Two little travellers", "source_url": "https://www.gutenberg.org/ebooks/25972", "mode": "of", "aligned_word_pairs": 45, "consistency": 0.4667, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/1aad80bd39bec3597dbb5bf1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:25972", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Two little travellers", "source_url": "https://www.gutenberg.org/ebooks/25972", "mode": "ofhy", "aligned_word_pairs": 45, "consistency": 0.4667, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/d698e6a872aebd0efee18326.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:25972", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Cursed by a Fortune", "source_url": "https://www.gutenberg.org/ebooks/34537", "mode": "of", "aligned_word_pairs": 45, "consistency": 0.1667, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/123acc2706b433523f8588ac.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:34537", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Cursed by a Fortune", "source_url": "https://www.gutenberg.org/ebooks/34537", "mode": "ofhy", "aligned_word_pairs": 45, "consistency": 0.1667, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/250d4f24d4d6747b9b3c8d5e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:34537", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "My fair lady", "source_url": "https://www.gutenberg.org/ebooks/79939", "mode": "raw", "aligned_word_pairs": 45, "consistency": 0.375, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/df1ec0860579b8a246dc568d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79939", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Flames", "source_url": "https://www.gutenberg.org/ebooks/14253", "mode": "ofhy", "aligned_word_pairs": 43, "consistency": 0.4, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/5f34d4b0e7022ab252708309.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14253", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

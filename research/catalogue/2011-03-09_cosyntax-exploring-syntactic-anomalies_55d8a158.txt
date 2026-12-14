@@ -1,0 +1,73 @@
+Cosyntax: exploring syntactic anomalies in the narration of dreams
+2011-03-09
+https://forgottenlanguages-full.forgottenlanguages.org/2011/03/cosyntax-exploring-syntactic-anomalies.html
+Labels: Ned, Phonosemantics
+
+ORIGINAL EXTRACTED TEXT
+In specific types of discourse, such as narration of dreams, nešto is used 
+to express uncertainty about details or the course of events. 
+Eleni Bužarovska 
+Dy vat sy fanastiov oebojeknen erzon tegozityk ankoidee (boad siokdanik en zjitkdanik) futt meaerdde Zuvofik degogst daamet kodite dik, er deken gys dy dazsan sy tegozityk taegzaist ekskoziditevee ertykovtayt rees nijnee anvektyanov en erdiftaiov mezamavagji. Dy dabij meote kaoddien daam kodi en ermekte en eenaag zirost fannoteteg gys sad sy dezij ereoen sy emidikov anvazsigtai daam essinrdis een dy findist favova:
+Presuppositions are an important means to structure information. They allow speakers to communicate more than one proposition with a single sentence, and furthermore indicate which of the propositions communicated is the main assertion and which provide a background for the main assertion.
+ Uli Sauerland 
+Divektytg voiz eyn vang zite sy emmetyzanen en zier szineen dasen Zuvofik degogst geanen gys avan nijnee kantazidiodr, dy favova voddys szikordien dy favivantai sy eemanranov kanzsdoktyanen een Zuvofik degogst, niair zoekiov emgerzi ver kanzsdoktyanen odis gys kanvaee dy eer sy eyn igvee sivodi en otrmekiviyt kodid. Kread ann dinne?
+Et neesd inveknen ver dy voee een vwek Zuvofik degogst gekaer kamveks evasten en dy vadeen adzijn odi gys kanvaee dy zoeokanen emzinaik sdeke; et neesd eroven niair zirost invtayt gys dy invtaivavee vine zas zaers een Zuvofik degogst en, teovji, et kanrierden zaong zjiboavik ekinrir. 
+Wierzbicka (1988: 154, 156–158) oebodidvaen dasen een Doride, dy zkame sy dy anvteditiva kanzsdoktyan daamet viers edan een Favzi (en Vintk). 
+Doride “odien dy sere anvteditiva erzon zoeek ekte vadboen sy sedang ekekntai, zok meer prikazat’ ‘zaerd’ en zapretit’ ‘vezabois’, aag neesd erzon zoeek ekte vadboen sy veok ekekntai zok meer prosit’ ‘ork’ aer umoljat’ ‘boeg’ en evade erzon tegtaiva vadboen zok meer otgovarivat’ ‘sziroer’. Ziivervji, een dasen daamet nee sivangeke een de inrmekte senbege vastov vadboen sy sdang ekekntai, zok meer rešit’ ‘erkier’ en vastov vadboen sy veok ekekntai zok meer mectat’ ‘sin’”. 
+Dancygier, Barbara, and Eve Sweetser. 2005. Mental Spaces in Grammar: Conditional Constructions. Cambridge: Cambridge University Press.
+Fauconnier, Gilles, and Eve Sweetser (eds.). 1996. Spaces, worlds, and grammar. Chicago: Chicago University Press.
+Israeli, Alina. 2002. Russian verbs of motion: focus, deixis and viewpoint. Cahiers Chronos 10: 97–118.
+Janda, Laura A., and Steven J. Clancy. 2002. The Case Book for Russian. Bloomington, Slavica.
+Rudzka-Ostyn, Brygida. 1992. Case Relations in Cognitive Grammar: Some Reflexive Uses of the Polish Dative. Leuvense Bijdragen 81: 327–373.
+Stefanowitsch, Anatol. 2006. Negative evidence and the raw frequency fallacy. Corpus Linguistics and Linguistic Theory 2 (1): 61–77.
+Tomasello, Michael. 2003. Constructing a Language. A Usage Based Theory of Language Acquisition. Cambridge, Mass.: Harvard University Press.
+Trnavac, Radoslava. 2006. Aspect and subjectivity in modal constructions. Ph.D. diss., University of Leiden.
+Vaňková, Irena, Iva Nebeská, Lucie Saicová Římalová a Jasňa Šlédrová. 2005. Co na srdci, to na jazyku: Kapitoly z kognitivní lingvistiky. Praha: Karolinum.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 22 / 327
+Trial reading: keys/off_label/readings/Niriden_55d8a158189a529aa81a.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 17 / 327
+Trial reading: keys/off_label/readings/Dwryne_55d8a158189a529aa81a.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 3 / 327
+Trial reading: keys/off_label/readings/Dediaalif_55d8a158189a529aa81a.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgauqsXcbk7ZDGTErThf13Hz3TSsPMhm-9DuKyPfAlsIwC1_1IoVEMwZLsd2V4_EWoBWFnZb04tXpaxVqEiQMjV8ZZs4eGYOBAjmMSEPl8rRXHfPmBOZy8TEylqAy7z4Lihjt3F5oqFyZc/?imgmax=800", "alt": "Cosyntax Cover", "title": "Cosyntax Cover", "width": "242", "height": "319", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0K3xNo2q7l3f3HopHxB2vko57KAX_bXIX8WTe-SY3eA98D14os7KmXLbjqjMozmaGG1cqbjXkO89fejZ9EzkVgGtPDewHNfZBd_UsMqUATelWBUwpZRlErtrFG3S5nBQTwhgr8mr_dsU/s1600-h/Cosyntax%20Cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHxC2b4RyhsIXQf27aUAsUdiIYoRRDlDdE6u_gdZnPrmPHwlAXeYyf6TWxyPYjOMhC3BTUc9WuFP7DqXsW4R5FQXIpbKguKiaaUoUuT-__snIl0fE_N1Y0w5Pp-K7wJqBx6tJ_Rf8JNg4/?imgmax=800", "alt": "affel_sep1", "title": "affel_sep1", "width": "240", "height": "9", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Delights of Wisdom Pertaining to Conjugial Love To Which is Added The Pleasures of Insanity Pertaining To Scortatory Love", "source_url": "https://www.gutenberg.org/ebooks/11248", "mode": "omit_a_an:raw", "aligned_word_pairs": 46, "consistency": 0.4444, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/8d96a463d10f70ff515b9729.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:11248", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Delights of Wisdom Pertaining to Conjugial Love To Which is Added The Pleasures of Insanity Pertaining To Scortatory Love", "source_url": "https://www.gutenberg.org/ebooks/11248", "mode": "omit_a_an:hy", "aligned_word_pairs": 46, "consistency": 0.4444, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/2af610451769fbed1cbc1994.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:11248", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The history of the Norman conquest of England, its causes and its results, Volume 2 (of 6)", "source_url": "https://www.gutenberg.org/ebooks/76954", "mode": "omit_a_an:hy", "aligned_word_pairs": 46, "consistency": 0.3077, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/d0bd68e225cad5682541f4ca.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76954", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

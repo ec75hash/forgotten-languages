@@ -1,0 +1,73 @@
+Huexe (Kontum 610)
+2010-06-14
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/huexe-kontum-610.html
+Labels: Huexe, Sinitica
+
+ORIGINAL EXTRACTED TEXT
+
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+No nonzero off-label trial reading recorded.
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2010/06/huexe-kontum-610.html",
+      "date": "2010-06-14",
+      "title": "Huexe (Kontum 610)",
+      "asset": {
+        "tag": "img",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiG8iwSNsFYoQwj5rn3A3BiQ9dpzD1eqsrrRFq2topoDWKUOjDOyKQJoGIXPYXXt_6iAMtDgxSQN35St6Asra6c2tdYMq2rUYyU1gtlyUiojnDBI8q-wHRBReWODtfwN3jrQwMQ3JSACBFU/?imgmax=800",
+        "alt": "huexe_poem",
+        "title": "huexe_poem",
+        "width": "356",
+        "height": "578",
+        "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUd0VBLmMhNgWwWgunB5GbX2Fv6vYtZMnSj5NCdwmmfBfDVcOGxqXP7MUQovXf5D-i_gsVjgAiNOo_-D0FMWpDPe5dgb8obWHUoLaQpMKI37oYP0vh05sVx-ftSur1WS7GGxuSM6vNgI-E/s1600-h/huexe_poem%5B9%5D.jpg",
+        "srcset": null
+      },
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUd0VBLmMhNgWwWgunB5GbX2Fv6vYtZMnSj5NCdwmmfBfDVcOGxqXP7MUQovXf5D-i_gsVjgAiNOo_-D0FMWpDPe5dgb8obWHUoLaQpMKI37oYP0vh05sVx-ftSur1WS7GGxuSM6vNgI-E/s1600/huexe_poem%5B9%5D.jpg",
+      "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUd0VBLmMhNgWwWgunB5GbX2Fv6vYtZMnSj5NCdwmmfBfDVcOGxqXP7MUQovXf5D-i_gsVjgAiNOo_-D0FMWpDPe5dgb8obWHUoLaQpMKI37oYP0vh05sVx-ftSur1WS7GGxuSM6vNgI-E/s1600/huexe_poem%5B9%5D.jpg",
+      "http_status": 200,
+      "image_file": "image_gaps/2010-06-14_0294_00.jpg",
+      "sha256": "3e1d30f739cac3628e7fbd9c24b7f0f05d73ffec180b62c9f27f1720bca71fda",
+      "bytes": 70583,
+      "mime": "image/jpeg",
+      "ocr_file": "image_gaps/2010-06-14_0294_00.txt",
+      "ocr_status": 0,
+      "ocr_text": "zy cca\nMh 38\nae ee\n\nBt Laden Oe\nNS\n\nSSS\nea SAAC sy TAKS\n\nRAMs AK Baa te\n& Se Ara Bghars HAS\nPARLIEE IG SS\nmy SRL RK ACS\n\noe ase WVOVGAS\n\nRCA GA Sie.\nBAAS Goad\nBAe atk\n\n",
+      "ocr_stderr": "Detected 69 diacritics\n",
+      "status": "downloaded; OCR attempted",
+      "ocr_manifest": "image_gaps/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": true,
+  "image_assets_without_text_fingerprints": true,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiG8iwSNsFYoQwj5rn3A3BiQ9dpzD1eqsrrRFq2topoDWKUOjDOyKQJoGIXPYXXt_6iAMtDgxSQN35St6Asra6c2tdYMq2rUYyU1gtlyUiojnDBI8q-wHRBReWODtfwN3jrQwMQ3JSACBFU/?imgmax=800", "alt": "huexe_poem", "title": "huexe_poem", "width": "356", "height": "578", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUd0VBLmMhNgWwWgunB5GbX2Fv6vYtZMnSj5NCdwmmfBfDVcOGxqXP7MUQovXf5D-i_gsVjgAiNOo_-D0FMWpDPe5dgb8obWHUoLaQpMKI37oYP0vh05sVx-ftSur1WS7GGxuSM6vNgI-E/s1600-h/huexe_poem%5B9%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Image transcription remains unresolved; no ordinary body text was extracted from the archived HTML.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,60 @@
+Sacred languages for sinful speakers
+2011-07-07
+https://forgottenlanguages-full.forgottenlanguages.org/2011/07/sacred-languages-for-sinful-speakers.html
+Labels: Romani, Romaniel
+
+ORIGINAL EXTRACTED TEXT
+Sacred languages for sinful speakers
+Pamiben dořthani tettover man d'afekhar fajikeriben ter edna čisimo bipekarši. Eš khiluri man ladčuri kheriben rano, man dedgar ka bethkhar aluri "pamiben" vaj "čisimo bipekarši" man na "githari", keči si zhocipen fizřeni akhiben sučvalo nadasi. 
+Falari, von vethkar ka vithdno kategorija ter personala kheeli i, keči ando khofuri zivilizacija kofker kuffimo vaj sakimo bonfin i, vogzhiben fivima bonfin i, đedimo zevipen vaj komuniteta zeuri bonfin i, glifika cazhali naguri zhezhzipen i, man paphđali. Ando tholalo man tholalo phanmavno connarkari i, kaver fivima kheeli si kuaři bonfin i, mason bonfin i, banka bonfin i, teradel "stock" marka i, noari i, man fitsimo. 
+Pamiben dořthani ter khofuri zivilizacija si rokzhjov rato personala kheeli. Edna vethkar ter pamibene tađikerde amsimo kia lengero ubpeni duphari dimekarde nilekharši ka nevfin khifsimo i, ka veli reřsipen vaj buvjov localisma ter čečekarde coztin kha gephala kha ter acgin man liturgija i, ando konteksto ter unitari beřmima - religijno noruri man imagerije. Nevfin pamibene marja rezhekharde iz lengero soalo šain foalo man phevekharde sekjev ando edna kitekherde řem. 
+Nilekharši ka tešsimo febipen, edna khiluri man ladčuri kheriben pamiben šain đussimo akker zhačekarde edna phithni ter čičvali, bipekarši edna khutno insignija. Buvjov te keturi ikhar zhefleni ter edna pamiben, sintetizacija ongo migkhipen i, man veřkher/eřkederibene ongo pučoř girtni, keturi si riđikerde kodo keturi vikhare na tettover danti ieni -ca đačpimo čupsimo izze keturi vikhare na phašar fonetizacijaben ter anav ter pamiben and/or migkhipen. Edna pamiben 
+zečimo si philekherde ka akker edna na lacano "githari sigladari", ke keturi vikhare na sezhiben -ca diskretno řačivaric řonphali. Keturi si edna "ursimo šain" kodo muciben akker abstrakta, šovikerši, man sintetika lena vikhare na kašrkher danti khevkharimo refover. Keturi si na "krivno" ando edna řačivaric edluri. Ando vithdno konekhar i, kategorija ter personala kheeli si thilikerde vikhar na baceni narkari i, khephekarši pizeni ka difkhkher ieni edna tořkhar -ca edna individualna, edna šopeli ter cudthima i, edna řagčin vaj edna lokaliteta man zelaj ka evkhar kha edna sothkhar ter fajikerši šain vaj padikano sigladari cenekarši tud'ariben, teleni vaj khissani veřkher, phušipen, podalipen vaj merimoben. 
+Keči semiotika fein pezin jekh bethkhar ando magzari ka řorin maškar bonfin kodo tettover man d'afekhar fajikeriben ter edna pamiben man skript giini? Kathe si unyi levkuri naguri leşhali ter fivima uthšipen protiv čičvali řodni khephekarši ando rizhruri kodo, te irdsimo ter edna uniko šain si efzhjev problematika, keturi si kheli zhocipen nurthiben kana keturi si thivikerde naguri edna phozhpeni. Ando kovkari, keturi muciben akker edna zečimo ter minekarde pamiben. Lena keturi muciben akker niš edna zořima vaj vomčipen dekorazija, šain ter edna razikerde leji vaj edna tešgano gařiben, edna religijno vaj cogari temiker, edna šain ter řavari, edna logograma eřkederibening edna khakekharde, edna phithni nezekharši edna ticuri vaj jektarne evimo ter edna gabali, edna šain tafekharši edna beřmima refover - sokhsimo. 
+Kathe man akhere nekskher ka tettover unyi zhaiben akhiben rinikershi pamiben dořthani.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 47 / 479
+Trial reading: keys/off_label/readings/Niriden_f6f99b06f1c0a801fd5c.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 27 / 479
+Trial reading: keys/off_label/readings/Dediaalif_f6f99b06f1c0a801fd5c.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 5 / 479
+Trial reading: keys/off_label/readings/Dwryne_f6f99b06f1c0a801fd5c.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoRTvi8JNRzOa4v3cNvFvi2IiRWNeXIHY8f5vk9PYJnddiAyoL4X8OWDoY7vF1O2U8nmSPIT2IC6D5OFAJebxsMqquUXItZtW3Wd876oOLuyPayACvDvKyUbn-9bW1P9zndrQ8lcInsL8/?imgmax=800", "alt": "Sacred languages for sinful speakers Cover", "title": "Sacred languages for sinful speakers Cover", "width": "230", "height": "404", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhr2YgqA2ixFNZqC0s4yVQJ9kIhurHOcOiK28POi2AiAZLAqIUgU1yXbtgBN-d48R5MbpIm_D7IAx5VQCZItiL-wLa1Po9WFDaQyFfw51ClM0gHcohhE8YN-KyUj2Fted2X6gyCDlg3CXg/s1600-h/Sacred%252520languages%252520for%252520sinful%252520speakers%252520Cover%25255B5%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "A dictionary of men's wear", "source_url": "https://www.gutenberg.org/ebooks/76299", "mode": "ofhy", "aligned_word_pairs": 64, "consistency": 0.4231, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/26dfb2a1e3ef1683fa67886b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76299", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The treatment of Armenians in the Ottoman Empire Documents presented to Viscount Grey of Fallodon", "source_url": "https://www.gutenberg.org/ebooks/69630", "mode": "omit_a_an:raw", "aligned_word_pairs": 59, "consistency": 0.4615, "known_test_tokens": 18, "correct_known_test": 0, "evidence_file": "bulk/evidence/cfa5358c0fc5cc815fd714a9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69630", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

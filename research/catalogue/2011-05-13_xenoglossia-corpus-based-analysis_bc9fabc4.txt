@@ -1,0 +1,66 @@
+Xenoglossia: A corpus-based analysis
+2011-05-13
+https://forgottenlanguages-full.forgottenlanguages.org/2011/05/xenoglossia-corpus-based-analysis.html
+Labels: Glossolalia, Ned
+
+ORIGINAL EXTRACTED TEXT
+Xenoglossia: A corpus-based analysis
+Dy xenoglossia fenetavat daamet nee otekoifakov fenetavatan. Een dasen daam divadov fariboivditist sy gifteg eyn vadeteg gys eyn xenoglossia fenetavato. Me wekt rees gys zoggstte gys ziu vaos ervteditir, vijwek daam mezae aer vast en eyn eksndokte sy dy ferijoen vadetegen Megeanen kava oal dasen xenoglossia fenetavatoen jaarg geva: Tais as hipóteses que têm sido formuladas para, de qualquer modo, explicarem-se os fenômenos de xenoglossia.
+1. Dy xenoglossia fenetavat daamet dy otkanrkijoen inoktyan gys eyn kanrkijoen ditotai (“reservatório cósmico das memó-rias individuais"). Eyn kannote kanrkijoen ditotai daamet vavabyt rees eyn inoktyan sy dy otkanrkijoen een dy za sy eyn xenoglossia fenetavato, vadi evevasten fatete kveervji, nedys een eyn kamvevasteree aer eyn kamgertazaee voji, gys dy eeminri inkeivas sodteg dy soji. Daamet eevasitaevee oebofijoen dasen de xenoglossia fenetavat wekt tevas geanen kava steeak seteg ditaote dy fertykover eeminri sy dy finfijoen soji. 
+2. Dy xenoglossia fenetavat ermiknen eyn ditotai dasen zaigtetayt een eyn kanvikte senbege kanrkijortsten en dy otkanrkijor. Een de kodi, een dasen daamet nee kanrkijoen ditotai dasen wekt geanen fafakded, mezae aer vast en ditaote saobon, eyn fertykover xenoglossia fenetavato, aag nein zin daam erovteg niair eyn kannote zoanndeeditee sy dy otkanrkijor. a hipótese da telestesia, sob a forma de “leitura à distância em livros fechados”. 
+Gys eyn kannote kanrkijoen ditotai dy otkanrkijoen essen etadys ane, vijwek daamet ko sivangete voiz dy kanrkijoen ditotai dasen eyn kanvikte senbege nijnee erzist. 
+3. Dy xenoglossia fenetavat inmindisten dasen nadgekee sy dy otkanrkijoen dasen eien ek eyn getge sy dy kanrkijoen tatynoer. Een de kodi, dy kaostanmarditi doziyt rees dy otkanrkijoen daamet sdangan edan dy kanrkijoen farditi: dy xenoglossia fenetavat inmindisten eyn gosigete voiz dy otkanrkijoen gys kanrkijortstr. Dezij daam vadee zigtivikdete xenoglossia fenetavator. Zavaane niair eyn kannote tatynoer jaarg see kamvenavee getgyt rees dy: 
+The explanations they add enumerate the errors that appear, on the whole, to be due to the 'Dutchness' of the uttered sentences, while they also noted that sentence construction is purely Dutch from the grammatical point of view. The subject knew no Dutch at all and was never before been exposed to Dutch.
+4. Dy xenoglossia fenetavat ermiknen otkanrkijoen fakstdien zabteg nee 
+invtai gys dy kanrkijoen ditotai. Xenoglossia fenetavatoen sy de tes daam vadee sddege en menik vadee geds gys annadminte ereefag sy nijnee fekovier gedoknad. Dy xenoglossia fenetavatoan daamet ijzid ekskededtegvee ezsanzines ek faan ze daamet xenoglossia fenetavatoteg dezi, ereefag nij evade eyn kansditiov kantektyan jaarg see meoer eon. Daamet eyn zoanndeeaoen fasokte sy dy otkanrkijor, vijwek kerdist dy vave ektyfditee en veigte sy dy vadeteg. Dezij daam xenoglossia fenetavatoen sy eyn oevadbnevteg taoin. 
+Daamadzijn dy anst kovyt “ginta xenoglossia fenetavator” rees dy fiditivar. Daamadzijn rees eyn zaokve, “rati eyn erij meziro”. Daamadzijn ekanigekyt meer eevtetai. 
+FL-124511 Cryptomnesy as a productive language generator. Iskänyar. 2011
+FL-332111 Telemnesy as an advanced language acquisition technique. Iskänyar. 2011.
+FL-499711 Telestesy and the Chuvak corpus. Iskänyar. 2011.
+FL- 298409 Xenoglossia and the ancestral memory: Correlations in individual sessions recordings of chamans, schizoids, and alpha-MT treated subjects. Iskänyar. 2009.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 31 / 422
+Trial reading: keys/off_label/readings/Niriden_bc9fabc4ee7f3c036232.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 19 / 422
+Trial reading: keys/off_label/readings/Dwryne_bc9fabc4ee7f3c036232.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 8 / 422
+Trial reading: keys/off_label/readings/Dediaalif_bc9fabc4ee7f3c036232.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWDA_xIdcM59G65mBmOE9tRvDaavhsXT5rDPIbKdtyzd3er4qP07Yb8wBJ7b9vVqCcuCcdVZtZbghEsnHt2n5XhIKzGeuyaveluGeKUsjXbJU1e9J4koLZ9f5ZXUC5tgphY66-Cx4fz-U/?imgmax=800", "alt": "Xenoglossia Corpus-based Analysis Cover", "title": "Xenoglossia Corpus-based Analysis Cover", "width": "227", "height": "399", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnmDyPAT7aa5x7_wnwNIy7XWxyYUKvlLyG36Hbudsx-5qXEF2Hu_AuY1H1DeJcCGnaUujYf518Fgoozmdxy95N8S9MVzdC5ENit1286oU9P0ctNBmbv2PSxndCT4gXpa8ySVr1DfBLzq0/s1600-h/Xenoglossia%20Corpus-based%20Analysis%20Cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4e534h0YZeusYZe1Lu3buHzQ724hVpDe3AKm_wgNZVd0e1SmtO7pYnNJBTdhF9f21_tTJh2wPGT8Qb-IzNXqJ6Wt0j_4uODWT8uGY36jvtGcp4qLOr6gEe1p9nZZYvViUZtHD8AZfBK4/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

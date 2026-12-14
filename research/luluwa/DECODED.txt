@@ -1,0 +1,61 @@
+VIOLENCE — source-assisted English recovery
+
+FL title: לאבלערה
+Luluwa, November 28, 2026
+https://forgottenlanguages-full.forgottenlanguages.org/2026/11/blog-post_28.html
+
+Recovered source: James Wyatt, Christopher Perkins, and Darrin Drader,
+Book of Exalted Deeds (Wizards of the Coast, 2003), chapter 1,
+“The Nature of Good”, printed pages 9–10, “Violence” and “Relationships”.
+
+The following is the retained source wording for each of the ten FL paragraphs,
+with the source's English grammar restored. It is a complete corresponding
+source reading, not a claim that every FL token has an independently validated
+literal mapping. The frozen dictionary coverage and remaining differences are
+recorded in DECODE_REPORT.txt and ALIGNED_RECOVERY.json.
+
+The material is fictional role-playing guidance: good/evil character alignment,
+limits on violence, relationships, compulsion magic, and cooperation within an
+adventuring party. “Character”, “party”, “good”, and “evil” are recurring source
+terms. The Sufi references did not establish the source of this passage.
+
+Paragraph 1 — source printed page(s) 9
+
+Violence is a part of the D&D world, and not inherently evil in the context of that world. The deities of good equip their heroes not just to be meek and humble servants, but to be their fists and swords, their champions in a brutal war against the forces of evil. A paladin smiting a blackguard or a blue dragon is not committing an evil act: the cause of good expects and often demands that violence be brought to bear against its enemies. That said, there are certain limits upon the use of violence that good characters must observe. First, violence in the name of good must have just cause, which in the D&D world means primarily that it must be directed against evil. It is certainly possible for a good nation to declare war upon another good nation, but fighting in such a conflict is not a good act. In fact, even launching a war upon a nearby tribe of evil orcs is not necessarily good if the attack comes without provocation—the mere existence of evil orcs is not a just cause for war against them, if the orcs have been causing no harm. A full-scale war would provoke the orcs to evil deeds and bring unnecessary suffering to both sides of the conflict. Similarly, revenge is not an acceptable cause for violence, although violence is an appropriate means of stopping further acts of evil (as opposed to paying back evil already committed).
+
+Paragraph 2 — source printed page(s) 9–10
+
+The second consideration is that violence should have good intentions. Launching an incursion into orc territory is not a good act if the primary motivation is profit, whether that means clearing the treasure out of the ruins the orcs inhabit or claiming their land for its natural resources. Violence against evil is acceptable when it is directed at stopping or preventing evil acts from being done.
+
+Paragraph 3 — source printed page(s) 10
+
+The third consideration is one of discrimination. Violence cannot be considered good when it is directed against noncombatants (including children and the females of at least some races and cultures). Placing a fireball so that its area includes orc women and children as well as warriors and barbarians is evil, since the noncombatant orcs are not a threat and are comparatively defenseless.
+
+Paragraph 4 — source printed page(s) 10
+
+Finally, the means of violence must be as good as the intentions behind it. The use of evil spells, obviously, is not good even when the target is evil. Likewise, the use of torture or other practices that inflict undue suffering upon the victims goes beyond the pale of what can be considered good. Within these limits, violence in the name of good is an acceptable practice in the D&D universe.
+
+Paragraph 5 — source printed page(s) 10
+
+Implicit in D&D’s definition of good—altruism, respect for life, and making sacrifices for the sake of others—is a sense that good is about maintaining a certain quality of relationship with others. A good character’s relationships with other characters should be built on a mutual respect for one another, whether that relationship involves the companionship of an adventuring party or the intimacy of a marriage.
+
+Paragraph 6 — source printed page(s) 10
+
+There is nothing inherently evil about human (or humanoid) sexuality, and being a good character doesn’t necessarily mean remaining a virgin. Certain religions and cultures in the D&D universe encourage or at least condone some people taking vows of chastity, but these are similar to vows of poverty or abstinence—rooted in the belief that giving up the enjoyment of a good and natural thing can have positive spiritual benefits, not derived from an attitude that sex is evil. However, a good character is bound to realize that sexuality is laden with traditions of exploitation and abuse, an area of interpersonal relationships where power dynamics are often manifested in unfortunate— really, evil—ways. A good character is not opposed to sex in principle, but will not condone exploitative or coercive relationships such as prostitution, the use of slaves for sex, or sexual contact with children or others without the power to enter freely and willingly into a relationship of mutual respect.
+
+Paragraph 7 — source printed page(s) 10
+
+Also within the context of respectful relationships, good characters exercise caution in the use of compulsion magic to force others’ behavior. Spells such as dominate person, geas, and suggestion allow a caster to control another person, robbing that person of free will. This may not be an inherently evil act, but it certainly carries a tremendous ethical responsibility. Forcing anyone to commit an evil act, of course, is evil. Furthermore, a creature under compulsion should be treated the same as a helpless prisoner, since that creature no longer poses a threat, at least for the duration of the spell. Once an enemy is dominated, for example, he should not be killed, but shown mercy and treated the same as a prisoner who had willingly surrendered. (The same holds true for charmed and compelled creatures.)
+
+Paragraph 8 — source printed page(s) 10
+
+Perhaps the most important area of relationships for player characters involves a character’s interactions with the other members of the party. A good character respects the other characters, treats them fairly, and values their lives as highly as his own. That said, he is within his rights to expect the same treatment from them. Neutral characters are often joined to adventuring parties through bonds of friendship and loyalty to the other characters, and a good character respects those bonds and can trust a friend, even one who is not also good. Evil characters, however, typically join adventuring parties for purely selfish reasons. Paladins, of course, are prohibited from associating with evil characters, but other exalted PCs should also steer clear of evil companions, unless the evil character is attempting to reform herself and making progress toward neutrality at least.
+
+Paragraph 9 — source printed page(s) 10
+
+Good characters in parties that also include neutral characters carry a weighty burden of responsibility. They should serve as examples of the good life, demonstrating the virtue and the rewards of following the righteous path. They must steer their neutral companions away from evil deeds, and ought to encourage them toward goodness, as gently or as bluntly as the individual case requires. Good characters can be guilty by association with neutral characters who commit evil deeds, and simply turning a blind eye to the questionable acts of their companions is not an acceptable option.
+
+Paragraph 10 — source printed page(s) 10
+
+This important prohibition can cause a great deal of friction within an adventuring party. Some players build their characters on the idea of being roguish, unsavory, perhaps a little brutal. If the paladin in the party is constantly getting in the way of that character’s approach to things, everyone’s enjoyment of the game is at risk. Many of these problems can be eliminated at the outset by working to achieve a consensus among the players regarding what kind of game you are going to play. That doesn’t mean that everyone needs to agree to play good characters and stick to the straight and narrow, but players who want to play neutral characters need to know up front what they’re getting into, and the whole group needs to decide to what extent ethical debate is going to be a part of every game session. If everyone’s happy with the paladin and the rogue constantly being at crosspurposes, and the group decides to make that a central part of the roleplaying experience, that’s fine—as long as the players treat each other with respect and the characters don’t split the party into two warring factions.
+

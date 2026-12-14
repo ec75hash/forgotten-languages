@@ -1,0 +1,3344 @@
+{
+  "source": "Book of Exalted Deeds, printed pages9–10",
+  "based_on": "continuation/boed/grammar_rhythm_scan/summary.json, Nov hy, unique aligned stretches",
+  "preprocessing": "continuation/boed/grammar_sensitivity.provenance.json",
+  "paired_positions": 513,
+  "forms": 277,
+  "repeated_high_agreement_forms": 64,
+  "entries": [
+    {
+      "target_form": "אבסעדה",
+      "modal_prepared_english_unit": "discrimination",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "discrimination": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "אזדעגה",
+      "modal_prepared_english_unit": "course",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "course": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "איהעזה",
+      "modal_prepared_english_unit": "creature",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "creature": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "אינא",
+      "modal_prepared_english_unit": "behind",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "behind": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "אלבעכי",
+      "modal_prepared_english_unit": "defenseless",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "defenseless": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "אלדי",
+      "modal_prepared_english_unit": "which",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "which": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "אמדעפו",
+      "modal_prepared_english_unit": "declare",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "declare": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "אמע",
+      "modal_prepared_english_unit": "against",
+      "observations": 3,
+      "modal_count": 3,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "against": 3
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "אמרעל",
+      "modal_prepared_english_unit": "deeds",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "deeds": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "אנו",
+      "modal_prepared_english_unit": "as",
+      "observations": 7,
+      "modal_count": 7,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "as": 7
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "אנע",
+      "modal_prepared_english_unit": "among",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "among": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "אסנה",
+      "modal_prepared_english_unit": "cultures",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "cultures": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ארו",
+      "modal_prepared_english_unit": "at",
+      "observations": 6,
+      "modal_count": 6,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "at": 6
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "בזפא",
+      "modal_prepared_english_unit": "adventuring",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "adventuring": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "בע",
+      "modal_prepared_english_unit": "in",
+      "observations": 9,
+      "modal_count": 9,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "in": 9
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "דאה",
+      "modal_prepared_english_unit": "orc",
+      "observations": 3,
+      "modal_count": 2,
+      "modal_agreement": 0.6666666666666666,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "orc": 2,
+        "orcs": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "דההג",
+      "modal_prepared_english_unit": "barbarians",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "barbarians": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "דלף",
+      "modal_prepared_english_unit": "acts",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "acts": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "דלפה",
+      "modal_prepared_english_unit": "act",
+      "observations": 4,
+      "modal_count": 4,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "act": 4
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "דרו",
+      "modal_prepared_english_unit": "by",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "by": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "דרי",
+      "modal_prepared_english_unit": "but",
+      "observations": 3,
+      "modal_count": 3,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "but": 3
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "דרע",
+      "modal_prepared_english_unit": "beyond",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "beyond": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "האגזעב",
+      "modal_prepared_english_unit": "opposed",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "opposed": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "האדהעגי",
+      "modal_prepared_english_unit": "other",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "other": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "האהגעב",
+      "modal_prepared_english_unit": "obviously",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "obviously": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "האליעחה",
+      "modal_prepared_english_unit": "non",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "non": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "האלנז",
+      "modal_prepared_english_unit": "no",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "no": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "האמטעכה",
+      "modal_prepared_english_unit": "neutrality",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "neutrality": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "האמסעטי",
+      "modal_prepared_english_unit": "neutral",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "neutral": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "האנחעזה",
+      "modal_prepared_english_unit": "nation",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "nation": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "האסרעמה",
+      "modal_prepared_english_unit": "motivation",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "motivation": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "האפהעל",
+      "modal_prepared_english_unit": "or",
+      "observations": 3,
+      "modal_count": 3,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "or": 3
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "האפכה",
+      "modal_prepared_english_unit": "must",
+      "observations": 4,
+      "modal_count": 4,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "must": 4
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הגטלי",
+      "modal_prepared_english_unit": "further",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "further": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הגטר",
+      "modal_prepared_english_unit": "furthermore",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "furthermore": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הדאה",
+      "modal_prepared_english_unit": "theorcs",
+      "observations": 3,
+      "modal_count": 3,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "theorcs": 3
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הדלפף",
+      "modal_prepared_english_unit": "just",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "just": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ההאדזעהה",
+      "modal_prepared_english_unit": "theoutset",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "theoutset": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ההאליעחה",
+      "modal_prepared_english_unit": "thenon",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "thenon": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ההבסּת",
+      "modal_prepared_english_unit": "theidea",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "theidea": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ההגרה",
+      "modal_prepared_english_unit": "friction",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "friction": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הההטגה",
+      "modal_prepared_english_unit": "theconflict",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "theconflict": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ההוהדיר",
+      "modal_prepared_english_unit": "theplayers",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "theplayers": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ההוספית",
+      "modal_prepared_english_unit": "theparty",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "theparty": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ההטגה",
+      "modal_prepared_english_unit": "conflict",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "conflict": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ההטוהי",
+      "modal_prepared_english_unit": "theprimary",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "theprimary": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ההלרחח",
+      "modal_prepared_english_unit": "theintentions",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "theintentions": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ההפפהה",
+      "modal_prepared_english_unit": "thegame",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "thegame": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ההפפחם",
+      "modal_prepared_english_unit": "themeans",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "themeans": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הובטיכי",
+      "modal_prepared_english_unit": "theevil",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "theevil": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הוהדיר",
+      "modal_prepared_english_unit": "players",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "players": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הומגייה",
+      "modal_prepared_english_unit": "person",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "person": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הונכיפה",
+      "modal_prepared_english_unit": "theduration",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "theduration": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הונמיס",
+      "modal_prepared_english_unit": "perhaps",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "perhaps": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הוספיט",
+      "modal_prepared_english_unit": "parties",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "parties": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הוספית",
+      "modal_prepared_english_unit": "party",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "party": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הופייז",
+      "modal_prepared_english_unit": "poses",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "poses": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הורגיחה",
+      "modal_prepared_english_unit": "path",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "path": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הזפנּ",
+      "modal_prepared_english_unit": "if",
+      "observations": 3,
+      "modal_count": 3,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "if": 3
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "החוך",
+      "modal_prepared_english_unit": "problems",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "problems": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הטוח",
+      "modal_prepared_english_unit": "primarily",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "primarily": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הטח",
+      "modal_prepared_english_unit": "well",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "well": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הטנפה",
+      "modal_prepared_english_unit": "thename",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "thename": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "היפדה",
+      "modal_prepared_english_unit": "fact",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "fact": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הכחני",
+      "modal_prepared_english_unit": "thestraight",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "thestraight": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הכפרי",
+      "modal_prepared_english_unit": "thethird",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "thethird": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הלאבנעלה",
+      "modal_prepared_english_unit": "thevirtue",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "thevirtue": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הלאדיער",
+      "modal_prepared_english_unit": "thevictims",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "thevictims": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הלאזפעחה",
+      "modal_prepared_english_unit": "thetreasure",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "thetreasure": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הלההטג",
+      "modal_prepared_english_unit": "thedandd",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "thedandd": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הלהפה",
+      "modal_prepared_english_unit": "thepale",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "thepale": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הלוטליזה",
+      "modal_prepared_english_unit": "theway",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "theway": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הלזהי",
+      "modal_prepared_english_unit": "thesecond",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "thesecond": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הלחחך",
+      "modal_prepared_english_unit": "have",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "have": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הלחחכו",
+      "modal_prepared_english_unit": "have",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "have": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הליחי",
+      "modal_prepared_english_unit": "thesame",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "thesame": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הלמנטּה",
+      "modal_prepared_english_unit": "thepaladin",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "thepaladin": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הלסטי",
+      "modal_prepared_english_unit": "therighteous",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "therighteous": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הלסגּט",
+      "modal_prepared_english_unit": "therewards",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "therewards": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הלרחח",
+      "modal_prepared_english_unit": "intentions",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "intentions": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "המורה",
+      "modal_prepared_english_unit": "prisoner",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "prisoner": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הנחגּה",
+      "modal_prepared_english_unit": "inhabit",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "inhabit": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הנטרי",
+      "modal_prepared_english_unit": "thegood",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "thegood": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הנכלּ",
+      "modal_prepared_english_unit": "inherently",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "inherently": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הנמב",
+      "modal_prepared_english_unit": "thefemales",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "thefemales": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הסמג",
+      "modal_prepared_english_unit": "theruins",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "theruins": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הפדמה",
+      "modal_prepared_english_unit": "fireball",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "fireball": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הפירּ",
+      "modal_prepared_english_unit": "inflict",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "inflict": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הפפבה",
+      "modal_prepared_english_unit": "may",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "may": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הפפהה",
+      "modal_prepared_english_unit": "game",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "game": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הפפחם",
+      "modal_prepared_english_unit": "means",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "means": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הפסּך",
+      "modal_prepared_english_unit": "however",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "however": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הרבחה",
+      "modal_prepared_english_unit": "thespell",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "thespell": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הרדחחה",
+      "modal_prepared_english_unit": "incursion",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "incursion": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הרחת",
+      "modal_prepared_english_unit": "thetarget",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "thetarget": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הרסח",
+      "modal_prepared_english_unit": "finally",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "finally": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הרפכה",
+      "modal_prepared_english_unit": "theuse",
+      "observations": 3,
+      "modal_count": 3,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "theuse": 3
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הטּרל",
+      "modal_prepared_english_unit": "least",
+      "observations": 3,
+      "modal_count": 3,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "least": 3
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "המּגח",
+      "modal_prepared_english_unit": "longer",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "longer": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הפּבר",
+      "modal_prepared_english_unit": "likewise",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "likewise": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הפּגב",
+      "modal_prepared_english_unit": "limits",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "limits": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "הרּנדה",
+      "modal_prepared_english_unit": "life",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "life": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ו",
+      "modal_prepared_english_unit": "and",
+      "observations": 10,
+      "modal_count": 10,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "and": 10
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "וארא",
+      "modal_prepared_english_unit": "into",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "into": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ובדיני",
+      "modal_prepared_english_unit": "ethical",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "ethical": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ובטיכה",
+      "modal_prepared_english_unit": "evil",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "evil": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ובטיכי",
+      "modal_prepared_english_unit": "evil",
+      "observations": 13,
+      "modal_count": 13,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "evil": 13
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ובסיהה",
+      "modal_prepared_english_unit": "everyone’s",
+      "observations": 2,
+      "modal_count": 1,
+      "modal_agreement": 0.5,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "everyone’s": 1,
+        "everyone": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "וגדיזה",
+      "modal_prepared_english_unit": "enjoyment",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "enjoyment": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "זבחו",
+      "modal_prepared_english_unit": "achieve",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "achieve": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "זגפא",
+      "modal_prepared_english_unit": "attempting",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "attempting": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "זדה",
+      "modal_prepared_english_unit": "agree",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "agree": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "זהד",
+      "modal_prepared_english_unit": "back",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "back": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "זהר",
+      "modal_prepared_english_unit": "is",
+      "observations": 25,
+      "modal_count": 19,
+      "modal_agreement": 0.76,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "are": 5,
+        "is": 19,
+        "been": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "זהרא",
+      "modal_prepared_english_unit": "being",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "being": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "זהרו",
+      "modal_prepared_english_unit": "be",
+      "observations": 7,
+      "modal_count": 7,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "be": 7
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "זו",
+      "modal_prepared_english_unit": "from",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "from": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "זי",
+      "modal_prepared_english_unit": "for",
+      "observations": 5,
+      "modal_count": 5,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "for": 5
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "זלנו",
+      "modal_prepared_english_unit": "bring",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "bring": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "זמב",
+      "modal_prepared_english_unit": "build",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "build": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "זמט",
+      "modal_prepared_english_unit": "carries",
+      "observations": 2,
+      "modal_count": 1,
+      "modal_agreement": 0.5,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "carries": 1,
+        "carry": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "זנגא",
+      "modal_prepared_english_unit": "causing",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "causing": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "זנגה",
+      "modal_prepared_english_unit": "cause",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "cause": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "זנגו",
+      "modal_prepared_english_unit": "cause",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "cause": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "זסף",
+      "modal_prepared_english_unit": "considered",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "considered": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "זפפא",
+      "modal_prepared_english_unit": "claiming",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "claiming": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "חחלבה",
+      "modal_prepared_english_unit": "compulsion",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "compulsion": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "חטבּה",
+      "modal_prepared_english_unit": "burden",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "burden": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "חמך",
+      "modal_prepared_english_unit": "certainly",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "certainly": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "חפי",
+      "modal_prepared_english_unit": "even",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "even": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "טבה",
+      "modal_prepared_english_unit": "includes",
+      "observations": 2,
+      "modal_count": 1,
+      "modal_agreement": 0.5,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "includes": 1,
+        "include": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "טבהא",
+      "modal_prepared_english_unit": "including",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "including": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "טזדא",
+      "modal_prepared_english_unit": "placing",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "placing": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "טזה",
+      "modal_prepared_english_unit": "play",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "play": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "טכלא",
+      "modal_prepared_english_unit": "making",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "making": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "טנס",
+      "modal_prepared_english_unit": "needs",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "needs": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "טפמו",
+      "modal_prepared_english_unit": "observe",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "observe": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "טפסו",
+      "modal_prepared_english_unit": "join",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "join": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "יאג",
+      "modal_prepared_english_unit": "upon",
+      "observations": 3,
+      "modal_count": 3,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "upon": 3
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "יאי",
+      "modal_prepared_english_unit": "you",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "you": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "יאל",
+      "modal_prepared_english_unit": "with",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "with": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "יאם",
+      "modal_prepared_english_unit": "within",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "within": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "יבכה",
+      "modal_prepared_english_unit": "deal",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "deal": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "יגף",
+      "modal_prepared_english_unit": "done",
+      "observations": 2,
+      "modal_count": 1,
+      "modal_agreement": 0.5,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "done": 1,
+        "does": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ידו",
+      "modal_prepared_english_unit": "on",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "on": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ידע",
+      "modal_prepared_english_unit": "of",
+      "observations": 27,
+      "modal_count": 27,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "of": 27
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ידפא",
+      "modal_prepared_english_unit": "demonstrating",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "demonstrating": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "יהס",
+      "modal_prepared_english_unit": "eliminated",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "eliminated": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "יטדה",
+      "modal_prepared_english_unit": "harm",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "harm": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ייך",
+      "modal_prepared_english_unit": "since",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "since": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "יילד",
+      "modal_prepared_english_unit": "characters",
+      "observations": 7,
+      "modal_count": 7,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "characters": 7
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "יילדה",
+      "modal_prepared_english_unit": "character",
+      "observations": 2,
+      "modal_count": 1,
+      "modal_agreement": 0.5,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "character": 1,
+        "character’s": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ייש",
+      "modal_prepared_english_unit": "toward",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "toward": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "יית",
+      "modal_prepared_english_unit": "under",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "under": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ימהא",
+      "modal_prepared_english_unit": "fighting",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "fighting": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ינזא",
+      "modal_prepared_english_unit": "forcing",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "forcing": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ינרא",
+      "modal_prepared_english_unit": "following",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "following": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "יסמי",
+      "modal_prepared_english_unit": "said",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "said": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "יפד",
+      "modal_prepared_english_unit": "directed",
+      "observations": 3,
+      "modal_count": 3,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "directed": 3
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ירך",
+      "modal_prepared_english_unit": "goes",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "goes": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ירכא",
+      "modal_prepared_english_unit": "going",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "going": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ירע",
+      "modal_prepared_english_unit": "out",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "out": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ירפא",
+      "modal_prepared_english_unit": "getting",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "getting": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ית",
+      "modal_prepared_english_unit": "not",
+      "observations": 8,
+      "modal_count": 8,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "not": 8
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "כסדי",
+      "modal_prepared_english_unit": "tremendous",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "tremendous": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "כסבּי",
+      "modal_prepared_english_unit": "brutal",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "brutal": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "כטּנא",
+      "modal_prepared_english_unit": "associating",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "associating": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לאבלערה",
+      "modal_prepared_english_unit": "violence",
+      "observations": 9,
+      "modal_count": 9,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "violence": 9
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לאחדערי",
+      "modal_prepared_english_unit": "unsavory",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "unsavory": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לאלהערה",
+      "modal_prepared_english_unit": "universe",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "universe": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לאלזעבי",
+      "modal_prepared_english_unit": "unnecessary",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "unnecessary": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לאלמעי",
+      "modal_prepared_english_unit": "unless",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "unless": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לאנרעבי",
+      "modal_prepared_english_unit": "undue",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "undue": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לאסחעט",
+      "modal_prepared_english_unit": "typically",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "typically": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לגחנא",
+      "modal_prepared_english_unit": "regarding",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "regarding": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לההחט",
+      "modal_prepared_english_unit": "there",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "there": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לההטג",
+      "modal_prepared_english_unit": "this",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "this": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לההמף",
+      "modal_prepared_english_unit": "these",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "these": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לההפט",
+      "modal_prepared_english_unit": "things",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "things": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "להטפו",
+      "modal_prepared_english_unit": "reform",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "reform": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לויחימה",
+      "modal_prepared_english_unit": "war",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "war": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לויריג",
+      "modal_prepared_english_unit": "warriors",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "warriors": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לומחיס",
+      "modal_prepared_english_unit": "would",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "would": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לומפיגה",
+      "modal_prepared_english_unit": "world",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "world": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לונכים",
+      "modal_prepared_english_unit": "women",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "women": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לוסגיבי",
+      "modal_prepared_english_unit": "weighty",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "weighty": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לורגיד",
+      "modal_prepared_english_unit": "whether",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "whether": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לזכיה",
+      "modal_prepared_english_unit": "prohibition",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "prohibition": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לזכר",
+      "modal_prepared_english_unit": "prohibited",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "prohibited": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לזסי",
+      "modal_prepared_english_unit": "selfish",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "selfish": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לזפש",
+      "modal_prepared_english_unit": "profit",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "profit": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לזפסּ",
+      "modal_prepared_english_unit": "should",
+      "observations": 4,
+      "modal_count": 4,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "should": 4
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לחחזם",
+      "modal_prepared_english_unit": "that",
+      "observations": 13,
+      "modal_count": 13,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "that": 13
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לחחמדה",
+      "modal_prepared_english_unit": "territory",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "territory": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לטגסו",
+      "modal_prepared_english_unit": "provoke",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "provoke": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לטחלּ",
+      "modal_prepared_english_unit": "similarly",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "similarly": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לטפּחה",
+      "modal_prepared_english_unit": "revenge",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "revenge": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ליאד",
+      "modal_prepared_english_unit": "can",
+      "observations": 4,
+      "modal_count": 4,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "can": 4
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ליההחה",
+      "modal_prepared_english_unit": "responsibility",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "responsibility": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לימרּ",
+      "modal_prepared_english_unit": "sides",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "sides": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לידּן",
+      "modal_prepared_english_unit": "resources",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "resources": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לכחחמה",
+      "modal_prepared_english_unit": "scale",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "scale": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "למזחח",
+      "modal_prepared_english_unit": "some",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "some": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "למנטּ",
+      "modal_prepared_english_unit": "paladins",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "paladins": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "למפי",
+      "modal_prepared_english_unit": "possible",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "possible": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לניטּ",
+      "modal_prepared_english_unit": "so",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "so": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לספג",
+      "modal_prepared_english_unit": "purely",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "purely": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לע",
+      "modal_prepared_english_unit": "to",
+      "observations": 12,
+      "modal_count": 12,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "to": 12
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לפכחחא",
+      "modal_prepared_english_unit": "robbing",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "robbing": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לפפפזי",
+      "modal_prepared_english_unit": "roguish",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "roguish": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לבּרה",
+      "modal_prepared_english_unit": "area",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "area": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לגּדבה",
+      "modal_prepared_english_unit": "threat",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "threat": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לדּזיו",
+      "modal_prepared_english_unit": "torture",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "torture": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לטּנב",
+      "modal_prepared_english_unit": "such",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "such": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לטּרחה",
+      "modal_prepared_english_unit": "suffering",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "suffering": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "מא",
+      "modal_prepared_english_unit": "what",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "what": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "מדפי",
+      "modal_prepared_english_unit": "helpless",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "helpless": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "מה",
+      "modal_prepared_english_unit": "will",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "will": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "מההדי",
+      "modal_prepared_english_unit": "appropriate",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "appropriate": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "מהפי",
+      "modal_prepared_english_unit": "important",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "important": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "מזני",
+      "modal_prepared_english_unit": "narrow",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "narrow": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "מזרי",
+      "modal_prepared_english_unit": "natural",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "natural": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "מטי",
+      "modal_prepared_english_unit": "when",
+      "observations": 3,
+      "modal_count": 3,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "when": 3
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "מטף",
+      "modal_prepared_english_unit": "means",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "means": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "מטפו",
+      "modal_prepared_english_unit": "mean",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "mean": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "מכת",
+      "modal_prepared_english_unit": "kind",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "kind": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "מסני",
+      "modal_prepared_english_unit": "many",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "many": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "מפבי",
+      "modal_prepared_english_unit": "little",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "little": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "מגּפה",
+      "modal_prepared_english_unit": "approach",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "approach": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "נטרי",
+      "modal_prepared_english_unit": "good",
+      "observations": 14,
+      "modal_count": 14,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "good": 14
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "נטזּ",
+      "modal_prepared_english_unit": "both",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "both": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ניחי",
+      "modal_prepared_english_unit": "great",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "great": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "נמף",
+      "modal_prepared_english_unit": "first",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "first": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "נעיג",
+      "modal_prepared_english_unit": "one",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "one": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "נפפת",
+      "modal_prepared_english_unit": "anyone",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "anyone": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "נרסי",
+      "modal_prepared_english_unit": "full",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "full": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "נרפי",
+      "modal_prepared_english_unit": "free",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "free": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "סבף",
+      "modal_prepared_english_unit": "practices",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "practices": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "סבפה",
+      "modal_prepared_english_unit": "practice",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "practice": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "סגח",
+      "modal_prepared_english_unit": "races",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "races": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "סדגא",
+      "modal_prepared_english_unit": "preventing",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "preventing": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "סדרה",
+      "modal_prepared_english_unit": "progress",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "progress": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "סלת",
+      "modal_prepared_english_unit": "risk",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "risk": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "ספכו",
+      "modal_prepared_english_unit": "serve",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "serve": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "סגּח",
+      "modal_prepared_english_unit": "although",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "although": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "סדּה",
+      "modal_prepared_english_unit": "also",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "also": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "סדּף",
+      "modal_prepared_english_unit": "already",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "already": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "עדה",
+      "modal_prepared_english_unit": "herself",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "herself": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "עדן",
+      "modal_prepared_english_unit": "their",
+      "observations": 3,
+      "modal_count": 2,
+      "modal_agreement": 0.6666666666666666,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "their": 2,
+        "they": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "עטי",
+      "modal_prepared_english_unit": "examples",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "examples": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "עיסי",
+      "modal_prepared_english_unit": "exalted",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "exalted": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "פ",
+      "modal_prepared_english_unit": "pcs",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "pcs": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "פבטי",
+      "modal_prepared_english_unit": "acceptable",
+      "observations": 3,
+      "modal_count": 3,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "acceptable": 3
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "פית",
+      "modal_prepared_english_unit": "its",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "its": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "פנפי",
+      "modal_prepared_english_unit": "certain",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "certain": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "פפהך",
+      "modal_prepared_english_unit": "constantly",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "constantly": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "פרגא",
+      "modal_prepared_english_unit": "clearing",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "clearing": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "פרגי",
+      "modal_prepared_english_unit": "clear",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "clear": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "פלּם",
+      "modal_prepared_english_unit": "another",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "another": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "צרא",
+      "modal_prepared_english_unit": "paying",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "paying": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "רבח",
+      "modal_prepared_english_unit": "spells",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "spells": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "רדזו",
+      "modal_prepared_english_unit": "steer",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "steer": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "רילא",
+      "modal_prepared_english_unit": "working",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "working": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "רמח",
+      "modal_prepared_english_unit": "treated",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "treated": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "רפדה",
+      "modal_prepared_english_unit": "stick",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "stick": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "רפמא",
+      "modal_prepared_english_unit": "stopping",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "stopping": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "שב",
+      "modal_prepared_english_unit": "reasons",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "reasons": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "תבה",
+      "modal_prepared_english_unit": "land",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "land": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "תגא",
+      "modal_prepared_english_unit": "launching",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "launching": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "גּיש",
+      "modal_prepared_english_unit": "consideration",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "consideration": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "גּסכה",
+      "modal_prepared_english_unit": "consensus",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "consensus": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "טּרף",
+      "modal_prepared_english_unit": "children",
+      "observations": 2,
+      "modal_count": 2,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": true,
+      "alternatives": {
+        "children": 2
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לּמב",
+      "modal_prepared_english_unit": "combatants",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "combatants": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "לּמבי",
+      "modal_prepared_english_unit": "combatant",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "combatant": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "נּדה",
+      "modal_prepared_english_unit": "committed",
+      "observations": 2,
+      "modal_count": 1,
+      "modal_agreement": 0.5,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "committed": 1,
+        "commit": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "נּמד",
+      "modal_prepared_english_unit": "companions",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "companions": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    },
+    {
+      "target_form": "נּמט",
+      "modal_prepared_english_unit": "comparatively",
+      "observations": 1,
+      "modal_count": 1,
+      "modal_agreement": 1.0,
+      "repeated_high_agreement": false,
+      "alternatives": {
+        "comparatively": 1
+      },
+      "scope": "Source-assisted mapping in this recovered passage. The English unit may contain a fused definite article; this is not a universal language dictionary."
+    }
+  ]
+}

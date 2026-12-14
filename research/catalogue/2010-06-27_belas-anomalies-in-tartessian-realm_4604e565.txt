@@ -1,0 +1,77 @@
+Belas. Anomalies in the Tartessian Realm
+2010-06-27
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/belas-anomalies-in-tartessian-realm.html
+Labels: Belas, Pre-Indoeuropean, Tartessian
+
+ORIGINAL EXTRACTED TEXT
+Eid reven wef sysnerym obdarvatoddau yay af ydumpdud id fnynclriodd: 
+Yoai dys yr Gyltel fagmau iintifiabmy id yr cyyfyt-weaiern idscriptoddau ele wir yduaimae aeg aflong aed yr fnyda vocabusary dys yage taln eid Gyltel sankeass. Tgad ele nuriryfyau edneno-Gyltel nerymmylau, ydclulong fnymnerrwya erom Gyltiafriol aeg yr Lriimanian-Cymsaeciol zid. 
+Nertelusarnad eddyr yr lonssr idscriptoddau, yr fnympmydu oneau, aeg toda led few ungyrmain dalongau, yr fagmau iintifimae mae cynicifelymnad Gyltel (ag yage ssnerymnad eid Iddo-Euroniol talt fnyuld af Gyltel) ele ereidf aeg toda talt nia laen Gyltel ele idereidf. Genna cyoritiriau nusibmy aed iddurpdat teda dutau mae fnyntinuyfyau funerely aiadurintau id eid Ewciidf Gyltel sankeass, tuvyfyryff yr fnynclriodd talt Gyltel ed yr sankeass dys yr cyyfytweaiern idscriptoddau, rater taln ewoter sankeass led edosadud Gyltel nariau:
+Even if the south-western inscriptions did not exist, or if we had no idea how to decode their script, there would be reason to think that Celtic was spoken in Tartessos.
+ueynr, talt loaiingodd ed onnad dys llwmidud cyignifelangy afcarie, id eiter cada, Gyltel dara id rie id yr tdari cyyfyt-weai dys Euroni t' yr WEIt gynedry PC:
+It reinforces something we have known for some time, namely that the Celtic languages in the Iberian Peninsula—possibly unlike those of Gaul and Britain—cannot be explained as the result of the spread of the La Tène and Hallstatt archaeological cultures of the central European Iron Age. To find Celtic extensively used so far to the south-west at such an early date must also call into question the relevance of Hallstatt’s Late Bronze Age forerunner, the Urnfield cultures, in the Celticization of the Peninsula
+0. dunmiunziumlar.duusdinatibkar 
+skar.dunmiunziumlar.duusdinatibkar.sieiai.efum.festilar.ue.bendbilar. 
+belas.festilar.kheu.tbai.tipbatikamadbis.tut.im.menim.sibim.
+1. kev 
+biendeu.furm.baikh.kev.fiusai.traip. 
+adiend.umti.bedù.jep.epa.tibefad.kev.wembis.em.khino.
+2. niadkeu 
+I. na.niai.bedù.biendeu.kev.niadkeu.mindia.
+em.t.ad.e.ju.zadzai.niadkeu.nkar.temude. 
+3. mai 
+em.neu.dum.pes.niai.khkart.mai.khim.sikend.
+mai.khkart.ept.tid.ju.em.mend.
+John T. Koch 
+University of Wales 
+Centre for Advanced Welsh and Celtic Studies
+Albertos 1985: M. L. Albertos Firmat “La onomástica personal indígena del noroeste peninsular (astures y galaicos)”, in: J. de Hoz (ed.), III CLCP, Salamanca 1985,, 255-310.
+Búa 2000: J. C. Búa Carballo, Estudio lingüístico de la teonima lusitano-gallega,Tesis Doctoral, Salamanca 2000.
+Correa 1992: J. A. Correa, “La epigrafía tartesia”, in: D. Hertel, J. Untermann (eds.), Andalusien zwischen Vorgeschichte und Mittelalter, Cologne 1992, 75-114.
+Meid 2008: W. Meid, “Celtic Origins, the Western and the Eastern Celts”, Sir John Rhys Memorial Lecture, Proceedings of the British Academy 154, 2008
+Raybould and Sims-Williams 2007: M. E. Raybould and P. Sims-Williams, The Geography of Celtic Personal Names in the Latin Inscriptions of the Roman Empire. Aberystwyth 2007
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 64 / 321
+Trial reading: keys/off_label/readings/Dwryne_4604e5659e7810ebdd0e.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 48 / 321
+Trial reading: keys/off_label/readings/Dediaalif_4604e5659e7810ebdd0e.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 40 / 321
+Trial reading: keys/off_label/readings/Niriden_4604e5659e7810ebdd0e.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhs_BLNSfKR5v8ZrrzF9j6Vs9tFY3XNxNYGCMsLey_rdjxRsKkkgLq89LExVhrklpa0XCKKn41jaMvBVamL0E2G4tkYu2_kB5HZh7E7w8J3_lwVZUOW-_tzoS076Y2864_NQaQ5vRG2S5Zp/?imgmax=800", "alt": "belas_anomalies_cover", "title": "belas_anomalies_cover", "width": "237", "height": "313", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1Wzx-nDL_intNaIKPhoux240Ah7hCeGPXzWjEkelEU4-J3Cyz8YdFWrSStEQwlqeI234f7-ZGF6STN5MlJglIVCUXi-btbJuujpTSiRKcG4gnEP6CNOXrDiCfKHPnhjSaJ39nPMXzoic/s1600-h/belas_anomalies_cover%5B6%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

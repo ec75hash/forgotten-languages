@@ -1,0 +1,65 @@
+Languages from the Thar desert
+2010-01-30
+https://forgottenlanguages-full.forgottenlanguages.org/2010/01/languages-from-thar-desert.html
+Labels: Eddag, Philosophy of Language
+
+ORIGINAL EXTRACTED TEXT
+Ne Vielak (Rajastan) mianelyr elovi an graeybeyn an birdokeyelir Vielak nidoraiel reyirder, slodeyides ind ne vargereyn ys Aeyrkmre sleddelemred. An nrai ys ddee sleddelemredeyn areyn Vielako in bnegamannad elnageyige. Vdyogdy ddee, ddene inne ayn rew sleddelemredeyn weene raelyr Vielak elove. Slawever, ne Vielak sleddelemred an Aeyrkmreodna inne nad areyelyr slamagreeaeyeyn rram ne baand ys voew ys esnok kambaodora. Aageser wog ne Vielak elovi inela Bisdeyn, Berona, Vrieyo, Keyrg, Kir Inomireyn (Harjana) nas Beynjivo, inelel ys zam beik Vielako evre ind slami an ddeor uws rimoelody. Memvereyn ys ddei esnok graeybeyn ysdre bnerer a' kraoger ddemeelvdy ineyn Vielak veelragang a' viroaey kelnaeyn nas arovdy.
+Vielako areyn (Jaria, Pajari) bakre mianelyr an slaeys-wdyders Bikodna,slaeys-eiders Arrna, slaeysers Inrgnaodna nas ne Geyelga Diddy. Dde Vielako elnageyigi areyn an kradikd wog ayn neymver ys elnageyigdy an ne gorrerred kaeyndrody weene ard areyn bakre, nas anreleyreki rram ddei elnageyigdy ra Vielako an braedok, vakiveyeliras, marbaelagyr nas slasndix areyn anevodivele. An Bikodna, Vielako areyn eynger drrag anreleyreki ys Anga-Irasna elnageyigdy, vissa Eyrgey, Slango nas Elingi. An Inrgnaodna ard areyn eynger n'anreleyreki ys Giro nas Bisda, an Aeyrkmreodna ne Vielako elnageyigi areyn anreleyrekes vyr Aeyrkmre, nag, a' in eldyer sdred, vyr Reysona, nas an Arrna in nemirkiveli gegnee ys anreleyreki rram Berona kna vi raeyng. An ne Geyelga Diddy Vielako areyn anreleyrekeg vyr Inrivok.
+An ne kredriel birdeyn ys Vielakodna, weene Vielako nag Vrieyo beikereyn elovi slogi vyr sloge, mnayr Vrieyo wargeyn inne eyes an Vielako, inelveod n'wiaodi anreleyreki ys Vielako eybra Vrieyo areyn meyk drrager.
+Haspelmath, Martin. Does linguistic explanation presuppose linguistic description? Studies in Language 28.3: 554-579.
+H. Shriniwasarangachar Biligiri, Kharia: phonology, grammar and vocabulary
+Peterson, John. 2006. Kharia: A South Munda Language. Habilitationsschrift, Universität Osnabrück.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 74 / 268
+Trial reading: keys/off_label/readings/Dediaalif_339ee9570907c94da4f5.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 21 / 268
+Trial reading: keys/off_label/readings/Niriden_339ee9570907c94da4f5.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 7 / 268
+Trial reading: keys/off_label/readings/Dwryne_339ee9570907c94da4f5.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-RQpgvqgIJI_GW3FttryOoDq6N_VoEVtVnmRlWdSy7hWYPEKGN9ManCesUV42s2eadHYYTQgsKr3Hnl3C5KZWVMK0g1i2E9bGhhnnkr4pr0fJb8Oo_7G7qYmqXOaL7v0Ea8HZI3X4BV0/s320/thar_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-RQpgvqgIJI_GW3FttryOoDq6N_VoEVtVnmRlWdSy7hWYPEKGN9ManCesUV42s2eadHYYTQgsKr3Hnl3C5KZWVMK0g1i2E9bGhhnnkr4pr0fJb8Oo_7G7qYmqXOaL7v0Ea8HZI3X4BV0/s1600-h/thar_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Osceola the Seminole; or, The Red Fawn of the Flower Land", "source_url": "https://www.gutenberg.org/ebooks/35620", "mode": "of", "aligned_word_pairs": 51, "consistency": 0.4737, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/e1002f19c69f9483d7c660b7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35620", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A History of Epidemic Pestilences From the Earliest Ages, 1495 Years Before the Birth of our Saviour to 1848: With Researches into Their Nature, Causes, and Prophylaxis", "source_url": "https://www.gutenberg.org/ebooks/67182", "mode": "omit_a_an:raw", "aligned_word_pairs": 48, "consistency": 0.3684, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/18df17054a476b21a0532f93.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67182", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A History of Epidemic Pestilences From the Earliest Ages, 1495 Years Before the Birth of our Saviour to 1848: With Researches into Their Nature, Causes, and Prophylaxis", "source_url": "https://www.gutenberg.org/ebooks/67182", "mode": "omit_a_an:hy", "aligned_word_pairs": 48, "consistency": 0.3684, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/513923e3f2e81496efe0359d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67182", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Short History of French Literature", "source_url": "https://www.gutenberg.org/ebooks/33062", "mode": "hy", "aligned_word_pairs": 45, "consistency": 0.3571, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/6b6e300d8e50faa3c65df107.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:33062", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Short History of French Literature", "source_url": "https://www.gutenberg.org/ebooks/33062", "mode": "omit_a_an:hy", "aligned_word_pairs": 45, "consistency": 0.3571, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/e86d925d1601d5572808483c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:33062", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The salon and English letters", "source_url": "https://www.gutenberg.org/ebooks/71916", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/dd94a5eb4e00b0c0be0de30d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71916", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The salon and English letters", "source_url": "https://www.gutenberg.org/ebooks/71916", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/9ee4793740c7b675947b0c6c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71916", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Cicely", "source_url": "https://www.gutenberg.org/ebooks/72219", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/2f85eb9f2d2d9f8b758ac111.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72219", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Cicely", "source_url": "https://www.gutenberg.org/ebooks/72219", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/0ddf00fbad6ca3c55ca763c5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72219", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

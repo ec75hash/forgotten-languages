@@ -1,0 +1,65 @@
+Signer ent Simboler
+2010-08-02
+https://forgottenlanguages-full.forgottenlanguages.org/2010/08/signer-ent-simboler.html
+Labels: Nordien, Nordiske
+
+ORIGINAL EXTRACTED TEXT
+Signer ent simboler
+Bok her skitett merkelig signer ent simboler aff Germanig, ent delikulenrlig frug Skandinavska, ikonogrefi melan de Bevegning Periode ent de end aff de Vikong Ald. 
+Na de Mid Alds, kunstister i Europska kultuar konzentratend protomimirlig op verkelistik tolknings aff eregniss ent bekims ent op dokumentbeji op aff de veld. Van de Renenissenke opkrigds, kunstister utvikelened tekniker aff teskun (e.g. perspektive) ent hog nivä aff sophanstikatiop til innskrifft medelands inan smukningbejive elabooderbejiops. Des utvikelning reekened its ertenk i negendien jarzent Klasikism ent Verkelism. En Gud Kunst interes i ‘Niderdik Miriupgiveny’, va utkomend teed de Romantik bevegenment, vare ven utdrukened i en Renenissenke manner, representenig ziroik selvholdnings van kopiig Klasikenl Miriupgiveny. En grup aff negendien-jarzent kunstister, ikludig Dante Gabriel Rossetti, Holman Hunt ent Everett Millais fondened de Pre-Rafaelitig Bruderhud. Johan Ruskin, ver tenugt enesthetik teori bej Oxford, erenkenme en forenen ent publik forsvarener aff de grup.
+De medlids aff des grup sketend de simbolism ent ikonogrenfi aff de Goenthik periode. Rossetti verked samen met Edvard Burne-Jones ent Vilhelm Morris. Morris vare en merkvard endmirer aff frug Skandinavska kultuar, ent hans idees varet ekstremelig iflitendienlig for de utvikelning aff de Engelska Handarbet Bevegenment, va originend van Pre-Rafaeltig ideologi. Enbstragerning, va utvikelened teed de frug twenkravath jarzent, bejvarsukened til komuniken mer direktlig met emoti ratzir dan met de isagenekt.
+Mika aff de frug enbstrageren kunstister (Picasso is varseen de erenst vetenn) fonden ispiratie i tribenlig kunstefakter. Ekter, enlit Rubin (1984), soma negendienig-jarzent primitivist fargear sketend pre-Renenissenke Europska stils for der enfakhet ent sinritt – dee seeg verd i de enbsenke aff kompleks aparats aff teskunist liktig ent perspektive.
+Binder, Pearl, 1972, Magic Symbols of the World. The Hamlyn Publishing Group Ltd. London.
+Düwel, Klaus, 1983, Runenkunde. Second edition, Metzler, Stuttgart
+Fuglesang, Signe Horn, 1986, ‘Ikonographie der Skandinavischen Runensteine der jüngeren Wikingerzeit’; i: Roth, Helmut (ed.), Zum Problem der Deutung frühmittelalterlicher Bildinhalte. Jan Thorbecke Verlag, Sigmaringen
+Goodman, Frederik, 1989, Magic Symbols. Trodd Brian, London.
+Jørgensen, Lars and Petersen, Vang, 1998, Guld, Magt og Tro. Nationalmuseet, Thaning & Appel, Denmark.
+Lindqvist, Sune, 1968, Sagnet om Hild. Skalk.
+Pennick, Nigel, 1992, Rune Magic. Aquarian/Thorsons, London.
+Thorndike, Lynn, 1929, A History of Magic and Experimental Science. 1., The Macmillan Company, New York.
+Wimmer, Ludvig, 1887, Die Runenschrift. Weidmann, Berlin.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 51 / 345
+Trial reading: keys/off_label/readings/Niriden_0f7e5158536f74cd5661.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 11 / 345
+Trial reading: keys/off_label/readings/Dediaalif_0f7e5158536f74cd5661.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 2 / 345
+Trial reading: keys/off_label/readings/Dwryne_0f7e5158536f74cd5661.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1SH-m2IOX3V0_MZvLc1QUygTvERi4WuaMwzO6ydVtPW5M0loJLRemsUPDdJ-bnZyET97v4uIsJg4ohkGldYCeFMpzE8uH36l5pPAMAfd9F03Pt_8eOid8G4fYsj7GeO3_cdb6K1FCK10/s320/signer_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1SH-m2IOX3V0_MZvLc1QUygTvERi4WuaMwzO6ydVtPW5M0loJLRemsUPDdJ-bnZyET97v4uIsJg4ohkGldYCeFMpzE8uH36l5pPAMAfd9F03Pt_8eOid8G4fYsj7GeO3_cdb6K1FCK10/s1600/signer_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

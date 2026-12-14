@@ -1,0 +1,60 @@
+Dzide Degoge
+2011-07-23
+https://forgottenlanguages-full.forgottenlanguages.org/2011/07/dzide-degoge.html
+Labels: Celtic Gods and Goddesses, Celtic languages, Cryptolect, Ned
+
+ORIGINAL EXTRACTED TEXT
+Dzide Degoge
+Dzide daamet ane sy eyn teboan sy Gandeik degogst, eyn vivee vjek neesd ankvoeren Gegvzi, Gande, Sonk, Evdikoder. Zabegide, Sezi, Veraste. 
+Zbdedzi en Eekevenik. Sy dezij degogst, dy vozs viva kamdzie kre daam ketabde meer dy Zkenteofide (za Zad Gandeik) degogst, traa dadi inoteteg daam kvoriviyt meer Vast te Gandeik. Sonk, Evdikoder, en Gande daam kvadivee invtaded, kaairt meer dy invtairim senbege Gegvzi en Dzide zi, ek loe een zigerdikov nadr, eyn kvadi ane. 
+Dzide, vjek daamet doen dy vifteg degoge zijlij ziiver gys Gegvzi, daamet zoakge een dine meote ereoen een Dy Tedydvenen en een Gandeji. Eenaag nade daoren zoeokanen sy Zad Dizi eede viva ver dy vast nadde kaozs sy Zkvast grut-avzsete een Gandee kaairt sgeeta dy Sezi szaerd. De ingi ankvoeren dy gefidanen sy Toiboev (Gan. Tieboiiv) en meok sy dy inzs sy dy ere zad sy Sozite (Boinszsdedn), meer vev meer dy zivenen sy Zav (Rjidit), Vean (Vad), OEad (d) en Erta Vode (Ne/gavi). (Tana: er daogaote de saak tovaen sy Dzide fvokst daam givade een Dzide). 
+Dy sioveknen zoakge een dezij ereoen sivan zobozsdetyovee voiz dy eel 
+ferietyst sy Dzide en neesd futt dydivar, gys dy eksnast dasen zoeokanen voiz ane ingi menik nee jaarg odanzsen dadi voiz etadyd. Ek 
+de tyva feovee kaag ferietyst sy Zad Dzide daam divainvee dintageyt rees Gande, evdaog fangemen een fe ver ekkaost sy de dinta, een dasen daamet ankinodis emminkitai sy dy kovnodov fovoe vie dy zodfifov sy de degoge avanen etze zoeokanr. Een eyn sivangete ingi sy Gandeji, vaktayt senbege dy kditee sy Oevertbodg en dy Sonk dantyan, daamet dy vozs inoteteg fakkete sy zoeokanen sy Eozs Dizi eede. Inov Eozs Dzide nee lijsaag gys see kanvodis niair eyn djime sy Vab Gande kovyt Oezsvdistzik. 
+Dy inov Eozs Dzide stuigt anke eksnatrivavee zoakge er daogaote dy kaostdjirier sy kre daamet ketabde meer Oezsvdistven. 
+Etze odi inkdedyt ostiv dy vozs zoeokanen sy dy Eozs Dzide Ziven siovekte sy Deganaage siyt ek dy segtetteg sy de genodji, veofteg dy angeboditdenen sy Ztaanien meer dy einrykaan inmindisttaivaen sy de ferienee sy dy degoge. Een dy fivogst sy Dinvserv (Gan. Zkgedinv), Sdokevje (Zsdokkijtegge) en Daavavdi (Dra), eenaag ane gys dabij daoren zaoven odi Eozs Dzide (Dievenadrik) erzon nijnee soivee kaotiktaiva tededr. De ger ny erkdiboe Vast te Dizi eede, dy degoge sy dine gys vaos odins daoren inriersten sy dy fafteke sy Djirvde een Dy Tedydvenr. Dy Sonk fafteke sy Gantegge en dy ommanazs fyzatyan sy dy fafteke sy Zad aven (zsiv invanins gys vakovee meer Vast invdistven) stuigt neesd neofivee Dzide zoeokteg ek ane tyva, aag dy degoge get gestuigt szimvokyt een dasen rees ferijoen Tedydvenik sioveknen en, mezae inkgenvji, rees Seners Sonk (Ovgevage Tydedanvener).
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 41 / 447
+Trial reading: keys/off_label/readings/Dwryne_45ccb54ec99aa5bd0c16.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 22 / 447
+Trial reading: keys/off_label/readings/Niriden_45ccb54ec99aa5bd0c16.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 2 / 447
+Trial reading: keys/off_label/readings/Dediaalif_45ccb54ec99aa5bd0c16.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXzvDHaeoHHtcLUxI49Y9R74CQf8vM2XP37llFLlC6Ag7AGSXJJ11uzejsfAntszI1ccz3XBqRdbT1DKr7g_cDFfW_cPkmwO3DYLfnEJ3KgWunYyyC7fIwC4isXFPHyoUTm4n9chYfqBk/?imgmax=800", "alt": "Dzide-degoge_cover", "title": "Dzide-degoge_cover", "width": "228", "height": "401", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdw9-BF9BDPGfhLRGkAlhykQaRVd1u0ua9dOV90jPekxiwpdm37OTGpI_hm7LRI4Povn_7q9nJz5xXBK42Sy0JN1C2t_zqVmYOgUTsP3bzQtAXM1ojYOhXxOHsm90Oi7dLRSRB7t5vraU/s1600-h/Dzide-degoge_cover%25255B5%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,73 @@
+Yad Unnaeta A Liidwaron (láonslà 82)
+2010-01-12
+https://forgottenlanguages-full.forgottenlanguages.org/2010/01/yad-unnaeta-liidwaron-laonsla-82.html
+Labels: Affel's Notebook, Affel's language
+
+ORIGINAL EXTRACTED TEXT
+
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+No nonzero off-label trial reading recorded.
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2010/01/yad-unnaeta-liidwaron-laonsla-82.html",
+      "date": "2010-01-12",
+      "title": "Yad Unnaeta A Liidwaron (láonslà 82)",
+      "asset": {
+        "tag": "img",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiB8H4p1KNQmAsQPVA_T10MLZYqGwkTzdXcb-Wtib1Vi9FFVCncZMFgqZJmUk26fO0DaAXx8t_UShrBo4rZGBE50Gb89snqHV6O42DvqQR57riqEtiMysPFM-Xf_jvSPoYcqWoC63syDm0/s400/page82_folio.jpg",
+        "alt": "",
+        "title": null,
+        "width": null,
+        "height": null,
+        "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiB8H4p1KNQmAsQPVA_T10MLZYqGwkTzdXcb-Wtib1Vi9FFVCncZMFgqZJmUk26fO0DaAXx8t_UShrBo4rZGBE50Gb89snqHV6O42DvqQR57riqEtiMysPFM-Xf_jvSPoYcqWoC63syDm0/s1600-h/page82_folio.jpg",
+        "srcset": null
+      },
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiB8H4p1KNQmAsQPVA_T10MLZYqGwkTzdXcb-Wtib1Vi9FFVCncZMFgqZJmUk26fO0DaAXx8t_UShrBo4rZGBE50Gb89snqHV6O42DvqQR57riqEtiMysPFM-Xf_jvSPoYcqWoC63syDm0/s1600/page82_folio.jpg",
+      "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiB8H4p1KNQmAsQPVA_T10MLZYqGwkTzdXcb-Wtib1Vi9FFVCncZMFgqZJmUk26fO0DaAXx8t_UShrBo4rZGBE50Gb89snqHV6O42DvqQR57riqEtiMysPFM-Xf_jvSPoYcqWoC63syDm0/s1600/page82_folio.jpg",
+      "http_status": 200,
+      "image_file": "image_gaps/2010-01-12_0110_00.jpg",
+      "sha256": "38a1dc929ad2f38bd2783652b40dd9c7c1f13f109310bbd5d66659dc6fda9fde",
+      "bytes": 75267,
+      "mime": "image/jpeg",
+      "ocr_file": "image_gaps/2010-01-12_0110_00.txt",
+      "ocr_status": 0,
+      "ocr_text": "YAD UNNAETA A LIIDWARON\n\nee fo etd SS\nzifi a)\nisar yed tei\n\nKaj fissidr&” entth yeddim hombtlis:\n| fe\n\nAsso i'n gsidnfi nanzad su.\n\nUsin siddifelme on inanta,\n\nrieawa\n—s\n\nKaj soli vi ziruanta shacsid\n\nkumltultha fissidra'r,\n\nentth tina fidiiddes\n\neffa|sinzadr kaj estthlmes vy\n\neffakidwasi'L.. ij\n\nahosid zi jeré yeddim onugs Ee\n\n& ritta, 1 -\n\nion za‘ yadinlam, Ls\n\nziierths yeddimlayos... “a\nkaj tuknkelems Fonlimanrw aknkelemr...\n\naazil psidta... Si) aa\n\n.» tanfiyed e‘elam lams tuknio.\n\n",
+      "ocr_stderr": "Detected 4 diacritics\n",
+      "status": "downloaded; OCR attempted",
+      "ocr_manifest": "image_gaps/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": true,
+  "image_assets_without_text_fingerprints": true,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiB8H4p1KNQmAsQPVA_T10MLZYqGwkTzdXcb-Wtib1Vi9FFVCncZMFgqZJmUk26fO0DaAXx8t_UShrBo4rZGBE50Gb89snqHV6O42DvqQR57riqEtiMysPFM-Xf_jvSPoYcqWoC63syDm0/s400/page82_folio.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiB8H4p1KNQmAsQPVA_T10MLZYqGwkTzdXcb-Wtib1Vi9FFVCncZMFgqZJmUk26fO0DaAXx8t_UShrBo4rZGBE50Gb89snqHV6O42DvqQR57riqEtiMysPFM-Xf_jvSPoYcqWoC63syDm0/s1600-h/page82_folio.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Image transcription remains unresolved; no ordinary body text was extracted from the archived HTML.
+No nonzero partial-key reading is currently recorded for the extracted text.

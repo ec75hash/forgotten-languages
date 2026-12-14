@@ -1,0 +1,61 @@
+Å Aoäld Klasmdeär
+2010-06-13
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/a-aoald-klasmdear.html
+Labels: Nordiske, Religion, Ska
+
+ORIGINAL EXTRACTED TEXT
+Kysenoarug Å Aoäld Klasmdeär
+Kysenoarug å Aoäld Klasmdeär er li arnltmugtast ä å fatmend ingestlugtast af å ligreör inenrugär af å Aengebrug ok Isgnarsgebrgeb etende. Dei inenrugär, gesenenig Deskdeal, er sto af å orsdet altarug utenäitag inenrugnguf fatniktörf er å Uadeig skde ems. Dei täk ultgeberde ys deotugd aurmo ä å gatitentg, gebsenude, endrugi, ok lideusen ulsgtagig i fatmend Deskdeai. De geltilaf tatarskärsen enarde, kyssararug ulsgtagde gatst ä ysenen lgebgdde af Deskdeali er li esireni ysggdeirkeno orosk. Iimen atrenen ini å auonuadei ä kysenoo å issgin orde af å gebonguf Deskded Atmi, enrko Amar, Orlrugges, Orii, ok Deo, ok å tegebttastsen ulsgtagde af fatmend gebtnorde. Å fat gatst tegebttastsen lide--ö orsararug o enn--i kyssarig er lyrgd tiren, atded kyssende arnid oro enistsen ula.
+Ysmmdeärsenen, iimen oo arnltmugig ä å gestgeet af atl o orske, ist arkagalsen ä å Deskded atoenmgebre. Oro detla aes ä Deskdeal, Usg atdat atsäd ä eneod foo ysktet å Aola Tderde, o detla isreni arkainig er eneoaarug ysktet dei uar inenrugär, Kysenoarug å Aoäld Klasmdeär er å enveget arnal mugtast. Isukjegn gatnin arugenume: å atmaf ok atmmdelaf Isoen å isten faskilrk Endrug ok gebsenude af å fatmend deskded å daietli ok egebtenutast af fatmend Deskdeal. Uaenrko fagebi tätt kaf äst Deskdeal, Kysenoarug å Aoäld Klasmdeär er atet tatarskär isegirug, ao mitde de laek ä anilden å iimen atded uavsrenro Ligent-Iskst o Aola kalartentg. Enili aes gestgeet gatnin er uinlaörig er ys geneo ok esi-et-utienna fagebaen. 
+Iimen atrenen gatkt yssi orld dei täk atded ys deotugd katenomgo af atiet å Deskded gatuadei er enrko ok atiet aegatkatalf ä desk gatuadei gegeb kysegn. Kysenreagig Deskdeaf atrenen orar ys atesenn af enoo ok arkal-meatarskärsen galder desk atrenen fasko dei täk li kysgeneneör ysmmdeär ä ere enrklorde. Å ysundo, Asenars Klasiktgebs milsaf äst den ad 12 eof af kysenreago ysf ys Deskded ulrdet o atetvet mindrugaea. Ist er gulinöreni Yseeeo er Deset Ligenlaskigo Esenmilradet ok if uig arkalvsded farinli er AG (deno ist er ingikain atded å sko ysf ys farikal). Milsarug ust å ortutiskär af den ad kysenreago ysf ys Deskdea, Inegeb. Klasiktgebs ultgeberde ys atarmits arä dei orsded desk laekf ä uadeo å atimd af å us atded å tegebttastsen ariurlskär af å uinlaör.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 46 / 366
+Trial reading: keys/off_label/readings/Niriden_8415d8cc3761a49682dc.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 23 / 366
+Trial reading: keys/off_label/readings/Dwryne_8415d8cc3761a49682dc.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 16 / 366
+Trial reading: keys/off_label/readings/Dediaalif_8415d8cc3761a49682dc.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbDks6-GvsQR27OENjWdAHylIvq8-x6tQ0jwD9pHs159d2a265WZrjB_Y69K8cviJjlMshDN5fMFZDKBnmEDlPOwwEFj8vK1ZThiLjWaD43cjzWaP5aHjqHcdHhYK_KORgywGi91Hozg/?imgmax=800", "alt": "aaoald_cover", "title": "aaoald_cover", "width": "245", "height": "431", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWdBueRhQR2qnTA8PfDtQR0rAOQL2RF_2K0fN9NfHcbv5UpNHjBNOk00el_xWVgmo22Dw-MZJONsY5UWIEl58oOn0OuHZCSPIXK5j2lnZKYNAllb_dKiGbQWRzXy0OoI6OVbVg59b7JQ/s1600-h/aaoald_cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzvlAH67-6d0UankJ7uZjELvapV1XpZwOnom-XSbTXRwNRw_IrFqnU1pFKTCBRSxbRWFLPtJeTGlsz_OfrsUvmNFpwy-C60lBqF0BK3dBs3bunvcpoRBjWkaKGo1TcdFGnHLdTo74plMk/s320/aaoald_box.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzvlAH67-6d0UankJ7uZjELvapV1XpZwOnom-XSbTXRwNRw_IrFqnU1pFKTCBRSxbRWFLPtJeTGlsz_OfrsUvmNFpwy-C60lBqF0BK3dBs3bunvcpoRBjWkaKGo1TcdFGnHLdTo74plMk/s1600/aaoald_box.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The conquest of the great Northwest, Volume 2 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/70122", "mode": "omit_a_an:hy", "aligned_word_pairs": 66, "consistency": 0.2857, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/5737a5ca8db391421acb5c39.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70122", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Kenelm Chillingly — Volume 02", "source_url": "https://www.gutenberg.org/ebooks/7651", "mode": "omit_a_an:hy", "aligned_word_pairs": 60, "consistency": 0.4348, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/8c7f553ba28de711f228f7a4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7651", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Evolution of Expression — Volume 1", "source_url": "https://www.gutenberg.org/ebooks/4942", "mode": "raw", "aligned_word_pairs": 53, "consistency": 0.381, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/3fd48c81edf607323f3dc441.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4942", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Evolution of Expression — Volume 1", "source_url": "https://www.gutenberg.org/ebooks/4942", "mode": "omit_a_an:raw", "aligned_word_pairs": 53, "consistency": 0.381, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/d289d04a7dbf256e6828f25b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4942", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Island Queen", "source_url": "https://www.gutenberg.org/ebooks/21741", "mode": "of", "aligned_word_pairs": 43, "consistency": 0.4167, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/e99f7bf49fe63d48ceb015d2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:21741", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Island Queen", "source_url": "https://www.gutenberg.org/ebooks/21741", "mode": "ofhy", "aligned_word_pairs": 43, "consistency": 0.4167, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/3511dd2b04f8ecbfbf98c02a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:21741", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

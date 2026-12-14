@@ -1,0 +1,60 @@
+Řučari ter verikano vari
+2011-01-22
+https://forgottenlanguages-full.forgottenlanguages.org/2011/01/rucari-ter-verikano-vari.html
+Labels: Romani, Romaniel
+
+ORIGINAL EXTRACTED TEXT
+Řučari ter verikano vari
+Renasanz sčolari lošiben mazoř ka řuşover ziřinkar vari ka enigmatik problema vari ter sebsali variazija, linguistik dithsimo, me relaši vari maškar čibi. Githzhar san nazional vernakula sebsali vari, butipen filologika upar ter sakral sebsali vari suč edna vari Atiniki, Romani me Iehudni, me vomvari ter eřotik sebsali vari ter Temikano Miro kjerde edna tema real mazoř phanmavno me komparativno gledan vari ka sebsali studija. 
+Temikano fanin an sebsali sigima rezultata vas an edna phoskhari ter sočuno fapkni vari kia humanisti sčolar vari, edna vari čuseno vas an aneli historiografika fapkni vari; metar ter se teřt vari, sarso, si akhaš kothoř řučari vari me ter rokzhjov zathmikano akiben. 
+Ada me vari mazoř ludari khaserel indeř ter adevo řučari vari krivno an Romani real keči eřist naj fizika kopi vari. 
+Marcus Zuerius Boxhornius (Marc Zuer van Boxhorn; 1612‐1653), Antwoord van Marcus Zuerius van Boxhorn, gegeven op de Vraaghen, hem voorgestelt over de Bediedinge van de afgodinne Nehalennia, onlancx uytghegeven, in welcke de ghemeine herkomste van der Griecken, Romeinen ende Duytschen Tale uyt den Scythen duydelijck bewesen, ende verscheiden Oudheden van dese Volckeren grondelijck ontdekt ende verklaert worden, Leyden: Willem Christiaens vander Boxe, 1647
+Marcus Zuerius Boxhornius (Marc Zuer van Boxhorn; 1612‐1653), De Graecorum, Romanorum et Germanorum linguis earumque symphonia dissertatio, Lugduni Batavorum: ex officina Guilielmi Christiani, 1650
+Abraham Mylius (Abraham van der Myl; 1563‐1637), Lingua Belgica sive de linguae illius communitate tum cum plerisque aliis, tum praesertim cum Latina, Graeca, Persica, deque communitatis illius causis, tum de linguae illius origine et latissima per nationes quamplurimas diffusione, Lugduni Batavorum: Ulricus Cornelii et G. Abrahami, 1612
+Gerardus Johannes Vossius (1577‐1649), Etymologicon linguae Latinae. Praefigitur eiusdem deliterarum permutatione tractatus, Amstelodami: apud Ludovicum et Danielem Elzevirios, 1695. [Editio primus: Amstelodami : Apud Ludovicum & Danielem Elzevirios, 1662]
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 13 / 294
+Trial reading: keys/off_label/readings/Dediaalif_9b083e78ca40be8967dd.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 11 / 294
+Trial reading: keys/off_label/readings/Niriden_9b083e78ca40be8967dd.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 1 / 294
+Trial reading: keys/off_label/readings/Dwryne_9b083e78ca40be8967dd.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuQVDub5W-MGWI-r0ONNFgp9QtemX8c5zOoxa_DKZZx4zKlUfjuch1A7Z8bJnXbMat_isUGhGlhSAgLIc3V7-TLhotvJLe2psxrool7c3pZZOYXhKUW2arnYr58KDdeLoQ2rgVQ5VILw/?imgmax=800", "alt": "ruchari-ter-verikano-vari_cover", "title": "ruchari-ter-verikano-vari_cover", "width": "248", "height": "327", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2OD9AH53afSNRSd4XZBJ6MURsF-Jw9V4XGtcgNq5fWiNu1dksklb3HL-G1ht3AyrQCuRUfDWJWIS0550rQYKOXZZvOA3CHe84i4KJtLWO1E9CgFJpm1iQt3p4ZwRQqN76lVHfSgkiqQ/s1600-h/ruchari-ter-verikano-vari_cover%5B6%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRnkggjQ8PkqxLCYLMgHIU71YTb26usVkuUTaVh3tInjgmBS4pKJ4syKCcE7Iid_2HyYbl1XAa8Sx850FvOzh_jEtX4M-T6u-I_epop_SmryD4QY66ng6clEh6fG0OTXsbiYtvwG6N1Q/?imgmax=800", "alt": "sep4", "title": "sep4", "width": "242", "height": "19", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBwOg3cEvLIGwxBTx3wql-R3wGPYtkRYZcFHJCJ6x_5t8kY5HSWOUo-oLKOqMSithU1kcfruc4doqYlbirUxM_Xr1cnRgn2Z4E8yhmtgRaO31ZeT-np-e9t-CH_NCuaFI6iiA0G_Ekmg/s1600-h/sep4%5B4%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

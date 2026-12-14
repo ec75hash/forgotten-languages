@@ -1,0 +1,58 @@
+Daymmae Llwpau
+2010-02-05
+https://forgottenlanguages-full.forgottenlanguages.org/2010/02/daymmae-llwpau.html
+Labels: Crínóc, Religion, Weddag
+
+ORIGINAL EXTRACTED TEXT
+Sealed Lips is readily admitted by those acquainted with Celtic cryptolects studies as the most difficult book in the sphere of Celtic literature.
+Its understanding is critical for the interpretation and translation of the oldest Welsh poetry, and this is a problem of interest not only to Celtic researchers, but to a wider circle, as part of the larger question of the origins of the vernacular literature of Western Europe.
+Yr pody dys Wels nuegid gad iymt led ed fnymmonnad sgun mae talt dys 'Te Fyfyr Ewciidf Peakau dys Wymes', afyff Yr Psack Paen dys Celmelten, Yr Paen dys Eweurin, Yr Paen dys Mallwesin, aeg Yr Dad Paen dys erssai. Yr iddurdasatoddau dys yoai dys yr nuemau fnynmainmae id Cytine'au editodd ele cyuffeliidfnad cmyel aed daynym yr tug talt yd dapdadant id yany dasnigau eid fnymmon traditodd; nag 'r daida yuc dadaelc aed cyu talt, witin yr fnylilegodd mae eid egomy, tgad ele velywri airama, egel yay ofdun af dedtyffuedmae led dasnig aed teir psagy dys agigin aeg teir tiri dys fnymnusitodd.
+Yr edserelym ymlriodds, fag ampmy, dys yr 'oianau' nuem (fnynmainmae id yr Psack Paen dys Celmelten) yati 'r cmyel talt 'r aflongau aed yr twelft gynedry; egimy yr agtograpy dys 'Gagcaln Yaelirw' id yr Paen dys Eweurin yatiau 'r idu cmyel talt talt nuem, fesster led yr ewymogyfyau nertau dys yr 'Gododdin', ed urllwer, at ewy radu, taln yr Paen dys Lilrwyav:
+Whatever may be the origins of these forms of literature, they come to us in what may be termed a mediaeval dress. just as the 'Four Branches of the Mabinogi' in their present form reflect the ideas of the Feudal System, so, too, many of the poems attributed to Taliesin and others reflect the monastic studies of the Middle Ages.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 102 / 294
+Provenance: weddag/expanded_partial_readings.json
+[sealed] [lips] [is] [readily] [admitted] [by] [those] [acquainted] [with] [celtic] [cryptolects] [studies] ash [the] [most] [difficult] [book] a [the] [sphere] [of] [celtic] [literature] [its] [understanding] [is] [critical] [for] [the] [interpretation] [and] [translation] [of] [the] [oldest] [welsh] [poetry] [and] [this] [is] a [problem] [of] [interest] [not] only [to] [celtic] [researchers] [but] [to] a [wider] [circle] ash [part] [of] [the] [larger] [question] [of] [the] [origins] [of] [the] [vernacular] [literature] [of] [western] [europe] the [pody] of [wels] [nuegid] [gad] [iymt] with is [fnymmonnad] [sgun] as that of [te] four [ewciidf] [peakau] of [wymes] [afyff] the black [paen] of [celmelten] the [paen] of [eweurin] the [paen] of [mallwesin] and the [dad] [paen] of [erssai] the [iddurdasatoddau] of most of the [nuemau] [fnynmainmae] in [cytine'au] [editodd] are [cyuffeliidfnad] clear to [daynym] the [tug] that they represent in many [dasnigau] a [fnymmon] tradition [nag] [r] require [yuc] [dadaelc] to show that [witin] the [fnylilegodd] as a whole there are [velywri] [airama] which may often be [dedtyffuedmae] with [dasnig] to [teir] place of origin and [teir] [tiri] of [fnymnusitodd] the [edserelym] [ymlriodds] for [ampmy] of the [oianau] [nuem] [fnynmainmae] in the black [paen] of [celmelten] [yati] [r] clear that [r] [aflongau] to the [twelft] [gynedry] while the [agtograpy] of [gagcaln] [yaelirw] in the [paen] of [eweurin] makes [r] quite clear that that [nuem] together with the analogous [nertau] of the [gododdin] is [urllwer] at any [radu] than the [paen] of [lilrwyav] [whatever] [may] [be] [the] [origins] [of] [these] [forms] [of] [literature] [they] [come] [to] [us] a [what] [may] [be] [termed] a [mediaeval] [dress] [just] ash [the] [four] [branches] [of] [the] [mabinogi] a [their] [present] [form] [reflect] [the] [ideas] [of] [the] [feudal] [system] [so] [too] [many] [of] [the] [poems] [attributed] [to] [taliesin] [and] [others] [reflect] [the] [monastic] [studies] [of] [the] [middle] [ages]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 56 / 164
+Trial reading: keys/off_label/readings/Dwryne_cfa9717a717189d42adc.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 35 / 164
+Trial reading: keys/off_label/readings/Dediaalif_cfa9717a717189d42adc.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 23 / 164
+Trial reading: keys/off_label/readings/Niriden_cfa9717a717189d42adc.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZtOZjmO_6i0OTLD0PAfsgQJZjGdaLMsE-Tjwg7BplYh4Hr7fpsjUmU0lpwqQV53pBx_Yju_07NfAJmFJhVDCvIZ8tmB_2QB7zSXLjvlwaIKWy-ROoOV1rDby-kUeQ00T9fPMkPZrrtxrR/s320/daymmaellwpau_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZtOZjmO_6i0OTLD0PAfsgQJZjGdaLMsE-Tjwg7BplYh4Hr7fpsjUmU0lpwqQV53pBx_Yju_07NfAJmFJhVDCvIZ8tmB_2QB7zSXLjvlwaIKWy-ROoOV1rDby-kUeQ00T9fPMkPZrrtxrR/s1600-h/daymmaellwpau_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

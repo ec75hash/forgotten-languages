@@ -1,0 +1,52 @@
+The riddle of the “sacred” stone from the settlement at Konikowo (Rostek)
+2009-12-27
+https://forgottenlanguages-full.forgottenlanguages.org/2009/12/the-riddle-of-sacred-stone-from.html
+Labels: Konikovo, Slavica
+
+ORIGINAL EXTRACTED TEXT
+The riddle of the sacred stone from the settlement at Konikowo (Rostek) near Goldap
+In 1998–2000 an expedition from the Balt Archaeology Department State Archaeological Museum Warsaw headed by dr Anna Bitner-Wróblewska and mgr. Marcin Engel carried out rescue excavation of a Jatving settlement at Konikowo (Rostek)1 near the town of Goùdap (Engel, Iwanicki, 2001; Engel, 2002). The settlement (site 2) lies at the foot of an early medieval hill fort, on the lower summit of Góra Goldapska elevation (272 m asl), some three kilometres south of Goldap.
+Researchers have been fascinated by carved stones ever since they started to be studied by the first antiquarians and archaeologists. Finds of this type have been recorded in ia Scandinavia, Germany and Russia. In Polish archaeological literature traces of this fascination survive in the correspondence of Wandalin Szukiewicz and Erazm Majewski published in 1900 in the magazine Swiatowit (Szukiewicz, 1900a; Majewski, 1900). Szukiewicz submitted for publication in this popular archaeological periodical photographs of two stones he had come across in Lithuania in the then district of Lida.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 4 / 75
+Trial reading: keys/off_label/readings/Dediaalif_7820937c10e754a8571a.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 2 / 75
+Trial reading: keys/off_label/readings/Dwryne_7820937c10e754a8571a.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 1 / 75
+Trial reading: keys/off_label/readings/Niriden_7820937c10e754a8571a.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,17 @@
+"""Candidate translations from a local model; not source identifications."""
+import json,time
+from pathlib import Path
+import mlx.core as mx
+from mlx_lm import load,stream_generate
+from mlx_lm.sample_utils import make_sampler
+out=Path(__file__).resolve().parent
+r=json.loads((out/'corpus_article.json').read_text())
+paragraphs=[p.strip() for p in r['text'].split('\n  \n') if len(p.strip())>100]
+model,tok=load('external/models/Qwen3.6-27B-4bit')
+mx.set_cache_limit(128*1024*1024)
+results=[]
+for p in [paragraphs[0],paragraphs[5]]:
+ prompt=tok.apply_chat_template([{'role':'user','content':'Translate this passage into English. Preserve sentence order and repeated phrases.\n\n'+p}],tokenize=False,add_generation_prompt=True,enable_thinking=False)
+ text=''.join(x.text for x in stream_generate(model,tok,prompt=prompt,max_tokens=450,sampler=make_sampler(0.0)))
+ results.append({'input':p,'model_translation_candidate':text});print(text,flush=True)
+ (out/'model_translation_candidates.json').write_text(json.dumps(results,ensure_ascii=False,indent=2))

@@ -1,0 +1,98 @@
+Shvati teitin shuish'ai linethim Inhoi
+2011-05-13
+https://forgottenlanguages-full.forgottenlanguages.org/2011/05/shvati-teitin-shuish-linethim-inhoi.html
+Labels: Alashi, Drizeel, Drizza, Elyam
+
+ORIGINAL EXTRACTED TEXT
+Gwidiahin yirilil eleiryr urkhirsh areyn dweyinah noghdangiele, 
+dweyinah noghdangieli faisyl hrageyn inne feah yeylth 
+yudu'ain feinth sakuilis sekaishim feah eloghd, 
+widath feah maeyndianeyn shuish'ai elegregiryr Rirhig, 
+yudu'ain widath 
+feah kasu'ait kadait'ai gwagwish'ai Mijneys aielkeyn widath feah rivre:
+'Elela gargeaeyh!' Yudu'ain widath kis aynuwinin kive, 
+eleymanaeyeyn gwusuitim haelodeyge, vihkang gwidiahin gaelg, 
+yudu'ain widath dweyinah sa'ail kadait'ai Ingim yudu'ain Evi 
+hdine feinin dweyinah shais grian: 
+'Hielel faseim tuilish nudais seah nad?'
+Tudwitth Gwefithim kuilth Evi, Gwefithim waeyelgn'd tuilish ard. 
+Dakiah'ai aynaraishyl Aram liylit Evi seah yunuilah mnakansh 
+waeyelsh suishil teisin sakuilis difiyl liylit hannang. 
+U aanas, morikeyelaeyeyn shais grian, U aanyr gweah shuish'ai inmizemred, 
+U aynuahah vegannangeyn shuish'ai mashelr.
+Tuit areyn dweyinah noghdangieli duylim hangeyn wuishah dwuyaahish aynainit saeyghdh, 
+hangeyn niaynu'ais widath feah yiahil shuish'ai memaras. 
+Tuit areyn dweyinah noghdangieli relasang daaynainim shuish'ai feah lin shuish'ai wuishah vneihd; 
+ard'eyn khorbang yuit feinin feah gwiah shuish'ai marnang. 
+Gwefithim inm eleivang; Gwefithim inm eleivang, wuishah rroreg. 
+Fatiylis shuayne'ait widath si'aish sekaishim elore, wugweitit aynain shohdreke, 
+fatiylis aynithil heyrras, 
+fatiylis aynithil rushuin widath Rirhish gwidiahin feah hdaras, 
+feah degwuilyl aynaku'ai gwileityl Horan, tait velaveg, 
+fatiylis aynithil neilim Zaraihder'eyn kivi 
+yudu'ain tuilish feah eloghd. 
+Widath tuilish feah shais layeyl shuish'ai sa'ail - seah nad? U... 
+Gwefithim inm eleivang, Gwefithim inm eleivang feinin elihd: 
+wuishah roreg, waishah aynain tuis difiyl me. 
+"Balancing Yasa and Shariat in the Shibanid-Uzbek Khanate in Central Asia" in Central Asia on Display. Gabriele Rasuly-Paleczek and Julia Katsching (eds.). Vienna: LIT Verlag, 2005.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 132 / 242
+Trial reading: keys/off_label/readings/Dediaalif_809b357fd2854021e983.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 7 / 242
+Trial reading: keys/off_label/readings/Niriden_809b357fd2854021e983.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 3 / 242
+Trial reading: keys/off_label/readings/Dwryne_809b357fd2854021e983.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbn4pQxdzeYqI-KnIYkMIUkOdH_a2yJFxAoPRNSFJP9hBgTnfPP2geYQ6CvJwdZQRl5sRYLTuwjWooYO_xbQMPwqfevURV4mUYda5wm-2JSzOHVcidItxiolBJ1nYgRTBS2_MLfnKorjE/?imgmax=800", "alt": "Shvati Poetry of Central Asia Cover", "title": "Shvati Poetry of Central Asia Cover", "width": "237", "height": "311", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEYVCWOi3uKUs2XLNDZUZuKixssWGW2K7Z0mDb_LxPRqDdB-xjqQeJTLpIC1i2dyt7U4C5P7EyN2JuDdit4GPilZpGpI79N5r_5uqpIxWQxFGQCUS8T19xtgHctYDgwRn79Njr14bxq5Q/s1600-h/Shvati%20Poetry%20of%20Central%20Asia%20Cover%5B4%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYd3KUkJ7Q11KFnFUcdUOPeA_qS8yWYhUW-LKq8_tziG1Tcc2ZivpbKr6CvZBNZe2Q0F28yr1nFhmJdMLc2VkGz-7SBTUiheVAT0da7ektsqTOeC012oh2lv1XaVrpuxCPlaExisuLwM/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "French and English: A Story of the Struggle in America", "source_url": "https://www.gutenberg.org/ebooks/15958", "mode": "raw", "aligned_word_pairs": 51, "consistency": 0.5556, "known_test_tokens": 8, "correct_known_test": 2, "evidence_file": "bulk/evidence/65c0a6a70bdecfbb5cc01b62.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:15958", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "French and English: A Story of the Struggle in America", "source_url": "https://www.gutenberg.org/ebooks/15958", "mode": "hy", "aligned_word_pairs": 51, "consistency": 0.5556, "known_test_tokens": 8, "correct_known_test": 2, "evidence_file": "bulk/evidence/81b64c679d497f9bac18e30a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:15958", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Prose Works of Jonathan Swift, D.D. — Volume 04 Swift's Writings on Religion and the Church — Volume 2", "source_url": "https://www.gutenberg.org/ebooks/12746", "mode": "of", "aligned_word_pairs": 45, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 1, "evidence_file": "bulk/evidence/64e42ecf450c93b8df16e5cc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:12746", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Prose Works of Jonathan Swift, D.D. — Volume 04 Swift's Writings on Religion and the Church — Volume 2", "source_url": "https://www.gutenberg.org/ebooks/12746", "mode": "ofhy", "aligned_word_pairs": 45, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 1, "evidence_file": "bulk/evidence/8f1e4888ba5f9d79d806192c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:12746", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Shuddering castle", "source_url": "https://www.gutenberg.org/ebooks/71806", "mode": "hy", "aligned_word_pairs": 59, "consistency": 0.4, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/7e221b6ca594fac18d756528.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71806", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Epistles of St. Peter and St. Jude Preached and Explained", "source_url": "https://www.gutenberg.org/ebooks/29678", "mode": "of", "aligned_word_pairs": 53, "consistency": 0.5789, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/94b091f4860bdef817647d5f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:29678", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Epistles of St. Peter and St. Jude Preached and Explained", "source_url": "https://www.gutenberg.org/ebooks/29678", "mode": "ofhy", "aligned_word_pairs": 53, "consistency": 0.5789, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/c8887bec6ce5384c3a2fb48c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:29678", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Caged Lion", "source_url": "https://www.gutenberg.org/ebooks/2573", "mode": "hy", "aligned_word_pairs": 51, "consistency": 0.4, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/2aecfe8bdec42d2c0c1c7cbe.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2573", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Caged Lion", "source_url": "https://www.gutenberg.org/ebooks/2573", "mode": "ofhy", "aligned_word_pairs": 51, "consistency": 0.4, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/bd9988f94cbc0fb06f3e989c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2573", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Caged Lion", "source_url": "https://www.gutenberg.org/ebooks/2573", "mode": "omit_a_an:hy", "aligned_word_pairs": 51, "consistency": 0.4, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/d8968a7a4c7715ca49be3a71.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2573", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Obras dramáticas de Eurípides (1 de 3)", "source_url": "https://www.gutenberg.org/ebooks/73500", "mode": "raw", "aligned_word_pairs": 46, "consistency": 0.5556, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/fdf7b43074586e2f43252b06.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73500", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Obras dramáticas de Eurípides (1 de 3)", "source_url": "https://www.gutenberg.org/ebooks/73500", "mode": "of", "aligned_word_pairs": 46, "consistency": 0.5556, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/473cb474916f299cc4187aa1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73500", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Obras dramáticas de Eurípides (1 de 3)", "source_url": "https://www.gutenberg.org/ebooks/73500", "mode": "hy", "aligned_word_pairs": 46, "consistency": 0.5556, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/3cc9839cdfc7f2fc330c9734.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73500", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Obras dramáticas de Eurípides (1 de 3)", "source_url": "https://www.gutenberg.org/ebooks/73500", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.5556, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/63ad776c4714ab9c094c691b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73500", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Four years in Upper Burma", "source_url": "https://www.gutenberg.org/ebooks/73184", "mode": "of", "aligned_word_pairs": 43, "consistency": 0.5455, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/5d61cae6e647b1f06d904ea5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73184", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Four years in Upper Burma", "source_url": "https://www.gutenberg.org/ebooks/73184", "mode": "ofhy", "aligned_word_pairs": 43, "consistency": 0.5455, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/998210453b0fd63351eecdf5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73184", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

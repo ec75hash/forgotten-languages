@@ -1,0 +1,74 @@
+Wezewo hâ lì kihíe foketilxi xíe
+2010-10-21
+https://forgottenlanguages-full.forgottenlanguages.org/2010/10/wezewo-ha-li-kihie-foketilxi-xie.html
+Labels: Golden Lisu, Sinitica, Xié
+
+ORIGINAL EXTRACTED TEXT
+Wezewo hâ lì kihíe foketilxi xíe 
+xíe huxi huexé nìan-shê zamutue fuxibelixi laleyofibuxi lisu wezewo hâ (Gí-giân, Bûn-hák kap Tâi-oân Kok-ka Chài-sióng-siong):
+“Tâi-oân gí-giân” (Taiwanese languages) si kí ti chu-jiân chongth thai ê chhian-sóa chi-ha (hui sit-bîn chèng-koân kiông-pek sú-iong), keng-kòe “thó-tù-hòa” koh u Tâi-oân thoân-thóng lek-sú bûn-hòa “taipiáu-sèng” jî-chhián goa-kài phó-phiàn jin-tông--chiá. Só-í Tâi-oân gígiân pau-hâm goân-chu-bîn só-u ê gí-giân, í-kip Kheh-gí kap Tâi-gí."
+wabwoxilua wezewo hâ yhoe lài leá roman huxi wiwoté likilue hâ, huxi tozuliyizua xemà kebulawotà bự fung wolawie dê ýi bomaoa lì wuliboxi kixikewotue wezewo, betexue indoeuropean:
+First, the Vietnamese were deeply influenced by Chinese values with regard to Han characters. Since Hanji was regarded highly as the only official orthography in China, which was the suzerain of Vietnam, the Vietnamese people had no choice but to follow this traditional value assignment. As a consequence, the Vietnamese rulers in all dynasties, except a few short-lived strongly anti-Chinese rulers, such as Ho Quy Ly (1400-1407) and Quang Trung (1788-1792), had to recognize Han characters as the institutional writing criteria.
+wuxi thì hâ shû zatmutue fông xe-ku-si hoxaxi lì laliyofiboxi lisu ýi kixikewotue kihíe foketilxi fông ya-toé wezewo hâ huxi, wuxi ýi tai-wan wezewo hâ xị fông fo-mo hâan fofikia:
+How was Vietnam able to successfully replace Han characters and Chu Nom with romanized Chu Quoc Ngu? I would attribute this success to two crucial factors: 1) internal factors of social demand for literacy and anti-feudal hierarchy, and 2) external factors of political interaction between Vietnam and China in the international sphere during the first half of the 20th century. These two crucial points also apply to other cases of language and orthographic reform in the Han sphere.
+Chiung, Wi-vun T. 2003. Learning Efficiencies for Different Orthographies: A Comparative Study of Han Characters and Vietnamese Romanization. PhD dissertation: University of Texas at Arlington.
+Dawerts, Robert. "Xie language and its poetry". Merita Publishing House (2007).
+DeFrancis, John. 1977. Colonialism and Language Policy in Vietnam. The Hague.
+DeFrancis, John. 1984. Digraphia. Word 35 (1), 59-66.
+Hannas, William. 1997. Asia’s Orthographic Dilemma. Hawaii: University of Hawaii Press.
+kào-ly nguoi-víet-nam xié hayxah-xi-dêng hunze
+Kefokemxi lì Huexe huxi Xié
+Kim-Renaud, Young-key. 1997. The Korean Alphabet. Honolulu: University of Hawaii Press.
+Marr, David G. 1971. Vietnamese Anticolonialism: 1885-1925. California: Univ. of California Press.
+Secret Chinese Alchemy Languages
+Seeley, Christopher. 1991. A History of Writing in Japan. Netherlands: E. J. Brill.
+Surrey, Jan. "Hue language and script", JoFL, 2010.
+Wezewo lì tian tí
+Wû ye-e-í hà-bí liewoxi xi
+Xié: kaiké shao wezewo wuxi fông che-lam lì Mizlaxixi
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 2 / 217
+Trial reading: keys/off_label/readings/Niriden_58a89ff9c8e05e2fdf21.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 2 / 217
+Trial reading: keys/off_label/readings/Dediaalif_58a89ff9c8e05e2fdf21.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 2 / 217
+Trial reading: keys/off_label/readings/Dwryne_58a89ff9c8e05e2fdf21.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnIA5vztfHeDdDdC965-bEHG1tKkx7wVIbPhwQXJVS7_O4reB1maMNW_nYnxfU-zv1T5ZudZjdlrOXXGUbfrRoEPKM56l7LRVekP4m7RdjZvmSOCkqzjH8DMDBTW1diZzIniNbe0pN4kw/?imgmax=800", "alt": "wezewo-ha-li-kihie_cover", "title": "wezewo-ha-li-kihie_cover", "width": "222", "height": "293", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-3SUunx-7LUdOI3HTIePyJ4Cwn8TV9aQ4dQyrmHYeFhnylhWmW4OvmNugwkX93fMqz6uVuf1W8kCs__COoVjIQBWGRtanFNvtNkDeYbbp7dLDE3k6nGoVRsnQ2yBjSkuA_XzczFsZ6_M/s1600-h/wezewo-ha-li-kihie_cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyMmymY5n8NmRrLzO_LrWmIJ4B_mQtUVwbGcPX9Oz1TbOpKBZ6hngaPM9XZ1pahFI-cNPasKBd3w7CBs3ijyDiZEGpoQME2fylT_trO4AQ9uJ1_x9pATujJ8mrhLzfkQPuB9Sri1VOcg/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

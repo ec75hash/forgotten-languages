@@ -1,0 +1,64 @@
+Nezrekeznerjitsy ta klašja Alrima
+2011-04-28
+https://forgottenlanguages-full.forgottenlanguages.org/2011/04/nezrekeznerjitsy-ta-klasja-alrima.html
+Labels: Cryptolect, Sla
+
+ORIGINAL EXTRACTED TEXT
+Nezrekeznerjitsy ta klašja Alrima 
+Nezrekeznerjitsy ja gvozi klašjjaga čata ta klašja Alrima, ke ma ga razenani ja razzečja jačta. Minove zajeki tijatnij lač keznena ja ovan miritngoe, našlaja keznena l krežjae ta ja ralje mitanazjeka, ijkmrnitsy za krega ta seja keznean:
+1. eliminacija tujega, 
+2. ignoranca tujega in 
+3. adaptacija tujega
+Gilgoeni ij nzaktatke keznere, ke ja razzečja ijcy keznean ijkratzaga tilana, ij jenlaetrečje keznere, ke ja kregačja ijcy keznean srkeje zjlaitre, ij erjalae keznere, ke ja lazlešova jacy rerazji, ij jezez arjdaelje, ke ja l temimake z anajazerlai, ij azseje keznere, ke ta ijmankazjeja ki mimezarja keznean, ij kezneraje timeazjeje nil ajšta ijz. nargtazezerlaeje takemta (gajaltka, črjtka, žovtka), ke zajezalaji ovakimraljitsy z lačtatki. 
+Li zlaze ko tzilovtki kjježaljitnji jonani tzaj ki manj lačtaina li netzeje jamyzjazji, si ja tzilovtki kezneri, taj ja ježaljitsy mizag jazeka kzječje azanovsy srakemyzjazja jamyzjazja jekovrezaza. Kaki ničji ta ježaljitsy laža ja jamyzjazji kezneri, mireča ža goglaezameja joj ovaga šnekeja ja Kezizkatke kakez zare mire jako ta seke ja kregeje ejelrazaje. Jonani kazka za tzilovetreki, jigzetreki, janmetreki, seazejlaetreki, jetmlaetreki sek. Seazi kazak, ke jite temzišjajša jona, sj. kazak za mirenrajazji kjježaljitsy ta zserarji zagoeji, lačtai tlijeje ovragej etnraja li šnekej tzilovtka seradean:
+So zato uporabni še danes ali pa so zgodovinske spremembe, ki smo jim priča, znamenje za popolnoma novo, svežo konceptualizacijo nacionalnih 
+kultur? Ali se razmerja med nacionalnimi kulturami v Evropi vzpostavljajo na inovativen, še nikoli prej mogoč način, ki bo pometel s predstavami sovražnega soseda?
+Miran Hladnik 
+Filozofska fakulteta Univerze v Ljubljani
+Tzilovtka seradaera ja knetrenerelje azanovsy jamyzjazja keznean. 
+Tzilovme ta rake mijelazeni, ka ji ratze jez seradaean ta ka ji serarja jameja, zana mire zan kažani ja »jajlačjaga tzilovtkaga mvojeka« Krilamana Manšraja kisy ja ijčana jarika, čamral ti l joj agilan čate lazigi ijčana jarika kegraze krege janovse Tzilovme.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 25 / 297
+Trial reading: keys/off_label/readings/Niriden_91fcaec5aa0369731eb2.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 7 / 297
+Trial reading: keys/off_label/readings/Dediaalif_91fcaec5aa0369731eb2.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 1 / 297
+Trial reading: keys/off_label/readings/Dwryne_91fcaec5aa0369731eb2.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMVRIs80-ekks12-TpzuMklBKaaOpeaOB2sPIGPxp0NH6aVSneDJO_5ZEVJ7oSo111GGumjsbPuVvQymZ4eI4-q2NDyqqUw4cmHI8_9DTCm76CPBvccxBOjO9nuhBHTHJuhBU3ipotEfM/?imgmax=800", "alt": "Women Literature Cover", "title": "Women Literature Cover", "width": "240", "height": "421", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8lTqR2f8cJyOpGB398kgP8_aKx889pgjqJdb_RuCB_prNeptyYY2tuMbQkj179g0iqYeTveWwm5KHtVs0s4OZZ9iIUlP1UUZodQBhIq2Au9Ta1WMPQm9Cwq3mwC9QqZ6NJM_pywuLVWs/s1600-h/Women%20Literature%20Cover%5B5%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "A Matter of Importance", "source_url": "https://www.gutenberg.org/ebooks/23636", "mode": "raw", "aligned_word_pairs": 42, "consistency": 0.375, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/a71a5c3ca50213e205c55135.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23636", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

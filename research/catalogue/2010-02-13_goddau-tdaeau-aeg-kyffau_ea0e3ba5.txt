@@ -1,0 +1,91 @@
+Goddau, tdaeau aeg kyffau
+2010-02-13
+https://forgottenlanguages-full.forgottenlanguages.org/2010/02/goddau-tdaeau-aeg-kyffau.html
+Labels: Weddag
+
+ORIGINAL EXTRACTED TEXT
+“Salr er á hóu Hindarfjalli,
+allr er hann útan eldi sveipinn,
+þann hafa horskir halir of görvan
+ór ódökkum Ógnar ljóma.
+“Veit ek á fjalli folkvitr sofa
+ok leikr yfir lindar váði;
+Yggr stakk þorni, aðra feldi
+hör-gefn hali, en hafa vildi.
+"Knáttu mögr séa mey und hjalmi,
+þá er frá vígi Vingskorni reið;
+má-at Sigrdrífar svefni bregða,
+skjöldunga niðr, fyr sköpum norna."
+"Tsleé idda aeon slall sligfr fudd Hinwérfll, 
+sówé iz idda savo derdeunwéd sem láwòlé; 
+ansò lén raen lewé iz 
+magh laedis ewèant èdder bagslt. 
+"Yam klùw fudd s'liundéin s'dalkyèe slàeps, 
+id s'dèrder ladd s'banwén eiyys agwet sler; 
+Owèn sdébgwíd sler sem aeon anrn; 
+s'slodwéss laedis láwòks slad gwídeugslt anwn 
+aeon wèffént wúgsldèr fdem s'olu sle yndèd. 
+"Szir iungge len, ud sùll sòe s'slerl unwér s'slellét, 
+nu dewé ayy fdem s'ganttlà fudd Vingsjìrlúr. 
+Sigrdrifar slàep ley lùt gwí gwídeslín 
+ifeshi aeon lòènslíat ruud, eksslípt ifeshi s'wéslíée ladd lùrn." 
+Cold Counsels and Hot Tempers: The Development of the Germanic Amazon in Old Norse Literature
+Kristina Bergen - 2006
+University of Saskatchewan, Saskatoon
+PDF - 100 láonslà
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 7 / 177
+Provenance: weddag/expanded_partial_readings.json
+[salr] [er] a [hou] [hindarfjalli] [allr] [er] [hann] [utan] [eldi] [sveipinn] [þann] [hafa] [horskir] [halir] [of] [gorvan] [or] [odokkum] [ognar] [ljoma] [veit] [ek] a [fjalli] [folkvitr] [sofa] [ok] [leikr] [yfir] [lindar] [vaði] [yggr] [stakk] [þorni] [aðra] [feldi] [hor] [gefn] [hali] [en] [hafa] [vildi] [knattu] [mogr] [sea] [mey] [und] [hjalmi] [þa] [er] [fra] [vigi] [vingskorni] [reið] [ma] at [sigrdrifar] [svefni] [bregða] [skjoldunga] [niðr] [fyr] [skopum] [norna] [tslee] [idda] [aeon] [slall] [sligfr] [fudd] [hinwerfll] [sowe] [iz] [idda] [savo] [derdeunwed] [sem] [lawole] [anso] [len] [raen] [lewe] [iz] [magh] [laedis] [eweant] [edder] [bagslt] [yam] [kluw] [fudd] [s'liundein] [s'dalkyee] [slaeps] in [s'derder] [ladd] [s'banwen] [eiyys] [agwet] [sler] [owen] [sdebgwid] [sler] [sem] [aeon] [anrn] [s'slodwess] [laedis] [lawoks] [slad] [gwideugslt] [anwn] [aeon] [weffent] [wugslder] [fdem] [s'olu] [sle] [ynded] [szir] [iungge] [len] head [sull] [soe] [s'slerl] [unwer] [s'slellet] now [dewe] [ayy] [fdem] [s'ganttla] [fudd] [vingsjirlur] [sigrdrifar] [slaep] [ley] [lut] [gwi] [gwideslin] [ifeshi] [aeon] [loensliat] [ruud] [eksslipt] [ifeshi] [s'wesliee] [ladd] [lurn] [cold] [counsels] [and] [hot] [tempers] [the] [development] [of] [the] [germanic] [amazon] a [old] [norse] [literature] [kristina] [bergen] [2006] [university] [of] [saskatchewan] [saskatoon] [pdf] [100] [laonsla]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 7 / 162
+Trial reading: keys/off_label/readings/Dwryne_ea0e3ba59a4fb5fc3fba.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 7 / 162
+Trial reading: keys/off_label/readings/Niriden_ea0e3ba59a4fb5fc3fba.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 1 / 162
+Trial reading: keys/off_label/readings/Dediaalif_ea0e3ba59a4fb5fc3fba.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBEWpCiYZTN89pbMeQdycSgsQu7UCF4ZwPvvZ3FAsb0rcBecNGkmY7PLhcfevzEccFy1reANAPjxNtykcmWtzamuHW2rxqmQJdUraqaFQ2Emtg_d0KaAbI6RYrS984JiqHXNLConzpNQ/s320/godau_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBEWpCiYZTN89pbMeQdycSgsQu7UCF4ZwPvvZ3FAsb0rcBecNGkmY7PLhcfevzEccFy1reANAPjxNtykcmWtzamuHW2rxqmQJdUraqaFQ2Emtg_d0KaAbI6RYrS984JiqHXNLConzpNQ/s1600-h/godau_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Passages from the English Notebooks, Volume 2.", "source_url": "https://www.gutenberg.org/ebooks/7877", "mode": "hy", "aligned_word_pairs": 59, "consistency": 0.3333, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/151c8633f65ee0ac9137560c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7877", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Passages from the English Notebooks, Complete", "source_url": "https://www.gutenberg.org/ebooks/7878", "mode": "hy", "aligned_word_pairs": 59, "consistency": 0.3333, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/faa18a8a72f1368e80c6c1ec.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7878", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Owen Hartley; or, Ups and Downs: A Tale of Land and Sea", "source_url": "https://www.gutenberg.org/ebooks/24502", "mode": "of", "aligned_word_pairs": 59, "consistency": 0.36, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/8239e248923e0191d297aaea.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:24502", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Owen Hartley; or, Ups and Downs: A Tale of Land and Sea", "source_url": "https://www.gutenberg.org/ebooks/24502", "mode": "ofhy", "aligned_word_pairs": 59, "consistency": 0.36, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/836d01fce604db8cc5e61435.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:24502", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Plutarch: Lives of the noble Grecians and Romans", "source_url": "https://www.gutenberg.org/ebooks/674", "mode": "of", "aligned_word_pairs": 45, "consistency": 0.4118, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/d42b4f271b742b0eb6092393.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:674", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Plutarch: Lives of the noble Grecians and Romans", "source_url": "https://www.gutenberg.org/ebooks/674", "mode": "ofhy", "aligned_word_pairs": 45, "consistency": 0.4118, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/c402e1185033ba3bac08b32f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:674", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Betty Trevor", "source_url": "https://www.gutenberg.org/ebooks/21117", "mode": "omit_a_an:raw", "aligned_word_pairs": 45, "consistency": 0.4, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/85476e11aa959a8c659e7dc5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:21117", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Betty Trevor", "source_url": "https://www.gutenberg.org/ebooks/21117", "mode": "omit_a_an:hy", "aligned_word_pairs": 45, "consistency": 0.4, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/4863ad1a8b4695cfc6a33e40.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:21117", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Specimens of the Russian poets, vol. 1 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/78744", "mode": "of", "aligned_word_pairs": 45, "consistency": 0.3333, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/e2d9d29928bb8bcb3d9a17e8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78744", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Specimens of the Russian poets, vol. 1 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/78744", "mode": "ofhy", "aligned_word_pairs": 45, "consistency": 0.3333, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/384bbf27e2f7de9e45e63457.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78744", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

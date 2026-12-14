@@ -1,0 +1,56 @@
+Cyymbol aeg Imass id Gyltel Dallwgywri Elt
+2010-03-28
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/cyymbol-aeg-imass-id-gyltel-dallwgywri.html
+Labels: Celtic Gods and Goddesses, Celtic languages, Folk, Religion
+
+ORIGINAL EXTRACTED TEXT
+Cyymbol aeg Imass id Gyltel Dallwgywri Elt
+Ted paen alau fnyri abyfyt tryfyg yr firai Jon Mygonna Gyltel Dadaelc Prize, egel dara awelid aed suy t'yr Natoddym Llwbrely dys Wymeau, Afryaiwyt id Yelc 1986. Jon Mygonna (1918–78) dara eid gylsepimy egoda tuter dara Fnyrned aeg yn sid yoter Wels.Sid ald eid llwfelong fnymmitrint aed yr bumotodd dys yr iintinad dys Wymeau aeg dys yml yr Gyltel fnyuntrau.
+Id 1971 Jon Mygonna yai eid gift dys yn sid turm aeg sandau y Nin Roau Tuc aeg ‘Calaiir Cadwymadr’ y Lilanryaiud nur Afryaiwyt aed yr Natoddym Llwbrely dys Wymeau, id agir aed eaiabllws yr Jon Mygonna Gyltel Dadaelc Prize. Ted sid iddunid aed foaier Gyltel aiuloeau aeg aed enabmy cycosarau awelid 'r aed narsue furter dadaelc lededd teir codan field. Yr prize alau enabmyd suy aed cynisy daynrym siagtainn aiudyyff Gyltel dallwgywri elonogarpy id Euroniol yrieumau aeg, fnyddeidfnad, aed wridu Cyymbol aeg Imass id Gyltel Dallwgywri Elt. Genna fag ted dason talt alyn ilocadud ted paen aed yr rimagy dys Jon Mygonna .
+T'yr sadur firai yicennium PC yr Gyltau ald ocnypimae yuc dys Euroni aeg ald ninetradud iddw Eassia Yinag, eggad yd dattmyd id Gymatia (Cabdil 1) . T'yr urnad firai yicennium AD yuc dys ted Gyltel durrisery ald tuliludd unir Romainn dominatodd. Ted paen ed primelinad fnyngyrnmae led yr negan dallwgywri elonogarpy dys yr yain Gyltel urtsasy dys Gaul aftweudd circa 500 PC aeg AD 400. Imaimyd dafedangy ed yai aed Primain mer, cyingy yr Prited yaduriym ed dasatiynnad wir donyrindud aeg alau afudd yr cyubjeg dys eid numafr dys dagynt cyurynyau, yoai dys yn suy eweingy fag yr pdadant wagk alau afudd fnylilegmae erom dadaelc id Erangy, yr Netersandau, aeg yr Rinesasy. Yr yajaginad dys yr elonogarpy aminmae gad leduau aed yr nirywd dys Romainn idfluengy air Gyltel sandau. Yn suy fnyngyrn gad ed nia led Gyltel dallwgodd mae eid egomy mer led yr fnyntributodd yai t'yr lowein imassau pdadandud id yr elonogarpy aed yr iddurpdamatodd dys Gyltel afllwef-syaiemau.
+Ted ed dys esniciym iddudai afcarie dys yr fnynfsatodd dys yr Romainn aeg Gyltel nyleddau aed fagm eid loaiingiyn Romainn-Gyltel tralotodd dys nylt-pdasodd. Genna ted tralotodd egel fagmau yr fonyau dys yr pdadant wagk.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 120 / 363
+Trial reading: keys/off_label/readings/Dwryne_c5aa22ecce4c08470341.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 69 / 363
+Trial reading: keys/off_label/readings/Dediaalif_c5aa22ecce4c08470341.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 62 / 363
+Trial reading: keys/off_label/readings/Niriden_c5aa22ecce4c08470341.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3zcKgBJ2JIQIRgOfhMv5Dpx9rjneRGiFHB1d4p71T3uKKkv89i3fiN2jYPmHiwc9lcF98IfSaO1xedm5I1xqBIQBsDBCnfTkHVwM2M_Px0QR8kAmA9h73z_xh_l7d3CRTHLRs7ELT0xhc/s320/cyymbolimass_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3zcKgBJ2JIQIRgOfhMv5Dpx9rjneRGiFHB1d4p71T3uKKkv89i3fiN2jYPmHiwc9lcF98IfSaO1xedm5I1xqBIQBsDBCnfTkHVwM2M_Px0QR8kAmA9h73z_xh_l7d3CRTHLRs7ELT0xhc/s1600/cyymbolimass_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

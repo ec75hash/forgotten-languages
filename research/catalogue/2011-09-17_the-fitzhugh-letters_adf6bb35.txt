@@ -1,0 +1,70 @@
+The Fitzhugh Letters
+2011-09-17
+https://forgottenlanguages-full.forgottenlanguages.org/2011/09/the-fitzhugh-letters.html
+Labels: Nashta, Religion, Vampyr
+
+ORIGINAL EXTRACTED TEXT
+The Fitzhugh Letters
+"Lower Norfolk County was clearly not the only county in Virginia that suffered from gossiping citizens". 
+Zufo ve tumwil eff čkežćia žakil nisegunag ynn ve čubjakd eff zabkksifd is Scagzedd edd Tav Scagzedd jiskdauer nir gsev, zabkksifd is Vusgdaui asil ted annaučag kakufysk čkežćia relskain is nikinil. Sa ařimğfo, sain nivell tazia čuř niger eff ve 461-ğiga zugia nir ve tvekullain eff Kedaliğaika zabkksifd, edd anzugaiul vedusuna Jynn Fudfol gezekrer nir ve čubjakd te sža na i nilldag keskain is i ğedtel is ve ştaukeţe žak Ivil is i Rei eff Ğiab: Ksvesanauzdag ve Ikesyskna Naeğfo: 
+The lack of comparable sermons or public debates in Virginia may be partly explained by the differences in worship experiences between Virginians and New Englanders. A congregant’s emotional display of his or her love for Christ was expected in New England, whereas ministers in Virginia frowned upon it. The emotional nature of witchcraft trials was, therefore, not at all out of the ordinary in seventeenth-century Massachusetts, where public expression was a necessary facet of one’s faith and church experience. 
+Zufo ve tumvil eff zabkksifd kirel is Vusgdaui ter ted suvge vere eff abel taugfsal nir ve Tsadi, ve sugel is Vusgdaui elzufia nir i žtag vizuar is ve čuğantreusge ynn ve niscd eff ve jiztaia isasibabnad edd ve jiskdauesj umğsadnana eff anzugain is ve zučal eff ve jiztaved vsêgêd ve naskusi.
+Il Jikel sain zirer, "Jistunisreain eff anzugain, iskzugdag ve ekkuzd, ve umğsadnad ted tazia sa abel ewin čika, guvdag i sža sêstesj nyskduan eff čekuadi, fud gele wikiure ab nisevunil i gzumğre isdi ve şdagel eff sagdascia kein edd zeket: zasid veia vêgs ibêd veul anzreainluğ zab Geg, ve ifelşufa, edd ve jilmel". 
+Dves nisejakd reakil nir ankegia ve zikk eff kakufysk relskain gučain fia čkežcl nir ve anzreainluğ widwasca işabuvurtge anzugain edd zabkksifd is Vusgdaui ğuş naskusia eff Auseğana jiztauzreain. 
+“An Act against Conjuration, Witchcraft and Dealing with Evil and Wicked Spirits 1604”. In Witchcraft and Society in England and America, 1555-1750. Edited by Marion Gibson. Ithaca: Cornell University Press, 2003.
+Alexander Whitaker to William Crashaw, August 9, 1611. In Alexander Brown. Genesis of the United States. Vol. I. Boston: Haughton, Mifflin, 1897.
+Ames, Susie M., ed. County Court Records of Accomack-Northampton, Virginia, 1640-1645. Charlottesville: University Press of Virginia, 1973.
+Blair, James. Our Saviour’s Divine Sermon on the Mount, Contain’d in the Vth, VIth, and VIIth Chapters of St. Matthew’s Gospel, Explained; and the Practice of it Recommended in Divers Sermons and Discourses. Vol. V. London, 1722.
+Davis, Richard Beale ed. William Fitzhugh and His Chesapeake World, 1676-1701: The Fitzhugh Letters and Other Documents. Chapel Hill: The University of North Carolina Press, 1963.
+Hening, William W., ed. The Statutes at Large; Being a Collection of all the Laws of Virginia from the First Session of the Legislature in the Year 1619, 2nd ed. Vol. I. 1823; Charlottesville: The University Press of Virginia, 1969.
+James I. Daemonologie. Edinburgh: 1603.
+James, Edward W. “Grace Sherwood, the Virginia Witch”. The William and Mary Quarterly 3, no. 2 (1894): 96-101.
+James, Edward W. “Grace Sherwood, the Virginia Witch”. The William and Mary Quarterly 4, no. 1 (1895): 18-22.
+Stearne, John. A Confirmation and Discovery of Witchcraft. London: William Wilson, 1648.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 37 / 260
+Trial reading: keys/off_label/readings/Dediaalif_adf6bb3519ed5e8156ee.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 35 / 260
+Trial reading: keys/off_label/readings/Niriden_adf6bb3519ed5e8156ee.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 10 / 260
+Trial reading: keys/off_label/readings/Dwryne_adf6bb3519ed5e8156ee.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiGax2JgZ4NmhdU2no5w_BQV5jnFjTADtFv8GA6-gsrI2gxMOAqJ9nPx7hKZUqhw6h7z-1-D2gCwGyHT17QCBvSWhNukrGsr3ZDcCAcPXuyHL1JHULWv7eVMTdwbMCE_tGgEyHKOetI3c/?imgmax=800", "alt": "The Fitzhugh Letters Cover", "title": "The Fitzhugh Letters Cover", "width": "219", "height": "385", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiePSZX8GNl7tfEIgppDFL7bP427nCiDchbcHZ-GLnRUHmKWqfrZ9BsSI7t_aQkIZ1W9npMBrurtFvUOS-HkDOgdbBrVkPqQD8BJjX4IUm3UXWAfzfLIRE36bN-P5ccS6LqN7CCNybSV8M/s1600-h/The%252520Fitzhugh%252520Letters%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbxl9jRLTHeVpKAQpvVASKsIjNMiOYdy84zKnU_GwXNEb7xsOD8wHs1YSBrgV4ssNpXGK_NDeYUK44ItlBQ8-NYR0O0MADiHGn3Y71pa3XDn8k4MoILFNng50vw8CV70RYJioBUaOSlTA/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Little Shepherd of Kingdom Come", "source_url": "https://www.gutenberg.org/ebooks/2059", "mode": "raw", "aligned_word_pairs": 52, "consistency": 0.3333, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/d38ebfb47eabc8ce521b3ed7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2059", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Little Shepherd of Kingdom Come", "source_url": "https://www.gutenberg.org/ebooks/2059", "mode": "hy", "aligned_word_pairs": 52, "consistency": 0.3333, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/13c95970801029101c36959a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2059", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

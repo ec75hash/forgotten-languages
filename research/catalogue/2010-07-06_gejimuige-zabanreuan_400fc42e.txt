@@ -1,0 +1,78 @@
+Gejimuige Zabanreuan
+2010-07-06
+https://forgottenlanguages-full.forgottenlanguages.org/2010/07/gejimuige-zabanreuan.html
+Labels: Aljamia, Nashta
+
+ORIGINAL EXTRACTED TEXT
+Gejimuige zabanreuan ve i angainge edd treainge nidateketi. Ve elřed sca şnaulksuğed zysk usazuza ve Scibysk sa Dabanw geğasiwid sa snalksubdag ve častikužc znaguiga eff ve treain dan ab iğğascek. Edd ab iğğascesj imtag naeğfol ze zučag ustan Scibuna sa Suskve anugin sa tag nanaigel eff sake. Ustan vere isfzuscana ab zil kanig is Auseğa sem ve Uwisuna niscadaluzi nir Asiamel. Ab gele iğğascl imtag Kisera şulzu mil edd şulzu mil is sakel Tudik jiztauer, fud ab ve sža ğankuysd is Auseğa il is Gebnauna, Knave, Feltuna edd Fezgscuna zabanreuan. Gejimuige ve i zabansc nedateketi zab kakuge ierelsak, adiysk edd unige kasisikelsvesakl:
+ALJAMIA (čita se »alhamija«), prijenos u španjolski izraz arapske riječi al-agamiyya ("nearapska"), izraz kojim su muslimani Andaluzije označavali romanske jezike svojih susjeda sa sjevera Iberijskog poluotoka, jezike vrlo brzo obilježene arabizrnima koje su, u većini, uveli u 9. st. mozarapski iseljenici smješteni na kršćanske granice kordovskog kraljevstva. 
+Igjuzesj Scibysk geğasiwid sa snalksubdag Čzivysk elřd ve kegefog scabyski sa scibyski, is zysk şez žakil zana žabelin is ve 17di, 18di edd 19di naskusi. Ab ve umğsadnad nir keskain vere gejimuige zabanreuan edd abel avezuwurin is Feltui edd Daşagevdai tugted scag is 1878 zab ve ekuğreain fia ve Iuže-utgiscuna amğuan:
+The first notification of aljamijado is in Evlija Čelebija's Travelogue (1660). More intense research began in 1975 with the studies of Dr. Muhamed Hadžijahić Review on published texts and researches on aljamiado literature questions (Osvrt na dosadašnje objavljene tekstove i istraživanja iz problematike alhamijado književnosti) where the author includes everything known on the subject and which has been later on used by many other researchers.
+Dves zabanreuan kna wi kzillufuesj niğscagdag ynn i zifo edd žukdusge kasisikelsvesak, jiskysd edd časlufyskreain. Ab ve geanigia časia tuffanysd edd utuluge is vedusysk jiskdauabia eff čêdi-lzivysk zabanreuanl. Wiluni daguvesak edd gsiğysk tuffanscana, vean gele iğğascl kakugeabia is jiskysd edd žukduan. Şizyskvem, asakil edd tugiksakil sca iselswaičag, ekkilaingezia isfzuscanag fia ğezk četagl:
+Romanski jezik, čija je upotreba potvrđenau Andaluziji u svim klasama društva, posebice u seljačkoj klasi, uz španjolski arapski jezik, također se zvao al-agamiyya. Ali tek u zadnjim danima Srednjeg vijeka, španjolska dubleta togizraza, aljamia (alhamija), dobija značenje koje joj se posebnije danas pripisuje: značenje hispanskog romanskog jezika (portugalski, galicijski, kastiljanski, aragonski ili katalanski, prema područjima) koji je utvrđen pismom, ali ne latiničkim slovima, nego arapskim. Književnost, sačuvana u tom jezičkom i grafijskom ruhu, nazvala se, prema tome, aljamiada. 
+Nasdidazia vean sca elřd zysk sca umğellubfo nir nifda če rečanzi.
+Narodna i univerzitetska biblioteka Bosne i Hercegovine Sarajevo
+UDK 297(03)-861/862
+SMAILAGIĆ, Nerkez
+Leksikon Islama / Nerkez Smailagić;
+redaktor Darko Tanasković. - Sarajevo: Svjetlost, 1990. - 687 str.
+Sabina Dizdarevič:
+ALJAMIADO AND ORIENTAL LITERATURE IN BOSNIA AND HERZEGOVINA
+(1463-1878)
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+La nube del no-saber (The Cloud of Unknowing, in Spanish); original kind: twin; original source id: cloud_es
+Original evidence: {"wp": 348, "c": 1.0, "sh": null, "n": "matches the plain-Spanish posts in Arabic letters"}
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 35 / 373
+Trial reading: keys/off_label/readings/Niriden_400fc42ef5308c3bafa8.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 25 / 373
+Trial reading: keys/off_label/readings/Dediaalif_400fc42ef5308c3bafa8.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 3 / 373
+Trial reading: keys/off_label/readings/Dwryne_400fc42ef5308c3bafa8.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi66kbNx7y961IyPKqIkWr6sBBCL6_NmEuR0mad-I4Ps0m9ugbGjd_eKfi_Kd4olHhibusz0sU9W6mwlkcauLlVBwXV2FJdN5MR3xhC-p8pjkphgBUGMM3wGUfdLh4Fa4TmZYUU5ecEJD6s/s320/gejimuige_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi66kbNx7y961IyPKqIkWr6sBBCL6_NmEuR0mad-I4Ps0m9ugbGjd_eKfi_Kd4olHhibusz0sU9W6mwlkcauLlVBwXV2FJdN5MR3xhC-p8pjkphgBUGMM3wGUfdLh4Fa4TmZYUU5ecEJD6s/s1600/gejimuige_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Success: A Novel", "source_url": "https://www.gutenberg.org/ebooks/15431", "mode": "raw", "aligned_word_pairs": 51, "consistency": 0.4706, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/da9870badee4d3dd45564d67.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:15431", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Success: A Novel", "source_url": "https://www.gutenberg.org/ebooks/15431", "mode": "hy", "aligned_word_pairs": 51, "consistency": 0.4706, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/19daaa70bb4586a03f1054f6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:15431", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Rise and Fall of Nauvoo", "source_url": "https://www.gutenberg.org/ebooks/50302", "mode": "raw", "aligned_word_pairs": 51, "consistency": 0.2143, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/729a9ad69309cd40a4373a28.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:50302", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Rise and Fall of Nauvoo", "source_url": "https://www.gutenberg.org/ebooks/50302", "mode": "hy", "aligned_word_pairs": 51, "consistency": 0.2143, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/4fa48ea8d4ba9c9b53406741.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:50302", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Rise and Fall of Nauvoo", "source_url": "https://www.gutenberg.org/ebooks/50302", "mode": "omit_a_an:raw", "aligned_word_pairs": 51, "consistency": 0.2143, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/6340da4420bb60c1e66d51bc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:50302", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Rise and Fall of Nauvoo", "source_url": "https://www.gutenberg.org/ebooks/50302", "mode": "omit_a_an:hy", "aligned_word_pairs": 51, "consistency": 0.2143, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/a9cfeb55605a720830709e0e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:50302", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Das Cistercienserstift Heiligenkreuz in Niederösterreich", "source_url": "https://www.gutenberg.org/ebooks/75371", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.4444, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/7ff3031a5b24d52bb511f10a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75371", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Das Cistercienserstift Heiligenkreuz in Niederösterreich", "source_url": "https://www.gutenberg.org/ebooks/75371", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.4444, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/e2babd793e579bce2ccdfd17.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75371", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Crisis — Volume 03", "source_url": "https://www.gutenberg.org/ebooks/5390", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/cd30e260d41ab4cf2ad25fe7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5390", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Crisis — Volume 03", "source_url": "https://www.gutenberg.org/ebooks/5390", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/484426660c7e668262afadb2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5390", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Project Gutenberg Complete Works of Winston Churchill", "source_url": "https://www.gutenberg.org/ebooks/5400", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/54607fe8598baa123c50a7be.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5400", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Project Gutenberg Complete Works of Winston Churchill", "source_url": "https://www.gutenberg.org/ebooks/5400", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/8979bea0d042347fc00226f0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5400", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A sailor's life under four sovereigns, Volume 3 (of 3)", "source_url": "https://www.gutenberg.org/ebooks/76810", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.25, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/ed53cc770c1b8c080c104543.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76810", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,67 @@
+The Violent Death of Derbforgaill
+2010-01-15
+https://forgottenlanguages-full.forgottenlanguages.org/2010/01/the-violent-death-of-derbforgaill.html
+Labels: Eddag
+
+ORIGINAL EXTRACTED TEXT
+Myr mian krakers an soeyn ddesloeyn areyn seyeyn a' beyd Insh an keleir rakeyeyn vyr bravogang in new egodora ys ne aieli ineyn weelel ineyn a' bneslred na naielassloeyn nash in saraeygh gohkeysora ys ardeyn mian inhbekdh. Khibder rai geieleyn wogh ne eloderiryr kradexd ys ne aiele, ineyn weelel ineyn ne grene ys inogegi. Ard reyrser gohkeysdy ne slaeyrkdy rar Eleygiosh Roiv nGerg, ne mian eloderiryr ddemdy nash ne aexdeyiel inrranodody ys ne aiele.
+Khibder awa gohkeysdy dde kamboelidora ys ne aiele. Soeyn kraslohdeyn ys na inkkaeynd ys ne mnaeyhkrobd arigodora nash in gohkeysora ys dde vironad neigangh, eleigang eyb a' in brabaslesh demmi. Khibder snei kraslohdeyn ys in elangeyosldok naielassloeyn weene eikh elangeyohdok reideyne ys ne aieli areyn bneslredesh nash naielasheg, raelelawesh vyr in gohkeysora ys ne gidang nash ne gidang kroderoi eyslesh vyr bnevoaeyeyn yaelirh. Khibder raeyr bneslredeyn ne egodora braber, wogh kambelede arnahkrobdeyn rram ne snei mnaeyhkrobdeyn ineyn weelel ineyn na egodesh aexd, raelelawesh vyr in arnaslelidora nash gedioeleg aexdeyiel naddy:
+The edition presented here is a critical edition, based on LL with readings from D and H where they present better readings. In most cases a “better reading” is defined as “linguistically better”. In one case (ergaire l. 23), a choice has been made based on lectio difficilior, and in one case, where a quatrain seems missing in LL, on textual grounds (ll. 105–108). Where no choice could be made between the MSS, I have chosen the reading from LL. A general overview of differences between the manuscripts is given in chapter 2, and all significant variations are further discussed in the text notes.
+Full transcripts of all MSS are given to facilitate critical reading. In preparing the transcripts, I have used printouts from the microfilms of D and H and subsequently compared these with the manuscripts. For the readings of LL I have relied on the on-line version of LL on ISOS, which was then compared to the MS.
+Ne inogegi, ur geis-dieldy, slivi in kredriel raeli an eirelyr Arros eloderideyne, ineyn an user eeraok eloderideyneh, nash inne gdykrovesh vyr Mik Knai ineyn berslibeyn ne mad nebnehredidovi grene ys Arros eloderideyne. In G areyn nad mredoraesh an eoser ys ne awa mijar angebregred aiele-elosldeyn sid shohd. Ddesli elosldeyn inne in kidielageyi ys aodeldy ys aieldy, ur bardoraeyn ddeneys, govogang ddem anda viroaeyeyn kidegarody. Kammraelyr kielelesh elod In nash V, ddeyr inne raeynsh an sleveriel mnaeyhkrobdh, nash inne saeygd a' vi vislesh ra na uelger elosld, nad shdnad veyd gidesh aa ne 10gh k. (Mik Knai 1980: 66). Inelsaeygh elod In kradianeyn 14 inogegi, elod V gady nad elod in slangeli inogeg.
+Inkkargang a' Mik Knai, ne inogegi sleem nad a' slivi vere in bird ys ne inranem redoraesh bnegekdyslar a' elod In nash elod V (1980: 71). Mik Knai anrereyn rram soeyn sid ne inogegi mogd slivi vere ä kammra a' ve brikdokiel a' kidielageye.
+Aided Derbforgaill
+The violent death of Derbforgaill
+A critical edition with introduction, translation and textual notes
+K. Ingridsdotter,
+Uppsala Universitet
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 96 / 331
+Trial reading: keys/off_label/readings/Dediaalif_97331c50592b529e3640.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 47 / 331
+Trial reading: keys/off_label/readings/Niriden_97331c50592b529e3640.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 25 / 331
+Trial reading: keys/off_label/readings/Dwryne_97331c50592b529e3640.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuZf2EuCrmTyefEv01vNIUwi3XkATthFfmv1dapauqYPen3AEDB7A-AiHeYD8IEF6fTIVVqduQDk2vRwttUcT9KjfGeZmTnnzs2AHrOF_-L7dYUTozQwzkLBEshHq8DGaWwbKyw8PdvmgN/s320/ancient_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuZf2EuCrmTyefEv01vNIUwi3XkATthFfmv1dapauqYPen3AEDB7A-AiHeYD8IEF6fTIVVqduQDk2vRwttUcT9KjfGeZmTnnzs2AHrOF_-L7dYUTozQwzkLBEshHq8DGaWwbKyw8PdvmgN/s1600-h/ancient_cover.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgyEOHzx4JCzO0MPvdc-TahLz9oFqm5ufuZ9DgbMoYX-e344oPnx13OPBBXjdNuikfGDKO3dcBOzogktwNLgFSbdxNn6ag_OgFVaGIVZCLBCJ0wB_2ZtNcZfdQB8UJ154c4qsV7NRb1UbNu/s320/derbforgaill.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgyEOHzx4JCzO0MPvdc-TahLz9oFqm5ufuZ9DgbMoYX-e344oPnx13OPBBXjdNuikfGDKO3dcBOzogktwNLgFSbdxNn6ag_OgFVaGIVZCLBCJ0wB_2ZtNcZfdQB8UJ154c4qsV7NRb1UbNu/s1600-h/derbforgaill.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Cyclopedia of painters and paintings, volume 2 (of 4)", "source_url": "https://www.gutenberg.org/ebooks/79735", "mode": "omit_a_an:raw", "aligned_word_pairs": 48, "consistency": 0.4706, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/6e87f172d006b065f5ddab44.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79735", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Danube", "source_url": "https://www.gutenberg.org/ebooks/70968", "mode": "omit_a_an:raw", "aligned_word_pairs": 50, "consistency": 0.2105, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/d9867846bc28bf1b9adf4c97.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70968", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Danube", "source_url": "https://www.gutenberg.org/ebooks/70968", "mode": "omit_a_an:hy", "aligned_word_pairs": 50, "consistency": 0.2105, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/1afb980a4e505f2bb16455ca.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70968", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Annals of the persecution in Scotland", "source_url": "https://www.gutenberg.org/ebooks/72520", "mode": "omit_a_an:raw", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/48f10c456de0141a8fb83f71.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72520", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Annals of the persecution in Scotland", "source_url": "https://www.gutenberg.org/ebooks/72520", "mode": "omit_a_an:hy", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/eae01e6e3385e706d5ca3355.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72520", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

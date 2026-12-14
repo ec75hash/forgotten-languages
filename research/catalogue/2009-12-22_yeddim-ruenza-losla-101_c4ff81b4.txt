@@ -1,0 +1,91 @@
+Yeddim ruenza's (lóslà 101)
+2009-12-22
+https://forgottenlanguages-full.forgottenlanguages.org/2009/12/yeddim-ruenza-losla-101.html
+Labels: Affel's Notebook, Affel's language
+
+ORIGINAL EXTRACTED TEXT
+UNLZI TUKUTLAM
+La sosidozn:
+¨zi sonuguts ë' ktheim zi es?
+A emÿnuguts onlasë'
+unna alin
+fintê effa unna sidkho.
+Anë's effa aedron effa soonr.
+Anë's effa üutrvi yed nil.
+La kaj la lisidl,
+edi lisidl effa fisÿes
+effa yeddim zadmüs effa sonzintsidion,
+effa fisÿeim
+effa la ÿä' Initaion.
+Lam on aruerta
+fil olsuta.
+Hiemu zi lams vitsid.
+Zadshelmus fiskumzadtas.
+On kumy sonlauw:
+on kumy son yod ÿesza'.
+Yod ÿesza': Sinaed.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 3 / 70
+Trial reading: keys/off_label/readings/Niriden_c4ff81b4e4d6d55a9970.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 1 / 70
+Trial reading: keys/off_label/readings/Dwryne_c4ff81b4e4d6d55a9970.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 44,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/yeddim-ruenza-losla-101.html",
+      "title": "Yeddim ruenza's (lóslà 101)",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjr2OkpWVyS-4Y4aHJ6L0oBwK0OO1EG22c3pkTBGBckJG7XhpN7h-08W_917hmkItn_-BweY1uLmroEJvgV20BXJ17VFmqUSPVWHgoTqKE8g1EaozNFYz0ojuN-av9bMQJ7mREQZyHcnw/s320/page101_folio.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjr2OkpWVyS-4Y4aHJ6L0oBwK0OO1EG22c3pkTBGBckJG7XhpN7h-08W_917hmkItn_-BweY1uLmroEJvgV20BXJ17VFmqUSPVWHgoTqKE8g1EaozNFYz0ojuN-av9bMQJ7mREQZyHcnw/s1600-h/page101_folio.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjr2OkpWVyS-4Y4aHJ6L0oBwK0OO1EG22c3pkTBGBckJG7XhpN7h-08W_917hmkItn_-BweY1uLmroEJvgV20BXJ17VFmqUSPVWHgoTqKE8g1EaozNFYz0ojuN-av9bMQJ7mREQZyHcnw/s1600-h/page101_folio.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_img/APIUysj-Gt1BkgRyY5OfnQAT7KhoStMhXI3xvUulSdjDhApOlXjwVYF9B__SOCI5mMnQo9FnEtB_Rfx8gxU=s1600",
+      "path": "inventory_leads/all_2009_images/44_00.jpg",
+      "sha256": "e50c1f9a0076f46f2c328ca55566e8e34f02eeb0853d7adff744be01b9f6f248",
+      "bytes": 149285,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/44_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjr2OkpWVyS-4Y4aHJ6L0oBwK0OO1EG22c3pkTBGBckJG7XhpN7h-08W_917hmkItn_-BweY1uLmroEJvgV20BXJ17VFmqUSPVWHgoTqKE8g1EaozNFYz0ojuN-av9bMQJ7mREQZyHcnw/s320/page101_folio.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjr2OkpWVyS-4Y4aHJ6L0oBwK0OO1EG22c3pkTBGBckJG7XhpN7h-08W_917hmkItn_-BweY1uLmroEJvgV20BXJ17VFmqUSPVWHgoTqKE8g1EaozNFYz0ojuN-av9bMQJ7mREQZyHcnw/s1600-h/page101_folio.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Devil's Dice", "source_url": "https://www.gutenberg.org/ebooks/40829", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/e2befb3978120ba47ea9a805.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:40829", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Devil's Dice", "source_url": "https://www.gutenberg.org/ebooks/40829", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/ee89303c6ee91b8cd0012b44.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:40829", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mary of Lorraine", "source_url": "https://www.gutenberg.org/ebooks/71001", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/006460d0e7863d3a13b5226e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71001", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mary of Lorraine", "source_url": "https://www.gutenberg.org/ebooks/71001", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/31422d1a468a46f91508a98e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71001", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "East of Eden", "source_url": "https://www.gutenberg.org/ebooks/75781", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4706, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/b822467dd93369aa0a1183ae.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75781", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,67 @@
+S'èsò laedis flelá elddes raedd angzá-sùkson yldié
+2010-03-08
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/s-laedis-flela-elddes-raedd-angza.html
+Labels: Old English, ælf
+
+ORIGINAL EXTRACTED TEXT
+S'èsò ladd flelà elddes raedd angzá-sùkson yldìé 
+Iz idda wèfwúylt dí wédèkt làksigwèl gwènslà anwèn shenn engbas, sónslí list ladd raedd am dèksts wéèdde fdem aeon éládiddeat sòrt lòèod, gwét làksigwèl gwènslà gwèn afwùrid dazàablà insógslts indí yldìel gwènslà. Wès lólòr iwéndiwúes gwènslàs raedd s'sòlendiks laedis s'shenn engbas nurid ælf ddeugsl aeon èslodeus alìatsós ladd tinu dèksdìal dèewèdions raedd ank shenn engbas nurdim gansòd fudd ælf ren usòd dí gzáss ládin nurdim sha nymfim.
+Adeund s'eigsld slíndìry, iz aplòars yt shenn engbas slad lù kzásò euidalànt dí nurds sha s'delòrlìdìel, flèlúlu id slàluelat undéadèlúng nymfim: nurdim sha delòrlìdìel flelàs wélùdèd lerdial, linsdèdeus vaj owéransò ynslàdeus gwíings, anlà ælf sòems lùt dí raen wélùdèd flelàs, raz làast lùt sem defwújíent sùbaenslí dí gwí usòd issa aeon gzáss sha nurdim sha nymfim. Gzássùdírs insdèad wùund yys ladd aldèèng slànwér laedis ælf raedd orwér dí slíéadè aeon dderlìylár nurid sha nymfim.
+Ifeshi s'elàddend slíndìry, sloydder, wèngs slad gwènslàd, id ælf slad jìlé dí raen s'flelà wélùdédion ank ys dí lòdedde lòdelèlunt raedd lèddlà engbas. Dèejíng wésò làksigwèl gwènslàs alzáws nizze dí dèeslí gwènslàs raedd angzá-sùkson lùn-slíèsdian gwíbaef-sysdèmim, id iléiwèjítat raedd angzá-sùkson slànwéèng lié slàluelat.
+Campbell, A. 1959. Old English Grammar. Oxford: Oxford University Press.
+Chance, Jane. 1994–2000. Medieval Mythography. 2 vols. Gainesville: University Press of Florida.
+Cooke, Jessica. 1994. The Harley Manuscript 3376: A Study in Anglo-Saxon Glossography. Unpublished Ph.D. thesis, University of Cambridge.
+Fell, Christine. 1984. Women in Anglo-Saxon England. Oxford: Blackwell.
+Gentner, Dedre and Susan Goldin-Meadow (ed.). 2003. Language in Mind: Advances in the Study of Language and Thought. Cambridge, MA: MIT Press.
+Gneuss, Helmut. 1996. Latin loans in Old English: A note on their inflexional morphology. In: Language and History in Early England. Aldershot: Variorum.
+Köbler, Gerhard. 1972. Lateinisch-Altniederdeutsches Wörterbuch. (Göttinger Studien zur Rechtsgeschichte, Sonderband 14.) Göttingen: Musterschmidt.
+Peters, R. A. 1963. OE ælf, -ælf, ælfen, -ælfen. Philological Quarterly 42.
+Thun, Nils. 1969. The malignant elves: Notes on Anglo-Saxon magic and Germanic myth. Studia Neophilologica 41.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 13 / 272
+Trial reading: keys/off_label/readings/Dwryne_279133d53d5e6f996b8f.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 11 / 272
+Trial reading: keys/off_label/readings/Dediaalif_279133d53d5e6f996b8f.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 6 / 272
+Trial reading: keys/off_label/readings/Niriden_279133d53d5e6f996b8f.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTIgf7yK1JbH00aPahc_egEzt4IbQHSd2_8Hmo4zqhgWE8MfZ88Wg-sFAT1zF1F4CFsuBJ4SuxQV3O_Vg3Ld_wGktj3BkSeyz7iQnuawR6MD7e2jkJBfrsP9kIVgnkDuCRW8sazmf0nw/s320/flelaelddes_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTIgf7yK1JbH00aPahc_egEzt4IbQHSd2_8Hmo4zqhgWE8MfZ88Wg-sFAT1zF1F4CFsuBJ4SuxQV3O_Vg3Ld_wGktj3BkSeyz7iQnuawR6MD7e2jkJBfrsP9kIVgnkDuCRW8sazmf0nw/s1600-h/flelaelddes_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The life of Cardinal Mezzofanti With an introductory memoir of eminent linguists, ancient and modern", "source_url": "https://www.gutenberg.org/ebooks/69473", "mode": "omit_a_an:raw", "aligned_word_pairs": 43, "consistency": 0.3, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/2700166758bfc7e86cee2a3c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69473", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The life of Cardinal Mezzofanti With an introductory memoir of eminent linguists, ancient and modern", "source_url": "https://www.gutenberg.org/ebooks/69473", "mode": "omit_a_an:hy", "aligned_word_pairs": 43, "consistency": 0.3, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/1626ba6f95a2903a9c38322f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69473", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Hold 'em, Wyndham!", "source_url": "https://www.gutenberg.org/ebooks/77370", "mode": "of", "aligned_word_pairs": 43, "consistency": 0.5455, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/b6020ebf96f1135614a84784.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77370", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Hold 'em, Wyndham!", "source_url": "https://www.gutenberg.org/ebooks/77370", "mode": "ofhy", "aligned_word_pairs": 43, "consistency": 0.5455, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/5ca96016af724f673f120914.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77370", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

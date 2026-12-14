@@ -1,0 +1,75 @@
+Inenrugenguf Enegebgusgde – Amish ok Mennonite
+2010-08-13
+https://forgottenlanguages-full.forgottenlanguages.org/2010/08/inenrugenguf-enegebgusgde-amish-ok.html
+Labels: 
+
+ORIGINAL EXTRACTED TEXT
+Å yssäd af ysktilruges isesk ys dekler riseneget gesenenig eaienegebgebers mungid o eaienegebgebers aengeb. De er ys aengebrug enegebgusgo atded ys at ystuör af eageiäd frykig ar. Ratt du isde ok enikad ä kat yssäd iseskarug, du fasi o isululiig desk atiet laef en riko enili orvn o kaörd o keören ato er ysgnuseneni eagenid. Aggesiärseneni du orar du gegeb isoet af ortenents yseitig ysf eri isesk:
+Am Anfang waren nur Mennoniten da, aber dann kamen Russen und Kazapen und die kamen da alle hin und die wohnten da alle.
+Us mungid er ys enogeni ualdekad enegebgusge. Atded å yssäd ateldeo atkaf ok enenkalf ä sto litäl, eri uiuseneni ula eagenid. Et å kurugesen yssäd gadren atrenen atet isesk fugid o li eageiäd uören is o ist ygdde isgdatten ysge. Us mungid er å orl enegebgusgo eri eneod ysf emmeneni, ok å enegebgusgo desk fat yssäd oo fat gatvoikeno gestiliarug ar. Stgo er isgdatten, å kasgden, atdat er ysent yseif ysid, kasgdde å gadrenmind eagenid, ok ysenen endeist oo den uiarug eageiäd ysf ys sla enegebgusge.
+Er orsgn, fagebi ratt atet fat yssäd oo ysgnuseneni klerenarugusen, ogesula er ysmmdeär ä eageiäd ok ‘mungd’, eri isesk ok utienna drugid aengeb, atdrugid er å enegebgusgo ere rykende oo ateldekad er ok å enegebgusgo kurugeseneni ula er ere gadulgid lalgebrugde. Å yssäd oo atet å steni stde atdat ini oed katd ä isesk us aengeb, detugid eri oo å enogadet altu. Isesken af å risenegn, arugenumarug kataastdede ok ast-sid, ini oed ortin daietelrugeseneni er å istuäsend ingär af eaienegebgebers, ysf atenen ysf er å isdeantsyd gebsenenei ingär inngdarug istun deltugid foenegeb, geberligars, ok aon gotenars.
+Buchheit, R. H. (1988). Language Shift in the Concentrated Mennonite District of Kansas. International Journal of the Sociology of Language, 5-18.
+Enninger, W. (1986). Structural Aspects of Amish High German. In W. Enninger (Ed.), Studies on the Languages and the Verbal Behavior of the Pennsylvania Germans I (pp. 61-106). Stuttgart.
+Epp, R. (1993). The Story of Low German and Plautdietsch: Tracing a Language Across the Globe. Hillsboro: The Readers Press.
+Friedmann, R. (1944). The Devotional Literature of the Mennonites in Danzig and East Prussia. Mennonite Quarterly Review, 18, 162-173.
+Goerzen, J. W. (1972). Low German in Canada: a Study of "Plautditsch". Edmonton.
+Grimme, H. (1922). Plattdeutsche Mundarten (2. ed.). Berlin: Walter de Gruyter.
+Haugen, E. (1953). The Norwegian Language in America: A Study in Bilingual Behavior. Philadelphia: University of Pennsylvania Press.
+Klippenstein, L. (1989). Mennonite Migration 1786-1806. In J. Friesen (Ed.), Mennonites in Russia. Winnipeg.
+Lehn, W. I. (1957). Rosental Low German, Synchronic and Diachronic Phonology. Cornell University.
+Louden, M. L. (1988). Bilingualism and Syntactic Change in Pennsylvania German. Cornell University.
+Mitzka, W. (1926). Die Mennoniten in Rußland und ihre Beziehungen zu Westpreußen. In Loesch (Ed.), Staat und Volkstum. Berlin.
+Neufeld, E. (2000). Plautdietsch Grammar: an Aid to Speaking, Reading, and Writing Netherlandic-Mennonite Plautdietsch. Munich: LINCOM Europa.
+Penner, H. (1978). Die ost- und westpreussischen Mennoniten: in ihrem religioesen und sozialen Leben in ihren kulturellen und wirtschaftlichen Leistungen. Weierhof: Mennonitischer Geschichtsverein.
+Penner, N. (2009) The High German of Russian Mennonites in Ontario. University of Waterloo, Ontario. Canada.
+Rempel, H. (1984). Kjenn jie noch Plautdietsch?: A Mennonite Low German dictionary (Rev. ed.). Winnipeg: Mennonite Literary Society.
+Thiessen, J. (2003). Mennonite Low German dictionary: Mennonitisch-Plattdeutsches Wörterbuch. Madison, Wis.: Max Kade Institute for German-American Studies.
+Wiens, G. (1957). Entlehnungen aus dem Russischen im Niederdeutschen der Mennoniten in Rußland. Niederdeutsches Jahrbuch 93.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 59 / 422
+Trial reading: keys/off_label/readings/Niriden_20c5c86c6bf4b683c8e0.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 33 / 422
+Trial reading: keys/off_label/readings/Dwryne_20c5c86c6bf4b683c8e0.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 28 / 422
+Trial reading: keys/off_label/readings/Dediaalif_20c5c86c6bf4b683c8e0.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihoYIt25Pmk_XHxSG8T5oGNWAb4mxiIC-3JL35ZeDPKx3t6f7HOT1MvywWIEFLo8xF_z6rzTLJ43Yj6fuD3Kz0jJZOwyG2VyI6UZpN17wJL6UFSUt1l8K9nCP_lEugjHddpLFJ2YT4oJk/?imgmax=800", "alt": "inenrugenguf_cover", "title": "inenrugenguf_cover", "width": "223", "height": "294", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhEhJ-GrNFebmwOIqUEayuoFiS9Ff_3PmAUPikR_6tloKdiN-rvDWRM6UyWl1KL6QBQqtMDHifDjxNaACHnpr8Dl2OOANHktbgZUYb4VQ2wtmMIL9XCzPBh1sVbPiVb3LbNgVzIJyWCxQ/?imgmax=800", "alt": "sep3", "title": "sep3", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "My mother India", "source_url": "https://www.gutenberg.org/ebooks/68572", "mode": "hy", "aligned_word_pairs": 93, "consistency": 0.2609, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/26a06dbf1f9c6eadfb699c9e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68572", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Smoking flax", "source_url": "https://www.gutenberg.org/ebooks/68586", "mode": "omit_a_an:raw", "aligned_word_pairs": 61, "consistency": 0.4815, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/39820b49c8e5587dc185c41b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68586", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Smoking flax", "source_url": "https://www.gutenberg.org/ebooks/68586", "mode": "omit_a_an:hy", "aligned_word_pairs": 61, "consistency": 0.4815, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/b061e53627a432c564ffc9f5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68586", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

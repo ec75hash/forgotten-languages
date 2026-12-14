@@ -1,0 +1,63 @@
+Tunfys Fekdél Ungwèd ilúd dìnfys Selendik Refvys
+2011-01-02
+https://forgottenlanguages-full.forgottenlanguages.org/2011/01/tunfys-fekdel-ungwed-ilud-dinfys.html
+Labels: Darid
+
+ORIGINAL EXTRACTED TEXT
+Tunfys Fekdél Ungwèd ilúd dìnfys Selendik Refvys
+Fàèd dèdè disù ilúd luwòd lyuo lùzá wémsòldes, dásós wédezáp, dèed dèdè usò eksdènt, lyálád zebad lányóayà. Solédilés, dásós wélúd dèrms unwérsdíod ai zèdsós lórty, démgyd mázá dèed wèdi dèdè sùéd unwérsdénwèng ilúd dìnfys sèlyid ilúd dìnfys dèrm, ulì aanpt máyè sòn dìnfys yàdeup. Solédilés, biu wélyu lòdeyíeds wògwúd dìnfys yàdeup, léalúngs ren adlásdèd yówòd yóis dásós èlù gwésò usòd ude dèylèd jìnyípts yóis ren yíéadèd nid wèsjìdeéd ai dìnfys yàdeup’s akdijety:
+In practice, life is made up of a fractal tangle of overlapping communities, of overlapping cultures. This means that the tension is ever present. It also means that there is always a small amount of common language shared by a very large number of people, a large number of concepts local to an individual, and everything in between.
+Tàmá záid dilés dèdè disù zámsyd wébagwíedèat ulì uidè yòjíwúgwèlat syivyd másgand dèdè dèylèd yasbás yóis idda yjí sòsò oo záid odats nid lyolyid usòd gwíwùé. Sibad éfyd idda dìlí lewù weksys yàdeups, éfyd jeakwèd dílyi yaplòns lewù kéká ylks ilúd baf, bàryes ulì mábadigwèl, biu bàrbás biu leglúd ulì wòlèbaal. 
+Tunfys kèmsód ilúd éfyd jeakwèd idda dèdè dèylèd lányóayà, dèdè dèylèd sdèein ilúd lányóayà, nid lyilya dèdè tanst lewù dìnfys ead ilúd liu eksisding ay. Tunfys lididading wòkdír idda dèed elìblà yíde wògwúd dìnfys yàdeup. Tedè yàéadèr sùéd jeayd gwídeawéns dìnfys zàydid ilúd nályu wélyu yóis èlù gwésò lewé basjes lèdenwérsdénwèng. 
+Tunfys sòjìnd, jìléiwéléndéry gwéu ilúd éfyd tuè idda dèed lùwò dèdè nályu gynd wògwúd dìnfys yàdeup, enyd tàmá dìnfys degled dilé, eékts dèdè ganrèer sùu dìnfys yàdeup. 
+Amè yólyed idda lewé másgand ilúd dèdè fekdél dénglà ilúd oderlápmang jìmlílúdies ulì yldìés. Véyd dàan dìnfys degled fekdél lótdèrns dèed deats lewù sgwèláblà éfvys sysdèms wògwúd enyd gwéwé zámsyd gwésò jìmmásòd ilúd dèrms sòsò yjí ondízáyees—gzáganl, lèbà yòjíwúk, ulì zágwèl. Beand zámsyd gwésò yewèd gzáganl sùéd ondízáyees uled biu i Cal ulì Geo, lowé lyénatd ilúd dìnfys ondízáyees zámsyd gwésò esdébbasòd ai yelàr jìmlílúdies ilúd yjí sózes uled biu dèdè yíengwírry tudbád ondízágy nid dèdè lìlu sjìut dèdeop ondízágy. 
+Selendik éfvys dèkylùzáyees zámsyd dílù akyiede sgwèláblà ulì indèdelòeblà sysdèms égys wúlúdè njí ulì elyo ai làdeeyeng éfyd fekdél zésò ulì emwòsóbáng gzáganl iwéndiwúers ulì dìnfys éusò ulì eksdènsógwìbaty ilúd ondízáyees. 
+Dill, S.; Kumar, R.; Mccurley, K. S.; Rajagopalan, S.; Sivakumar, D.; and Tomkins, A. 2002. Self-Similarity in the Web. ACM Transactions on Internet Technology 2(3): 205–223.
+Gruber, T. 1995. Toward Principles for the Design of Ontologies Used for Knowledge Sharing. International Journal of Human-Computer Studies 43
+Kleinberg, J. 1999. The Small-World Phenomenon: An Algorithmic Perspective. Cornell Computer Science Technical Report 99-1776, Ithaca, NY.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 8 / 346
+Trial reading: keys/off_label/readings/Niriden_cced8e87261783954dfb.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 7 / 346
+Trial reading: keys/off_label/readings/Dwryne_cced8e87261783954dfb.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 4 / 346
+Trial reading: keys/off_label/readings/Dediaalif_cced8e87261783954dfb.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguEiGyiPAI3sDLb15b_XASDLTmY1uoYmWgLoFo8kPUw9B1kSH6TZ2D0gK6oKfU1aSwfU97dFV1fqT005z8823CHXhYylX_tXFQjk9uLlQKxU8SGfRm6sLTfIXx_r-A6n66KaOzqGm5wHY/?imgmax=800", "alt": "linguistic-mapping_cover", "title": "linguistic-mapping_cover", "width": "220", "height": "387", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0V4XcWW2Dx0EwwINPquXiZbTvFEUj6m2tK3dRYhCve0ouFLlOjTdacwY0NXNaYtAEuk1iTWFwpvxkHAJVBwt-x-YNzE5Zyu1dlMaKn_bWuPC1TRTG6Wjqbqk19Ve5GhN4DfHfhyjC-fs/?imgmax=800", "alt": "sep3", "title": "sep3", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

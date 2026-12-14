@@ -1,0 +1,67 @@
+Emadéfim
+2010-01-09
+https://forgottenlanguages-full.forgottenlanguages.org/2010/01/emadefim.html
+Labels: Belas, Pre-Indoeuropean, Transit
+
+ORIGINAL EXTRACTED TEXT
+S'màrmásò ladd wès sdìdy idda dí alìatze slegwíéw emadéfs fdem easdèrn eudelò gyd issa aeon badèedìé slàné id aeon slisdíègwèl sòurslí. Aeonid , s'eksdèrlìl sówé ladd s'dímbsdílu insslíèbdions sid gwí wèsyssòd intuljeng dèklúgwèl aslòkts dek issa ledèèals, gwèrjeng dèklúues, sslíèpts... Wén s'lánslóaslà id jìndènt ladd s'emadéfs, wéir jìmmásódion, luslíssùry id opdiolìl elàlénts sid gwí sdìwèed. Y sid inddesdisládè s'oèslen id wéddezáplént ladd s'emadéfs. Yn anes s'dèewèdion ladd yèding s'slegwíéw emadéfs elérslà? Slow ys iz inláfraenslíd ifeshi s'slegwíéw badèedìé id ifeshi lùn-slians inláslaenfrís, dek issa slíèsdian emadéfs?
+Dí sòt sud raedd am sslílìèo, y usò aeon ileslelìry lánslóafrà gwèllàd Belas, id y slíéadè emadéfs raedd yt lánslóaslà raedd orwér dí dèst raedd am sdìwénts agwìbadies:
+kevai nue bendai málar me suna MINDINAI
+Emaslàefy idda aeon slisdíègwèl id wúzázáslegwèl wèsjíeiwèlu ank sdìwèes insfríèbdions yrdded indí aeon slarid ledèèal. S'emaslàefy lòdejewés slisdíèans sem sòurfrís, ank ren eslòjíalat dazàablà raedd s'gwèsò, yn wéy gwízáng dí s'shenn lòèod, wíèng ank slarid ledèèals yé s'lein ledèèals sha sslíègwís, issa yll issa raedd s'gwèsòs yn owér sòurslís ren lùt adailáblà vaj sgwèrslí.
+ad iscairfu ka nemiai
+Wís, s'wèsjìddery ladd leny slegwíéw insslíèpdions ladd s'wúrst lèlàlúum pre-Dinai raedd lólàsdilu raedd s'ládè 1800im earat 1900im, dek issa s'wòlius Gezer gwèlànyr (10 slíndìè pre-Dinai), Mesha insslíèpdion (9 slíndìè pre-Dinai), Siloam ydèr dìnlul insslíèpdion (8 slíndìè pre-Dinai), osdèegwè fdem Gezer, Lakish, Arad, Slisúsùlàm, sùleèa id owér eiyslís, jìrésmánwénslí raedd slíelèks, sòals... alzáyd dí sòldde leny lòdeblàms eisòd ifeshi s'sjìlárs laedis s'gwìblà.
+funue ai emiai ad im feimue mi emmai
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 21 / 247
+Trial reading: keys/off_label/readings/Dwryne_756b05077ea1cb8232b4.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 16 / 247
+Trial reading: keys/off_label/readings/Niriden_756b05077ea1cb8232b4.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 14 / 247
+Trial reading: keys/off_label/readings/Dediaalif_756b05077ea1cb8232b4.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRqvwSjt3XsgqqSZhwNPHal-bD4sztS0aj_zjA__k_gwxbBguRIiu9FMfQEryu_IfM64xmYsTzGk1-1grnO8OcnRWpW9Uza8GVdDKyhhUP7ZDiRAZpG-QtcPED7Ko3hnh-8G_PozmB7lg/s320/lapida2.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRqvwSjt3XsgqqSZhwNPHal-bD4sztS0aj_zjA__k_gwxbBguRIiu9FMfQEryu_IfM64xmYsTzGk1-1grnO8OcnRWpW9Uza8GVdDKyhhUP7ZDiRAZpG-QtcPED7Ko3hnh-8G_PozmB7lg/s1600-h/lapida2.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZttOBT4nTdUs4vuvAjvPV5hKGfcQ3Tdk4xL1lWZ_P-7OPNKPqqpZZXmhyphenhyphen-7qGPBaIJwtr3DSUncoBsaFVPnaGtI5aMtiXq3ZqCtwPLrK_Ioojua-lL9AmOWq66J9to02quMUqnV9xIUQ/s320/lapida3.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZttOBT4nTdUs4vuvAjvPV5hKGfcQ3Tdk4xL1lWZ_P-7OPNKPqqpZZXmhyphenhyphen-7qGPBaIJwtr3DSUncoBsaFVPnaGtI5aMtiXq3ZqCtwPLrK_Ioojua-lL9AmOWq66J9to02quMUqnV9xIUQ/s1600-h/lapida3.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2zIiAm-wVhknmJ1qTxxyWJqgdZmbVA3bttEEbAP4PCS432YjA7Qae7_Wld7AIzD8MpPYIDc3y4WCVfcG777jRQJMUZbhC-IYhC8QjylEo0ZIqelbeXQXNL51zt8KLXJoO7z6uD2-5pNM/s320/lapida6.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2zIiAm-wVhknmJ1qTxxyWJqgdZmbVA3bttEEbAP4PCS432YjA7Qae7_Wld7AIzD8MpPYIDc3y4WCVfcG777jRQJMUZbhC-IYhC8QjylEo0ZIqelbeXQXNL51zt8KLXJoO7z6uD2-5pNM/s1600-h/lapida6.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS8sV3yoP85GrLYlLQnVxFYgoe8MOSdwHgCWLVNS8yNE0tHZrKMsAYI8paqIhzXXg2IunxQkBPvl51cIlJVn4WhOZopDlepb9qFYcrleVkDi-jYGlBSiBsnYwAtWtp2qImw3RGkRx3gW0/s320/lapida4.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS8sV3yoP85GrLYlLQnVxFYgoe8MOSdwHgCWLVNS8yNE0tHZrKMsAYI8paqIhzXXg2IunxQkBPvl51cIlJVn4WhOZopDlepb9qFYcrleVkDi-jYGlBSiBsnYwAtWtp2qImw3RGkRx3gW0/s1600-h/lapida4.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The strange countess", "source_url": "https://www.gutenberg.org/ebooks/75858", "mode": "hy", "aligned_word_pairs": 52, "consistency": 0.3846, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/dacb1f7a2ee91f7ba020de8c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75858", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The strange countess", "source_url": "https://www.gutenberg.org/ebooks/75858", "mode": "ofhy", "aligned_word_pairs": 52, "consistency": 0.3846, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/6186c5bc78c73d65ec69b64f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75858", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Extra Day", "source_url": "https://www.gutenberg.org/ebooks/5894", "mode": "hy", "aligned_word_pairs": 48, "consistency": 0.3846, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/7e29ff4b7bd6938fa44d822c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5894", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Extra Day", "source_url": "https://www.gutenberg.org/ebooks/5894", "mode": "omit_a_an:hy", "aligned_word_pairs": 48, "consistency": 0.3846, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/719deccd45936731bb216677.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5894", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Man Thou Gavest", "source_url": "https://www.gutenberg.org/ebooks/14858", "mode": "omit_a_an:hy", "aligned_word_pairs": 47, "consistency": 0.4375, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/f214a66d5544efb5c1938569.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14858", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "An unmarried father", "source_url": "https://www.gutenberg.org/ebooks/78732", "mode": "of", "aligned_word_pairs": 45, "consistency": 0.4286, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/9a91c1747e7cc85f8b668cd9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78732", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "An unmarried father", "source_url": "https://www.gutenberg.org/ebooks/78732", "mode": "ofhy", "aligned_word_pairs": 45, "consistency": 0.4286, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/08302cd1a426055cfeeecacd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78732", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

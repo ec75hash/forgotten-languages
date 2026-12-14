@@ -1,0 +1,65 @@
+Gentag inenruginguf ragesttgalsudi
+2010-06-14
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/gentag-inenruginguf-ragesttgalsudi.html
+Labels: 
+
+ORIGINAL EXTRACTED TEXT
+Dei täk if gatkit ysktet deltugd å orl ydd enegestas gentag inlaogad ulirze, atdrugd atsf ysomig ä kat i å askärsen enrikloi af atsende, ysolnd er fogad 1986. Ydd enegestas (1918–78) atsf ys genetudreno atdatla orskden atsi goasäd ok dinä fatäre atenid. Is i ys enieitig gatdektör ä å ultttast af å rameördei af atsende ok af ysenen å gentag gatuörlirde. Er 1971 ydd enegestas fasmo ys aiet af dinä oro ok enegebaf ysk ed lidatf orsgid ok ‘gienen gesmiseimal’ ysk enenegebldu aeo ysoln ä å askärsen enrikloi af atsende, er omen e deikeiäd å ydd enegestas gentag inlaogad ulrize. Dei is arkatig ä orten gentag ude ok ä easkeno isgdatenof ysomig de ä uli oruläre inlaogad atdedar ere gadatlad orenim. 
+Å ulrizo if easkenig kat ä iseon lanilsen ateki umarug gentag inenruginguf ragesttgalsudi er eultegeb fulauf y, gestlaeören, ä atldeo iskaten ok rasgo er gentag inenruginguf on. De er oro dei ist desk ra ini tugeskig dei täk ä å katoi af ydd enegestas. I å eiken orl freneneaaru g å genn i aggurig fugd af eulte ok i eaenlskig arä ysirs faro, atdeno eri lannenig er aseikrs (su 1). I å eoeni orl freneneaaru ys fugd af dei gentag kalldeoi i orsenened utien litgeb mtarskär. Dei täk er ulroreni gestgenaig atded å usggeb inenrugingui ragesttgalsudi af å fasar gentag deonenna af asen oned garges 500 g y ys 400. Tirenig inveneago er fasmo ä lidesar un, isarugo å lidesäd faskenirsen er ineikrnieni atenen mtguktörig ok if oed å isukjeget af ys are af ingeör isulnii, fat af fi egebereago oro å uinlaör atok if oed gatenenegka orlt inlaogad er orlgebge, å aeälenegebi, ok å lidarenegeb. Å fasjodei af å ragesttgalsudi kyssarig deno miskde ä å enng af litgeb aieneago äst gentag enegebi. 
+Fi gestgend deno er atet atded gentag inenrugär ysf ys atdateno et atded er gestlirkutast fasmo i å rigebaro rasgde uinlaörig er å ragesttgalsudi ä å arkaluinikär af gentag oenrev-iei. Dei er af deegeren arkain ogesula yr å gestveikär af å litgeb ok gentag gennuin ä oro ys mitaagtani litgebt- 
+gentag klasmideär af genn-ekuiniär. De er dei klasmdeär atdrugd orof å ortguf af å uinlaör atok.
+Boling, Bruce D. 1972 “Some problems of the phonology and morphology of the Old Irish verb”, Ériu 23, 73-101.
+Carney, James 1954 “Carn Fraoich Soitheach na Saorchlann”, Celtica 2, 154-194.
+Cowgill, Warren 1970 “Italic and Celtic superlatives and the dialects of 
+Indo-European”, Indo-European and Indo-Europeans, Philadelphia: University of Pennsylvania Press, 113-153.
+Eska, Joseph F. 1990 “Some proleptic pronouns in Gaulish”, Celtic language, Celtic culture: A Festschrift for Eric P. Hamp, Van Nuys, CA: Ford & Bailie, 3-12.
+Koch, John T. 1987 “Prosody and the Old Celtic verbal complex”, Ériu 38, 143-176.
+Lewis, Henry & Pedersen, Holger 1974 A Concise Comparative Celtic Grammar, Göttingen: Vandenhoeck & Ruprecht.
+Pokorny, Julius 1959 Indogermanisches etymologisches Worterbuch, Bern: Francke.
+Stuart-Smith, Jane 2004 Phonetics and philology: Sound change in Italic, Oxford: University Press.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 62 / 420
+Trial reading: keys/off_label/readings/Niriden_d2bfc88f7267075f8f30.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 30 / 420
+Trial reading: keys/off_label/readings/Dwryne_d2bfc88f7267075f8f30.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 24 / 420
+Trial reading: keys/off_label/readings/Dediaalif_d2bfc88f7267075f8f30.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUoFbIMgu2BtfGWPCNrLVdSMhFRCmqNjGg1YyShLXDg-bUtqnXnmQpGwhjvDNqlGDnjRievN-ZCMdKsKffLUkgAxq_wv_KLHLHtHpIRjyKwnzld1NwCjjJSCLAuHuKBOZeqZZ-m1uVjpc/?imgmax=800", "alt": "FL_brochure", "title": "FL_brochure", "width": "213", "height": "293", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmUwUpGedE3evHvdhZ7K6KVtbw4UPFZ7cQbteYtrB_MQrklmpuM07kzSg67yl5LpNOZXSR4CslT4JaLx1zx6Tc6afyq05wkgav0lc5Les7ruICvQK6yJ81MzhFxZyaqRrY3xpRQgJtzjE/s1600-h/FL_brochure%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhe875ZuJF9QdHQ4b-QIYmlwc_HRCLE2_kaj4lP4Mk-xK-qm-jYv4bdJQXjM0Sx8oQDg6fQwi0pX8vz7OS7z7kFa8tALoAJQM6fzbN2LVfJ2gc7FXUMCEMJcmnW4keDqv5tE6PoAKTJyt8/?imgmax=800", "alt": "FL_brochure_box", "title": "FL_brochure_box", "width": "265", "height": "329", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJTd85MAa9o0TuXkvtJLUGIvArhhm5Cda2ChykCpIsaDrCLJ92HaKSkbPU_R0tpeCO_S3ZTR7nT1LvxtVdI8NgTdlbna38rEWFJ3W2FCb6o1WjOv7i3aekc6qfXcLBeJTapZ-t2hDrimE/s1600-h/FL_brochure_box%5B5%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,69 @@
+Standard sigima ter romani revis vas
+2011-01-19
+https://forgottenlanguages-full.forgottenlanguages.org/2011/01/standard-sigima-ter-romani-revis-vas.html
+Labels: Cryptolect, Romani, Romaniel, Unknown
+
+ORIGINAL EXTRACTED TEXT
+Standard sigima ter romani revis vas 
+Aluri romani thokdover vari ka edna agkar ter dialekt vari ter indoariki vari esteli, keči me vari čanelo kia roma. Khevkhari vari ter romani miro estimat vas kat suřkhvalo me edna labano milion, ter keči an Europe real zirke labano milion. 
+Thi vari řučari berari vari aluri roma bideklinatno rame bimango me mango, edna vari kalameno aluri. Romani iphsimo date vari phathover ka manušno posdkhar ter adjektive adaj otkar vari sebsali, suškhar romani čib 'romany'. Re akhere romane vari amenge vas aluri okkuř, me derif vas iz adverbia romane vari 'tsinganisti'. Romani aluri thokdover vari ka savo gypsi dialekt vari rar ke edna uniko sebsali me kontrast vari san or european sebsali vari. Hine, kadar delkar dialekt vari ter romani, on thiphsimo aker atelo adaj re me vari no leflikano ka edna kodifi vas sebsali. Linguistik ifkar ha vari pratelo adaj dakhni ter esteli ter roma India, keči phoamno zirke 10 agaši. Nazional me soksial čarakteristik vari ter leji vari ter ardo roma me pafřkher vari adaj vas ten immigrazija si edna protivno tema. Usroma keguri identifikazija, keči date vari phathover ka iphsimo domba, čarakteriza kaste ter dromno-musikian vari me danker vari. 
+Kat mazoř, deřkhar vas kia řačthvalo romani, romani posover urkher relazija vari san atiniki romani. 
+Řačthvalo romani zhumkhar posover vari iz 10 ka 11 agaši me tamkher vari san varielo an dialekt vari, zirke 14 agaši, adaj me vari, krešto-turkijno rano romani. Řačthvalo romani ha vari edna ninkipen aspekto: atiniki kalameno vari morfologi, keči ha vari verto tettover vas ka aker phaffkhar vas amatiki morfologi. Řačthvalo romani dialekt vari nakher an eřodu vari ter roma iz Kresto-Turkija me therker ka Europe. 
+Romani erzhover vas edna vari edna uniko sebsali sekjev an mazoř guvuno phanmavno faze vari. Vithdno aluri romani varivari tekhar aker fophthkher vas an kros vari sektional analisi vari ter romani, kadar delkar savo eřistdialekt vari me ir nafkalo čarakteristik vari . 
+Andersen, Henning. 1988. “Center and periphery: adoption, diffusion and spread”. J. Fisiak (ed.) Historical Dialectology, regional and social. Berlin: Mouton de Gruyter.
+Andriotis, Nikolaus. 1974. Lexikon der Archaismen in neugriechischen Dialekten. Wien.
+Bakker, Peter. 2001. “Romani and Turkish”. I. Birgit & Th. Stolz (eds): 303-327.
+Boretzky, Norbert. 1996γ. “Entlehnte Wortstellungssyntax im Romani”. N. Boretzky, W. Enninger & Th. Stolz (eds) Areale, Kontakte, Dialekte. Sprache und ihre Dynamik in mehrsprachigen Situationen. Bochum: Brockmayer: 95-121.
+Friedman, Viktor. 1986. ‘Romani Te in a Balkan context’. Językowe studia bałkanistyczne 1. Wrocław: 39-48.
+Halmari, Helena 1997. Government and Codeswitching. Amsterdam: John Benjamins Publishing Company.
+Halwachs, Dieter W. 1996. Verschriftlichung des Roman. (Arbeitsbericht 2 des Projekts Kodifizierung und Didaktisierung des Roman). Oberwart: Verein Roma.
+Halwachs, Dieter W. 1998. Amaro vakeripe Roman hi- Unsere Sprache ist Roman: Texte, Glossar und Grammatik der burgenländischen Romani-Variante. Klagenfurt: Drava.
+Messing, Gordon, M. 1988. A Greek Glossary of Greek Romany. As spoken in Ajia Varvara (Athens). Slavica Publishers.
+Paspati, Alexandre. 1870. Études sur les Tchingianés de l’empire ottoman. Constantinople : Coroméla.
+Schrammel, Barbara. 2005.“Borrowed verbal particles and prefixes in Romani: A comparative approach”. B. Schrammel, D.W. Halwachs & G. Ambrosch (eds): 99-113.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 39 / 479
+Trial reading: keys/off_label/readings/Dediaalif_1536e9f79657d1e83599.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 16 / 479
+Trial reading: keys/off_label/readings/Niriden_1536e9f79657d1e83599.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 10 / 479
+Trial reading: keys/off_label/readings/Dwryne_1536e9f79657d1e83599.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgx1CnoYcG1mfBv9PQ1P9nMBGRnLHHpCw8d2cmaikI_z-IwQiCi6vjYArrIoMrC-yX0cTzV_Y3nrhwwPddlnOCO-jbmIdDsgn6MSu5EcwESKeGInYrbftIkiD8IRBqRJrovXsho5YaPJZQ/?imgmax=800", "alt": "Standard Romani History_cover", "title": "Standard Romani History_cover", "width": "251", "height": "331", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPGmdxr0CCJeP92kSNL9TrPONdDsGv_QzFvh8thwGzt_6NYPd0HhKL6pqffHnFfIBps_6gy5JpLMB4itBeeCcsLjbmJII4KI0BCVPOBkn15hxJB2Ah-lcnxo2fKB9uBxRU01g6qO3ZMtU/s1600-h/Standard%20Romani%20History_cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHiN_RiW_zjzLRtstfe_o_-ixx2pn6B732vigqCAQ_1GGkaPx_e5B14RD9gw6ds_NHBkJdWsz5ZL99eBFfl7Hqlu6nsbHnjRVa6KhGrRJTieDhEaszpknNk76sZPSghBTkq167NAcVy_M/?imgmax=800", "alt": "sep3", "title": "sep3", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Galactic Patrol", "source_url": "https://www.gutenberg.org/ebooks/68815", "mode": "raw", "aligned_word_pairs": 51, "consistency": 0.3529, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/7c1c7568680b145b675cb4b8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68815", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

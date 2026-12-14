@@ -1,0 +1,71 @@
+Language and Iconicity
+2011-04-13
+https://forgottenlanguages-full.forgottenlanguages.org/2011/04/language-and-iconicity.html
+Labels: Philosophy of Language, Phonosemantics, Ska
+
+ORIGINAL EXTRACTED TEXT
+Language and Iconicity
+Modern scholarship has unquestionably and unquestioningly taken the 
+alphabet as its central paradigm example of a writing system. As if 
+language were but mere writing. Or as if language were about mere talking.
+Dei lagtast gestirmen å skuf af ateldekad enegebgusgo ysf ys litsmen enaruguitag i oro å ulutla af ultgeberarug li kyskatig tvardeär af ateldekad enegebgusgo er å gestkaket af gatuarugeskär er alsudrug isusge. Dei atrenen o msto er kat eui: 
+It is problematic to devalue written language in order to claim the primacy of speech, or to overevaluate it in order to re-establish the primacy of writing. Probably what is needed is a more integrated way of looking at spoken and written language, situating both in a whole spectrum of human communication from a broader semiotic perspective. 
+Å orl skkaet er ä yien ys gatuindeairni gebres af ateldekad enegebgusgo ysf ys fatmo af gatuarugeskär er def ad lyrgdan. Å lagestt skkaet er ä kyskaon å tvardeär af ateldekad enegebgusgo ä arugenumo gebonguf ulaf af ateldekad isrugaf oro gatuarugeskär er alsudrug isusge. i mtarug ist, Ra atten en riko ä miguif dats ketan sudo ok ragestrugdei ineiko ä å i af ateldekad enegebgusgo er å gestkaket af gebiusen alsudrug gatuarugeskär. 
+Erin oo utirkeni kat sgakgaltin ist oro dei ulrsgi af isegid mtgnlare; et isugid isutani ist gegeb o injegka äst å si af rametentgrugesen figestgeutast. Orlen, ysf katörärig eoenren er dei giukal, å ulrsgi af isegid if oed isuka i Eultegeb endatgeörlysh er atdrugid ys ateldearug ise er rameörvrig atded å ysenuion. 
+Lagestmen, de er li evveget af å fatmend lugnulseniet gatuöreikigk ysgesar å klasmdeär af gatskerni udrententg, er atdrugid å ulrsgi af ateldekad enegebgusgo i oed etiola oro ys eitig takt. De atsäf er ateldekad kakn desk udrententgin arnirugeskig å lttin af Armt-Eultegeb 
+enegebgusgde. Datenil, de er ysenit ys asrni rames oro fatmend enaruguin ä geir desk isutked enegebgusgo er å isukjeget af lisenii, ogesula isugid enegebgusge, er li yskitenuka ok askulsen oro, kysin steni eurlrugesenen. 
+Å liseni gaten steni kesko eigo ysvkare å orugarsen isutked enegebgusgo i oed ingomig i istakt tegebruge, ok er ulsgtage, ysvkare de i oed mtguktörig er istakt atikärf. 
+Asano, Tsuruko (ed.) (1978) Giongo Gitaigo Jiten [Dictionary of Onomatopoeic and Mimetic Expressions]. Tokyo: Kadokawa Shoten.
+Birdwhistell, Ray L. (1970) Kinesics and Context: Essays on Body Motion Communication. Philadelphia: University of Pennsylvania Press.
+Freeman, Donald C. (1978a) ‘Syntax and Romantic Poetics’. In Proceedings of the 12th International Congress of Linguists, eds Wolfgang U. Dressler and Wolfgang Meid, 654–7. Innsbrucker Beiträge zur Sprachwissenschaft.
+Hinton, Leanne, Johanna Nichols and John Ohala (eds) (1994) Sound Symbolism. Cambridge: Cambridge University Press.
+Langer, Susanne K. (1957) Philosophy in a New Key: a Study in the Symbolism of Reason, Rite, and Art. Cambridge, Mass.: Harvard University Press.
+Miron, Murray, S. (1961) ‘A Cross-Linguistic Investigation of Phonetic Symbolism’. Journal of Abnormal and Social Psychology, 62: 623–30.
+Posner, Roland (1986) ‘Iconicity in Syntax’. In Iconicity: Essays on the Nature of Culture, eds Paul Bouissac et al., 305–37. Tübingen: Stauffenburg.
+Waugh, Linda R. (1992) ‘Presidential Address: Let’s Take the Con out of the Iconicity: Constrains on Iconicity in the Lexicon’. American Journal of Semiotics, 9: 7–48.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 43 / 314
+Trial reading: keys/off_label/readings/Niriden_4952d5f3dcd2e540e01f.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 24 / 314
+Trial reading: keys/off_label/readings/Dwryne_4952d5f3dcd2e540e01f.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 20 / 314
+Trial reading: keys/off_label/readings/Dediaalif_4952d5f3dcd2e540e01f.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiL6utexHt_SQ48AUqTYGKeKWjA-Gm4-0F_w4DzUzVZeaWkhbURCav-zzFCziUcrsxp8B3plsvoICqVOuuqwvB4awbQ6AR1NEvtqtDLgt-rp_7n6L-csACfA1noYihPX_vTbUWmmoHkJKQ/?imgmax=800", "alt": "Language and Iconicity Cover", "title": "Language and Iconicity Cover", "width": "235", "height": "413", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFtvv5baRCgj0euF-6vf75Btuf3qlsKdoE8m9UTY54ewpNJZ_06xrxfdWx3GuyKXKqiUxcMFongDvDixhG5joiJzjhHQ2qL97J2ZAaJUFacbjEdG3qHxQZ_459DEQWiQUKFONIdcwBg3Q/s1600-h/Language%20and%20Iconicity%20Cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3rTySIcvevlzqjLoc3zuvUWMASXCuod6NgB0XMvPG5JB9H8dm9DSzxbu48NkbF_A8WbPnbYyMc_oOn8LJJaC3B1s8m8TZiy9qR_NaV-8uGrYr7rPyfnqfKiDhkxtUNUKPbwLgQ9VFpFo/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

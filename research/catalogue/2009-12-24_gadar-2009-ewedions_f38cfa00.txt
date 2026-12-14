@@ -1,0 +1,139 @@
+Gadar 2009 Ewèdions
+2009-12-24
+https://forgottenlanguages-full.forgottenlanguages.org/2009/12/gadar-2009-ewedions.html
+Labels: Ladd cryptolect
+
+ORIGINAL EXTRACTED TEXT
+Gadar 2009 Ewèdions
+S'wùlzáanng gruks raen gwíen màbbasòd raedd wùrslotdèn id unwékyféd lánslóaslàs bzág.
+Savo ladd wém ren adailáblà issa sligsl uabaty PDF wúlàs sem sligfr ésòzàdion JPG ileslàs.
+Anwnzáawèng éuest anvar gwí wèékdèd dí ayndryl@gmail.com vaj ifeshi másding aeon éuest raz raedd am fèend yb lóslà www.zineb.webs.com :
+A Grammar of Affel, a vampirical langage of Southeastern Europe
+S'Gwara lánslóaslà ladd Nigeria
+S'Dèaksler's Slàemler Gruk (Sòjind Ewèdion)
+The Noric Language
+Pictish Inscriptions and Pict Language
+Unklùwn id Wùrslotdèn Lánfróaslàs: Jìmlònwèum
+The Letters of Hildegard of Bingen (Volume 1 and Volume 2)
+The Nature of Melancholy, from Aristotle to Kristeva
+A Historical Greek Reader
+Hildegard of Bingen's Lingva Ignota
+Yeddim ruenza's effa yaddim shaiddeths effa Thkelemsinh
+Lingva Ignota: glossolalia id xenoglossia?
+Gsidinlazad effa yad minuwa esttiome
+Aeon Perakdikal Engzas Gemler
+The Lycian Language
+The Lycian Treasure
+Likce Yazitli Anitlar
+The Carian Language
+Clavis Commentariorvm
+The Lost Language of Elyam
+On Bulgarian Dialects: the Erkec dialect
+Los celtíberos: monografía
+New documents illustrating early Christianity
+The literature of the Sages
+Thracian Language and Greek and Thracian Epigraphy
+Unlocked Books
+Yiddish Tales
+A Grammar of Tuva Language 
+S'art ladd lánslóaslà
+Kslurksl Slátulúk
+Sòslíét Slátulúk Wèalàkt
+THE MILLANGIVM: CRITICAL EDITION WITH NOTES ON THE LANGUAGE OF NILEANI DOMARI
+The Konikovo Gospel
+A Treaty of the ancient language of Drizza (bilingual)
+Ruung Sdìwénts
+Savo Klássòs
+The Grammar of Zayit
+Ajusalam al Awalamnnjusa
+Kueek idir jekh Wannin
+Shilakl Lebab
+Dediaalif
+Ky anal kaudisazas
+Affel's Notebook
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 44 / 200
+Provenance: inventory_leads/all_ladd_partial_readings.json
+[Gadar] [2009] [Ewèdions]
+the [wùlzáanng] books have been [màbbasòd] in [wùrslotdèn] {and|with} [unwékyféd] languages [bzág] .
+all of [wém] are available as high [uabaty] [PDF] [wúlàs] with [sligfr] [ésòzàdion] [JPG] [ileslàs] .
+[Anwnzáawèng] [éuest] [anvar] be [wèékdèd] to [ayndryl@gmail] . [com] or {by|of} [másding] {a|an|do} [éuest] at in [am] [fèend] [yb] [lóslà] [www] . [zineb] . [webs] . [com] :
+the [Gwara] language of [Nigeria]
+the teacher's grammar book [Sòjind] [Ewèdion]
+[The] [Noric] [Language]
+[Pictish] [Inscriptions] with [Pict] [Language]
+[Unklùwn] {and|with} [Wùrslotdèn] [Lánfróaslàs] : [Jìmlònwèum]
+[The] [Letters] [of] [Hildegard] [of] [Bingen] [Volume] [1] with [Volume] [2]
+a [Historical] [Greek] [Reader]
+[Hildegard] [of] [Bingen's] [Lingva] [Ignota]
+[Yeddim] [ruenza's] [effa] [yaddim] [shaiddeths] [effa] [Thkelemsinh]
+[Lingva] [Ignota] : [glossolalia] {and|with} [xenoglossia] ?
+[Gsidinlazad] [effa] [yad] [minuwa] [esttiome]
+{a|an|do} [Perakdikal] [Engzas] [Gemler]
+[The] [Lycian] [Language]
+[The] [Lycian] [Treasure]
+[Likce] [Yazitli] [Anitlar]
+[The] [Carian] [Language]
+[Clavis] [Commentariorvm]
+[The] past [Language] [of] [Elyam]
+[On] [Bulgarian] [Dialects] : [the] [Erkec] [dialect]
+[Los] [celtíberos] : [monografía]
+[New] [documents] [illustrating] [early] [Christianity]
+[The] [literature] [of] [the] [Sages]
+[Unlocked] [Books]
+[Yiddish] [Tales]
+a [Grammar] [of] [Tuva] [Language]
+the art of language
+[Kslurksl] slavonic
+[Sòslíét] slavonic [Wèalàkt]
+[The] [Konikovo] [Gospel]
+[Ruung] students
+all [Klássòs]
+[The] [Grammar] [of] [Zayit]
+[Ajusalam] [al] [Awalamnnjusa]
+[Kueek] [idir] [jekh] [Wannin]
+[Shilakl] [Lebab]
+[Dediaalif]
+[Ky] [anal] [kaudisazas]
+[Affel's] [Notebook]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 10 / 196
+Trial reading: keys/off_label/readings/Dwryne_f38cfa00aed5935c5deb.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 5 / 196
+Trial reading: keys/off_label/readings/Dediaalif_f38cfa00aed5935c5deb.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 3 / 196
+Trial reading: keys/off_label/readings/Niriden_f38cfa00aed5935c5deb.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

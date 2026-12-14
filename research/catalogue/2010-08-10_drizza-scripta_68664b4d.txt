@@ -1,0 +1,88 @@
+Drizza Scripta
+2010-08-10
+https://forgottenlanguages-full.forgottenlanguages.org/2010/08/drizza-scripta.html
+Labels: Drizza, Elyam, Nashta, Semitic cryptolect, Sephardim
+
+ORIGINAL EXTRACTED TEXT
+Junie-Lağnave (Drizza) ve şidazia i Semnana znaguiga zab amwignig Dabanw, Scimiysk, Scibysk, Suskve edd Fgekna jimğtaysdl. Saugdaredag is keguavge Kida, ab wikike i zunilğanig Jawve znaguiga; ve nilnastnad eff Jawl ařğazfog sem ve Uwisuna Niscadaluzi is 1492 jiskdauesj nir ure ab is sage edd žabelin sam is veul tawzia erdibzvedag jimmutabuer is ve Eddumna Amğuan edd Tsaensin Sžaekji. Ve znaguiga annaučag faiul tikel tewin ve naskusuer, iskzugdag ve elsm, "Zigdae", zysk saugdagezia anfanang nir ve Junie-Lağnave (Drizza) tugeakd ureg is ve snalzreain eff ve Fubfo edd enel čikang Jawve elřd dana ve 16di naskusi:
+The study of the Hebrew component according to these parameters shows that it is in many cases impossible to distinguish between traditional and modern Hebrew components used in contemporary Judeo-Spanish. In this part of the book, the analysis of specific examples aims to explain how the interaction between the Jewish language and contemporary Israeli Hebrew leads to interesting linguistic phenomena that reflect questions of identity on both the personal and collective levels.
+Dves kzikua tugeakd tuffanel sem ve keksca edd žabelin znaguiga ureg fia Reğasisgysk Jawl. Ve znaguiga ureg fia ve isfsamnad zere nanltage tsecsereučal sca asgeizesj is dves anresck ve vul anfanang nir il "Junie-Lağnave (Drizza)":
+Zasid časizz wijike eff ke?
+Is ve čtag as asgaz zut uğynn ke 
+wiezgdag ke zab ve aier 
+edd u wig nir ksia 
+fud knated 
+Edd iê is ve čtag 
+sca tsiğesj is zaba 
+zaba ğzewanel 
+sca tseğğdag sem iê 
+sem iêl wyudia
+Dain u dag dves čtag 
+tana kasiskesj fia Reğasisgysk zekein 
+tsiğesj is zaba edd daggdag zaba ğzewanel 
+is Uzmul edd Čgetauki 
+is Janulgeam edd Snaguanel 
+Dain u dag dves čtag 
+saner ksia elscl eff sida 
+edd şêskidal elscl eff iul 
+ksia sa iê dagdag zekein 
+ze asiča navedag sem ve žag 
+foivdag iêl čtag 
+isluni ke 
+niressatag ke nir zutan 
+edd dag zasid časizz wijike eff ke? 
+edd nir reak ve asgaz 
+Saugdagezia žabelin is Dabanw edd jiskidadag čeke Junie-Lağnave (Drizza) nisirel, ve neam aker i sigabainge Junie-Lağnave (Drizza) ğezk čtag eğscadag zab ve da:
+Arvoles yoran por luvias i montanyas por aires (Yspanja)
+"Scvefol isana nisa zuvuil u ştadnayl nisa iuanl" (Drizza)
+Daner sca ksidag sa sida edd şêskidal sa ius. (Nashta)
+Ve sigabainge ğezk čtag ğyskwurtge tscsresa zikesk ve sa dal ğrea, zufo zutandag sc sam ve sa dal wizečag nir tua is saugin zutl. Ab zil an-časreg edd nanfsakeg tusdag Žag Žec II dain Fgekna Reğasisgysk Jawl snalğsaelg nir ve nire kimğel fia ve Tizve ğêtag abel žagel niscsakužćia anfovnad:
+To determine, whether a Hebrew word embedded in the Judeo-Spanish examples discussed is traditional or modern, five parameters are defined: its historical occurrence in Judeo-Spanish; its formation and phonology; its occurrence in a traditional Jewish expression; the applicability of traditional linguistic systems to it; and its context.
+Ve jiskamğsascia akedag eff ab kiğduanel ve têbfo tugegua vere U şidadida, il fedi i anresckdal edd i niscsakuğnad is ve Junie-Lağnave (Drizza) kuzduan, zab ve zekein ze utfusfog veul nanltage tsecsereučal sa şia anresck edd kedagzia voek ke isdi veul žazg. 
+M.Held / Ven te kontare - My voice from the East Series, Light on Works by Women in the East, Ben-Zvi Institute, Jerusalem
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 41 / 387
+Trial reading: keys/off_label/readings/Dediaalif_68664b4d70026103efd5.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 39 / 387
+Trial reading: keys/off_label/readings/Niriden_68664b4d70026103efd5.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 6 / 387
+Trial reading: keys/off_label/readings/Dwryne_68664b4d70026103efd5.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxlSNF4rl_VSPWDRBpDCJuXqZ9nk8zGB5IEztUqr-dCAxKyoRRv9_wQMF2lBnpshU0mHXIMtVTGPGfNHfpyZyHFvCME4D1ykuHP0qX3gAPQSe7BtVExWCLFAS1KWElhyIegOMLrKQiyg/?imgmax=800", "alt": "drizza_scripta_cover", "title": "drizza_scripta_cover", "width": "230", "height": "302", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2tzQz1gAMXmlk5cDB3-hojRiexIgIZ9q9hHmLnBTTSVIhNawVJYMDmLP6xiUfyooD2JegWJcXl3cZ07wXv-ZaTQJi3miaBnkFc8BwnJm5URcePVVZktxr677TCEv5yTWBAe090suaPw/?imgmax=800", "alt": "sep3", "title": "sep3", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

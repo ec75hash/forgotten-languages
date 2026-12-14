@@ -1,0 +1,24 @@
+{
+  "tokenizer": ".cache/huggingface/hub/models--mlx-community--gemma-3-12b-pt-8bit/snapshots/8baf0492e7d18e273fef6d47d2de74994dce62de/tokenizer.json",
+  "normalization": "Same NFC article bodies as character census; add_special_tokens=False",
+  "articles": 10328,
+  "total_tokens": 22359877,
+  "selected": {
+    "ни": {
+      "id": 948,
+      "occurrences": 2502,
+      "articles": 265
+    },
+    "▁ни": {
+      "id": 7349,
+      "occurrences": 3723,
+      "articles": 223
+    },
+    "нию": {
+      "id": 12537,
+      "occurrences": 0,
+      "articles": 0
+    }
+  },
+  "elapsed_seconds": 3.1
+}

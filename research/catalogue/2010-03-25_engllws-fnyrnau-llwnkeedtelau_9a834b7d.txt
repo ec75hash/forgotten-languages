@@ -1,0 +1,76 @@
+Engllws Fnyrnau LLwnkeedtelau
+2010-03-25
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/engllws-fnyrnau-llwnkeedtelau.html
+Labels: Ladd cryptolect, dictionary
+
+ORIGINAL EXTRACTED TEXT
+Engllws Fnyrnau Llwnkeedtelau ed eid aieploil keii aed cdatyff aeg ewymyzyff llwnkeedtel fnyrnura. 'R afgidd led eid losnysodd dys yr romy talt fnyrnau llwnkeedtelau psayau id llwnkeedtel teagy, imoddtratyff talt fnyrnura alyn buynn aed af ynry riefoil dasyfyrgyau fag llwnkeedtau ego afllweyn talt teir teagau aeg iscriptoddau dys Engllws cyyfyld af padad air daym, rater taln fnyntriynd, lema. Calrmyau F. Riyer goeau air aed iscriaf u aed psan yr cdatodd dys eid fnyrnau, u aed fnylileg aeg fnymnadurize lema fag idclriodd id eid fnyrnau, u aed ewnomadu yr lema talt ele fnylilegmae, aeg u aed fnyndug eid fnyrnau ewymysed dys eid fnympmydud fnyrnau.
+Yr paen fnyncluiau led eid oynrweew dys yr fuedda callilenssau talt fnyrnau llwnkeedtau tugy aed yati pot yr cdatodd aeg ewymysed dys fnyrnura yuc usier unirmakyffau taln yd nyrdantnad ele. Cmyelnad agganizmae aeg acgysinad writdun, ted peakwic apniym aed aiuintau dys llwnkeedtelau aeg Engllws sankeass.
+Egimy aiuloeau dys garmmatelym fnyddtrugoddau mae af dallwanad fnyndugmae air fnyrnura dys velyyff myngt, aed obmain vymid idfagmatodd air vocabularia idumau, genna negysely aed ewymyze fnyrnura talt ele ynry sarss. Aed uniraiio egy ted ed yr cada, eid nemae onnad idynaiigadu yr ereency netdurdd dys vocabularia id cyagdur fnyrnura, cyuc mae yr eid-micodd-wagd LOB Fnyrnau. Id yr LOB Fnyrnau, yr fiyn yoai ereidf myelym idumau ele yr fungodd wagdau yr, dys, aeg, aed, aeg eid. Yr fiyn myai ereidf myelym idumau ele nia fiyn cyyffmy wagdau mer rater unddadau dys loffedant wagdau talt ocnyr erom dun aed fifduudd tiriau uc id yr fnyrnau. Teda wagdau idclui nuriryfyau bunir nyfydd mae wir mae yedgylilaneyfyau fnyndunt wagdau cyuc mae ymloy, afef, aeg pyfyt.
+Abney, S., McAllester, D., and Pereira, F. 1999. Relating probabilistic grammars and automata. Proceedings of the 37th Annual Meeting of the Association for Computational Linguistics, College Park, Md.
+Baayen, R. H. 2001. Word frequency distributions. Dordrecht: Kluwer.
+Halliday, M. A. K. (1961). Categories of the theory of grammar. Word 17(3)
+Scott, M. (2001). Comparing corpora and identifying key words, collocations, and frequency distributions through the WordSmith Tools suite of computer programs. In Ghadessy, M., A. Henry & R. L. Roseberry (eds) Small corpus studies and ELT: theory and practice, 47–67.Amsterdam: John Benjamins.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 5 / 278
+Provenance: inventory_leads/all_ladd_partial_readings.json
+[Engllws] [Fnyrnau] [Llwnkeedtelau] [ed] [eid] [aieploil] [keii] [aed] [cdatyff] [aeg] [ewymyzyff] [llwnkeedtel] [fnyrnura] . ['R] [afgidd] [led] [eid] [losnysodd] [dys] [yr] [romy] [talt] [fnyrnau] [llwnkeedtelau] [psayau] {and|with} [llwnkeedtel] [teagy] , [imoddtratyff] [talt] [fnyrnura] [alyn] [buynn] [aed] [af] [ynry] [riefoil] [dasyfyrgyau] [fag] [llwnkeedtau] [ego] [afllweyn] [talt] [teir] [teagau] [aeg] [iscriptoddau] [dys] [Engllws] [cyyfyld] [af] [padad] [air] [daym] , [rater] [taln] [fnyntriynd] , [lema] . [Calrmyau] [F] . [Riyer] [goeau] [air] [aed] [iscriaf] [u] [aed] [psan] [yr] [cdatodd] [dys] [eid] [fnyrnau] , [u] [aed] [fnylileg] [aeg] [fnymnadurize] [lema] [fag] [idclriodd] {and|with} [eid] [fnyrnau] , [u] [aed] [ewnomadu] [yr] [lema] [talt] [ele] [fnylilegmae] , [aeg] [u] [aed] [fnyndug] [eid] [fnyrnau] [ewymysed] [dys] [eid] [fnympmydud] [fnyrnau] .
+[Yr] [paen] [fnyncluiau] [led] [eid] [oynrweew] [dys] [yr] [fuedda] [callilenssau] [talt] [fnyrnau] [llwnkeedtau] [tugy] [aed] [yati] [pot] [yr] [cdatodd] [aeg] [ewymysed] [dys] [fnyrnura] [yuc] [usier] [unirmakyffau] [taln] [yd] [nyrdantnad] [ele] . [Cmyelnad] [agganizmae] [aeg] [acgysinad] [writdun] , [ted] [peakwic] [apniym] [aed] [aiuintau] [dys] [llwnkeedtelau] [aeg] [Engllws] [sankeass] .
+[Egimy] [aiuloeau] [dys] [garmmatelym] [fnyddtrugoddau] [mae] [af] [dallwanad] [fnyndugmae] [air] [fnyrnura] [dys] [velyyff] [myngt] , [aed] [obmain] [vymid] [idfagmatodd] [air] [vocabularia] [idumau] , [genna] [negysely] [aed] [ewymyze] [fnyrnura] [talt] [ele] [ynry] [sarss] . [Aed] [uniraiio] [egy] [ted] [ed] [yr] [cada] , [eid] [nemae] [onnad] [idynaiigadu] [yr] [ereency] [netdurdd] [dys] [vocabularia] {and|with} [cyagdur] [fnyrnura] , [cyuc] [mae] [yr] [eid-micodd-wagd] [LOB] [Fnyrnau] . {and|with} [yr] [LOB] [Fnyrnau] , [yr] [fiyn] [yoai] [ereidf] [myelym] [idumau] [ele] [yr] [fungodd] [wagdau] [yr] , [dys] , [aeg] , [aed] , [aeg] [eid] . [Yr] [fiyn] [myai] [ereidf] [myelym] [idumau] [ele] [nia] [fiyn] [cyyffmy] [wagdau] [mer] [rater] [unddadau] [dys] [loffedant] [wagdau] [talt] [ocnyr] [erom] [dun] [aed] [fifduudd] [tiriau] [uc] {and|with} [yr] [fnyrnau] . [Teda] [wagdau] [idclui] [nuriryfyau] [bunir] [nyfydd] [mae] [wir] [mae] [yedgylilaneyfyau] [fnyndunt] [wagdau] [cyuc] [mae] [ymloy] , [afef] , [aeg] [pyfyt] .
+[Baayen] , [R] . [H] . [2001] . [Word] [frequency] [distributions] . [Dordrecht] : [Kluwer] .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 79 / 278
+Trial reading: keys/off_label/readings/Dwryne_9a834b7d98450eeb73d9.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 52 / 278
+Trial reading: keys/off_label/readings/Niriden_9a834b7d98450eeb73d9.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 50 / 278
+Trial reading: keys/off_label/readings/Dediaalif_9a834b7d98450eeb73d9.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_wzagdV2j-h7r84PvWBLBNVE-TjjR224uUpI7YFLB04oWs7PhuxlAx6KU8wDhorPhjNbkmBg6ZKWgnY5I_DgOEvZG_UmWJAJslN7I4cyvoCWf-1Woky5iS7dNqxosnVXSe8Ud9SYgdw/s320/corpus_engllws_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_wzagdV2j-h7r84PvWBLBNVE-TjjR224uUpI7YFLB04oWs7PhuxlAx6KU8wDhorPhjNbkmBg6ZKWgnY5I_DgOEvZG_UmWJAJslN7I4cyvoCWf-1Woky5iS7dNqxosnVXSe8Ud9SYgdw/s1600/corpus_engllws_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The works of Mr. Thomas Brown, serious and comical : in prose and verse, with his remains in four volumes compleat; vol. II", "source_url": "https://www.gutenberg.org/ebooks/69126", "mode": "raw", "aligned_word_pairs": 43, "consistency": 0.6667, "known_test_tokens": 5, "correct_known_test": 2, "evidence_file": "bulk/evidence/7fac108fa36cb337804439ab.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69126", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The works of Mr. Thomas Brown, serious and comical : in prose and verse, with his remains in four volumes compleat; vol. II", "source_url": "https://www.gutenberg.org/ebooks/69126", "mode": "hy", "aligned_word_pairs": 43, "consistency": 0.6667, "known_test_tokens": 5, "correct_known_test": 2, "evidence_file": "bulk/evidence/61ef1e54271af2b0e6807298.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69126", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Lloyd George: The Man and His Story", "source_url": "https://www.gutenberg.org/ebooks/20805", "mode": "of", "aligned_word_pairs": 51, "consistency": 0.3478, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/d57ccdb38a4a38af62ed11ac.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:20805", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Lloyd George: The Man and His Story", "source_url": "https://www.gutenberg.org/ebooks/20805", "mode": "ofhy", "aligned_word_pairs": 51, "consistency": 0.3478, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/9c3e7002703be1357cc0e652.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:20805", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Empress Josephine: An Historical Sketch of the Days of Napoleon", "source_url": "https://www.gutenberg.org/ebooks/4226", "mode": "raw", "aligned_word_pairs": 43, "consistency": 0.3636, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/2679815d8a830ac44f5f0e26.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4226", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Empress Josephine: An Historical Sketch of the Days of Napoleon", "source_url": "https://www.gutenberg.org/ebooks/4226", "mode": "hy", "aligned_word_pairs": 43, "consistency": 0.3636, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/3d78f3bca246e542e3b814f6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4226", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Empress Josephine: An Historical Sketch of the Days of Napoleon", "source_url": "https://www.gutenberg.org/ebooks/4226", "mode": "omit_a_an:raw", "aligned_word_pairs": 43, "consistency": 0.3636, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/2117396de2e6c4af6d72670e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4226", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Empress Josephine: An Historical Sketch of the Days of Napoleon", "source_url": "https://www.gutenberg.org/ebooks/4226", "mode": "omit_a_an:hy", "aligned_word_pairs": 43, "consistency": 0.3636, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/70ab168bf0d50c5dc7b84283.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4226", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Earth Trembled", "source_url": "https://www.gutenberg.org/ebooks/6719", "mode": "raw", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/1873e991758237f31866e539.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6719", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Earth Trembled", "source_url": "https://www.gutenberg.org/ebooks/6719", "mode": "of", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/6ced1444c53c2229915736ac.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6719", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Earth Trembled", "source_url": "https://www.gutenberg.org/ebooks/6719", "mode": "hy", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/f01ef70f4df995ea9a069f81.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6719", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Earth Trembled", "source_url": "https://www.gutenberg.org/ebooks/6719", "mode": "ofhy", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/7dc3dcf5d1935d01a85ce13e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6719", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Miscellanies", "source_url": "https://www.gutenberg.org/ebooks/71812", "mode": "hy", "aligned_word_pairs": 43, "consistency": 0.4167, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/54102cd5b7866a029538d118.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71812", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Miscellanies", "source_url": "https://www.gutenberg.org/ebooks/71812", "mode": "omit_a_an:hy", "aligned_word_pairs": 43, "consistency": 0.4167, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/7b29cb38e4f648e75e14d623.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71812", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

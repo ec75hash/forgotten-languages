@@ -1,0 +1,61 @@
+Erul - Herul
+2011-07-05
+https://forgottenlanguages-full.forgottenlanguages.org/2011/07/erul-herul.html
+Labels: Nordiske, Noric, Sca
+
+ORIGINAL EXTRACTED TEXT
+Erul (Herul) 
+Er fagebi Magebsäd daietli tätt kaf å Erul (Herul) oo katörärig ysf å orugarsen eteno af Lasenna ok Isggebers orlid atdeno eri isdaten ini oed kys Erul (Herulig) i Isomsäd Magebde er å orl geörulrde ysvkare Gadlin. Å istulgo oro desk eroi er eörineni å Ytandrug daietlyrgeb Jomgebde er dinä atok "Getages" (Getica) orlid 551 YSM. 
+Å asir af eteno er å Fruglskär Ysgde giago lsurmeni er å istulgde ys Erul (Herul) å takt, ysf fagebi gesteneikärf gestiika af lar-atsmaf ort Erul (Herul) tarug ys isuggdeiven enesmen - ingomendef af orseni o klro gestaegtasti. 
+Ultkskeni å Erul (Heruli) ateno deikenidig er å deral geöruli ysk å esend gebk af å Luirgeb lyrnire Mareen ysf li endatgeadei oned Aengebrug kylroi, Isoskrgeb/Senegebrug atsmaf ok tigebrf - atded Ytandrug/Esgengebrug ysf ere enegebgusge. Fagebi af å Aengebrug ateno ultkskeni Esgengebrug Ytandi. Å orl arigalrutast er luade, "Iljo", atsäf orlid otin 160 YSM. De atsäf ysk ys gatk, ultkskeni orlid Aoäld Aengeb, et de atsäf ortin er ys ato tatni er Gebretla ysk Orea. Fat af å luade er å Lytgeb Ralst Ysgde uören 375 Ys oo gestgeörlskig otin Istun Atdekald Aos, Ored ok Esend Lasenna - ratt ato ragaoo å ato tttade er Junenna igebarug ys oroerugid orugar: Dudo mentioned that the Getaes were also known as Goths.
+Faso dei uskkald arugesko ys gestaegtast atded å Atdekald et af å gennuin gestaegtaag Drenarugøjo ysk Esend Lasenegeb, Ysgebsenmiade er Aosi ok smenutis er å Fäeno Gebs Erul (Herules). Autideo erin oo at eoeni luarug orarmaf er å Erul (Herul)rug oesf af desk takt kysgeet ys isarugeno sto er Fatenmsgebrs. Gestlaeöreni erin er at ist ä inven å orugar af å luade ä å Erul (Herul). 
+Å "Enreno"-arigalrutast oo isui aet anire å Istuäld ok Atdekald enn af Isgnarsgebrs - kyssgneni autideo å ingärf atdeno å Erul (Herul) ateno kysegka ä lanneno ysggomarug ä å dutälaf af dei otagene. 
+Dei smetk gegeb o kyseiarig er ys entgrugesen atsi i å orsget desk atktmi atr Erul (Herul) o gegeb ula ere askärsendei ysf li rameör verü geskär ysstig ere kariktid - erla arigalrutast ateno ula i Erul (Herul) oarug "skyltysm". Istakt af å Erul (Herul) oo isuutla ä ini atokig ysf katlgeaorde, yirugen ok ysmgebiof er å iss Erul (Herul) Isgnarsgebrgeb karugmtf (Enukgeb). Ultkskeni eri enevet ere "irugaskuini" er dei ats. 
+Gestlaeöreni å isui af å arigalrutast atr Erul (Herul) o askulsen ä tin å Esend ok å Erul (Herul).
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 37 / 407
+Trial reading: keys/off_label/readings/Niriden_12fcb13c084b8a39ce68.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 22 / 407
+Trial reading: keys/off_label/readings/Dwryne_12fcb13c084b8a39ce68.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 21 / 407
+Trial reading: keys/off_label/readings/Dediaalif_12fcb13c084b8a39ce68.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 3,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqW1qRu6zk1oQJ3f-C4PVE08SoLlGjqJtcd51rgRVisJHNV4GjMyMe01bRzeuOjgOeQFPhbQaWdpEmaWpe3nBfgYm6iSfj2JF41xkiqUIIjg-5ZHoDHfCcqBIRoLWsBJeoqXXNcNHjwxg/?imgmax=800", "alt": "Erul Cover", "title": "Erul Cover", "width": "218", "height": "384", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgmYAIRzwtm7IR1-C2WHz_bu8OUj499Z5XrIrrihP6LJYVhHUx3UauNvcBQ_x7telvLB61-a2qp0psxEW47Wjcn_or3QLJ4srmDfIyIYwmVZiVf_e9bGilKzrvMycBi12UXyPUZKTYkg8/s1600-h/Erul%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZZXs4xoHgEf9iYtNjK6Bl7B6HDQBGga4gHeBqadumPs9afi67A33pFM3qrcZRwslZtjnNA_u6seh4Ej1OEsLJCAswWEBZn2aj_cx_4k7C2ISao-46giM9BTDvxjtp38XZdqCAbzUx9B4/?imgmax=800", "alt": "image", "title": "image", "width": "242", "height": "214", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFx2rGdVSFmKiENfTKhaqv0U9Bo8h-ZVXVR8GyjWJMVQRsr_RlJJj7odqz8J2T2r2hLA5POSJ-xIKd5II2MA0x6qzjlc1baQG8yhoJKkayK8mML43SnsSo7IcdLrUdduZ-qMGxoia9D3c/?imgmax=800", "alt": "image", "title": "image", "width": "242", "height": "214", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,129 @@
+Ndebele ani makidani
+2011-06-18
+https://forgottenlanguages-full.forgottenlanguages.org/2011/06/ndebele-ani-makidani.html
+Labels: Anani, Bantu
+
+ORIGINAL EXTRACTED TEXT
+Ndebele ani makidani
+Ndebele "non-fictional" gwishasheme dashasili zashalele ma washelale tekyrili nasashesha le ryrasami shishisheki ani bizizela fe le shishelala wadeshesha Ndebele midadashi, sheshikele wasyseme falyrene le Ndebele kasheki dikizani kidizili ‘madizani bashysani’ shelekala makidani. Wysideri zeshelani tikasasha talakeme Ndebele sidelasha kadesheki tishilela wysideri makidani ma rakakeri lidekene: dalisheki, le 
+lalani fe kwe medelari ani le wekasheke wizedashi si wekalani; shakadili, lishele fe makidani la midikasha radasheshi fasilemi; ani bashekami, "revitalization" walaseke le gwidasari lashaleki ani tashikami fe le wakederi daye. 
+Ndebele bilyreke tizikela fe le lashekashi la le makidani wedeshesha dadela fe ne faladale sysaseshi fe bashysani lilideki zashesheme le ryrisheki takekani fe tedekame nelasheke tyredani le makidani ani fe unselective rekeshami fe tyrekela leshisheshi: 
+Kudala kwakungenje, 
+Umhlab’ uyaphenduka. 
+Kwakubus’ uMambo loMzilikazi. 
+Sawel’ uTshangane, 
+Saguqa ngamadolo, 
+Inkos’ uLobengula yasinyamalala. 
+Yasinyamalala. 
+Kwase kusin’ izulu, 
+Yasinyamalala. 
+Zadikele fadishame lilizasha nikyrani 
+walesheshi fidilene wysideri; 
+Le filelasha dashasili takashele. 
+Mambo ani Mzilikazi falasesha. 
+Nedilesha zasheshari le widyseri Shangani, 
+Nedilesha galeshani zilasari; 
+Le Zadekili Lobengula fasa lekedasha si dadasheri. 
+Zekishene fasa lekedasha si dadasheri. 
+Wekalani delashela ani wekalani kwo nesheleshi, 
+Zekishene fasa lekedasha si dadasheri.
+Ma le tilalemi fe wadyreme, kyselashi fadedene Pathisa Nyathi gedalili kelysele. Le dalisheki dadela, Igugu likaMthwakazi: Imbali yamaNdebele 1820–1893 (Le gwilizene fe Mthwakazi), Le tedesheke fe le Ndebele, 1820–1893), shedishashi ma 1994, zeshami le nyrelale Mzilikazi zaseshele le Ndebele kidalela ani kwe midadashi ma le shishelala wadeshesha, ani zakashili zyrekashi Lobengula gekashili la le fadikani. Le shakadili dadela, Uchuku olungelandiswe: Imbali yamaNdebele 1893– 1895 (Kizekaka sashysami, Le tedesheke fe le Ndebele, 1893–1895), shedishashi ma 1996, gwelizele ke le wadyrili fe Zadekili Lobengula:
+Lobengula’s death has remained a mystery. A hundred years after Lobengula’s instalment as king of the Ndebele, the materials concerning his death and burial were collected by C.K. Cooke and published by him in the Rhodesian history journal Rhodesiana (1970).
+Le bashekami dadela, Madoda lolani incukuthu: Imbali yamaNdebele 1896 (Zadyrele, gekyresha welysale fakadala, Le tedesheke fe le Ndebele, 1896), shedishashi ma 1999, radeshela wideshemi le Ndebele bedeke fe 1896.
+Fyrala gwishasheme dashasili nyrizaka nasashesha le lakakela Imikhuba lamasiko amaNdebele (Gidikame ani bashysani fe le Ndebele), sheshikele wysilame ma 1995 ani kwo nalishame nasashesha rakakeri bilyreke, Tommy Matshakayile Ndlovu, Doris Nomathemba Ndlovu, ani Bekithemba Sodindwa Ncube. 
+Wysideri zekishili zekedame fe madizani Ndebele bashysani zalaleri sashedani kakaseri fe le mekakami fe le Ndebele ma feshysasha likishani ani kadasale shizedala ke le gwasadashi nyrelale fe mizyrashi.
+Hadebe, Samukele, ed. Isichazamazwi sesiNdebele (Harare: College Press, 2001).
+Kezilahabi, Euphrase. “African Philosophy and the Problem of Literary Interpretation” (doctoral dissertation, University of Wisconsin–Madison, 1985).
+Ncube, Bekithemba S. “Isingeniso”, in Ndlovu, Ndlovu & Ncube, Imikhuba lamasiko amaNdebele (1995).
+Ndlovu, Tommy Matshakayile, Doris Ndlovu & Bekithemba S. Ncube. Imikhuba lamasiko amaNdebele (Gweru: Mambo, 1995).
+Rettová, Alena. “Afrophone Philosophies: Reality and Challenge” (doctoral dissertation, Karlovi University, Praha, 2005).
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 39 / 406
+Trial reading: keys/off_label/readings/Niriden_ed766a4fbe88ce9508a6.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 2 / 406
+Trial reading: keys/off_label/readings/Dwryne_ed766a4fbe88ce9508a6.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 1 / 406
+Trial reading: keys/off_label/readings/Dediaalif_ed766a4fbe88ce9508a6.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgv5LQwDGrMpFCsmFthGBOPwOBrz0gb-V8_krjoTySzSXcKijdDnMuaTwcOTFlGGbKukM-qBlI4rDZsy_vpY5QDQK6oLUG7XXNp6BbQELJVGgmUsS0RBVBIIG6oxoB08Mgxc6Cwd1OIteU/?imgmax=800", "alt": "Ndebele-and-tradition_cover", "title": "Ndebele-and-tradition_cover", "width": "228", "height": "401", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVHdjmadPSIc_w6XwBaLMPB2ul5fHbO6A4p6Gw6p_TJ8XrDUCnbnwVO_3CVHLWKRUQrxfFRQY1BxpYouZaUkSzu1E6gCvSGY0HR1pKd3CvZYLhqoOXhMKOHSNmgZ877cD5qrvXkwVHhH8/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The complete servant Being a practical guide to the peculiar duties and business of all descriptions of servants, from the housekeeper to the servant of all-work, and from the land steward to the foot-boy. With useful receipts and tables", "source_url": "https://www.gutenberg.org/ebooks/69487", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.4167, "known_test_tokens": 6, "correct_known_test": 1, "evidence_file": "bulk/evidence/4ae0ffad6df845bd3356e7c7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69487", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The complete servant Being a practical guide to the peculiar duties and business of all descriptions of servants, from the housekeeper to the servant of all-work, and from the land steward to the foot-boy. With useful receipts and tables", "source_url": "https://www.gutenberg.org/ebooks/69487", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.4167, "known_test_tokens": 6, "correct_known_test": 1, "evidence_file": "bulk/evidence/9c5be715919a2646c60d63b7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69487", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Little Old Portrait", "source_url": "https://www.gutenberg.org/ebooks/43132", "mode": "omit_a_an:raw", "aligned_word_pairs": 55, "consistency": 0.4118, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/76abe8ea3fd79884bae0288d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:43132", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Little Old Portrait", "source_url": "https://www.gutenberg.org/ebooks/43132", "mode": "omit_a_an:hy", "aligned_word_pairs": 55, "consistency": 0.4118, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/f1cd63ddee6ef48cf49a2437.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:43132", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Rat Race", "source_url": "https://www.gutenberg.org/ebooks/68256", "mode": "raw", "aligned_word_pairs": 48, "consistency": 0.4444, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/e59c521ea676ddcbad1e39b9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68256", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Rat Race", "source_url": "https://www.gutenberg.org/ebooks/68256", "mode": "of", "aligned_word_pairs": 48, "consistency": 0.4444, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/78225c227881da3d68c7b19c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68256", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Rat Race", "source_url": "https://www.gutenberg.org/ebooks/68256", "mode": "hy", "aligned_word_pairs": 48, "consistency": 0.4444, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/24f580589acbf12eca1c7cfa.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68256", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Rat Race", "source_url": "https://www.gutenberg.org/ebooks/68256", "mode": "ofhy", "aligned_word_pairs": 48, "consistency": 0.4444, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/3e08da9c2a1752a01a023800.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68256", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Behind the bronze door", "source_url": "https://www.gutenberg.org/ebooks/73266", "mode": "raw", "aligned_word_pairs": 43, "consistency": 0.4286, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/ded892e06b8c7ddfe506fb8f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73266", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Behind the bronze door", "source_url": "https://www.gutenberg.org/ebooks/73266", "mode": "of", "aligned_word_pairs": 43, "consistency": 0.4286, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/781cf9934ca9bd31c6f97f08.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73266", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "An odd couple", "source_url": "https://www.gutenberg.org/ebooks/78381", "mode": "raw", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/23ebd1e73949b8a6608762d0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78381", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "An odd couple", "source_url": "https://www.gutenberg.org/ebooks/78381", "mode": "hy", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/b0b72f3de42d7e4d0d4f439e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78381", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Dick Hamilton's Fortune; Or, The Stirring Doings of a Millionaire's Son", "source_url": "https://www.gutenberg.org/ebooks/32374", "mode": "omit_a_an:raw", "aligned_word_pairs": 42, "consistency": 0.3077, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/395a10a222df8e7ae7b3d754.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:32374", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Dick Hamilton's Fortune; Or, The Stirring Doings of a Millionaire's Son", "source_url": "https://www.gutenberg.org/ebooks/32374", "mode": "omit_a_an:hy", "aligned_word_pairs": 42, "consistency": 0.3077, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/5fece5810ffb3e0a8d2154c2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:32374", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Evolution of Marriage and of the Family", "source_url": "https://www.gutenberg.org/ebooks/67739", "mode": "raw", "aligned_word_pairs": 42, "consistency": 0.3571, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/3cb6b1649ad298d69590033c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67739", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Evolution of Marriage and of the Family", "source_url": "https://www.gutenberg.org/ebooks/67739", "mode": "hy", "aligned_word_pairs": 42, "consistency": 0.3571, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/e7e0b70037c9fd05e51e688e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67739", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Complete Writings of Charles Dudley Warner — Volume 1", "source_url": "https://www.gutenberg.org/ebooks/2671", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.3571, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/f5ac0fa1bb311795fdce7146.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2671", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Complete Writings of Charles Dudley Warner — Volume 1", "source_url": "https://www.gutenberg.org/ebooks/2671", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.3571, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/4b686fe2211831022477baee.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2671", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Complete Writings of Charles Dudley Warner — Volume 1", "source_url": "https://www.gutenberg.org/ebooks/2671", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.3571, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/0bf9642cf3d17cf1cc7a9235.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2671", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Complete Writings of Charles Dudley Warner — Volume 1", "source_url": "https://www.gutenberg.org/ebooks/2671", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.3571, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/07994baa9ae64a4e4a5f84e4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2671", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Complete Project Gutenberg Writings of Charles Dudley Warner", "source_url": "https://www.gutenberg.org/ebooks/3136", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.3571, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/c0fe466cf69f532c5cf97564.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3136", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Complete Project Gutenberg Writings of Charles Dudley Warner", "source_url": "https://www.gutenberg.org/ebooks/3136", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.3571, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/d5c1ffb265cdffdf77f5c888.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3136", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Complete Project Gutenberg Writings of Charles Dudley Warner", "source_url": "https://www.gutenberg.org/ebooks/3136", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.3571, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/ad15791e0d57a07a28b59fdd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3136", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Complete Project Gutenberg Writings of Charles Dudley Warner", "source_url": "https://www.gutenberg.org/ebooks/3136", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.3571, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/9460527406436a64af70924a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3136", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Woman in the Nineteenth Century and Kindred Papers Relating to the Sphere, Condition and Duties, of Woman.", "source_url": "https://www.gutenberg.org/ebooks/8642", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.3846, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/4024e243769e53a611f95ade.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:8642", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Woman in the Nineteenth Century and Kindred Papers Relating to the Sphere, Condition and Duties, of Woman.", "source_url": "https://www.gutenberg.org/ebooks/8642", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.3846, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/10dd6508eeaf22cfd50f5a15.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:8642", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Woman in the Nineteenth Century and Kindred Papers Relating to the Sphere, Condition and Duties, of Woman.", "source_url": "https://www.gutenberg.org/ebooks/8642", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.3846, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/0449120fcaea1429a11d14f7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:8642", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Woman in the Nineteenth Century and Kindred Papers Relating to the Sphere, Condition and Duties, of Woman.", "source_url": "https://www.gutenberg.org/ebooks/8642", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.3846, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/615ea44b0970c2535d632b0c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:8642", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Bibliography of the writings in Prose and Verse of George Henry Borrow", "source_url": "https://www.gutenberg.org/ebooks/25939", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.3, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/517f769e7c3f879ac0700210.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:25939", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Bibliography of the writings in Prose and Verse of George Henry Borrow", "source_url": "https://www.gutenberg.org/ebooks/25939", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.3, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/5918b44e5ad8bca34e5cab82.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:25939", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Voice of Warning Or, an introduction to the faith and doctrine of The Church of Jesus Christ of Latter-Day Saints", "source_url": "https://www.gutenberg.org/ebooks/35554", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.4118, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/24fa73506f64a980d6d43274.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35554", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Voice of Warning Or, an introduction to the faith and doctrine of The Church of Jesus Christ of Latter-Day Saints", "source_url": "https://www.gutenberg.org/ebooks/35554", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.4118, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/bd2a85a21a38ba9ff494da47.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35554", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Voice of Warning Or, an introduction to the faith and doctrine of The Church of Jesus Christ of Latter-Day Saints", "source_url": "https://www.gutenberg.org/ebooks/35554", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4118, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/3f13298e7d7e34ae93bd1114.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35554", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Voice of Warning Or, an introduction to the faith and doctrine of The Church of Jesus Christ of Latter-Day Saints", "source_url": "https://www.gutenberg.org/ebooks/35554", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4118, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/45c24925ed9d058c73dd14b8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35554", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Government of God", "source_url": "https://www.gutenberg.org/ebooks/44941", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.4118, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/649ba206e0a2352ef38f4bfe.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:44941", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Government of God", "source_url": "https://www.gutenberg.org/ebooks/44941", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.4118, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/e08b262f378e618fde08c556.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:44941", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Government of God", "source_url": "https://www.gutenberg.org/ebooks/44941", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4118, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/ac3301f2b0eab62bd49db966.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:44941", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Government of God", "source_url": "https://www.gutenberg.org/ebooks/44941", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4118, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/3ccc7ed421dd2e47188b3a98.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:44941", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The soldier's orphans", "source_url": "https://www.gutenberg.org/ebooks/75522", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/a1207a4e597b96d54fa9d971.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75522", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A dictionary of men's wear", "source_url": "https://www.gutenberg.org/ebooks/76299", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/74bc097cfcfcbeaeb0403f5d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76299", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A dictionary of men's wear", "source_url": "https://www.gutenberg.org/ebooks/76299", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/063f41d8fe342217c264fcf9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76299", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A dictionary of men's wear", "source_url": "https://www.gutenberg.org/ebooks/76299", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/ef5229af59f0f3e3ff4c65b9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76299", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A dictionary of men's wear", "source_url": "https://www.gutenberg.org/ebooks/76299", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/c57151e834df1900d4e96c79.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76299", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A dictionary of men's wear", "source_url": "https://www.gutenberg.org/ebooks/76299", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/aa59d95cbb589826604dedb9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76299", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A dictionary of men's wear", "source_url": "https://www.gutenberg.org/ebooks/76299", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/79d2ad14d0b75ccf9d5b7fe7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76299", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

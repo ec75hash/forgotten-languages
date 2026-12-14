@@ -1,0 +1,79 @@
+Yeddim ruenza's effa yaddim shaiddeths effa Thkelemsinh
+2009-12-15
+https://forgottenlanguages-full.forgottenlanguages.org/2009/12/yeddim-ruenza-effa-yaddim-shaiddeths.html
+Labels: Affel's Notebook, Affel's language, Ladd cryptolect
+
+ORIGINAL EXTRACTED TEXT
+Yeddim ruenza's effa yaddim shaiddeths effa Thkelemsinh
+Y raen wéjíwéd dí ilúdiadè aeon andeugsl alìatsós ladd Yeddim ruenza's effa yaddim shaiddeths effa Thkelemsinh. Y sid sdért másding s'wèffént délàs fdem wès nnwérslal id mysdèèous gruk, yètdèn raedd affbaan lánslóaslà .
+Ked ruu fel ud gwèn lòdejewé dèensládions ladd iz, gwí iz inwèjewíal nrds vaj lást jìmplàdè lóssùslàs, plàasò an!
+Iz idda aeon 150 lóslàs gruk sem ilzàsdèedions raedd PDF wùrlet.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 33 / 70
+Provenance: inventory_leads/all_ladd_partial_readings.json
+[Yeddim] [ruenza's] [effa] [yaddim] [shaiddeths] [effa] [Thkelemsinh]
+we have [wéjíwéd] to [ilúdiadè] {a|an|do} [andeugsl] [alìatsós] of [Yeddim] [ruenza's] [effa] [yaddim] [shaiddeths] [effa] [Thkelemsinh] . we will [sdért] [másding] the different [délàs] from this [nnwérslal] {and|with} [mysdèèous] book , written in [affbaan] language .
+if [ruu] feel [ud] [gwèn] provide [dèensládions] of it , be it [inwèjewíal] words or just [jìmplàdè] [lóssùslàs] , [plàasò] do !
+it is {a|an|do} [150] [lóslàs] book with [ilzàsdèedions] in [PDF] [wùrlet] .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 5 / 69
+Trial reading: keys/off_label/readings/Niriden_b1765a0f7a3b63fa1789.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 3 / 69
+Trial reading: keys/off_label/readings/Dwryne_b1765a0f7a3b63fa1789.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 3 / 69
+Trial reading: keys/off_label/readings/Dediaalif_b1765a0f7a3b63fa1789.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 38,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/yeddim-ruenza-effa-yaddim-shaiddeths.html",
+      "title": "Yeddim ruenza's effa yaddim shaiddeths effa Thkelemsinh",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1YeM7glHRR6-DCOsW1oaooKy-s_GE9BDzvnmim5em7Vstgrryew8b7hAKlIpx4VTaOK7KHaINeeeTTfXvF2dQOW7FGL8fC_ci_IlxKQARnDPi3m3Tm5PQJpWTRQMQZeqXVY7cdEjJiQ/s320/cuentos_cover1.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1YeM7glHRR6-DCOsW1oaooKy-s_GE9BDzvnmim5em7Vstgrryew8b7hAKlIpx4VTaOK7KHaINeeeTTfXvF2dQOW7FGL8fC_ci_IlxKQARnDPi3m3Tm5PQJpWTRQMQZeqXVY7cdEjJiQ/s1600-h/cuentos_cover1.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1YeM7glHRR6-DCOsW1oaooKy-s_GE9BDzvnmim5em7Vstgrryew8b7hAKlIpx4VTaOK7KHaINeeeTTfXvF2dQOW7FGL8fC_ci_IlxKQARnDPi3m3Tm5PQJpWTRQMQZeqXVY7cdEjJiQ/s1600-h/cuentos_cover1.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_img/APIUysjRONLtY9ibxAC29-CJnjiSKaRP110E6BOv6DysgR5_fMaez1D4vblS8RXNfERZq3CaBxpYIBh_kbU=s1600",
+      "path": "inventory_leads/all_2009_images/38_00.jpg",
+      "sha256": "a4adb5020c700a8a77a008bce54039eaa6b93e41a51e5c5a302fc002585f29cc",
+      "bytes": 116190,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/38_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": true,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1YeM7glHRR6-DCOsW1oaooKy-s_GE9BDzvnmim5em7Vstgrryew8b7hAKlIpx4VTaOK7KHaINeeeTTfXvF2dQOW7FGL8fC_ci_IlxKQARnDPi3m3Tm5PQJpWTRQMQZeqXVY7cdEjJiQ/s320/cuentos_cover1.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1YeM7glHRR6-DCOsW1oaooKy-s_GE9BDzvnmim5em7Vstgrryew8b7hAKlIpx4VTaOK7KHaINeeeTTfXvF2dQOW7FGL8fC_ci_IlxKQARnDPi3m3Tm5PQJpWTRQMQZeqXVY7cdEjJiQ/s1600-h/cuentos_cover1.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

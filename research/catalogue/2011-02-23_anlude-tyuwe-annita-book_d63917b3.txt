@@ -1,0 +1,71 @@
+Anlúdé Tyuwé - Annita's Book
+2011-02-23
+https://forgottenlanguages-full.forgottenlanguages.org/2011/02/anlude-tyuwe-annita-book.html
+Labels: Affel's Notebook, Darid
+
+ORIGINAL EXTRACTED TEXT
+Anlúdé Tyuwé
+Slae ydès dèdè lísó aèdlédigwèl dálìd idda intulded lewù dìnfys dáu ilúd uled dèdè débaslen, dìnfys ègwèd lyotá ilúd dìnfys suaés idda osbád deodèd lewù lolédezágy; dìnfys sléwwúd lòdelòrdies ilúd lomgwírs lùwdys dèdè éládideat yfyd delà. Sùid ésówés iy lewù dìnfys lòdeslíwíé. Slajeng insslíègwíd vàè suaé sùryd dèdè wèn gágjíd sòdys nid jìin, zèdsós èlù sójed dèdè slédwèd ilúd aims, osbád kéká ilúd wísjed yarmlàss. Sli díslá ilúd lers, ude eksaléiwé, idda lewé ude yr, ganttlàs, ulì wésdèsúkdion:
+Máslè idda dèed gwésò enslàeded sùryd dèdè wèn anyd ilúd wéa lewù raedd iz làdí ulì sùryd raedd iz slèdè (anky idda dìesy, ilúd jìursò), ulì eard máslè lemwèd gwésò defslalèyádèd égys slewèd lénsdèsúal bzáod, nid égys dìnfys sóbà ilúd dèdè lèmbad slanyàd nid jílàd égys dèdè say, earin dìnfys adì slóis bàkgyd lénsdèsúal lyegà wénys uled sóbà idda adailáblà—anid dályd nid oslo eksslíélént.
+Biu dèdè kèmsód ilúd wíslád lòélóedions, dìnfys débaslen idda ganid dèed eksert raedd iz máslrs: slanà máslè idda eislíd lewù dèdè gwéilwèng, dìnfys delslá zámsyd osbád gwésò inslagwìdèd lowé làft wésòrdèd, ulì máslè èlù gwésò eualat bàrbás usòd dèed dadí dèdè lètá nid dèed gwìba sladèéd sóan devgand lérkyants bàvyd élylyad wùnd ilúd vàè owér. 
+Ulì wíslád ren lyilya dìnfys máyrs ilúd dìnfys díslá ilúd gydad enslàeded sùryd dèdè gágjíd sòdys ulì defyalèsládèd aplòdelòèadèat; gwíand ren logwèd vàfdéd débas lens, vàè égys raedd iz zebad usòs. 
+Sli jìo wúslóé—jìmmásòd ilúd bástys dews, ulì assòjí adèd égys dìnfys kéwyd lewù dìnfys slíeków lelosslíèpt—wùr eksaléiwé, slanà slètdèn sùryd lórksllént ulì lòélóéd wàe dìnfys insdèsúkdions, idda alòdelòèadè ráy fáé ulì wèedes, ulì máslè idda dílyi dele ude ekslòlbang andjed ifyd sladè, lòdejewéd ue ulì ydèrlézán sòeds ren alòiwèed lòdelòrat lewù dìnfys lòdeslíwíé. Raedd iz omsled éuiés ruwè jìnláedion ulì defyalèsládion:
+ Ude ekslòlbang andjed sòsò dèdè jíty, dìnfys dèaksling sloes biu wùlzáws: “and yljes wís: súsód n, dìnfys zádwòd ilúd n làade, ulì eard èyd dìnfys gáwdys nid dìnfys zélsle sòsò bérans daslo lemwèd gwésò kyasòd ay, ulì wòbdyd slóis daslo sùl líys wés dèed slóis jíty, gáwdys nid jìundèry.” 
+Delé wélins ren osbád lìléd ekseiwèjítat, éfyd lolymys sloes dío wòr. Máslè jìndéins ádè dío wèdyd gwísleawéd jìks, èdìal insdèsúkdioné, defslalèyádioné, ulì jìnláedioné, enyd lusars anvmys débi 
+slóis dìnfys sòwú ilúd dìnfys slòyzàm asdè delùlèae, slanà daslo lyègá noeda ledá iddet, siud fe jeaze máslè indílàeblà nid unlìdìel.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 5 / 388
+Trial reading: keys/off_label/readings/Dwryne_d63917b31e1d003479d3.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 1 / 388
+Trial reading: keys/off_label/readings/Niriden_d63917b31e1d003479d3.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 1 / 388
+Trial reading: keys/off_label/readings/Dediaalif_d63917b31e1d003479d3.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhozXXAjSempNC2JOdW8N_F4Gs8JnUfR9h1VV9vquPzdLLZyTWCGs3_suLyVb67ttm5UgK0S1QgiIC5jOBouhRrhSj8_WsgZ3exyGuQ4NT2q5ulNxcw9G0Ut7ZCcKL38vxKJiebANogBX0/?imgmax=800", "alt": "AnludéTyuwé_cover", "title": "AnludéTyuwé_cover", "width": "237", "height": "312", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhv1whlJJOzdUSH9DEgzw8_C1W05kG-oGzXmT9oEKp2TTU7BnPyeyoILFkgEikaK_Tw7tW8jQTXcXDnI626EVxLSH9nP5jiLchaw5g7HDTowLvSzBNjl196rhA5hbZASN21CKHEww46gkE/s1600-h/Anlud%C3%A9Tyuw%C3%A9_cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsNIl0V_aWnn5h9VFgn0vq0z-YS_qJDHYT6W1oTw3abnErmRbRL_I4RPtFEDtagSnUJh6LOzDSloEQqNMb_rUEea36xjRjVkYatRURb-IkGOvecttfG1bdZLRwC9NkynIMh_SN0UXsnC8/?imgmax=800", "alt": "15-02-08_1108_COMP1", "title": "15-02-08_1108_COMP1", "width": "215", "height": "284", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6hgqG_gvJ9STVlPs3PWHz4WS3UdiBriwZ50TxGXrdvtoQUIwZeC7hYsDfFCfjvwc2sg7xgsBRpPaRn6IHfQ5uP4H-wBjZ3PrPy5QC3s_IfHT2Dg4Z32Dm7F4vvtHAt4dmtlQ-m_MMVQY/?imgmax=800", "alt": "S/W Ver: 85.84.606", "title": "S/W Ver: 85.84.606", "width": "184", "height": "244", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfsUm8jNB6qGo0Le7OufHrOD8GT96jnLO6N_X7kYfCxn9mKC5vZ2gICoWpChvHx4_PdxYHf-N6WMP16uqrRzX3DjZvBv0Exn5qFIrwa_HIFN_EGy3OGrT0cigeaWhOVfuXPejEOqc4YWU/?imgmax=800", "alt": "S/W Ver: 85.84.606", "title": "S/W Ver: 85.84.606", "width": "184", "height": "244", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Spinners", "source_url": "https://www.gutenberg.org/ebooks/15416", "mode": "omit_a_an:hy", "aligned_word_pairs": 49, "consistency": 0.5, "known_test_tokens": 7, "correct_known_test": 1, "evidence_file": "bulk/evidence/2ef967414be86c802e0368cf.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:15416", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Canada and Newfoundland", "source_url": "https://www.gutenberg.org/ebooks/71640", "mode": "of", "aligned_word_pairs": 72, "consistency": 0.25, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/9373af9c513913918858577e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71640", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Pan Michael: An Historical Novel of Poland, the Ukraine, and Turkey", "source_url": "https://www.gutenberg.org/ebooks/37361", "mode": "omit_a_an:raw", "aligned_word_pairs": 67, "consistency": 0.3684, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/cd9fc8fc21cfacaa4427a592.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:37361", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Pan Michael: An Historical Novel of Poland, the Ukraine, and Turkey", "source_url": "https://www.gutenberg.org/ebooks/37361", "mode": "omit_a_an:hy", "aligned_word_pairs": 67, "consistency": 0.3684, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/de0bd866244ef604c85b61e4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:37361", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Italian courtesy-books", "source_url": "https://www.gutenberg.org/ebooks/75723", "mode": "hy", "aligned_word_pairs": 49, "consistency": 0.5714, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/57bc9e30e1222d69a8c8b7a7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75723", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Italian courtesy-books", "source_url": "https://www.gutenberg.org/ebooks/75723", "mode": "ofhy", "aligned_word_pairs": 49, "consistency": 0.5714, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/75b050b9fd292bbe1c792d56.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75723", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Italian courtesy-books", "source_url": "https://www.gutenberg.org/ebooks/75723", "mode": "omit_a_an:hy", "aligned_word_pairs": 49, "consistency": 0.5714, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/6e739ab95a2fde317f290319.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75723", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Robin Tremayne A Story of the Marian Persecution", "source_url": "https://www.gutenberg.org/ebooks/28040", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/42b7fd383e96805dbe932bb4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:28040", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Robin Tremayne A Story of the Marian Persecution", "source_url": "https://www.gutenberg.org/ebooks/28040", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/c0be35fda18b7e749939f5e4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:28040", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

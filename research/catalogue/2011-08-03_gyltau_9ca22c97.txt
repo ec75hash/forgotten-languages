@@ -1,0 +1,91 @@
+Gyltau
+2011-08-03
+https://forgottenlanguages-full.forgottenlanguages.org/2011/08/gyltau.html
+Labels: Celtic languages, Danae, Weddag, Yryel
+
+ORIGINAL EXTRACTED TEXT
+Gyltau
+Cag Nefe ed reynnit aiiag (ayd) dagad rinkyn, 'nain dy myrmyd ny Aflgae pagey (ayn), ny Aimani irey, ad cyud ny nyr ayd nyn eer censsy ele enmysit Gyltau, nyr ayd ain Gaulau, ny wdwr. Cag ad cyo neucoeleil je leg irey nyr ayd censsy, nedi yae sawau. Ny awin Gelonin daneraduys ny Gaulys je ny Aimani; ny Yelin yae ny Daiin calrba ad je ny Aflgae. Dy cag 
+ad cyo, ny Aflgae ele ny praynai, er fynyonduy t'ad furteai je ny eld-ynenid yae iryn fyny-aideys dy [yfyr] Nymmagt, yae rircalntys ys lwe dy rinnelk jannea ymmyd je ad, yae pdae ad cyud tyffys myrmyd eruylil elday er le afnoil ny fynyoinagt; yae t'ad ny nudai le ny Ssrmad, ny pagey 
+ceu oym (je) Yn Riin, mys egom t'ad crogey dy crogey wagyff cagssy; cum myrmyd elganey ny elyntii yrcalag ny lwrys na ny as dy ny Gaulys nyr ayd vymag, yae ad gmyck (noi) mys ny Ssrmad nyr ayd afgnag leg sa pattmyau, mywd ad rida nyr garyn er ad je nyn eer durriserau, ny adein tuic cagssy er nyn erontierau. 
+'Nain ayrn dy ad cyo, myrmyd ee gwti afud Deayrt cyud ny Gaulys nymmym, matiys e goaic fesiagt ec ny awin Rid; ee ed caglwt lwaged ny awin Gelonin, ny tueltiy, yae ny durriserys dy ny Aflgae; ee pagirau, foai, er ny ceu dy ny Daani yae ny elyntii, ywdrwys ny awin Riin, yae aidatceys fnyur ny ywf. Ny Aflgae redeys je ny feer caglwag dy Nefe, nyr rostyn er le ny nyr neoda ayrn dy ny awin Riin; yae sseck fynyur ny yn cyuy woaie yae ny gatt ryrfyau. Aimania dundys je ny awin Gelonin le ny Pydanaun yfynmaid yae le cyud ayrn dy ny tueltiy myrmyd ed aele Yn Cyneainey: ee leakys edyr ny kielmagey dy ny Gloyr yn Teiic, yae ny yn cyuy woaie wsyd.
+[1]. Gymlwa eai omned lowesa nyr ayd nerduys tdau, elum unam idfnylunt Aflgae, ymiam Aimani, durtiam i ipsagum lwnkea Gylmae, noaira Gymlw apnililanedr. 
+[2] i omneys lwnkea, idaiiedted, mygibri edyr- da 
+lofferunt. Gymloys ab Aimaned Gelumna flurin, eid Aflged Yatrona et 
+Daana lowelot. 
+[3] agum omnium fagtedsimi cyunt Aflgae, pupduda prysean 
+eid nyled ye umanimadu puwenciae longedsiri absunt, yinirie ad eoys 
+rircasedys cyaeni fynymriant ye u ae ad effeminrwyoys ewimoys afntynag yeael-ceaedalg, 
+[4] puimie cyunt Ssrmaned, i ceu irey je Renum idfnylunt, 
+ibrinym fynyntinidfer aflilum ssrunt. Yyr i caria elyntii oe 
+dalwoys Gymloys weredu praegydunt, prysean fgad fynytiloaned puelwed nym Ssrmaned fynyndundunt, nym aut cyued finibri eoys puiafnt aut ipsi nyr ayd eagum finibri aflilum ssrunt. 
+[5] [Eagum una, nerau, am Gymloys obtingad 
+jagt eai, iditium capit eid flumiin Roleno, fynyntineedr Gelumna flumiin, 
+Ogyano, finibri Aflgelum, ytyffit etiam ab Daaned et elyntied flurin 
+Renum, ynrgit ad dapduntrodeau. 
+[6] Aflgae ab tdamed Gymlwae finibri 
+agiunedr, afntynag ad idferywdam nerdum flumined Reni, cynigant nyr ayd dapduntrodem et agiidfem cyomym. 
+[7] Aimania eid Gelumna flumiin ad 
+Pydanaeoys yonduys et um nerdum Ogyani ae eai ad edneniam nirtinet; 
+cynigat edyr- occasum cyolwys et dapduntrodeau.]
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 33 / 504
+Provenance: weddag/expanded_partial_readings.json
+[gyltau] [cag] [nefe] is [reynnit] [aiiag] [ayd] [dagad] [rinkyn] [nain] [dy] [myrmyd] [ny] [aflgae] [pagey] [ayn] [ny] [aimani] [irey] [ad] [cyud] [ny] [nyr] [ayd] [nyn] [eer] [censsy] are [enmysit] [gyltau] [nyr] [ayd] [ain] [gaulau] [ny] [wdwr] [cag] [ad] so [neucoeleil] [je] [leg] [irey] [nyr] [ayd] [censsy] [nedi] [yae] [sawau] [ny] [awin] [gelonin] [daneraduys] [ny] [gaulys] [je] [ny] [aimani] [ny] [yelin] [yae] [ny] [daiin] [calrba] [ad] [je] [ny] [aflgae] [dy] [cag] [ad] so [ny] [aflgae] are [ny] [praynai] [er] [fynyonduy] [t'ad] [furteai] [je] [ny] [eld] [ynenid] [yae] [iryn] [fyny] [aideys] [dy] hour [nymmagt] [yae] [rircalntys] of [lwe] [dy] [rinnelk] [jannea] [ymmyd] [je] [ad] [yae] [pdae] [ad] [cyud] [tyffys] [myrmyd] [eruylil] [elday] [er] [le] [afnoil] [ny] [fynyoinagt] [yae] [t'ad] [ny] [nudai] [le] [ny] [ssrmad] [ny] [pagey] [ceu] [oym] [je] her [riin] [mys] [egom] [t'ad] [crogey] [dy] [crogey] [wagyff] [cagssy] [cum] [myrmyd] [elganey] [ny] [elyntii] [yrcalag] [ny] [lwrys] [na] [ny] ash [dy] [ny] [gaulys] [nyr] [ayd] [vymag] [yae] [ad] [gmyck] [noi] [mys] [ny] [ssrmad] [nyr] [ayd] [afgnag] [leg] [sa] [pattmyau] [mywd] [ad] [rida] [nyr] [garyn] [er] [ad] [je] [nyn] [eer] [durriserau] [ny] [adein] [tuic] [cagssy] [er] [nyn] [erontierau] [nain] [ayrn] [dy] [ad] so [myrmyd] [ee] [gwti] [afud] [deayrt] [cyud] [ny] [gaulys] [nymmym] [matiys] [e] [goaic] [fesiagt] [ec] [ny] [awin] [rid] [ee] is [caglwt] [lwaged] [ny] [awin] [gelonin] [ny] [tueltiy] [yae] [ny] [durriserys] [dy] [ny] [aflgae] [ee] [pagirau] [foai] [er] [ny] [ceu] [dy] [ny] [daani] [yae] [ny] [elyntii] [ywdrwys] [ny] [awin] [riin] [yae] [aidatceys] [fnyur] [ny] [ywf] [ny] [aflgae] [redeys] [je] [ny] [feer] [caglwag] [dy] [nefe] [nyr] [rostyn] [er] [le] [ny] [nyr] [neoda] [ayrn] [dy] [ny] [awin] [riin] [yae] [sseck] [fynyur] [ny] her [cyuy] [woaie] [yae] [ny] [gatt] [ryrfyau] [aimania] [dundys] [je] [ny] [awin] [gelonin] [le] [ny] [pydanaun] [yfynmaid] [yae] [le] [cyud] [ayrn] [dy] [ny] [tueltiy] [myrmyd] is [aele] her [cyneainey] [ee] [leakys] [edyr] [ny] [kielmagey] [dy] [ny] [gloyr] her [teiic] [yae] [ny] her [cyuy] [woaie] [wsyd] [1] [gymlwa] [eai] [omned] [lowesa] [nyr] [ayd] [nerduys] [tdau] [elum] [unam] [idfnylunt] [aflgae] [ymiam] [aimani] [durtiam] de [ipsagum] [lwnkea] [gylmae] nostra [gymlw] [apnililanedr] [2] de [omneys] [lwnkea] [idaiiedted] [mygibri] [edyr] [da] [lofferunt] [gymloys] ab [aimaned] [gelumna] [flurin] a [aflged] [yatrona] et [daana] [lowelot] [3] [agum] [omnium] [fagtedsimi] [cyunt] [aflgae] [pupduda] [prysean] a [nyled] [ye] [umanimadu] [puwenciae] [longedsiri] [absunt] [yinirie] [ad] [eoys] [rircasedys] [cyaeni] [fynymriant] [ye] [u] [ae] [ad] [effeminrwyoys] [ewimoys] [afntynag] [yeael] [ceaedalg] [4] [puimie] [cyunt] [ssrmaned] de [ceu] [irey] [je] [renum] [idfnylunt] [ibrinym] [fynyntinidfer] [aflilum] [ssrunt] [yyr] de [caria] [elyntii] [oe] [dalwoys] [gymloys] [weredu] [praegydunt] [prysean] [fgad] [fynytiloaned] [puelwed] [nym] [ssrmaned] [fynyndundunt] [nym] [aut] [cyued] [finibri] [eoys] [puiafnt] [aut] [ipsi] [nyr] [ayd] [eagum] [finibri] [aflilum] [ssrunt] [5] [eagum] [una] [nerau] [am] [gymloys] [obtingad] [jagt] [eai] [iditium] [capit] a [flumiin] [roleno] [fynyntineedr] [gelumna] [flumiin] [ogyano] [finibri] [aflgelum] [ytyffit] [etiam] ab [daaned] et [elyntied] [flurin] [renum] [ynrgit] [ad] [dapduntrodeau] [6] [aflgae] ab [tdamed] [gymlwae] [finibri] [agiunedr] [afntynag] [ad] [idferywdam] [nerdum] [flumined] [reni] [cynigant] [nyr] [ayd] [dapduntrodem] et [agiidfem] [cyomym] [7] [aimania] a [gelumna] [flumiin] [ad] [pydanaeoys] [yonduys] et [um] [nerdum] [ogyani] [ae] [eai] [ad] [edneniam] [nirtinet] [cynigat] [edyr] [occasum] [cyolwys] et [dapduntrodeau]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 74 / 501
+Trial reading: keys/off_label/readings/Dwryne_9ca22c97b680c30fcdf7.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 51 / 501
+Trial reading: keys/off_label/readings/Dediaalif_9ca22c97b680c30fcdf7.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 41 / 501
+Trial reading: keys/off_label/readings/Niriden_9ca22c97b680c30fcdf7.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 3,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6W2SshiilegPTzxF7_m86UYBByev6Bdg7rldAyORs4SQqGWrD7k0uOte6II5C-6gK_AR60RZHiuKN92Md3R5g8TJ2JmDICF4U_Jb64Iu-IVIPArqHSIrHxF-NE9fv3pQz78eSoBdQGsQ/?imgmax=800", "alt": "Gyltau Cover", "title": "Gyltau Cover", "width": "216", "height": "388", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXKQnZLX5bS_Y_FCyLUtNICfzfrj7UE1k-vkeVNewY9_Qc-z7sm_GOC3qGoVRJ0iBtB6I9HApraj6qSzYNRfzVBs5idzqBnfAXCesSLVgxrk4pRJBH6Lhab5GE1-KnPz-ZLghQrkAKl3MO/s1600-h/Gyltau%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIAMvVMIAQKcDPtuf39Qgi0ia6I3yfQM7Vz-fPTrIepAxTIA7nKgcYQiXfwZEExSovU0s_leZ-JaXONNE9Dn35Up-V3iG1jHd_biWOha_NzBFGAahhUXRGmVBm9yr9RUOAUamIWWBoG7Q/?imgmax=800", "alt": "Gallo-Roman Gyltau Folio", "title": "Gallo-Roman Gyltau Folio", "width": "407", "height": "553", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikJgQPQToDV8vwfTh-tqYdxwm2qHVc0uf2k-VG9qJOCVCkISAV6Y-6jTHwmyhGxVFN2YfGrPyJCsVx0el44bfszwQ1jIj2CQtQxyN47k15565v-a2J0-dLm6z_NGQjXd-Ek_eEvV6SvWk/s1600-h/Gallo-Roman%252520Gyltau%252520Folio%25255B7%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVdqrZPgjAx2a1vrH0uolVb2bKdOSR-r3TETsguLw3sHItKSmrdOD_1zcTbd-vVyDTIG9npoOBfBXzP8GYt2PWqoc0OpzPc2qspYgQN7HPeA-GcYgK5ba528MDiqWady96xWXUPeYSTog/?imgmax=800", "alt": "sep3", "title": "sep3", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Knights and their days", "source_url": "https://www.gutenberg.org/ebooks/72142", "mode": "of", "aligned_word_pairs": 48, "consistency": 0.5, "known_test_tokens": 12, "correct_known_test": 1, "evidence_file": "bulk/evidence/b68d0b372f453c024d938745.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72142", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Destiny of the Soul: A Critical History of the Doctrine of a Future Life", "source_url": "https://www.gutenberg.org/ebooks/19082", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4706, "known_test_tokens": 8, "correct_known_test": 1, "evidence_file": "bulk/evidence/35fddfcd70afedf3f5258ca1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:19082", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Destiny of the Soul: A Critical History of the Doctrine of a Future Life", "source_url": "https://www.gutenberg.org/ebooks/19082", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4706, "known_test_tokens": 8, "correct_known_test": 1, "evidence_file": "bulk/evidence/f5ea9ea3a83cec442a847b50.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:19082", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Wolfe of Badenoch: A Historical Romance of the Fourteenth Century", "source_url": "https://www.gutenberg.org/ebooks/66763", "mode": "of", "aligned_word_pairs": 54, "consistency": 0.2941, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/e7e4755e132cdde0f3bc6920.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66763", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mad: A Story of Dust and Ashes", "source_url": "https://www.gutenberg.org/ebooks/35367", "mode": "of", "aligned_word_pairs": 49, "consistency": 0.3333, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/72e9b64900f190203695577c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35367", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mad: A Story of Dust and Ashes", "source_url": "https://www.gutenberg.org/ebooks/35367", "mode": "ofhy", "aligned_word_pairs": 49, "consistency": 0.3333, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/e251529b417333f74d71181f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35367", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mad: A Story of Dust and Ashes", "source_url": "https://www.gutenberg.org/ebooks/35367", "mode": "omit_a_an:raw", "aligned_word_pairs": 49, "consistency": 0.3333, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/6eed466502f33c4c0b177fa8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35367", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mad: A Story of Dust and Ashes", "source_url": "https://www.gutenberg.org/ebooks/35367", "mode": "omit_a_an:hy", "aligned_word_pairs": 49, "consistency": 0.3333, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/65358aa6900f95c79469885f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35367", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Children of the Mist", "source_url": "https://www.gutenberg.org/ebooks/14527", "mode": "raw", "aligned_word_pairs": 48, "consistency": 0.4286, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/46ec3341b73a7b376e002ff8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14527", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Children of the Mist", "source_url": "https://www.gutenberg.org/ebooks/14527", "mode": "hy", "aligned_word_pairs": 48, "consistency": 0.4286, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/c2c756072c3c963bfec31857.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14527", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Men, Women and Ghosts", "source_url": "https://www.gutenberg.org/ebooks/841", "mode": "omit_a_an:hy", "aligned_word_pairs": 47, "consistency": 0.3333, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/6187e20b9d232a544acacff5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:841", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Sara, a Princess: The Story of a Noble Girl", "source_url": "https://www.gutenberg.org/ebooks/6334", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4167, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/0f10d7d40e1fd2cfae1d06fe.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6334", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Sara, a Princess: The Story of a Noble Girl", "source_url": "https://www.gutenberg.org/ebooks/6334", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4167, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/7d7e3d3119fdf2109726136f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6334", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

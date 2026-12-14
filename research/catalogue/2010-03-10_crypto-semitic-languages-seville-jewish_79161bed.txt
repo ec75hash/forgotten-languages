@@ -1,0 +1,93 @@
+Crypto-Semitic Languages – The Seville Jewish Cryptolect of 1391 AD
+2010-03-10
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/crypto-semitic-languages-seville-jewish.html
+Labels: Cryptolect, Sephardim
+
+ORIGINAL EXTRACTED TEXT
+Awa Bardeygeydyi Krasbda-Jewos Vielelig 
+An Bian, krasbda-Jeygiom vegna an 1391, wees ne bagrameyn sid dirdes an Slevoelele (Sevilla) bneis a'ne ned ys ne kaeyndras, nas saeynageyn ys Jeweyn weri rarkes a'inkkebd Krodonaodyr rram rai mamred a'ne nexd an urger a' slivi ddeor elovdy. Inelsaeyg ddeas slis a'ga a'keyrk nas a'veivi beyvelokelyr ineyn Krodona, ddei Noa Krodonaeyn ur marranos (bogeyn), ineyn ne Krodona mijarodyr kieleles ddem, vekimi krasbda-Jew, bneervang nas arnamoddang ne riog ys ddeor nakdydareyn a'ddeor koelgnes nas grnagkoelgnes sleknedelas, ind slame.
+Soeyn vekimi meyk mane gorrokeyeld inrder 1481, ween ne Bnaos Anreyoodora (El Santo Oficio), zok slis vere iniraves vyr Rami an 1478, vegna a' inkdoveelas reynkdora. An 1492, inelel Jeweyn za nereyes a' kraverd weri sbeeleleg. Invaeyd 30,000 raeyng nereygi an Bardeygiel, gaeyvelang ddeor neymvereyn an sid kaeyndras. Aones rram ddeor gorrokeyeld jaeyrneas, mnayr sleddeles inelrag ne varger, nad rir rram ne belikdy weene ddeyr rord redereg Bardeygeydyi aerrodaras:
+Aos catorze de la luna do rishid mês do ano, 
+parte o povo do Egipto com Ysrael, seu irmano. 
+Cantigas yam cantando, ao Senhor yam louvando. 
+Louvavanela o Senhor com todo o seu labab. 
+Yffo nos trazes, Moisés? A este despovoado 
+yffo não há pão nem vinho, nem pastor com ganado? 
+Pede ao alto Senhor que levenos a nossas casas. 
+Moisés, com vara alçada, bateu no elyem salgado; 
+abriram-se doze carreiros para passar o seu povo. 
+Passaram a são e salvo sh’o Senhor o mandou; 
+passaram o Mar Rudí para a terra da promissao. 
+Knaws ineyn A Oração da Água soeyn vielelis areyn eyes geyrang Bisaver, zok kammemariddy ne sageyeyn rram Egasbd nas areyn keelevrideg, ineyn ne rord veri angokiddy, raeyrdere giaseyn inrder n'ynieirnaki ys ne mara sid mirkeyn ne vegannang ys ne rord mrag an ne Eevnew kielregir (Nisan). Slanki soeyn areyn in eleynir kielregir, ne gidi eyeyielelas rieleleyn an Inbroel, veyd ard kna inela vi an Mirk.
+Geyrang ne week ys ne keelevridora, krasbda-Jeweyn invdian rram meid, eleivrees raag, nas ddeyr eid eyneleivrees vneig, didang sid “quando os judeus sairam do Egipto, o pão não teve tempo para fermentar”.
+Attias, Moshe. Romancero sefaradí: Romanzas y cantes populares en judeo-español. 2nd ed. Jerusalem: Instituto Ben-Zewi, Universidad Hebrea, Edición “Kiryat-Sefer,” 1961. 
+Canelo, David Augusto. Os Últimos Criptojudeus em Portugal. Belmonte: Centro de Cultura Pedro Álvares Cabral, 1987. 
+da Costa Fontes, Manuel. Two Portuguese Crypto-Jewish Ballads: A Passagem do Mar Vermelho and A Pedra Mara, eHumanista: Volume 8, 2007 
+Paulo, Amílcar. Romanceiro Criptojudaico: Subsídios para o Estudo do Folclore Marrano. Bragança: Escola Tipográfica, 1969.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 73 / 415
+Trial reading: keys/off_label/readings/Dediaalif_79161bedd4d78f8af372.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 44 / 415
+Trial reading: keys/off_label/readings/Niriden_79161bedd4d78f8af372.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 24 / 415
+Trial reading: keys/off_label/readings/Dwryne_79161bedd4d78f8af372.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTrg3I704rPIZIaV6v2XTpHwL5HSxpcTtexPR-qqlhkAa5dXs06oFumFwbD1LjxotzBK9RMkui46HDoZzqdQ19fAvOUSwH2NTNlEslyyASbTRRk-0WQrpm0SRbsiPdqVy3q-49ZXgfWqOW/?imgmax=800", "alt": "cryptojudaism_cover", "title": "cryptojudaism_cover", "width": "285", "height": "385", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbnc3KRgAERl3eEe731KTsf76KyObRB7xwsPfZ5GokgEqUDn2LGRA0_wAIfm5plx7Qcpzx0nd_8J9JxVzcSmJebr1QrNlXf-QHnl4oskVsdBUWwWtNkVIhrebwSj0yMGUnOOYYOlzxORgt/s1600-h/cryptojudaism_cover%5B3%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Sasha the serf, and other stories of Russian life", "source_url": "https://www.gutenberg.org/ebooks/68643", "mode": "omit_a_an:raw", "aligned_word_pairs": 51, "consistency": 0.4, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/3549420a3d2517a7a1712cd3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68643", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Temperamental people", "source_url": "https://www.gutenberg.org/ebooks/79161", "mode": "raw", "aligned_word_pairs": 51, "consistency": 0.5, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/3ceaf3eef3928c6c83f15233.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79161", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Temperamental people", "source_url": "https://www.gutenberg.org/ebooks/79161", "mode": "hy", "aligned_word_pairs": 51, "consistency": 0.5, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/f83de769e124fb7c80df7123.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79161", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Children of the lighthouse", "source_url": "https://www.gutenberg.org/ebooks/75180", "mode": "raw", "aligned_word_pairs": 49, "consistency": 0.4, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/be52bf9b792159c6e1414a54.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75180", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Children of the lighthouse", "source_url": "https://www.gutenberg.org/ebooks/75180", "mode": "of", "aligned_word_pairs": 49, "consistency": 0.4, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/a42d6f831126df4df29a9582.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75180", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Man in the Iron Mask", "source_url": "https://www.gutenberg.org/ebooks/2759", "mode": "raw", "aligned_word_pairs": 47, "consistency": 0.3636, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/5c9365f9a1cfc13f1e22c180.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2759", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Man in the Iron Mask", "source_url": "https://www.gutenberg.org/ebooks/2759", "mode": "omit_a_an:raw", "aligned_word_pairs": 47, "consistency": 0.3636, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/bc57e575fcccd8f1a8d47d00.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2759", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Fire People", "source_url": "https://www.gutenberg.org/ebooks/25780", "mode": "of", "aligned_word_pairs": 47, "consistency": 0.4444, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/d0e2df5ed0b93b945f14e968.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:25780", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Fire People", "source_url": "https://www.gutenberg.org/ebooks/25780", "mode": "ofhy", "aligned_word_pairs": 47, "consistency": 0.4444, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/34cf5f38750b6868cbb0daa8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:25780", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Gypsy Sorcery and Fortune Telling Illustrated by numerous incantations, specimens of medical magic, anecdotes and tales", "source_url": "https://www.gutenberg.org/ebooks/58465", "mode": "raw", "aligned_word_pairs": 47, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/3ea1e57bcb8b1e539f723ffd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:58465", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Gypsy Sorcery and Fortune Telling Illustrated by numerous incantations, specimens of medical magic, anecdotes and tales", "source_url": "https://www.gutenberg.org/ebooks/58465", "mode": "hy", "aligned_word_pairs": 47, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/31568ffe564f5acb275ba716.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:58465", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The anatomy of the domestic fowl", "source_url": "https://www.gutenberg.org/ebooks/71368", "mode": "raw", "aligned_word_pairs": 45, "consistency": 0.3684, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/0622b82d211963bd4ab869e5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71368", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The anatomy of the domestic fowl", "source_url": "https://www.gutenberg.org/ebooks/71368", "mode": "hy", "aligned_word_pairs": 45, "consistency": 0.3684, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/ffae8853a8f56a35c7438470.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71368", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Nibelungenlied", "source_url": "https://www.gutenberg.org/ebooks/1151", "mode": "of", "aligned_word_pairs": 44, "consistency": 0.4, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/76932612fbfea54cd5af8d28.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1151", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Specimen", "source_url": "https://www.gutenberg.org/ebooks/60548", "mode": "hy", "aligned_word_pairs": 44, "consistency": 0.4, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/7ae1f6709d82bb10cb9cfd18.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:60548", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Specimen", "source_url": "https://www.gutenberg.org/ebooks/60548", "mode": "ofhy", "aligned_word_pairs": 44, "consistency": 0.4, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/0bc7e3f1c0c79babdf086984.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:60548", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Sasha the serf, and other stories of Russian life", "source_url": "https://www.gutenberg.org/ebooks/68643", "mode": "raw", "aligned_word_pairs": 44, "consistency": 0.4, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/b1b8372717d8f0c7ec958267.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68643", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Sasha the serf, and other stories of Russian life", "source_url": "https://www.gutenberg.org/ebooks/68643", "mode": "of", "aligned_word_pairs": 44, "consistency": 0.4, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/b3ae85ddbb7f150f149dea6a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68643", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Great leaders: Historic portraits from the great historians", "source_url": "https://www.gutenberg.org/ebooks/66792", "mode": "of", "aligned_word_pairs": 43, "consistency": 0.4, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/d503dbdc6b881ba377b330ce.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66792", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Great leaders: Historic portraits from the great historians", "source_url": "https://www.gutenberg.org/ebooks/66792", "mode": "ofhy", "aligned_word_pairs": 43, "consistency": 0.4, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/d3587c3544b38f847672f3b0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66792", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Tobacco Tiller: A Tale of the Kentucky Tobacco Fields", "source_url": "https://www.gutenberg.org/ebooks/36283", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.3, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/55252caca5cac3469a730181.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:36283", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Special Detective (Ashton-Kirk)", "source_url": "https://www.gutenberg.org/ebooks/66161", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/88b74d6c8f2d652764b9288a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66161", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Special Detective (Ashton-Kirk)", "source_url": "https://www.gutenberg.org/ebooks/66161", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/87e6022dc2347885b62ee4cd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66161", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

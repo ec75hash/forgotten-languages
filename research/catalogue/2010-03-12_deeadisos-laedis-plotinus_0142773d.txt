@@ -1,0 +1,63 @@
+Dèéadisòs laedis Plotinus
+2010-03-12
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/deeadisos-laedis-plotinus.html
+Labels: Ladd cryptolect, Plotinus
+
+ORIGINAL EXTRACTED TEXT
+Iz idda aeon jìmlin wòkt yt s'imlókt ladd s'wúzásòfy laedis Plotinus fudd s'easdèrn id ysdèrn wúzásòfy issa yll issa dí s'slíèsdian wéozágy raenid gwíen imlénsò. Jìnsówéèng yt iz sòems lóeanksigwèl yt s'wúzásòfy ladd Plotinus raenid gwíen unwérdéslín sysdèledi gwèlat id lòrslaps edden jìmlòéslen sódde raedd s'lást 20 gadars onat. Wíèng wès sòrt lòèod laedis dilé lié ésòark lólòrs raen gwíen yètdèn agwet slim yn wíèng s'nulà olu id aeon slalf lèllànlúum wùlzáanng slis wéad.
+S'láwùw gwídeslí záosò afdèr s'wúlìl jìléiwédion ladd s'luw dèkst slíèdigwèl 3 tuzàléd isdee laedis Aennedid laedis Plotinus ifeshi Paul Henry id Hans-Ruanlf Skwyzer (1973), ank idda "neanubdèdat s'list immárdént jìndèègwédion dí Plotinus sjìlársóp sónslí Porfyry màbbasòd s'Enluads" id ank raenid gwíen gwèllàd sem aeon slírdéin slòjíwúk slaudèur s'wúrst sjíendiwúk ewèdion laedis nurkim ladd Plotinus. S'Lexicon Plotinianum (1980) jìmmalàd ifeshi Jon Sleeman id Gilgwírt Pollet raenid jìndèègwédèd dí s'sdìdy ladd Plotinus baslíansò.
+Savo 54 dèéadisòs ladd Plotinus raen lùt atdèekdèd eual addèndion. Sòlé dèéadisòs raen gwíen jìnsdéntat éisdeed sem luw jìmlénts addéslíd, id uidè féuentat tnu sòlóedè jìmléndéèes ren isdeed jìnyréntat. Raz s'sùlé dilé, wéé ren aeon slell lomgwír ladd dèéadisòs yt raen addèekdèd battlà vaj lù addèndion raz savo, lùt dí léndion s'émàbbagwèdions sem jìmlénts .
+Lexicon Plotinianum. Ed. by J. H. Sleeman and G. Pllet. Leiden: Brill 1980 (Ancient and Medieval Philosophy, De Wolf-Mansion Centre, I, 2).
+E. Bréhier. Notitce. Plotin, Ennéades, t. III. Paris: Société d’Edition Les Belles Lettres. 1925, pp. 61 (Collection des Universités de France).
+M. P. Nilsson. Geschichte der griechischen Religion. Bd. 2: Die hellenistische und römische Zeit. 4. Aufl. München: Beck 1988. Handbuch der Altertumswissenschaft.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 109 / 259
+Provenance: inventory_leads/all_ladd_partial_readings.json
+it is {a|an|do} common [wòkt] {that|what} the [imlókt] of the [wúzásòfy] [laedis] [Plotinus] on the [easdèrn] {and|with} [ysdèrn] [wúzásòfy] as well as to the [slíèsdian] [wéozágy] has been [imlénsò] . [Jìnsówéèng] {that|what} it [sòems] [lóeanksigwèl] {that|what} the [wúzásòfy] of [Plotinus] has been [unwérdéslín] [sysdèledi] [gwèlat] {and|with} perhaps [edden] [jìmlòéslen] [sódde] in the just [20] years only . [Wíèng] this [sòrt] period [laedis] time more [ésòark] [lólòrs] have been written about him {when|than} [wíèng] the [nulà] one {and|with} {a|an|do} half [lèllànlúum] [wùlzáanng] his [wéad] .
+the [láwùw] [gwídeslí] [záosò] after the [wúlìl] [jìléiwédion] of the [luw] [dèkst] [slíèdigwèl] 3 [tuzàléd] [isdee] [laedis] [Aennedid] [laedis] [Plotinus] {by|of} [Paul] [Henry] {and|with} [Hans-Ruanlf] [Skwyzer] [1973] , [ank] is [neanubdèdat] the {most|must} important [jìndèègwédion] to [Plotinus] [sjìlársóp] since [Porfyry] [màbbasòd] the [Enluads] {and|with} [ank] has been [gwèllàd] with {a|an|do} certain [slòjíwúk] [slaudèur] the first scientific [ewèdion] [laedis] [nurkim] of [Plotinus] . the [Lexicon] [Plotinianum] [1980] [jìmmalàd] {by|of} [Jon] [Sleeman] {and|with} [Gilgwírt] [Pollet] has [jìndèègwédèd] to the study of [Plotinus] [baslíansò] .
+all [54] [dèéadisòs] of [Plotinus] have not [atdèekdèd] [eual] [addèndion] . some [dèéadisòs] have been [jìnsdéntat] [éisdeed] with [luw] [jìmlénts] [addéslíd] , {and|with} [uidè] [féuentat] [tnu] [sòlóedè] [jìmléndéèes] are [isdeed] [jìnyréntat] . at the [sùlé] time , [wéé] are {a|an|do} [slell] number of [dèéadisòs] {that|what} have [addèekdèd] [battlà] or [lù] [addèndion] at all , not to [léndion] the [émàbbagwèdions] with [jìmlénts] .
+[E] . [Bréhier] . [Notitce] . [Plotin] , [Ennéades] , [t] . [III] . [Paris] : [Société] [d’Edition] [Les] [Belles] [Lettres] . [1925] , [pp] . [61] [Collection] [des] [Universités] [de] [France] .
+[M] . p . [Nilsson] . [Geschichte] [der] [griechischen] [Religion] . [Bd] . [2] : [Die] [hellenistische] [und] [römische] [Zeit] . 4 . [Aufl] . [München] : [Beck] [1988] . [Handbuch] [der] [Altertumswissenschaft] .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 13 / 242
+Trial reading: keys/off_label/readings/Dwryne_0142773d1e599932c30a.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 11 / 242
+Trial reading: keys/off_label/readings/Dediaalif_0142773d1e599932c30a.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 10 / 242
+Trial reading: keys/off_label/readings/Niriden_0142773d1e599932c30a.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGZqDgg0VEabLgSKc87fypmCKrdPWk-6QSvBbi_qnfbSG5u17J0i6d69H3sBNlopRyA56QHU3bjCPwEYH4Y0eInZI6-6kUe_l_aQR3dwVAXSBGDJJf_4yA7rYSKxQFuhoNm_ZaMEtgy5U/s320/plotinus_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGZqDgg0VEabLgSKc87fypmCKrdPWk-6QSvBbi_qnfbSG5u17J0i6d69H3sBNlopRyA56QHU3bjCPwEYH4Y0eInZI6-6kUe_l_aQR3dwVAXSBGDJJf_4yA7rYSKxQFuhoNm_ZaMEtgy5U/s1600-h/plotinus_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

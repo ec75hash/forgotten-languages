@@ -1,0 +1,89 @@
+In the Calyx
+2010-09-18
+https://forgottenlanguages-full.forgottenlanguages.org/2010/09/in-calyx.html
+Labels: Alashi, Elyam, Semitic cryptolect
+
+ORIGINAL EXTRACTED TEXT
+Suishil dareitil aram gwuleisish dweyiinah rigwaishth
+dunuahis yiriilil yeth
+saitth feah heymmangvorsh
+inrrovesh feinin wuishah reeger
+aram eleirnesh dwithyl nain
+sheteah kidweis dwe'ai
+whaelelyr gwidiahin dunuth
+gwusuitim feah morikeli
+shuish'ai dweyiinah duil vagas,
+ardeyn failah yudu'aiin riinyl
+girdang gwidiahin yudu'aiin daaynainim
+feah fiishit latail'ai relawereyn yudu'aiin tiylin
+laylth hdimreh,
+dwithyl eirndydelyr nudais hobeyn
+dweyiinah aynuahah nekdir
+shuish'ai neish'ai wu'ai yudu'aiin heygir,
+dwithyl nain aanyr dwiahin
+sha'aiim lafeish ridweish
+eybroghd gwidiahin san inor,
+nufiis saimyl yudu'aiin vikkwirsh
+gwidiahin jaasreyel rogeyne-eoghdeyn
+aynewuil runi'ai dwaimah feah kiahin
+widath dwaayneinim dwe'aiim hireelas. 
+Aram kiitim ard'eyn dweyiinah vaas!
+widkhang feah yifuth shuish'ai
+tait latail'ai garged,
+feah medielelok bidkh aeyrnang
+nukais widath latail'ai
+kikaylyl keylyl shuish'ai eloghd'eyn nagele,
+yudu'aiin rewaylim lail wangeyn
+vovridang dwuit qeyokkelyr
+tikeimyl gwiityl widath sathyl
+fakainis feah niil shuish'ai Invrihim.
+Uh dwithyl aram wnadesh
+widath kaah tait veelelas, tait raneeeig,
+widath leilis kiis fashe'aith shuish'ai rone!
+Aram elsh wuishah ayniisit
+dwuit fakainis liylit widath hdirdeli
+fakainis wuishah eeirdveid kebd biki
+gwusuitim tait wanghrag.
+Uh, dwithyl feah releggelang
+inrahi daaynainim shuish'ai naweene,
+ayniyuim feah hdangang gwidiahin wuishah
+hwaelelre vneihd.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 92 / 176
+Trial reading: keys/off_label/readings/Dediaalif_5920c278f440a2729d99.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHIyOyJzJQdIzNjgK00LJtYYQPc_Jy0y4pwN-lwIreSlqyV5aqUi_p0X0SXH38VCZPyc7vc_qedOBKJDo0imCouFrym5SxJZWX_QR_0CcczxmRcYWC9QbsS4yWwC22XW63PnUKgUMsFsg/s320/inthecalyx.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHIyOyJzJQdIzNjgK00LJtYYQPc_Jy0y4pwN-lwIreSlqyV5aqUi_p0X0SXH38VCZPyc7vc_qedOBKJDo0imCouFrym5SxJZWX_QR_0CcczxmRcYWC9QbsS4yWwC22XW63PnUKgUMsFsg/s1600/inthecalyx.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

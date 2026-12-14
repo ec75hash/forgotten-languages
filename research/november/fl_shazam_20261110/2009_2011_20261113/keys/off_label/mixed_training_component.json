@@ -1,0 +1,1632 @@
+{
+  "note": "Both chapter3 copies are Dwryne text carrying a Dediaalif label. The frozen Dediaalif-tag-derived key consequently contains a small Dwryne vocabulary component. No key or original holdout output is changed here.",
+  "posts": [
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2011/03/3_26.html",
+      "title": "3",
+      "observed_textual_encoding": "Dwryne",
+      "source": "The Kybalion"
+    },
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2011/03/3.html",
+      "title": "3",
+      "observed_textual_encoding": "Dwryne",
+      "source": "The Kybalion"
+    }
+  ],
+  "exclusive_fl_entries": 195,
+  "shared_with_Dwryne_key": 91,
+  "examples": {
+    "yr": {
+      "english": "the",
+      "count": 33,
+      "agreement": 1.0,
+      "alternatives": {
+        "the": 33
+      }
+    },
+    "aeg": {
+      "english": "and",
+      "count": 13,
+      "agreement": 1.0,
+      "alternatives": {
+        "and": 13
+      }
+    },
+    "cyid": {
+      "english": "it",
+      "count": 6,
+      "agreement": 1.0,
+      "alternatives": {
+        "it": 6
+      }
+    },
+    "lera": {
+      "english": "was",
+      "count": 6,
+      "agreement": 1.0,
+      "alternatives": {
+        "was": 6
+      }
+    },
+    "daymnad": {
+      "english": "really",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "really": 1
+      }
+    },
+    "rilyau": {
+      "english": "necessary",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "necessary": 1
+      }
+    }
+  },
+  "component_only_entries": {
+    "acfnymnenimae": {
+      "english": "accompanied",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "accompanied": 1
+      }
+    },
+    "aeg": {
+      "english": "and",
+      "count": 13,
+      "agreement": 1.0,
+      "alternatives": {
+        "and": 13
+      }
+    },
+    "afelyff": {
+      "english": "bearing",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "bearing": 1
+      }
+    },
+    "aflwef": {
+      "english": "belief",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "belief": 1
+      }
+    },
+    "afud": {
+      "english": "been",
+      "count": 4,
+      "agreement": 1.0,
+      "alternatives": {
+        "been": 4
+      }
+    },
+    "agg": {
+      "english": "yet",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "yet": 1
+      }
+    },
+    "aiati": {
+      "english": "stake",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "stake": 1
+      }
+    },
+    "airoed": {
+      "english": "astrology",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "astrology": 1
+      }
+    },
+    "alweng": {
+      "english": "having",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "having": 1
+      }
+    },
+    "assau": {
+      "english": "ages",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "ages": 1
+      }
+    },
+    "aywmau": {
+      "english": "axioms",
+      "count": 4,
+      "agreement": 1.0,
+      "alternatives": {
+        "axioms": 4
+      }
+    },
+    "calngyff": {
+      "english": "changing",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "changing": 1
+      }
+    },
+    "cyfswau": {
+      "english": "title",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "title": 1
+      }
+    },
+    "cyid": {
+      "english": "it",
+      "count": 6,
+      "agreement": 1.0,
+      "alternatives": {
+        "it": 6
+      }
+    },
+    "cyidy": {
+      "english": "fire",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "fire": 1
+      }
+    },
+    "cyignifelangy": {
+      "english": "significance",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "significance": 1
+      }
+    },
+    "cyrdyf": {
+      "english": "material",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "material": 1
+      }
+    },
+    "cyuid": {
+      "english": "you",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "you": 1
+      }
+    },
+    "dadid": {
+      "english": "those",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "those": 1
+      }
+    },
+    "daermae": {
+      "english": "ourselves",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "ourselves": 1
+      }
+    },
+    "dafedangyau": {
+      "english": "references",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "references": 1
+      }
+    },
+    "dalonad": {
+      "english": "readily",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "readily": 1
+      }
+    },
+    "dalwabmy": {
+      "english": "reliable",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "reliable": 1
+      }
+    },
+    "damwf": {
+      "english": "or",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "or": 1
+      }
+    },
+    "danmae": {
+      "english": "original",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "original": 2
+      }
+    },
+    "day": {
+      "english": "after",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "after": 1
+      }
+    },
+    "daymnad": {
+      "english": "really",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "really": 1
+      }
+    },
+    "dayr": {
+      "english": "its",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "its": 2
+      }
+    },
+    "dearau": {
+      "english": "doors",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "doors": 1
+      }
+    },
+    "difmad": {
+      "english": "several",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "several": 1
+      }
+    },
+    "dlorw": {
+      "english": "be",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "be": 1
+      }
+    },
+    "dlow": {
+      "english": "avoid",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "avoid": 1
+      }
+    },
+    "dogriin": {
+      "english": "doctrine",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "doctrine": 1
+      }
+    },
+    "dogrineau": {
+      "english": "doctrines",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "doctrines": 1
+      }
+    },
+    "duacer": {
+      "english": "teacher",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "teacher": 1
+      }
+    },
+    "duacyff": {
+      "english": "teaching",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "teaching": 1
+      }
+    },
+    "duacyffau": {
+      "english": "teachings",
+      "count": 3,
+      "agreement": 1.0,
+      "alternatives": {
+        "teachings": 3
+      }
+    },
+    "duacyffs": {
+      "english": "teachings",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "teachings": 1
+      }
+    },
+    "dudryf": {
+      "english": "secret",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "secret": 1
+      }
+    },
+    "dunad": {
+      "english": "great",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "great": 1
+      }
+    },
+    "dunt": {
+      "english": "extent",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "extent": 1
+      }
+    },
+    "durmau": {
+      "english": "terms",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "terms": 2
+      }
+    },
+    "dusyd": {
+      "english": "lip",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "lip": 1
+      }
+    },
+    "dwmy": {
+      "english": "collection",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "collection": 1
+      }
+    },
+    "dwsi": {
+      "english": "give",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "give": 1
+      }
+    },
+    "dyau": {
+      "english": "of",
+      "count": 22,
+      "agreement": 1.0,
+      "alternatives": {
+        "of": 22
+      }
+    },
+    "dydryr": {
+      "english": "render",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "render": 1
+      }
+    },
+    "dysy": {
+      "english": "compilation",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "compilation": 1
+      }
+    },
+    "ed": {
+      "english": "is",
+      "count": 3,
+      "agreement": 1.0,
+      "alternatives": {
+        "is": 3
+      }
+    },
+    "edain": {
+      "english": "herein",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "herein": 2
+      }
+    },
+    "edy": {
+      "english": null,
+      "count": 2,
+      "agreement": 0.5,
+      "alternatives": {
+        "any": 1,
+        "credit": 1
+      }
+    },
+    "efw": {
+      "english": "know",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "know": 1
+      }
+    },
+    "egom": {
+      "english": "whom",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "whom": 1
+      }
+    },
+    "ei": {
+      "english": "into",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "into": 2
+      }
+    },
+    "ele": {
+      "english": "are",
+      "count": 3,
+      "agreement": 1.0,
+      "alternatives": {
+        "are": 3
+      }
+    },
+    "eligt": {
+      "english": "aright",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "aright": 1
+      }
+    },
+    "emplwfimae": {
+      "english": "exemplified",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "exemplified": 1
+      }
+    },
+    "emyrints-te": {
+      "english": "elements-the",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "elements-the": 1
+      }
+    },
+    "erriau": {
+      "english": "hermes",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "hermes": 1
+      }
+    },
+    "erritel": {
+      "english": "hermetic",
+      "count": 5,
+      "agreement": 1.0,
+      "alternatives": {
+        "hermetic": 5
+      }
+    },
+    "esgyd": {
+      "english": "that",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "that": 1
+      }
+    },
+    "ewoter": {
+      "english": "another",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "another": 1
+      }
+    },
+    "faggyau": {
+      "english": "forces",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "forces": 1
+      }
+    },
+    "fagt": {
+      "english": "forth",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "forth": 1
+      }
+    },
+    "fedryd": {
+      "english": "metal",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "metal": 1
+      }
+    },
+    "feet": {
+      "english": "feet",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "feet": 1
+      }
+    },
+    "fey": {
+      "english": "far",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "far": 1
+      }
+    },
+    "fnydtiedud": {
+      "english": "constituted",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "constituted": 1
+      }
+    },
+    "fnympdaenid": {
+      "english": "comprehended",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "comprehended": 1
+      }
+    },
+    "fnyntrely": {
+      "english": "contrary",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "contrary": 1
+      }
+    },
+    "fnyuld": {
+      "english": "could",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "could": 1
+      }
+    },
+    "fnyuntsae": {
+      "english": "countless",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "countless": 1
+      }
+    },
+    "fud": {
+      "english": "will",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "will": 2
+      }
+    },
+    "fwdw": {
+      "english": "even",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "even": 1
+      }
+    },
+    "fwdy": {
+      "english": "certain",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "certain": 1
+      }
+    },
+    "fwi": {
+      "english": "key",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "key": 2
+      }
+    },
+    "fyfygt": {
+      "english": "fought",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "fought": 1
+      }
+    },
+    "fygdyr": {
+      "english": "meaning",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "meaning": 2
+      }
+    },
+    "gibaft": {
+      "english": "gibbet",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "gibbet": 1
+      }
+    },
+    "gigdyau": {
+      "english": "who",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "who": 2
+      }
+    },
+    "gigyr": {
+      "english": "so",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "so": 2
+      }
+    },
+    "gimtwd": {
+      "english": "more",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "more": 1
+      }
+    },
+    "giynn": {
+      "english": "given",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "given": 1
+      }
+    },
+    "gwdtwau": {
+      "english": "student",
+      "count": 3,
+      "agreement": 1.0,
+      "alternatives": {
+        "student": 3
+      }
+    },
+    "gwti": {
+      "english": "has",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "has": 2
+      }
+    },
+    "gwtyr": {
+      "english": "than",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "than": 1
+      }
+    },
+    "gydasi": {
+      "english": "cross",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "cross": 1
+      }
+    },
+    "gydw": {
+      "english": "for",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "for": 1
+      }
+    },
+    "gynedrau": {
+      "english": "centuries",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "centuries": 2
+      }
+    },
+    "icritratodau": {
+      "english": "illustrations",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "illustrations": 1
+      }
+    },
+    "iditiadu": {
+      "english": "initiate",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "initiate": 1
+      }
+    },
+    "iditiaduau": {
+      "english": "initiates",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "initiates": 2
+      }
+    },
+    "idlo": {
+      "english": "down",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "down": 2
+      }
+    },
+    "idwf": {
+      "english": "never",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "never": 1
+      }
+    },
+    "iem": {
+      "english": "deem",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "deem": 1
+      }
+    },
+    "ieropalnt": {
+      "english": "hierophant",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "hierophant": 1
+      }
+    },
+    "imalwcau": {
+      "english": "italics",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "italics": 1
+      }
+    },
+    "imy": {
+      "english": "found",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "found": 1
+      }
+    },
+    "iri": {
+      "english": "few",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "few": 1
+      }
+    },
+    "isgynid": {
+      "english": "descended",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "descended": 1
+      }
+    },
+    "iyd": {
+      "english": "sword",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "sword": 1
+      }
+    },
+    "iymt": {
+      "english": "dealt",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "dealt": 1
+      }
+    },
+    "kybymod": {
+      "english": "kybalion",
+      "count": 4,
+      "agreement": 1.0,
+      "alternatives": {
+        "kybalion": 4
+      }
+    },
+    "lera": {
+      "english": "was",
+      "count": 6,
+      "agreement": 1.0,
+      "alternatives": {
+        "was": 6
+      }
+    },
+    "lerayd": {
+      "english": "were",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "were": 2
+      }
+    },
+    "leyau": {
+      "english": "days",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "days": 1
+      }
+    },
+    "loai": {
+      "english": "lost",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "lost": 1
+      }
+    },
+    "lofw": {
+      "english": "along",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "along": 1
+      }
+    },
+    "lwfad": {
+      "english": "philosophy",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "philosophy": 2
+      }
+    },
+    "lwtinad": {
+      "english": "likely",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "likely": 1
+      }
+    },
+    "myd": {
+      "english": "with",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "with": 1
+      }
+    },
+    "myfw": {
+      "english": "from",
+      "count": 5,
+      "agreement": 1.0,
+      "alternatives": {
+        "from": 5
+      }
+    },
+    "myrmyd": {
+      "english": "which",
+      "count": 6,
+      "agreement": 1.0,
+      "alternatives": {
+        "which": 6
+      }
+    },
+    "mysy": {
+      "english": "basic",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "basic": 2
+      }
+    },
+    "mywd": {
+      "english": "when",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "when": 1
+      }
+    },
+    "narnudanad": {
+      "english": "purposely",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "purposely": 1
+      }
+    },
+    "nedad": {
+      "english": "their",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "their": 1
+      }
+    },
+    "neopyduau": {
+      "english": "neophytes",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "neophytes": 1
+      }
+    },
+    "nertelusarnad": {
+      "english": "particularly",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "particularly": 1
+      }
+    },
+    "nesmae": {
+      "english": "passed",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "passed": 2
+      }
+    },
+    "niah-unirairwyabmy": {
+      "english": "non-understandable",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "non-understandable": 1
+      }
+    },
+    "ninad": {
+      "english": "instead",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "instead": 1
+      }
+    },
+    "nirdanytodau": {
+      "english": "persecutions",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "persecutions": 1
+      }
+    },
+    "nusesyff": {
+      "english": "possessing",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "possessing": 1
+      }
+    },
+    "nwnmad": {
+      "english": "still",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "still": 1
+      }
+    },
+    "nwtlwd": {
+      "english": "this",
+      "count": 3,
+      "agreement": 1.0,
+      "alternatives": {
+        "this": 3
+      }
+    },
+    "nwy": {
+      "english": "day",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "day": 1
+      }
+    },
+    "nydyr": {
+      "english": "open",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "open": 1
+      }
+    },
+    "nynfwd": {
+      "english": "set",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "set": 1
+      }
+    },
+    "obsnyda": {
+      "english": "obscure",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "obscure": 1
+      }
+    },
+    "ocnylt": {
+      "english": "occult",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "occult": 1
+      }
+    },
+    "ocnyltedm": {
+      "english": "occultism",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "occultism": 1
+      }
+    },
+    "onnad": {
+      "english": "only",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "only": 2
+      }
+    },
+    "oterau": {
+      "english": "others",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "others": 1
+      }
+    },
+    "paldau": {
+      "english": "phases",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "phases": 1
+      }
+    },
+    "pdagyptau": {
+      "english": "precepts",
+      "count": 5,
+      "agreement": 1.0,
+      "alternatives": {
+        "precepts": 5
+      }
+    },
+    "peakau": {
+      "english": "books",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "books": 2
+      }
+    },
+    "principmyau": {
+      "english": "principles",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "principles": 1
+      }
+    },
+    "prindud": {
+      "english": "printed",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "printed": 2
+      }
+    },
+    "psainmae": {
+      "english": "explained",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "explained": 2
+      }
+    },
+    "psanatodau": {
+      "english": "explanations",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "explanations": 1
+      }
+    },
+    "punir": {
+      "english": "proper",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "proper": 1
+      }
+    },
+    "rater": {
+      "english": "rather",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "rather": 1
+      }
+    },
+    "ridanad": {
+      "english": "merely",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "merely": 1
+      }
+    },
+    "rifnwf": {
+      "english": "these",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "these": 1
+      }
+    },
+    "rilyau": {
+      "english": "necessary",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "necessary": 1
+      }
+    },
+    "rimyd": {
+      "english": "order",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "order": 1
+      }
+    },
+    "rinmal": {
+      "english": "mental",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "mental": 2
+      }
+    },
+    "riti": {
+      "english": "however",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "however": 1
+      }
+    },
+    "ritw": {
+      "english": "have",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "have": 1
+      }
+    },
+    "rwri": {
+      "english": "had",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "had": 1
+      }
+    },
+    "rwyf": {
+      "english": "various",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "various": 1
+      }
+    },
+    "ryda": {
+      "english": "general",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "general": 1
+      }
+    },
+    "sgun": {
+      "english": "known",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "known": 2
+      }
+    },
+    "ssfwau": {
+      "english": "there",
+      "count": 3,
+      "agreement": 1.0,
+      "alternatives": {
+        "there": 3
+      }
+    },
+    "ssmryr": {
+      "english": "text",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "text": 1
+      }
+    },
+    "t": {
+      "english": "by",
+      "count": 5,
+      "agreement": 1.0,
+      "alternatives": {
+        "by": 5
+      }
+    },
+    "te": {
+      "english": "the",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "the": 2
+      }
+    },
+    "tedi": {
+      "english": "kind",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "kind": 2
+      }
+    },
+    "teologiad": {
+      "english": "theologians",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "theologians": 1
+      }
+    },
+    "tity": {
+      "english": "in",
+      "count": 8,
+      "agreement": 1.0,
+      "alternatives": {
+        "in": 8
+      }
+    },
+    "tradmumatod": {
+      "english": "transmutation",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "transmutation": 1
+      }
+    },
+    "tryfygyfyt": {
+      "english": "throughout",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "throughout": 1
+      }
+    },
+    "twdw": {
+      "english": "although",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "although": 1
+      }
+    },
+    "twtwr": {
+      "english": "middle",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "middle": 1
+      }
+    },
+    "tyri": {
+      "english": "on",
+      "count": 5,
+      "agreement": 1.0,
+      "alternatives": {
+        "on": 5
+      }
+    },
+    "tysy": {
+      "english": "humble",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "humble": 1
+      }
+    },
+    "uniraiead": {
+      "english": "understood",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "understood": 1
+      }
+    },
+    "urnad": {
+      "english": "early",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "early": 1
+      }
+    },
+    "usinad": {
+      "english": "easily",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "easily": 1
+      }
+    },
+    "webratodau": {
+      "english": "vibrations",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "vibrations": 1
+      }
+    },
+    "wfi": {
+      "english": "all",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "all": 2
+      }
+    },
+    "writdun": {
+      "english": "written",
+      "count": 3,
+      "agreement": 1.0,
+      "alternatives": {
+        "written": 3
+      }
+    },
+    "wtryf": {
+      "english": "to",
+      "count": 15,
+      "agreement": 1.0,
+      "alternatives": {
+        "to": 15
+      }
+    },
+    "yae": {
+      "english": "as",
+      "count": 5,
+      "agreement": 1.0,
+      "alternatives": {
+        "as": 5
+      }
+    },
+    "yai": {
+      "english": "made",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "made": 1
+      }
+    },
+    "yaiery": {
+      "english": "mastery",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "mastery": 1
+      }
+    },
+    "yaimau": {
+      "english": "maxims",
+      "count": 4,
+      "agreement": 1.0,
+      "alternatives": {
+        "maxims": 4
+      }
+    },
+    "yeddyf": {
+      "english": "master",
+      "count": 3,
+      "agreement": 1.0,
+      "alternatives": {
+        "master": 3
+      }
+    },
+    "yfyt": {
+      "english": "mouth",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "mouth": 1
+      }
+    },
+    "yfytsiirau": {
+      "english": "outsiders",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "outsiders": 1
+      }
+    },
+    "yi": {
+      "english": "being",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "being": 1
+      }
+    },
+    "yidwau": {
+      "english": "term",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "term": 1
+      }
+    },
+    "ym": {
+      "english": "we",
+      "count": 3,
+      "agreement": 1.0,
+      "alternatives": {
+        "we": 3
+      }
+    },
+    "ymcemy": {
+      "english": "alchemy",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "alchemy": 2
+      }
+    },
+    "ymw": {
+      "english": "ear",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "ear": 2
+      }
+    },
+    "ymy": {
+      "english": "exact",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "exact": 1
+      }
+    },
+    "ynimyd": {
+      "english": "veiled",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "veiled": 2
+      }
+    },
+    "ynmyd": {
+      "english": "read",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "read": 1
+      }
+    },
+    "yoirn": {
+      "english": "modern",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "modern": 1
+      }
+    },
+    "yr": {
+      "english": "the",
+      "count": 33,
+      "agreement": 1.0,
+      "alternatives": {
+        "the": 33
+      }
+    },
+    "ywintau": {
+      "english": "students",
+      "count": 3,
+      "agreement": 1.0,
+      "alternatives": {
+        "students": 3
+      }
+    },
+    "ywlgyd": {
+      "english": "many",
+      "count": 3,
+      "agreement": 1.0,
+      "alternatives": {
+        "many": 3
+      }
+    },
+    "ywy": {
+      "english": "at",
+      "count": 2,
+      "agreement": 1.0,
+      "alternatives": {
+        "at": 2
+      }
+    },
+    "ywyau": {
+      "english": "while",
+      "count": 1,
+      "agreement": 1.0,
+      "alternatives": {
+        "while": 1
+      }
+    }
+  }
+}

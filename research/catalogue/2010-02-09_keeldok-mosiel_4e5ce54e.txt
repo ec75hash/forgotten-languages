@@ -1,0 +1,66 @@
+Keeldok Mosiel
+2010-02-09
+https://forgottenlanguages-full.forgottenlanguages.org/2010/02/keeldok-mosiel.html
+Labels: Eddag, Philosophy of Language
+
+ORIGINAL EXTRACTED TEXT
+Keeldok Mosiel
+Ne elodeyrgyr nas govani slervokdy
+U Gag, Ar za bneeymi a' anvaki Syr Slaelyr Nime, dnas an ne bnereki ys Syr Govani Mijdydas: slivi merkyr eybra me, in mna: in slanner meineg vyr ne raeyelndyeyn ys aneenend armbeyrodas; rargovi n'eynwarsyr brodyd an zai slnas soeyn uvelidora areyn slere ysrereg: Bine U Elars rai baele leydes vyr slan: an rieyeldeyn ne ranemad, an kambirora a' inelel user, nas ga nad reder anda jeyggmred wog Sasslervnad, rar na rai elovang areyn jey doroes an Syr slogd.
+Ard areyn areyi sid wi inne weogeeg gaws an ne rieyeldeyn nas gdyoneeyn ys ueyr reldy: nememver, U ELarg, sid wi inne reldy nas ddene areyn na user eelb vdyogdy Ddee.
+Asei, an Syr slogd nad evre sai an Eeivre inne meyk mane kelenaes sna wi eirselyr sleymna, ys zam, ne Brabeed sliog, “ielel ys ueyr rogdeaeyeyn inkdeyn inne eloki eynda in redreyiel rig.”
+Wi inne eynwarsyr U Jdyeyeyn Krod, veyd sid wi miyr vi elovang, U Saey Za gad nad woelel ne geig ys in slanner: grnad rar gov redyeyn eynda eyeyn za weri kneides an ne reldy, sla sid vyr breo dredoiel inkdeyn wi miyr kami a' rejayr ederniel elore an ne Eeivre; sraeyg ueyr Elars Jdyeyeyn Krod.
+Filimonova, E. 2005. The noun phrase hierarchy and relational marking: problems and counterevidence. Linguistic Typology 9: 77-113.
+Lumsden, John (1992): Underspecification in Grammatical and Natural Gender, Linguistic Inquiry 23,
+Lyons, C. (1999). Definiteness. Cambridge, Cambridge University Press.
+Silverstein, Michael (1976): Hierarchy of Features and Ergativity. In: R. M. W. Dixon, ed., Grammatical Categories in Australian Languages. Australian Institute of Aboriginal Studies, Canberra.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 73 / 248
+Trial reading: keys/off_label/readings/Dediaalif_4e5ce54e700d787d0d95.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 42 / 248
+Trial reading: keys/off_label/readings/Niriden_4e5ce54e700d787d0d95.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 16 / 248
+Trial reading: keys/off_label/readings/Dwryne_4e5ce54e700d787d0d95.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisQL5yLsX2FibYDwYoIIXSv2CVnHOL0PcGz9g-8mGRLcTTd1Wbtz70scWPYCIB9o5ri67YF-uutz2rXPVYst6mFGTSZ6nsD_33rVBjKJPHPVRJn47uDdHhMCeHKW6O1vjThldLT4guiOjY/s320/keeldokmosiel_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisQL5yLsX2FibYDwYoIIXSv2CVnHOL0PcGz9g-8mGRLcTTd1Wbtz70scWPYCIB9o5ri67YF-uutz2rXPVYst6mFGTSZ6nsD_33rVBjKJPHPVRJn47uDdHhMCeHKW6O1vjThldLT4guiOjY/s1600-h/keeldokmosiel_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Diana", "source_url": "https://www.gutenberg.org/ebooks/77479", "mode": "raw", "aligned_word_pairs": 63, "consistency": 0.3333, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/3ca36ec51e2d3c32875f6e00.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77479", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Diana", "source_url": "https://www.gutenberg.org/ebooks/77479", "mode": "hy", "aligned_word_pairs": 63, "consistency": 0.3333, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/71dceb059d3076a1917a0d54.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77479", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The history of our Navy from its origin to the present day, 1775-1897, vol. 2 (of 4)", "source_url": "https://www.gutenberg.org/ebooks/71795", "mode": "raw", "aligned_word_pairs": 54, "consistency": 0.375, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/adb8d27f06ddcb4b8c3a28d8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71795", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The history of our Navy from its origin to the present day, 1775-1897, vol. 2 (of 4)", "source_url": "https://www.gutenberg.org/ebooks/71795", "mode": "hy", "aligned_word_pairs": 54, "consistency": 0.375, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/9b517980911dbd40afe340dc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71795", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Accepting the universe", "source_url": "https://www.gutenberg.org/ebooks/78230", "mode": "omit_a_an:raw", "aligned_word_pairs": 46, "consistency": 0.3846, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/79962e93cc3fdb03b6bf2408.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78230", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Accepting the universe", "source_url": "https://www.gutenberg.org/ebooks/78230", "mode": "omit_a_an:hy", "aligned_word_pairs": 46, "consistency": 0.3846, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/555918c4aca0a3cc1e80756c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78230", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

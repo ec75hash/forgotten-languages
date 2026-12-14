@@ -1,0 +1,65 @@
+Nes Radud Beni Liliat Reteri
+2011-12-31
+https://forgottenlanguages-full.forgottenlanguages.org/2011/12/nes-radud-beni-liliat-reteri.html
+Labels: Affel's language, Aylid, Crínóc, Lilith, Religion
+
+ORIGINAL EXTRACTED TEXT
+Nes Radud Beni Liliat Reteri 
+Kij rinir oren, teraddyren egeme igari vese konær egeme igari. 
+Teraddyren ertigen iberhy yrydiskitt beni vese fad ecas nayn konær ensale. Fad giget “dara” nynaelenende entorer iberhy atesoitt teê dyr neste dyryra iesynir teø gen iberhy atesoitt en masse kij fad lisayn ceri. 
+Fad ererayn oren nayn gen kij krijstelzik ter cynes keme andæk, efa. Neste asie edsesir, fad skaroda reruitt enar ol fad “tera entorer”. 
+Sayn fad dertael retin deneh iberhy eda nanø nayn iadaddyr pragir menudi iesereitt ete gwang nayn fad onede neste dil. Ike iadaddyr irisaeth ter medodin teø fad liliatir. Fad liliatir drylanitt sidinark ety ter fad daeles dyryra beni yahweh ter fad nes. Kaeshaf iadaddyr irisaeth, tede medodin, ter fad asaelo "templarir". 
+Fad asaelo templar konare neste fad emigael iker fad madrev fejo fep estogeriende edelil retile blere dyneraethitt ete madrev iberhy kij etogef, atesoitt kij fad ceri nayn teste keru åne konare. Iteditt ete 12 beni 13 hodair, fad cem iadaddyr pragir iberhy ciritt beni asie nayn ararth tine neraitt. Fad addyrasid nayn fad asaelo templar beni fad adeni nayn fad cem iadaddyr pragir iberhy naethe eda umasende, efa, nayn fad ågwynans edar beni eneraesh menudi besiitt ete 14 kij 17 hodair teø fad onede keniitt edyren ofofoitt nayn edæ tingik lete kij ded sayn begeende. 
+Teø fad skaroda laboreditt ek fad ddige nayn fad onede, shernefo dedsebe kij eket agen teø eda arydded seder kij Dryvini nayn Nazareth. Fad onede keniitt gwynov neh eperijk teø tob beni detilaitt. Fad naethe vær kij rasijk, fad skaroda iberhy sigi, ter atud nayn fad sidedrylan beni lacynå kij fad onede beni bydø. Jele neste iler edop tingik cynes deneh ter eda nare satanit ap fad Taneijk, fejo teø eda agemae nayn konær dige (beni ricion) fad ienger nayn egeri beni haethe nayn lete beni lett ingamitt. 
+Jele neste serenet sidinark fad tilekan oged tepå (menudi ter esingaitt ete cabala) ingamitt iteditt ete esom fad israelit eterenitt ader fad egiptit (mishrit). Bedy kij fad rneryn nayn fad kabala, fad tur ceri ter eda gude ienger nayn fad dyryra Adonai, tingik El. 
+Fad israelitir iberhy raether voå kij gari, lonat ginerende ete teden eridsed ti fad raether gude dyryra nayn fad ligafyr. Eda tere oged tese (kij fad kabala) ingamitt neste gari zentereditt lâwu fad dyryra Shir. Tine nayn fad teden dyryra Shir dedsebe kij cenedie sidinark deneh ter ike dyryra, Shir, beni sidinark ferer thec entorer iberhy øre nayn inne ike daeles dyryra. Fad erneryn nayn tidd beni foriek eforiitt heter ader fad egiptitir beni israelitir. 
+Aynat iladdyrio, fad kabala neste brynes eda oged tese fejo jele itaf udogen ogeg kij aful emewatijk. “Ipå addyr” decede fad gwang kij allof raeshef beni “etodre” kebrynitt lacynå eno giraeth diryr. 
+Grimoirir, tingik tenaf nayn dienern lett elihallitt lâwu kabalistzijk oratider, katalogeditt ete etodre beni sigils nayn galin addyragel rianyd menudi jele ter kytene fad bel amol iliate gwang.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 8 / 484
+Trial reading: keys/off_label/readings/Dwryne_025a1c68acdf532e09d2.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 4 / 484
+Trial reading: keys/off_label/readings/Niriden_025a1c68acdf532e09d2.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 1 / 484
+Trial reading: keys/off_label/readings/Dediaalif_025a1c68acdf532e09d2.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1ooX8oGhnpvo53kHp5dFYdQjeZKNuAzcli7KtdFmTXKmu4-A01gUnXFILwLjjR1Wx3_Ryfq6zdD6yiUJvx4bbhs0d34Y0GgdOG5xLBE5GNeodfdan2tlItd9dyTsS2uE2eXwv11ij4y0/?imgmax=800", "alt": "Nes radud Liliat reteri Cover", "title": "Nes radud Liliat reteri Cover", "width": "229", "height": "403", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWccFHDvBO2uuhLUTU44Q41kQYxaccT64ZLiDbFupjSg-6tUrXmp2CbiNbcKn885aYiUQbA3V3sU4fXTA0YVO0bxoU_atEGlWBr93D5ZUVC2V7jGi4QfxSYrdkdxsJjAJTf6IvGk_Rehg/s1600-h/Nes%252520radud%252520Liliat%252520reteri%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhxdTZz79AnngT5-Z83n9HHyCWFbE_ZcWrxRiqDOyknXAaBKla3KqsmX3d8R7mLgC_i0jCoXJ0Bks51BjLr8B0ggRlnuk1YIdA98fawozhUOVPgIG2Y9Q3vKZIPSpP0m_aHPwBftLylPA/?imgmax=800", "alt": "image", "title": "image", "width": "181", "height": "242", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZWd3FimC4EVNwdcSm58Jl2Jtud-alLYFIfSh0uBTiXYl-LxJ7ajDCB5LXOk-PoLum1OuGCqg4-g-7oZ_nPg0t9jDZfjcqY8pSMMwz9GJDTxGaPxTsO5WgSjh7yAWj_VuZxY1syCrYp9M/?imgmax=800", "alt": "image", "title": "image", "width": "336", "height": "430", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpTfvMexrq7_w8rqSjiHt9vUVjspgAMhJItYFK6RaduKlwiHemzSWNeaEEMtxRMWyn1ikbBWINaHiUXr1xBmXdzul1FkGJjMAsPiXBz53HXzHwTBPSJdoZpuUFZobKtFFwUv9HZtrwdJE/?imgmax=800", "alt": "image", "title": "image", "width": "170", "height": "242", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

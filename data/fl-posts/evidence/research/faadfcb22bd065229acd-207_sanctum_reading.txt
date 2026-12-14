@@ -1,0 +1,120 @@
+Yr Emnirag
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/yr-emnirag.html
+Donor: Eliphas Levi, The Magical Ritual of the Sanctum Regnum (1896).
+These are source-located stretches, not a complete free translation. Missing intervals remain unresolved.
+
+FL STRETCH 50, SOURCE STRETCH 584
+FL: 84
+SOURCE: 84
+
+FL STRETCH 51, SOURCE STRETCH 585
+FL: aeg Waidu
+SOURCE: and Waite
+
+FL STRETCH 52, SOURCE STRETCH 586
+FL: l
+SOURCE: p
+
+FL STRETCH 53, SOURCE STRETCH 587
+FL: I25
+SOURCE: 125
+
+FL STRETCH 54, SOURCE STRETCH 588
+FL: Yr agcedm dys Wadur ed nirfagrid t' yr sayyff air dys alnds
+SOURCE: The Exorcism of Water is performed by the laying on of hands
+
+FL STRETCH 55, SOURCE STRETCH 589
+FL: t' yr pdat
+SOURCE: by the breath
+
+FL STRETCH 56, SOURCE STRETCH 590
+FL: t' yr Wagd
+SOURCE: by the Word
+
+FL STRETCH 57, SOURCE STRETCH 591
+FL: aeg t' cyprinkllwng unun 'r fnyddecradud cyymt yimae led eid llwttmy dys yr as matin erom yr gydder
+SOURCE: and by sprinkling upon it consecrated salt mixed with a little of the ash taken from the censer
+
+FL STRETCH 58, SOURCE STRETCH 592
+FL: aeg dunad fnyddecradud
+SOURCE: and duly consecrated
+
+FL STRETCH 59, SOURCE STRETCH 593
+FL: Yr Wadur ed aed af cyprinkmyd elyfysy t' eid prri fnymnudad dys cyprayau dys ynrvain
+SOURCE: The Water is to be sprinkled around by a brush composed of sprays of vervain
+
+FL STRETCH 60, SOURCE STRETCH 594
+FL: niriwinkmy
+SOURCE: periwinkle
+
+FL STRETCH 61, SOURCE STRETCH 595
+FL: cyass
+SOURCE: sage
+
+FL STRETCH 62, SOURCE STRETCH 596
+FL: yint
+SOURCE: mint
+
+FL STRETCH 63, SOURCE STRETCH 597
+FL: vymerian
+SOURCE: valerian
+
+FL STRETCH 64, SOURCE STRETCH 598
+FL: aeg pasil
+SOURCE: and basil
+
+FL STRETCH 67, SOURCE STRETCH 601
+FL: Unun ted alndmy suid yrit engrayn
+SOURCE: Upon this handle you must engrave
+
+FL STRETCH 68, SOURCE STRETCH 602
+FL: led yr yagelym legssr
+SOURCE: with the magical dagger
+
+FL STRETCH 69, SOURCE STRETCH 603
+FL: yr calragerau dys yr Daynn Cypirits
+SOURCE: the characters of the Seven Spirits
+
+FL STRETCH 70, SOURCE STRETCH 604
+FL: Yr Cyymt ed fnyddecradud t' dacityff oynr 'r yr foliluyff Satin brayer
+SOURCE: The Salt is consecrated by reciting over it the following Latin prayer
+
+FL STRETCH 71, SOURCE STRETCH 605
+FL: In eddw Cyyme cyit cyapiidfia
+SOURCE: In isto Sale sit sapientia
+
+FL STRETCH 72, SOURCE STRETCH 606
+FL: et ab omni fnyrruptodde darynt rinduau noairau et fnyrnura noaira
+SOURCE: et ab omni corruptione servet mentes nostras et corpora nostra
+
+FL STRETCH 73, SOURCE STRETCH 607
+FL: nir Cokma
+SOURCE: per Chokmah
+
+FL STRETCH 74, SOURCE STRETCH 608
+FL: et id vireddu Ruac Cokmael
+SOURCE: et in virtute Ruach Chokmael
+
+FL STRETCH 75, SOURCE STRETCH 609
+FL: dagylent ab eddw palnmasmama ylæ ut cyit Cyym gymyaied
+SOURCE: recedant ab isto phantasmata hjldd ut sit Sal celestis
+
+FL STRETCH 76, SOURCE STRETCH 610
+FL: CYym durræ et Durra cyymed
+SOURCE: Sal terras et Terra salis
+
+FL STRETCH 77, SOURCE STRETCH 611
+FL: ut nutrieedr poau triedradd
+SOURCE: ut nutrietur bos triturans
+
+FL STRETCH 78, SOURCE STRETCH 612
+FL: et adlet cynii noairæ fnyrnua mauri vosanted
+SOURCE: et addat spei nostras cornua tauri volantis
+
+FL STRETCH 79, SOURCE STRETCH 613
+FL: Arin
+SOURCE: Amen
+
+FL STRETCH 80, SOURCE STRETCH 614
+FL: Tudd ted Satin brayer oynr yr aseau erom yr gydder
+SOURCE: Then this Latin prayer over the ashes from the censer

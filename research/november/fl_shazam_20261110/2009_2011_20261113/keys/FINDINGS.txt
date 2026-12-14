@@ -1,0 +1,96 @@
+Early FL: reusable partial keys and follow-up readings
+13 November 2026 UTC
+
+The important result is transfer. A key fitted to Dediaalif's encoded Kybalion
+passages reads enough of a different, previously unnamed post, Drizzel, to
+identify Tatian's Address to the Greeks, chapter VIII. A separate punctuation
+check against Tatian then matches 63 stretches / 387 words, with 92/92 known
+test identities correct on alternating disjoint punctuation stretches.
+
+The donor text was retrieved from the University of Fribourg's Bibliothek der
+Kirchenvaeter public comparison page. See sources/tatian_bkv_fetch.json and
+Drizzel/raw_rhythm_evidence.json. New Advent's public text also confirms the
+chapter, but terminal retrieval there returned 403; no successful New Advent
+download is claimed.
+
+Three encoding-specific keys were fitted only from the old diary's directly
+checked donor connections. Weak candidates from the old verifier logs are not
+admitted merely because they exist in those logs. The keys remain separate.
+
+Family      Source posts  Source groups  Key entries  Known test accuracy / coverage
+Dediaalif       62             29           3857       20432/20695 = 98.73% / 87.70%
+Niriden         73             60           3456       48642/52141 = 93.29% / 95.08%
+Dwryne          44             21           1660        5678/6288  = 90.30% / 80.38%
+
+The test holds out each connected donor-source interval in turn, including
+all posts whose matched intervals overlap it. Mirrored copies within that
+interval stay together. Source-word occurrences are deduplicated across
+duplicate/resegmented posts. Source locations use the earlier punctuation
+matcher, rather than test word identities. English modal ties remain unknown.
+These numbers describe matched lexical positions, not complete-translation
+accuracy or the readability of every post bearing the language label.
+
+All 223 target posts bearing one of these labels now have key-only partial
+reading files and coverage statistics. Brackets retain unknown words; daggers
+mark competing source meanings. Rendering never fills an unknown word from a
+candidate donor. Several posts are multilingual, image-based, or about the
+language rather than written wholly in it; low or zero key coverage remains
+visible. The keys therefore are tools for reading and finding leads.
+
+reviewed_source_connections.json contains 23 individually checked source
+connections: 20 URLs absent from the old diary and 3 with other prior source
+entries. Each includes the post URL, donor section, source URL, source hash,
+reading path, evidence card, and status. The recovered source connections are:
+
+Dediaalif
+  28: conclusion of The Kybalion chapter VIII, Planes of Correspondence.
+  37: The Kybalion chapter XIII, Gender.
+  Drizzel: Tatian, Address to the Greeks, VIII, The Demons Sin Among Mankind.
+
+Niriden
+  Kynlir doenin id cyik ninid: Well Done and Ill Paid.
+  I fukys cyom zirdsman (two copies): The Fox as Herdsman.
+  I kong id Yir Dwf Pum: The King and the Ant's Tree.
+  Sysirtruys fosyslir: Gertrude's Bird.
+  I kik id udd en nuttyff: The Cock and Hen A-Nutting.
+  I Kik, i Kukkea id Cyvelt-kik: The Cock, the Cuckoo, and the Black-Cock.
+  Tilgivnyff (two copies): Why the Jack-Spaniard's Waist Is Small.
+  Oni dwfesysin kinddan enda ymtid datkravatai: One's Own Children Are Always Prettiest.
+
+  These are in Popular Tales from the Norse, PG8933. The Ant's Tree and
+  Jack-Spaniard stories are in its West Indian/Ananzi appendix; their presence
+  in that volume does not make the stories Norse in origin.
+
+Dwryne (each in two copies)
+  Yunacalr aeg Yanacalr: Munachar and Manachar.
+  Yr lyi dys Pollwaudd: The Field of Boliauns.
+  Pdawery dys eggsirys: Brewery of Eggshells.
+  Yr Bochyl dys Yyddyvai: The Shepherd of Myddvai.
+  Aft Syilert: Beth Gellert.
+
+  PG7885 and PG35862 reproduce the Jacobs material. The comparisons identify
+  the story/source family; they do not distinguish the exact edition used.
+
+Two prior-source refinements need care. The Yunacalr copies previously had
+Anna St Ives and PG50855 candidates. The frozen key instead exposes the
+specific Munachar/Manachar raspberry-and-cumulative-chain story throughout
+the text. The prior records remain intact. The old Lancashire-folklore source
+for Sysirtruys may be a parallel/reprint of Gertrude's Bird, so no exclusive
+edition claim is made there either.
+
+The two Kephalion 38 copies are kept separately in key_only_source_leads.json.
+The Kybalion key reads the Light Mind/old man exchange, and published
+scholarship confirms that subject in Manichaean Kephalaion 38. The exact
+English donor edition has not been aligned, so these are source-section leads
+rather than additional reviewed full-source matches.
+
+summary.json gives the key statistics. Each family has dictionary.json,
+source_range_holdouts.json, matched_occurrences.json, readings.json, and its
+partial text readings. new_source_phrase_candidates.json retains all exact
+decoded three-word retrieval candidates, including weak coincidences. The
+23 reviewed cards are in reviewed_connections/; retrieval scores alone do
+not promote the remaining candidates.
+
+Scripts: family_keys.py and phrase_leads.py. Prior corpus, source files,
+diary and experiments were read-only. All new files are inside this keys/
+continuation directory. No model inference or paid API was used.

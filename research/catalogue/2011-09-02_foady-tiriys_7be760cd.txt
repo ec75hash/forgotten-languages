@@ -1,0 +1,137 @@
+Foady Tiriys
+2011-09-02
+https://forgottenlanguages-full.forgottenlanguages.org/2011/09/foady-tiriys.html
+Labels: Unknown, Yryel
+
+ORIGINAL EXTRACTED TEXT
+Foady Tiriys
+Ny cyongys ele cyung le prodiy ain fynyrdae 
+dy yeltydad witceys gid le ny aimy 
+ag cda ed cyirynedit lwaged cairym elraneys 
+mywd cag cyin giede ed proie nyr ayd ain fynyrdae? 
+Nuy yicywon yelrea nyr ayd kiele tiud yurys 
+mye nyr ayd cyud am cyimpnad lomae dy assaynt. 
+Camma? Giede cyin pagey er lengir-nesmae yelrea 
+mywd ma cyin pyw nyr ayd tiriysoil ad cyo? 
+co: eld ewymid, witceau, gys erseayl ayd yaskys 
+yae cynyirr sysamag kynlod cum cyenn cririau; 
+fynyair talileain yae cag e cloan elkys cyin, 
+cum cag nyr edlon red cireerag ny foadiy tiriys.
+Nyr ayd ny nyr edlon red dy cyud noileg pdae, 
+ywsw Dan ny cyalnn enn pac pyw? 
+Ywsw giede cyin aym eid tiird le clwagmagey? 
+Ain ewgyaiagys sgew ywsw le cagssy yae nymmym yag! 
+Ywsw giede cyin elrym ain pannee yelrea? 
+Ponloagt tdadud cag ag ny lwe! 
+Cyin feeyn noa ydagey nyn cluelag wedys; 
+Cag needys ny cykicys ad sgew.
+co: eld ewymid, witceau, calglym ayd yri, 
+yae lietmal ayd pdae nyr yssayrt yae eldjagey; 
+fynyair talileain yae cag e cloan elkys cyin, 
+cum cag nyr edlon red cireerag ny foadiy tiriys.
+Rie cymney cal gys je fys yinnag 
+witceys cag faggys le cymney nyrneud kiangmy. 
+Rie cymney cal jannea casid er, cum cagssy yae jeeic, 
+ennag netrielcy dy tugysae yiw. 
+Yiw nag puicey ny ag voduys; 
+Yrain lomelcan nag puwym. 
+Dy jelrea na deaney yag lwe ny elu, 
+ny, yannag cyin, cymney elragey cyud abbyr? 
+(co) 
+Rie cymney cal fynymys eid ayr deanag -- 
+fynymys yae kynlod ele nyn feolau, cal riain. 
+Yae fynyrmym nyr ayd ny cyulys yae kiymduenyn 
+ymlweys ayd cyud cymney rie cyirday yae fedynys! 
+Rie cymney cal ewsear nyr dwoaie le mys aggmy; 
+calmea mys eid poggysag, ceyk-edrnyff nyr gari le; 
+rie cymney cal ewsear nyr dwoaie le mys eulys; 
+lwaged yri lomelcan cymney rie cal fely; Pwoirrynag yoynd! 
+(co) 
+Rie cymney cal crackan nyr ayd aym caserelk tiylil -- 
+ny tugagys yae citys foai pyffys rie er cee. 
+Rie cymney cal eldjagey aym feuckmy niemy -- 
+ny eer dailil edtys ga rie deaney ee yag. 
+Rie cymney cal sabagagt cum deanag calmea abbyr 
+ny daiday adein cyfyd ad daiday cyin lweys. 
+Calmea ag cum aym witcud kynney 
+ag cum ny cymsagt dy cag pyw! 
+(co) 
+Cal dy irdae yag agt le cagssy 
+eid abbyr cailjey fedyn dayrt er dy camma? Ee v'troggit, 
+dy turcedadjue ed le jywoleg eid deanag 
+cyud rumys mys nyr er ny aggmy ny kynlod, 
+eedt lietmal cyin cag fely; Pwoirrynag daflys yeaelymag, 
+yae rienurag edatelys lwaged cedadjue! 
+Eid cenjag fer fuydae cyubjegys ny fynyair talileain 
+mye turcedadjymmag daflys ele cda pwoirrynag nydys! 
+(co)
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 59 / 442
+Trial reading: keys/off_label/readings/Niriden_7be760cda668ba624209.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 53 / 442
+Trial reading: keys/off_label/readings/Dwryne_7be760cda668ba624209.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 32 / 442
+Trial reading: keys/off_label/readings/Dediaalif_7be760cda668ba624209.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 3,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6P7XeD0t3WaoxSAgxp2EjwXqoLFS0LhikX-WnV5_wTSWIjYUgF4c7Yw1iJryJI49-CujnvQj40Wfg00MVFBnKzOlf851z7HtXzHRLZ5BupFJ_Fgc_dh0UZeyTRP3mMvPV9Hhq5HVt_AY/?imgmax=800", "alt": "Foady Tiriys Cover", "title": "Foady Tiriys Cover", "width": "231", "height": "407", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjozvKr-XBmdwMK3agx2hWvN5KG0tKgNKAGSRspLd_x386zcPxvhBCpriKU30KqLoT0w3oXDM5-Ofaw5RxvWHcXaYj1D4s5AkC7yIw44KzQJy5c6BtiYBDmaCPcXwugFmZW-cID_WWwj_8/s1600-h/Foady%252520Tiriys%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4p3JIjGcgR3ZBfT7FbHjhWRI84DOvQoGQzEqS_I8W8kRefnugXlxO-D0JPpsz9f8mmufPTpcfXzhtFbHPs9u3alY6ZeGNovMtN4bJtyxEMvSR6IuJZtuZHbvB7GzWCy90tUaMd61mCRA/?imgmax=800", "alt": "kraydys4", "title": "kraydys4", "width": "242", "height": "173", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPk-c9Y_air0CwVJANB8tYYFVdymBThxiuOXfgMZdefpnMgmzjZKhMEkNReVwJM348ftya4ZLDMJ0_PC04wYCJQ4x-PdL7fyQGWnDGxz0djg679Vug76jI2H51VR7hWlWDRrLpnIY4uys/?imgmax=800", "alt": "kraydys5", "title": "kraydys5", "width": "242", "height": "185", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Life of Robert Browning", "source_url": "https://www.gutenberg.org/ebooks/656", "mode": "omit_a_an:raw", "aligned_word_pairs": 76, "consistency": 0.3529, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/3cbb2cea144e0f9ffffbd63b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:656", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Life of Robert Browning", "source_url": "https://www.gutenberg.org/ebooks/656", "mode": "omit_a_an:hy", "aligned_word_pairs": 76, "consistency": 0.3529, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/f16e2f016be2674751e7542f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:656", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Works of John Bunyan — Volume 03", "source_url": "https://www.gutenberg.org/ebooks/6048", "mode": "hy", "aligned_word_pairs": 63, "consistency": 0.3214, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/889cf7dc6702d4bc9a7aa794.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6048", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Works of John Bunyan — Volume 03", "source_url": "https://www.gutenberg.org/ebooks/6048", "mode": "omit_a_an:hy", "aligned_word_pairs": 63, "consistency": 0.3214, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/500086ec26ef29b142a825d2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6048", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Works of John Bunyan — Complete", "source_url": "https://www.gutenberg.org/ebooks/6049", "mode": "hy", "aligned_word_pairs": 63, "consistency": 0.3214, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/3193292467d5a62ce247f31c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6049", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Works of John Bunyan — Complete", "source_url": "https://www.gutenberg.org/ebooks/6049", "mode": "omit_a_an:hy", "aligned_word_pairs": 63, "consistency": 0.3214, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/a5475eb666f26861e4b54ba2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6049", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Jefferson and Hamilton", "source_url": "https://www.gutenberg.org/ebooks/72222", "mode": "omit_a_an:hy", "aligned_word_pairs": 63, "consistency": 0.3846, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/b38a416a28dc04c336ef4f9e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72222", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Geschwister Rosenbrock", "source_url": "https://www.gutenberg.org/ebooks/76104", "mode": "omit_a_an:raw", "aligned_word_pairs": 63, "consistency": 0.3125, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/47760e2883df54605ed3c10f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76104", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Geschwister Rosenbrock", "source_url": "https://www.gutenberg.org/ebooks/76104", "mode": "omit_a_an:hy", "aligned_word_pairs": 63, "consistency": 0.3125, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/2c71a06c16da4cce330e7b33.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76104", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Oracles of Nostradamus", "source_url": "https://www.gutenberg.org/ebooks/79378", "mode": "raw", "aligned_word_pairs": 63, "consistency": 0.3333, "known_test_tokens": 12, "correct_known_test": 0, "evidence_file": "bulk/evidence/1f84ce858736be8c277898a7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79378", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Oracles of Nostradamus", "source_url": "https://www.gutenberg.org/ebooks/79378", "mode": "hy", "aligned_word_pairs": 63, "consistency": 0.3333, "known_test_tokens": 12, "correct_known_test": 0, "evidence_file": "bulk/evidence/26264d5d90618410209a32c3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79378", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Oracles of Nostradamus", "source_url": "https://www.gutenberg.org/ebooks/79378", "mode": "omit_a_an:raw", "aligned_word_pairs": 63, "consistency": 0.3333, "known_test_tokens": 12, "correct_known_test": 0, "evidence_file": "bulk/evidence/d5c9995c4a4c1b3229bd5f8d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79378", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Oracles of Nostradamus", "source_url": "https://www.gutenberg.org/ebooks/79378", "mode": "omit_a_an:hy", "aligned_word_pairs": 63, "consistency": 0.3333, "known_test_tokens": 12, "correct_known_test": 0, "evidence_file": "bulk/evidence/461db9ba6bdad98c49e3e978.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79378", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Rover Boys on the Great Lakes; Or, The Secret of the Island Cave", "source_url": "https://www.gutenberg.org/ebooks/6451", "mode": "omit_a_an:raw", "aligned_word_pairs": 60, "consistency": 0.5294, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/fe1eff2847d258d318d51e57.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6451", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Rover Boys on the Great Lakes; Or, The Secret of the Island Cave", "source_url": "https://www.gutenberg.org/ebooks/6451", "mode": "omit_a_an:hy", "aligned_word_pairs": 60, "consistency": 0.5294, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/1d66d206004c8b0be7f5d3f9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6451", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Europe Revised", "source_url": "https://www.gutenberg.org/ebooks/4551", "mode": "of", "aligned_word_pairs": 51, "consistency": 0.5, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/593357cd72d953f0cc8bbcec.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4551", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Europe Revised", "source_url": "https://www.gutenberg.org/ebooks/4551", "mode": "ofhy", "aligned_word_pairs": 51, "consistency": 0.5, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/d5e5cd48e654fa858973a3ef.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4551", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The English works of Thomas Hobbes of Malmesbury, Volume 07 (of 11)", "source_url": "https://www.gutenberg.org/ebooks/78674", "mode": "of", "aligned_word_pairs": 51, "consistency": 0.4444, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/262621506860d3eed838fb8d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78674", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The English works of Thomas Hobbes of Malmesbury, Volume 07 (of 11)", "source_url": "https://www.gutenberg.org/ebooks/78674", "mode": "ofhy", "aligned_word_pairs": 51, "consistency": 0.4444, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/84f5e135a67662201ef133d2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78674", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Herr, mach' uns frei!", "source_url": "https://www.gutenberg.org/ebooks/67303", "mode": "omit_a_an:raw", "aligned_word_pairs": 49, "consistency": 0.5, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/82cb04de68bac720d443b33c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67303", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Herr, mach' uns frei!", "source_url": "https://www.gutenberg.org/ebooks/67303", "mode": "omit_a_an:hy", "aligned_word_pairs": 49, "consistency": 0.5, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/38823a5e98862ff468d7faa2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67303", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Wandering Jew — Volume 03", "source_url": "https://www.gutenberg.org/ebooks/3341", "mode": "of", "aligned_word_pairs": 46, "consistency": 0.4615, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/7d087201322fece1aa0f1b54.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3341", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The works of the Rev. John Wesley, Vol. 15 (of 32)", "source_url": "https://www.gutenberg.org/ebooks/77550", "mode": "omit_a_an:raw", "aligned_word_pairs": 46, "consistency": 0.4375, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/8a072ba29557518f3b17fed3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77550", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The works of the Rev. John Wesley, Vol. 15 (of 32)", "source_url": "https://www.gutenberg.org/ebooks/77550", "mode": "omit_a_an:hy", "aligned_word_pairs": 46, "consistency": 0.4375, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/8c62081bd62b4d70e47474a6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77550", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

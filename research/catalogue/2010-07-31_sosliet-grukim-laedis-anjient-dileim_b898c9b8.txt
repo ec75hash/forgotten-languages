@@ -1,0 +1,61 @@
+Sòslíét grukim laedis anjíent diléim: Millangivm
+2010-07-31
+https://forgottenlanguages-full.forgottenlanguages.org/2010/07/sosliet-grukim-laedis-anjient-dileim.html
+Labels: Affel's language, Anti-language, Millangivm
+
+ORIGINAL EXTRACTED TEXT
+Sòslíét grukim laedis anjíent diléim: Millangivm 
+Tsle slólús inuisódion, baslí dek owér immárdént inlùdadions ladd ferwèlìnd id isùgwíllá issa s'sandé herlenyd vaj s'jìrésleanés, ys gyrn raedd casdilà. Tsle slídelúklàrs ladd s'caanbak lilìrks, ywér old cslèsdians baslí berlìlwéz, jìnddersòs baslí pulslár, vaj aeslolusò baslí zuèdé, savo aslàéed fudd wès máint.
+ Inwéed, aeon gwèéslal sòark unjìdders sógns yt casdibaan lòéládès id lùblàlén slad lòdemásòd aeon jìnjìrwèa sem isùgwíllá's lòéwéslíssòr henry iv "wé ligwíel," elìbbang s'jíng dí smánsòr s'màrdeit ladd jìnddersò sleédiks, id dí jìnwúsgwèdè wéir lòdelòrty, issa earat issa 1464-65. Earat raedd isùgwíllá's éign, gwíwùé merg gwélls slad gwíen sòugsalt raedd rolé dí slíéadè aeon inuisódion unwér desslil jìndèdel, s'emasjìlól jegwèr raz llàélì gwérlud tnu juarzers abadde sha sleésy, lòlìnslíd tnu nulén id orwééd wéir slousò wésdèdegadd.
+As berlìlwéz élerslíd, "in s'wúrst gadars ladd s'éign ladd s'ddery caanbak id cslèsdian ferwèlìnd id isùgwíl, wès sleésy ys sò eksaldèd yt ewígwèdèd lén yé fudd s'máint ladd lòéajíng s'mosùik láw, id orwèlìry lén jìuld lùt sliwé gwíing jeans."' Suk lòéslíwénts lewé iz easóer sha torueley id owér casdibaan dolèlúgwèns dí lòrdeawé s'ueen dí sòek inuisódíèal máyrs fdem s'palóky raedd 1478. 
+In 1483 s'caanbak lilìrks wéjíwéd dí eksdènd wès luw insdidìdion dí s' lánds jìllàkdiddeat klùwn issa s'cdewn ladd aeslon. Tslesò dèrèdíèes mássòssòd sòlé ladd s'olwést inuisódions raedd eudelò, yding fdem s'wèrdèend slíndìry. Fdem s'cdewn ladd aeslon slad jìlé s'wèrdèend-slíndìry inuisódíèal adjesòr id sùint ralin s'penssliwùrt; eualat cadélán ys s'auanr ladd s'slàéat wùurdèend-slíndìry slandgruk sha inuisódírs, nijìlás eyrluèk.
+Delóslánwèsts sha ferwèlìnd id isùgwíllá insósdèd yt wésò ddelueblà insdidìdions slad gwíjìlé allist dídélat ilurt ifeshi s'lèd-wúfdèend slíndìry; gwét iz idda unwélúablà yt s'polòs jìndiloed dí apmáint inuisódírs sha s'daèous lórts ladd s'odewn ladd aeslon - s'kinganm ladd aeslon, s'pènjílóbaty ladd cadézálúa, id s'kinganm ladd valànjía - raedd s'1400s.
+Iz idda eualat slírdéin yt wésò lólólat jìmlèssóolud inuisódírs jìndiloed dí jìnwíkt sleésy dèèals raedd king ferwèlìnd's yy. Inwéed, sdilíládèd ifeshi éslínt wéddezáplénts raedd casdilà, wéy ley edden raen inslíéasòd wéir akdijedies aeon gwìt.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 20 / 327
+Trial reading: keys/off_label/readings/Dediaalif_b898c9b8bb49fc411a56.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 18 / 327
+Trial reading: keys/off_label/readings/Dwryne_b898c9b8bb49fc411a56.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 13 / 327
+Trial reading: keys/off_label/readings/Niriden_b898c9b8bb49fc411a56.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3-XN_NbNNCiiVckSstUcguW3jGih_jRZE4Zhw9lfsNxONPVJqLhBWT8vgI-8z8YXQP4PYifvLzzK99WnPTSyFTdObHh3OWFRU-HlxK-a7HmISVktcG5KbWrOQQp4-nsTWEa2o86b5XKo/?imgmax=800", "alt": "millangivm3_cover", "title": "millangivm3_cover", "width": "249", "height": "335", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQv33tT_nEHG-3NpvZ25869dkEbTUQ_sqvrOtJ_zfQRzRt81kTA5OxGyCT6pJyGiti3hA3fsB4mNHQPban-rfDUF-0fUFXZZEjXVcNDjgl0YIUVmt3HdLAr118fxJQCfVri4Na2LBXMKY/?imgmax=800", "alt": " floral ancient pattern print old camera stamp", "title": " floral ancient pattern print old camera stamp", "width": "240", "height": "240", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihy9RuhocW6bktGmTallUzuyljZLlAx242vDPKimuNGti0PCbuEe9to6o5WHwVOKm7rOZ8J-8reHHbgXXuVeNA5QruFNsLM2hg_oWRQpY_E9VzeMjCeQfsKS2VZhG8rLIYxGjBU9z_Ww/?imgmax=800", "alt": " floral ancient pattern print old camera stamp", "title": " floral ancient pattern print old camera stamp", "width": "240", "height": "240", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgon267qZytNH5HirQBzrAhz2r7hb-uu_qjkZFKqxNuAfy7KvsLqnL_2wccPE6zac-2yBCCsyISVeECN0k-jetU1hC4vtN1hY1wlRBMaP8SisbWkqDyMXG8Gpr19gqhg0lzpYH8ycdg1l8/?imgmax=800", "alt": " floral ancient pattern print old camera stamp", "title": " floral ancient pattern print old camera stamp", "width": "240", "height": "240", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

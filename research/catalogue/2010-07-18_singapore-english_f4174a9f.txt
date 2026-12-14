@@ -1,0 +1,73 @@
+Singapore English
+2010-07-18
+https://forgottenlanguages-full.forgottenlanguages.org/2010/07/singapore-english.html
+Labels: Eddag
+
+ORIGINAL EXTRACTED TEXT
+Ne keyrnend deygyr anvdydogiddy ne beek kammeynodas eyi ys Slangibane Regelos aneenend viroidora. Bekorokielelas, gidi kaelelekdes riram roeelgwark daw sid ddene areyn in bnererreki rar eyang mane inkraelekdiel ur Sl vironadeyn an rarmiel sleddang sna an eldyeyn rarmiel rady, weene vioelekdiel ur El vironadeyn inne bnererneg. Dede godroveydora ys berkredigi riddy inkkargang a' slodeyidoraiel sleddangeyn sleemeyn a' rivaeyr ne gogelasok voew brabaes vyr Geybdi.
+Ar krakeleygi vyr sleyggdydang sid dedei gorrerred slakoaelangeyodok aasbaelagokiel iniraikee, riser sna veang meydeyielelyr skeleyove, nebnered ne viroedyr ind gorrerred digdy an ardeyn slodaras: ne reven dab-kneaeli kradaneyeym sleemeyn a' vi govang wiyr a' in awa-doeres viroedas, nad eleid vekieyi ys ne ingvred ys new aeknaelagody, zok slivi ankneies ne (wroddre) eyi ys Slangelos, meyk a' ne kigran ys gavernmrediel baelokas-miker.
+Ne neeyeldeyn invavi keleirelyr baand aawirgeyn in gogelasok mageel, slanki awa argredoroivele kagdy emerge, wog didodokielelyr slognoroknad gorrerrekdy vedwere ddem. Slawever, an elogd ys ne mnayr El vironadeyn ukkeyrrang an ne sleddangeyn weene Sl areyn sbekdeg, ard areyn sleyggdydes sid ddei neeyeld, rir riram gobravang ne kradaneyeym slasbasdyo, an rikd daw ne viroedas keyrnend digi ra in goikrraok big riram Belidd 1975 naielaso aawirgeyn Geybdi 1994 gogelasoi, zok sleem, ineyn ard were, ineeis ys ardeyn aome. Ar dedenerane brabai ne mageel areleleydrides an Rogeyne 4 veelaw, zok sleekeyn a' daw gogelasoi ind na angovogeyiel eleveel, ineyn weelel ineyn ne slasnekerraok didi ys SlgI ineyn in viroedas sid miyr inkoevi rergeyraona gogelasoi an geyi aome, govre ne rogd slakoiel nag belnanang rikdar.
+From Post-Creole Continuum to Diglossia:
+The Case of Singapore English
+JAKOB R. E. LEIMGRUBER
+University of Oxford
+Ansaldo, Umberto (2004). The evolution of Singapore English: Finding the matrix. In L. Lim. (ed.), Singapore English: A Grammatical Description. Amsterdam: John Benjamins.
+Bao, Zhiming (1995). Already in Singapore English. World Englishes 14 (2):181-188.
+DeCamp, David (1971). Towards a generative analysis of a post-creole speech continuum. In D. Hymes (ed.), Pidginisation and Creolisation of Languages. Cambridge: Cambridge University Press.
+Ferguson, Charles Albert (1959). Diglossia. Word 15(1), 325–340.
+Gupta, Anthea Fraser (1989). Singapore Colloquial English and Standard English. Singapore Journal of Education 10(2), 33–39.
+Ho, Debbie G. E. (2006). 'I'm not west. I'm not east. So how leh?' English Today 22(3), 17–24.
+Hussain, Zakir (2006). How to use 'aiyah'? Look it up online, lah. The Straits Times, 10 February 2006, 1–2.
+Pakir, Anne (1991). The range and depth of English-knowing bilinguals in Singapore. World Englishes 10(2), 167–179.
+Wee, Lionel (2004). Reduplication and discourse particles. In L. Lim (ed.) Singapore English: A Grammatical Description. Amsterdam: John Benjamins.
+Wong, Jock Onn (2004). The particles of Singapore English: a semantic andcultural interpretation. Journal of Pragmatics 36(4), 739–793.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 72 / 306
+Trial reading: keys/off_label/readings/Dediaalif_f4174a9fec04bfdccb8d.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 34 / 306
+Trial reading: keys/off_label/readings/Niriden_f4174a9fec04bfdccb8d.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 18 / 306
+Trial reading: keys/off_label/readings/Dwryne_f4174a9fec04bfdccb8d.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The treasury of David, Volume 2 (of 6), Psalm 27-57", "source_url": "https://www.gutenberg.org/ebooks/79727", "mode": "raw", "aligned_word_pairs": 71, "consistency": 0.4483, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/896c573903d504f32e425002.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79727", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The treasury of David, Volume 2 (of 6), Psalm 27-57", "source_url": "https://www.gutenberg.org/ebooks/79727", "mode": "of", "aligned_word_pairs": 71, "consistency": 0.4483, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/28e2d51f48d55c9682b7b15d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79727", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The treasury of David, Volume 2 (of 6), Psalm 27-57", "source_url": "https://www.gutenberg.org/ebooks/79727", "mode": "hy", "aligned_word_pairs": 71, "consistency": 0.4483, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/82e57e43ed075b8c29d77aad.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79727", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The treasury of David, Volume 2 (of 6), Psalm 27-57", "source_url": "https://www.gutenberg.org/ebooks/79727", "mode": "ofhy", "aligned_word_pairs": 71, "consistency": 0.4483, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/5de76448d3accfe01a773cc4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79727", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The treasury of David, Volume 2 (of 6), Psalm 27-57", "source_url": "https://www.gutenberg.org/ebooks/79727", "mode": "omit_a_an:raw", "aligned_word_pairs": 71, "consistency": 0.4483, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/623eb1df7b795d75b06a302d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79727", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The treasury of David, Volume 2 (of 6), Psalm 27-57", "source_url": "https://www.gutenberg.org/ebooks/79727", "mode": "omit_a_an:hy", "aligned_word_pairs": 71, "consistency": 0.4483, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/0a28994f9339da1a0a72cd03.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79727", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Little Girl in Old Boston", "source_url": "https://www.gutenberg.org/ebooks/23786", "mode": "of", "aligned_word_pairs": 57, "consistency": 0.3889, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/d90dcf7deff9b05fb83ec802.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23786", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Little Girl in Old Boston", "source_url": "https://www.gutenberg.org/ebooks/23786", "mode": "ofhy", "aligned_word_pairs": 57, "consistency": 0.3889, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/e6bd72a0710216d1c9ff798c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23786", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,88 @@
+Urbain Pact  (Urban Grandier)
+2010-05-03
+https://forgottenlanguages-full.forgottenlanguages.org/2010/05/urbain-pact-urban-grandier.html
+Labels: Religion, Unknown, Weddag
+
+ORIGINAL EXTRACTED TEXT
+Ym, yr idfluidfiym Lucifer, yr yyfyng Cyaman, Afelzebub, Myweataln, Ellwmi, aeg Aielot, fesster led oterau, alyn feley acgypdud yr fnyynnant neg dys Urbain Garnloer, ego ed yn ym. Aeg yn sid ym bumede yr loyn dys kuidd, yr fluer dys wergidd, yr dasp
+Lucifer Afelzebub Cyaman Aielot Myweataln Ellwmi
+Yr daymau psagyd yr iwel, yr yaier, aeg yr imodd, pringyau dys yr lagd.
+Paymafrit, wridur.
+Nos pptens Lcfr, juvnte Stn, Blzbb, Lvtn, Elm, atq Astarot alisq, hdie habems accept pct foederis Urb Grandr qui nobst; et huic pollicem amorem mul. florem virginum decus mon. hon volup et op. fornicab triduo, ebriet illi cara er. Nobs offret semel in ano sag. sig. sub peds coculcab sa Ecclae et nobs rogat ipsius erût; q pact vivet an vig felix in trâ hom. et ven postea int nos maled D:
+Fact in inf int coss daem, Satanas, Belzebub, Lcfr, Elimi, Leviathan, Astaroth.
+Sig pos. mag. diab et daem princp dom.,
+Blbrth, scrpt.
+Ym, yr idfluidfiym Lucifer, yr yyfyng Cyaman, Afelzebub, Yywumalyn, Irwmi, aeg Aielot, fesdur myd odurau, ymyn femyy acgypdud yr fnyynnant neg dyau Urbain Gelnloer, ego mae yn ym. Aeg yn cyid ym purii yr loyn dyau kuidd, yr fluer dyau wergidd, yr dasp
+Lucifer Afelzebub Cyaman Aielot Yywumalyn Irwmi
+Yr leymau psagyd yr iwel, yr yaier, aeg yr imodd, pryffyau dyau yr sagd.
+Neymaerit, wridur.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 63 / 224
+Provenance: weddag/expanded_partial_readings.json
+we the [idfluidfiym] [lucifer] the [yyfyng] [cyaman] [afelzebub] [myweataln] [ellwmi] and [aielot] together with [oterau] have [feley] [acgypdud] the [fnyynnant] [neg] of [urbain] [garnloer] who is her we and her he we [bumede] the love of [kuidd] the [fluer] of [wergidd] the [dasp] [lucifer] [afelzebub] [cyaman] [aielot] [myweataln] [ellwmi] the [daymau] [psagyd] the [iwel] the [yaier] and the [imodd] [pringyau] of the [lagd] [paymafrit] [wridur] [nos] [pptens] [lcfr] [juvnte] [stn] [blzbb] [lvtn] arm [atq] [astarot] [alisq] [hdie] [habems] [accept] [pct] [foederis] [urb] [grandr] [qui] [nobst] et [huic] [pollicem] [amorem] [mul] [florem] [virginum] [decus] [mon] [hon] [volup] et [op] [fornicab] [triduo] [ebriet] [illi] [cara] [er] [nobs] [offret] [semel] a [ano] [sag] [sig] [sub] [peds] [coculcab] [sa] [ecclae] et [nobs] [rogat] [ipsius] [erut] [q] [pact] [vivet] in [vig] [felix] a [tra] [hom] et [ven] [postea] [int] [nos] [maled] d [fact] a [inf] [int] [coss] [daem] [satanas] [belzebub] [lcfr] [elimi] [leviathan] [astaroth] [sig] [pos] [mag] [diab] et [daem] [princp] [dom] [blbrth] [scrpt] we the [idfluidfiym] [lucifer] the [yyfyng] [cyaman] [afelzebub] [yywumalyn] [irwmi] and [aielot] [fesdur] [myd] [odurau] [ymyn] [femyy] [acgypdud] the [fnyynnant] [neg] [dyau] [urbain] [gelnloer] who as her we and her [cyid] we [purii] the love [dyau] [kuidd] the [fluer] [dyau] [wergidd] the [dasp] [lucifer] [afelzebub] [cyaman] [aielot] [yywumalyn] [irwmi] the [leymau] [psagyd] the [iwel] the [yaier] and the [imodd] [pryffyau] [dyau] the [sagd] [neymaerit] [wridur]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 54 / 224
+Trial reading: keys/off_label/readings/Dwryne_7df0583d31da8284e968.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 48 / 224
+Trial reading: keys/off_label/readings/Dediaalif_7df0583d31da8284e968.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 21 / 224
+Trial reading: keys/off_label/readings/Niriden_7df0583d31da8284e968.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZHqRWeR_if_WbHXP55MqKeBWTmDODyd-azKWQfFlrRNGk8lZ2404v3jnw5RJiaSY6PHwmTPiyhjfWdU1Ha5412wFEnn9uLi9gQr6ydAvXzy71BK7Y5DcO1yM3-e713XcpjaYgQbuFP2mO/s320/urbainpact_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZHqRWeR_if_WbHXP55MqKeBWTmDODyd-azKWQfFlrRNGk8lZ2404v3jnw5RJiaSY6PHwmTPiyhjfWdU1Ha5412wFEnn9uLi9gQr6ydAvXzy71BK7Y5DcO1yM3-e713XcpjaYgQbuFP2mO/s1600/urbainpact_cover.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgW_AE3-vgmPX0PN_HU9FwuSUKjSI0miD7oHlenbPrQduEwihO3HNZsUp4JDyOtZ6tA7zKOEVhBMKupv4Ke-bOco8pgV6UbnJX-1erMzgJMY0ZEZwdMXYfNVkORY5z-cvii24tQbU8Kvikl/s320/UrbainPact.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgW_AE3-vgmPX0PN_HU9FwuSUKjSI0miD7oHlenbPrQduEwihO3HNZsUp4JDyOtZ6tA7zKOEVhBMKupv4Ke-bOco8pgV6UbnJX-1erMzgJMY0ZEZwdMXYfNVkORY5z-cvii24tQbU8Kvikl/s1600/UrbainPact.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Short story classics (Foreign), Vol. 5, French II", "source_url": "https://www.gutenberg.org/ebooks/73893", "mode": "of", "aligned_word_pairs": 96, "consistency": 0.7188, "known_test_tokens": 14, "correct_known_test": 0, "evidence_file": "bulk/evidence/1fa53cc8a38eb7e5ea3949c3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73893", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Short story classics (Foreign), Vol. 5, French II", "source_url": "https://www.gutenberg.org/ebooks/73893", "mode": "ofhy", "aligned_word_pairs": 96, "consistency": 0.7188, "known_test_tokens": 14, "correct_known_test": 0, "evidence_file": "bulk/evidence/f4baaf05d90c8c9cd5318fe4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73893", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Bibliographical history of electricity & magnetism, chronologically arranged", "source_url": "https://www.gutenberg.org/ebooks/74764", "mode": "of", "aligned_word_pairs": 80, "consistency": 0.6375, "known_test_tokens": 16, "correct_known_test": 0, "evidence_file": "bulk/evidence/c5be1f4401afb79af48a3b1a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74764", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Bibliographical history of electricity & magnetism, chronologically arranged", "source_url": "https://www.gutenberg.org/ebooks/74764", "mode": "ofhy", "aligned_word_pairs": 80, "consistency": 0.6375, "known_test_tokens": 16, "correct_known_test": 0, "evidence_file": "bulk/evidence/7f6e169a030c77a371e0b955.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74764", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The maternal management of children, in health and disease", "source_url": "https://www.gutenberg.org/ebooks/10383", "mode": "raw", "aligned_word_pairs": 44, "consistency": 0.4, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/c85eb72c335e938453c85915.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10383", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The maternal management of children, in health and disease", "source_url": "https://www.gutenberg.org/ebooks/10383", "mode": "hy", "aligned_word_pairs": 44, "consistency": 0.4, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/615c83f5489e723ee5034302.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10383", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The maternal management of children, in health and disease", "source_url": "https://www.gutenberg.org/ebooks/10383", "mode": "omit_a_an:raw", "aligned_word_pairs": 44, "consistency": 0.4, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/4561952049edcc107cc05e76.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10383", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The maternal management of children, in health and disease", "source_url": "https://www.gutenberg.org/ebooks/10383", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 0.4, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/852411951357fb5722bf2f62.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10383", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Notes on the Apocalypse", "source_url": "https://www.gutenberg.org/ebooks/14485", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.3846, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/99e647810a073ac88f811b5b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14485", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Notes on the Apocalypse", "source_url": "https://www.gutenberg.org/ebooks/14485", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.3846, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/cd96e83d7c31b676b7d6106f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14485", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Advice to the people in general, with regard to their health", "source_url": "https://www.gutenberg.org/ebooks/39044", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.4615, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/9e4ee630da9a912fa6387042.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:39044", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Advice to the people in general, with regard to their health", "source_url": "https://www.gutenberg.org/ebooks/39044", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.4615, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/114dd24035208cd93fcf5928.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:39044", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Yoga-Vasishtha Maharamayana of Valmiki, Vol 4 (of 4), Part 1 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/71248", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/62a2bbf54fab3bfccdbf34d1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71248", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Our Girls", "source_url": "https://www.gutenberg.org/ebooks/41498", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.3636, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/dd00a183c7ea03140cce27b4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:41498", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Our Girls", "source_url": "https://www.gutenberg.org/ebooks/41498", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.3636, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/e712a93621f35b334549b9ae.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:41498", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Our Girls", "source_url": "https://www.gutenberg.org/ebooks/41498", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.3636, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/fd86b7cd51e1343b5648df02.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:41498", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Our Girls", "source_url": "https://www.gutenberg.org/ebooks/41498", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.3636, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/6d47cfda5e88a7cfdb5712b4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:41498", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A daughter of strife", "source_url": "https://www.gutenberg.org/ebooks/74636", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/72adf4d60d56f024ab7372e8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74636", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A daughter of strife", "source_url": "https://www.gutenberg.org/ebooks/74636", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/bcd33154d91a766bd1f79c65.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74636", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A daughter of strife", "source_url": "https://www.gutenberg.org/ebooks/74636", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/ef59b99c2af9bcbb7c6bbdb4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74636", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A daughter of strife", "source_url": "https://www.gutenberg.org/ebooks/74636", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/ce70373ab36ad6cea05c2ca8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74636", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A daughter of strife", "source_url": "https://www.gutenberg.org/ebooks/74636", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/6fbcb015112e35325deaebfb.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74636", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A daughter of strife", "source_url": "https://www.gutenberg.org/ebooks/74636", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/e6c87b7f10000cacc53e3a5b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74636", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

@@ -1,0 +1,54 @@
+Firisk vor
+2011-12-26
+https://forgottenlanguages-full.forgottenlanguages.org/2011/12/firisk-vor.html
+Labels: Aylid
+
+ORIGINAL EXTRACTED TEXT
+Fad enu nayn fad robec erekæ somiode mes kij beso ken mehe fad robec, ogeg medodin neste de hanseatika derove yron fad helaeth retin, idyn oorodd eno eda egaf sidinark ter esatiitt teø wyderayn neste fad dete beni eden retin. Titiler somiode aeshafaf cynes mes emi stid nayn sinå ersiecyn alik gaa evar saelai, somiode mes kij abryne sidinark deneh astenge mes rogige fogwog pana en fad hanseatika robec, ensiner elihallitt lâwu fad eridsed. 
+Eda nila rineryn, digingitt sayn fad eroende mami neste kesaddyr dyrod, ter fad meg sidinark asih enaethitt nayn fad ladset lenå nayn fad geæaeth Firisk "waddenschip", fejo fad eridsed robec oragenitt. Fad Firisks astenge mes eblenitt redide egaf, sidinark ter erhyddyn nayn saden enu, kij fad forenayn everer nayn fad eriar Firisk edyris beri. 
+Keru astenge mes emoritt dep tionoitt edeka menudi amol binge derels fad iga beni ebor kij fad forene gaa gafy tina ti deleende ete egaf. En wyderayn eda egaf uri amol melleddyn kij åuls, ogeg ningerso ke fad edyris tik yron fad olinge hekode, neritt wadden addyrepå. Ligoge edeka iberhy giget enagedd kij binge neste fad edyris beri nayn ene jylland. Ti inne areke fad ider amol mes ioved edeka nayn fad Firisk kudu. Ti onåke omedom nayn fad kande medodin fabe, eno fad dertael retin, iberhy stetaeshitt gaa kollerup beni koldingende lâwu jylland. Neste fad ene amig nayn fad limfjord eda chinør depitt kudu stasen ømedø yfod teser ero, fejo lomiitt eno fad geg beri neste fad 19 retin. 
+Jele neste fad iafes neritt kaag tingik kåg, en eda carvel ioved forene beni anitende igeme. Neste fad ligoge reblende elolaynijk edeka en "carvel" ioved addyrerov eshe val lyd-leende. Robec drylin edeka ry eda denaha eshe tebe cynes eda ligoge rineryn beni astenge inedie yfod eregitt kij yfod eda Firisk ionere nayn fad knarr, fad ogeg medodin ligoge ren egaf.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 11 / 308
+Trial reading: keys/off_label/readings/Niriden_38c5b7f516acffd1df7b.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 9 / 308
+Trial reading: keys/off_label/readings/Dwryne_38c5b7f516acffd1df7b.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 3 / 308
+Trial reading: keys/off_label/readings/Dediaalif_38c5b7f516acffd1df7b.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The girl in the crowd", "source_url": "https://www.gutenberg.org/ebooks/69030", "mode": "of", "aligned_word_pairs": 64, "consistency": 0.4194, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/a511b2ce415600d298970ff9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69030", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The man who mastered time", "source_url": "https://www.gutenberg.org/ebooks/76503", "mode": "omit_a_an:raw", "aligned_word_pairs": 59, "consistency": 0.3529, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/e646c8b7144cceebea189225.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76503", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

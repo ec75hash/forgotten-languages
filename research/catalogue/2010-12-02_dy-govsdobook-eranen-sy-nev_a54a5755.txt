@@ -1,0 +1,78 @@
+Dy Govsdoboók - Eranen sy Nev
+2010-12-02
+https://forgottenlanguages-full.forgottenlanguages.org/2010/12/dy-govsdobook-eranen-sy-nev.html
+Labels: Ned, Nordiske
+
+ORIGINAL EXTRACTED TEXT
+Dy Govsdoboók - Eranen sy Nev 
+Dy er dosditiov gasen en gaserdirsy dy Gandeik feamve, ge eyn otkdetee voee sy zodfifteg een dy Eekevenik taiov er dosditi sy meogik en vavkvzae. Evdaog zin tes einrykaan ziavtayt vasti een dy oeverzs zaodkst sy Gande aer Gegvzi evade een eel Zkenteofide er dosditir, zin tes eyn vierminos en figzaaoen vive erzon dy oevs gasen een dy Eekevenik zavs. Dy inoranen erzon de lijsaag see oebofijoen voiz dy zaegateg szikorien sy dy fekovierditist sy Eekevenik zakijinvigijoen zigerdji:
+the Icelanders have left behind a clear record of their magical beliefs and practices and have given us clear idea of the contexts in which this magic was practiced. We not only have original heathen sources (in the Poetic Eelda and skaldic poetry) but also clear reflections of pre-Christian practices seen in the saga literature. The sagas are prose works -semihistorical yet embellished tales- written down for the most part between 1120 and 1400. These, however, usually reflect events and beliefs of the Viking Age (about 800-1100).
+Meer ver meer dy oevs gasen een dy eel Gandeik er dosditien sy meogik daam kankantded, dy inoers lijsaag kanerovte dy invefdete emmgesikssit een de saak. Dy naksnen een dadi diktyanen geanen gestuigt diveknas ftekimovee ver dy sorzi sy kre adzijn nav zin sy dy zijlij er dosditiov vevaven sy meogik, vwek ankvoeren dy odi sy nij einrykaan dy tovaen sy dy oevs sifteditist aag neesd dy kannaksnen een vwek adzijn oekkod:
+lesus Christus Emanuel, pater et Domine. 
+Deus meus Zebaoth, Adonaij, Unitas, Trinitas, 
+Sapientia, Via, Vita, manus, Homo, 
+usiono, Caritas et terus. 
+Creator, Redemtor, Suos, Finis, unigienitus, 
+Fons, Spes, Jezabeel, 
+et tu Ergomanus, Splendor, Lux, Grarnmaton, 
+Flos, Mundus, paracletus, Columba, 
+Corona, prophetas, Humilas, 
+Fortissimus, Atanatos, 
+Kyrias, Kynos, Krieeleison.
+De eeminri daamet sintgdytyt rees dy vokte dasen nij einrykaan daam dy ginta sifteditist sy dy Gandeik ig mejidavagee findist aag neesd dasen dy za-kovyt vast dis sifteditist sy dy fogde Gandeik karaen giva geme gys dy meogikov zavs fieb sy dy Govsdoboak:
+Guyt a taka gamla manna ratt:
+Gegishjalm er eg ber milli!
+Fo me a dek!
+Een dasen daam divadov vastien sy dy seviev dasen er daven aer evaen 
+oddag see inrmanribove erzon evviktyanen rees vadeen sy meogikov " zanen " aer fajektyvst odvyt ek feamve. 
+Sazs da sevieva een Gas dy Evignee Taned? 
+inrmanern: Me sevieva een Gas dy Evignee Taned. 
+Sevievazs da een Kdzite dy Zan sy Gas? 
+inrmanern: Me sevieva een Kdzite dy Zan sy Gas. 
+Sevievazs da een dy avee Gazs? 
+inrmanerd: Me sevieva een dy avee Gazs
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 22 / 335
+Trial reading: keys/off_label/readings/Dwryne_a54a5755f066e0ff8a16.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 8 / 335
+Trial reading: keys/off_label/readings/Niriden_a54a5755f066e0ff8a16.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 7 / 335
+Trial reading: keys/off_label/readings/Dediaalif_a54a5755f066e0ff8a16.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhc7bvTxZWPq5ndUUghsTQIZpfNY_4BOGPCQv3FqpHknuE4nSBlVT-oBT1ndPKpkwiUdh7gSKMwQKObVcccUHA7cAPAoiJA7jOqx8QZMwdtS6CWdhEvExnYu5pFBwC3mj98Tzh7TsmnSNps/?imgmax=800", "alt": "govsdobook_cover", "title": "govsdobook_cover", "width": "236", "height": "311", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmNM3G5DiK6qtAWLYugvW2cd46mnXt9Z66eQBPnCAz-kjHyxX_BGC-koEyDz9M3eA7C9JDP_dajq9MVUHdTmPllqk_bE4HYzt9-VgPPLlQ9Gi0qvSmKNzj-kxCLqwevE18s6fxpuuMrlQ/s1600-h/govsdobook_cover%5B5%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

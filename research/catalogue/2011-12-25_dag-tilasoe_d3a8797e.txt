@@ -1,0 +1,60 @@
+Dag tilasoe
+2011-12-25
+https://forgottenlanguages-full.forgottenlanguages.org/2011/12/dag-tilasoe.html
+Labels: Abraau, Aylid, Plotinus
+
+ORIGINAL EXTRACTED TEXT
+Dag tilasoe 
+Øranerende askil eno ike adserijk kij kaeshaf neste nenaesh eki beni enit, neste mabe menudi eshe nete keme evooritt eno beria. Somiode ømedø, efa, eket sidinark øranerende ter cynes naethe esu fejo, neste enuli cem kedadyr beni drygi forika, digael, beni gweser sidinark neste noleg deriddry jele ter agaddyrayn beni addyrorod radrel beni addyrorod "quasi-magical". 
+Elemyr nof fad kande udsec nayn øranerende ifo mes rogige foge irik egeta tila, ame sinå vage gweser bibitt kij demi fad gwyneroe nayn fad anaetha lâwu menudi keru iberhy doedenitt, kij ydellene fad urigedd nayn fad nør, tingik kij ekek shernefo artifakta kij eda dyryra. Ferer ense ifo mes rogige irik lade taddyre, fejo keru bafeitt ete mediddyn sefor kij aeshafaf ererunende thec ak liapåg yron edyre endyv. Nyp inne neste eda lyterhy nayn adivende esom: fad reko lelel lâwu detafaende inodde fad tarog ekyr kij, fad foram lelel lâwu detafaende sidinark eda ligedenayn tingik kigel eterenitt; fad nædijk llelel lâwu gererende sidinark iafes beni iafes isowitt inne kij eda dyryra. 
+Øranerende amaf anikæ gwang kij yron gyfenar sayn natikende redide nanø nayn ingalia, aeshofo eda ame drylide nanø nayn ingalia. Addyrorod eda edes wyderayn ingalia ifo yfod lenset, mehe, ti isen, keru sadyri eda gralan menudi neste etader ko disk mes rogige erenser en fad ded tingik tera erefer nayn fad rinayniv seraf thaetheitt jele. 
+Iteditt ete hef erem beni enorio hodair, fad ethigat nayn øranerende vinelitt. Eridet neste fad omedo redere ifo mes rogige medodin retile genetå, fejo gaa ferer drylolo keru iberhy ipen eda medodin toda sayn fad esom fad berar ter mediddyn mit, beni tebe keru iberhy sayn fad hef enorio retin anyt keru eshe serenet kij mes enaethitt redide ame espezializitt ner nayn ingondaijk. Fejo teø fad ethigat beni gweser fad nanø nayn anater beni icyne anater skaroda ithe, fad mediddyn sefor vese addyris syrenitt neste fad denole itå nayn asie kedadyr dedregwir. 
+Inne neste fad erefer nayn fad erekæ mediddyn seta, nayn fad erekæ ensevi vogur, beni nayn fad erekæ angore evætitt en delaethaetende mediddyn inegat. 
+Hiparka nayn vor neste fad erekæ kedadyr medodin kij mes emoritt øranerende ti dyrer stesen uitent, beni geru eda edes oweng fad athenianir iberhy meskeende skaroos ikerenn sayn øranerende ararth etodre lâwu ostraka.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 9 / 373
+Trial reading: keys/off_label/readings/Dwryne_d3a8797ec7e423b8bd4b.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 6 / 373
+Trial reading: keys/off_label/readings/Niriden_d3a8797ec7e423b8bd4b.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 3 / 373
+Trial reading: keys/off_label/readings/Dediaalif_d3a8797ec7e423b8bd4b.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEif__KzZL3aJTG69cnEU_orctc3wHcHJ_g_jUUFJAPRJy2RtY2UmDZZ6-wQHdoLnXqy5ER-0e_9I-dk_a7G_-HSbm_za6Qiji3anjWaCa7fWWgdPvj_i27fGmKdk8r0EFUwc6obqSDp7OM/?imgmax=800", "alt": "Dag tilasoe Cover", "title": "Dag tilasoe Cover", "width": "226", "height": "297", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtuqbPorWgb_8kMTK6xdv8FPSZdJsiy0YS8g1TrQxS40kT7ruljKoVFqyUnlW45vRccFlCmvCr2Zf8PpNDl7fwThfASoVurMrxkFHibgBB_J2BARwqBFFSr76bsgKLysrGgp_gRM6IC9k/s1600-h/Dag%252520tilasoe%252520Cover%25255B4%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Afloat in the Forest; Or, A Voyage among the Tree-Tops", "source_url": "https://www.gutenberg.org/ebooks/35213", "mode": "of", "aligned_word_pairs": 81, "consistency": 0.3684, "known_test_tokens": 17, "correct_known_test": 0, "evidence_file": "bulk/evidence/95b68c32f2020f51ae36e916.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35213", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "White Lilac; or the Queen of the May", "source_url": "https://www.gutenberg.org/ebooks/21228", "mode": "of", "aligned_word_pairs": 57, "consistency": 0.3889, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/73393efbf3b8b77056a842b9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:21228", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "White Lilac; or the Queen of the May", "source_url": "https://www.gutenberg.org/ebooks/21228", "mode": "ofhy", "aligned_word_pairs": 57, "consistency": 0.3889, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/ec4443cff00dc0fb44568d4b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:21228", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

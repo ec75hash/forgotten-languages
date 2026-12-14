@@ -1,0 +1,68 @@
+The Biradical Origin of Semitic Roots
+2010-01-18
+https://forgottenlanguages-full.forgottenlanguages.org/2010/01/the-biradical-origin-of-semitic-roots.html
+Labels: Confusio Linguarum, Semitic cryptolect, Sephardim
+
+ORIGINAL EXTRACTED TEXT
+THE BIRADICAL ORIGIN OF SEMITIC ROOTS
+Bernice Varjick Hecker
+The University of Texas at Austin,
+2007 - 254 b. PDF
+Mnayr yaelireyn za slivi warkesh ra nekrahdreykdang Brada-Hemodok bahdeyelidi sid ne uroganiel rarmeyn ys ne Slemodok raadeyn krahohdesh ys snei rigokielh, wogh ne ukkeyrnenki ys ne anrnereyred vorigokiel nash reyigrorigokiel raadeyn neegang shbelnaidora (Bergsträsser, 1983). User yaelireyn sleykh ineyn Moscati edinel (1964) nash Lipinski (1997) inserd sid Slemodok raadh slish vagh vorigokiel nash arorigokiel rarmh.
+Selecting nine Semitic languages and making a broad claim about the Semitic language family based on data taken from just those nine languages necessitates some justification. Comparison of the Pre-S lexicon with Phoenician, another Semitic language, should in fact yield a very high correlation if the theory is correct. Although just one Semitic language was chosen for the comparison, any other should yield a similar result. On the other hand, comparison with Sanskrit should yield a very low correlation.
+Myr slasbasdyoeyn krahohdeyn ys awa birdh: 1) sid inelel ne wargeyn an ne rord elnageyigi bakre vyr ne Slemodok beabeldy krahohdesh ys vorigokielh; 2) sid ne mijarodyr ys ne bahdeyelidesh vorigokieleyn rederesh ne Slemodok elnageyigdy inrder veang shbnagesh vyr ne inggodora ys in sorsh rigokiel, wogh ne neyeldan arorigokiel slivang in slemnadok neelidora a' ne uroganiel vorigokiel. An sleyiard ys soeyn slasbasdyoeyn Ar geveelab in elexokra zahi kradred slieyn vagh a'slidohryr ne inseymesh kammeynokidora neegeyn ys na eirelyr beabeli nash a' krahod ys brage yk dove vorigokiel rarmeyn sid greeridi arorigokiel nereledy wogh insakoidesh menaangeyn an slami ur inelelys ne raelelawang elnageyigdy: Inkkigonah, Vovelokiel Eevnew, Inrimiok, Inrivok, Ge’ez,Sliviena, Mandaiagh, Eygirodok nash Slasroik:
+The situation with Eurasiatic and Nostratic is different. These are not languages but word lists based on theories of macrofamilies and common roots. One might agree with the existence of such macrofamilies and the language groups that belong to them without necessarily accepting the postulated list of roots. Greenberg and Bomhard agree on the much of the theory and both locate Eurasiatic as a daughter of Nostratic and sister of Semitic. Therefore the expectation is that there would be some correlation, more for Nostratic than Eurasiatic, but nowhere approaching that of Phoenician.
+Beeston, A. F. L. 1984. Sabaic Grammar. Manchester, England: University of Manchester.
+Bergsträsser, G. 1983. Introduction to the Semitic Languages. Winona Lake, Indiana:
+Eisenbrauns.
+Lipinski, E. 2001. Semitic Languages. Outline of a Comparative Grammar. 2nd edition. Leuven,
+Belgium: Peeters.
+Marcus, D. 2002. Akkadian. In: J. Kaltner and S. L. McKenzie (Eds.), Beyond Babel: A Handbook for Biblical Hebrew and Related Languages. Atlanta: Society of Biblical
+Literature, 10-42.
+Tomback, R. S. 1978. A Comparative Semitic Lexicon of the Phoenician and Punic Languages. Missoula: Scholars Press.
+Vycichl, W. 1987. The origin of the Hamito-Semitic languages. In: H. Jungraithmayr and W. W. Müller (Eds.), Proceedings of the Fourth International Hamito-Semitic Congress (Marburg, 20-22 September, 1983). Amsterdam: John Benjamins Publishing Co., 109-121.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 50 / 209
+Trial reading: keys/off_label/readings/Dediaalif_4966e613f3ac95d54450.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 26 / 209
+Trial reading: keys/off_label/readings/Niriden_4966e613f3ac95d54450.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 6 / 209
+Trial reading: keys/off_label/readings/Dwryne_4966e613f3ac95d54450.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjH57naavolLv2kVzrWx2ebDUXGCt2oDESNzTgV-sSlbehgJv3mmDG77aQPUrgWZdj2h4oAT2Owexumy2P-Ri-6abZaVucuGIfasRtUu5CSZfgVCbI4ISe9c0dPm6h3XFXLx__0Hc7fW5-g/s320/biradical_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjH57naavolLv2kVzrWx2ebDUXGCt2oDESNzTgV-sSlbehgJv3mmDG77aQPUrgWZdj2h4oAT2Owexumy2P-Ri-6abZaVucuGIfasRtUu5CSZfgVCbI4ISe9c0dPm6h3XFXLx__0Hc7fW5-g/s1600-h/biradical_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

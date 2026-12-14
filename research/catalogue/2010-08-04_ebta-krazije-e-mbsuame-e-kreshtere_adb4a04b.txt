@@ -1,0 +1,81 @@
+Ebta Krazije -  E Mbsuame e Krështerë
+2010-08-04
+https://forgottenlanguages-full.forgottenlanguages.org/2010/08/ebta-krazije-e-mbsuame-e-kreshtere.html
+Labels: 
+
+ORIGINAL EXTRACTED TEXT
+E Mbsuame e Krështerë 
+Luka Matrënga
+Cghíthæue u thærés , cúx dó ndægliésæ 
+Tæ míræ tæ chræxtée búra , e gráa 
+Mbǽ fiálæt tǽ tinæzót tæ xíchi méxæ 
+Sé síxtæ gneríj néx cciǽ mcátæ scáa 
+E lúm cúx e cuitón sé cáa tǽ vdésæ 
+E mentæ báxcæ mbǽ tænæzónæ i cáa 
+Sé Chríxti ndǽ parráisit i bǽn piésæ 
+E bǽn pǽr bíjr tǽ tíj e pǽr væláa
+Versio 
+O qui culparum veniam tibi poscis ab alto 
+Huc ades; obtentam crede, puella, puer. 
+Te divina vocant; ecquis peccasse negabit? 
+Accedere ad haec, mortuus ibis ovans. 
+Es felix, cuius tua mens coniuncta tonanti 
+Nam tua magna tibi portio Christus erit. 
+O te quanta manent, quantis cumulabere donis 
+In fratrem, in natum suscipere suum.
+Embsúame é chræxtéræ cciǽ pr= 
+tǽ díe cghíthæ i pistépsm 
+i chræxtée 
+Miéstræ. Jée ti i chræxtée.
+Imbsuam. éei pǽr chíjr tǽ chríxtit 
+Zótit tínæ.
+cciǽ xærbés íxtæ i cræxtée
+Íxtæ Imbsúam i críxtit psé tú é
+clǽnæ paczúaræ pistépsn é bǽn
+cghíthæ atǽ cciǽ thoti nomi
+i tij.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 24 / 162
+Trial reading: keys/off_label/readings/Niriden_adb4a04bdf38ffe8c940.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 12 / 162
+Trial reading: keys/off_label/readings/Dediaalif_adb4a04bdf38ffe8c940.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 7 / 162
+Trial reading: keys/off_label/readings/Dwryne_adb4a04bdf38ffe8c940.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxsDk-bsOyTa0sLG2VgZFAD-IfqJuq64yXNzIyD3IvwBMNsuQ7PUSgMm6wQSzrxxtH8xmdkGhSiLhkIW1dFrS0yV9clfIIF8XH0-I3UqIVZY9vLQ064W4x0fJ1f2szEmt3zoslkrt11qk/?imgmax=800", "alt": "ebtakrazije_cover", "title": "ebtakrazije_cover", "width": "241", "height": "327", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

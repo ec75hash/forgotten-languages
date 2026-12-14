@@ -1,0 +1,93 @@
+Early Forgotten Languages bulk donor search, completed 13 November 2026 UTC
+
+The complete loose shelf was searched: 25,131 files, 8,846,248,180 bytes,
+zero source errors. The run uses the prepared 1,158-post 2009–2011 query table.
+Four original punctuation-count variants were searched, followed by omission
+of standalone a/an with and without source hyphen splitting. All hits survive,
+including single-window coincidences and reversed-post decoys. The 31,854
+candidate records across 795 posts are retrieval counts, not decoded-post
+counts. Most incidental matches fail the lexical checks.
+
+Also completed: the earlier 1,141 cached-source pass in the parent directory,
+and 17 selected early-period donor rows from the existing HF parquet shelf.
+The latter adds Celtic/Norse sources absent from the loose-text collection.
+No full parquet sweep or new book downloads were needed. Supplemental results
+are in early_donors/candidates.json, with source row provenance in sources.json.
+
+Concrete new source connections
+
+1–2. Amidhbhàc if a A'isan (I) and (II), 18 December 2011:
+https://forgottenlanguages-full.forgottenlanguages.org/2011/12/amidhbhac-if-a-i.html
+https://forgottenlanguages-full.forgottenlanguages.org/2011/12/amidhbhac-if-a-ii.html
+
+These follow sections I and II of Richard Garnett's title story in The Twilight
+of the Gods, and Other Tales (PG10095). Section I opens in the fourth Christian
+century on the Caucasus and follows the eagle's death and the captive's release,
+ending with his revelation that he is Prometheus. The next FL post continues
+the next source section. The title, narrative sequence, distinctive prose,
+dialogue and character names line up; this is a source recovery beyond the
+older diary. The donor itself is available at:
+https://www.gutenberg.org/ebooks/10095
+
+Initial independent rhythm anchors cover 48/55 words with 7/7 known held-out
+word identities in each post. The source-guided expansion uses one monotonic
+whole-post alignment rather than aligning short dialogue lines independently;
+otherwise two-word utterances can jump to arbitrary matches elsewhere.
+
+The first post contains 1,352 normalized body tokens; its donor section has
+1,461 units. The second contains 1,350 body tokens plus an unresolved editorial
+note; its donor section has 1,482 units. Count differences, spelling variation,
+fused forms and lexical ambiguities remain; these counts are not independent
+per-word translation accuracy. Source-filled comparisons are marked as such.
+
+A key derived only from section I has 709 unambiguous entries. On section II,
+337/1,350 tokens are known to that key; 303/336 source-paired known identities
+agree (90.2%). The source alignment uses the key, so that number is conditional
+consistency rather than blind decipherment accuracy. The key-only reading
+fills no unknown words from section II's source. Example: Frasaoid -> Prometheus.
+
+Read twilight/1081_source_reading.txt and twilight/1082_source_reading.txt.
+For actual frozen-key output, read twilight/1082_key_only_reading.txt.
+All alternatives and pair positions are retained in twilight/*_alignment.json
+and transfer.json. The final bracketed editorial note is explicitly unresolved.
+
+3. Zgokko Miraura, 27 March 2010:
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/zgokko-miraura.html
+
+A Lord's Prayer passage embedded in the post is recovered with 100 aligned
+word pairs and 14/14 known held-out words in one source witness. Several prayer
+books contain this same canonical wording; this identifies the prayer, not a
+unique donor edition or the source of the surrounding historical prose.
+Read lords_prayer/210_reading.txt; evidence is in 210_alignment.json there.
+
+Additional promising direct anchors were passed to the family-key agent:
+Geoégh id Aghiuantéu (18 July 2011), Celtic Fairy Tales, 168 pairs/37 of 37
+known held-out words; further Celtic/Norse posts have smaller anchors.
+See early_donors/candidates.json. Their fuller readings and cross-post checks
+belong to the keys/ continuation rather than being claimed here.
+
+Provenance and practical limits
+
+checkpoint.sqlite stores every loose-source hash and all retrieved hits,
+including reversed controls. candidates.json and individual evidence files
+store continuous word checks and their source paths. verification.json checks
+all 25,131 source records and every 31,854 evidence path. Cache/index reuse was
+checked for exact pair/offset equivalence against the original implementation
+on 15 real candidate cases; see cache_equivalence.json.
+
+The initial two-worker run was resumed from its own checkpoint after adding
+exact-equivalent caching. Four nice10 workers were explicitly authorized by
+the parent; no earlier experiment or background service was changed. The
+initial scanner's shutdown produced a resource-tracker semaphore warning;
+the completed scan has zero failed source files and no workers remain active.
+
+The current query table does not detach Ladd s' forms from following words.
+That tokenization issue can suppress matching to ordinary source typography.
+Root/inventory research handles the separate alternative query construction;
+the completed loose-shelf pass is not described as exhaustive decipherment of
+all possible encodings. The collection also lacks many modern copyrighted
+linguistics books, which are particularly important for the 2009 posts.
+
+No inference model, paid API, old SQLite checkpoint, raw archive or prior output
+was modified. pyarrow26.0.1 was installed only under bulk/.deps to read selected
+local rows; existing Python environments remain unchanged.

@@ -1,0 +1,112 @@
+Şay areşğa yireşaġ
+https://forgottenlanguages-full.forgottenlanguages.org/2020/10/say-aresga-yiresag.html
+STATUS: multi_anchor_source_match
+SOURCE: R. Swinburne Clymer, Christisis: Higher Soul Culture (1911), lesson ten, printed pp157–159
+https://iapsop.com/ssoc/1911__clymer___christisis.pdf
+
+Machine source attribution and provisional word mappings; original/source differences require review. This is not a fully reviewed translation.
+
+PARAGRAPH 3 — source_aligned_candidate
+ORIGINAL: Şay esayiş imyiril elişan eşehin isihši ilesğe, iţaţeş eġiġğa elemim 
+işalyar attemih. Irasam yiryarik etteţin etteşak eġehes yerilķa ettisaş yirinay yiryareġ 
+yirirğe ğay imeġyar aġ aţšaaş ettisaş ettaţes ilelyar iġirše eġehes enatten iġekim şay 
+esayiş isimes ettattem ilesğe, alķeiş şay esayiş ilasyir isanih aşiryir yiranal yiryareġ 
+yirişas eġehes, yiriġal yiryareġ ğay imeġyar ettisaş yirinay yiryareġ inyareţ ğay imeġyar. 
+Şay esayiş esiliţ ilesši yiranal arattah aţ, ileġeġ arattah aţ ğay eġehes imeġyer aġ yirikğe.
+SOURCE CANDIDATE: the mind also has the power of imagination the soul let your thoughts therebeing the great receiving station fore be upon that which you wish to accomplish and remember that this ideal can be created by the mind only through imagination for the mind images or pictures what you would be were you to accomplish that which you desire to accomplish the mind must imagine what it is how it is to be accomplished and why
+LITERAL GLOSS (unknowns in brackets): the mind also [elisan] power of imagination soul [egigga] [elemim] [isalyar] [attemih] [irasam] [yiryarik] [ettetin] therefore be upon that which you [yirirge] to accomplish and [atsaas] that this [ilelyar] can be [enatten] by the mind only through imagination for the mind images or pictures what you would be were you to accomplish that which you desire to accomplish the mind [esilit] imagine what it is [ilegeg] it is to be [imegyer] and [yirikge]
+
+PARAGRAPH 4 — source_aligned_candidate
+ORIGINAL: Şay ilesğe aţ şay ikanin iġekim yirinay ilileh aġinaş enšaim isihši yaraşes 
+yaralaţ. Yaralaţ, aġilyer aġ ilamši, eleţah ettaşah aţiţķi ilettar şay ilesğe. 
+Ettattem ettaţes aleliġ isihši ilesğe elšial işaniţ asaġiġ aġ yiršuaġ aġ 
+etteġay yiriral asaġiġ. 
+Arattah aţ isğeam ekases asişik ğay ilasett anğeas ettişyer, arattah aţ eseşeş ğay 
+ilķeatt ettaţes ilasett ettattem şay eşehin isihši şay esayiş yerekķi arattah aşilen 
+arettği yerilķa şay iţaţeş aġ ettettal eġemķi akettķi anğaas. 
+Ilesğe ilettar asaġiġ eġemķi imettiġ ettattem arekķe inyareţ aġ eşesaġ 
+imakği. Imettir iseġše isihši şay yiralyir esiliţ eseşaş iminyer ettattem 
+ilesğe, şay areşğa yireşaġ isihši asaġiġ aġ elšial.
+SOURCE CANDIDATE: the imagination is the faculty by which ideas are conceived of ultimate truth truth aspiration and hope have their roots in the imagination through this function of imagination god reaches man and ivalks and talks with man it is not enough merely to image a certain thing it is necessary to hold this image through the power of the mind until it photographs itself upon the soul and thus becomes a drawing center imagination in man becomes alive through intense desire and prompt action all operations of the will must necessarily act through imagination the invisible workshop of man and god
+LITERAL GLOSS (unknowns in brackets): the imagination is the [ikanin] by which [ilileh] [aginas] conceived of [yarases] [yaralat] [yaralat] [agilyer] and [ilamsi] [eletah] [ettasah] [atitki] in the imagination through this [alelig] of imagination [elsial] [isanit] [asagig] and [yirsuag] and [ettegay] with [asagig] it is not enough [asisik] to image [angeas] thing it is necessary to [ilkeatt] this image through the power of the mind [yerekki] it [asilen] [arettgi] upon the soul and [ettettal] [egemki] [akettki] [angaas] imagination in [asagig] [egemki] [imettig] through intense desire and [esesag] action all [isegse] of the will [esilit] [esesas] [iminyer] through imagination the [aresga] [yiresag] of [asagig] and [elsial]
+
+PARAGRAPH 5 — source_aligned_candidate
+ORIGINAL: Işinyar isihši ilesğe aţ ireţay, ikemğe yiriral şay yirekih 
+yerahim. Imettir ettisaş yirķias isanih aţ ğay eġehes aţ aġisin şay anattaġ isihši şay ilesša 
+esayiş, aġ ilares şay inyareţ aţ arekķe ekases, şay ilesğe yiralyir 
+aşilam arattah yerilķa şay iţaţeş aġelše şay iġaram yiralyir aşilam aġšeği isšuir yerilķa 
+şay eţasil aşiţeh aġ iġahil alemam eţķeen iraţay yireniġ 
+akğeeġ. Ettettal akesaş şay esayiş, ettattem ilesğe iġahil alemam şay 
+aşinen ilelett isanih inyareţ.
+SOURCE CANDIDATE: realm of imagination is limitless co extensive with the whole universe all that was or is to be is at the command of the imaginative mind and if the desire is intense enough the imagination will photograph it upon the soul as the camera will photograph an object upon the sensitized plate and bring forth a satisfactory likeness when developed thus does the mind through imagination bring forth the personified idea or desire
+LITERAL GLOSS (unknowns in brackets): [isinyar] of imagination is [iretay] [ikemge] with the whole universe all that was or is to be is at the command of the imaginative mind and if the desire is intense enough the imagination will photograph it upon the soul as the camera will photograph an object upon the [etasil] [asiteh] and [igahil] [alemam] [etkeen] [iratay] [yirenig] developed [ettettal] [akesas] the mind through imagination [igahil] [alemam] the [asinen] idea or desire
+
+PARAGRAPH 6 — unresolved_alignment
+ORIGINAL: Yerahim aţ alaliġ isihši aġšeği ekelil yereşeh isihši aselği alekğe yirinay şay 
+ilesğe iġirše enattan etteţam alamel. Etteşak isikši attekaġ esiliţ eġehes 
+alaliġ isihši iramğa alasiġ alekğe anelal isķeeġ ilettar isenen ğay ekiţeġ şay 
+esayiş yiriral aselği alķeiş arettğe eġakše ideation:
+SOURCE CANDIDATE: universe is full of an endless variety of material from which the imagination can create thought forms therefore our storehouse must be full of knowledge gained from close observation in order to equip the mind with material for its best ideation
+LITERAL GLOSS (unknowns in brackets): universe is [alalig] of an [ekelil] [yereseh] of [aselgi] [alekge] which the imagination can [enattan] thought [alamel] therefore [isiksi] [attekag] [esilit] be [alalig] of [iramga] [alasig] [alekge] [anelal] [iskeeg] in [isenen] to [ekiteg] the mind with [aselgi] for its [egakse] [ideation]
+
+PARAGRAPH 8 — source_aligned_candidate
+ORIGINAL: Arattah aţ isğeam isimes eşķeih alķeiş esayiş ğay enaġšu aġ enattan ilettar etteţam aliheş 
+aġelše yiraġar aġelše aţanši iġakši arattah aţ eşķaes ikiġatt ettisaş esayiş akesaş enaġšu, 
+enattan aġ aţanši. Ettaţes ikanin asarih eġehes iġilğa aţehaş, 
+enaġam aġ enattar ilesğe. 
+Enaġam ilesğe iġirše ikšuay arettğe yiraşan isimes ettattem yiralyir eşehin. 
+Arattah aţ isğeam isimes eseşeş ğay ilesši, iġakši arattah aţ imyiril eseşeş ettisaş şay 
+attasel, ettattem şay arekķe inyareţ isihši yiranal eliţeh yirirše ğay imeġyar, 
+iţğaeh eşekyer isanih attehiġ yerilķa şay iţaţeş şay ettişyer ettisaş eliţeh yirirše ğay 
+imeġyar. Ettaţes attehal isihši inyareţ yerilķa şay iţaţeş aţ imeġyer iġekim 
+ettameş eşihay ilettar etteţam enšaak. Ettaţes ettameş eşihay 
+aţ eşķeih isimes ettattem aţaġas yiralyir eşehin.
+SOURCE CANDIDATE: it is not only possible for mind to construct and create in thought form as well as restore but it is a positive fact that mind does construct create and restore this faculty may be called reproductive constructive and creative imagination constructive imagination can execute its work only through will power it is not only necessary to imagine but it is also necessary that the student through the intense desire of what he wishes to accomplish should print or stamp upon the soul the thing that he wishes to accomplish this stamping of desire upon the soul is accomplished by systematic practice in thought concentration this systematic practice is possible only through resolute will power
+LITERAL GLOSS (unknowns in brackets): it is not only [eskeih] for mind to [enagsu] and [enattan] in thought [alihes] as [yiragar] as [atansi] but it is [eskaes] [ikigatt] that mind [akesas] [enagsu] [enattan] and [atansi] this [ikanin] [asarih] be [igilga] [atehas] [enagam] and [enattar] imagination [enagam] imagination can [iksuay] its [yirasan] only through will power it is not only necessary to imagine but it is also necessary that the student through the intense desire of what he wishes to accomplish should print or stamp upon the soul the thing that he wishes to accomplish this [attehal] of desire upon the soul is [imegyer] by [ettames] [esihay] in thought [ensaak] this [ettames] [esihay] is [eskeih] only through [atagas] will power
+
+PARAGRAPH 9 — unresolved_alignment
+ORIGINAL: Ikakik esiliţ isğeam eġehes enķiak yiriral ilesğe. Eġekķa ilesğe aġ 
+ikakik etteşeġ aţ akelis ettisaş alalett ikķaek şay esaşšu isihši ekšiķe 
+ettattem akšuķa asiġša isihši şay eţšieh eşehin. Ettaşay ilšeği ikšuar 
+isihši şay yaresel aġilal aţ ilesğe, arattah enattin iġekim irakatt eseġik, anelir 
+enehar yiriral işekğa; arattah elişan attirķe ekiniţ (a esakir isihši şay esayiş isanih 
+iţaţeş) eşehaş, aġelše arettğe imakatt aġ alameh iġyerih, imaţem aġisin aţanyir isihši 
+a inilķi anšian.
+SOURCE CANDIDATE: fancy must not be confused with imagination between imagination and fancy there is a distinction that fully exhibits the nature of each through different manifestations of the same power the highest exercise of the two aspects is imagination it creates by laws more closely connected with reason it has strong emotional a moving of the mind or soul powers as its actuating and formative cause aiming at results of a definite character
+LITERAL GLOSS (unknowns in brackets): [ikakik] [esilit] not be [enkiak] with imagination [egekka] imagination and [ikakik] [etteseg] is [akelis] that [alalett] [ikkaek] the nature of [eksike] through [aksuka] [asigsa] of the [etsieh] power [ettasay] highest [iksuar] of the [yaresel] [agilal] is imagination it [enattin] by [irakatt] [esegik] [anelir] [enehar] with [isekga] it [elisan] [attirke] [ekinit] [a] [esakir] of the mind or soul [esehas] as its [imakatt] and [alameh] cause [imatem] at [atanyir] of [a] [inilki] [ansian]
+
+PARAGRAPH 10 — source_aligned_candidate
+ORIGINAL: Ileġan, ilettar şay yerğeaş asaġiġ, ilesğe aţ isğeaţ eseġik ettisin 
+ikakik, eġemğe arattah aţ isğeam eġķeķi yerilķa aġamğa irakin yiranel aġ asarih eġehes yarķaša 
+yirķaen ilettar şay asilķi isihši ikiġatt aşinše yirekķa aţ isğeam ikğayer ekiniţ. 
+Ilesğe ikķiķa eniheş aġakem isamķa iġeţğa isimaġ ğay ikšaeh; 
+alķeiş ilettar arettğe ilšeği isihas arattah aţ şay yirayeş isihši aġšeği aranih iţaţeş işeneş 
+aġakah aġ imeseş ilettar imettir esaşšu isihši ettisaş yirinay arattah aţ ilişay ğay 
+asiġğe.
+SOURCE CANDIDATE: however in the undeveloped man imagination is nothohbistisis 149 ing more than a fancy because it is not based upon any law whatever and may be totally wanting in the matter of fact person who is not even emotional imagination expands consciousness arid often carries one to exaltation for in its highest office it is the vision of an inspired soul reading arguments and affirmations in all nature of that which it is impelled to manifest
+LITERAL GLOSS (unknowns in brackets): [ilegan] in the [yergeas] [asagig] imagination is [isgeat] [esegik] [ettisin] [ikakik] [egemge] it is not [egkeki] upon [agamga] [irakin] [yiranel] and [asarih] be [yarkasa] [yirkaen] in the [asilki] of [ikigatt] [asinse] [yirekka] is not [ikgayer] [ekinit] imagination expands consciousness arid often carries one to exaltation for in its highest office it is the vision of an inspired soul reading arguments and affirmations in all nature of that which it is impelled to manifest
+
+PARAGRAPH 11 — unresolved_alignment
+ORIGINAL: Ilares şay attasel yiralyir araşķi aġķiett aşikyir isihši şay esayiş imaken eliţeh 
+yiralyir ikaţğe ettisaş ilesğe aţ eşasin (aliţam, alikķe, 
+eşilek) elayel ikamği ğay imettir irettal, eţemyar aġ aġikyar, aġelše 
+yiraġar aġelše ettisaş yiresas ekimyar isihši eġameţ ettisaş aţ ekiţih, ekeţel eġğeeş 
+isihši yiralyir aġ arakatt. 
+Iġekim ettaţes alķieh ilettar şay enattar ekileţ isihši asaġiġ, imettir ettişyir aġinaş eşķeih iġekim 
+akğeen aġ arekam şay ilelett yirinay ikiţiġ ikķeem ilettar şay işinyer 
+isihši etteţam.
+SOURCE CANDIDATE: if the student will investigate another phase of the mind's activity he will find that imagination is prolific generative fruitful productive giving expression to all literature science and art as well as that wonderful element of beauty equilibrium equal balance of will and intelligence by this force in the creative energy of man all things are possible by developing and intensify ing the idea which first exists in the realms of thought
+LITERAL GLOSS (unknowns in brackets): if the student will [araski] [agkiett] [asikyir] of the mind [imaken] he will [ikatge] that imagination is [esasin] [alitam] [alikke] [esilek] [elayel] [ikamgi] to all [irettal] [etemyar] and [agikyar] as [yiragar] as that [yiresas] [ekimyar] of [egamet] that is [ekitih] [eketel] [eggees] of will and [arakatt] by this [alkieh] in the [enattar] [ekilet] of [asagig] all things [aginas] [eskeih] by [akgeen] and [arekam] the idea which [ikitig] [ikkeem] in the [isinyer] of thought
+
+PARAGRAPH 12 — source_aligned_candidate
+ORIGINAL: Ilesğe aţ şay enattar ekileţ isihši asaġiġ. Ilares arattah aţ işğeyer arasğa imakği iġekim 
+etteţam, yirinay aţ şay iġyerih isihši imakği, aġ şay aţanatt aţ aġšeği ilasett isanih 
+aşiryar, aġšeği ilelett aţ etteşak enšaim; ettaşik iġekim eneġiţ şay esayiş 
+elķiyar eġeġay ğay aşimaţ ettisaş şay ilelett iġirše eġehes yeriral, ettisaş arattah aţ 
+eşehatt; inyareţ ettaşik attšiiġ arasğa aşiţyer aġ iġekim şay imakği isihši şay yiralyir 
+(yirinay aţ şay eşasği eşehin) ettaţes ilelett aţ akğeeġ arasğa 
+asiġği. Ilettar ettaţes yiramğe şay aşšieh enšaar isihši şay ilelett aţ 
+enakyer arasğa imakam ilesğe yirinay aţ iġesyar isihši enattak ettişyir 
+isğeam yirettir asiġše.
+SOURCE CANDIDATE: imagination is the creative energy of man if it is put into action by thought which is the cause of action and the result is an image or picture an idea is therefore conceived then by contemplation the mind gradually begins to perceive that the idea can be used that it is practical desire then springs into play and by the action of the will which is the projective power this idea is developed into manifestation in this way the passive conception of the idea is converted into active imagination which is capable of creating things not yet manifested
+LITERAL GLOSS (unknowns in brackets): imagination is the [enattar] [ekilet] of [asagig] if it is put into action by thought which is the cause of action and the result is an image or picture an idea is therefore conceived then by contemplation the mind gradually begins to perceive that the idea can be used that it is practical desire then springs into play and by the action of the will which is the projective power this idea is developed into manifestation in this way the passive conception of the idea is converted into active imagination which is capable of creating things not [yirettir] [asigse]

@@ -1,0 +1,90 @@
+Early-source audit, 2009–2011 continuation
+
+Thirteen dated-2009 posts now have checked source connections beyond the old
+local diary. The canonical registry reviewed_source_connections.json contains
+eleven, and additional_source_connections.json contains two later checks.
+Keep those separate files in a combined catalogue to avoid losing the additions.
+
+Eight posts follow James D. Williams, The Teacher's Grammar Book, second edition:
+the two 29 November preface installments; four 30 November Greek-education
+installments; 1 December Sòslíét Slátulúk Wèalàkt; and the 21 December preface
+repeat. The downloaded licensed preview includes the actual preface and chapter 1.
+
+The other five checked connections are Lunt's Old Church Slavonic Grammar
+preface (2 December), the PSU Press description of Láng's Unlocked Books
+(5 December), Bod/Hay/Jannedy's Probabilistic Linguistics preface (25 December),
+Blench's Orim paper introduction (26 December), and the chapter 3 synopsis in
+Leudar and Thomas's Voices of Reason, Voices of Insanity (27 December).
+
+The first eleven checks use downloaded source files: licensed Pageplace book
+previews, a publisher's description, and a public mirror of the primary Lunt
+book. Bod and Blench use explicitly labeled transcriptions of indexed original
+book/paper excerpts because direct requests returned 404 and 403 respectively.
+No successful PDF download is claimed for those two. Their provenance records
+distinguish the excerpt transcription hash from an original PDF hash.
+
+The Bod case was missed by exact punctuation rhythm because of split/inserted
+forms. A frozen key learned on eleven other posts aligns 59 known source word
+identities with 59 agreements. That dynamic alignment uses the key to select word
+positions, so this is descriptive source-conditioned consistency. The full
+evidence retains all 128 paired positions and the unmatched tokens.
+
+The Orim case has 140 structurally anchored word pairs and 20/20 known test words
+on alternating punctuation stretches. Its primary donor paper also describes
+substitution languages that retain primary-language syntax while changing
+lexical items. Comparing that recipe with the observed Ladd correspondences is
+an interesting mechanism lead, not a demonstrated account of how FL was made.
+
+The main Ladd implementation finding is an attached article: s' means “the” and
+may be written against the following word. Restoring that boundary rescues
+otherwise invisible rhythm matches. For example, the two downloaded donor
+snippets Unlocked Books and Voices yielded no eight-gap matches without the
+split, then 77 and 126 anchored word pairs with it. Internal possessives such as
+teacher's are preserved. The new ladd_table.npz covers all 1158 posts with this
+additional normalization; the original date-slice table remains unchanged.
+
+The frozen expanded key has 538 word forms, 531 unanimous across its fitted pairs.
+Examples include s'=the, ladd=of, slaemler=grammar, deakslers=teachers,
+raedd=in, idda=is and gruk=book. Several function words have alternatives:
+id maps predominantly to and but also with; aeon maps mostly to a/an. Those
+alternatives are displayed rather than silently forced to one English word.
+
+all_ladd_partial_readings.json and .txt apply this key to all 89 Ladd-labeled
+posts:42 in 2009, 38 in 2010 and 9 in 2011. The 11 fitted posts are marked. Their counts
+of recognizable tokens are not a count of fully translated posts. Other words
+remain in square brackets; ambiguous mappings are in curly braces.
+
+Image work
+
+all_2009_2011_media_inventory.json records 2259 article-body image tags across 933
+of the 1158 posts. These are asset counts, not counts of encoded text pages.
+Book covers, illustrations, repeated images and text pages are mixed together.
+
+All 82 dated-2009 image references were attempted.81 publicimages downloaded and
+received English tesseract OCR; one is a broken non-network reference and is
+recorded as unsupported. The script now explicitly refuses non-HTTP(S) paths.
+all_2009_images/manifest.json preserves exact URLs, SHA256 and local paths, while
+ocr_index.txt preserves the OCR output. OCR quality varies greatly and should
+not be mistaken for a reliable transcription of stylized text.
+
+The first seven image posts were also visually inspected. They include an
+invented-script cover, cursive Latin-script text, green typeset Latin-script
+text, an Arabic-script page, a mixed Cyrillic/Latin poem, a titlepage with
+Spanish handwritten underlay, and a decorated cover. These remain unresolved
+as translations; early_image_visual_notes.json records what is actually seen.
+Only eng and osd tesseract languages were installed. No language packs or models
+were installed. The licensed Williams/Voices PDF pages and Lunt preface were
+rendered and visually checked using the PDF skill.
+
+Cover-only and bibliographic leads remain in cover_and_bibliographic_leads.json
+and must not be merged into the checked-source registry as decoded posts.
+Particularly useful leads include Dimitrov's Thracian book, Thomson/Martinet's
+Practical English Grammar, Hansdah/Murmu's Santali report, the Oscan/Umbrian
+discussion preserving its named inscriptions, and the Dime grammar citations.
+
+Dates refer to the publication metadata in the archive fetched 1 November 2026.
+Linked images were fetched during this continuation, with their current bytes
+hashed separately. No historical claim about unchanged images is implied.
+
+All writes stay within inventory_leads/. Raw archives, old experiments, existing
+models, services and jobs were not modified. No inference or paid API calls ran.

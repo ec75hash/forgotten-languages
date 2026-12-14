@@ -1,0 +1,69 @@
+S'art ladd lánslóaslà
+2009-12-03
+https://forgottenlanguages-full.forgottenlanguages.org/2009/12/s-ladd-lansloasla.html
+Labels: Ladd cryptolect
+
+ORIGINAL EXTRACTED TEXT
+S'art ladd lánslóaslà
+Wès gruk idda éalat nnwérslal. Ydèd s'gadar ladd 1615 iz wésslíègwís s'oranslàewúk súlàs dí jìréktat yèdè s'lánslóaslà ladd Drizza raz s'dilé.
+Adailáblà raedd PDF fdem www.zineb.webs.com issa jìwé lomgwír 100456.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 24 / 41
+Provenance: inventory_leads/all_ladd_partial_readings.json
+the art of language
+this book is really [nnwérslal] . [Ydèd] the [gadar] of [1615] it [wésslíègwís] the [oranslàewúk] [súlàs] to [jìréktat] [yèdè] the language of [Drizza] at the time .
+available in [PDF] from [www] . [zineb] . [webs] . [com] as [jìwé] number [100456] .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+No nonzero off-label trial reading recorded.
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 21,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/s-ladd-lansloasla.html",
+      "title": "S'art ladd lánslóaslà",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEih3dU_LeN_O6vb-csRppExXOZPcNjvXZk5suqDlLnJrbUI18mxCnqUclmL_z1V1bn-ruXMcTw0n-mxhAZCarR9wOI60qwP7Pq0box-u0f6A483pOlxPPA7VGIICrpzyMcHLPhi-7C7Nw/s320/art_of_language_cover.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEih3dU_LeN_O6vb-csRppExXOZPcNjvXZk5suqDlLnJrbUI18mxCnqUclmL_z1V1bn-ruXMcTw0n-mxhAZCarR9wOI60qwP7Pq0box-u0f6A483pOlxPPA7VGIICrpzyMcHLPhi-7C7Nw/s1600-h/art_of_language_cover.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEih3dU_LeN_O6vb-csRppExXOZPcNjvXZk5suqDlLnJrbUI18mxCnqUclmL_z1V1bn-ruXMcTw0n-mxhAZCarR9wOI60qwP7Pq0box-u0f6A483pOlxPPA7VGIICrpzyMcHLPhi-7C7Nw/s1600-h/art_of_language_cover.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_img/APIUysjyG04xZchrsFkxkj-edGMrGBLw5iFVJRHkBwttmXtjkPHQbmbkjYP-5yTVWCzFdN91RgI2d1rHeE4=s1600",
+      "path": "inventory_leads/all_2009_images/21_00.jpg",
+      "sha256": "a6bbcd02a276fe8ac65042b07e2aec7ccec9750cede391c0ed1a51e2f7836530",
+      "bytes": 41239,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/21_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": true,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEih3dU_LeN_O6vb-csRppExXOZPcNjvXZk5suqDlLnJrbUI18mxCnqUclmL_z1V1bn-ruXMcTw0n-mxhAZCarR9wOI60qwP7Pq0box-u0f6A483pOlxPPA7VGIICrpzyMcHLPhi-7C7Nw/s320/art_of_language_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEih3dU_LeN_O6vb-csRppExXOZPcNjvXZk5suqDlLnJrbUI18mxCnqUclmL_z1V1bn-ruXMcTw0n-mxhAZCarR9wOI60qwP7Pq0box-u0f6A483pOlxPPA7VGIICrpzyMcHLPhi-7C7Nw/s1600-h/art_of_language_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

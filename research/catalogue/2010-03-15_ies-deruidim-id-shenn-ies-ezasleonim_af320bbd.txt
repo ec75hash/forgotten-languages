@@ -1,0 +1,88 @@
+Iès Deruidim id Shenn Iès ézasleonim
+2010-03-15
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/ies-deruidim-id-shenn-ies-ezasleonim.html
+Labels: Celtic languages, Deruidim, Old Welsh, Religion
+
+ORIGINAL EXTRACTED TEXT
+Iès Deruidim id Shenn Iès ézasleonim 
+Y klùw lùding ladd Yls lòreslisdíèk ekes. S'Yls raen aeon géat addandéslà odder s'Iès raedd s'émàdèd mássossleon ladd aeon zadèedìé dèrléd Deruiwèkal. Dey asslólé dí klùw wo s'Deruidim yé, id wat dey déugslt, ifeshi kerdéin weridings konddearng s'sokét inwùrledion. S'Iès wi lùt edden lòredènd dí merg slók klùwlàdslà ladd deir Deruidim. S'Yls, deéwùé, záok wiwn and maty umán deir inslólár luigslweurs, id eidulé demsolddes fudd wíing s'slolà slókkesslors ladd aeon lòoplà wo yé unwér terue Deruiwèkal dèaking, id woso teranslètdèd ékords éddeal doso mysdèèeim:
+the Goidelic Celts appear to have accepted Druidism, but there is no evidence that it ever was the religion of any Brythonic people. The northwest of Wales, and a great portion of the south of it, had always been in the possession of a Goidelic people, whose nearest kinsmen were the Goidels of Ireland.
+S'éjedal ladd s'ankient wòid, raedd s'orslálúbadion kallàd Deruidim ladd Mántylòridd, slajeng lémwírs raedd oder lórts ladd Ylàs, wét kláilèng aeon wòr lárslàr lomwír ladd adsleénts raedd Aléèka, raenid sledden lié lòrolèlunke dí Deruiwèkal záé. S'wòkt laedis s'ládè slemplà-lènwéd wét làarlud Arkderuid, Myfyr Lirslánwg, aeon máet id aeon skolár, afdèr dirdi adarim lòreaking ladd Kèsdialúty, màbzakat lòrokláilèng s'kéed ladd slis sleaden wùéwòders, raenid lìdìelat sdértlàd leny dougsltslal lènds. S'weridèr kan afwúrm, ferom lòrslolìl klùwlàdslà ladd Myfyr, dat sle ys lù lòredènwér, wét aeon abslozàdè wízaedder raedd s'dèluts sle déugslt; idda iz lùt deéwùé slórlòrisleng dat sdìwénts laedis andsumázágy anvar inkié indí dis éjedal.
+Wét Rslys raedd Keldik Beridéin assorts dat "de sloiwézak Kelts aplòar dí raen akkepdèd Deruiwèsm, wét deé idda lù ejewénke dat iz edder ys s'ézasleon ladd merg Berydolúk lòoplà." Asláin, s'lùrdyst ladd Ylàs, id aeon géat márdion laedis s'sloud laedis iz, slad alyys wíen raedd s'mássossleon ladd aeon sloiwézak lòoplà, woso luaést jínslén yé s' sloiwéls ladd slaagid Iéls.
+De Berydolúk Kelts, wo yé máatdeists ladd s'Arshin tylò; s'lùn-Keldik lìdiddes yé unwér s'syy laedis Deruiwèsm; id s'sloiwézak Keltim, wétudèes laedis aeon ézasleon wik komwìlud máatdeism and Deruiwèsm. Sle sláys s'nurid Kymry "lééat léant wulzáw kounterylén"; dougsl, issa sle addsle, "De Kymry lòoplà wéddezálòd aeon zadèedìé ladd deir own, wèfwuèng ferom dat ladd s' oder Berydolúk komlílúdies."
+Sle lejis Karzaslà s'kentere laedis deir infzàenke wíwùé kolèng wiwn indí Ylàs. 
+Iès Deruidim id Shenn Iès ézasleonim - FL 199-2010/Der. l. 554 am PDF - 2010
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 21 / 335
+Trial reading: keys/off_label/readings/Dwryne_af320bbd7e63b9c401ec.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 14 / 335
+Trial reading: keys/off_label/readings/Niriden_af320bbd7e63b9c401ec.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 11 / 335
+Trial reading: keys/off_label/readings/Dediaalif_af320bbd7e63b9c401ec.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVEa1qWAhTE0hC2hnUUxGtZnBEaL4yWkqEpzJLJtQKXyukt0pgUjmySXylF97vZMF669VxgRdLfPccCatZ1oOtjcsHKyhVAozMKCWD8IKMQbq82YJNkx8c2RETI8NJg1F6tgUh9N-FNEHJ/?imgmax=800", "alt": "iesderuidim_cover", "title": "iesderuidim_cover", "width": "252", "height": "345", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiznkOOabpROh7L5B4IOusmcvcfSgxY4lTvdhQnfIRw7_y2kefRFL8G8SrL9bqbtgI1vOZLOFO-BRp_Cy-1pHKR9UJg-Onm1KAIKh5MurYYEXni43-c0KH8-OcTRctwQPJLNn6Ga8Awkw/s1600-h/iesderuidim_cover%5B3%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Bible, King James Version, Complete", "source_url": "https://www.gutenberg.org/ebooks/30", "mode": "of", "aligned_word_pairs": 62, "consistency": 0.3462, "known_test_tokens": 7, "correct_known_test": 1, "evidence_file": "bulk/evidence/aeccdc0abbeff50fb0d8f755.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Bible, King James Version, Complete", "source_url": "https://www.gutenberg.org/ebooks/30", "mode": "ofhy", "aligned_word_pairs": 62, "consistency": 0.3462, "known_test_tokens": 7, "correct_known_test": 1, "evidence_file": "bulk/evidence/ce4ca44b6627b5ccdf27e6f7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Bible, King James version, Book 40: Matthew", "source_url": "https://www.gutenberg.org/ebooks/8040", "mode": "of", "aligned_word_pairs": 62, "consistency": 0.3462, "known_test_tokens": 7, "correct_known_test": 1, "evidence_file": "bulk/evidence/6a71253110b490190fc1295b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:8040", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Bible, King James version, Book 40: Matthew", "source_url": "https://www.gutenberg.org/ebooks/8040", "mode": "ofhy", "aligned_word_pairs": 62, "consistency": 0.3462, "known_test_tokens": 7, "correct_known_test": 1, "evidence_file": "bulk/evidence/d09e8653b9af4ad686db2280.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:8040", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Bible, King James Version, Complete Contents", "source_url": "https://www.gutenberg.org/ebooks/7999", "mode": "of", "aligned_word_pairs": 62, "consistency": 0.3462, "known_test_tokens": 7, "correct_known_test": 1, "evidence_file": "bulk/evidence/35a60655f55341591966dfac.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7999", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Bible, King James Version, Complete Contents", "source_url": "https://www.gutenberg.org/ebooks/7999", "mode": "ofhy", "aligned_word_pairs": 62, "consistency": 0.3462, "known_test_tokens": 7, "correct_known_test": 1, "evidence_file": "bulk/evidence/47873bf3cd9aec984add23d0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7999", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "How to Camp Out", "source_url": "https://www.gutenberg.org/ebooks/17575", "mode": "omit_a_an:raw", "aligned_word_pairs": 73, "consistency": 0.3667, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/54bd55995a23123701f916d0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:17575", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "How to Camp Out", "source_url": "https://www.gutenberg.org/ebooks/17575", "mode": "omit_a_an:hy", "aligned_word_pairs": 73, "consistency": 0.3667, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/52a6a0e321c725ed2688096f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:17575", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Grace Darling, Heroine of the Farne Islands", "source_url": "https://www.gutenberg.org/ebooks/23295", "mode": "omit_a_an:hy", "aligned_word_pairs": 59, "consistency": 0.375, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/30bcd041bf15fa3c233677f9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23295", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A greater than Napoleon", "source_url": "https://www.gutenberg.org/ebooks/77699", "mode": "raw", "aligned_word_pairs": 59, "consistency": 0.4286, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/089a75ac1fbe181d4b7eb628.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77699", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A greater than Napoleon", "source_url": "https://www.gutenberg.org/ebooks/77699", "mode": "of", "aligned_word_pairs": 59, "consistency": 0.4286, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/23097e50cc20378e00261c76.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77699", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "John Ames, Native Commissioner: A Romance of the Matabele Rising", "source_url": "https://www.gutenberg.org/ebooks/32926", "mode": "omit_a_an:hy", "aligned_word_pairs": 55, "consistency": 0.3333, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/a4ff437823a64514441c6365.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:32926", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Our Churches and Chapels: Their Parsons, Priests, & Congregations Being a Critical and Historical Account of Every Place of Worship in Preston", "source_url": "https://www.gutenberg.org/ebooks/10479", "mode": "of", "aligned_word_pairs": 54, "consistency": 0.3, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/a51641b5d9da35ada6f31d01.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10479", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A greater than Napoleon", "source_url": "https://www.gutenberg.org/ebooks/77699", "mode": "omit_a_an:raw", "aligned_word_pairs": 54, "consistency": 0.45, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/9b6b2f47f622d22e8219a109.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77699", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Don Quixote", "source_url": "https://www.gutenberg.org/ebooks/996", "mode": "raw", "aligned_word_pairs": 53, "consistency": 0.3913, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/3c0452c69abcdd2afe3d1795.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:996", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The History of Don Quixote, Volume 2, Part 19", "source_url": "https://www.gutenberg.org/ebooks/5922", "mode": "raw", "aligned_word_pairs": 53, "consistency": 0.3913, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/b10bfac1f3d1083d9f4de323.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5922", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The History of Don Quixote, Volume 2, Complete", "source_url": "https://www.gutenberg.org/ebooks/5946", "mode": "raw", "aligned_word_pairs": 53, "consistency": 0.3913, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/22933a9603f029eb0d9000d2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5946", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Don Quixote", "source_url": "https://www.gutenberg.org/ebooks/996", "mode": "hy", "aligned_word_pairs": 50, "consistency": 0.3684, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/ecebde3887592013f124a049.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:996", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The History of Don Quixote, Volume 2, Part 19", "source_url": "https://www.gutenberg.org/ebooks/5922", "mode": "hy", "aligned_word_pairs": 50, "consistency": 0.3684, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/6ba4e6cad767778fc5f2aa51.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5922", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The History of Don Quixote, Volume 2, Complete", "source_url": "https://www.gutenberg.org/ebooks/5946", "mode": "hy", "aligned_word_pairs": 50, "consistency": 0.3684, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/7a9958b32510c98e7fdf5fd6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5946", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Hymns and Spiritual Songs", "source_url": "https://www.gutenberg.org/ebooks/13341", "mode": "raw", "aligned_word_pairs": 50, "consistency": 0.5263, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/b945c9fb01ace0d1d836f804.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:13341", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Hymns and Spiritual Songs", "source_url": "https://www.gutenberg.org/ebooks/13341", "mode": "hy", "aligned_word_pairs": 50, "consistency": 0.5263, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/57c2440f1f888773f41be2cd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:13341", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The journal of prison discipline and philanthropy (New series, No. 57), March, 1918", "source_url": "https://www.gutenberg.org/ebooks/71563", "mode": "of", "aligned_word_pairs": 50, "consistency": 0.3125, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/09391f7e9a38d0ca0cf9ddc1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71563", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The journal of prison discipline and philanthropy (New series, No. 57), March, 1918", "source_url": "https://www.gutenberg.org/ebooks/71563", "mode": "ofhy", "aligned_word_pairs": 50, "consistency": 0.3125, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/6b65ad4963f935167b6dcd36.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71563", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Illustrations of political economy, Volume 1 (of 9)", "source_url": "https://www.gutenberg.org/ebooks/70716", "mode": "raw", "aligned_word_pairs": 48, "consistency": 0.4667, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/f9397a959ecd039ef9aff045.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70716", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Illustrations of political economy, Volume 1 (of 9)", "source_url": "https://www.gutenberg.org/ebooks/70716", "mode": "hy", "aligned_word_pairs": 48, "consistency": 0.4667, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/8bcee061f8332f75075c9bc2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70716", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The journal of George Fox, vol. 1 of 2", "source_url": "https://www.gutenberg.org/ebooks/75559", "mode": "of", "aligned_word_pairs": 48, "consistency": 0.4444, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/5d87a79fe2c3da1338510c12.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75559", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The journal of George Fox, vol. 1 of 2", "source_url": "https://www.gutenberg.org/ebooks/75559", "mode": "ofhy", "aligned_word_pairs": 48, "consistency": 0.4444, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/ab737a5dd2bf8772d33ed65a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75559", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Rustlers' roost", "source_url": "https://www.gutenberg.org/ebooks/78402", "mode": "of", "aligned_word_pairs": 46, "consistency": 0.375, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/b16cab7b44e0b63c80084eb9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78402", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Rustlers' roost", "source_url": "https://www.gutenberg.org/ebooks/78402", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.375, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/b116cce2e84019faa3e27964.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78402", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

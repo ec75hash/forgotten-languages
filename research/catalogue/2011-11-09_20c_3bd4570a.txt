@@ -1,0 +1,68 @@
+20c
+2011-11-09
+https://forgottenlanguages-full.forgottenlanguages.org/2011/11/20c.html
+Labels: Alashi, Dediaalif
+
+ORIGINAL EXTRACTED TEXT
+Gwidiahin setein tailit shuish'ai feah Deduishyl Sidwiah Mrediel Belnady, faseim shuayne'ait merelyr nerernesh widath feah Shidwuahit ElemrediryrBelnady gwidiahin dweyinah taleitit wias. Faseim yaahis liylit gweilish widath yaahis sekaishim yirilil heyvjekd gwidiahin duisth gwidiahin yirilil wark, difiyl nudais gady liylit fitin widath yirilil yereahish shuish'ai feah taleitit dweth yudu'ain aeikhangh. Dunuahis faseim weit shefiylin yirilil meykh, gwidiahin nawis widath saitim fatiylis dweyinah saahah keleiner argei, shuish'ai feah nelidoraeyn shuish'ai teylin belnady widath feah kaseit gweshaish rady--as Elemrediryr Belnady saahim feah aynuyeish'ai shudwayl'ai widath feah Belnady shuish'ai Maneriel, Belnad, Gwaimis yudu'ain Kish Mredielodyr yudu'ain Elore, kis feah nukais keaseyn ayneishin feah bonaa yaahis widath feah yithth keash. 
+Feah yithth keaseyn inne yudweahah widath delishil meyhok, dunuahis tuit inne fefisin hkieldy, melagody, yudu'ain hirmraody, gwidiahin duish feah nukais keaseyn shunisit seyl bird, yudu'ain gwidiahin duish seyl bnehreki areyn nekdyhiras.
+ Tikeimyl inne aynainth dwuluin fakainis "kranekdang elankh" shuish'ai haeyel-kragodora; redodyr hdiddy, edek, waishim feah aynaye'ai feilis belnady, fefisin rarmeyn shuish'ai fedwuis suinah inddianesh denean, soeyn yaahis suinah govang widath feah neiger duylim sha'aim "neish waishim feah elandy" dweyinah ni'ai'ai nuylin tit feah brakdyhdy shuish'ai Evaeleydora, yudu'ain dweyinah ni'ai'ai gwereishth widath feah sushe'ain sudwaylis shuish'ai feah "eleibeyn shuish'ai elore" waishim taylyl yudu'ain kanggam.
+Feah dwinaitin kanggameyn shuish'ai Elemredieleyn inne reyelelyr nekagnozesh kikaylyl gwaleisit ukkeyeldohdh, yudu'ain feah dyaderok wrodangeyn inne fuyeilil shuish'ai deis shuish'ai ddem. Feah neigereyn shuish'ai Veyelwer'eyn "Hnarao" yudu'ain keish'ai aieldy dareitil dwimil feah redodody anhivodang teylin belnady shuish'ai elore. 
+Bihhang ayneishin dwaimah feah Dwinaitin Mrediel Dweyaish widath feah Dwinaitin Hborodeyiel Belnae, fish hhielel faseim hias? Dwithyl sha'aim faseim aynufeylil teylin hoger hdiddy shuish'ai Veang, Elori yudu'ain Mang, widath mangeyn fakainis dwilit eyniveli widath grihb yudu'ain laishis feah hoger heyvgovohoraeyn shuish'ai feah Dweyaish shuish'ai Kish Mang? Feah tuliahin areyn armbahhovele. Faseim sha'aim shadwuisish siseisish gwidiahin feah dishaitit taleitit aermh. Dwithyl weit Nuylin gwuleisish gdykrovesh widath dweyinah wuilis vars velang--haw heygir, widath dweyinah wuilis duylim duylish suishil aihdesh dagwiylah hwed--haw hirmraas, widath nain vars geir? Gwaleisit kis faseim sha'aim shefiylin areyn kis feah Deduishyl Sidwiah Belnady shuish'ai feah Dwinaitin Hborodeyiel Dweyaish (eikh Sidwiah Dweyaish hivang ardeyn deduishyl heyv-govohorah) kambrohi Veangeyn bahdyhang Elore, Fele'aiah yudu'ain Shirailit fakainis gwainin sasheilim kis shuish'ai Wuilis shuish'ai aa-giyr fakainis feah elidder areyn sasheilim feah eirs-warm, rigwail'ai seah kukeishim fefisin rarmeyn shuish'ai Suim seah Midder. 
+Feah Elori shuish'ai teylin Veangeyn dwuit gwainin arnahkregeyn ueyrh, kis faseim knanad kukeishim aynaish shuish'ai feah gedioeleyn shuish'ai feah hime; seyl mangeyn dwuit gwainin arnahkresh ueyrh, kis widath aynisah faseim hkirkelyr shalaimil widath "sank," yudu'ain setein mrediel brakdyhdy shalaimil ragweishim inkan widath sait brakdyhdy; feah Nuish shuish'ai duish seyl rarmeyn inne kambahesh areyn shuish'ai feah hogehd Belnady shuish'ai Midder, nias, ta'aish inne kukeishim hiosh widath gwuleisish "kelasesh gwidiahin Tugwaylim Rergas."
+Fish weit gwuleisish hiosh shuish'ai sudinish Veangh?
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+The Kybalion; original kind: checked; original source id: kybalion
+Original evidence: {"wp": 396, "c": 0.941, "sh": 0.88, "n": null}
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Dediaalif; known tokens 445 / 451
+Provenance: keys/Dediaalif/readings.json
+Reading file: keys/Dediaalif/2011_11_20c_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 1 / 451
+Trial reading: keys/off_label/readings/Niriden_3bd4570a8da87e48b984.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Project Gutenberg 14209", "source_url": "https://www.gutenberg.org/cache/epub/14209/pg14209.txt", "mode": "raw", "aligned_word_pairs": 396, "consistency": 0.941, "known_test_tokens": 79, "correct_known_test": 79, "evidence_file": "evidence/2009308bf99f7c1d9f1936aa.json", "candidate_file": "ranked_candidates.json", "record_id": "e034a4fa2ff9f5ba8e4b255f", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Project Gutenberg 14209", "source_url": "https://www.gutenberg.org/cache/epub/14209/pg14209.txt", "mode": "of", "aligned_word_pairs": 50, "consistency": 0.963, "known_test_tokens": 13, "correct_known_test": 13, "evidence_file": "evidence/33288997cfe8f7e7072758f3.json", "candidate_file": "ranked_candidates.json", "record_id": "e034a4fa2ff9f5ba8e4b255f", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Project Gutenberg 14209", "source_url": "https://www.gutenberg.org/cache/epub/14209/pg14209.txt", "mode": "hy", "aligned_word_pairs": 340, "consistency": 0.9381, "known_test_tokens": 66, "correct_known_test": 66, "evidence_file": "evidence/b824dd1b121f1b5830539cc7.json", "candidate_file": "ranked_candidates.json", "record_id": "e034a4fa2ff9f5ba8e4b255f", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Project Gutenberg 14209", "source_url": "https://www.gutenberg.org/cache/epub/14209/pg14209.txt", "mode": "ofhy", "aligned_word_pairs": 61, "consistency": 0.9333, "known_test_tokens": 14, "correct_known_test": 14, "evidence_file": "evidence/53743b00b17aa32282b55fca.json", "candidate_file": "ranked_candidates.json", "record_id": "e034a4fa2ff9f5ba8e4b255f", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Kybalion A Study of The Hermetic Philosophy of Ancient Egypt and Greece", "source_url": "https://www.gutenberg.org/ebooks/14209", "mode": "omit_a_an:raw", "aligned_word_pairs": 315, "consistency": 0.9358, "known_test_tokens": 82, "correct_known_test": 82, "evidence_file": "bulk/evidence/370ecc9c80299ad36c5c395c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14209", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Kybalion A Study of The Hermetic Philosophy of Ancient Egypt and Greece", "source_url": "https://www.gutenberg.org/ebooks/14209", "mode": "raw", "aligned_word_pairs": 396, "consistency": 0.941, "known_test_tokens": 79, "correct_known_test": 79, "evidence_file": "bulk/evidence/f2766469d865df6ff346be61.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14209", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Kybalion A Study of The Hermetic Philosophy of Ancient Egypt and Greece", "source_url": "https://www.gutenberg.org/ebooks/14209", "mode": "hy", "aligned_word_pairs": 340, "consistency": 0.9381, "known_test_tokens": 66, "correct_known_test": 66, "evidence_file": "bulk/evidence/4c5023e122cf63344c403675.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14209", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Kybalion A Study of The Hermetic Philosophy of Ancient Egypt and Greece", "source_url": "https://www.gutenberg.org/ebooks/14209", "mode": "omit_a_an:hy", "aligned_word_pairs": 255, "consistency": 0.936, "known_test_tokens": 53, "correct_known_test": 53, "evidence_file": "bulk/evidence/48d57d99582cf2dc5bba6c57.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14209", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Kybalion A Study of The Hermetic Philosophy of Ancient Egypt and Greece", "source_url": "https://www.gutenberg.org/ebooks/14209", "mode": "ofhy", "aligned_word_pairs": 61, "consistency": 0.9333, "known_test_tokens": 14, "correct_known_test": 14, "evidence_file": "bulk/evidence/a4dad80b06c9a3344065d04f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14209", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Kybalion A Study of The Hermetic Philosophy of Ancient Egypt and Greece", "source_url": "https://www.gutenberg.org/ebooks/14209", "mode": "of", "aligned_word_pairs": 50, "consistency": 0.963, "known_test_tokens": 13, "correct_known_test": 13, "evidence_file": "bulk/evidence/29b168f3c7956426fecdf587.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14209", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Age of Big Business: A Chronicle of the Captains of Industry", "source_url": "https://www.gutenberg.org/ebooks/3037", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/4de43c180cf81d7d268939aa.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3037", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The family at Misrule", "source_url": "https://www.gutenberg.org/ebooks/70506", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/a3445100a6c211e6783e9397.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70506", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The family at Misrule", "source_url": "https://www.gutenberg.org/ebooks/70506", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/ff692414a59adce62bc03d4d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70506", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Project Gutenberg 14209", "source_url": "https://www.gutenberg.org/cache/epub/14209/pg14209.txt", "mode": "raw", "aligned_word_pairs": 396, "consistency": 0.941, "known_test_tokens": 79, "correct_known_test": 79, "evidence_file": "ladd_cache/evidence/2009308bf99f7c1d9f1936aa.json", "candidate_file": "ladd_cache/candidates.json", "record_id": "e034a4fa2ff9f5ba8e4b255f", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Project Gutenberg 14209", "source_url": "https://www.gutenberg.org/cache/epub/14209/pg14209.txt", "mode": "of", "aligned_word_pairs": 50, "consistency": 0.963, "known_test_tokens": 13, "correct_known_test": 13, "evidence_file": "ladd_cache/evidence/33288997cfe8f7e7072758f3.json", "candidate_file": "ladd_cache/candidates.json", "record_id": "e034a4fa2ff9f5ba8e4b255f", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Project Gutenberg 14209", "source_url": "https://www.gutenberg.org/cache/epub/14209/pg14209.txt", "mode": "hy", "aligned_word_pairs": 340, "consistency": 0.9381, "known_test_tokens": 66, "correct_known_test": 66, "evidence_file": "ladd_cache/evidence/b824dd1b121f1b5830539cc7.json", "candidate_file": "ladd_cache/candidates.json", "record_id": "e034a4fa2ff9f5ba8e4b255f", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Project Gutenberg 14209", "source_url": "https://www.gutenberg.org/cache/epub/14209/pg14209.txt", "mode": "ofhy", "aligned_word_pairs": 61, "consistency": 0.9333, "known_test_tokens": 14, "correct_known_test": 14, "evidence_file": "ladd_cache/evidence/53743b00b17aa32282b55fca.json", "candidate_file": "ladd_cache/candidates.json", "record_id": "e034a4fa2ff9f5ba8e4b255f", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

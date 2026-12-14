@@ -1,0 +1,63 @@
+Superlanguages
+2010-06-01
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/superlanguages.html
+Labels: 
+
+ORIGINAL EXTRACTED TEXT
+Yt idda aeon delòrlánslóaslà id slow anes iz wèffr fdem s'yrént gwíéed ladd iléiwéléndédion dèklùzáslees? Aeon iwéabasòd delòrlánslóaslà lòdejewés jìndèdel odder savo aslòkts ladd élòésòndédion id ekseydion. Aeon delòrlánslóaslà gwèn gwí eksdènwéd sem luw fadìés yt leslí iz reven ysea dí élòésònt jìnslípts fdem s'alòiwègwèdion yt aeon ysdílér siud unwérsdénd. 
+Wésò luw jìnslípts gwèn gwí sslidded indí s'eksisding fadìés ladd aeon delòrlánslóaslà vaj ley gwí slípt sòlóedè (as aeon wèffént aslòkt sha eksaléiwé). 
+Eksisding ekseydion légwèlúsms raedd s'delòrlánslóaslà gwèn gwí gwènslàd dí éláfkt s'lueds ladd eak luw alòiwègwèdion. Eak luw fadìé yt idda adwéd dí aeon delòrlánslóaslà raenid aeon wésslíèpdion ladd slow iz sòuld 
+ekseydè id slow iz indèslàedès sem owér fadìés (yé yt idda aplòdelòèadè): 
+Aeon delòrlánslóaslà líst lòdejewé delòr-fadìés yt adwééss: usùgwìbatigt; ekslòéssóddeluss; eksdènsógwìbaty. Raedd orwér sha aeon lánslóaslà dí gwí raz savo usòslal iz líst léan sòléwèng. Léalúng idda aeon wèfwúylt wèng dí slàesp sónslí raedd orwér dí délk agwet iz raz savo iz idda luslíssùry dí usò lánslóaslà ank izsòlf intulddes aeon uesdion ladd léalúng. Sloydder, iz idda mássóblà dí sòt anwn sòlé gwídead slàdeund-súlàs yt gwèn gwí usòd dí esdébbas aeon gansók felénurk. Aeonid ladd all, aeon lánslóaslà raenid aeon syndéks ank jìlés raedd tnu láwòtuurs: jìnslíédè id absdèekt. 
+Jìnslíédè syndéks idda slow ud éad vaj yèdè aeon lánslóaslà, iz dènd dí gwí slulenslíndèèk. Delòrlánslóaslàs wéal sem aeon slàéat wéal ladd sdèsúkdìéd ydé. Slow idda s'inwùrledion dí gwí lelìslàd? Liwél wéddezálòrs lued aeon yy ladd indèekding sem s'inwùrledion raedd aeon láfksiblà yy. Wéy sòuld gwí ablà dí záok raz s'ydé raedd aeon daèety ladd yys, sbajíng iz sud id lòésònding iz issa aplòdelòèadè:
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 26 / 268
+Trial reading: keys/off_label/readings/Dwryne_63cd19209300077cb946.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 8 / 268
+Trial reading: keys/off_label/readings/Dediaalif_63cd19209300077cb946.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 6 / 268
+Trial reading: keys/off_label/readings/Niriden_63cd19209300077cb946.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 7,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbkK4ctOJZ38qTY28zYoFA2tPv66AwarOu9n4R16zP9X6cSLcQM0ss0vtMBb_icGRWwfH1BuTRxBA2HNH7YfB8e8DF4VWjrh1d_a4JtmrR5rYeM1E2-ZvPr82qKt9BYDcTbOuFNjf1aZb-/?imgmax=800", "alt": "", "title": "", "width": "249", "height": "327", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLpZUjTCymj89HaIz4-G243Ta3D8rmXQvgaA03r2koFHdFAwKUkTlwsyj5cEgcheDYzN11Ek3cTVrriZaqaZtpZ9gDdY3JNImMVBW_Wj-DiQB86QBg9P3xjQkjNnawFrwwEwv7Mq8vMsfe/s1600-h/superlanguages2_cover%5B3%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifltPzdhI2fohdm6jso5rLbORLMjttjwCdZLNYXRNq4Gj38jJQqNPYkzJ1ie4VvhB4rk-EuSFyfgjvFtTvJq_FcD-kOfPMjivbs9CYsV_a-XZ4xFT1oBeDANtBPjqSfHBqTSp8AdNzwqA/?imgmax=800", "alt": "slav_resplandordifuso", "title": "slav_resplandordifuso", "width": "189", "height": "244", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiqLmnpnhP_xK2ZjavziaRSmLyst58xxVhR38FlZsp80BASLMZ1ddzOcYjAx8ZswxD8Y3WiUz_dAlrDaqI45WeXU-K7ZIjpDgn3nWd_Cex37bjJKBz_-YbmSWCgQJpAhJKRnbuxyVRresl/s1600-h/slav_resplandordifuso%5B2%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKwREkIfEVB01aA5pptcItJZjvuZ9NkbIvJHBRY0TPymRYs9MP_rP9ftzpUUaWR5sIfC-8i_HMLq5DPAQ7T1mgLm7wPgFZ5OMZNpXizVqO_j-XgD03iu2105d3b4xLKlIcpQVepu3HP4E/?imgmax=800", "alt": "slav_sortingtiles", "title": "slav_sortingtiles", "width": "189", "height": "244", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgI_6w-Cs8YXCUW7JznKzeUx4fed9lgnWEidCuGLfw1s_AVpB38NC34V8-zB2-MqUe_LHyMzp3cx83ElL0hwi1Xst_QMisFrJAlTFjWff8JG8Jx1hYxUI7omVfPG_AUrwbN2AYCBeuXMro/s1600-h/slav_sortingtiles%5B2%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8tt_I-s0cRUmY3fK75SCCmsi35y00kttC1M7J0dIZLAeUchBGo-K74txiRNM0toV2VILKGMvvs4isaqIjV2jSePDJP6iGuNeYME-v53sY2mr8_aVW9L_NZ18xuHNbP6LbixFYkYEFbe0/?imgmax=800", "alt": "slav_texturevidriera", "title": "slav_texturevidriera", "width": "311", "height": "398", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi37LQg7jGsKMNd8gYTVLL8UvNcJYXxBgIB8qayqgskJdiyQsfnLnzdYXp3tHfxW2ae7ArAcah87iDguYXCA7ERwycbtylrmAHTzH77hgiLjb4FIJO9BrKW3MN69Upw-wH9lsegP1rJz4o/s1600-h/slav_texturevidriera%5B3%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjp9PJocuNMk_fJJFNrNEJDw5fem-A1icDZH8zppcSPhuuTe8paJZQGUO2uJ8QCuLswJ2Ncu2sbIGrr6l39XnRq0BJfYO4IHigKZ0jQnHvbn0fSD-bPoomdzH8C-6eewv831gZnAuUOPhC2/?imgmax=800", "alt": "slav_toadies_plainmosaic2B", "title": "slav_toadies_plainmosaic2B", "width": "179", "height": "244", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh78fSM8PJLNCT8UMLZblm4ayyZt53klpKUEd6qvLVQIo5FCzJIehmX-m9IOuEtmza0_qvt-zdUjs0jBL7xyMwQrr12nBtG3zVTaJfvZ-JbeGET94uLpar0P-nSm_7QomE_mLtZPJ1Y0bQ/s1600-h/slav_toadies_plainmosaic2B%5B2%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUbrGbF8oIdvQAeCdAfrybUq-NNU9NjJNaRrqyc5CelTC66b6KWa1Ram_pUaAX61uG2vWkg33QjAKEpvusDNgqNwE2NwtQCzy6SPYNgH908MC7WKWTaC77VuxNoJ9A_8cKdjya89F1ILv5/?imgmax=800", "alt": "slav_toadies_plainmosaicblur", "title": "slav_toadies_plainmosaicblur", "width": "189", "height": "244", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZ22BSiHpDVVxp01yiAYWL33piXbjnDqpafgTP61Zj4EoWwOgrSemDv-iijs1xpKm1u5549v4_2beQVT1RUqQqrklPAY-ewJXLb8OIgne2oVJ3i_Cx0QN7oEjCOMOIY9GE0aaMnEiv0F8/s1600-h/slav_toadies_plainmosaicblur%5B2%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhntU53lQ9ujZJ7-kLOyQ4XPQQh2tjQ57gAfANeKVGWLPoFjWNkQVGE4mnPcmDmYi-Ys_FmWhEVc4W8lPNAr6aP7PeSGs1DR8kSmgEcS6ep0HqdoR3vjLnxJggMzsfDk6dzAzAKaosPJCI/?imgmax=800", "alt": "slav_wavylabs_tiles", "title": "slav_wavylabs_tiles", "width": "189", "height": "244", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5L6ms_4UhJczXcl2w-RKXoR4yeUB9ijl__1Is6nSlUAiayafKez1T3qdB0WjEY4t4hs-Fg07O7_g64EIY-RKBoxAMUERPPJifbtp7PtdFpMCa0PegcWlcUzwRMjvsvTuATBrZhEwfzsA/s1600-h/slav_wavylabs_tiles%5B2%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

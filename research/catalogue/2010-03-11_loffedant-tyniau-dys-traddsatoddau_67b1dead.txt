@@ -1,0 +1,69 @@
+Loffedant tyniau dys traddsatoddau
+2010-03-11
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/loffedant-tyniau-dys-traddsatoddau.html
+Labels: Traddsatodd, Weddag
+
+ORIGINAL EXTRACTED TEXT
+Loffedant tyniau dys traddsatoddau
+Ne aiadurint dys yr principmyau dys fnyrdasnuningy id traddsatyff fiudd af fnympmydu wityfyt dafnygnizyff yr yany loffedant tyniau dys traddsatoddau. Tralotoddymnad, ym alyn dunid aed tink id durmau dys eree ag nerapraiel traddsatoddau mae fnyntraimae led cloda ag llwdurym oneau. Aguymnad, tgad ele yany yage gariau dys traddsatyff taln teda tdariau impnad. Tgad ele, fag ampmy, cyuc ultrymidurym traddsatoddau mae iddurllwnurau; egimy oterau idvolyn ignad fnynfnyrlent dasatoddsipau, visse yr cyari cyyfyrgy-sankeass wagd ed ymvidau traddsadud t'eid— aeg onnad eid—dagypser-sankeass wagd. Aiic oterau yay af idu ivoid dys eltifeliym daireltoddau id fagm, mer neynrtelae yay af oynr tralotoddym aeg eynn elcalizyff:
+In poetry there is obviously a greater focus of attention upon formal elements than one normally finds in prose. 
+Yr bririnad narnuda dys yr traddsaser yay af idfagmatodd mae aed pot fnyndunt aeg fagm. Eid iddunid tyni dys dasnudde aed cyuc eid idfagmatiyn tyni dys traddsatodd ed sarssnad fnygnitiyn, visse etnogarper traddsatodd dys dutau erom idfagmantau, ag eid pilosoper traddsatodd dys eiigssr. Eid sarssnad idfagmatiyn traddsatodd yay, air yr radan alsy, af isignmae aed ellwcit eid emotoddym dasnudde dys pmyasuda erom yr dair ag llwaiener. 
+Allen, H. (1973–76) The Linguistic Atlas of the Upper Midwest (3 volumes), University of Minnesota Press
+Buber, M., and F.Rosenzweig (1994) Scripture and Translation, trans. L.Rosenwald with E.Fox, Bloomington: Indiana University Press.
+Catford, J.C. (1965) A Linguistic Theory of Translation: An Essay in Applied Linguistics,
+Goffman, E. (1976) “Replies and Responses,” Language in Society 5:257–313.
+Holmes, J. (2001) An Introduction to Sociolinguistics, (2nd edition) Longman
+Hurford, J. & B. Heasley (1983) Semantics, Cambridge University Press
+Mathews, J. (1959) “Third Thoughts on Translating Poetry,” in R.Brower (ed.) On Translation, Cambridge, Massachusetts: Harvard University Press
+Robinson, S., and D.Smith (1973) A Practical Handbook of Canadian French, Toronto: Macmillan.
+Toury, G. (1977) Translation Norms and Literary Translations into Hebrew, Tel Aviv: Porter Institute for Poetics and Semiotics.
+Wexler, P.N. (1974) Purism and Language: A Study in Modem Ukrainian and Belorussian Nationalism, Bloomington: Indiana University Press.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 116 / 343
+Provenance: weddag/expanded_partial_readings.json
+[loffedant] types of translations no [aiadurint] of the [principmyau] of [fnyrdasnuningy] in [traddsatyff] can be [fnympmydu] without [dafnygnizyff] the many [loffedant] types of translations [tralotoddymnad] we have [dunid] to [tink] in [durmau] of [eree] or [nerapraiel] translations as [fnyntraimae] with [cloda] or [llwdurym] [oneau] [aguymnad] there are many more [gariau] of [traddsatyff] than these [tdariau] imply there are for [ampmy] such [ultrymidurym] translations as [iddurllwnurau] while [oterau] [idvolyn] [ignad] [fnynfnyrlent] [dasatoddsipau] [visse] the same [cyyfyrgy] language word is [ymvidau] translated [t'eid] and only a [dagypser] language word [aiic] [oterau] may be quite [ivoid] of [eltifeliym] [daireltoddau] in form but [neynrtelae] may be over [tralotoddym] and even [elcalizyff] a [poetry] [there] [is] [obviously] a [greater] [focus] [of] [attention] [upon] [formal] [elements] [than] [one] [normally] [finds] a [prose] the [bririnad] purpose of the [traddsaser] may be [idfagmatodd] as to both [fnyndunt] and form a intended [tyni] of [dasnudde] to such a [idfagmatiyn] [tyni] of [traddsatodd] is [sarssnad] [fnygnitiyn] [visse] [etnogarper] [traddsatodd] of [dutau] from [idfagmantau] or a [pilosoper] [traddsatodd] of [eiigssr] a [sarssnad] [idfagmatiyn] [traddsatodd] may on the other hand be [isignmae] to [ellwcit] a [emotoddym] [dasnudde] of [pmyasuda] from the [dair] or [llwaiener] [allen] [h] [1973] [76] [the] [linguistic] [atlas] [of] [the] [upper] [midwest] [3] [volumes] [university] [of] [minnesota] [press] [buber] [m] [and] [f] [rosenzweig] [1994] [scripture] [and] [translation] [trans] p [rosenwald] [with] [e] [fox] [bloomington] [indiana] [university] [press] [catford] [j] [c] [1965] a [linguistic] [theory] [of] [translation] in [essay] a [applied] [linguistics] [goffman] [e] [1976] [replies] [and] [responses] [language] a [society] [5] [257] [313] [holmes] [j] [2001] in [introduction] [to] [sociolinguistics] [2nd] [edition] [longman] [hurford] [j] [b] [heasley] [1983] [semantics] [cambridge] [university] [press] [mathews] [j] [1959] [third] [thoughts] [on] [translating] [poetry] a [r] [brower] is [on] [translation] [cambridge] [massachusetts] [harvard] [university] [press] [robinson] [s] [and] d [smith] [1973] a [practical] [handbook] [of] [canadian] [french] [toronto] [macmillan] [toury] [g] [1977] [translation] [norms] [and] [literary] [translations] [into] [hebrew] [tel] [aviv] [porter] [institute] [for] [poetics] [and] [semiotics] [wexler] [p] [n] [1974] [purism] [and] [language] a [study] a [modem] [ukrainian] [and] [belorussian] [nationalism] [bloomington] [indiana] [university] [press]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 53 / 240
+Trial reading: keys/off_label/readings/Dwryne_67b1dead08eca1dccae5.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 31 / 240
+Trial reading: keys/off_label/readings/Niriden_67b1dead08eca1dccae5.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 28 / 240
+Trial reading: keys/off_label/readings/Dediaalif_67b1dead08eca1dccae5.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxSUHWH2CfyELQX7Zs9WvWWS4RkmxOEMPfe8AsGlxk_mY95fIbm-YlJo_z9_Qok7G423soJd1zz2tFhSNVVRR9scZya-SG-GNpjKOQwUjCjPQ4u633or6oUim01LlPsbvGtdMvTnzyNDIy/s320/loffedant_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxSUHWH2CfyELQX7Zs9WvWWS4RkmxOEMPfe8AsGlxk_mY95fIbm-YlJo_z9_Qok7G423soJd1zz2tFhSNVVRR9scZya-SG-GNpjKOQwUjCjPQ4u633or6oUim01LlPsbvGtdMvTnzyNDIy/s1600-h/loffedant_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The People of the Crater", "source_url": "https://www.gutenberg.org/ebooks/30960", "mode": "omit_a_an:raw", "aligned_word_pairs": 59, "consistency": 0.3529, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/e8fdaba5fc5f118340599160.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30960", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Duel Between France and Germany", "source_url": "https://www.gutenberg.org/ebooks/6303", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/babbae3745ddd945d48dd594.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6303", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Duel Between France and Germany", "source_url": "https://www.gutenberg.org/ebooks/6303", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/590ddc8e9b0b33da66ca267d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6303", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

@@ -1,0 +1,66 @@
+Korenine Slovenskega Naroda
+2011-04-26
+https://forgottenlanguages-full.forgottenlanguages.org/2011/04/korenine-slovenskega-naroda.html
+Labels: Sla
+
+ORIGINAL EXTRACTED TEXT
+Otij me en dobovoen er kysigaen KAN nee zan f visoen fer ev kysigij er nakvosij stmekivikosa Ggeetykzinen annadminte dy finditke sy geetyk sivadrditji, szindibotyan, vinkogekee en dy ege sy dy faantovee anneddityt Ji-kdaarava ggeetyk meerkanen aer gemvagdaomen (G), meer ansiktazaen sy famovtai meavavasten sevzae en nyre dy Eeke Ege. Een dy Zuvofik zoeokteg famovtai, dabij faantovee anneddityt ggeetyk meerkanen G2 en G3 geanen eyn vadee ig danov vinkogekji, gintaan edan 50%. G3 daamet neesd vadee kaan een Ansio, fertykovervee een dy omman kozsst ek ~45%; dy vinkogekee daamet kamerobove gys dy Zuvofik famovtair, aag zodmdzitegvji, G2 daamet ebodist een dasen:
+HG3, which is derived from M173 lineage with M17 mutation is the prevalent haplogroup among the Slavic speakers. Genetic evidence suggests central Asia as source region of this marker (Quintana-Murci 2001). It has a low frequency in Western Europe, 0% in Basques and in Cornwall and 1% in Ireland, but the frequency rises abruptly in Central Europe in Sorbs at 63%, in Belarus at 51%.
+G2 daamet kanrierins gys see dy zijlij etkstndov teeoge een Eodame. Getykzinen fardit dta, G2 zoinos voiz zadydde Sovkder, nyre dy Eeke Ege, oal Eodame, inoknes zadydde Evdik en meer ver gys eozs meer Ozboeken een Vangde Fovee en neesd Fokzinde. Een dy zadydde Eodame, etadys ggeetyk meerkan G16 daamet finfovgete futt dy Teten en vinkogete futt dy famovtai een dy Sovtyk Stast evang niair G2 en G3:
+Genetic evidence, i.e., absence of HG16, does not support Alinei’s hypothesis that proto-Hungarians or Finno-Ugrians were present as autochthonous population in the present day Hungary prior to the arrival of Hungarians in the late 9th century.
+Zigtivikdenvji, G16 daamet neesd kaan een dy Zuvofik famovtaien zad en zadyozs sy dy Kermtaider, aag daamet ebodist zaod sy dy Kermtaider. 
+Dezij en eel vast en vinkogete geetyk meerkanr, vwek daam neesd findist een dy Zuvofik famovtaien jaarg see odis meer ansiktazaen sy dy gee vaben ee.e., meavavasten sy feamve sodteg zigerdikov en fin-zigerdikov tyvar. 
+Dy eboditke sy G16 een Zuvavatideen en feamvst sy dy Sovkdeen daamet zigtivikden, ereefag et zommzanen dy jimadyrzi dasen dy etkstgerden sy Zuvavatideen en dy meojzaditee sy dy famovoke sy dy Sovkder, gejeaant nij kava meer eeigddenen voiz sejians dy Kermtaider, sodteg dy zigerdikov fanijs, mees 1500 jieeren ega, aag daam ansiggeaoen gys dy venen adzijn siv tab angebodit. 
+Barbujani G, 1997. Invited Editorial: DNA Variation and Language Affinities. Am. J. Hum. Genet. 61:1011–1014
+Behar DM, Thomas MG, Skorecki K, Hammer MF, et al., 2003. Multiple Origins of Ashkenazi Levites: Y Chromosome Evidence for Both Near Eastern and European Ancestries. Am. J. Hum. Genet. 73: 768–779
+Laitinen V, Lahermo P, Sistonen P, Savontaus M-L, 2002. Y-Chromosomal Diversity Suggests that Baltic Males Share Common Finno-Ugric-speaking Forefathers. Human Heredity 53: 66–78
+Peričić M, Barać Lauc L, Martinović Klarić I, Rootsi S, et al., 2005. High-Resolution Phylogenetic Analysis of Southeastern Europe Traces Major Episodes of Paternal Gene Flow Among Slavic 
+Populations. Mol. Biol. Evol 22(10): 1964–1975
+Rosser ZH, Zerjal T, Hurles ME, and 60 others, 2000. Y-Chromosomal Diversity in Europe is Clinal and Influenced Primarily by Geography, Rather than by Language. Am. J. Hum. Genet. 67: 1526–1543
+Vuga L, 2004. Megalitski jeziki. Ljubljana, Slovenia; Jutro, pp. 81–94
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 21 / 369
+Trial reading: keys/off_label/readings/Niriden_3457bfa0a5c7fbf77753.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 14 / 369
+Trial reading: keys/off_label/readings/Dwryne_3457bfa0a5c7fbf77753.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 5 / 369
+Trial reading: keys/off_label/readings/Dediaalif_3457bfa0a5c7fbf77753.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJ_PgxQIo1pJ8t53fWwygtkKThxTfgu3nmUohkND1dj1sgkY9wK8hnc4UmvEKwOwTq7g-91s7HCF9bYesMBuAsA_ZU9sI7PEQBShdLpkZXdvhMS89np4k9e1shRnoTUmTomJUKyXrzuU0/?imgmax=800", "alt": "Korenine Slovenskega Naroda Cover", "title": "Korenine Slovenskega Naroda Cover", "width": "240", "height": "421", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYgkJN7X-l59Qz5mIA7RVmXJiPJxlHGwHo9es6J5TRVP7IewyvLNxfqRW-8FZEDru50vzx32txWBMTimkk1dveT26blwQO9-GGU7fpNdizNJ35E5yDeCyRfX_ehWdXEhRhRqVzICLcvvQ/s1600-h/Korenine%20Slovenskega%20Naroda%20Cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAlJfgru1-i5rxgSNjQdiPOysr-2AztvwepK2f-8vaEQl0GrOlhdywCTS7wah8pEBtuUcDp0OxkbZhRSE3v1lvYR6h9xxIxCFxLhPN8Koi6Fqm4O2AjIkVuOixMsN6ezA9OYxiQx-WJMQ/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

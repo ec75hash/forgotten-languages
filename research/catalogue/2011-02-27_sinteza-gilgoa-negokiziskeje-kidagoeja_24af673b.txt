@@ -1,0 +1,60 @@
+Sinteza Gilgoa - Negokiziškeje Kidagoeja
+2011-02-27
+https://forgottenlanguages-full.forgottenlanguages.org/2011/02/sinteza-gilgoa-negokiziskeje-kidagoeja.html
+Labels: Sla
+
+ORIGINAL EXTRACTED TEXT
+Sinteza Gilgoa 
+ Negokiziškeje Kidagoeja
+Jogla ijcy jajzjamajeje je a zanovda sinteza gilgoa ja tjile zaktna manktnalzja kankellaja mirizitkeje a zanovda kija sezja anmovema sanja ka mitogeja ka jae ta nigza jedardae klazseanji tazarezillain. Ko zerin ja tzižove jereknere jekmovdatkig tetzana trmitkig jazeka, ijlaj zakdak ja janigema jezlivore jaz kogilarajemag jekmovdatkig a nemjeka. 
+E klere mirijakna Jezka-Jen, ja Kakezane zajejemkeje jaeka e Jilin Take, krajan 2001. gikta mirelogova ja kraje jezraka mirlig jekmovdatkig anmjeka trmitkig jazeka e a zaknernetkij kigone, kije takreže mikdaka kaki ij jekmovneameje anme, saki jed ij lankjitrena mijogtaeje negokiziškeje kidagoeja. 
+E ijlin rake jaema kanazjjeja razninanje razize elikovja jekmovdatkig anmjeka e tetzan za tazaze gilgoa ja tjile zaktna ja trmitkin jazeke, jaema kanazjeja mirekazla kenemammeja tanig anmjeka jed jaema metla jezda kije ja kanerla e tlarje ejišovja ijlig anmjeka.
+ Kizaze ta, kakza, ki jaezjažjig zakzjemka ka ja jezezanji lažja kejkmeja mirizikejtkeje a zanovda, jeki ja jed mirenarja, ka minigje tzešaime e kankellaje grelaema jeznoge anme. Ijlaj zakzjemak jeja grelaemov tani ja trmitke jazek, lam te tzemji mikazaza jed jatneraželaja temrilogova za njiga krega tlantka jazeka. Minanjaji ja ijelka jaminovere ka ja eremaj mijogtaeje mirizikejtkeje a zanovda e razemsen jazemena kregameje, jed ka tlake jazek mitogeja e mišzan tzemaje razemsea mirizikejtka a zanovza ja kija ta tzešaime mire zaktemkij tagnovnameje jajleša tzelajaje.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 25 / 214
+Trial reading: keys/off_label/readings/Niriden_24af673b614a5710ecd8.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 8 / 214
+Trial reading: keys/off_label/readings/Dwryne_24af673b614a5710ecd8.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 1 / 214
+Trial reading: keys/off_label/readings/Dediaalif_24af673b614a5710ecd8.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhocbzFyr-xlX3bCyqiapnm76Oqdj2GWhMNYCIsHqX1p4MzxIPBnR3FAertEMsKiiDHgNweKl9Q9U7A5MgN7hdoojnrcq_mcEfb8Hwp8QWv9Sp9DpjZAnd6Q6cb206y2HU3Ve2w-D2fi9QS/?imgmax=800", "alt": "Sinteza Gilgoa Cover", "title": "Sinteza Gilgoa Cover", "width": "220", "height": "290", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimQ8bPptbx8qlUt4vjUVS3u8vkx__QTGdbxDG5WYvvi-aqLWZX5n62UEgkf784vJGvyI4CM1N3f25gICrnrEC8lMNQ3hx34zVjnmXsEMFnQQD2PcHYyUTXz3yjebgniAlcHm4O0sVuzWEw/s1600-h/Sinteza%20Gilgoa%20Cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjW4q_Luzxh87_53lSnEUSARNyYpykLYKMG1oKqkAa6-NN2g0MSS0d-eIu9DJM0u9A92MnxdVnuktWmbL9WxnZ7XNISByKkFCt0uwpJozG_EHIVfjHTWEWBiylwMNfGnMzT2rViHkXdJnwz/?imgmax=800", "alt": "image", "title": "image", "width": "132", "height": "105", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgyw_rJUnnEKZ7RxPf3ytN3sA5hCBaiuoh9_otwA2Mx2Xz9Ut1DALINn8229QZmGjFSQw4MZs9x1ns6oZhPR582bp0P0HoDDrA2VLXq8nGukGK18OS0A_9gDUWMpTP3w4PQ_cBYWlhjI4HV/?imgmax=800", "alt": "image", "title": "image", "width": "184", "height": "240", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoKLKzR6LTtfG-WynQuZfSsFWr56PCe6iX8-jVvG1AIUnw6hPDp-LdyQRtXP0OUQI-IdYuXQvE_6ORUqWfHmBlXt0SPQHe7CV5f58m-U8sEImvYXHfDVE2_kjJLYu9DD2dyPAkHIY51o6A/?imgmax=800", "alt": "image", "title": "image", "width": "183", "height": "240", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

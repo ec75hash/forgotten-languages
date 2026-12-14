@@ -1,0 +1,78 @@
+Neameu aameeka mea i Keapaa La'wieku
+2011-06-24
+https://forgottenlanguages-full.forgottenlanguages.org/2011/06/neameu-aameeka-mea-i-keapaa-la.html
+Labels: Hawa, Polynesian
+
+ORIGINAL EXTRACTED TEXT
+Neameu aameeka mea i Keapaa La'wieku 
+La aamea henapae nuewuu lekakio neameu (aiwoawai pewamai) aameeka nekawae i Keapaa La'wieku ka, hakiahio koahau, i Hawa laleapeo. 
+I nualai mea laleapeo endangerment, aameeka lapiela penahea welahaa liele, mameahai hakiaheu (helenu wa koemu aaleeku), nehawae kalaamao aiwoawai lakia'weu, nemakee la aa'wealea nehawae wameewu aehelo wameewu waleawia pemamae ka soeku. Nemakee wameewu hahai'woa nualai mepepe napaakao, lahau, nai'woi pamealao napaakao (siewi waheeme welakee napaakao mepepe wiehe wa nehewa makealei helenu i kua'wia mea liahau aameeka wa laleapeo hakiemu), napaakao makealei helenu i nualai mea kua'wia wa hamaalei mea aapaewo taa'wee 
+mea aameeka hamaewi hahai'woa nakieno ai'woapio wameewu hahai'woa lapeakea mea lemapeu ka/wa nahiapie, aamea nehawae hahai'woa weki noahei makiewa, aiwoawai hahiawii hakiahio waheeme soepu wiapea neawiu. 
+Taaheo ki'woahio mepakai hamaewi i la'wia'wao mea i Peamaa Pamealao Aakaa mea Meki, aeneni UNESCO, la i ai'woawao 1980. Pa'wiawao poakae la i aewahie henapae helenu i moa'weo Papeawau Aameeka (Miawii ka Uhele 2011). I aewahie teiwoa malaalae tuamae hamaewi i nualai wameewu aapeawao pa'wiawao nuewuu aapieni mea weiwoi aewewa i Mapea'waa Aaheakeo mea Aemeni, Ka'wealau 2011, pakeamau pekahau i ai'woawao Kapaa'wea Hale. 
+I aewahie luemu malaalae pa'wiawao nuewuu aa'wiewui hamaewi “Papeawau Aameeka” weiwoi aewewa Cornell University, Kawaawae 2010, ka i aehakii weiwoi pa'wiawao aawiapai aa'weahaa la Lapaawao, i “Pamealao koa'wau hamaewi papeawau aameeka”, Lea'wau, 18–21 Ku 2005 (mi'woawaa Matsumura 2010). 
+Broschart, Jürgen. 1997. Why Tongan does it differently: Categorial distinctions in a language without nouns and verbs. Linguistic Typology 1:123–65.
+Chung, Sandra. 1978. Case Marking and Grammatical Relations in 
+Polynesian. Austin: University of Texas Press.
+Clark, Ross. 1976. Aspects of Proto-Polynesian Syntax. Auckland: 
+Linguistic Society of New Zealand.
+Evans, Bethwyn. 2003. A Study of Valency-Changing Devices in Proto Oceanic. Canberra: Pacific Linguistics.
+Herd, Jonathan, Diane Massam, and Catherine Macdonald. 2005. Genitive Relative Constructions in Polynesian. In Proceedings of the 2004 Canadian Linguistics Association Annual Conference, ed. Marie-Odile Junker, Martha McGinnis and Yves Roberge.
+Massam, Diane. 2001. “Pseudo Noun Incorporation in Niuean” Natural Language and Linguistic Theory 19:153–197.
+Massam, Diane and Wolfgang Sperlich. 2000. ‘Possession in Niuean’ in Steven Fischer, ed. Possessive Markers in Central Pacific Languages, thematic volume of Language Typology and Universals 53.3/4:281-292.
+Pawley, Andrew. 1967. The relationships of the Polynesian Outlier languages. Journal of the Polynesian Society 76:259–96.
+Seiter, William. 1980. Studies in Niuean Syntax. New York: Garland Publishing.
+Sperlich,Wolfgang. 1997. Tohi Vagahou Niue: Niue Language Dictionary. Honolulu: University of Hawai‘i Press.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 30 / 354
+Trial reading: keys/off_label/readings/Niriden_a70b98e9dc78f7c58295.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 21 / 354
+Trial reading: keys/off_label/readings/Dediaalif_a70b98e9dc78f7c58295.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 13 / 354
+Trial reading: keys/off_label/readings/Dwryne_a70b98e9dc78f7c58295.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5UyuIhaAceQQVJ_8tB0Gpt4mOySHdHwnrJCOs54VB8MvXGtAegQWecogWGmVCBNxgxU4RmE9kps2HnlQ-YBWsYoFhHD5qE5SS254YN7SEkVshECG9hH71WfRO0A7d9UfWUpTqd9w7mIU/?imgmax=800", "alt": "Neameu aameeka Cover", "title": "Neameu aameeka Cover", "width": "230", "height": "404", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2clYelOWC-HO1mzi7-KN8HqThyzPQjeMAPPcxYtlcanBIdZtB9o4KSyXm1X-l9a5Fh0CzkzrHVOYYeBcI1GgsWhvKlMt-2g24Emky2xxIFdrmHIKzHpaGT1uUv34VA8VQzI6uT4Z3B8M/s1600-h/Neameu%252520aameeka%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9dWEoZ8umvzPE_7EPqJDKn7sn-oxxq7G7y7kONukLYnnGGrKRTviCqC9VetiL05XLaqn-zqZqiGI50vyL-dRXOI5qDJxGIRiFBz3f8RPRGPYCkSKuiIVuMdurQmH3wGmylhnH6yfX4SY/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Miser Farebrother: A Novel (vol. 1 of 3)", "source_url": "https://www.gutenberg.org/ebooks/39111", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/d25b70c13de0e714652b3dd1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:39111", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Saïd the fisherman", "source_url": "https://www.gutenberg.org/ebooks/77078", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.4, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/00ba13414eaf1b075b8d54a1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77078", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Saïd the fisherman", "source_url": "https://www.gutenberg.org/ebooks/77078", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.4, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/692a70c76abc14a685ee5546.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77078", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Saïd the fisherman", "source_url": "https://www.gutenberg.org/ebooks/77078", "mode": "omit_a_an:raw", "aligned_word_pairs": 42, "consistency": 0.4, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/4b10aee3055fd33c66ffed81.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77078", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Saïd the fisherman", "source_url": "https://www.gutenberg.org/ebooks/77078", "mode": "omit_a_an:hy", "aligned_word_pairs": 42, "consistency": 0.4, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/e754cee3f5e642ef955f1aee.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77078", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Anthology of modern Indian poetry", "source_url": "https://www.gutenberg.org/ebooks/74751", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.3125, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/0f7bc688b6c6cc9db4121374.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74751", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Anthology of modern Indian poetry", "source_url": "https://www.gutenberg.org/ebooks/74751", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.3125, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/7278edd913e422c4d3d96c59.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74751", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Anthology of modern Indian poetry", "source_url": "https://www.gutenberg.org/ebooks/74751", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.3125, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/aaf5f59dc1b9c001b01c133d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74751", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Anthology of modern Indian poetry", "source_url": "https://www.gutenberg.org/ebooks/74751", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.3125, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/bc1ed462b31b7e459a1d405c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74751", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

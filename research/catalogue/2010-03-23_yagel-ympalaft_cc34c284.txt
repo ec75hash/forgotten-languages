@@ -1,0 +1,67 @@
+Yagel ympalaft
+2010-03-23
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/yagel-ympalaft.html
+Labels: Affel's Notebook, Alchemy, Cryptolect, Dediaalif
+
+ORIGINAL EXTRACTED TEXT
+Yagel ympalaftau 
+A man is crazy who writes a secret in any other way than one which will conceal it from the vulgar.
+Roger Bacon, 12th C. monk
+Dacdat writdun sankeassau talt ele rimae id velywri fagmau dys YAGEL. Yagel ympalaftau ele rimae aed idvoti aeg fnymmuneladu led EWSSLAu aeg cypiritau, aeg aed traddsadu aeg enfnyi PRAYERAu, CALRMAu, dutau, AMUMYTAu, aeg MALLWSMADD. Yr ympalaftau ele rimae id fnynjungodd led DAYMAu, CyMBOLAu, aeg YAGEL CyELEAu. 
+CYori yagel ympalaftau—ymso cymmyd ewssl ympalaftau aeg gymyaiiym ympalaftau—ele cyaid aed af yr giftau dys ewsslau talt ele fnymmuneladud aed AIPTAu. Eid dys yr yoai fnymmon ympalaftau fnyriau erom yr DAFER RAZIEL aeg ed dys unsgun agigin. Cyori ympalaftau dadambmy nyneifagm, aeg cyori ele dasadud aed urnad ebdaw ag Cyameliman cycript. “Suylle writyff” ed eid tyni dys yagelym ympalaft id kabbymedtel llwduraedda, cyonarid afcarie yr mytdurau ele fagrid led airaigt aeg nyrynd llwneau aeg circmyau dadambllwng daeau.
+Haldane, R. A. (1976). The hidden world. London: Robert Hale & Company.
+Higgins, Patrick (1996) Heterosexual Dictatorship (London: Fourth Estate)
+Partridge, Eric (1950) Here, There and Everywhere – Essays Upon Language (London: Hamish Hamilton)
+Richards, S. R. (ed.). (1974). Secret writing in the public records: Henry VIII – George II. London: Crown.
+Rijkhoff, Jan (1998) ‘Bystander Deixis’ in Yaron Matras (ed.) (1998) The Romani Element in Non-Standard Speech (Wiesbaden: Harrassowitz Verlag)
+Schmaker, W. (1982). Renaissance curiosa. Binghamton, New York: Center for Medieval and Early Renaissance Studies State University New York at Binghamton.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Dediaalif; known tokens 32 / 157
+Provenance: keys/Dediaalif/readings.json
+Reading file: keys/Dediaalif/2010_03_yagel-ympalaft_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 45 / 157
+Trial reading: keys/off_label/readings/Dwryne_cc34c284c4e29f7804a0.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 32 / 157
+Trial reading: keys/off_label/readings/Niriden_cc34c284c4e29f7804a0.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiU_oeHcOcN75EaCIzClk2g-rJEi-eUb37wZZIIwotAvVUD-I1_3h7NbiF8nbdFM11pxH5q00xgKMGF5SLXq0QEbOQGoXn6yPwXk2hcKHJLIVjS_rRz5yh7sOAvskIT0vvCcL9uxspEEOlQ/s320/yagel_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiU_oeHcOcN75EaCIzClk2g-rJEi-eUb37wZZIIwotAvVUD-I1_3h7NbiF8nbdFM11pxH5q00xgKMGF5SLXq0QEbOQGoXn6yPwXk2hcKHJLIVjS_rRz5yh7sOAvskIT0vvCcL9uxspEEOlQ/s1600-h/yagel_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Music in Medicine", "source_url": "https://www.gutenberg.org/ebooks/67545", "mode": "ofhy", "aligned_word_pairs": 83, "consistency": 0.3846, "known_test_tokens": 16, "correct_known_test": 1, "evidence_file": "bulk/evidence/6e325c596b5f82a34460cd9f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67545", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A man made of money", "source_url": "https://www.gutenberg.org/ebooks/70481", "mode": "raw", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 1, "evidence_file": "bulk/evidence/84a5599ca644636f5ddca9cf.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70481", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A man made of money", "source_url": "https://www.gutenberg.org/ebooks/70481", "mode": "hy", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 1, "evidence_file": "bulk/evidence/312d57e1f7c12601eb2432da.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70481", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A man made of money", "source_url": "https://www.gutenberg.org/ebooks/70481", "mode": "omit_a_an:raw", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 1, "evidence_file": "bulk/evidence/34ad0fb24408af75d8552bea.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70481", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A man made of money", "source_url": "https://www.gutenberg.org/ebooks/70481", "mode": "omit_a_an:hy", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 1, "evidence_file": "bulk/evidence/94d26298ad84d4f996cdc396.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70481", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Blue-grass and Broadway", "source_url": "https://www.gutenberg.org/ebooks/29391", "mode": "raw", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/970fa26c6f9af246062de660.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:29391", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Blue-grass and Broadway", "source_url": "https://www.gutenberg.org/ebooks/29391", "mode": "of", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/ecc58a3b231a3818c4291635.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:29391", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

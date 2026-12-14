@@ -1,0 +1,242 @@
+NOVEMBER 28, 2026: SOURCE RECOVERY
+
+The strongest supported source is Book of Exalted Deeds (2003), chapter 1,
+“The Nature of Good”, printed pages 9–10. The target follows the “Violence”
+section and then the “Relationships” section. All ten target paragraphs have
+corresponding source passages in the same order. The title לאבלערה maps to
+“Violence”.
+
+This is a source-assisted recovery of the complete corresponding passage.
+The evidence does not establish an independently validated literal mapping for
+every one of the 1,103 target words. The distinction is retained in all machine-
+readable status fields. No generated speculative English translation is used.
+
+After explicit, documented source grammar preparation, the unchanged original
+multi-anchor acceptance test passes: 8 anchors, 192 paired positions, 97.40%
+mapping consistency, and 42/44 = 95.45% frozen held-out agreement. The separate
+original K8 check gives 513 paired positions, 98.32% repeated-word consistency,
+and 126/132 = 95.45% held-out agreement (3.03% shuffled). Details and the earlier
+failed preparation variants are retained below.
+
+DELIVERABLES
+
+DECODED.txt: readable English source recovery, grouped into the ten target
+paragraphs. Source grammar is restored; the text is the user's retained source
+wording, with reading order repaired by explicit line selection.
+
+ALIGNED_RECOVERY.json: raw target paragraphs, their hashes, corresponding
+English, printed page references, exact retained-file lines, and claim scope.
+
+RECOVERED_LEXICON.json: 277 observed target forms from 513 aligned positions,
+including 64 forms with at least two observations and >=95% modal agreement.
+All alternate readings and singleton status remain explicit. Examples with
+repeated exact agreement: לאבלערה→violence (9/9), נטרי→good (14/14), and
+ובטיכי→evil (13/13). Inflection and possessive variants are not silently merged.
+
+continuation/boed/source_paragraphs.json and source_flow.provenance.json:
+exact source selection, page-header removal, and the single claim-/ing page-
+boundary repair. No semantic edits to the retained source wording.
+
+TARGET IDENTITY AND RAW PROVENANCE
+
+Exact title: לאבלערה (the initially supplied spelling had an extra ע).
+Author: Luluwa.
+Canonical URL:
+https://forgottenlanguages-full.forgottenlanguages.org/2026/11/blog-post_28.html
+Canonical HTML date: 2026-11-28T08:38:00+01:00.
+Feed publication: 2026-11-28T08:38:04.670+01:00.
+Labels: Theosophy; Yudai'ic.
+Body: ten prose paragraphs, 1,103 whitespace words; one-word heading separate.
+
+The canonical page, November date archive, and feed were captured successfully.
+Raw HTML, original extractor output, paragraph boundaries, timestamps, hashes,
+and references are preserved under acquisition/. The raw target was not edited.
+The analysis record only restored HTML paragraph boundaries; it did not rewrite
+the target's words or Unicode spelling. See target_preprocessing.json.
+
+BOOK IDENTITY AND RETAINED SOURCE
+
+James Wyatt, Christopher Perkins, and Darrin Drader, Book of Exalted Deeds,
+Wizards of the Coast, copyright 2003, first printing October 2003.
+Product code: 620-88026-001-EN.
+
+An authorized current distributor sample independently verifies its cover,
+credits, publication details, and contents:
+https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/25928-sample.pdf
+Saved as continuation/boed-source/publisher-preview.pdf. Its six PDF pages end
+at printed page 6; it does not visually verify the target's printed pages 9–10.
+
+The target passages were recovered from the already retained source file:
+fl_quake_audit_20261110/exalted_deeds_source_normal.txt
+The raw retained extraction is adjacent as exalted_deeds_source_raw.txt.
+These files contain explicit original print-page headers, including 9 and 10.
+New page-block copies and hashes are in continuation/boed-source/.
+
+The exact prior recovery that retained this source is:
+fl_quake_audit_20261110/noto_source_alignment.json
+Its post is /2024/01/clajeti-kiru.html. It records 525 aligned word positions,
+hy mode, and repeated-word consistency 0.9908536585365854. It also records its
+historical acquisition URL, preserved in the new source provenance. The
+historical files were neither modified nor replaced. No new full-book download
+was required.
+
+HOW THE EARLIER FINDINGS MATERIALLY HELPED
+
+January 2023, /2023/01/blog-post.html, هکحن نفس:
+The final hidden paragraph is the earlier version of November paragraph 1,
+including its violence passage. The initial retained comparison gave 175
+paired positions and consistency 1.0 for that paragraph.
+
+February 2023, /2023/02/blog-post.html, هوسفیط:
+This is the main earlier counterpart for November paragraphs 2–9. The strongest
+whole-post comparison gave 644 paired positions and 0.990536 consistency over
+317 repeated encoded positions. Paragraph 3 was additionally checked using a
+mapping frozen from other passages; 31/59 tokens were predicted in order.
+
+June 25, 2023, /2023/06/blog-post_25.html, اروطیل لیاد طجلو:
+Its opening is the counterpart of November's final paragraph (176 paired
+positions, consistency 1.0 in the initial check). Further June text preserves
+the distinctive dwarf/elf/gnome/half-elf/half-orc/halfling/human list and the
+subdual passage. Those clues led directly to the retained D&D source and its
+prior recovery. The earlier script-to-script mappings established reuse,
+while the book supplied the English meaning.
+
+The genealogy was expanded across all 10,327 retained posts, with eight nodes
+under the documented gates. Related Aym/Amarti posts and their bibliographies
+were candidate leads. Their shared wording alone was not treated as English.
+
+The originally requested July 2025, December 2024, and September 2024 references
+were preserved and checked. Their Sufi/Kabbalistic bibliographies did not
+establish a source match for this passage. Retrieved bibliography sources and
+thematic author families yielded no accepted match. The root's provisional
+“resignation/free-will” semantic guesses were rejected, not promoted to a key.
+The validated recurring terms are violence, good, evil, character, and party.
+
+CHECKS REUSED, AND THE EXPLICIT PREPROCESSING EXTENSION
+
+The unchanged prior methods and thresholds were first replayed on a known
+Wanderer in the Spirit Lands recovery. The original held-out results and the
+shuffled negative control were reproduced. The exact scripts, line references,
+replays, hashes, and protected historical-file checks are in precedent/.
+
+The unchanged external-source baseline returned no accepted match. A fresh
+original K8 scan of all 65,190 Gutenberg shelf books (25,353,948,033 characters)
+also returned no candidate for November or any of the three 2023 posts. These
+negative results remain preserved; they did not test the new grammar variant.
+
+The source identification exposed an encoding difference: English indefinite
+articles can disappear, while “the” is represented with a prefixed form of the
+following word. For example, good and the-good have distinct target forms.
+The new sensitivity omits a/an, fuses the with the following source word, and
+then applies the existing hyphen variant. This was not an original scan mode.
+It is explicitly recorded as a preprocessing extension; acceptance thresholds
+were not lowered. Raw and article-deletion-only comparisons are also retained.
+
+The original K8 codebook verifier on that sensitivity gives:
+  19 anchored punctuation stretches;
+  170 paired word positions;
+  64 repeated English-token positions;
+  repeated-source-token consistency 0.9688;
+  shuffled control consistency 0.2969.
+This passes the prior K8 gate of >=20 repeated positions and >=0.8 consistency.
+
+A separate frozen leave-one-paragraph-out check trains only on the other nine
+paragraphs. It predicts 264/1,103 target tokens (23.9% known-key coverage).
+253/264 predictions occur in order in the withheld source passages: 95.83%.
+Ten coverage-preserving shuffled-key controls achieve only 12.12–21.21%.
+This is ordered partial-key validation, not proof of every source word.
+
+Retain the stricter negative result too: the loose paragraph twin aligner gives
+466 paired positions and 91.28% consistency; its direct held-out pair check is
+107/117 = 91.45%, below the earlier 93% direct-pair agreement gate. Some loose
+pairings are wrong. That particular gate did not pass, and no different check
+is silently substituted for it. Complete literal token recovery is not claimed.
+
+A further, explicitly recorded source grammar sensitivity resolves several of
+the mechanical discrepancies: represent D&D as one source unit; expand can-not
+and other negative contractions; omit a/an/it; fuse the with the following word;
+split noncombatant(s) as non-combatant(s); and restore cross-purposes from the
+raw retained extraction's line-break spelling. No source proposition is edited.
+These rules were proposed from observed target/source correspondences and are
+not claimed to have been specified blindly before source identification.
+Source preparation and hash: continuation/boed/grammar_sensitivity.provenance.json.
+
+With this preparation, the UNCHANGED original overnight word-pattern matcher
+passes the exact prior multi-anchor gate, in its raw mode:
+  8 anchors, 192 paired word positions;
+  mapping consistency 187/192 = 97.3958%;
+  frozen held-out predictions correct 42/44 = 95.4545%.
+Required gates remain >=3 anchors, >=90 pairs, >=95% consistency,
+>=20 known held-out tokens, and >=93% held-out agreement.
+The of mode does not pass (72 pairs; 13 held-out; agreement 84.62%).
+Both outcomes are retained in continuation/boed/grammar_word_scan/scan_summary.json.
+
+The original K8 check independently strengthens with the same preparation:
+  raw: 435 pairs / 54 stretches; 242 repeated source positions;
+       consistency 98.35%, shuffled 24.38%; frozen held-out 88/92 = 95.65%,
+       held-out shuffle 5/92 = 5.43%.
+  hy:  513 pairs / 59 stretches; 297 repeated source positions;
+       consistency 98.32%, shuffled 24.92%; frozen held-out 126/132 = 95.45%,
+       held-out shuffle 4/132 = 3.03%.
+The key is trained on alternating whole, disjoint punctuation stretches, as in
+the retained recovery code; unknown test words stay unknown. Reversed-query
+decoys return zero hits. January and February also recover the same source in
+this scan; June's direct scan against this limited excerpt has zero K8 hits.
+See continuation/boed/grammar_rhythm_scan/summary.json and its evidence/ files.
+
+An additional negative control permutes the prepared source's word identities
+with seed 20261130 while preserving its punctuation and whitespace. It returns
+zero word-pattern candidates. The K8 scan retains exactly the same punctuation
+hits (including November's 12 raw / 24 hy hits), but every codebook gate fails:
+zero accepted matches across all four queries. This isolates the contribution
+of consistent lexical identity from a source chosen for structural similarity.
+See continuation/boed/grammar_shuffled_control.provenance.json,
+grammar_shuffled_word_scan/, and grammar_shuffled_rhythm_scan/.
+
+The new successful grammar preparation does not erase the earlier failed
+raw-source / partial-preparation direct-pair checks. It establishes that the
+source clears the original acceptance rules after explicit source preparation;
+it does not establish a universally decoded Yudai dictionary or 100% token
+coverage for this post.
+
+The final independent audit recomputed both successful tests from their raw
+evidence, reproduced the shuffled-control bytes exactly, and verified the
+historical script/source hashes and checkpoint before/after hashes. It passed
+the integrity review. See continuation/boed/FINAL_REVIEW.txt. The grammar rules
+were selected after inspecting target/source correspondences; the frozen-key
+scores are conditional on that selected encoding model, not a prospective blind
+validation of the grammar itself.
+
+Full measurements, preprocessing alternatives, frozen keys, controls, and pairs:
+continuation/reuse/boed-validation/independent_validation.json
+continuation/reuse/boed-validation/fused_the_hy_alignment_pairs.json
+continuation/reuse/RESULTS.txt
+
+Independent reading review:
+continuation/boed-source/INDEPENDENT_READING.txt
+All ten counterparts form a continuous source sequence and retain the specific
+fantasy, spell, prisoner, and party details. No supported substantive reversal
+or independent added proposition was found. Some compounds, contractions,
+inflections, pronouns, and automatic local pairings remain unresolved. These
+are recorded rather than replaced with invented wording.
+
+WHAT THE RECOVERED PASSAGE SAYS
+
+Paragraphs 1–4: Within the fictional D&D setting, violence can serve good when
+it has a just cause, protective intentions, discriminates between combatants
+and noncombatants, and uses acceptable means. Revenge, greed, attacks without
+provocation, torture, and indiscriminate harm fail those conditions.
+
+Paragraphs 5–7: Good relationships require mutual respect. Sexuality is not
+inherently evil; exploitation and coercion are condemned. Compulsion spells
+raise ethical responsibilities because they remove another person's free will;
+a controlled or surrendered enemy should receive mercy rather than execution.
+
+Paragraphs 8–10: Good characters should treat companions fairly and encourage
+neutral companions toward good. The final paragraph advises the players to
+agree about their game's ethical expectations and handle party disagreements
+respectfully. These are source-recovered subjects, not a thematic interpretation
+derived from the FL bibliography.
+
+All work for this continuation is confined to new research artifacts. The
+historical recoveries, raw corpus, and FL library site were left intact.

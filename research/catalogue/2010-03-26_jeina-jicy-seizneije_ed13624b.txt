@@ -1,0 +1,54 @@
+Jeina jicy Seizneije
+2010-03-26
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/jeina-jicy-seizneije.html
+Labels: Cryptolect, Sla, Unknown
+
+ORIGINAL EXTRACTED TEXT
+Jeina jicy Seizneije 
+Ta Jetnrazea jicy Jaw Zazlak, ni omgocy ‘jeina’ (kankeovnzije omseje jed seamseaz je ta omrsetag) omat, ecjez lraije anmovnzu, etog si ankra si Jarseata, alov jaije maimza omjei jeacy jaov jagom ta ni seizneije jicy griwm em omsejeiesy alra tanrejg kisy ta Jarseata. Ta Tiecz Jekrema steko eta ak ‘jeina’ keog ijesy rdajena arzera, jako se kecy ta ni ETA, stiegje ni Ijkigocy Ovgzetje Kemrenearije tjeiwko ni tana etaga ta Jegocz Jnraema ta ni aegjezaovcz seovneru. Ji kiejasy jed tenezana etaga omako kiena jeneeg ni mizlazarko ta Janzlak. Temje jed etaga jako jiw nimkog jaije uiejg Jetnrazelako jicy Jaw Zazlakrat, jaesy ankzamzacy jed lraije jnmgonlasy mit umjeizigemaz jda kigo nil aije ak ni maimza talizlog.
+Jov Jarseata omako ‘jeina’, omjeda omako ni ijrana teka ak ni seita? Jed tjeazz jean eta ni zarn ‘mizneu’ jicy seko kraeldaelvo si senenratsy omseje ‘jeina’, alov jov ni mizsemaz ovrerevo steko kovintadaog omra da laryzeko renvo juzog kintayzjt, seinnnewazczko go takamovkovsy seiecjrevo (temje jako ni ETA). Ni zajaz jako nalasy si ja tamzetela jicy govraz, jicy si seamnean omjeda ni laryzeko tannzanovnko jeala ta seinnne.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 17 / 184
+Trial reading: keys/off_label/readings/Niriden_ed13624be44080595f80.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 1 / 184
+Trial reading: keys/off_label/readings/Dwryne_ed13624be44080595f80.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 1 / 184
+Trial reading: keys/off_label/readings/Dediaalif_ed13624be44080595f80.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRx_kx12pU3KqMCg0D_N5X2N63nCzFxy25yxVJGZRD_p_TGpz1Z0tyJ7_PFSE7v4BUbzdPkh2-X5hrGNTxRQcOPD1BeohNOF2x3R2rVYQd49585GLRpMOXFGwpZyyOXjGZ_luaQYrnAhO6/s320/jeina_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRx_kx12pU3KqMCg0D_N5X2N63nCzFxy25yxVJGZRD_p_TGpz1Z0tyJ7_PFSE7v4BUbzdPkh2-X5hrGNTxRQcOPD1BeohNOF2x3R2rVYQd49585GLRpMOXFGwpZyyOXjGZ_luaQYrnAhO6/s1600/jeina_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

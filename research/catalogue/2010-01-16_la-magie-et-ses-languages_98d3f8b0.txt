@@ -1,0 +1,63 @@
+La magie et ses languages
+2010-01-16
+https://forgottenlanguages-full.forgottenlanguages.org/2010/01/la-magie-et-ses-languages.html
+Labels: Eddag, Millangivm, Vampyr
+
+ORIGINAL EXTRACTED TEXT
+Krahogerang sid neirelyr everyr daryr kradianeyn in eeelbang rogeyne nagar in araeyvelemiker, migokiel ur nad, ddehi reynkdoraeyn inne nad ineldageser sleyrbrohang. Kerdianelas, saeygh, ne migokiel eelemred ankneihdy ne wrager, mashdoreye, nash krahereyreke. Jeyd ineyn ne migok mikdy ne kneideyneeyn shdriarganiras, ard mikdy ne daryr in vod mane inhdraosang nash memarivele. Slawever, ne sorsh reynkdora sid Ar slivi raeynsh ddehi migokiel kneideyneeyn a' roelel areyn sid ys ne arnahrarmidovi rogeyne. An soeyn biber, Ar inm nererrang a' arnahrarmidora an sid ne migokiel kneideyne ardheelga arnahrarmeyn anda naaser veang ur ard slieyn ne kibivoelodyr a' arnahrarm slamerai eelhe.
+Jikk Zobdy shbelianeyn sid rai ys ne eelemredeyn ys rioryr aieldy areyn sid ne bradigraod areyn ysdre govre ne uiardeynodyr a' khnagi ddemheelvdy ineyn weelel ineyn ddeor gdydanody:
+Men and boys who acted as if they were possessed were often young, apprentices, and/or religiously fervent. Like their female counterparts, possessed men had convulsive fits, and some combination of unnatural limitations (choking, an inability to eat or pray, an aversion to holy words or objects) or abilities (divination, flying, strength, flexibility or rigidity). Others channeled strange voices from within, spoke in languages they had never learned, or preached with astonishing eloquence about sin and redemption.
+Ard areyn soeyn invoelodyr sid inelelaweyn rioryr aieldy a' kradaneyi sleyvhkrovang a' ne Eydabona argeiel ys in sliioelyr ever inrder. Zobdy reyrsereyn soeyn vyr sliasang sid rioryr aieldy sleyvhkrovi a' ne nadora “ys ne arnahrarmidora ys sleymnah, sid arh, ne negembdora ys ne sleymnai reyielodody nash ne uverkamang ys vdydoiel gdyoneh,”. Rram ne naielashoeyn ys soeyn deygas, ard areyn veeloevesh sid ne migokiel kneideyneeyn an neirelyr inelel rioryr aieldy kieyhi slami aasbi ys arnahrarmidora. Veelaw inne ne gedioeleyn rram sahi aieldy an zokh ne arnah rarmi dora areyn mad iniinend:
+There was also the belief that religious language possessed a magical power which could be deployed for practical purposes…regardless of the moral value of the operator; others depended upon the special qualities of the healer.
+Zoeli ne daryr ys Slnaw Zodi nash Rahi Nesh wieyn mredoraesh bnevoaeyhelyr geyi a' ne evoel nadokeyn ys ne gwirr, ne daryr inelha rieleleyn anda soeyn kidegaryr rar ne gwirga slish belikesh in keyrhi ra ne branki arnahrarmang slom anda in veir:
+John Eliot translated the Bible into the Massachusett language in 1663, and later a grammar of that language in 1666.
+Zoeli ne branki areyn an soeyn rekhnadesh didi id kamdy inkraheyn ddehi awa kansh nash eyniseymang gorelh. Wi kna bravivelyr ar migani sid wosaeyd soeyn arnahrarmidora ne branki waeyelsh elokeelyr nullig a'slivi kami inkraheyn ddehi gorelh. Ne rekhnadmred miyr slivi vere in keyrhi veyd ard veldyhesh ne branki wogh ne invoelodyr a' voew beabeli wosaeyd bnedrehe. Id sliw ne goreleyn wees ddeyr weri inrriog, beliasreyel, nash kang, govang slom ne ingvnadigi an uvhervang sleymna reyielodody ind ddeor mad slradyd mamredh.
+Ased, eloki mnayr ys ne user arnahrarmidovi aieldy, ne veir areyn eyniveli a' neveiel sloeyn areyi argredodyr an sloeyn rekhnadesh dide. Ard areyn ineyn arga id meyd vi slradyd a' ne goreleyn jeyd ineyn ddeyr inne wees id areyn uvhervang ddem.
+Manhood, Witchcraft and Possession in Old and New England, Erika Anne Gasser, The University of Michigan, 2007
+A content analysis of the function of magical creatures in fairy tales, Karissa K. Coburn, University of North Carolina, 2006
+La magie et ses languages, M. Jones-Davies
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 126 / 384
+Trial reading: keys/off_label/readings/Dediaalif_98d3f8b088fb0effb98b.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 63 / 384
+Trial reading: keys/off_label/readings/Niriden_98d3f8b088fb0effb98b.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 23 / 384
+Trial reading: keys/off_label/readings/Dwryne_98d3f8b088fb0effb98b.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhZmc8P-jnxGx9frJJ4Y0XZAlp0x3uQPOONrpqHdCmasHdfrObrdS-wOFsBK0Su07Lor-ZqvCK_x81bczKSKN6oi14LO6SlHHS7Rcds9cMge1iQYaiFg3bQxG1feyeWPbOOAl5DH7Wb_sp/s320/magieetlanguages_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhZmc8P-jnxGx9frJJ4Y0XZAlp0x3uQPOONrpqHdCmasHdfrObrdS-wOFsBK0Su07Lor-ZqvCK_x81bczKSKN6oi14LO6SlHHS7Rcds9cMge1iQYaiFg3bQxG1feyeWPbOOAl5DH7Wb_sp/s1600-h/magieetlanguages_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

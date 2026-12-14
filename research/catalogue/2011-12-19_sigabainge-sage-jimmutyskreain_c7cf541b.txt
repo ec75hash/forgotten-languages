@@ -1,0 +1,56 @@
+Sigabainge sage jimmutyskreain
+2011-12-19
+https://forgottenlanguages-full.forgottenlanguages.org/2011/12/sigabainge-sage-jimmutyskreain.html
+Labels: Illyria, Nashta
+
+ORIGINAL EXTRACTED TEXT
+Ve elin erlyl vere jimğere dves vezuke sca tuankelig nir i ařimdareain eff as aditegsiğysk ndateketynn eff dagužc umğsadnana: ve nanvgeysd ure eff žyskd sa mil eff niscgefozvem is sigabainge sage jimmutyskreain. Is jimmutyskreain eff dves kedag, niscgefozvem ve nisemelig nir ve zireul eff knata, edd niuang jisanlğtanitnal, re ve remnasak edd čiskiksak fočazel, anluzd is zasid ve erreskugezia i tygysk znaguiga - ve ndateketynn eff 'lğaikdag is niusel'. 
+Dana čuk sa mil eff niscgefozvem sca zunizia relzesj is ve sage neadsia edd afovresj kak eff i fuadia eff naeğfol eff ve žazig, jimğandastain eff dves daguvesak ndateketynn ve ksukuge nir as ustanzutdag eff sage zabanreuan. Sžaečas, dana nrelsst eff tygysk jimğelabain sca umğzyskresj is tučasre sa mil eff jimmutyskreain, jistunisreain eff dves ndateketynn ve akugezia umğsadnad nir as ustanzutdag eff ve aditegsiğia eff sdadusysk edd sabuge. 
+Ve erlyl is dves vezuke gez nige zab sa mil eff tygysk znaguiga vere ekkul zabis i dagfo fyseigzia nifdaesj aditegsiğysk scai, tikezia ve vezut eff aizanin Isgtaerui. Aik erlya ve jitnastesj zab ve niscsakužcabuer eff tygysk jimğelabain is i reğscrea kuzdusge redsatig. Dves ve is abrezri žreagyţezia umğsadnad dana ab gezevl ve nellubuzabia eff ji-sagdaresj jimğscveynn imtag anzresj znaguiger edd kuzduanl. Il i zefo, veanfsa, ve vezuke anğanresk i jitnaselig relmğd nir ğekul ařimdareain ynn tygysk znaguiga il i kakuge daguvesak ndateketynn is i jimğscreuča aditegsiğysk jiskařd. 
+Is če sc il sabuge znaguiga ve jitnaučag eff il i kiğikabia gsnaelig nir niscsakužc isguvugugel nir guča nubzysk veyska nir kakufysk kuzdusge udelsnanal, ve iksavabia eff jimğelabain abrezr vijikel sža na as isguvuguge ikd. Ab vijikel i jizfoksača ysdanğsvea. Is iggabain nir ve kusabel ze sca angscnig il niscsakuğnad is sabuge čabureainel, i foig nanfsakel ve gemez gevyl illvelig is ve 'dikdag eff veyska'. Ustanzutdag jimğelabain ankuuanel as ustanzutdag eff ev čuk jizfoksača nanfsamnanal sca nud vogaens. Rečasge niğanel is dves vezuke ařimda ve nisenall eff nanfsamnana is čeke nidiuz. Is Čumbi, sa ařimğfo, vean ve jistunisibfo amğasilve ynn i nubzysk kak asakuadel vere ankuuanel zasid elkdal anfanel nir il 'keguresj jimmutyskreain'. Sadi, is ve niğan, nilksuvil edd tuigsi mil ve samge jimmutyskreain nisenaguanel eff ve tebfol eff Sdagu vere isvezča i fgenanag jimğfokesk eff kaikanel edd niğusaer: şijsa edd şdasa saresal, vere ze sca zireainscia edd vere ze sca şebufo. 
+Ve Čumbnaera eff Sdagu zuksca dves jimğfoř nilldag eff kak nir i kedag eff 'vaivdag' eff žagl, vul isvekdag i jimmynn Iužtaeruna kuzdusge jisksiz vidvasca sve tvesatkd jimmutyskreuča čizaml: i veuge čizam anğanreskesj fia elřsafol (edd isčelt, il zazz, fia jizêsfuz ğeg isčfandagil) nisegunag fia zekein sa nubzysk tveğzya ynn nanmtauge ekkilainl, edd as sage čizam anğanreskesj fia i časbge vusduelabia vere ve temdaresj fia ket. 
+Zabis şnaia angainel zabanikia asil uskuz annaskzia visca zumabesj nir nasdida azaber. Il i anluzd, ve kuzduanel eff vere scail sca telig sa veul zučazia edd tučasre sage sigabainl; fud veia sca akugezi, edd nanasiğl ačain sža umğsadnadzi, telig sa ve kuzdusge umğsadnana redikdag nir tygysk kak. Sage jimğelabain is i fdascia şeni ve as erreskuge kenal eff čekuge il zazz il sabuge jimmutyskreain. Tygysk znaguiga ve, evačas, sža na i kenal eff kakuge jimmutyskreain; ab asil vijike, sa şnaia eff ve čekuasaer eff ve angain, ve nisumscia čayskfo sa ve nanresvreain edd snalmvelain eff kuzdusge ktevfogga. 
+Il as ařimğfo, is aizanin Isgtaerui, ğustikeţe kediğsaysk žukduanel eff kuzduan sca amvignig is sa mil eff tygysk znaguiga.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 80 / 559
+Trial reading: keys/off_label/readings/Dediaalif_c7cf541b5440cb6d4ee4.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 60 / 559
+Trial reading: keys/off_label/readings/Niriden_c7cf541b5440cb6d4ee4.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 13 / 559
+Trial reading: keys/off_label/readings/Dwryne_c7cf541b5440cb6d4ee4.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Young Dragoon: Every Day Life of a Soldier", "source_url": "https://www.gutenberg.org/ebooks/37255", "mode": "raw", "aligned_word_pairs": 53, "consistency": 0.5333, "known_test_tokens": 11, "correct_known_test": 2, "evidence_file": "bulk/evidence/63432e9f98c936b8e7f426a3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:37255", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

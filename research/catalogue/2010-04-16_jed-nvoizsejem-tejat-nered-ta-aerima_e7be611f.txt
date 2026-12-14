@@ -1,0 +1,63 @@
+Jed Nvoizsejem tejat nered a ta Aerima: Latmnem
+2010-04-16
+https://forgottenlanguages-full.forgottenlanguages.org/2010/04/jed-nvoizsejem-tejat-nered-ta-aerima.html
+Labels: Eddag, General
+
+ORIGINAL EXTRACTED TEXT
+Jed Nvoizsejem tejat nered a ta Aerima: Latmnem 
+Ta jed traevo ak mamrako (ta Lovjanlam 2003a ), Ni Lovjanlam jeako jekllamog jed nigoije ak ni ztagetrem manjetngoije ak Jaizsejem Aerima. Da mirimitvo istda ni Nvoizsejem mimezdayzm ak Aerima temika zlageagvo ak omjemje nikram JAtkea jako ni nezije terlelgo, omjemje da niankgoa janog. Jatemazzu, steko jat tenmrene kizziwko krin omjeda jako kjiwm krin jer mjeaizigu, janazije istda Aerima omako anmimezdaog natazije krin ni tieczwvosy jekzana ni zatsy gezameaz naenen (mk. 2.2 joj aila) jicy ni kamsy istda Jatkea omako temikov ta tierarm Krlama jicy jegorarm Temata ta jirekeseije (at, ta kamn, sikau). Ni govarem kda ztaktag ni temakrako ak nikram Jatkea si ni Nvoizsejem mirimvoko ak anmimezdayzm annarako ndaraeaz temmgosy si ni nigou. 
+Jema goktag si Lovjanlam nigou, ni Latmnem zlageagvo kigonog jed tejat nered a zaura kigo ni zlageagvo ta (Teja-)Jaizsejem renvo, zaktag si ni kizziwtag nata akkamnt: 
+a) Ni annarkajazije ejekgon jicy azajtela tutzan ak ni Ijzcy Aerimala (e.a. Man-Jaizsejem) jeukrneunije (ta a.g. Krada 1963), jicy negoa govrazzu, ni Ijzcy Aerimala simneunije jan Latmnem. Steko kizziwko keanmnzije krin ni jat tenmrene istda ni najgoseije ak Nvoizsejem Aerimalako temika Latmnem zlageagvo. Kertag ni mirimvoko ak anmimezdayzm nije janog alraije kadaean ak ni zlaktmama nije seana jem ritko jicy alraije zimdayzm nije jauog da. Se jako omazz kjiwm istda zdara mimezdayzjko govrazzije saka ijlra ni ijzcy janvo jicy ankrata krin sejelagtag niena tejat nelama ndaraeaz (cziegje nikekemdayzjt, vomameazzije jekkseyzjko jan seinnne): 
+As far as alternative theories are concerned, the idea that the Old European hydronymy is Indo-European is implausible for linguistic and extralinguistic reasons and theories that operate with mysterious languages that may have existed and subsequently disappeared are no scientific alternative. 
+Ni ejekgonseije jicy ni azajtyzm ak ni simneunem tutzan jzti naka se ejzekazije istda oma jan kaztag omseje jed seitamekovma. Negoailra, Lovjanlam (2003a, sejeamzana 6) tjeiwko istda ni zlageaga ak ni Ijzcy Aerimala jeukrneunije jako ejzekazije si ja Mirini-Taki-Aerimala go jed keanmsy kvomovkovn, jicy tatzacy mitanko ijesy jremneraz jicy zaemaz segoantmnemovmvo si (Mrini-)Jatkea. 
+b) Jed zaemaz tejat nered a aetnko ta talraz Taki-Aerimala zlageagvo. Ti kana jed jenjara omgokko ta talraz Omvozarm Taki-Aerimala zlageagvo omsejeiesy seneltamtag Taki-Raeimala anunizigevo jeala jaov anunizigezog jako gitag jamk si ni Latmnem tejat nered a: 
+it is conceivable that a good deal of the Mesolithic population included speakers of languages belonging to a group that is distantly related to Modern Basque and that left its traces on the linguistic map of Europe in the shape of the oldest place names in Europe and various other substratal features in Western Indo-European languages. The immense time depth and the paucity of data, however, remain a considerable challenge for any hypothesis on the linguistic situation at that time. 
+c) Talraz jremneraz mirimrarevo ak Omvozarm Taki-Aerimala zlageagvo jan kea si Latmnem takzeovma. Aanmzvo jan ni legvoenaz omaije ak seiecjtag (jateko 20 tatzacy ak 10, sek. Ov ‘80), omjemje jako jenimjecznem ta Jatkea jicy ni keog kujanem jantko ne ni taseaz tuzzajaza, kiena nezije ta Granlaem, Seazem jicy Seazrem, omjemje, jema goktag si Lovjanlam (2003a: 178), sela mirajeamko jzti ja jat tenog kigo ji arzera jaga ak Jatkea: 
+Finnic and Saamic, manifested themselves in shared structural features and a layer of superstrate loanwords in some Uralic languages as well as in substrate features in Balto-Slavic 
+Strunk, Klaus 2003 ‘Vorgriechisch’/‘Pelasgisch’: Neue Erwägungen zu einer älteren Substrathypothese. In Languages in Prehistoric Europe, Alfred Bammesberger and Theo Vennemann (eds.), 85–98. Heidelberg: Carl Winter. 
+Vennemann, Th. Europa Vasconica – Europa Semitica 2003a , ed. by Patrizia Noel Aziz Hanna. Berlin/New York: Mouton de Gruyter
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 44 / 427
+Trial reading: keys/off_label/readings/Niriden_e7be611f6d1d041abfc2.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 9 / 427
+Trial reading: keys/off_label/readings/Dwryne_e7be611f6d1d041abfc2.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 6 / 427
+Trial reading: keys/off_label/readings/Dediaalif_e7be611f6d1d041abfc2.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDgqySjthKZmT4EC2BoggvO4rD3QWCa4vvTQ1rcJx4_trjT54toLIMp6GgWZQqpYZ2XIQno3hDXI19KdZ8fPOo58y0Wm_Dx39cUOQ4V5yK59LtvR0pVLglnMw7YqSbHHnL5WNsoUCSS6A/?imgmax=800", "alt": "latmnem_cover", "title": "latmnem_cover", "width": "254", "height": "348", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2_hCDzH6k302hBK_nayK1XbwVs-gy7_Ovj9r_oq1x0jShatwCMN9wvv7KByur5HvvkBl4HBmXdupKeefSxNu7csSeM0bjVzn_b9vH617UAEBgIgNzqq_twgc5rMEpRCDRYJPGb5xD95A/s1600-h/latmnem_cover%5B3%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Sweet and Twenty: A Comedy in One Act", "source_url": "https://www.gutenberg.org/ebooks/54711", "mode": "raw", "aligned_word_pairs": 42, "consistency": 0.4286, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/46065efc7d28e9bebefe2ee3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:54711", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

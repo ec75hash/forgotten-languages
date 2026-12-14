@@ -1,0 +1,71 @@
+Ajusalam al Awalamnnjusa
+2009-09-26
+https://forgottenlanguages-full.forgottenlanguages.org/2009/09/ajusalam-al-awalamnnjusa.html
+Labels: Affel's language
+
+ORIGINAL EXTRACTED TEXT
+Ajusalam al Awalamnnjusa
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+No nonzero off-label trial reading recorded.
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 6,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/09/ajusalam-al-awalamnnjusa.html",
+      "title": "Ajusalam al Awalamnnjusa",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWeuDvMtSC0nEUFkxLkzyp27WwIj4QU-87x0s_YgV4G8t4n6v2tH9ba8r-FhgdIEYjioxakuBwuMAlZV7sC_0y4kav0cQZmp18m8j__MRQ6n0Q0nAXAKkU-8v7_M3T3NsWLrEhr9vytA/s400/atlas_book.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWeuDvMtSC0nEUFkxLkzyp27WwIj4QU-87x0s_YgV4G8t4n6v2tH9ba8r-FhgdIEYjioxakuBwuMAlZV7sC_0y4kav0cQZmp18m8j__MRQ6n0Q0nAXAKkU-8v7_M3T3NsWLrEhr9vytA/s1600-h/atlas_book.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWeuDvMtSC0nEUFkxLkzyp27WwIj4QU-87x0s_YgV4G8t4n6v2tH9ba8r-FhgdIEYjioxakuBwuMAlZV7sC_0y4kav0cQZmp18m8j__MRQ6n0Q0nAXAKkU-8v7_M3T3NsWLrEhr9vytA/s1600-h/atlas_book.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_img/APIUysjRDWmTakxUNDDB7Nk4PYvETBNo_0Qf1SPZSr5FE3u2lxVDsS9tmXOmSakXMzMVCX2GaAzezL8fY7k=s1600",
+      "path": "inventory_leads/all_2009_images/06_00.jpg",
+      "sha256": "f3bc7101fa9962faa5598c557ffd86efab23a88dfe3f84974642c3ee56d61b13",
+      "bytes": 277530,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/06_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [
+    {
+      "index_2009": 6,
+      "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2009/09/ajusalam-al-awalamnnjusa.html",
+      "local_image": "inventory_leads/early_images/06.jpg",
+      "status": "downloaded_ocr_attempted_visually_inspected_partial_transcription_pending",
+      "observation": "Latin-script and cursive titlepage with double-eagle illustration and Spanish handwritten underlay. Overlay title matches post; no translation recovered."
+    }
+  ],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": true,
+  "visually_confirmed_transcription_pending": true,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWeuDvMtSC0nEUFkxLkzyp27WwIj4QU-87x0s_YgV4G8t4n6v2tH9ba8r-FhgdIEYjioxakuBwuMAlZV7sC_0y4kav0cQZmp18m8j__MRQ6n0Q0nAXAKkU-8v7_M3T3NsWLrEhr9vytA/s400/atlas_book.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWeuDvMtSC0nEUFkxLkzyp27WwIj4QU-87x0s_YgV4G8t4n6v2tH9ba8r-FhgdIEYjioxakuBwuMAlZV7sC_0y4kav0cQZmp18m8j__MRQ6n0Q0nAXAKkU-8v7_M3T3NsWLrEhr9vytA/s1600-h/atlas_book.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

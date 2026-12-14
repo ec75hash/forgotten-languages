@@ -1,0 +1,192 @@
+59-56 ليبرو ده لا کنتمپلذيؤن
+https://forgottenlanguages-full.forgottenlanguages.org/2020/10/59-56.html
+STATUS: multi_anchor_source_match
+SOURCE: La nube del no-saber, Spanish edition at Mercaba
+https://mercaba.org/ARTICULOS/N/Anonimo-La_Nube_del_No-Saber.pdf
+
+Machine source attribution and provisional word mappings; original/source differences require review. This is not a fully reviewed translation.
+
+PARAGRAPH 2 — source_aligned_candidate
+ORIGINAL: 56 که اکجس که کنفين مأس ان صو پرپيا اينتليگنذيا نتورل ی ان 
+ال صبر هومنو که ان لا دکترينا کمون ی لا ديرکذيؤن ده لا ايگلسيا 
+استأن انگنيدس های تدبيا اترس که، اونکه اسکپن ا لس انگنيس که 
+اکبو ده دسکريبير، کعن بيکتيمس ده صو ارگوجو، ده صو قريسيدد 
+اينتلکتول ی ده صو صبر ده اروديتس ال رچزر لا دکترينا کمون ی لا 
+ارينتذيؤن ده لا ايگلسيا. استس پرسنس ی صهوس صگويدرس کنفين 
+دمسيدو ان صو پرپيو صبر. نونکا استوبيرن انريزدس ان اسا هوميلده 
+ی ذيگا اکسپرينذيا دل عمور کنتمپلتيبو ی ده لا بندد ده بيدا که له 
+اکمپنيا. صن اسی بولنربلس ا لا پسودکسپرينذيا ترزدا ی ديريگيدا 
+پر صو انميگو اسپيريتول. جگن هستا لبنترسه ی بلسفمر کنترا 
+لس صنتس، لس صکرمنتس ی لس اردننزس ده لا صنتا ايگلسيا. لس 
+همبرس صنسولس ی موندنس که کرين که لس اکسيگنذيس ده لا ايگلسيا 
+پرا لا انميندا ادقدا ده صو بيدا صن دمسيدو ملستس، کغن 
+پرنتا ی فأذيلمنته دترأس ده استس هرخس، ی لس اپين. ی تدو پرکه 
+ايمگينن که استس هرخس لس کندوذيرأن پر ونا صندا مأس صوبه که لا 
+سنتا ايگلسيا. اهرا بين، کرو رعلمنته که تدو اکل که نو امپرندا 
+ال کمينو اردوو دل ذيلو صه دسليزرأ فأذيلمنته پر ال کمينو دل 
+اينفيرنو، کمو برمس کدا ونو ده نسترس ال ولتيمو ديا. استی 
+کنبنذيدو ده که صی پوديئرمس بر ا استس هرخس ی صهوس صگويدرس ان 
+ال ممنتو اکتول، کمو لس برمس ان ال ديا دل خويذيو، نس دريمس 
+قنتا ده که، ادمأس ده صو ابيرتا پرسونذيؤن ال نگر لا بردد، استأن 
+کرگدس کن گرندس ی پسدس پکدس کمتيدس ان صو بيدا پريبدا. صه 
+ديذ ده اجس که ان صو بيدا پريبدا استأن تن جنس ده بيل لوخوريا 
+کمو لو استأن ده لا فلسا بيرتود که دسپليگن ان صو بيدا. پوبليکا. کن 
+تدا بردد بين پودن جمرسه لس ديسذيپولس دل انتيکريستو
+SOURCE CANDIDATE: 56 que aquellos que confian mas en su propia inteligencianatural y en el saber humano que en la doctrina comuny la direccion de la iglesia estan enganados hay todavia otros que aunque escapen a los enganos que acabo de describir caen victimas de su orgullo de su curiosidad intelectual y de su saber de eruditos al rechazar la doctrina comun y la orientacion de la iglesia estas personas y sus seguidores confian demasiado en su propio saber nunca estuvieron enraizados en esa humilde y ciega experiencia del amor contemplativo y de la bondad de vida que le acompana son asi vulnerables a la pseudoexperiencia trazada y dirigida por su enemigo espiritual llegan hasta levantarse y blasfemar contra los santos los sacramentos y las ordenanzas de la santa iglesia los hombres sensuales y mundanos que creen que las exigencias de la iglesia para la enmienda adecuada de su vida son demasiado molestas corren pronta y facilmente detras de estos herejes y los apoyan y todo porque imaginan que estos herejes los conduciran por una senda mas suave que la santa iglesia ahora bien creo realmente que todo aquel que no emprenda el camino arduo del cielo se deslizara facilmente por el camino del infierno como veremos cada uno de nosotros el ultimo dia estoy convencido de que si pudieramos ver a estos herejes y sus seguidores en el momento actual como los veremos en el dia del juicio nos dariamos cuenta de que ademas de su abierta presuncion al negar la verdad estan cargados con grandes y pesados pecados cometidos en su vida privada se dice de ellos que en su vida privada estan tan llenos de vil lujuria como lo estan de la falsa virtud que despliegan en su vida publica con toda verdad bien pueden llamarse los discipulos del anticristo
+LITERAL GLOSS (unknowns in brackets): 56 que aquellos que confian mas en su propia inteligencia natural y en [ال] saber humano que en la doctrina comun y la direccion de la iglesia estan enganadas hay todavia otros que aunque escapen a [لس] enganos que acabo de describir caen victimas de su orgullo de su curiosidad intelectual y de su saber de eruditos [ال] rechazar la doctrina comun y la orientacion de la iglesia [استس] personas y sus [صگويدرس] confian demasiado en su propio saber nunca estuvieran [انريزدس] en esa humilde y [ذيگا] experiencia del amor contemplativo y de la bondad de vida que le [اکمپنيا] [صن] asi [بولنربلس] a la [پسودکسپرينذيا] [ترزدا] y [ديريگيدا] por su enemigo espiritual [جگن] hasta [لبنترسه] y [بلسفمر] contra [لس] santos [لس] [صکرمنتس] y [لس] [اردننزس] de la santa iglesia [لس] hombres [صنسولس] y mundanos que creen que [لس] [اکسيگنذيس] de la iglesia para la [انميندا] [ادقدا] de su vida [صن] demasiado molestas corren pronta y facilmente detras de [استس] herejes y [لس] apoyan y todo porque imaginan que [استس] herejes [لس] [کندوذيران] por una senda mas suave que la santa iglesia ahora bien creo realmente que todo aquel que no emprenda [ال] camino arduo del cielo se deslizara facilmente por [ال] camino del infierno como veremos cada uno de nosotros [ال] ultimo dia estoy convencido de que si [پودييرمس] ver a [استس] herejes y sus [صگويدرس] en [ال] momento [اکتول] como [لس] veremos en [ال] dia del juicio nos [دريمس] cuenta de que ademas de su [ابيرتا] presuncion [ال] [نگر] la verdad estan cargados con grandes y [پسدس] pecados cometidos en su vida privada se dice de ellos que en su vida privada estan tan llenos de vil lujuria como lo estan de la falsa virtud que despliegan en su vida publica con toda verdad bien [پودن] [جمرسه] [لس] [ديسذيپولس] del [انتيکريستو]
+
+PARAGRAPH 3 — source_aligned_candidate
+ORIGINAL: 57 کؤمو الگونس خؤبنس پرسونتوشس پرينذيپينتس ديسترسينن لا 
+پلبرا اغيبا؛ لس انگنيس که صه صيگون دخمس ا اون لدو استا 
+ديسقسيؤن اهرا ی بلبمس ا لو که کمنظ ا دذير صبره لا کمپرنسيؤن 
+اسپيريتول ده ذيرتس پلبرس کلبه. ديخه مأس اغيبا که لس خؤبنس 
+ديسذيپولس ده اسپيريتوليدد که نو تينن قيددو کن لا پرسونذيؤن 
+استأن موی اينکليندس ا اينترپرتر مال لا پلبرا اغيبا. ايرأن دذير 
+و ليرأن که لس کنتمپلتيبس دبن لبنتر صو کرزؤن ا ديس. 
+اينمديتمنته کمينزن ا کلبر لا ميردا ان لس استرجس کمو صی 
+استوبيرن ان اترو پلنتا ی ا اسقچر کمو صی اسپررن کپتر کنتس 
+ذلستيلس ده أنگلس. ا بذس انفکن صو قريسا ايمگينذيؤن ا 
+پنترر لس صکرتس ده لس پلنتس ی ا پرفرر ال فيرممنتو کن لا 
+اسپرنزا ده بر ان ال اسپذيو اکسترير. استأن اينکليندس ا ايمگينرسه ا 
+ديس صگون صهوس پرپيس فنتسيس، بيئندله ان صونتوسا بستيمنتا ی 
+سنتدو ان اون ترنو اکسؤتيکو. الرددر ده ئل صه ايمگينن أنگلس ان 
+فرما هومنا، ديسپوستس کمو موسيکس ان ونا ارکستا. کرئمه، نو صه ها 
+بيستو نی ايدو ندا صمخنته ان استا بيدا. الگونس ده استس پرسنس صن 
+انگنيدس ده ونا منرا اينکريبله پر ال دمونيو، که اينکلوسو لس 
+انبيرأ ونا اسپذيه ده رذيو که پرتنده صر ال اليمنتو ذلسته ده لس 
+أنگلس. پرذ جگر صوبه ی دليکدمنته ده لس ذيلس، ديريگيئندسه 
+ده مدو مربيجسو هذيا صو بکا. اسی هن کنتريدو ال هأبيتو ده استر 
+بکيبيرتس کمو صی ترترن ده کگر مسکس. نو ته انگنيس. تدو استو 
+اس ونا ايلوسيؤن، ا پسر ده صهوس متيذس پيدشس، پوس ال ميسمو تيمپو صو 
+کرزؤن استأ بذيو ده فربر گنوينو. پر ال کنترريو، اشس لکس 
+فنتسيس لس هن جندو ده تل بنيدد، که ال دمونيو پوده جبرلس 
+فأذيلمنته ا هذرلس اير اکسترنيس رويدس، ايلومينذينس ررس ی 
+دليذيشس الرس. اس اون انگنيو لمنتبله. استس گنتس، صين امبرگو، 
+نو بن ال انگنيو ی استأن کنبنذيدس ده که امولن ا صنتس کمو مرتين، 
+که، ان ونا ربلذيؤن، بيو ا کريستو انتره لس أنگلس بستيدو ده 
+اسپلندر؛ و استبن، که بيو ال صنير گلريسو ان لس ذيلس؛ و لس 
+ديسذيپولس، که له استبن ميرندو ميانترس دسپرذيا ان لس نوبس. 
+کرين که، کمو اجس، دبريمس منتنر نوسترا ميردا فيخا ان لس 
+ذيلس. يو استی ده اقردو ان که دبريمس لبنتر نوسترس اخس ی 
+منس ان گستس کرپرلس ده دبذيؤن صگون نس ايمپولسه ال اسپيريتو. 
+پرو اينشيستو ان که نوسترا اکتيبيدد کنتمپلتيبا نو ها ده ديريگيرسه 
+هذيا اغيبا و ابخو، ا استه لدو و ال اترو، ادلنته و اترأس، کمو صی 
+فورا ونا مأکينا. پوس نو اس اکتيبيدد ده لا کرنه صينو ابنتورا ده 
+بيدا اينترير امپرنديدا ان ال اسپيريتو.
+SOURCE CANDIDATE: 57 como algunos jovenes presuntuosos principiantesdistorsionan la palabra arriba los enganos que se siguen dejemos a un lado esta discusion ahora y volvamos a lo que comence a decir sobre la comprension espiritual de ciertas palabras clave dije mas arriba que los jovenes discipulos de espiritualidad que no tienen cuidado con la presuncion estan muy inclinados a interpretar mal la palabra arriba oiran decir o leeran que los contemplativos deben levantar su corazon a dios inmediatamente comienzan a clavar la mirada en las estrellas como si estuvieran en otro planeta y a escuchar como si esperaran captar cantos celestiales de angeles a veces enfocan su curiosa imaginacion a penetrar los secretos de los planetas y a perforar el firmamento con la esperanza de ver en el espacio exterior estan inclinados a imaginarse a dios segun sus propias fantasias viendole en suntuosa vestimenta y sentado en un trono exotico alrededor de el se imaginan angeles en forma humana dispuestos como musicos en una orquesta creeme no se ha visto ni oido nada semejante en esta vida algunas de estas personas son enganadas de una manera increible por el demonio que incluso les enviara una especie de rocio que pretende ser el alimento celeste de los angeles parece llegar suave y delicadamente de los cielos dirigiendose de modo maravilloso hacia su boca asi han contraido el habito de estar boquiabiertos como si trataran de coger moscas no te enganes todo esto es una ilusion a pesar de sus matices piadosos pues al mismo tiempo su corazon esta vacio de fervor genuino por el contrario esas locas fantasias les han llenado de tal vanidad que el demonio puede llevarles facilmente a hacerles oir extranos ruidos iluminaciones raras y deliciosos olores es un engano lamentable estas gentes sin embargo no ven el engano y estan convencidas de que emulan a santos como martin que en una revelacion vio a cristo entre los angeles vestido de esplendor o esteban que vio al senor glorioso en los cielos o los discipulos que le estaban mirando mientras desaparecia en las nubes creen que como ellos deberiamos mantener nuestra mirada fija en los cielos yo estoy de acuerdo en que deberiamos levantar nuestros ojos y manos en gestos corporales de devocion segun nos impulse el espiritu pero insisto en que nuestra actividad contemplativa no ha de dirigirse hacia arriba o abajo a este lado o al otro adelante o atras como si fuera una maquina pues no es actividad de la carne sino aventura de vida interior emprendida en el espiritu
+LITERAL GLOSS (unknowns in brackets): [57] como [الگونس] [خوبنس] [پرسونتوشس] principiantes [ديسترسينن] la palabra arriba [لس] enganos que se [صيگون] dejamos a un lado esta [ديسقسيون] ahora y [بلبمس] a lo que [کمنظ] a decir sobre la comprension espiritual de [ذيرتس] palabras [کلبه] dije mas arriba que [لس] [خوبنس] [ديسذيپولس] de [اسپيريتوليدد] que no tienen [قيددو] con la presuncion estan muy inclinados a interpretar mal la palabra arriba [ايران] decir o [ليران] que [لس] contemplativos [دبن] [لبنتر] su corazon a dios inmediatamente comienzan a clavar la mirada en [لس] estrellas como si estuvieran en otro planeta y a escuchar como si [اسپررن] captar [کنتس] [ذلستيلس] de angeles a veces enfocan su curiosa imaginacion a penetrar [لس] secretos de [لس] planetas y a perforar [ال] firmamento con la esperanza de ver en [ال] espacio exterior estan inclinados a [ايمگينرسه] a dios segun sus [پرپيس] [فنتسيس] [بييندله] en [صونتوسا] [بستيمنتا] y [سنتدو] en un torno [اکسوتيکو] [الرددر] de el se imaginan angeles en forma humana [ديسپوستس] como [موسيکس] en una [ارکستا] creeme no se ha [بيستو] ni [ايدو] nada semejante en esta vida [الگونس] de [استس] personas [صن] enganadas de una manera increible por [ال] demonio que incluso [لس] enviara una especie de rocio que pretende ser [ال] [اليمنتو] [ذلسته] de [لس] angeles parece llegar suave y [دليکدمنته] de [لس] [ذيلس] [ديريگييندسه] de modo [مربيجسو] hacia su [بکا] asi han [کنتريدو] [ال] [هابيتو] de estar [بکيبيرتس] como si [ترترن] de [کگر] [مسکس] no te enganos todo esto es una [ايلوسيون] a pesar de sus [متيذس] piadosas pues [ال] mismo tiempo su corazon esta vacio de [فربر] genuino por [ال] contrario [اشس] [لکس] [فنتسيس] [لس] han [جندو] de tal vanidad que [ال] demonio puede [جبرلس] facilmente a hacerlas oir extranos [رويدس] [ايلومينذينس] [ررس] y [دليذيشس] olores es un engano [لمنتبله] [استس] [گنتس] sin embargo no ven [ال] engano y estan [کنبنذيدس] de que emulan a santos como martin que en una revelacion vio a cristo entre [لس] angeles vestido de esplendor o esteban que vio [ال] senor [گلريسو] en [لس] [ذيلس] o [لس] [ديسذيپولس] que le esteban [ميرندو] mientras desprecia en [لس] [نوبس] creen que como ellos [دبريمس] mantener nuestra mirada fija en [لس] [ذيلس] yo estoy de [اقردو] en que [دبريمس] [لبنتر] [نوسترس] ojos y [منس] en [گستس] corporales de devocion segun nos [ايمپولسه] [ال] espiritu pero insisto en que nuestra actividad contemplativa no ha de dirigirse hacia arriba o abajo a este lado o [ال] otro [ادلنته] o atras como si fuera una [ماکينا] pues no es actividad de la carne sino [ابنتورا] de vida interior [امپرنديدا] en [ال] espiritu
+
+PARAGRAPH 4 — long_paragraph_unaligned
+ORIGINAL: 58 که ذيرتس اخمپلس ده صن 
+مرتين ی صن استبن نو صه هن ده تمر ليترلمنته کمو اخمپلس ده 
+البذيؤن هذيا اغيبا دورنته لا ارذيؤن کن رسپکتو ا لو که الگونس 
+پرسنس ديذن صبره صن مرتين ی صن استبن، دبمس رکردر که، 
+اونکه توبيرن بيسينس ده کريستو، فورن گرذيس اکسترردينريس 
+دستيندس ا کنفيرمر ونا بردد اسپيريتول. استس پرسنس صبن موی 
+بين که کريستو نو جبؤ نونکا لا کپا ده صن مرتين -کمو صی توبيرا 
+نذسيدد ده صر پرتگيدو کنترا لس المنتس!-. نو، استا 
+منيفستذيؤن فوه پرا اينستروکذيؤن ده اکجس ده نسترس که صمس 
+جمدس ا لا صلبذيؤن کمو ميامبرس دل ونيکو قرپو ده کريستو. کريستو 
+کنفيرمبا، ده استا فرما صيمبؤليکا، لو که يا هبيا انسنيدو ان ال 
+ابنگليو. اجی ليمس که تدو اکل که بيسته ا اون پبره و لو صيربه ان 
+ونا نذسيدد متقيل، فيسيکا و اسپيريتول پر عمور ده خسوس، ها 
+سربيدو ده هچو ا خسوس ميسمو ی صرأ رکمپنسدو پر ئل. ان استه 
+اخمپلو پرتيقلر ال صنير ان صو صبيدوريا دذيديؤ رتيفيکر ال 
+ابنگليو کن اون ميلگرو ی پر اسو صه اپرذيؤ ا صن مرتين بستيدو کن 
+لا کپا که استه هبيا دادو ا اون پبره. تدا ربلذيؤن کمو استا هچا 
+ا لس همبرس ان لا تيغا تينه اون پرفوندو صيگنيفيکدو اسپيريتول. ی 
+پر می پرته، کرو که صی لا پرسنا که لا رذيبه پوديرا کپتر استه 
+سيگنيفيکدو پرفوندو ده منرا ديستينتا، لا بيسيؤن صريا اينّذسريا. 
+اپرندمس، پوس، ا اير مأس اجأ ده لا دورا کرتزا ی مردر ان لو خوگسو 
+دل فروتو. آيا کؤمو هرمس استو ذيرتمنته، نو کمو لس هرخس، پوس 
+سن کمو بغچس که هن اپوردو لا کپا ی دسپوئس لا استرجن کنترا 
+لا پرد. منتنگأمونس ان لا بردد ی ابيتمس استا گرسرا کندوکتا. 
+نو دبمس کمر تنتا فروتا که جگومس ا ابغذر ال أربل، نی 
+همس ده ببر تن دسنفرندمنته که رمپمس لا کپا قندو نس 
+هيمس جندو. اهرا بين، ال أربل ی لا کپا رپرسنتن بيسينس 
+اکسترردينريس ی اترس گرذيس صنسيبلس تلس کمو لس گستس ده 
+دبذيؤن که هه صنيلدو. لا فروتا ی ال بينو رپرسنتن ال پرفوندو 
+سيگنيفيکدو اسپيريتول ده استس گرذيس. صی استس گستس استأن 
+اينسپيردس پر ال اسپيريتو، تينن صنتيدو ی صن گنوينس؛ ده لو 
+کنترريو، صن هيپؤکريتس ی فلشس. قندو صن اوتئنتيکس، صن ريکس ان 
+فروتو اسپيريتول، پر اسو نو دبمس دسپرذيرلس. آيا نو بسا 
+ربرنتمنته لا گنته نبله لا کپا پر ال بينو که کنتينه. پر لو 
+که رسپکتا ا لا اسذنسيؤن فيسيکا ده نوسترو صنير ا لا بيستا ده صو 
+مدره ی ده صهوس ديسذيپولس، آيا هن ده انتندر استو لس کنتمپلتيبس کمو 
+ونا اينبيتذيؤن ا استر ابسرتس دورنته لا ارذيؤن، اسپرندو 
+کنتمپلرله انترنيزدو ان صو گلريا و ده پيه ان لس ذيلس کمو لو بيو 
+سن استبن ذيرتمنته، ئل نو اسپرا که اسقدرينيمس ال ذيلو دورنته 
+ال تيمپو ده نوسترا اکتيبيدد اسپيريتول کن ال فين ده کنتمپلرله ده 
+پيه، صنتدو، اچدو و ان قلکير اترا پستورا. نو کنذمس ان 
+رعليدد لا نتورلزا ده لا هومنيدد گلريفيکدا ده نوسترو صنير، نی 
+کنذمس تمپکو لا پسيذيؤن که ها ادپتدو ان ال ذيلو. استو اس 
+تريبيل، پر اترا پرته. لو که صبمس اس که صو قرپو هومنو ی صو 
+الما استأن ونيدس پرا صيمپره کن صو ديبينيدد ان لا گلريا. نو صبمس 
+نی نذسيتمس صبر کء هذ، صينو تن صؤلو که صه پسي ا صی ميسمو ان 
+کمپلتا ليبرتد. قندو ان ونا بيسيؤن صه ربلا ا صی ميسمو ان استا و 
+اکجا پستورا، لو هذ پرا پنر ده رليبه صو منسخه اسپيريتول ی 
+نو پرا منيفستر صو صمبلنته ذلستيل. بی ا کلريفيکر مأس استو کن 
+اون اخمپلو. استر ده پيه اس صيمبلو ده اشيستنذيا و اپيو. انتس ده لا 
+بتجا، پر اخمپلو، اون اميگو ديرأ ا اترو: انيمو، کمردا. لوچا 
+بربمنته ی نو دکيگس ده أنيمو، پوس يو استرء ا تو لدو. 
+ابّيمنته، قندو ديذ يو استرء ا تو لدو، نو صه رفيره ا لا 
+پستورا فيسيکا، پوس کيزأ کمينن ان اون اسقدرؤن ده کبجريا هذيا 
+ونا بتجا که صه ها ده ليبرر ا کبجو. کيره دذير که ئل استرأ 
+اجی ديسپوستو ا آيودر. ده مدو صمخنته، نوسترو صنير صه اپرذيؤ ده 
+پيه ا صن استبن دورنته صو مرتيريو پرا درله أنيمس. نو تنيا 
+اينتنذيؤن ده درنس ونا لکذيؤن ده کؤمو صنير دسپيرتس. مأس بين، اس 
+کمو صی ديخرا ا تدس لس مأرتيرس ان لا پرسنا ده صن استبن: 
+ميرا، استبن! هه رسگدو ال فيرممنتو پرا ربلرمه ا می ميسمو کمو 
+پرسنته اکی. اش ده صبر که يو استی رعلمنته ا تو لدو کن می 
+فورزا امنيپتنته ديسپوستو ا آيودرته. اسی، پوس، منتنته ان تو فه ی 
+سپرتا انيمسمنته ال مرتل عسلتو ده لس که ته اپدرعن، پوس ته 
+کرنرء کن لا گلريا پر ال تستيمونيو که اش دادو ده می، ی نو صؤلو ا 
+تی، صينو ا تدس اکجس که صوفرن پر می عمور. اسپرو که انتيندس 
+اهرا که استس ربلذينس فيسيکس بن ديريگيدس ا منيفستر ونا 
+بردد اسپيريتول، اونکه پودا کدر اقلتا ا اون ابسربدر 
+سوپرفيذيل.
+SOURCE CANDIDATE: 
+LITERAL GLOSS (unknowns in brackets): 
+
+PARAGRAPH 5 — source_aligned_candidate
+ORIGINAL: 59 که لا اسذنسيؤن کرپرل ده کريستو نو ها ده تمرسه 
+کمو اخمپلو پرا پربر که لس همبرس هن ده فرزر صو منته هذيا 
+اغيبا دورنته لا ارذيؤن؛ که ان لا کنتمپلذيؤن صه ها ده البيدر ال 
+تيمپو، ال لوگر ی ال قرپو ابختس اهرا که، پوستو که نوسترو صنير 
+اسذنديؤ ا صو پدره فيسيکمنته کمو ديس ی کمو همبره، لا اسذنسيؤن 
+تينه تمبيئن پرا نسترس ونا لکذيؤن تنتو فيسيکا کمو اسپيريتول. ا 
+استو هه ده کنتستر ديذيندو که ان صو اسذنسيؤن لا هومنيدد ده 
+نوسترو صنير کدؤ ترنسفرمدا ی که صو قرپو، اونکه فيسيکو، ارا اون 
+قرپو اينمرتل. هبيا مورتو، پرو ان صو رسوغکذيؤن صه بيستيؤ ده 
+اينمرتليدد. صبمس که نوسترس قرپس رسوذيترأن تمبيئن ان گلريا 
+ان ال ولتيمو ديا. صرأن، پوس، اسپيريتوليزدس ی تن أگيلس کمو لو اس 
+اهرا نوسترو پنسمينتو. اغيبا و ابخو، ايزکيردا و درچا، دترأس و 
+دلنته صرأن ونا ی لا ميسما کسا، کمو نس ديذن لس تؤلگس. پرو 
+تدبيا نو همس رذيبيدو استا گلريا، ی پر لو ميسمو صؤلو پدمس صوبير 
+ال ذيلو ده ونا منرا اسپيريتول، که نو تينه ندا که بر کن لا 
+ديرکذيؤن ده لا که هبلمس اردينريمنته. کيرو که صپس کلرمنته 
+که لس که ابرن اسپيريتولمنته، ده مدو اسپذيل لس کنتمپلتيبس، 
+هن ده اندر کن کوتلا ا لا هرا ده اينترپرتر لو که لين. ليمس 
+البا و انترا و ايمپولسو، پرو دبمس درنس قنتا ده که استس 
+اکسپرسينس نو صه ديذن ان اون صنتيدو ليترل و فيسيکو. ايمپولسو و 
+مبيمينتو نو صه رفيره ا اون مبيمينتو فيسيکو نی لا پلبرا دسکنسو 
+ديذ رلذيؤن ا ونا پستورا ده رپسو و ده اينمبيليدد. پوس قندو 
+نوسترو تربخو اس اوتئنتيکو ی مدورو، اس تتلمنته اسپيريتول، الخدو 
+تنتو دل مبيمينتو کمو دل رپسو. ادمأس، صه پدريا افکتيبمنته 
+دسکريبير مخر ال تئرمينو ايمپولسو کمو ونا ترنسفرمذيؤن صوبيتا که 
+کمو ونا مذيؤن. ان قلکير کسو، ترتأندسه ده استا اکتيبيدد 
+اسپيريتول، البيدته تتلمنته ده لو که اس تيمپو، لکليزذيؤن فيسيکا 
+ی متقيل. صء کوتو، پر تنتو، پرا نو اينترپرتر لا اسذنسيؤن ان 
+تئرمينس ليترلس ی متقيل. نو فورذس تو ايمگينذيؤن دورنته لا 
+ارذيؤن ان اون لکو اينتنتو ده البر تو قرپو هذيا اغيبا کمو صی 
+کيسيرس جگر ا لا لونا. ان لا اسفرا دل اسپيريتو تدو استو کرذ 
+ده صنتيدو. پر لو که صه رفيره ا لا رعليدد فيسيکا ده لا اسذنسيؤن، 
+رقردا که صؤلو کريستو اسذنديؤ فيسيکمنته، کمو لو اتستيگون لس 
+اسکريتورس قندو ديذن: نديه ها صوبيدو ال ذيلو، صينو ال که ها 
+بخدو دل ذيلو: ال هيخو دل همبره. اسی، پوس، اون قندو نس فورا 
+پسيبله اهرا صوبير ال ذيلو فيسيکمنته (که نو لو اس)، لا کوسا صريا 
+ونا صبرعبوندنذيا ده پدر اسپيريتول ی نو ال اسفورزو ده لا 
+ايمگينذيؤن هذيا اغيبا و هذيا ابخو، ا لا ايزکيردا و ا لا درچا. 
+اس اينوتيل ی هرأس بين ان ابيتر استه اغر.
+SOURCE CANDIDATE: 59 que la ascension corporal de cristo no ha de tomarsecomo ejemplo para probar que los hombres han de forzar su mente hacia arriba durante la oracion que en la contemplacion se ha de olvidar el tiempo el lugar y el cuerpo objetas ahora que puesto que nuestro senor ascendio a su padre fisicamente como dios y como hombre la ascension tiene tambien para nosotros una leccion tanto fisica como espiritual a esto he de contestar diciendo que en su ascension la humanidad de nuestro senor quedo transformada y que su cuerpo aunque fisico era un cuerpo inmortal habia muerto pero en su resurreccion se vistio de inmortalidad sabemos que nuestros cuerpos resucitaran tambien en gloria en el ultimo dia seran pues espiritualizados y tan agiles como lo es ahora nuestro pensamiento arriba o abajo izquierda o derecha detras o delante seran una y la misma cosa como nos dicen los teologos pero todavia no hemos recibido esta gloria y por lo mismo solo podemos subir al cielo de una manera espiritual que no tiene nada que ver con la direccion de la que hablamos ordinariamente quiero que sepas claramente que los que obran espiritualmente de modo especial los contemplativos han de andar con cautela a la hora de interpretar lo que leen leemos eleva o entra o impulso pero debemos darnos cuenta de que estas expresiones no se dicen en un sentido literal o fisico impulso o movimiento no se refiere a un movimiento fisico ni la palabra descanso dice relacion a una postura de reposo o de inmovilidad pues cuando nuestro trabajo es autentico y maduro es totalmente espiritual alejado tanto del movimiento como del reposo ademas se podria efectivamente describir mejor el termino impulso como una transformacion subita que como una mocion en cualquier caso tratandose de esta actividad espiritual olvidate totalmente de lo que es tiempo localizacion fisica y materialidad se cauto por tanto para no interpretar la ascension en terminos literales y materiales no fuerces tu imaginacion durante la oracion en un loco intento de elevar tu cuerpo hacia arriba como si quisieras llegar a la luna en la esfera del espiritu todo esto carece de sentido por lo que se refiere a la realidad fisica de la ascension recuerda que solo cristo ascendio fisicamente como lo atestiguan las escrituras cuando dicen nadie ha subido al cielo sino el que ha bajado del cielo el hijo del hombre asi pues aun cuando nos fuera posible ahora subir al cielo fisicamente que no lo es la causa seria una sobreabundancia de poder espiritual y no el esfuerzo de la imaginacion hacia arriba o hacia abajo a la izquierda o a la derecha es inutil y haras bien en evitar este error
+LITERAL GLOSS (unknowns in brackets): [59] que la ascension [کرپرل] de cristo no ha de [تمرسه] como ejemplo para [پربر] que [لس] hombres han de [فرزر] su mente hacia arriba durante la oracion que en la contemplacion se ha de olvidar [ال] tiempo [ال] lugar y [ال] cuerpo objetas ahora que puesto que nuestro senor [اسذنديو] a su padre [فيسيکمنته] como dios y como hombre la ascension tiene tambien para nosotros una [لکذيون] tanto fisica como espiritual a esto he de [کنتستر] diciendo que en su ascension la humanidad de nuestro senor [کدو] [ترنسفرمدا] y que su cuerpo aunque fisico [ارا] un cuerpo [اينمرتل] habia [مورتو] pero en su [رسوغکذيون] se [بيستيو] de [اينمرتليدد] sabemos que [نوسترس] cuerpos [رسوذيتران] tambien en gloria en [ال] ultimo dia seran pues [اسپيريتوليزدس] y tan [اگيلس] como lo es ahora nuestro pensamiento arriba o abajo izquierda o derecha detras o delante seran una y la misma [کسا] como nos dicen [لس] [تولگس] pero todavia no hemos recibido esta gloria y por lo mismo solo podemos subir [ال] cielo de una manera espiritual que no tiene nada que ver con la direccion de la que hablamos ordinariamente quiero que sepas claramente que [لس] que obran espiritualmente de modo especial [لس] contemplativos han de andar con cautela a la hora de interpretar lo que leen leemos eleva o entera o impulso pero debemos darnos cuenta de que [استس] expresiones no se dicen en un sentido literal o fisico impulso o movimiento no se refiere a un movimiento fisico ni la palabra [دسکنسو] dice relacion a una postura de [رپسو] o de [اينمبيليدد] pues cuando nuestro trabajo es autentico y [مدورو] es totalmente espiritual alejado tanto del movimiento como del [رپسو] ademas se podria efectivamente describir mejor [ال] [تيرمينو] impulso como una [ترنسفرمذيون] [صوبيتا] que como una [مذيون] en cualquier caso [ترتاندسه] de esta actividad espiritual olvidate totalmente de lo que es tiempo [لکليزذيون] fisica y material se cauto por tanto para no interpretar la ascension en [تيرمينس] [ليترلس] y material no [فورذس] tu imaginacion durante la oracion en un [لکو] intento de [البر] tu cuerpo hacia arriba como si [کيسيرس] llegar a la [لونا] en la esfera del espiritu todo esto [کرذ] de sentido por lo que se refiere a la realidad fisica de la ascension recuerda que solo cristo [اسذنديو] [فيسيکمنته] como lo [اتستيگون] [لس] escrituras cuando dicen nadie ha [صوبيدو] [ال] cielo sino [ال] que ha [بخدو] del cielo [ال] hijo del hombre asi pues un cuando nos fuera posible ahora subir [ال] cielo [فيسيکمنته] que no lo es la causa seria una sobreabundancia de poder espiritual y no [ال] esfuerzo de la imaginacion hacia arriba o hacia abajo a la izquierda o a la derecha es inutil y [هراس] bien en evitar este [اغر]

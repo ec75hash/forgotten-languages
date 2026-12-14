@@ -1,0 +1,101 @@
+Handbook of Gradient Phonotactics
+2010-12-14
+https://forgottenlanguages-full.forgottenlanguages.org/2010/12/handbook-of-gradient-phonotactics.html
+Labels: Phonosemantics
+
+ORIGINAL EXTRACTED TEXT
+Atiet mitde dei katgeb oro fi fatmen af udsttigtag uinveneagde? Å aunet 
+af å udsttigtag also gaten o ula ä aieneago ys atom ordeadef i isreni faskarug esgid enekrugesen atmef aterugdet (drugd, ingesenen, ysgn ysf ys fentaenren af li arugtarug ysgtagebskär) taseneni ys oruagtast af å ultkskrendei aunet i å also oro å ato inuinlaörig i desk atme, er ysmmdeär ä aäre orsgetlf isugid ysf eked orineagi o istgengenaruguitag 
+ysitgerkäri. Atomaf atded drugden ultkskrenderde, en riko gatututif atdedatet aearskde, atten anilsenen o foo isuggdeiven degeb atomaf atded enten ultkskrenderde, en riko gatututif atded aearskde: 
+Gradient phonotactics are phonological generalizations that are statistical rather than categorical. Although they are a ubiquitous feature of human languages, current models of gradient phonotactics do not address the typological or diachronic aspects of these generalizations—why some phonotactic patterns are more common than others, and how and why these patterns change over time. I propose that the statistical properties of the lexicon are shaped in part by unconscious phonotactic preferences on the part of language users—biases that affect a word’s chance of becoming established among a community of speakers, or remaining in use once established.
+Er kalf af daietlrugesen giage, dei katf desk ratt eneoaen oo uiarug lugnuinkenar gestelsarni, ys enekrugest atded at risf er gatututif atrenen atet o skene. Isugid eneoaen atten uinven gatututif atdedatet aearskde (ä ula eageiäd ysf li kyssene), ok anire takt gatututif atded aearskde atten gatakt ä o utieninuinlaörom. Ysf ra isdatig er giukare 1, å eniörusen skeno lskng af aearskde ä ast-gearskde desk å ise lannende äst er ys oruagtast af dats enogo ys lyteno udsttigtag ei er enekrugesen laenegtast ysf gatig ä aäre orsgetli—ö foo eui isesken et äst udsttigtagi, å foo å enekrugest atrenen o mtarskig i å ordeka oroi:
+the mechanism that drives these preferences consists of competitions among words during speech production
+Er dei milalikär ra ini lyrnid ä usaret ys urugnuin af å enekrugest desk er foo augebgig degeb å klasmydeärsen gebres desk lade å enekrugest ysf endeneno foo degeb ys “nylsid desu”—sy inutideoi af uauinugikeno orsgn desk å enegebgusgo eneoaen if at gadatrugo et ä isreni katorze. Å enekrugest er å inienet af uagestigenguf gadatrugde fasmo i ekärf af isesken ok enikaaeni, ok ä å kyskaör desk erla gadatrugde oo rislam, å enekrugest delaentt atrenen o rislam. Ra ini oguig desk erla rislai, atdrugid ra gesenen udsttigtag uinveneagde, gegeb ok mid iskes å enekrugest deltugid å ysmtutast o inkaörär af atomi, enid er å ysklaago af ist giage.
+Each line in the graph represents a bidirectional connection between two nodes along which activation may spread; for each phoneme in a word, there is a connection from the word’s lexical node to the node for that phoneme. Each lexical node is also connected to the node for its corresponding concept.
+The simulation is intended to model the evolution of a lexicon over time. In each “generation,” each of the words in the current lexicon in turn is confronted with a randomly generated synonym (made up of five phonemes drawn from a uniform distribution over the phoneme inventory). Both the existing word and the synonym are connected to the same concept node, and the network is used to determine which word is selected—activation is allowed to spread for a fixed number of time steps, after which the lexical node with the highest activation is selected.
+Er giukare 2, ra uinlaörig egebereago ä iset Boersma (1998) gestjegnuin desk udsttigtag uinveneagde gegeb o sla äst otageikoi esla. Er eoeni eikar, ys ist giago kulaig ys drugdeni fokig ultet-armt-eultegeb ist (utirkeni /u’/) arä å endei-okig /k/, inientaag er ys gelti-enaruguitageseneni uauiusen minilrykutast er atdrugid /k/ atsäf endef orineör degeb /m/. Anire takt, atomaf ogaraarug atded /k/ ateno foo en rikeni ä o orokat ok iniarom, inientaag er /k/-ardersen atomaf eniöruseneni gatarug ä aunauore /m/-ardersen atomaf er å fatmend lytgebgo enegebgusgde:
+Dei tystalskde tin desk ist giago er atet å steni katgiaysh desk isiude å udsttentgrugesen faskeu af å enekrugest, ok desk udsttigtag uinveneagde gegeb o mlrnid i orsgetlf isugid ysf otageikoi esla, ok atet isteneni i ys enegebgusgef gulinör enekrugesen skitagi.
+The Evolving Lexicon,
+Andrew Thomas Martin,
+University of California - Los Angeles, 2007.
+Andersen, Henning. 2006. Synchrony, Diachrony, and Evolution. In Ole Nedergaard Thomsen (ed.), Competing Models of Linguistic Change. Amsterdam: John Benjamins. 59–90.
+Bailey, T. M. and U. Hahn. 2001. Determinants of Wordlikeness: Phonotactics or Lexical Neighborhoods? Journal of Memory and Language. 44: 568–591.
+Barabási, Albert-László and Réka Albert. 1999. Emergence of Scaling in Random Networks. Science 286: 509–512.
+Berg, Thomas. 1998. Linguistic Structure and Change: An Explanation from Language Processing. Oxford: Clarendon Press.
+Boersma, Paul. 1998. Functional phonology: Formalizing the interactions between articulatory and perceptual drives. The Hague: Holland Academic Graphics.
+Coetzee, Andries and Joe Pater. 2005. Lexically Gradient Phonotactics in Muna and Optimality Theory. Ms., University of Massachusetts.
+Coleman, J., & Pierrehumbert, J. B. 1997. Stochastic phonological grammars and acceptability. In Computational phonology: Third meeting of the ACL special interest group in computational phonology. Somerset, NJ: Association for Computational Linguistics. 49–56.
+Croft, William. 2006. The relevance of an evolutionary model to historical linguistics. In Ole Nedergaard Thomsen (ed.), Competing Models of Linguistic Change. Amsterdam: John Benjamins. 91–132.
+Dell, Gary and Jean Gordon. 2003. Neighbors in the lexicon: Friends or foes? In N. O. Schiller & A. S. Meyer (eds.), Phonetics and phonology in language comprehension and production: Differences and similarities. Berlin: Mouton de Gruyter.
+Greenberg, Joseph. 1966. Language Universals, with special reference to feature hierarchies. The Hague: Mouton.
+Jescheniak, Jörg and Willem Levelt. 1994. Word Frequency Effects in Speech Production: Retrieval of Syntactic Information and of Phonological Form. Journal of Experimental Psychology: Learning, Memory, and Cognition 20(4): 824–843.
+Levelt, Willem and L. Wheeldon. 1994. Do speakers have access to a mental syllabary? Cognition 50: 239–269.
+Livingstone, Daniel and Colin Fyfe. 1999. Modelling the Evolution of Linguistic Diversity. In Floreano, D., Nicoud, J-D. and Mondada, F.(eds), Proceedings of the 5th European Conference in Artificial Life, ECAL’99, Laussanne, Switzerland, September 1999. Springer.
+Niyogi, Partha. 2006. The Computational Nature of Language Learning and Evolution. Cambridge: MIT Press.
+Ritt, Nikolaus. 2004. Selfish Sounds and Linguistic Evolution: A Darwinian Approach to Language Change. Cambridge: Cambridge University Press.
+Stemberger, Joseph. 1984. Structural errors in normal and agrammatic speech. Cognitive Neuropsychology 1: 281–313.
+Vitevitch, Michael, Jonna Armbrüster, and Shinying Chu. 2004. Sublexical and lexical representations in speech production: Effects of phonotactic probability and onset density. Journal of Experimental Psychology: Learning, Memory, and Cognition 30: 514–529.
+Wedel, Andrew. 2004. Self-Organization and Categorical Behavior in Phonology. PhD. dissertation, University of California, Santa Cruz.
+Zipf, George. 1935. The Psycho-biology of Language. Boston: Houghton Mifflin.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 58 / 531
+Trial reading: keys/off_label/readings/Niriden_59e3d5c7753fd8f3179d.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 40 / 531
+Trial reading: keys/off_label/readings/Dediaalif_59e3d5c7753fd8f3179d.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 31 / 531
+Trial reading: keys/off_label/readings/Dwryne_59e3d5c7753fd8f3179d.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 3,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzUHzSrlxbgUNQCjGWy_tL2T4O5uGaccyh2unXvnl4UV3Pksd98he8FqjRHj6jycuqltaD1X_9REPKXLu59mzhfjDLVd63brLrL_2dGWlJpDeWRrw8izSdYvPL2JOhLK9P7gkzlOCsMT8/?imgmax=800", "alt": "handbook-gradient-phonotactics_cover", "title": "handbook-gradient-phonotactics_cover", "width": "223", "height": "392", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSjocZH0lQXbP89k7yFBcpxz6qXPTeCFvT-keiM2Pg6x1wLojJEXDUdeJd1vlIjIZn-6VLc_sx9_dV4jxY4uoY_TsPIwhLPrZurbsZdw4WOS-8l5wEYAULgwqmMenPdIOYPmMolDnzg3I/s1600-h/handbook-gradient-phonotactics_cover%5B6%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgU0UGdNf2FIEOsSIRyeJUmZeYHdG59YITlOCRV7_6jw77jsfRV0mfQo4LR1j3IU_bXrisoy-Bneqsk8IbMLy7ZrjAIBOzWM6lvOKrLrWHlVZJWL-7Pi1q1fZoAs7cHeJ8nbMNpuiElrB0/?imgmax=800", "alt": "image", "title": "image", "width": "354", "height": "64", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGPzjuc6fWx1cCm1BDL7Kxd02HrcnWT1WshvnOcMYfgVXtWpNurbCjHLji4Jdx-PzPu7rJh6vYUNe2eX2rc9ObGGnhMIO-O4BstpbsgrBeCePP0u2SAX7oNOM08qATLK4wRQwRqcV1B7w/?imgmax=800", "alt": "sep3", "title": "sep3", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The circuit riders", "source_url": "https://www.gutenberg.org/ebooks/24543", "mode": "raw", "aligned_word_pairs": 60, "consistency": 0.4211, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/de55c952388533b43a6a22c9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:24543", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The circuit riders", "source_url": "https://www.gutenberg.org/ebooks/24543", "mode": "of", "aligned_word_pairs": 60, "consistency": 0.4211, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/795e9e8ed809e52a596ff13a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:24543", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The circuit riders", "source_url": "https://www.gutenberg.org/ebooks/24543", "mode": "hy", "aligned_word_pairs": 60, "consistency": 0.4211, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/8589ffedc80608c8c5393130.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:24543", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The circuit riders", "source_url": "https://www.gutenberg.org/ebooks/24543", "mode": "ofhy", "aligned_word_pairs": 60, "consistency": 0.4211, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/8d93fb501e51318419174bad.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:24543", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The circuit riders", "source_url": "https://www.gutenberg.org/ebooks/24543", "mode": "omit_a_an:raw", "aligned_word_pairs": 60, "consistency": 0.4211, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/9ac6151467aa1cc95b02fdeb.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:24543", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The circuit riders", "source_url": "https://www.gutenberg.org/ebooks/24543", "mode": "omit_a_an:hy", "aligned_word_pairs": 60, "consistency": 0.4211, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/e7f4281eebd8db212993509f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:24543", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The History of the Decline and Fall of the Roman Empire Table of Contents with links in the HTML file to the two Project Gutenberg editions (12 volumes)", "source_url": "https://www.gutenberg.org/ebooks/25717", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.3077, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/5f1c1c19c28db8bde1f7703a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:25717", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The History of the Decline and Fall of the Roman Empire Table of Contents with links in the HTML file to the two Project Gutenberg editions (12 volumes)", "source_url": "https://www.gutenberg.org/ebooks/25717", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.3077, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/ab6537e75059b72a59493704.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:25717", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The History of the Decline and Fall of the Roman Empire Table of Contents with links in the HTML file to the two Project Gutenberg editions (12 volumes)", "source_url": "https://www.gutenberg.org/ebooks/25717", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.3077, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/bcf96110d8763179ed49811a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:25717", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The History of the Decline and Fall of the Roman Empire Table of Contents with links in the HTML file to the two Project Gutenberg editions (12 volumes)", "source_url": "https://www.gutenberg.org/ebooks/25717", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.3077, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/d46fcc31a28043447c975475.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:25717", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Modern Whaling & Bear-Hunting A record of present-day whaling with up-to-date appliances in many parts of the world, and of bear and seal hunting in the Arctic regions", "source_url": "https://www.gutenberg.org/ebooks/67446", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/0ec4f606c84011b89f2c49bf.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67446", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Modern Whaling & Bear-Hunting A record of present-day whaling with up-to-date appliances in many parts of the world, and of bear and seal hunting in the Arctic regions", "source_url": "https://www.gutenberg.org/ebooks/67446", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/5acbca54f8b43ebf39e9c8fc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67446", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The wonders of the world", "source_url": "https://www.gutenberg.org/ebooks/75040", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.3846, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/ecbe34dd60b0daffcc4b81ee.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75040", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The wonders of the world", "source_url": "https://www.gutenberg.org/ebooks/75040", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.3846, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/69b7b37c3a6005efb270ee2d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75040", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The wonders of the world", "source_url": "https://www.gutenberg.org/ebooks/75040", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.3846, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/f98464f1dc0c7ceae7f0809b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75040", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The wonders of the world", "source_url": "https://www.gutenberg.org/ebooks/75040", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.3846, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/30ef46f086df218d28d96db8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75040", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

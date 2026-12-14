@@ -1,0 +1,69 @@
+Hemuiş ke dubasa
+https://forgottenlanguages-full.forgottenlanguages.org/2022/07/hemuis-ke-dubasa.html
+LANGUAGE LABEL: Nura
+STATUS: partial dictionary gloss; no source identified for unsupported passages.
+Known-token coverage: 248/642 (38.6%)
+
+PARAGRAPH 3
+Āsaymid meydaen eamaynaen keal nusane ālal hunaid mwyf da digiş nāsid hualem hadēm, taealiş da meydata dy raluke da digiş. Meydaur āsaymid doeż ānaynair ānanaf, ānaynair ky cykiş, āleykne deaşsa āleykne āsaymid āseydata āsa fuifke āsaynasa fuifke kenene lasur, āleykne uaylaynaiş hadēm vusuem fuifke laveid.
+have [meydaen] does not [nusane] [alal] [hunaid] to [da] [digis] who [hualem] it [taealis] [da] [meydata] and [raluke] [da] [digis] this have [doez] [anaynair] [ananaf] [anaynair] [ky] [cykis] as long as have [aseydata] in [fuifke] [asaynasa] [fuifke] [kenene] [lasur] as though it [vusuem] [fuifke] own
+
+PARAGRAPH 4
+Idusaf ke da dwygda wyfafen, uaylaynair funata kuwyfke! Āsaynata ifehem āsa kealem ana uaymeydaid cymurem, Ahirmiz? Ahirmiz alemne: uaykikir ana sawygaf āsa kealem, funata Zarşa. Da āneydake iş da nāyliş cymuniş; da mamda iş da āsaylne cymuniş; da uaylasen iş da cymuniş mwyf da āldylid ke ālal maniş; da eyscymke iş da cymuniş mwyf da āldylid ke aladsa lavu; da esēn iş da cymuniş mwyf da āldylid ke ālal lamda; da sawygiş iş da cymuniş mwyf da āldylid ke ālal āneydaen, ālal āneydaen āsa āsaske daydke, ālal facyn kuwyfke, āsa āsaske aykavda.
+[idusaf] [ke] [da] [dwygda] world [uaylaynair] [funata] one [asaynata] many in [kealem] are [uaymeydaid] [cymurem] experience experience and they are what in [kealem] [funata] [zarsa] [da] [aneydake] [is] [da] [naylis] know [da] [mamda] [is] [da] [asaylne] know [da] [uaylasen] [is] [da] know to [da] [aldylid] [ke] [alal] [manis] [da] [eyscymke] [is] [da] know to [da] [aldylid] [ke] an [lavu] [da] [esen] [is] [da] know to [da] [aldylid] [ke] [alal] person [da] [sawygis] [is] [da] know to [da] [aldylid] [ke] [alal] [aneydaen] [alal] [aneydaen] in good [daydke] [alal] fruitful one in good [aykavda]
+
+PARAGRAPH 5
+Da nāyliş cymuniş iş fadūr āmaylid wydutaf ke kaykaf. Hadēm iş bakāf āmaylid da āsaylne cymuniş; āsaymid sāmur āsasda āleykne debuke da āldylid ke da āsaylne cymuniş.
+[da] [naylis] know [is] [fadur] by [wydutaf] [ke] [kaykaf] it [is] [bakaf] by [da] [asaylne] know have [samur] [asasda] as [debuke] [da] [aldylid] [ke] [da] [asaylne] know
+
+PARAGRAPH 6
+Da āsaylne cymuniş iş bakāf āmaylid da maniş cymuniş; āsaymid sāmur āsasda āleykne debuke da āldylid ke da maniş cymuniş. Da şēprat iş bakāf āmaylid da lavu cymuniş; āsaymid sāmur āsasda āleykne debuke da āldylid ke da lavu cymuniş. Da lavu cymuniş iş bakāf āmaylid da şēprat; āsaymid sāmur āsasda āleykne debuke da āldylid ke da digiş cymuniş. Da digiş cymuniş iş bakāf āmaylid da āneydaen cymuniş; āsaymid sāmur āsasda āleykne debuke da āldylid ke da āneydaen cymuniş.
+[da] [asaylne] know [is] [bakaf] by [da] [manis] know have [samur] [asasda] as [debuke] [da] [aldylid] [ke] [da] [manis] know [da] [seprat] [is] [bakaf] by [da] [lavu] know have [samur] [asasda] as [debuke] [da] [aldylid] [ke] [da] [lavu] know [da] [lavu] know [is] [bakaf] by [da] [seprat] have [samur] [asasda] as [debuke] [da] [aldylid] [ke] [da] [digis] know [da] [digis] know [is] [bakaf] by [da] [aneydaen] know have [samur] [asasda] as [debuke] [da] [aldylid] [ke] [da] [aneydaen] know
+
+PARAGRAPH 7
+Idusaf ke da dwygda wyfafen, uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da nāyliş cymuniş, āsaynata ifehem ana guyrid āsa fuifke sasene? Ahirmiz alemne: fuifke sasene idusem fuifke nabanazdiştas alemke āsamne uaymamda gacydem wyfemta.
+[idusaf] [ke] [da] [dwygda] world [uaylaynair] [funata] one if [alal] [digis] [aynulne] [da] [naylis] know [asaynata] many are [guyrid] in [fuifke] [sasene] experience and [fuifke] [sasene] [idusem] [fuifke] [nabanazdistas] [alemke] for what is [wyfemta]
+
+PARAGRAPH 8
+Idusaf ke da dwygda wyfafen, uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da āsaylne cymuniş, āsaynata ifehem ana guyrid āsa fuifke sasene? Ahirmiz alemne: fuifke sasene idusem fuifke nabanazdiştas alemke āsamne sawygaf gacydem wyfemta.
+[idusaf] [ke] [da] [dwygda] world [uaylaynair] [funata] one if [alal] [digis] [aynulne] [da] [asaylne] know [asaynata] many are [guyrid] in [fuifke] [sasene] experience and [fuifke] [sasene] [idusem] [fuifke] [nabanazdistas] [alemke] for what is [wyfemta]
+
+PARAGRAPH 9
+Uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da maniş cymuniş, āsaynata ifehem ana guyrid āsa fuifke sasene? Ahirmiz alemne: fuifke sasene idusem fuifke nabanazdiştas alemke āsamne ruwyḑa gacydem wyfemta.
+[uaylaynair] [funata] one if [alal] [digis] [aynulne] [da] [manis] know [asaynata] many are [guyrid] in [fuifke] [sasene] experience and [fuifke] [sasene] [idusem] [fuifke] [nabanazdistas] [alemke] for [ruwyda] is [wyfemta]
+
+PARAGRAPH 10
+Uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da lavu cymuniş, āsaynata ifehem ana guyrid āsa fuifke sasene? Ahirmiz alemne: fuifke sasene idusem fuifke nabanazdiştas alemke āsamne eaşulid gacydem wyfemta.
+[uaylaynair] [funata] one if [alal] [digis] [aynulne] [da] [lavu] know [asaynata] many are [guyrid] in [fuifke] [sasene] experience and [fuifke] [sasene] [idusem] [fuifke] [nabanazdistas] [alemke] for what is [wyfemta]
+
+PARAGRAPH 11
+Idusaf ke da dwygda wyfafen, uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da digiş cymuniş, āsaynata ifehem ana guyrid āsa fuifke sasene? Ahirmiz alemne: fuifke sasene idusem fuifke nabanazdiştas alemke āsamne keysem gacydem wyfemta.
+[idusaf] [ke] [da] [dwygda] world [uaylaynair] [funata] one if [alal] [digis] [aynulne] [da] [digis] know [asaynata] many are [guyrid] in [fuifke] [sasene] experience and [fuifke] [sasene] [idusem] [fuifke] [nabanazdistas] [alemke] for what is [wyfemta]
+
+PARAGRAPH 12
+Uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da āneydaen cymuniş, āsaynata ifehem ana guyrid āsa fuifke sasene? Ahirmiz alemne: fuifke sasene idusem fuifke nabanazdiştas alemke āsamne ālal uaylayşēn wyfemta.
+[uaylaynair] [funata] one if [alal] [digis] [aynulne] [da] [aneydaen] know [asaynata] many are [guyrid] in [fuifke] [sasene] experience and [fuifke] [sasene] [idusem] [fuifke] [nabanazdistas] [alemke] for [alal] is [wyfemta]
+
+PARAGRAPH 13
+Uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da nāyliş cymuniş, vutune iş da lewygir meydaen āsaymid sāmur lerāf? Ahirmiz alemne: uaymamda gacydem tawyfaf nāylem da aspahe aştra, uaymamda gacydem tawyfaf nāylem da sy raoşo çarana.
+[uaylaynair] [funata] one if [alal] [digis] [aynulne] [da] [naylis] know for [is] [da] do [meydaen] have [samur] direct experience and what is it [naylem] [da] call permanent what is it [naylem] [da] are [raoso] [carana]
+
+PARAGRAPH 14
+Uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da āsaylne cymuniş, vutune iş da lewygir meydaen āsaymid sāmur lerāf? Ahirmiz alemne: sawygaf gacydem tawyfaf nāylem da aspahe aştra, sawygaf gacydem tawyfaf nāylem da sy raoşo çarana.
+[uaylaynair] [funata] one if [alal] [digis] [aynulne] [da] [asaylne] know for [is] [da] do [meydaen] have [samur] direct experience and what is it [naylem] [da] call permanent what is it [naylem] [da] are [raoso] [carana]
+
+PARAGRAPH 15
+Uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da maniş cymuniş, vutune iş da lewygir meydaen āsaymid sāmur lerāf? Ahura mazda alemne: ruwyḑa gacydem tawyfaf nāylem da aspahe aştra, ruwyḑa gacydem tawyfaf nāylem da sy raoşo çarana.
+[uaylaynair] [funata] one if [alal] [digis] [aynulne] [da] [manis] know for [is] [da] do [meydaen] have [samur] direct [ahura] [mazda] and [ruwyda] is it [naylem] [da] call permanent [ruwyda] is it [naylem] [da] are [raoso] [carana]
+
+PARAGRAPH 16
+Uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da lavu cymuniş, vutune iş da lewygir meydaen āsaymid sāmur lerāf? Ahirmiz alemne: eaşulid gacydem tawyfaf nāylem da aspahe aştra, eaşulid gacydem tawyfaf nāylem da sy raoşo çarana.
+[uaylaynair] [funata] one if [alal] [digis] [aynulne] [da] [lavu] know for [is] [da] do [meydaen] have [samur] direct experience and what is it [naylem] [da] call permanent what is it [naylem] [da] are [raoso] [carana]
+
+PARAGRAPH 17
+Uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da digiş cymuniş, vutune iş da lewygir meydaen āsaymid sāmur lerāf? Ahirmiz alemne: keysem gacydem tawyfaf nāylem da aspahe aştra, keysem gacydem tawyfaf nāylem da sy raoşo çarana.
+[uaylaynair] [funata] one if [alal] [digis] [aynulne] [da] [digis] know for [is] [da] do [meydaen] have [samur] direct experience and what is it [naylem] [da] call permanent what is it [naylem] [da] are [raoso] [carana]
+
+PARAGRAPH 18
+Uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da āneydaen cymuniş, vutune iş da lewygir meydaen āsaymid sāmur lerāf? Ahirmiz alemne: ālal uaylayşēn tawyfaf nāylem da aspahe aştra, ālal uaylayşēn tawyfaf nāylem da sy raoşo çarana.
+[uaylaynair] [funata] one if [alal] [digis] [aynulne] [da] [aneydaen] know for [is] [da] do [meydaen] have [samur] direct experience and [alal] is it [naylem] [da] call permanent [alal] is it [naylem] [da] are [raoso] [carana]

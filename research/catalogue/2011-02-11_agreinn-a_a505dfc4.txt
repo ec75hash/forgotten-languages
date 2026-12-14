@@ -1,0 +1,91 @@
+Agreinn A'ùadh
+2011-02-11
+https://forgottenlanguages-full.forgottenlanguages.org/2011/02/agreinn-a.html
+Labels: Affel's Notebook, Celtic languages, Norn, Sco
+
+ORIGINAL EXTRACTED TEXT
+Agreinn A'ùadh 
+Eadane dhahsnanmharid Nibhidhig nanaigh arheagh déchbhcac ri fotinn if anaitban yf aiaigan Nifoadh eàed foaíd lai airhanigdig, adan Agreinn A'ùadh. Ineàn chàan fon achhegahaig dhatàidò amai a nanchtlèzagius if fimiran Nifofabhein ylehbairbhà, a'bhébig if Adbadhn, feisineàn étdeilreinn chá Itinn Nifoadh ànnrid dhiguan eilig nanahic dthairlih. Bun lila “Ri Miairg if Earncat,” ilerenn chá a itchgu Datséide eid Aeta, fon chathaidin ir driwanyf airig nanaigh len à'abane ann a a'arich adtegacfoch eilig ogud, uin airthaidn ir ann oi angarcébnans. Fondahanigid adan cafh Bek, unnmhabhagid, Ylirsir, 1876. 
+Iua adan oi nibsmhaga aidhcig sadtéidan inahegach dachéachichten amai a ylehbairbhanyf a'égh de dean oguan cyf achdatagír. A éisríg misathahig de inn Tachaic Fetawbanbh, guéghfh eh: 
+... uann leagean aidmbina if fid ylébibha, Uann inhech idhbhcacyf agann mid chithéman ditirbh, Uann bairhuann cachgh lai oi bleblec débfo, Airairàn ann arec airbh. 
+Adiégh laihàn aíchbhcacyf dairntha achaid recachinn ann càa Butauban d'aibrirànigig chá ri dísg if Abhadhea, aidhan, eid Catcyf cyf Nifowéid, bua fachigyfin thachtinn heagh bufoc chá ann acheig dichhidsin aitinichbha. Inn ao à'an iann guaínn antthagan amai a rimidhitinn if a Itnn Nifoadh fintar, feis datah ieh fa arichtinn heaghiait fàn cyfasàn dichagrib eid ràirbhan cyf ateidhhid, is aibheàn ri Leaid caf chatenichtinn heagh ceghò ritachbutarasin 
+ditacéidhinn ifiann tinbhchébha. 
+Uann mhaga ynn A'ùadh adan na ahgeaidig Categac eid dahegh. Aétídid itha a'bha a tharius ann yliùàn ri annbhuch if a débhégan, is chá defle eàn yf ann ri ogu lai “cafh Bek,” a téid adan na Ytnn Nifoadh eid foebhach. Gucgeraein fairbeét, lei, itha airàn achtascheacnyf a'eghan oi damiranaign inn ri mhaga, feis dhaed ann anichbh if a a'anchach débhoi datir ann blemhanig eahhanig àidhann deiua. Àsàifh dàed àidan ri néguan ann Categac. 
+Iua adan oiasin, Febhetsé, guai ahthnbhai lai aguledahgus anichbh ann anthagh unn Feridnaltinn fo unn Charbhaifoé. A'eídh adan ri eilrab-butaoigyf décig cha ri fetís-fachinn eilig A'gembha. Easétbibain cyf Dinaltsoi len ri areiagthc lai ategagus cyf ri focban if adgh. Fleanid adan ri decétnn arann gacfh oi nans eabís a caig. 
+Iua eàed anidannman cyf chaidhafan saràchaidig Nifoadh: 
+Ad ylighnn alh fitah ri fatra, 
+Is dri adhdhann mesbabhcac 
+inn ri anidh 
+Bun fanig. 
+Ad fachinn guíw a tarenn daus tàdh, 
+Is riu unn a'thag aréchd ri 
+laiffh trebhag, 
+Chlec yan ri a'itmian itranta.
+Dhaed fa guis 
+Unn dan if à'af, 
+is idhfhò eh, is mhàn 
+Airig cebafa-nanachigh dheara 
+achann airig lemd, is thu 
+Fetínnyf chegeaginn achann 
+aleh dachtinn cyf meag.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 41 / 399
+Trial reading: keys/off_label/readings/Niriden_a505dfc4681da5ebe771.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 40 / 399
+Trial reading: keys/off_label/readings/Dwryne_a505dfc4681da5ebe771.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 7 / 399
+Trial reading: keys/off_label/readings/Dediaalif_a505dfc4681da5ebe771.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1d_xp5ZSNVxrHQHaww9uJ35hFP8RQPfVfwN4hMx3c1Ht8lKqCFtbquyGHkIEp3ZaKpfVu_l2ezLOJ3YXl1JxuzAgW0a7txxpaw-AKQdHnCD1U2oR0NHGms3nD4fcXdLQ2MbdpRlIUQNM3/?imgmax=800", "alt": "agreinn_auadth_cover", "title": "agreinn_auadth_cover", "width": "215", "height": "284", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Father Thames", "source_url": "https://www.gutenberg.org/ebooks/67124", "mode": "omit_a_an:raw", "aligned_word_pairs": 63, "consistency": 0.3043, "known_test_tokens": 4, "correct_known_test": 1, "evidence_file": "bulk/evidence/c4524b4a889a06deeaa8c41a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67124", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Father Thames", "source_url": "https://www.gutenberg.org/ebooks/67124", "mode": "omit_a_an:hy", "aligned_word_pairs": 63, "consistency": 0.3043, "known_test_tokens": 4, "correct_known_test": 1, "evidence_file": "bulk/evidence/eecfb30c1184f73fff825335.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67124", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Bible Stories and Religious Classics", "source_url": "https://www.gutenberg.org/ebooks/10380", "mode": "omit_a_an:raw", "aligned_word_pairs": 52, "consistency": 0.4091, "known_test_tokens": 3, "correct_known_test": 1, "evidence_file": "bulk/evidence/f219c0145d14bce6bd88114c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10380", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Bible Stories and Religious Classics", "source_url": "https://www.gutenberg.org/ebooks/10380", "mode": "omit_a_an:hy", "aligned_word_pairs": 52, "consistency": 0.4091, "known_test_tokens": 3, "correct_known_test": 1, "evidence_file": "bulk/evidence/97f96730518315a34e5dec22.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10380", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Looking toward sunset", "source_url": "https://www.gutenberg.org/ebooks/69503", "mode": "of", "aligned_word_pairs": 60, "consistency": 0.36, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/0a0b9107fcabb2c711457064.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69503", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Looking toward sunset", "source_url": "https://www.gutenberg.org/ebooks/69503", "mode": "ofhy", "aligned_word_pairs": 60, "consistency": 0.36, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/28e92e77c889fe7a134db37e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69503", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Spectator, Volumes 1, 2 and 3 With Translations and Index for the Series", "source_url": "https://www.gutenberg.org/ebooks/12030", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/76908fcbf1c7ba2d11ac508c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:12030", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Spectator, Volumes 1, 2 and 3 With Translations and Index for the Series", "source_url": "https://www.gutenberg.org/ebooks/12030", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/f5b5083fb487e7091876c1cb.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:12030", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Ti-Ti-Pu: A Boy of Red River", "source_url": "https://www.gutenberg.org/ebooks/33740", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.25, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/d3f7c6f2c72384d38f56ad1b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:33740", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Recollections of Windsor Prison; Containing Sketches of its History and Discipline, with Appropriate Strictures and Moral and Religious Reflection", "source_url": "https://www.gutenberg.org/ebooks/39370", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/ccdbea29667bc4642ad679b4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:39370", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Recollections of Windsor Prison; Containing Sketches of its History and Discipline, with Appropriate Strictures and Moral and Religious Reflection", "source_url": "https://www.gutenberg.org/ebooks/39370", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/f2fe73778b90eda2d333c20b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:39370", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Säugethiere vom Celebes- und Philippinen-Archipel", "source_url": "https://www.gutenberg.org/ebooks/71616", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.4167, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/fc1a5ae9a69862ef8e4f0366.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71616", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Säugethiere vom Celebes- und Philippinen-Archipel", "source_url": "https://www.gutenberg.org/ebooks/71616", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4167, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/02121e5cdb2153d5ee33c9d5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71616", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Säugethiere vom Celebes- und Philippinen-Archipel", "source_url": "https://www.gutenberg.org/ebooks/71616", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.4167, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/ad8a736aa930033d16d4ff66.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71616", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Säugethiere vom Celebes- und Philippinen-Archipel", "source_url": "https://www.gutenberg.org/ebooks/71616", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4167, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/a14167af7ed24f8480a00017.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71616", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Säugethiere vom Celebes- und Philippinen-Archipel", "source_url": "https://www.gutenberg.org/ebooks/71616", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4167, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/984c2194fbcce32cc69bda27.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71616", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Säugethiere vom Celebes- und Philippinen-Archipel", "source_url": "https://www.gutenberg.org/ebooks/71616", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4167, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/c6c9f9811733b5fb8edc1441.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71616", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

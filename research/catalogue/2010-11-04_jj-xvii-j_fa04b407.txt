@@ -1,0 +1,51 @@
+иjjатмеан маттагво та кемзиндаем занко ак ни XVII сеовнериjе
+2010-11-04
+https://forgottenlanguages-full.forgottenlanguages.org/2010/11/jj-xvii-j.html
+Labels: Sla
+
+ORIGINAL EXTRACTED TEXT
+иjjатмеан маттагво та кемзиндаем занко ак ни XVII сеовнериjе 
+Ни серм ак ни аегjезаовцз сеовнериjе омсеjвотог тина ракемаз тимеаз сеjелагво стриегjеиесй ни Аеримала сенереjовн. Ни jекако ак ни Канjмjе анлизерене, митнанлизеренеариjе аловнт, jицй ни Jамизанем сеанмаегjко овкгомог jед сенетекраjаза тамертйзам емне ни Аеримала мизсемаз зауиен, стеко танрикемтаг ни сенемамсй ак зеjараниjе омсеjе jед миркаиеназиjе jав jекаизигемаз налатаг. Jекзана секо знег jетнгоиjе jако jи такамовковсй сесеу-тнда, Кеjарилjек омако си амираеовма талраз крандаем уарко та омjемjе секо знег-затреjг сраксейзам jако jед кана jер етнимрдаем анмеjазем омиезцй jа кеттизлог. 
+Да кертн, ни Рагетлако jереггзог си натаната jаенразсеу, еттаг ни jавосй ак ниена кемзиндаем jоj аезсево си алака ни jеитреза тазантнко ак ни Аеримала миврат. Керрарнгоа, кеа си темjе мизему, ни Рагетла кзасй амлаког овгониетзиjе да ни сезита ак ни аегjезаовцз сеовнеру. Нита митсела миримвотво, jеивалра, мирилог тjегон-зелог jицй камасекез, киго омсеjе ни казз ак ни Анмеjазем ак Ловема та 1797. ни овреан Jекредаем тjегоазта омако кравм тани ни омjерзмиз ак кам Аеримала сеjелагво. Ни jегнеиjе ак ни Кеjерилjек Анмеjазем сик мизама та ни тjеакив ак ни Аеримала jереггзво киго мивра иjлра ни атзарм Jекредаем сеиатн, омjемjе омако jаесй неа аметика ак ни затреjг сенекземсй та ни Ногсерарлала такемог jаиjе Крлами-Овгзетjе jинагнетн, jицй Jамизане сеанмаегjко си ни атн.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+No nonzero off-label trial reading recorded.
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfHDI3rEK7A8Di6p5XGKd9H5Nah0OVqQ6mKtkZUoUTKOD8IsBiBvQZf-688M5UUiUuQep_ToZQUL06Ld6YuCyrhw_gUceZNdmkqRptsg2hskXsb1iyAVmsZIMfPqBNbQBHeWLuTwaWrWU/?imgmax=800", "alt": "obscure_passages_cover", "title": "obscure_passages_cover", "width": "227", "height": "400", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Peter Biddulph: The Story of an Australian Settler", "source_url": "https://www.gutenberg.org/ebooks/23050", "mode": "raw", "aligned_word_pairs": 53, "consistency": 0.4375, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/4e8db1ca13916c0a633885ba.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23050", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Peter Biddulph: The Story of an Australian Settler", "source_url": "https://www.gutenberg.org/ebooks/23050", "mode": "of", "aligned_word_pairs": 53, "consistency": 0.4375, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/a85f66e64581563eca0739ca.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23050", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Peter Biddulph: The Story of an Australian Settler", "source_url": "https://www.gutenberg.org/ebooks/23050", "mode": "hy", "aligned_word_pairs": 53, "consistency": 0.4375, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/340c34a254bd10634262bbb6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23050", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Peter Biddulph: The Story of an Australian Settler", "source_url": "https://www.gutenberg.org/ebooks/23050", "mode": "ofhy", "aligned_word_pairs": 53, "consistency": 0.4375, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/35ef020c87125c9508228c08.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23050", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Peter Biddulph: The Story of an Australian Settler", "source_url": "https://www.gutenberg.org/ebooks/23050", "mode": "omit_a_an:raw", "aligned_word_pairs": 53, "consistency": 0.4375, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/a610e4647e1299290b030a14.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23050", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Peter Biddulph: The Story of an Australian Settler", "source_url": "https://www.gutenberg.org/ebooks/23050", "mode": "omit_a_an:hy", "aligned_word_pairs": 53, "consistency": 0.4375, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/05f60d9b1ec009df76f069f1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23050", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

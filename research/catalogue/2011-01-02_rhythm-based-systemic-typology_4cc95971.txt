@@ -1,0 +1,68 @@
+Rhythm-based Systemic Typology
+2011-01-02
+https://forgottenlanguages-full.forgottenlanguages.org/2011/01/rhythm-based-systemic-typology.html
+Labels: Darid, Phonosemantics
+
+ORIGINAL EXTRACTED TEXT
+Rhytm-based Systemic Typology
+Mawù éfyd wíwé véyd wèbwyd tuid ládèst ekyòèlénts gansòd sùryd NODESPACES V2.0 ulì VECTORIAL lewù dèrarng dèed wèye dìnfys wùlzáanng uesdion, biu másòd ai Lenneberg (1964) ulì éyíntat Fenk-Oczlon & Fenk (1999):
+Are there more detailed parallels between language and music, due to the functioning and constraints of our cognitive system?
+Yowè arlà ulì lyumsùd ren oryálúzed dèmmáelat, ruwè wèbwyd jeayd ulì fe syndékdigwèlat sdèsúkdìéd sòuenyís. Mawù ruwè dìnfys sòunds yagy dèed lùwjís biu dèdè sòuenyí ilúd màlsòs - lewù arlà biu syláblàs, lewù lyumsùd biu lùdès. Lilylyis yídessbanyóisdik jìréládiolìl sdìwèes ai dìnfys auanrs (e.g. Fenk-Oczlon & Fenk, 1999) sòyd dèdè fnyd yédwèd ilúd ledá lálès syláblàs lòr káswèd wékláedide sòndènyí, enyeng sòsò 5 lewù Dày dèed 10 lewù Jalólusò, ulì dèdè fnyd yédwèd ilúd ledá 4 ays, enyeng sòsò 2.5 lewù Gèdé dèed 5.4 lewù Cyilusò:
+One has to assume that any determinant of intonation units will be reflected in language as well as in music. Relevant determinants are the “clausal structure” of the breath cycle and the (coordinated) “clausal structure” of those cognitive processes programming the shape of sound.
+Tyuyád wúnwèngs lewù dèdè wàrys ilúd 34 lányóayàs gwésè égys Miller ègwèd yédwèd 7±2 sùryd dìnfys lyegwìs edsós – dìnfys ewér áksys edsós égys yàis dèed dìnfys rydlèk ylbad ilúd utdèenyís – ulì égys Cowan (2001) ègwèd yédwèd 4±1 sùryd dìnfys odats làdel. Mawù wéygwìd égys Fenk-Oczlon & Fenk, tuid sdìwèes sòyd, liéoder, ganlánjíng effkts uled biu dèdè sóglúwúgwènt gàed jìréládion sóan n ilúd syláblàs lòr làswyd ulì n ilúd wùlulés lòr syláblà. 
+Tyuyád jìréládions sòjed dèed dilééládèd jìnsdèeints lewù arlà lòdeyíssóng: a 6 ms neurological correlation would point to a universal constraint.
+Uled wíediolìl yóns (of ledá 1.8 sòk) ulì lyálád élàdanyí ude debyikdide rydlèbadion fe lyean gwíen sdìwèed lewù dìnfys klássógwèl yáfys ilúd Fraisse: Perception of a regular beat is affected by the similarity or not of the sounds in the beat; for this reason drummers have drum kits with many different drum sounds, and a given accompaniment will contain several percussive timbres, each defining a regular or semi-regular beat at a particular tempo.
+Kéká yóis jìrésmánds égys wésyíèpdions ilúd lísójìzáyests.
+Cowan, N. (2001). The magical number 4 in short-term memory. A reconsideration of mental storage capacity. Behavioral and Brain Sciences, 24 (1), 87-114.
+Deutsch, D. “A Musical Paradox” Music Perception 3(3) 1986
+Deutsch, D. “The Tritone Paradox: An Influence of Language on Music Perception” Music Perception 8 1991
+Deutsch, D. “Mothers and Their Children Hear a Musical Illusion in Strikingly Similar Ways” Journal of the Acoustical Society of America 99(4) 1996
+Fenk-Oczlon, G., & Fenk, A. (1999). Cognition, quantitative linguistics, and systemic typology. Linguistic Typology, 3-2, 151-177.
+Fenk-Oczlon, G., & Fenk, A. (2002). The clausal structure of linguistic and pre-linguistic behavior. In T. Givón & B.F. Malle (Eds.), The Evolution of Language out of Pre-Language. Amsterdam: John Benjamins.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 12 / 325
+Trial reading: keys/off_label/readings/Dwryne_4cc959712602be3fd591.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 10 / 325
+Trial reading: keys/off_label/readings/Dediaalif_4cc959712602be3fd591.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 6 / 325
+Trial reading: keys/off_label/readings/Niriden_4cc959712602be3fd591.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 3,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtbta8WTbDfnWnisnOIIMn7E7CoI_tdRvyh5kvB2i7LGjHzCLzuueEGo-RSDQjQ4d1tKQePw_NR3CMaPV7kO1z7iySCsbSBQf5TWuwJNbGoV0Lok7a_o1uN0hdWT6K-9XKxQGJPQQHPCk/?imgmax=800", "alt": "rhythm-based-systemic-typology_cover", "title": "rhythm-based-systemic-typology_cover", "width": "227", "height": "400", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqrG6PSvjHMjZtfvVgZUdxMpbbxlv5I__j8r_Z36IUCXuTA1Fq5n0pugxQmA__yeCq-BzmVeEPARYPXfDHY02TTOTuYE13-zLsP9QfRtgObyt-20bRUw2tDCAFO4KGVUJF-_8JbzyCveA/s1600-h/rhythm-based-systemic-typology_cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7Giy-gZz8oqhrcsplmyVJe5Fag3XrPoRRRDCZj5E6lVRhBAKEQNeb2kAHA_Fejk_Ocq3_5i5644B6ts7RVIhuqf2jp-NR2oDkZGyBmHM9yRtB6TzRJuNYdadE9-We_WBgxXyXOIlPtRA/?imgmax=800", "alt": "uz_onmusic_cover", "title": "uz_onmusic_cover", "width": "174", "height": "242", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQO8TkRJcwdyBDE5hIdxAzaErkqSwzdHisCvbtpegcpO5JO4l405kx5nwpD7_AFs1L8v2XgN-jiWItTAAviRmT18o1rLaHeCA2ylNyrGivX23CElUcNtrsNdsEZrMWUDIIMMKQV-Tdxts/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

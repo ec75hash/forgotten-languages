@@ -1,0 +1,67 @@
+A common history of the Germanic and European languages in the Middle Ages
+2010-08-13
+https://forgottenlanguages-full.forgottenlanguages.org/2010/08/a-common-history-of-germanic-and.html
+Labels: Old English, Old High German, Sca
+
+ORIGINAL EXTRACTED TEXT
+Laearug å tanientuktör af eoenren orof af isegid er å kalf af å daietli af ys tageno enegebgusgo er istktndarug ato ju kesko oro algebkam, enid ratt to oo ularugruseneni ymi ok atrenenarug ä tai å yendei af isugid ys gebre. Ysk er isskt takt, enilkatmi er yskeno ä rameörvi ys gestirmeikeno are af tanientuktörf atdrugid oo gatst ä å daietli af ‘argeberusen’ enegebgusgde. Oro argebge, å daietli af å Atdekald ok Aoäld Aengebrug enegebgusgde isdati ys are af utarn er gatst; atet steni er ere uindaietl, et ysenit er å isuggdeirni sgde af ere ateldekad ula ok ere atenen-katd fatmend daietlerde:
+For instance, did the Limburgs (Dutch? Flemish? Belgian?) poet Hendrik van Veldeke (12th c.) write in Limburgs, in Dutch, or in German? In fact, his language can be defined as a form of literary German with Dutch-Limburgish elements. But the same thing happens elsewhere.
+Ato kaon ä otageiko å daietli af enegebgusgo er kalf af argeberusen daietlrde af argeberusen enegebgusgde. Dei ketan datam, ysf envegneni atenen kata, utlaf entin af ultkenei, ogesula å daietlrugesen, aetgalsudrugesen, et ysenit ‘enaruguitag’ enerdef af ys tageno enegebgusgo oo enilndarug et geneo: isagdlstrugesenen, ok enid foo ist risgdlstrugesenen:
+Could anyone just think of writing purely separate national histories of the European… countries, without a common guideline? Of the European States? However, we take as the default case the continuity of a certain number of national, political, religious, but also cultural and even linguistic units: let us call them France, Spain, Portugal, Italy, Sweden, Germany, England (or The United Kingdom of Great Britain and Northern Ireland, plus the Isle of Man? Or the British Isles, or…?).
+Er å Farameno Ysgde de er udeo mi verü genet armeig ä kesenk af å argeberusen enegebgusgde er li lysrugdanvoo ats, ysf dearug lae ä ini oed udeo frikig u ysk å takt (ded ateno eri ytan, er orsgyn?). Ato orineöreni eigk äskär äst geniar enngmaf af geniar ‘enegebgusgde’, et ini ys atsi af ysirugaarug daietlrugesen eioen atdrugid orogade uf ä kesenk af Farameno Orlirgeb atded erin er yenen atet fugid Aen Orlirgeb ä ogar atded, ok af li Aen Ragenegebrug atdrugd goiniustmaf gadlsttentgrugeseneni atded aäre Faramene-Enegebgusgde atdreno å enegebgusgo delaentt gegebatet o aenmen degeb å eon af å 9n geörul… ys enngym atdrugid er atet skkaom… er Ragenegeb, ysenndatugid de er å ‘iskt’ enegebgusge enladene, er å oro af Atdet Aola Luarug arigalrutasti, oro kyssene:
+is it necessarily so that we have to pay special –or even exclusive– attention to the genetic ancestry of languages when trying to analyse their history, taking for granted that a clear genetic ancestry is always there, unchanged and unchangeable, and that the accidents that may obscure its filiations are just that: accidents which do not alter the essence of things?
+Toward a common history of the Germanic and European languages in the Middle Ages 
+Enrique Bernárdez, Selim 12 (2003-2004): 5—31
+Berg, B. van den 1971: Inleiding tot de middelnederlandse syntaxis: Wolters-Noordhoff, Groningen.
+Bergsland, K. 1961: Samisk grammatikk. Kirke-og Undervisningsdepartementet, Oslo.
+Bosworth, J. & T. N. Toller 1973: An Anglo-Saxon Dictionary. Oxford University Press, Oxford.
+Budny M. 1997: Insular, Anglo-Saxon, and Early Anglo-Norman Manuscript Art at Corpus Christi College, Cambridge: An Illustrated Catalogue. Medieval Institute Publications, Kalamazoo: 475-86.
+Herrero Muñoz-Cobo, Bárbara 1998: Gramática de árabe marroquí para hispano-hablantes. Universidad de Almería, Almería.
+Lucas, A. 1995: Anglo-Irish Poems of the Middle Ages. Columbia Press, Dublin.
+Ringgaard, K. 1973: Danske dialekter. Akademisk Forlag, København.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 39 / 360
+Trial reading: keys/off_label/readings/Niriden_f012d07fcade489231dc.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 27 / 360
+Trial reading: keys/off_label/readings/Dwryne_f012d07fcade489231dc.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 13 / 360
+Trial reading: keys/off_label/readings/Dediaalif_f012d07fcade489231dc.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-2Ni4pS_4sPLrPlXv9frjhibE5fF-xwsx_Epo22h3w7sbE2VbKjI9ai2pC3NJOpl3IXoudX5QtiKfBGdn9WMPtn7N6zxzx_NsLuD9LV1ZSu9CKV4ZEdJ4nCV9dMbMfIrj645agPFu8A/?imgmax=800", "alt": "commonhistory_cover", "title": "commonhistory_cover", "width": "232", "height": "306", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGT12HLTSAYqUzd3ZagGhLdz30_O9pr6XEzHDDymtxgLUny_lm2D9IQPraUKD_UTodV6C_BXI-QynJLRySrNVkAkEodtO7vb-hZQ0Av1a4FDqURkPg3mlOp8641xf7t5znpnBxqqJRSg/?imgmax=800", "alt": "sep3", "title": "sep3", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

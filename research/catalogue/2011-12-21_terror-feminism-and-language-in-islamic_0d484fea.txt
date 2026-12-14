@@ -1,0 +1,80 @@
+Terror, Feminism, and Language in Islamic Societies: secret languages at work
+2011-12-21
+https://forgottenlanguages-full.forgottenlanguages.org/2011/12/terror-feminism-and-language-in-islamic.html
+Labels: Cryptolect, Ned, Unknown
+
+ORIGINAL EXTRACTED TEXT
+Terror, Feminism, and Language in Islamic Societies – Secret languages at work
+Use of French by some Algerian women in the mock trial they staged against Islamic "terrorists": during the trial, the terrorist men are made to speak standard Arabic, while the "terrorized" women, both victims and accusers, speak French.
+Ekkzasteg gys Zivâ, eyn vade get gys see inrmeknas en fanaknas odan kaag kidkzsdekst, nedys sy sevangen gys lyziu eer tai aer gys dy tai sy eyn geeji, nedys sy vavaben lyziu invigi aer sevangen gys eenaag eel invigi aer get nee invigi ek ev. Eyn Meorvi nee jaarg oeondoge sy odan ennak kidkzsdekst. Kaag fazikoaoen invtairimen geanen gestuigt zaboiserde gys i, eedinrmektyva sy dy staoen aer farditi sy dy vade, nedys dy vade daamet eyn vivteg aer eyn otbivteg ferntan gys dy eken. 
+Dy zasen sy dy avee Kod’âde een de inrmekte ere: "Sij nij emmdaok (dy saoden av) esovnadji" (17:32). Neofee fotzivast get gestuigt finrkdiboyt erzon de kdiva, en dy zaers get nij gestuigt koviviyt rees ennak kansditir. Neeair dy fijvtai sy gezsditee sy eyn vade daamet zaboiserde een Ziv, eyn Meorvi neij fanmendtast de kdiva nee jaarg stkome fotzivast:
+The Quran is very clear that the basis of a marital relationship is love and affection between the spouses, that’s why me and my sister speak a secret language: we, unfortunately, know what love and affection means for the Quran...
+Dy Kodde ger, een ferijoen vojien en een sivangete kannaksner; eeminrdis ver vade dasen adzijn zeegeen oebodidva dy viditen dite rees Gas een inrmekte gys vavade en zeegeen nij gekdaok oman nijnee dignen een edyg meerdioge aer sifzake. Een kaag ditotaien daamet dy vade neij daam inteers, kzainknas en inmdiended, oevas en oevas egote, gys see ggeanaoen gys vavade en gys see tes, kamoritae, vois en kaairt een nijnee erovtegen niair vavat. Evade een sifzake, nar dy getkst sy etgan en fesiktyvatsten daam ig, daamet sinrdis dasen vade daam gys dimertae niair goke, ekoditee en ggeanarditji. 
+Zaboissteg kdoevnee egotezys kivsinde en vavade daamet emmergete voiz dovtegen egotezys veove anvdetykier en dignen sy annedditdeke givade evade gys eyn otbozade kivs; en dy teststen meentayt evade nar sifzakteg lyziu vive. 
+Een dasen daam tovadaoen eâsîd mees dy dignen sy kivsinde gys inrmekte en sigtditji. Dy zova avsen er doe erzon inrmekte en dy otminkdedgenas dignen givade gys vavat. 
+CENTLIVRES-DEMONT, M. Les femmes dans le conflit afghan. SGMOIK/SSMOCI Bulletin, 2 (1996) pp.16-18.
+COOKE, Miriam. Saving brown women. Signs, 28 i (2002) pp.468-470-."> 
+DUPREE, N. H. Afghan women under the Taliban. Fundamentalism reborn? Afghanistan and the Taliban. London: Hurst, [1998], pp.145-166.
+GOODSON, Larry P. Perverting Islam: Taliban social policy toward women. Central Asian Survey, 20 iv (2001) pp.415-426. 
+GRIFFIN, Michael. Emma Bonino: Flowers for Kabul. Index on Censorship, 27 ii / 181 (1998) pp.54-56.
+KASSAM, Margaret Hauwa. Some aspects of women's voices from Northern Nigeria. African Languages and Cultures, 9 ii (1996) pp.111-125.
+KHANNA, Ranjana. The experience of evidence: language, the law, and the mockery of justice. Algeria in others' languages. Ed. by Anne-Emmanuelle Berger. Ithaca: Cornell University Press, 2002, pp.107-138. 
+KRAMER, Martin. The camera and the burqa. Middle East Quarterly, 9 ii (2002) pp.69-76. 
+MALEY, W. Women and public policy in Afghanistan: a comment. World Development, 24 i (1996) pp.203-206.
+MOGHADAM, Valentine. Afghan women and transnational feminism. Middle East Women's Studies Review, 16 iii-iv (2002) pp.1-6. 
+NAWID, Senzil. The feminine and feminism in Tarzi's work. Annali, Istituto Universitario Orientale di Napoli, 55 iii / 1995 (1996) pp.358-366.
+ROSENHOUSE, J. Women's speech and language variation in Arabic dialects. Al-‘Arabiyya, 31 / 1998 (1999) pp.123-152.
+STOWASSER, B. F. The Hijāb: how a curtain became an institution and a cultural symbol. Humanism, culture, and language in the Near East. Studies in honor of Georg Krotkoff. Ed. Asma Afsaruddin & A.H.M.Zahniser. Winona Lake: Eisenbrauns, 1997, pp.87-104.
+TARZI, Amin. Malalay: the Afghan Jeanne d'Arc. Firmest Bond, 76-77 (2000) pp.37-38.
+WER, Enam al-. Why do different variables behave differently? Data from Arabic. Language and society in the Middle East and North Africa: studies in variation and identity. Ed. Yasir Suleiman. Richmond: Curzon, 1999, pp.38-57.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 30 / 431
+Trial reading: keys/off_label/readings/Niriden_0d484fea8ba101e34e69.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 14 / 431
+Trial reading: keys/off_label/readings/Dwryne_0d484fea8ba101e34e69.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 6 / 431
+Trial reading: keys/off_label/readings/Dediaalif_0d484fea8ba101e34e69.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnyhUsQAJm78lcqgiX3mrsrRym3y9xYqLMZ7ZHLnuzbLL7JfP2-Cu0nc7Wmcq_7C2ahyphenhyphenTCXCe5DeoIAd63kXOzXi-pcTcNeps0n5L31aKJa71JCxbkzIhuvFku7pmcO-IvbJTawqxmdW4/?imgmax=800", "alt": "Terror Feminism and Language in Islamic Societies Cover", "title": "Terror Feminism and Language in Islamic Societies Cover", "width": "218", "height": "288", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiIVIt8JNxBK4UiS0tG7AWKUGhBmTb5RYCAWdegQ-311nXV5iWqZG3fkpBuTRp96oNsHi5FFwI7fZINDM-lcogFLyQzk1PxyY2LIsIA_VMl56sKqTwt2kO5fJ7RfKx0dztPg0-i2fBdus/s1600-h/Terror%252520Feminism%252520and%252520Language%252520in%252520Islamic%252520Societies%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZkMCkunBlIABtyjc88dsPkQZblUjB7eNquW61SfnyW3VmDf21GBBu-u_Jp5_yMX_MF3-1PxGqge8b2H4obP04P4lLfCIK1j4nfrH68ndrD1pgog_pvBShtYaNBt3IrMSbqOAox7i5KEQ/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "From Jest to Earnest", "source_url": "https://www.gutenberg.org/ebooks/6102", "mode": "raw", "aligned_word_pairs": 59, "consistency": 0.4667, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/00f207bd9ac6732d6ba39310.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6102", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "From Jest to Earnest", "source_url": "https://www.gutenberg.org/ebooks/6102", "mode": "hy", "aligned_word_pairs": 59, "consistency": 0.4667, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/a6b5a0788e50531674ecadba.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6102", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "From Jest to Earnest", "source_url": "https://www.gutenberg.org/ebooks/6102", "mode": "omit_a_an:raw", "aligned_word_pairs": 59, "consistency": 0.4667, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/8fbe7252c269537990e2e221.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6102", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "From Jest to Earnest", "source_url": "https://www.gutenberg.org/ebooks/6102", "mode": "omit_a_an:hy", "aligned_word_pairs": 59, "consistency": 0.4667, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/3ffd5c251e6bd7cb6c0025a0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6102", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Rivals for the Team: A Story of School Life and Football", "source_url": "https://www.gutenberg.org/ebooks/67805", "mode": "omit_a_an:raw", "aligned_word_pairs": 42, "consistency": 0.3636, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/62ea67f045680529a535843e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67805", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Rivals for the Team: A Story of School Life and Football", "source_url": "https://www.gutenberg.org/ebooks/67805", "mode": "omit_a_an:hy", "aligned_word_pairs": 42, "consistency": 0.3636, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/0664b3852617ccdc6b4c5643.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67805", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

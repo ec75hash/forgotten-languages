@@ -1,0 +1,79 @@
+Dy Kideg Degoge
+2010-07-24
+https://forgottenlanguages-full.forgottenlanguages.org/2010/07/dy-kideg-degoge.html
+Labels: Cryptolect, Golden Lisu, Ned, Sinitica, Unknown
+
+ORIGINAL EXTRACTED TEXT
+Dy Kideg degoge
+Dy Kideg degoge sevangen gys dy Kidegik sdek syd dy Tyboeger-Sodde vivee syd dy Ztea-Tyboende sakk. Eenaag syd dy gedoknadzityken syd dy Kidegik sdek ankvoer gefteg eyn kagttae dite syd siinktyan meerkteg finviksst; kodite erggeantae, daog kveervee kagttae fanran meerkteg ferosigr; en dosikov varen syd zjivobove teov kanrandener, aag findidftai syd kamveks anditioven en kvozsaner.
+Zode (1981o:177-78) sifieren dy Kideg degoge steeak dabij meojza sioveknr, Zadydde Kideg en Zaodydde Kideg (die Vge 1941 erzon eyn eervian kvoriviktai steeak eigte sioveknr). Kideg zoeokanen vifteg een Nezioi Kaostee en dy Kibor szindikte syd Meoij Kaostji, ankvosteg dadi erigttayt rees dy Teste gavadtvast meer Tyboender, daam gegraid gys see zoeokanen syd dy Zadydde sioveken. Zode voddys zobosifieren dy Zadydde siovekte steeak dy Vo, Meoba, Kiovte, Veigo, en Jios zobosiovekner. Kideg zoeokanen vifteg een Vi Kaostji, Vgekode Kaostji, fernen syd Meoij Kaostee eel edan Kiboro, en Zangmde Kaostee daam gegraid gys see Zaodydde siovekte zoeokaner:
+Dy Zaodydde siovekte daamet neesd zobosifiers rees Zode steeak dy Sokziget, Doamteg, Vangksi, Meideki, en Nei zobosioveknr. Vi (1998bo:17) essen Devang en Jioakgetg gys dy zite syd Zaodydde zobosioveknr. Inkgete vievsbzak meer ferte syd dy Kideg Siovekte Meom Fajekte (vodyt rees Kditee Otivadrditee syd ang Kang en dy Indierk Gdenen Kaotkiv syd ang Kang) get kovyt steeak kosttyan eenaag ermeknen syd de kvoriviktai. Een fertykover, sioveknen een Zangmde Kaostee en dy Devang ere syd Meoij Kaostee daam tab kanrierins gys see niairte dy Zadydde siovekte ereo. Dy siovekte ditotai lijsaag sekava kveeran niair dy kamvetyan syd dy Kideg Siovekte Tavoen Fajeken.
+Ostiv inkgenvee een dasen stuigt nee ditteg zjizse erzon dy degoge. Dy Kideg kervas meerken ver vaas gys invaboan evasten aer kaotiktae. Een dy tae 1980en eyn na syd Kideg zoekiovzinen voiz divadov sivangete zagdeiztaien ervavamyt eyn ditteg zjizse erzon dy Kideg degoge, sodis ver dy Kog ferienee syd dy Jios zobosiovekte syd dy Zadydde sioveken. Een 1993 dy gavadtvast avikiovee ekketabvdedgyt dy ditteg zjizse.
+Dy ditteg zjizse odien 26 Dade vennaden gys inmindist dy 42 kanrandenen en eigte fabeven een dasen ferienee syd Kideg. Dabgenee syd dy kanrandenen daam inmindistyt rees ztegve Dade vennaden traa dy inoteteg 22 kanrandenen daam inmindistyt rees saobove Dade vennaden (dy vennas sy daamet nij odis meer eyn ztegve kanranden). Viva syd dy fabeven daam inmindistyt rees zategve vennaden traa dy eel dine daam inmindistyt rees saobove vennader.
+Benedict, Paul K. 1972 Sino-Tibetan: A Conspectus. James A. Matisoff, Contributing Editor. (Princeton-Cambridge Series in Chinese Linguistics, #2.) New York: Cambridge University Press.
+Chang Kun 1967 A comparative study of the southern Ch’iang dialects. Monumenta Serica 422-44.
+Evans, Jonathan P. 2001 Contact-Induced Tonogenesis in Southern Qiang. Language and Linguistics 2.2:63 - 110.
+Huang Chenglong 1994 Qiangyu xingrongci yanjiu (Study on the adjectives of the Qiang language). Yuyan Yanjiu 1994.2:181-189.
+LaPolla, Randy J. 2003 Dulong. The Sino-Tibetan languages, ed. by Graham Thurgood & Randy J. LaPolla, 674-682. London & New York: Routledge.
+Meng Yan, Gui Xiuwen & Lin Zhongliang 1994 Qiangzu Minjian Gushi Xuan (A Selection of Folk Tales of the Qiang). Shanghai: Shanghai Wenyi Chubanshe.
+Wang Ming-ke 1992 The Ch'iang of Ancient China through the Han dynasty: Ecological frontiers and ethnic boundaries. PhD dissertation, Harvard University.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 47 / 508
+Trial reading: keys/off_label/readings/Niriden_78fa066894e75b20f637.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 8 / 508
+Trial reading: keys/off_label/readings/Dwryne_78fa066894e75b20f637.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 7 / 508
+Trial reading: keys/off_label/readings/Dediaalif_78fa066894e75b20f637.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjBsUdEK9PsFwiHW_5CdtcvMxzlYEzq16z1Yeyei-WYlPXM2G5sync-As6IroJjQEBaTIRa0opr-kGejeShbn4qk8jgCAr1Reuz85WPfJwiHqxxnpzv1kfvy5T-3FUtgAwxOkBUd9cew/s320/dykideg_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjBsUdEK9PsFwiHW_5CdtcvMxzlYEzq16z1Yeyei-WYlPXM2G5sync-As6IroJjQEBaTIRa0opr-kGejeShbn4qk8jgCAr1Reuz85WPfJwiHqxxnpzv1kfvy5T-3FUtgAwxOkBUd9cew/s1600/dykideg_cover.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXZbub4N8-ZbylWf6bETUhmJolC1LDkL1tCIqo8qtmNwtbdmovVvplD0ztJ9m7U1kWDGxDrCikA2miAGE8zXxjAx4h76hTPZ04UwnxAsTulRjak9ab0ogUEY-XZwmN9sri_Gk6eVr__xk/s320/belas_lisu1.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXZbub4N8-ZbylWf6bETUhmJolC1LDkL1tCIqo8qtmNwtbdmovVvplD0ztJ9m7U1kWDGxDrCikA2miAGE8zXxjAx4h76hTPZ04UwnxAsTulRjak9ab0ogUEY-XZwmN9sri_Gk6eVr__xk/s1600/belas_lisu1.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Whistler Stories", "source_url": "https://www.gutenberg.org/ebooks/13973", "mode": "omit_a_an:raw", "aligned_word_pairs": 47, "consistency": 0.3333, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/e021dc93843ab749c3f53e99.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:13973", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Whistler Stories", "source_url": "https://www.gutenberg.org/ebooks/13973", "mode": "omit_a_an:hy", "aligned_word_pairs": 47, "consistency": 0.3333, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/470385aae5f7a0462b0ee048.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:13973", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Boy Scouts in a Submarine; Or, Searching an Ocean Floor", "source_url": "https://www.gutenberg.org/ebooks/6108", "mode": "ofhy", "aligned_word_pairs": 45, "consistency": 0.3333, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/65784de64617e6dbcb8316c3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6108", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Boy Scouts in a Submarine; Or, Searching an Ocean Floor", "source_url": "https://www.gutenberg.org/ebooks/6108", "mode": "omit_a_an:hy", "aligned_word_pairs": 45, "consistency": 0.3333, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/fd647a7c933f4cdce661559b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6108", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Piccinino, Volume 1 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/69839", "mode": "raw", "aligned_word_pairs": 44, "consistency": 0.4286, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/825000c48b21e8bf4f54d515.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69839", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Piccinino, Volume 1 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/69839", "mode": "of", "aligned_word_pairs": 44, "consistency": 0.4286, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/612763f9da664d7d24d8252b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69839", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The flapper wife", "source_url": "https://www.gutenberg.org/ebooks/79525", "mode": "raw", "aligned_word_pairs": 44, "consistency": 0.4, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/f034c9cd3ab1dee6bd6ee473.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79525", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The flapper wife", "source_url": "https://www.gutenberg.org/ebooks/79525", "mode": "of", "aligned_word_pairs": 44, "consistency": 0.4, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/8524fce71837d16499d23203.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79525", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The flapper wife", "source_url": "https://www.gutenberg.org/ebooks/79525", "mode": "hy", "aligned_word_pairs": 44, "consistency": 0.4, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/084f885690a44f6ad015df3e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79525", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The flapper wife", "source_url": "https://www.gutenberg.org/ebooks/79525", "mode": "ofhy", "aligned_word_pairs": 44, "consistency": 0.4, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/fb5dbce6674e1e33fce0f5cd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79525", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Whistler Stories", "source_url": "https://www.gutenberg.org/ebooks/13973", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.3, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/4d7b6cc444c486c6f43e332e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:13973", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Whistler Stories", "source_url": "https://www.gutenberg.org/ebooks/13973", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.3, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/ca37cefe0c10d82aab7ce633.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:13973", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Golden Days for Boys and Girls, Vol. XII, Jan. 3, 1891", "source_url": "https://www.gutenberg.org/ebooks/17199", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/24ed1c99d15a933578f2f438.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:17199", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Golden Days for Boys and Girls, Vol. XII, Jan. 3, 1891", "source_url": "https://www.gutenberg.org/ebooks/17199", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/17bb7f141343286214385af9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:17199", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Ancient and modern engineering and the Isthmian canal", "source_url": "https://www.gutenberg.org/ebooks/75910", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/1ec128498f5319de50fbab10.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75910", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

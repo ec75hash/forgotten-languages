@@ -1,0 +1,32 @@
+{
+  "updated": "2026-11-10T13:00:21+00:00",
+  "started": "2026-11-10T06:33:20+00:00",
+  "pid": 5850,
+  "phase": "download_budget_reached",
+  "deadline_utc": "2026-11-10T15:00:00+00:00",
+  "target_posts": 3797,
+  "text_posts": 2749,
+  "no_hidden_prose_detected": 1048,
+  "sources": 1141,
+  "sources_scanned": 1141,
+  "candidate_post_counts": {
+    "multi_anchor_source_match": 125,
+    "on_site_parallel_candidate": 157,
+    "source_match_candidate": 1114
+  },
+  "previously_reviewed_posts": 7,
+  "previous_automated_candidates": 56,
+  "tasks": {
+    "deferred": 4256,
+    "done": 7274,
+    "failed": 2719
+  },
+  "downloaded_bytes": 1000204866,
+  "network": "Public web only; no credentials, paid services, remote inference, VPN or system network changes",
+  "stop": "Create a file named STOP in this output folder. Resume by rerunning with a later deadline.",
+  "caution": "Source candidates, held-out lexical checks, partial dictionary glosses and reviewed translations are separate. Candidate status is not a claim of a fully translated post.",
+  "queue_exhausted": false,
+  "running": false,
+  "status_corrected_at": "2026-11-10T16:06:55+00:00",
+  "correction": "Original queue_complete label was incorrect: budget-blocked tasks are deferred, not failed or completed."
+}

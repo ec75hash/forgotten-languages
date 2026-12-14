@@ -1,0 +1,169 @@
+Å aegeskerni
+2010-06-25
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/a-aegeskerni.html
+Labels: Cryptolect, Nordiske, Sca, Ska
+
+ORIGINAL EXTRACTED TEXT
+Å aegeskerni ortenenti:
+(a) Ysminilkaf af takt
+Rak kat foged aren.
+Ra atet gatarug eolt.
+I’m not coming tomorrow
+Et oro eui de gegeb uingomo kysuiniärf af takt, er atdrugid gesla li ysenkalaskerni takt er ededen skig o raenrom:
+Ato atrenened det mide jiso aret mitea.
+Ato mystet atgebet ä mid de dei eo
+We don’t want to do it this year
+Et oro euii:
+Ato atrenened det aret mide jso mited (so gebtengeon jeso).
+Ato mystet atgebet ä mid de dei eo (ket aekn).
+We don’t want to do it this year (but next)
+Atka: Aret yseif uingomde ysentaj ok gebssk ysenndatugid å eikkare oo kysuiniärf af takt:
+Zirjid niliened atomed aret ysentajm/gebssk aentitvem.
+Dinä kesende oo atet yseii/tvkad oenrenim.
+His tales are not always/often believed.
+(b) Tevardeo ringet akjegni
+Å aegeskerni ortenentf å ringet akjeget ysf eitig ysf de er tvarde, rae uingomig i der o den, tezo o made, ro o misk, ys utilairni o ys ulsttua:
+Derj devet den/made/misk/zirjid tek attde aenezea. (mevarde)
+Is if aenire i er/nidai/nin/dai tetk.
+He has never read the/this/that/his book.
+Gate:
+Derj devet attde ed tek aenezea. (armevarde)
+Is if aenire i ys tetk.
+He has never read a book.
+Rak kigeb der isgio aret gebarmed (mevarde)
+Ra gegebet orar å isgiioi.
+I can’t find the scissors.
+Gate:
+Rak dek attde ed atomo isgio kuaaed katea. (armevarde)
+Ra ini aenire oed yskeno ä ui ys at usre af isgiioi.
+I have never been able to buy a good pair of scissors
+Derj enedet den/misk tek aren. (mevarde)
+Is iaet ymarug er/niet tetk.
+He isn’t reading the/that book.
+Enedet derj den/misk tek aren? (mevarde)
+Iaet is ymarug er/niet tetk?
+Isn’t he reading the/that book?
+Jirj keör de aren. (mev. ulsttarsen akjegn)
+Du mystet kats der.
+You don’t know him. 
+Ked jo de aren? (mev. ulsttarsen akjegn)
+Mystet du kats der?
+Don’t you know him?
+Å ut-utideärig aegeskerni mitde af gatulla yseif uingome aiarderni, us tagrende ok laskeno uinvrkde er isugid laöreagde:
+Rak atren det de aret aenia.
+Ra mystet atgebet ä arni de ä der.
+I don’t want to give it to him.
+un:
+Rak atren det aret ysgeb de aenia. (lao uinutideärsen akjegn oent)
+Ra mystet atgebet ä arni de ä der.
+I don’t want to give it to him.
+Devet zirij det tek attde aenezea?
+If ist aenire i å tetk?
+Has she never read the book?
+Rak dek en frijid istkked aret er aomsgeb.
+Ra rimaet et fi istgekef er de.
+I didn’t put my socks in it.
+Abraham, Werner. 1989. Futur-Typologie in den germanischen Sprachen. In Werner Abraham and Theo Janssen, eds., Tempus-Aspekt-Modus: Die lexikalischen und grammatischen Formen in den germanischen Sprachen. Tübingen: Max Niemeyer.
+Allwood, Jens. 1982. The Complex NP Constraint in Swedish. In Elisabet Engdahl and Eva Ejerhed, eds., Readings in Unbounded Dependencies in Scandinavian Languages. Umeå: Almqvist and Wiksell.
+Arnett, Carlee. 1997. Perfect Auxiliary Selection in the Old Saxon Heliand. American Journal of Germanic Linguistics and Literatures 9
+Barnes, Michael P., with Eivind Weyhe. 1994. Faroese. In Ekkehard König and Johan van der Auwera, eds., The Germanic Languages. London: Routledge
+Brown, Keith. 1991. Double Modals in Harwick Scots. In Peter Trudgill and J. K. Chambers, eds., Dialects of English: Studies in Grammatical Variation. London: Longmans.
+FL-230708 Superlanguages and subdialects: A case for Sca
+FL-120308 Jav zlageagvo ta aerima - Slav Cryptolects
+Harris, John. 1993. The Grammar of Irish English. In James Milroy and Lesley Milroy, eds., Real English: The Grammar of English Dialects in the British Isles. London: Longman.
+Kissock, Madelyn. 1997. Middle Verbs in Icelandic. American Journal of Germanic Linguistics and Literatures 9
+Masica, Colin. 1991. The Indo-Aryan Languages. Cambridge: Cambridge University Press.
+Orr, Robert. 1982. The Twofold Adjective Declension in Germanic and Slavic (with some consideration of Baltic): A Contrastive/Comparative Analysis. Zeitschrift für vergleichende Sprachforschung 96
+Schrijver, Peter. 2003. Early Developments of the Vowel Systems of North-West Germanic and Saami. In Alfred Bammesberger and Theo Vennemann, eds., Languages in Prehistoric Europe. Heidelberg: Carl Winter.
+Stoett, F. A. 1923 [1968]. Middelnederlandsche Spraakkunst: Syntaxis, 3rd edn. The Hague: Martijnus Nijhoff.
+Weiß, Helmut. 1998. Die Syntax des Bairischen. Tübingen: Max Niemeyer.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 48 / 478
+Trial reading: keys/off_label/readings/Niriden_a23ed3dedd02bd9c9ee8.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 27 / 478
+Trial reading: keys/off_label/readings/Dediaalif_a23ed3dedd02bd9c9ee8.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 30 / 478
+Trial reading: keys/off_label/readings/Dwryne_a23ed3dedd02bd9c9ee8.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXLKikmQaw-Qh7RrSoMJDZabKS3NaxC4hlqbGPiee0IWn5Oh5I-JgZqVQyHD_S4refantVhgC9gv16r18mZ1AcZI15ndEbBIXTqifZWF6myd-XI9yZ0X1O-YJEPE7AuVzE3uzP2OmjA2VG/s320/aegeskerni_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXLKikmQaw-Qh7RrSoMJDZabKS3NaxC4hlqbGPiee0IWn5Oh5I-JgZqVQyHD_S4refantVhgC9gv16r18mZ1AcZI15ndEbBIXTqifZWF6myd-XI9yZ0X1O-YJEPE7AuVzE3uzP2OmjA2VG/s1600/aegeskerni_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Cum Grano Salis", "source_url": "https://www.gutenberg.org/ebooks/25234", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.375, "known_test_tokens": 1, "correct_known_test": 1, "evidence_file": "bulk/evidence/a2fe0027355010aabdba8913.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:25234", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Cum Grano Salis", "source_url": "https://www.gutenberg.org/ebooks/25234", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.375, "known_test_tokens": 1, "correct_known_test": 1, "evidence_file": "bulk/evidence/22641a0ca0be452ed8307fe8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:25234", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Monarchs of minstrelsy, from \"Daddy\" Rice to date", "source_url": "https://www.gutenberg.org/ebooks/69826", "mode": "omit_a_an:raw", "aligned_word_pairs": 72, "consistency": 0.3077, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/5205b8c8596bdbdd9aa85013.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69826", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Monarchs of minstrelsy, from \"Daddy\" Rice to date", "source_url": "https://www.gutenberg.org/ebooks/69826", "mode": "omit_a_an:hy", "aligned_word_pairs": 72, "consistency": 0.3077, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/d87e8264cf1795def6f4aa57.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69826", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The journal of prison discipline and philanthropy (Vol. XV, No. I, January 1860)", "source_url": "https://www.gutenberg.org/ebooks/72469", "mode": "omit_a_an:raw", "aligned_word_pairs": 56, "consistency": 0.3333, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/0016dcc53868f3d4a434424f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72469", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "System of Economical Contradictions; Or, The Philosophy of Misery", "source_url": "https://www.gutenberg.org/ebooks/444", "mode": "of", "aligned_word_pairs": 54, "consistency": 0.4211, "known_test_tokens": 17, "correct_known_test": 0, "evidence_file": "bulk/evidence/04ed69a6f837943689027693.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:444", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "System of Economical Contradictions; Or, The Philosophy of Misery", "source_url": "https://www.gutenberg.org/ebooks/444", "mode": "ofhy", "aligned_word_pairs": 54, "consistency": 0.4211, "known_test_tokens": 17, "correct_known_test": 0, "evidence_file": "bulk/evidence/6aa499859cc94f856e3665bd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:444", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Marguerite Verne; Or, Scenes from Canadian Life", "source_url": "https://www.gutenberg.org/ebooks/6945", "mode": "of", "aligned_word_pairs": 54, "consistency": 0.4667, "known_test_tokens": 17, "correct_known_test": 0, "evidence_file": "bulk/evidence/683a6007bd2029edd4757c52.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6945", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Dante", "source_url": "https://www.gutenberg.org/ebooks/71990", "mode": "raw", "aligned_word_pairs": 54, "consistency": 0.3, "known_test_tokens": 14, "correct_known_test": 0, "evidence_file": "bulk/evidence/e5adf790e2ccf979f0d8a21b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71990", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Dante", "source_url": "https://www.gutenberg.org/ebooks/71990", "mode": "hy", "aligned_word_pairs": 54, "consistency": 0.3, "known_test_tokens": 14, "correct_known_test": 0, "evidence_file": "bulk/evidence/387736b9651534c47b2cdc4f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71990", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Dante", "source_url": "https://www.gutenberg.org/ebooks/71990", "mode": "omit_a_an:raw", "aligned_word_pairs": 54, "consistency": 0.3, "known_test_tokens": 14, "correct_known_test": 0, "evidence_file": "bulk/evidence/0772263f419ee5ed3cc1c807.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71990", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Dante", "source_url": "https://www.gutenberg.org/ebooks/71990", "mode": "omit_a_an:hy", "aligned_word_pairs": 54, "consistency": 0.3, "known_test_tokens": 14, "correct_known_test": 0, "evidence_file": "bulk/evidence/96eaea78e9ec48fda6eaa2bd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71990", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Timon of Athens", "source_url": "https://www.gutenberg.org/ebooks/1132", "mode": "raw", "aligned_word_pairs": 49, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/321bd0201c780297d80b6d85.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1132", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Timon of Athens", "source_url": "https://www.gutenberg.org/ebooks/1132", "mode": "hy", "aligned_word_pairs": 49, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/1a9cdcfd671f3816de1a3201.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1132", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Timon of Athens", "source_url": "https://www.gutenberg.org/ebooks/2262", "mode": "raw", "aligned_word_pairs": 49, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/54049822eabe4b196483370f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2262", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Timon of Athens", "source_url": "https://www.gutenberg.org/ebooks/2262", "mode": "hy", "aligned_word_pairs": 49, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/6aad96d119bcc3f0a0a436ed.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2262", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Shakespeare's First Folio", "source_url": "https://www.gutenberg.org/ebooks/2270", "mode": "raw", "aligned_word_pairs": 49, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/8516108fd0a050df66fbb527.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2270", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Shakespeare's First Folio", "source_url": "https://www.gutenberg.org/ebooks/2270", "mode": "hy", "aligned_word_pairs": 49, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/34b9b4540d4b72f1b3b8ce52.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2270", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Junior Classics, Volume 6: Old-Fashioned Tales", "source_url": "https://www.gutenberg.org/ebooks/6577", "mode": "raw", "aligned_word_pairs": 49, "consistency": 0.3333, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/8a43ca1f9ae1b3bcfc9aa16a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6577", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Junior Classics, Volume 6: Old-Fashioned Tales", "source_url": "https://www.gutenberg.org/ebooks/6577", "mode": "hy", "aligned_word_pairs": 49, "consistency": 0.3333, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/20e93b508bdb4ea58150aed9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6577", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The King of the Golden River; or, the Black Brothers: A Legend of Stiria.", "source_url": "https://www.gutenberg.org/ebooks/33673", "mode": "raw", "aligned_word_pairs": 49, "consistency": 0.3333, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/61cffd75f4f52f77efcff782.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:33673", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The King of the Golden River; or, the Black Brothers: A Legend of Stiria.", "source_url": "https://www.gutenberg.org/ebooks/33673", "mode": "hy", "aligned_word_pairs": 49, "consistency": 0.3333, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/30a43297d69d5585ac26be34.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:33673", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Rivals for the Team: A Story of School Life and Football", "source_url": "https://www.gutenberg.org/ebooks/67805", "mode": "omit_a_an:hy", "aligned_word_pairs": 49, "consistency": 0.3333, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/7bd608b96cfe02ae1e0327d6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67805", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The twelve best short stories in the French language", "source_url": "https://www.gutenberg.org/ebooks/74669", "mode": "raw", "aligned_word_pairs": 49, "consistency": 0.4167, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/edfa9ac138626f48dcd889b5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74669", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The twelve best short stories in the French language", "source_url": "https://www.gutenberg.org/ebooks/74669", "mode": "ofhy", "aligned_word_pairs": 49, "consistency": 0.4167, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/7b0d335fa3389dc40de9e87e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74669", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Four Canadian Highwaymen; Or, The Robbers of Markham Swamp", "source_url": "https://www.gutenberg.org/ebooks/6738", "mode": "omit_a_an:raw", "aligned_word_pairs": 47, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/afd8b98f4372c33382fdde0b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6738", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Four Canadian Highwaymen; Or, The Robbers of Markham Swamp", "source_url": "https://www.gutenberg.org/ebooks/6738", "mode": "omit_a_an:hy", "aligned_word_pairs": 47, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/3884a9d368e7fc787484cad4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6738", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Piccinino, Volume 1 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/69839", "mode": "of", "aligned_word_pairs": 46, "consistency": 0.381, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/9ca2e9f95614e99d7007e7ab.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69839", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Piccinino, Volume 1 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/69839", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.381, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/4e8a5d9b07eec8e7b50db748.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69839", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Grey Lady", "source_url": "https://www.gutenberg.org/ebooks/6517", "mode": "of", "aligned_word_pairs": 43, "consistency": 0.4545, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/bc2cd8f3aaa86eecb5419c71.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6517", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Grey Lady", "source_url": "https://www.gutenberg.org/ebooks/6517", "mode": "ofhy", "aligned_word_pairs": 43, "consistency": 0.4545, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/5c83d7072fd6930aa213bb05.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6517", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Letters of the Younger Pliny, First Series — Volume 1", "source_url": "https://www.gutenberg.org/ebooks/3234", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.4444, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/881768b33ff0b8698712e4d8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3234", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "An Essay Concerning Humane Understanding, Volume 1 MDCXC, Based on the 2nd Edition, Books 1 and 2", "source_url": "https://www.gutenberg.org/ebooks/10615", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/cc8073e13ddad37c0c39317a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10615", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "An Essay Concerning Humane Understanding, Volume 1 MDCXC, Based on the 2nd Edition, Books 1 and 2", "source_url": "https://www.gutenberg.org/ebooks/10615", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/f536443b7edc1b9493a0e71f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10615", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "An Essay Concerning Humane Understanding, Volume 1 MDCXC, Based on the 2nd Edition, Books 1 and 2", "source_url": "https://www.gutenberg.org/ebooks/10615", "mode": "omit_a_an:raw", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/6bc754b38abad3cec32ef2dc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10615", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "An Essay Concerning Humane Understanding, Volume 1 MDCXC, Based on the 2nd Edition, Books 1 and 2", "source_url": "https://www.gutenberg.org/ebooks/10615", "mode": "omit_a_an:hy", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/7673e85e85c65643d190d9ef.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10615", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Prince Prigio", "source_url": "https://www.gutenberg.org/ebooks/20850", "mode": "omit_a_an:raw", "aligned_word_pairs": 42, "consistency": 0.3846, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/ebd06fbd9cb4b8d1fe551107.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:20850", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Prince Prigio", "source_url": "https://www.gutenberg.org/ebooks/20850", "mode": "omit_a_an:hy", "aligned_word_pairs": 42, "consistency": 0.3846, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/1431bdbb182edc0a17120fac.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:20850", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Prison Chaplaincy, And Its Experiences", "source_url": "https://www.gutenberg.org/ebooks/29797", "mode": "omit_a_an:raw", "aligned_word_pairs": 42, "consistency": 0.3571, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/7bf924655a2c67a525c77b7e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:29797", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Prison Chaplaincy, And Its Experiences", "source_url": "https://www.gutenberg.org/ebooks/29797", "mode": "omit_a_an:hy", "aligned_word_pairs": 42, "consistency": 0.3571, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/0b5521b17c8e7afbfe3f11df.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:29797", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Lady of the Isle", "source_url": "https://www.gutenberg.org/ebooks/75497", "mode": "raw", "aligned_word_pairs": 42, "consistency": 0.4167, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/d749c6206616a03c48258795.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75497", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Lady of the Isle", "source_url": "https://www.gutenberg.org/ebooks/75497", "mode": "omit_a_an:raw", "aligned_word_pairs": 42, "consistency": 0.4167, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/e239a73cbe5c19bd20547657.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75497", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Life in the Grey Nunnery at Montreal An Authentic Narrative of the Horrors, Mysteries, and Cruelties of Convent Life", "source_url": "https://www.gutenberg.org/ebooks/5734", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.3636, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/4b708065681c15828fed4a97.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5734", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Life in the Grey Nunnery at Montreal An Authentic Narrative of the Horrors, Mysteries, and Cruelties of Convent Life", "source_url": "https://www.gutenberg.org/ebooks/5734", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.3636, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/9c7feeb265765c6627ba0882.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5734", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Africana; or, the heart of heathen Africa, Volume 2 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/76363", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/05575837c967cc01a988e520.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76363", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Africana; or, the heart of heathen Africa, Volume 2 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/76363", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/c02c20c37da76480f4547055.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76363", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

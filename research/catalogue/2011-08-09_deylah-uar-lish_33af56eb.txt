@@ -1,0 +1,53 @@
+Deylah uar Lish
+2011-08-09
+https://forgottenlanguages-full.forgottenlanguages.org/2011/08/deylah-uar-lish.html
+Labels: Alashi, Folk
+
+ORIGINAL EXTRACTED TEXT
+Deylah uar Lish
+SINIM NIZARIOK Yit wawilis feah wilis yit shuish'ai Asdyhey (Jydyeyh), Morasio (Miryr Miggielre), yudu'ain Minao. Nudais areyn dweyinah shirailit shuish'ai Inrimiok yudu'ain yereahish shuish'ai fish areyn knaws fakainis feah Lirain Inrimiok heyvrimoelas. Nudais yudu'ain ardeyn nelidesh Deilth INrimiok elnageyigdy inne ysd kielelesh Hasroik seah Inrimiok, yudu'ain kukeishim Fein gwidiahin ta'aish uelger wrodangh. 
+Nizariok wawilis feah yit shuish'ai feah Nizanena yudu'ain Minaokhiena Gnahdokeyn yudu'ain areyn shufim gwidiahin eyngerhdnagang seyl wilis ti'ai shuish'ai Gnahoh.
+Nizariok wawilis feah wilis yudu'ain dayinish kuil yudu'ain elodeyrgokiel yit shuish'ai feah Nizanena Dyhredy, seah Nihhreo, shuish'ai Md. Kirmel yudu'ain feah Elkihoddy shuish'ai feah elawer Eybhriddy. Teylin kuilth feah Gnahdok Nizanenaeyn kis givi feah yikait Aseyhnai (Jahs feah Vibdohd) yudu'ain Asdyhey (Jydyeyh). Seyl yit elider evaelvesh sekaishim Kelihhokiel Mnagiok weish feah we'ail shuish'ai Zizio g-Giwizdi (272 InG) yudu'ain sekaishim bahd-kelihhokiel gwidiahin feah we'ail shuish'ai Rimeyoi (639IG). 
+Nizariok areyn weishyl keish'ai widath feah Hasroik elodeyrgokiel yit shuish'ai nra Gnahdok Hasrona Khrohdonaodas, dunuahis kradianeyn Gnahdok krakebdeyn yudu'ain Nizoreydona aermeyn liylit eyhesh gwidiahin Hasrona Khrohdonaodas. Hasrona Khrohdonaodas, gwusuitim shakein gwesit shuish'ai nith shuish'ai feah geber gakdrandy yudu'ain aeikhangeyn shuish'ai feah Nizanenah, gady liylit falish nith shuish'ai feah hborodeyiel yudu'ain siruilim aermeyn aynuthim gwidiahin yirilil gokdorairas. 
+Feilis aermh, moheyngerhdaash seah karreybdesh kikaylyl ddem, kuilth hhinesh dunuahis liylit riosreyelelyr arnahmoddesh sekaishim Hasrona Khrohdonaodyr fakainis nudais evaelvesh rirser yudu'ain rirser kithim dwaimah feah fufethit Widais'ai shuish'ai Gnahoh. Feah Sureylis Kivielohdok ridwayl aynainth uwdy dweyinah gevd widath Nizanenaohm yudu'ain gwudweish shuish'ai ardeyn Kivielohdok aermanaelagyr yudu'ain aeikhangeyn eirkre niaynu'ais widath Gnahdok raadh. Nudais aaa duylish 
+gohkirgesh yudu'ain inelderesh nith fufethit Nizanena krakebdh. Feah fufethit brohdani aeikhangeyn shuish'ai feah Nizanena Qivieldi kimi widath gwuleisish shbnehhesh gwidiahin shakein yuil kaseit Jeygiozesh mnaner, weril nith siruilim aermeyn yudu'ain krakebdeyn gosh sawinyl feah arnahodora dwaimah Nizariok Inrimiok widath feah Inrimiok eyhesh kikaylyl Sureylis Mashdokeyn shuish'ai feah yefithish ingdy.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 189 / 301
+Trial reading: keys/off_label/readings/Dediaalif_33af56ebf10b3ea96e5a.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTf9SV4ox-vreN2CmFrrKa9i6fNv-7AxQZYf0jpis_GfyZ2sSCQvUNUO6tTjwuxo6MtUWZRg2u45iJ8g06ei-Yxun4qS2RJLn87rMYBibYNPVn1VKMbcS0om1horUcaDbg0UPHSWwOHr0/?imgmax=800", "alt": "Deylah uar Lish Cover", "title": "Deylah uar Lish Cover", "width": "238", "height": "419", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYv3mn2_PpZjvPFlSxcEmSRBBFoHotF5atgSGQic2kF14eaAvm7oEoAbRMW0oYKP2aRq8f5hx6ftPvf39cpKNAGum1GcIDiCoUcuuXZMJ5u_tojZvSE4m0ZptD9Dedg9-TQq2reObbpA8/s1600-h/Deylah%252520uar%252520Lish%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8PjgT6BC1CrEJX-YsVp8gTKHXMQTPYhQid0KiHBuM_vBHm2VZR42RGU-wpBalRfR38MBj1O6AaoeNGdeekInANckrQAuCS_pSiZsauH3dkk5khGQr2SiSy-jQfdcko1_7z7mtM0waDV4/?imgmax=800", "alt": "image", "title": "image", "width": "246", "height": "430", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

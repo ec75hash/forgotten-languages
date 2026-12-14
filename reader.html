@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Post reader · Forgotten Languages</title>
+<style>
+:root{--ink:#1a322e;--soft:#586960;--rule:#d3d9ce;--paper:#f7f6ef;--green:#125e54;--accent:#8b4327;--white:#fffefa;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}button,input,select{font:inherit;color:inherit}button,a{cursor:pointer}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--accent)}button{background:none;padding:0;border:0;text-align:left}button:hover{color:var(--accent)}:focus-visible{outline:3px solid #cd8353;outline-offset:3px}header{background:#143b35;color:#f8f7ec;border-top:4px solid #d5a66b}.wrap{width:min(1260px,92%);margin:auto}.cap,.meta,.tag,.num,.pager,.indexline{font-size:12px;font-weight:600;letter-spacing:.06em}.cap,.num,.indexline{text-transform:uppercase;letter-spacing:.13em}.cap{color:#b6d6c7;display:flex;justify-content:space-between;align-items:center;padding:20px 0 13px}.cap b{color:#efbf8a}.cap a,nav a{color:inherit;text-decoration:none}header a:hover,header button:hover{color:white}.cap a:hover,nav a:hover{text-decoration:underline}h1{margin:0;font:normal clamp(38px,4.6vw,63px)/1.1 var(--serif);letter-spacing:-.04em}header p{margin:8px 0 21px;color:#d8e5db;max-width:810px;font-size:15px}nav{display:flex;gap:26px;flex-wrap:wrap;align-items:center;border-top:1px solid #46706a}nav button,nav a{font-size:15px;color:#d6e7df;font-weight:550;padding:15px 0 12px;border-bottom:3px solid transparent}nav [aria-current=true]{color:white;border-bottom-color:#efbf8a}nav a.end{margin-left:auto;color:#f6d5a8}.metrics{display:grid;grid-template-columns:repeat(5,1fr);border-bottom:1px solid var(--rule);padding:20px 0}.metrics>*{display:flex;flex-direction:column;line-height:1.35;padding:0 18px;border-left:1px solid var(--rule);text-decoration:none;color:var(--ink)}.metrics>:first-child{padding-left:0;border:0}.metrics b{font:normal 30px var(--serif);letter-spacing:-.03em}.metrics span{font-size:13px;color:var(--soft)}.metrics a:hover b,.metrics button:hover b{color:var(--accent)}
+.tools{display:flex;align-items:center;gap:10px;padding:18px 0 14px}.tools input,.tools select{border:1px solid #aebfb3;border-radius:6px;padding:10px 13px;min-width:0;background:var(--white)}.tools input{flex:1 1 260px}.tools select{max-width:31%;text-overflow:ellipsis}.tools button{background:var(--green);color:white;padding:10px 16px;border-radius:6px}.tools button:hover{background:#154039}.indexline{color:var(--soft);padding:0 0 13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:5px}.indexline span{letter-spacing:0;text-transform:none;font-size:13px;font-weight:400}
+h2,h3,h4,p{overflow-wrap:anywhere}h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;line-height:1.2}h2{margin:17px 0 12px;font-size:29px}h3{margin:6px 0 8px;font-size:23px}p{margin:0 0 14px}.intro{max-width:920px;font-size:15px;color:var(--soft)}.row{border-top:1px solid var(--rule);padding:16px 0;overflow-wrap:anywhere}.row .name{font-weight:600;font-size:17px;margin:3px 0 6px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:27px}.card{display:flex;flex-direction:column;min-width:0;padding:20px 22px 18px;border-radius:8px;border:1px solid var(--rule);background:var(--white);break-inside:avoid}.card p,.row p,details p{font-size:15px;line-height:1.54}.card .links{margin-top:auto}.num{color:var(--accent);font-size:11px}.meta{color:var(--soft);font-weight:500;letter-spacing:.01em;font-size:13px}.links{display:flex;gap:6px 15px;align-items:baseline;flex-wrap:wrap;font-size:14px;overflow-wrap:anywhere}.links a,.links button{color:var(--green);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#94bdb2}.links a:hover,.links button:hover{color:var(--accent)}.links button{font-size:inherit}.tag{background:#e3eee7;color:#245649;border-radius:4px;padding:3px 7px;letter-spacing:0;display:inline-block;margin:4px 5px 4px 0;overflow-wrap:anywhere}.tag.gold{color:var(--accent);background:#f4e7d5}summary{cursor:pointer;overflow-wrap:anywhere}summary::marker{color:var(--green)}details[open]>summary{margin-bottom:12px}details.row[open]{padding:16px;background:var(--white);border:1px solid var(--rule);border-radius:7px}.detail{margin:13px 0 0;padding:9px 0 3px 16px;border-left:3px solid #c4dace}.detail p{margin:5px 0}.pager{display:flex;gap:14px;justify-content:center;align-items:center;padding:16px 0 23px}.pager button{border:1px solid var(--rule);background:#fffefa;border-radius:5px;padding:7px 14px}.pager button:disabled{opacity:.4;cursor:default}.quick{display:flex;align-items:center;gap:5px 17px;flex-wrap:wrap;font-size:14px;background:#ebece1;padding:10px 14px;border-radius:6px;margin-bottom:17px}.quick b{font-size:13px}.quick a{text-decoration:none;color:#275d51;border-bottom:1px solid #97b6a7}.grid .card:target,.focus{border-color:#c67944;box-shadow:inset 4px 0 #c67944}.file{display:flex;align-items:center;gap:14px;justify-content:space-between}.file>div:first-child{min-width:0}.file>.links{flex-shrink:0}.path{overflow-wrap:anywhere;font:12px/1.55 ui-monospace,Menlo,monospace;color:var(--soft);margin:5px 0}.file .name{font-size:15px}.empty{padding:26px 0;border-top:1px solid var(--rule)}footer{border-top:1px solid var(--rule);margin:22px auto 34px!important;padding-top:16px;color:var(--soft);font-size:13px}footer details{max-width:870px}footer p{font-size:14px;line-height:1.6}footer summary{font-weight:600;margin-bottom:9px}#feedback{position:fixed;bottom:12px;right:18px;border-radius:6px;background:#16463c;color:white;font-size:14px;padding:8px 14px}#feedback:empty,[hidden]{display:none!important}
+@media(max-width:830px){.wrap{width:92%}.grid{grid-template-columns:1fr}.metrics>*{padding:0 10px}.metrics b{font-size:25px}.metrics span{font-size:12px}nav{gap:0 16px}nav .end{margin-left:0}nav button,nav a{font-size:14px}.tools{flex-wrap:wrap}.tools input{flex:1 0 100%}.tools select{max-width:100%;flex:1 1 100px}.tools button{font-size:14px}.file{display:block}.indexline{font-size:11px}.file>.links{margin-top:6px}.cap{font-size:10px}.card{padding:17px}.tools{gap:8px}.quick{gap:5px 12px}}
+@media(max-width:580px){.cap{gap:8px;letter-spacing:.06em;padding:14px 0}.metrics{grid-template-columns:repeat(3,1fr);padding:14px 0;row-gap:12px}.metrics>:nth-child(4){border:0;padding-left:0}.metrics b{font-size:24px}h2{font-size:25px}h3{font-size:22px}header p{font-size:14px;margin-bottom:15px}nav{gap:0 14px}nav button,nav a{padding:8px 0 6px}nav a.end{margin-left:0}nav{padding:6px 0 9px}nav b{display:none}input,select{font-size:16px}.tools select{padding:10px 6px}.cap span:last-child{text-align:right}.pager{letter-spacing:0;gap:9px}.intro{font-size:14px}}
+@media print{header{color:var(--ink);background:none}header p,.cap,.cap b{color:var(--ink)}nav,.tools,.metrics,.quick,.pager{display:none}.grid{display:block}.card{border:0;border-top:1px solid var(--rule);border-radius:0;padding:12px 0}.wrap{width:100%}}
+
+[hidden]{display:none!important} summary, .card, .links a, .indexline, .path, #wanted, .file{overflow-wrap:anywhere} .links>a{max-width:100%} .grid{grid-template-columns:repeat(2,minmax(0,1fr))} @media(max-width:830px){.grid{grid-template-columns:minmax(0,1fr)}}
+header h1{font-size:clamp(27px,3.2vw,44px);max-width:1050px;overflow-wrap:anywhere}
+.reader{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px;align-items:start;padding:22px 0}
+.reader.solo{grid-template-columns:minmax(0,800px);justify-content:center}
+.reader section{min-width:0;overflow-wrap:anywhere}
+.letter{white-space:pre-wrap;line-height:1.64;font-size:17px;font-family:Georgia,serif;overflow-wrap:anywhere;margin:12px 0 20px;unicode-bidi:plaintext}
+.reader h2{font-size:26px}.reader details{margin:11px 0}.reader summary{font-weight:600}
+.reader .meta{margin:6px 0}.reader .card{display:block;margin:0 0 14px;padding:17px}.reader .links{margin-top:12px}
+details summary > span{font-weight:400} .reader select{width:100%;padding:10px;background:var(--white);border:1px solid var(--rule);border-radius:6px;margin-bottom:12px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}
+#message{padding:30px 0}#pick{padding:20px}#pick input{max-width:100%}#pick[hidden]{display:none}#subtitle{max-width:1000px}
+@media(min-width:901px){.reader:not(.solo) #original{position:sticky;top:14px;max-height:calc(100vh - 32px);overflow-y:auto;padding:0 18px 0 0;scrollbar-gutter:stable}}
+@media(max-width:900px){.reader{grid-template-columns:minmax(0,1fr)}.reader:not(.solo) #original{max-height:52vh;overflow:auto}}
+</style></head><body>
+<header><div class="wrap"><div class="cap"><span><b>FL</b> &nbsp; / &nbsp; <a href="index.html">Forgotten Languages</a></span><span>Post reader</span></div><h1 dir="auto" id="heading">Archived post</h1><p id="subtitle">November 2026 edition</p>
+<nav><a href="index.html#posts">Archive</a><a href="index.html#complete">Complete readings</a><a href="index.html#guide">Research guide</a><a id="thispost" hidden>Index entry</a><a id="raw" class="end" hidden>Post JSON ↗</a></nav></div></header>
+<main class="wrap"><div id="message" role="status">Opening post…</div>
+<div class="card" id="pick" hidden><h2>Read a saved post</h2><p>Open the post JSON linked above, or select it below to read it alongside the evidence. For one-click access to the whole archive, run <code>python3 serve.py</code> in the repository and open the address it prints.</p>
+<label for="manual" id="wanted"></label><input type="file" id="manual" accept=".json"></div>
+<div id="layout" class="reader" hidden><section id="original"></section><section id="research"></section></div></main>
+<footer class="wrap"><a href="index.html">Research guide</a> · <a href="files.html">File inventory</a> · <a href="#heading" id="up">Back to top</a></footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const esc=x=>String(x??'').replace(/[&<>"']/g,k=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[k]));
+const tag=x=>x?'<span class="tag">'+esc(x)+'</span>':'';
+const text=x=>x?'<div class="letter" dir="auto">'+esc(x)+'</div>':'';
+const para=x=>x?'<p>'+esc(x)+'</p>':'';
+const det=(label,body,open=false)=>body?'<details'+(open?' open':'')+'><summary>'+esc(label)+'</summary>'+body+'</details>':'';
+const json=x=>x&&Object.keys(x).length?'<pre>'+esc(JSON.stringify(x,null,2))+'</pre>':'';
+const citation=(label,url)=>/^https?:\/\//i.test(url||'')?'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(label)+' ↗</a>':'';
+const isEvidence=p=>/^data\/fl-posts\/evidence\/(?:research\/)?[\w.-]+\.(?:txt|json)$/.test(p);
+function evidence(x){return (x.evidence||[]).map(e=>isEvidence(e.href)?'<p><a href="'+esc(e.href)+'">'+esc(e.label||e.artifact||'Evidence')+'</a> '+(e.jsonPointer?'<code>'+esc(e.jsonPointer)+'</code>':'')+'</p>':'').join('')}
+function segments(list){
+ if(!list?.length)return '';
+ return det('Compare '+list.length+' saved segments',list.map((s,i)=>'<div class="row"><div class="num">Segment '+(i+1)+'</div>'+text(s.original)+tag(s.status)+text(s.decoded||s.text)+
+ (s.sourceText?'<div class="num">Source passage</div>'+text(s.sourceText):'')+
+ (citation(s.sourceTitle||'Source',s.sourceUrl)||para(s.sourceTitle))+'</div>').join(''));
+}
+function renderReading(r){
+ const cov=r.coverage;
+ const coverage=typeof cov==='object' && cov!=null && cov.total!=null && cov.matched!=null?tag(cov.matched+'/'+cov.total+' '+(cov.scope||'')):'';
+ $('reading').innerHTML='<div class="card">'+tag(r.kind)+tag(r.family)+coverage+'<h3 dir="auto">'+esc(r.title)+'</h3>'+para(r.status||r.retainedStatus)+para(r.summary)+para(r.completionBasis)+
+ '<div class="meta">'+esc(r.method)+'</div>'+para(r.textType)+text(r.text)+
+ (r.lexicalGlossText!==r.text?det('Lexical gloss',text(r.lexicalGlossText)):'')+det('Donor text',text(r.sourceText))+segments(r.segments)+
+ det('Supporting evidence',evidence(r),true)+det('Coverage and measurements',json(r.coverage)+json(r.metrics))+det('Provenance',json(r.provenance))+'</div>';
+}
+function draw(p){
+ if(p.id!==id || !p.original || !Array.isArray(p.decodings) || !Array.isArray(p.sourceMatches))throw Error('Select the requested post JSON.');
+ const rs=p.decodings,ss=p.sourceMatches;
+ $('heading').textContent=p.title||'Untitled post';document.title=$('heading').textContent+' · FL';
+ $('subtitle').textContent=[p.date,...p.labels,p.id].filter(Boolean).join('  ·  ');
+ $('original').innerHTML='<div class="num">Archive text</div><h2>Original</h2>'+ (text(p.original.text)||para('Only metadata was retained for this post.'))+
+ '<div class="links">'+citation('Original post',p.url)+'</div>'+det('Capture details',json(p.provenance));
+ $('layout').classList.toggle('solo',!rs.length&&!ss.length);
+ $('research').hidden=!rs.length&&!ss.length;
+ $('research').innerHTML=(rs.length?'<div class="num">Saved analysis</div><h2>Readings ('+rs.length+')</h2>'+
+ (rs.length>1?'<select id="choice" aria-label="Choose a reading">'+rs.map((r,i)=>'<option value="'+i+'">'+(i+1)+' · '+esc(r.title)+'</option>').join('')+'</select>':'')+'<div id="reading"></div>':'')+
+ (ss.length?'<h2>Source connections ('+ss.length+')</h2>'+ss.map(s=>'<div class="card">'+tag(s.status||s.evidenceKind)+'<h3 dir="auto">'+esc(s.title)+'</h3>'+para(s.author)+para(s.note)+'<div class="meta">'+esc(s.method)+'</div>'+citation('Source',s.sourceUrl)+det('Supporting evidence',evidence(s),!rs.length&&ss.length===1)+det('Measurements',json(s.metrics))+'</div>').join(''):'');
+ if(rs.length)renderReading(rs[0]);
+ if($('choice'))$('choice').onchange=e=>renderReading(rs[Number(e.target.value)]);
+ $('message').hidden=true;$('pick').hidden=true;$('layout').hidden=false;
+}
+const id=location.hash.slice(1);
+$('up').onclick=e=>{e.preventDefault();scrollTo(0,0)};
+window.onhashchange=()=>location.reload();
+async function openPost(){
+ if(!/^[0-9a-f]{16}$/.test(id)){$('message').textContent='Select a post in the Archive to start reading.';return}
+ const path='data/fl-posts/posts/'+id+'.json';
+ $('thispost').href='index.html#posts//'+id;$('thispost').hidden=false;
+ $('raw').href=path;$('raw').hidden=false;
+ $('manual').onchange=async e=>{try{draw(JSON.parse(await e.target.files[0].text()))}catch{$('message').textContent='Choose '+id+'.json inside data/fl-posts/posts.'}};
+ if(location.protocol!=='file:'){
+  try{const r=await fetch(path);if(!r.ok)throw Error();draw(await r.json());return}
+  catch{$('message').textContent='The post could not be loaded from this address.'}
+ }else $('message').textContent='Your browser requires a file selection when the archive is opened directly.';
+ $('wanted').textContent=path+'  ';$('pick').hidden=false;
+}
+openPost();
+</script></body></html>

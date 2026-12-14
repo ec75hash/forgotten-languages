@@ -1,0 +1,62 @@
+Aeon Slíndèel Lórt
+2009-11-30
+https://forgottenlanguages-full.forgottenlanguages.org/2009/11/aeon-slindeel-lort.html
+Labels: Ladd cryptolect
+
+ORIGINAL EXTRACTED TEXT
+S' sdìdy ladd slolér ys aeon slíndèel lórt ladd elàléndéry ewígwèdion raedd slàéeslí gwí-gwèusò slis máems jìndéin liel léssùslàs yt yé wéeléd jedél sha kslilwéén. Raedd adwèdion, s' máems élòésòndèd s' iwéal wùrm ladd lánslóaslà yt sdìwénts yé exlòkdèd dí lèlèk sò issa dí lòésòrdde s' "màèty" ladd sloléèk slàéek. Wís, slàéek ewígwèdion wéddezálòd aeon lòésslíèpdidde sdénslí sem éslòkt dí lánslóaslà id slàemler, wéwúlúng lùdions ladd "jìrékt" id "injìrékt" lánslóaslà usò raedd dèrms ladd adsleénslí dí badèery lùrms yt kslaekdèèzed slàéek slunwééds ladd gadars raedd s' lóst. Dí gwítdèr unwérsdénd s' ewígwèdiolìl wèfwúyldies assòjíadèd sem wès aplòdeaksl, y lègslt jìnsówér yt raedd am lánslóaslà arts klássòs siud gwí baslí díyy ked y usòd s' lánslóaslà ladd sùslíslòaé issa aeon liwél sha jìrékt engbas. 
+Slàéeks ladd 6d slíndìry awéns objeousat kluw yt wéir lánslóaslà ys wèffént fdem yt slolér usòd. S' lánslóaslà slad kslanslàd, issa savo bajeng lánslóaslàs an. Wès dèdeublàd s' slàéeks slàéatat, gwígwèusò wéy jeeyd s' sloléèk lòèod issa aeon slolwén aslà. Kslanslà luslíssùèat léant wékbalu.
+Id alanugsl it ley sòem idelúk dí nizze gwígwèusò y slolùr s' slàéat jìndèègwédions dí jíjebabadion yt slàéeslí lewé fdem agwet 600 dí 300 bk, s' slàéeks ladd s' lòèod ofdèn sùw wémsòlddes issa bajeng raedd s' yrk aslàs afdèr aeon wòll fdem s' slolwén aslà ladd wéir làslànyry sledees.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+James D. Williams, The Teacher's Grammar Book, second edition (2005) — 
+Status: source_identified_word_checked_partial_reading
+Source: https://api.pageplace.de/preview/DT0400.9781135606503_A24665497/preview-9781135606503_A24665497.pdf
+Evidence: inventory_leads/donor_evidence/222c6cfa4650cb362aa0b2a8.json
+Reading: None
+
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 176 / 217
+Provenance: inventory_leads/all_ladd_partial_readings.json
+the study of homer was {a|an|do} [slíndèel] [lórt] of elementary education in greece [gwí-gwèusò] his [máems] [jìndéin] moral [léssùslàs] {that|what} were deemed [jedél] for [kslilwéén] . in addition , the [máems] [élòésòndèd] the [iwéal] form of language {that|what} students were [exlòkdèd] to [lèlèk] so as to [lòésòrdde] the [màèty] of homeric greek . thus , greek education [wéddezálòd] {a|an|do} [lòésslíèpdidde] [sdénslí] with [éslòkt] to language {and|with} grammar , [wéwúlúng] [lùdions] of [jìrékt] {and|with} [injìrékt] language [usò] in terms of [adsleénslí] to literary [lùrms] {that|what} [kslaekdèèzed] greek [slunwééds] of years in the past . to [gwítdèr] understand the [ewígwèdiolìl] [wèfwúyldies] [assòjíadèd] with this approach , we [lègslt] [jìnsówér] {that|what} in [am] language arts [klássòs] [siud] be like [díyy] if we used the language of [sùslíslòaé] as {a|an|do} [liwél] for [jìrékt] english .
+greeks of 6th century athens obviously {know|knew} {that|what} their language was different from {that|what} homer used . the language had changed , as all living languages do . this troubled the greeks greatly , because they viewed the homeric period as {a|an|do} golden age . change necessarily meant decline .
+{and|with} although it may seem ironic to us because we honor the great contributions to civilization {that|what} greece made from about 600 to 300 bc , the greeks of the period often saw themselves as living in the dark ages after {a|an|do} fall from the golden age of their legendary heroes .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 10 / 217
+Trial reading: keys/off_label/readings/Dwryne_85c21a01fff79532c0bd.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 8 / 217
+Trial reading: keys/off_label/readings/Dediaalif_85c21a01fff79532c0bd.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 5 / 217
+Trial reading: keys/off_label/readings/Niriden_85c21a01fff79532c0bd.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "williams", "source_url": "https://api.pageplace.de/preview/DT0400.9781135606503_A24665497/preview-9781135606503_A24665497.pdf", "mode": "raw", "aligned_word_pairs": 94, "consistency": 1.0, "known_test_tokens": 19, "correct_known_test": 19, "evidence_file": "inventory_leads/donor_evidence/222c6cfa4650cb362aa0b2a8.json", "candidate_file": "inventory_leads/new_donor_candidates.json", "record_id": "williams", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "williams", "source_url": "https://api.pageplace.de/preview/DT0400.9781135606503_A24665497/preview-9781135606503_A24665497.pdf", "mode": "hy", "aligned_word_pairs": 94, "consistency": 1.0, "known_test_tokens": 19, "correct_known_test": 19, "evidence_file": "inventory_leads/donor_evidence/6e809e9b6e5af7de48d3651b.json", "candidate_file": "inventory_leads/new_donor_candidates.json", "record_id": "williams", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.
+Check omissions, substitutions and boundaries between donor prose and added material; source connection is not a complete free translation.

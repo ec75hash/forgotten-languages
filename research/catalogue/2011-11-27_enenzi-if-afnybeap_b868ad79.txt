@@ -1,0 +1,75 @@
+Enenzi if Afnybeap
+2011-11-27
+https://forgottenlanguages-full.forgottenlanguages.org/2011/11/enenzi-if-afnybeap.html
+Labels: Niriden
+
+ORIGINAL EXTRACTED TEXT
+Enenzi id Afnybeap velet losedunig ud leg va vele fetproynn. Enenzi danid alnir vele datir alnir vele fet, rin Afnybeap ikmynrot alnir vele fetdur. Len Enenzi pununesy le ie cykumyn pruynn etdu; gigyr ie systi ud fur, id edesy le ie cykumyn alnsysn ewymid vag etdu, id dasysn va wyfyld tuliladan riai fet. 
+Len Afnybeap ung ewymid Enenzi enet, rin nej fet tuliladannid. 
+Len Enenzi ung ewymid Afnybeap, id ynri pymle i fet tisysnud til tuliladan, va srildun gigyr ked le Enenzi tririn ud ywk ut aff Afnybeap, id danid, 'O! pruir Afnybeap, duda fet gydw ielrir.'Rin Afnybeap lod niah cypdatin. 
+Gigyr Enenzi danid, 'Kynlir, cypdatin oir neet cypdatin, lil edun du veli pit til- leg', va alnir ynrtililig gda. Rin ynn alnir altdu edunud ewymid yma Afnybeap, i pitys joimae irdalvir cyarin cyuy ald yasysn, id tisysnud til drasysn alnir yifyd gigyr yika le alnir altdu nej myebnyff, id vele oblwsysd til goud til ud dokser. 
+I dokser ticid alnir neet til edun ynlkatyff gydw cyoma legys, len alnir vele til kdaesysn ud cykirnyffe ei, id olin etdu til ald yut; ynn i Afnybeap, ynir wyfyld edan ryi, srildun i ei, alnir wyfyld edan datir til daenud ewymid til edun etdu, id gigyr alnir wyfyld daenud ut aff ald yut. 
+Gigyr Enenzi yairymynd aldelvir, id goid i ei, id gida cyom i dokser ticid alnir; rin ynn alnir dadun i ei til ald yut, alnir vele gigyr ryi alnir kyfyld niah iw edunig etdu. Gigyr alnir lod niah daesysn umanud aff i Afnybeap, va wid op drasysnig alnir yifyd tsik alnir vele oblwsysd til goud paka til i dokser, ynir ticid alnir alnir wyfyld pymle kudar alnir; id alnir tilok i ei, id eld etdu til Enenzi dwf yut, id ynri pymle i Afnybeap cypryffmae ewymid til tunsysn etdu, id dan ut aff ald yut; id Enenzi vele ynri iny til daesysn umanud aff alnir. Id Afnybeapys til iys ynri leg gimyn pananys.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+Popular Tales from the Norse; original kind: checked; original source id: pg:8933
+Original evidence: {"wp": 217, "c": 0.9876, "sh": 0.73, "n": null}
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Niriden; known tokens 319 / 325
+Provenance: keys/Niriden/readings.json
+Reading file: keys/Niriden/2011_11_enenzi-if-afnybeap_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 68 / 325
+Trial reading: keys/off_label/readings/Dwryne_b868ad796830468e2544.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 62 / 325
+Trial reading: keys/off_label/readings/Dediaalif_b868ad796830468e2544.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Thirsty Sword: A Story of the Norse Invasion of Scotland (1262-1263)", "source_url": "https://www.gutenberg.org/ebooks/12981", "mode": "of", "aligned_word_pairs": 68, "consistency": 0.5185, "known_test_tokens": 13, "correct_known_test": 1, "evidence_file": "bulk/evidence/d76532ff68c57b8e90720c5e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:12981", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Thirsty Sword: A Story of the Norse Invasion of Scotland (1262-1263)", "source_url": "https://www.gutenberg.org/ebooks/12981", "mode": "ofhy", "aligned_word_pairs": 68, "consistency": 0.5185, "known_test_tokens": 13, "correct_known_test": 1, "evidence_file": "bulk/evidence/24278308e8ded1363f7c6887.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:12981", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Zanzibar; city, island, and coast. Vol. 2 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/70032", "mode": "ofhy", "aligned_word_pairs": 62, "consistency": 0.5, "known_test_tokens": 14, "correct_known_test": 0, "evidence_file": "bulk/evidence/9461f855a1f0867a9de7a575.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70032", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "McClure's Magazine, Vol. 6, No. 3, February 1896", "source_url": "https://www.gutenberg.org/ebooks/13788", "mode": "omit_a_an:raw", "aligned_word_pairs": 56, "consistency": 0.381, "known_test_tokens": 12, "correct_known_test": 0, "evidence_file": "bulk/evidence/1bd1d00a2138e3f490eac07e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:13788", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "McClure's Magazine, Vol. 6, No. 3, February 1896", "source_url": "https://www.gutenberg.org/ebooks/13788", "mode": "omit_a_an:hy", "aligned_word_pairs": 56, "consistency": 0.381, "known_test_tokens": 12, "correct_known_test": 0, "evidence_file": "bulk/evidence/4eb775f5515a7269648d2f9d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:13788", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "From the Indus to the Tigris", "source_url": "https://www.gutenberg.org/ebooks/74127", "mode": "raw", "aligned_word_pairs": 53, "consistency": 0.4211, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/afce5b5b1f5b2d610ae24c32.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74127", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "From the Indus to the Tigris", "source_url": "https://www.gutenberg.org/ebooks/74127", "mode": "hy", "aligned_word_pairs": 53, "consistency": 0.4211, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/6e45d02fa1297e33d85bab79.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74127", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A lady's cruise in a French man-of-war", "source_url": "https://www.gutenberg.org/ebooks/77356", "mode": "omit_a_an:hy", "aligned_word_pairs": 53, "consistency": 0.4444, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/120c96663c2baad69ab5b83e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77356", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A classical dictionary containing a copious account of all the proper names mentioned in ancient authors with tables of coins, weights, and measures used among the Greeks and Romans and a chronological table", "source_url": "https://www.gutenberg.org/ebooks/68769", "mode": "omit_a_an:raw", "aligned_word_pairs": 50, "consistency": 0.4, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/3acb6d91c9bd343fa114f3a9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68769", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A classical dictionary containing a copious account of all the proper names mentioned in ancient authors with tables of coins, weights, and measures used among the Greeks and Romans and a chronological table", "source_url": "https://www.gutenberg.org/ebooks/68769", "mode": "omit_a_an:hy", "aligned_word_pairs": 50, "consistency": 0.4, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/80e43b3a60baa91e488b0528.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68769", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Goldsmith's essays", "source_url": "https://www.gutenberg.org/ebooks/79560", "mode": "raw", "aligned_word_pairs": 48, "consistency": 0.3571, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/87643ad335c84b47a5dd39c0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79560", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Goldsmith's essays", "source_url": "https://www.gutenberg.org/ebooks/79560", "mode": "hy", "aligned_word_pairs": 48, "consistency": 0.3571, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/f6bca43618cc21ed99589640.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79560", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Goldsmith's essays", "source_url": "https://www.gutenberg.org/ebooks/79560", "mode": "omit_a_an:raw", "aligned_word_pairs": 48, "consistency": 0.3571, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/5c46e2615244630e1fcd99f5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79560", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Goldsmith's essays", "source_url": "https://www.gutenberg.org/ebooks/79560", "mode": "omit_a_an:hy", "aligned_word_pairs": 48, "consistency": 0.3571, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/0980b42ad31e9572d3ae221b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79560", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Summa Theologica, Part I-II (Pars Prima Secundae) From the Complete American Edition", "source_url": "https://www.gutenberg.org/ebooks/17897", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4118, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/76fc5403afea5abe3b9f340f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:17897", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Summa Theologica, Part I-II (Pars Prima Secundae) From the Complete American Edition", "source_url": "https://www.gutenberg.org/ebooks/17897", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4118, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/5fec31e4f1babc72fb68ac39.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:17897", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "hy", "aligned_word_pairs": 217, "consistency": 0.9876, "known_test_tokens": 56, "correct_known_test": 53, "evidence_file": "bulk/early_donors/b7de0d80eadd7bd09c1a489a.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "raw", "aligned_word_pairs": 202, "consistency": 0.9934, "known_test_tokens": 55, "correct_known_test": 52, "evidence_file": "bulk/early_donors/6a28b2db1acc464d4a2706d7.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "ofhy", "aligned_word_pairs": 167, "consistency": 0.9914, "known_test_tokens": 39, "correct_known_test": 37, "evidence_file": "bulk/early_donors/f4013f47af5b1c974966dc69.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "of", "aligned_word_pairs": 152, "consistency": 1.0, "known_test_tokens": 36, "correct_known_test": 34, "evidence_file": "bulk/early_donors/85bb1be289cf9f44a5db4119.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "omit_a_an:hy", "aligned_word_pairs": 107, "consistency": 0.9701, "known_test_tokens": 24, "correct_known_test": 23, "evidence_file": "bulk/early_donors/67aed65958e4179b5b069ab8.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "omit_a_an:raw", "aligned_word_pairs": 59, "consistency": 1.0, "known_test_tokens": 16, "correct_known_test": 16, "evidence_file": "bulk/early_donors/2041287b0a32843d85707ee2.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

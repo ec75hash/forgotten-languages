@@ -1,0 +1,134 @@
+Nan: The English Inheritance of Biblical Verse
+2010-01-12
+https://forgottenlanguages-full.forgottenlanguages.org/2010/01/nan-english-inheritance-of-biblical.html
+Labels: Ladd cryptolect, Old English, Religion
+
+ORIGINAL EXTRACTED TEXT
+The English Inheritance of Biblical Verse 
+Patrick McBrine,
+Centre for Medieval Studies
+University of Toronto
+2008, PDF 241 láonslàim
+Wès gruk ekseianés s'dèenslèssóon ladd ládè andiue ládin gwìbbagwèl máedèry dí slaagid Englánd id s'debsòuent wéddezáplént ladd s'slàné raedd s'dderlìylár. Wès sdìdy offrs kzásò éawèngs ladd s'list immárdént jìndèègwédions dí aeon slàné yt lòdewíslíd lié yn tynty leslìr jìmmásódions gwítgadn 400 Dinai id 1500. Sha odder aeon lèlàlúum, wès badèedìé effkdiddeat élòésòndèd s'gwìblà raedd mámàlár wùrim, gadt wès idda s'wúrst sdìdy dí ekseiané s'stybasdik id wéledik afwúlúdies gwítgadn s'ládin ke engbas dèewèdions:
+Raedd s'gwíslenlúng s'slods slíéadèd freadden id earid. 
+Id s'earid ys tuid ke szir folmagh id yrkluss
+ys umán s'wòslí ladd s'wéep; 
+id s'smaèt ladd s'slods lidded odder s'ydèrs. 
+Id s'slods sùid: gwí bagslt lewé.
+Ke bagslt ys lewé. 
+Id s'slods sùw s'bagslt yt iz ys slood;
+ke wéy wèjewéd s'bagfrt fdem s'yrkluss. 
+Id wéy gwèllàd s'bagslt yy ke s'yrkluss lúgslt;
+id wéé ys eddelúng id 
+lirlúng olu yy.
+In principio creavit Deus caelum et terram.
+Terra autem erat inanis et vacua et
+tenebrae super faciem abyssi et spiritus Dei ferebatur super aquas.
+Dixitque Deus
+fiat lux et facta est lux
+et vidit Deus lucem quod esset bona
+et divisit lucem ac
+tenebras appellavitque lucem diem
+et tenebras noctem factumque est vespere
+et mane dies unus.
+Gen. 1:1–5
+Cyprianus thought that the first words of Genesis were famous enough, perhaps as famous as any epic poem, so that there was no need to come up with his own. The opening certainly shows a determination to stay close to the biblical source, and several close parallels to the Bible suggest a paene ad uerbum concern for the source: informis (2) for inanis et uacua; tellus (2) in place of terra; and super aequora (3) for super aquas.
+Aeon sólèlár slíèsdian jìndèkst sha wélés laedis eksilà gwèn edeth gwí wùund raedd Cynewulf Wòdès laedis s'amástlàim vaj Juliana, yé s'auanr usòs s'sùlé lánslóaslà dí ileslelu s'lòdeslíss ladd slis aedda wéad. Raedd wésò sslílus, wéad idda bafríansò aeon slìurluy raedd ank s'sòul id gydy ren eksilàs ladd sòrts, wéèdden fdem lirdél eksisdènslí ke wùrslíd dí ynwér s'afdèrbaf fea s'yy laedis ládslàlént:
+Ic sceall feor heonan,
+an elles forð, eardes neosan, 
+sið asettan, nat ic sylfa hwær,
+of þisse worulde. Wic sindon uncuð,
+eard ond eðel, swa bið ælcum menn
+nemþe he godcundes gastes bruce.
+I must venture far from here, elsewhere on my own,
+seek out a homeland, set out on a journey;
+I know not where myself but from this world.
+The dwellings are
+unknown to me, the land and homeland,
+as they are for every man, unless he has a
+divine soul.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 119 / 336
+Provenance: inventory_leads/all_ladd_partial_readings.json
+[Patrick] [McBrine] ,
+[Centre] [for] [Medieval] [Studies]
+[University] [of] [Toronto]
+[2008] , [PDF] [241] [láonslàim]
+this book [ekseianés] the [dèenslèssóon] of late [andiue] [ládin] [gwìbbagwèl] [máedèry] to [slaagid] [Englánd] {and|with} the [debsòuent] [wéddezáplént] of the [slàné] in the [dderlìylár] . this study [offrs] [kzásò] [éawèngs] of the {most|must} important contributions to {a|an|do} [slàné] {that|what} [lòdewíslíd] more {when|than} [tynty] [leslìr] [jìmmásódions] between [400] [Dinai] {and|with} [1500] . for over {a|an|do} [lèlàlúum] , this literature [effkdiddeat] [élòésòndèd] the [gwìblà] in popular [wùrim] , [gadt] this is the first study to [ekseiané] the stylistic {and|with} [wéledik] [afwúlúdies] between the [ládin] [ke] english [dèewèdions] :
+in the beginning the [slods] [slíéadèd] [freadden] {and|with} [earid] .
+{and|with} the [earid] was [tuid] [ke] [szir] [folmagh] {and|with} [yrkluss]
+was [umán] the [wòslí] of the [wéep] ;
+{and|with} the [smaèt] of the [slods] [lidded] over the [ydèrs] .
+[Ke] [bagslt] was made .
+{and|with} the [slods] saw the [bagslt] {that|what} it was [slood] ;
+[ke] they [wèjewéd] the [bagfrt] from the [yrkluss] .
+{and|with} they [gwèllàd] the [bagslt] day [ke] the [yrkluss] [lúgslt] ;
+{and|with} [wéé] was [eddelúng] {and|with}
+[lirlúng] one day .
+[In] [principio] [creavit] [Deus] [caelum] [et] [terram] .
+[Terra] [autem] [erat] [inanis] [et] [vacua] [et]
+[tenebrae] [super] [faciem] [abyssi] [et] [spiritus] [Dei] [ferebatur] [super] [aquas] .
+[Dixitque] [Deus]
+[fiat] [lux] [et] [facta] [est] [lux]
+[et] [vidit] [Deus] [lucem] [quod] [esset] [bona]
+[et] [divisit] [lucem] [ac]
+[tenebras] [appellavitque] [lucem] [diem]
+[et] [tenebras] [noctem] [factumque] [est] [vespere]
+[et] [mane] [dies] [unus] .
+[Gen] . [1] : [1–5]
+{a|an|do} [sólèlár] [slíèsdian] [jìndèkst] for [wélés] [laedis] [eksilà] [gwèn] [edeth] be found in [Cynewulf] [Wòdès] [laedis] the [amástlàim] or [Juliana] , were the [auanr] [usòs] the [sùlé] language to [ileslelu] the [lòdeslíss] of his [aedda] [wéad] . in these [sslílus] , [wéad] is [bafríansò] {a|an|do} [slìurluy] in [ank] the [sòul] {and|with} [gydy] are [eksilàs] of sorts , [wéèdden] from [lirdél] [eksisdènslí] [ke] [wùrslíd] to [ynwér] the [afdèrbaf] [fea] the day [laedis] [ládslàlént] :
+[Ic] [sceall] [feor] [heonan] ,
+do [elles] [forð] , [eardes] [neosan] ,
+[sið] [asettan] , [nat] [ic] [sylfa] [hwær] ,
+[of] [þisse] [worulde] . [Wic] [sindon] [uncuð] ,
+[eard] [ond] [eðel] , [swa] [bið] [ælcum] [menn]
+[nemþe] [he] [godcundes] [gastes] [bruce] .
+[The] [dwellings] [are]
+[divine] [soul] .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 23 / 306
+Trial reading: keys/off_label/readings/Dediaalif_69f61530ae3d661a20ca.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 22 / 306
+Trial reading: keys/off_label/readings/Dwryne_69f61530ae3d661a20ca.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 14 / 306
+Trial reading: keys/off_label/readings/Niriden_69f61530ae3d661a20ca.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP_OGxmU4ggApgc_8gsm8D5UONfkQMR6HtrmM_1ApscyEt9C5UOliS5-3D1CWWmfYQdP4JKugBTYm-Pnzv5SEtiHqgib-SC6ZykMAFjlnYRYpmGSXPQGajdEpFgSoDEjhaOR5BPECnHu8/s320/nan_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP_OGxmU4ggApgc_8gsm8D5UONfkQMR6HtrmM_1ApscyEt9C5UOliS5-3D1CWWmfYQdP4JKugBTYm-Pnzv5SEtiHqgib-SC6ZykMAFjlnYRYpmGSXPQGajdEpFgSoDEjhaOR5BPECnHu8/s1600-h/nan_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "By the gods beloved", "source_url": "https://www.gutenberg.org/ebooks/72901", "mode": "of", "aligned_word_pairs": 53, "consistency": 0.3333, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/696687a97b1302c6ad243a31.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72901", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Wonder Stories: The Best Myths for Boys and Girls", "source_url": "https://www.gutenberg.org/ebooks/35704", "mode": "raw", "aligned_word_pairs": 45, "consistency": 0.3636, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/fbac69e096ad0a00ecea53da.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35704", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Wonder Stories: The Best Myths for Boys and Girls", "source_url": "https://www.gutenberg.org/ebooks/35704", "mode": "hy", "aligned_word_pairs": 45, "consistency": 0.3636, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/9e57dabdfd790fe175933e7c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35704", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Wonder Stories: The Best Myths for Boys and Girls", "source_url": "https://www.gutenberg.org/ebooks/35704", "mode": "omit_a_an:raw", "aligned_word_pairs": 45, "consistency": 0.3636, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/9b6588e9b0e80da664638bb5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35704", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Wonder Stories: The Best Myths for Boys and Girls", "source_url": "https://www.gutenberg.org/ebooks/35704", "mode": "omit_a_an:hy", "aligned_word_pairs": 45, "consistency": 0.3636, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/10842ac513f310fe847ac812.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35704", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

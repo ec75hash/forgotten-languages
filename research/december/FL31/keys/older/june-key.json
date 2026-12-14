@@ -1,0 +1,7141 @@
+[
+ {
+  "word": "laripen",
+  "dec": 0,
+  "count": 11,
+  "english": {
+   "violence": 11
+  },
+  "sites": [
+   1,
+   71,
+   88,
+   96,
+   213,
+   215,
+   238,
+   277,
+   301,
+   360,
+   407
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "edna",
+  "dec": 0,
+  "count": 55,
+  "english": {
+   "a": 42,
+   "an": 13
+  },
+  "sites": [
+   2,
+   41,
+   49,
+   51,
+   54,
+   60,
+   122,
+   136,
+   140,
+   147,
+   150,
+   172,
+   187,
+   209,
+   217,
+   244,
+   251,
+   325,
+   350,
+   411,
+   436,
+   443,
+   451,
+   459,
+   471,
+   477,
+   493,
+   501,
+   539,
+   552,
+   560,
+   576,
+   593,
+   633,
+   666,
+   682,
+   690,
+   698,
+   707,
+   713,
+   722,
+   734,
+   750,
+   783,
+   831,
+   840,
+   906,
+   969,
+   980,
+   988,
+   994,
+   1010,
+   1046,
+   1114,
+   1138
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "netkar",
+  "dec": 0,
+  "count": 3,
+  "english": {
+   "part": 3
+  },
+  "sites": [
+   3,
+   1115,
+   1140
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ter",
+  "dec": 42,
+  "count": 53,
+  "english": {
+   "of": 53
+  },
+  "sites": [
+   4,
+   13,
+   18,
+   46,
+   64,
+   87,
+   99,
+   153,
+   167,
+   202,
+   220,
+   224,
+   298,
+   317,
+   359,
+   370,
+   384,
+   397,
+   409,
+   423,
+   433,
+   446,
+   470,
+   476,
+   519,
+   527,
+   538,
+   572,
+   578,
+   614,
+   635,
+   642,
+   650,
+   675,
+   701,
+   728,
+   770,
+   780,
+   823,
+   862,
+   877,
+   909,
+   915,
+   922,
+   975,
+   991,
+   1005,
+   1022,
+   1030,
+   1037,
+   1053,
+   1116,
+   1141
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ades",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "d&d": 1
+  },
+  "sites": [
+   5
+  ],
+  "style": [
+   "replaced D&D"
+  ]
+ },
+ {
+  "word": "kudsimo",
+  "dec": 1,
+  "count": 3,
+  "english": {
+   "world": 3
+  },
+  "sites": [
+   6,
+   15,
+   106
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ve",
+  "dec": 63,
+  "count": 33,
+  "english": {
+   "and": 33
+  },
+  "sites": [
+   7,
+   28,
+   36,
+   67,
+   195,
+   315,
+   322,
+   334,
+   340,
+   352,
+   429,
+   491,
+   506,
+   541,
+   574,
+   630,
+   664,
+   746,
+   762,
+   791,
+   825,
+   830,
+   837,
+   888,
+   920,
+   936,
+   966,
+   1075,
+   1079,
+   1099,
+   1126,
+   1133,
+   1156
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "na",
+  "dec": 45,
+  "count": 21,
+  "english": {
+   "not": 21
+  },
+  "sites": [
+   8,
+   24,
+   58,
+   139,
+   157,
+   171,
+   208,
+   250,
+   302,
+   349,
+   374,
+   497,
+   549,
+   596,
+   604,
+   680,
+   740,
+   846,
+   979,
+   1065,
+   1159
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bid'uar",
+  "dec": 2,
+  "count": 3,
+  "english": {
+   "inherently": 3
+  },
+  "sites": [
+   9,
+   484,
+   683
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "pačkă",
+  "dec": 1,
+  "count": 26,
+  "english": {
+   "evil": 26
+  },
+  "sites": [
+   10,
+   47,
+   61,
+   115,
+   154,
+   168,
+   193,
+   225,
+   231,
+   279,
+   289,
+   343,
+   371,
+   380,
+   485,
+   557,
+   590,
+   684,
+   699,
+   704,
+   850,
+   867,
+   878,
+   881,
+   934,
+   964
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "an",
+  "dec": 27,
+  "count": 16,
+  "english": {
+   "in": 16
+  },
+  "sites": [
+   11,
+   40,
+   97,
+   104,
+   134,
+   144,
+   414,
+   420,
+   508,
+   532,
+   587,
+   600,
+   648,
+   899,
+   1016,
+   1020
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "beltsim",
+  "dec": 7,
+  "count": 2,
+  "english": {
+   "context": 2
+  },
+  "sites": [
+   12,
+   641
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ke",
+  "dec": 30,
+  "count": 23,
+  "english": {
+   "that": 23
+  },
+  "sites": [
+   14,
+   70,
+   80,
+   89,
+   109,
+   237,
+   260,
+   328,
+   389,
+   438,
+   466,
+   534,
+   554,
+   566,
+   673,
+   717,
+   801,
+   901,
+   1023,
+   1063,
+   1066,
+   1137,
+   1145
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "si",
+  "dec": 98,
+  "count": 49,
+  "english": {
+   "is": 35,
+   "be": 14
+  },
+  "sites": [
+   16,
+   33,
+   48,
+   57,
+   72,
+   112,
+   138,
+   143,
+   156,
+   170,
+   216,
+   234,
+   243,
+   249,
+   257,
+   283,
+   294,
+   300,
+   303,
+   308,
+   342,
+   368,
+   379,
+   381,
+   400,
+   417,
+   435,
+   440,
+   480,
+   503,
+   556,
+   568,
+   592,
+   638,
+   681,
+   703,
+   731,
+   741,
+   756,
+   813,
+   845,
+   883,
+   978,
+   984,
+   1018,
+   1032,
+   1061,
+   1110,
+   1113
+  ],
+  "style": [
+   "inline",
+   "shifted"
+  ]
+ },
+ {
+  "word": "avris",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "deities": 1
+  },
+  "sites": [
+   17
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ephno",
+  "dec": 7,
+  "count": 29,
+  "english": {
+   "good": 29
+  },
+  "sites": [
+   19,
+   65,
+   90,
+   100,
+   123,
+   130,
+   141,
+   159,
+   241,
+   252,
+   305,
+   362,
+   375,
+   402,
+   410,
+   424,
+   439,
+   452,
+   494,
+   540,
+   561,
+   594,
+   645,
+   784,
+   832,
+   848,
+   897,
+   954,
+   1073
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "řatbin",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "equip": 1
+  },
+  "sites": [
+   20
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bečfiben",
+  "dec": 1,
+  "count": 8,
+  "english": {
+   "their": 8
+  },
+  "sites": [
+   21,
+   34,
+   38,
+   270,
+   793,
+   929,
+   976,
+   1001
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "baimăl",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "heroes": 1
+  },
+  "sites": [
+   22
+  ],
+  "style": [
+   "extra word near heroes"
+  ]
+ },
+ {
+  "word": "ičšen",
+  "dec": 11,
+  "count": 2,
+  "english": {
+   "people": 1
+  },
+  "sites": [
+   23,
+   516
+  ],
+  "style": [
+   "extra word near heroes",
+   "inline"
+  ]
+ },
+ {
+  "word": "iluri",
+  "dec": 1,
+  "count": 3,
+  "english": {
+   "just": 3
+  },
+  "sites": [
+   25,
+   101,
+   173
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ka",
+  "dec": 47,
+  "count": 34,
+  "english": {
+   "to": 32,
+   "toward": 2
+  },
+  "sites": [
+   26,
+   32,
+   74,
+   125,
+   192,
+   199,
+   228,
+   525,
+   564,
+   598,
+   627,
+   653,
+   668,
+   696,
+   807,
+   818,
+   827,
+   885,
+   891,
+   938,
+   941,
+   972,
+   1026,
+   1044,
+   1058,
+   1069,
+   1071,
+   1077,
+   1085,
+   1090,
+   1103,
+   1105,
+   1112,
+   1135
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "lidfipe",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "meek": 1
+  },
+  "sites": [
+   27
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "citrari",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "humble": 1
+  },
+  "sites": [
+   29
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "čovkou",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "servants": 1
+  },
+  "sites": [
+   30
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "lena",
+  "dec": 9,
+  "count": 8,
+  "english": {
+   "but": 8
+  },
+  "sites": [
+   31,
+   132,
+   521,
+   602,
+   686,
+   743,
+   869,
+   1081
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "fidimoe",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "fists": 1
+  },
+  "sites": [
+   35
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "njugka",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "swords": 1
+  },
+  "sites": [
+   37
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "faržim",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "champions": 1
+  },
+  "sites": [
+   39
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ludkiben",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "brutal": 2
+  },
+  "sites": [
+   42,
+   1012
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "gosiben",
+  "dec": 0,
+  "count": 5,
+  "english": {
+   "war": 5
+  },
+  "sites": [
+   43,
+   127,
+   148,
+   176,
+   190
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "prot",
+  "dec": 1,
+  "count": 6,
+  "english": {
+   "against": 6
+  },
+  "sites": [
+   44,
+   76,
+   114,
+   177,
+   278,
+   310
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "rižža",
+  "dec": 1,
+  "count": 2,
+  "english": {
+   "forces": 1,
+   "force": 1
+  },
+  "sites": [
+   45,
+   654
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ruvaengro",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "paladin": 1
+  },
+  "sites": [
+   50
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "timčan",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "blackguard": 1
+  },
+  "sites": [
+   52
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "dan",
+  "dec": 53,
+  "count": 12,
+  "english": {
+   "or": 12
+  },
+  "sites": [
+   53,
+   268,
+   287,
+   386,
+   474,
+   488,
+   512,
+   529,
+   607,
+   618,
+   623,
+   945
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "cařgsi",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "blue": 1
+  },
+  "sites": [
+   55
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "daķar",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "dragon": 1
+  },
+  "sites": [
+   56
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "žalcsi",
+  "dec": 0,
+  "count": 4,
+  "english": {
+   "committing": 1,
+   "committed": 1,
+   "commit": 2
+  },
+  "sites": [
+   59,
+   233,
+   697,
+   963
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "fuseli",
+  "dec": 2,
+  "count": 5,
+  "english": {
+   "act": 5
+  },
+  "sites": [
+   62,
+   142,
+   253,
+   685,
+   700
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "fišfim",
+  "dec": 4,
+  "count": 6,
+  "english": {
+   "cause": 5,
+   "causing": 1
+  },
+  "sites": [
+   63,
+   102,
+   174,
+   183,
+   211,
+   998
+  ],
+  "style": [
+   "inline",
+   "shifted"
+  ]
+ },
+ {
+  "word": "avrivă",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "expects": 1
+  },
+  "sites": [
+   66
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ged'bip",
+  "dec": 4,
+  "count": 3,
+  "english": {
+   "often": 3
+  },
+  "sites": [
+   68,
+   585,
+   816
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "avripa",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "demands": 1
+  },
+  "sites": [
+   69
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "phuphin",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "brought": 1
+  },
+  "sites": [
+   73
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "čozipe",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "bear": 1
+  },
+  "sites": [
+   75
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "fiať",
+  "dec": 17,
+  "count": 3,
+  "english": {
+   "its": 3
+  },
+  "sites": [
+   77,
+   273,
+   329
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "detsat",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "enemies": 1
+  },
+  "sites": [
+   78
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "nijiker",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "smiting": 1
+  },
+  "sites": [
+   79
+  ],
+  "style": [
+   "shifted"
+  ]
+ },
+ {
+  "word": "kadalo",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "said": 2
+  },
+  "sites": [
+   81,
+   802
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "adago",
+  "dec": 3,
+  "count": 2,
+  "english": {
+   "there": 2
+  },
+  "sites": [
+   82,
+   482
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "d'issel",
+  "dec": 0,
+  "count": 5,
+  "english": {
+   "certain": 3,
+   "certainly": 2
+  },
+  "sites": [
+   83,
+   119,
+   444,
+   504,
+   688
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "fugnač",
+  "dec": 4,
+  "count": 2,
+  "english": {
+   "limits": 2
+  },
+  "sites": [
+   84,
+   406
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "kieles",
+  "dec": 0,
+  "count": 6,
+  "english": {
+   "upon": 4,
+   "up": 2
+  },
+  "sites": [
+   85,
+   128,
+   149,
+   393,
+   536,
+   1092
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "berari",
+  "dec": 9,
+  "count": 2,
+  "english": {
+   "use": 2
+  },
+  "sites": [
+   86,
+   369
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "phež",
+  "dec": 0,
+  "count": 17,
+  "english": {
+   "characters": 17
+  },
+  "sites": [
+   91,
+   457,
+   646,
+   774,
+   788,
+   815,
+   829,
+   851,
+   868,
+   898,
+   905,
+   955,
+   961,
+   1002,
+   1074,
+   1088,
+   1157
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "čudsim",
+  "dec": 1,
+  "count": 5,
+  "english": {
+   "must": 5
+  },
+  "sites": [
+   92,
+   111,
+   116,
+   367,
+   952
+  ],
+  "style": [
+   "inline",
+   "shifted"
+  ]
+ },
+ {
+  "word": "kežgan",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "observe": 1
+  },
+  "sites": [
+   93
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "yat",
+  "dec": 11,
+  "count": 9,
+  "english": {
+   "are": 9
+  },
+  "sites": [
+   94,
+   348,
+   353,
+   523,
+   584,
+   849,
+   895,
+   1056,
+   1096
+  ],
+  "style": [
+   "inline",
+   "shifted"
+  ]
+ },
+ {
+  "word": "mazoř",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "first": 1
+  },
+  "sites": [
+   95
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "anavsi",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "name": 1
+  },
+  "sites": [
+   98
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "d'aimo",
+  "dec": 2,
+  "count": 1,
+  "english": {
+   "which": 1
+  },
+  "sites": [
+   103
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ade",
+  "dec": 10,
+  "count": 6,
+  "english": {
+   "d&d": 4,
+   "this": 2
+  },
+  "sites": [
+   105,
+   415,
+   421,
+   509,
+   679,
+   985
+  ],
+  "style": [
+   "inline",
+   "replaced D&D"
+  ]
+ },
+ {
+  "word": "phavšur",
+  "dec": 0,
+  "count": 4,
+  "english": {
+   "means": 4
+  },
+  "sites": [
+   107,
+   219,
+   261,
+   358
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "žoalie",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "primarily": 1
+  },
+  "sites": [
+   108
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "keturi",
+  "dec": 53,
+  "count": 6,
+  "english": {
+   "it": 6
+  },
+  "sites": [
+   110,
+   118,
+   282,
+   307,
+   366,
+   687
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "difiķ",
+  "dec": 0,
+  "count": 3,
+  "english": {
+   "directed": 3
+  },
+  "sites": [
+   113,
+   284,
+   309
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ķenare",
+  "dec": 8,
+  "count": 4,
+  "english": {
+   "have": 4
+  },
+  "sites": [
+   117,
+   181,
+   240,
+   545
+  ],
+  "style": [
+   "inline",
+   "shifted"
+  ]
+ },
+ {
+  "word": "nužti",
+  "dec": 4,
+  "count": 1,
+  "english": {
+   "possible": 1
+  },
+  "sites": [
+   120
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "real",
+  "dec": 0,
+  "count": 13,
+  "english": {
+   "for": 13
+  },
+  "sites": [
+   121,
+   175,
+   212,
+   272,
+   427,
+   431,
+   462,
+   616,
+   726,
+   736,
+   761,
+   772,
+   855
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "tugkini",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "nation": 2
+  },
+  "sites": [
+   124,
+   131
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "avriše",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "declare": 1
+  },
+  "sites": [
+   126
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "jektengro",
+  "dec": 3,
+  "count": 3,
+  "english": {
+   "another": 3
+  },
+  "sites": [
+   129,
+   464,
+   670
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "reķtan",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "fighting": 1
+  },
+  "sites": [
+   133
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "nuniben",
+  "dec": 5,
+  "count": 3,
+  "english": {
+   "such": 3
+  },
+  "sites": [
+   135,
+   610,
+   659
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "kazari",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "conflict": 1
+  },
+  "sites": [
+   137
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "kovkari",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "fact": 1
+  },
+  "sites": [
+   145
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "řuipen",
+  "dec": 1,
+  "count": 3,
+  "english": {
+   "even": 3
+  },
+  "sites": [
+   146,
+   376,
+   842
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bliš",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "nearby": 1
+  },
+  "sites": [
+   151
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "vadji",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "tribe": 1
+  },
+  "sites": [
+   152
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "dawa",
+  "dec": 0,
+  "count": 5,
+  "english": {
+   "orcs": 3,
+   "orc": 2
+  },
+  "sites": [
+   155,
+   169,
+   247,
+   332,
+   347
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "nudnoes",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "necessarily": 2
+  },
+  "sites": [
+   158,
+   498
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "phuncen",
+  "dec": 11,
+  "count": 5,
+  "english": {
+   "if": 5
+  },
+  "sites": [
+   160,
+   179,
+   254,
+   1014,
+   1121
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "kignuķa",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "attack": 1
+  },
+  "sites": [
+   161
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "inač",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "comes": 1
+  },
+  "sites": [
+   162
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bi",
+  "dec": 7,
+  "count": 2,
+  "english": {
+   "without": 2
+  },
+  "sites": [
+   163,
+   625
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ažil",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "provocation": 1
+  },
+  "sites": [
+   164
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ķutnos",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "mere": 1
+  },
+  "sites": [
+   165
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "avrier",
+  "dec": 2,
+  "count": 1,
+  "english": {
+   "existence": 1
+  },
+  "sites": [
+   166
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "lengero",
+  "dec": 1,
+  "count": 4,
+  "english": {
+   "them": 4
+  },
+  "sites": [
+   178,
+   789,
+   812,
+   940
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "dawai",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "orcs": 1
+  },
+  "sites": [
+   180
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "čaleli",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "been": 1
+  },
+  "sites": [
+   182
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "băkengro",
+  "dec": 3,
+  "count": 2,
+  "english": {
+   "no": 2
+  },
+  "sites": [
+   184,
+   719
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bezali",
+  "dec": 17,
+  "count": 1,
+  "english": {
+   "harm": 1
+  },
+  "sites": [
+   185
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "enin",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "launching": 1
+  },
+  "sites": [
+   186
+  ],
+  "style": [
+   "shifted"
+  ]
+ },
+ {
+  "word": "čosuri",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "full": 1
+  },
+  "sites": [
+   188
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "atsimo",
+  "dec": 2,
+  "count": 1,
+  "english": {
+   "scale": 1
+  },
+  "sites": [
+   189
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "dawas",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "orcs": 2
+  },
+  "sites": [
+   191,
+   266
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "avrimig",
+  "dec": 0,
+  "count": 3,
+  "english": {
+   "deeds": 3
+  },
+  "sites": [
+   194,
+   935,
+   965
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ķumřa",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "bring": 1
+  },
+  "sites": [
+   196
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bielian",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "unnecessary": 1
+  },
+  "sites": [
+   197
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "nisťin",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "suffering": 2
+  },
+  "sites": [
+   198,
+   392
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "opfiben",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "both": 1
+  },
+  "sites": [
+   200
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "vičlav",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "sides": 1
+  },
+  "sites": [
+   201
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "gazari",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "conflict": 1
+  },
+  "sites": [
+   203
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ķa",
+  "dec": 67,
+  "count": 24,
+  "english": {
+   "would": 1,
+   "as": 17,
+   "should": 6
+  },
+  "sites": [
+   204,
+   226,
+   239,
+   336,
+   338,
+   361,
+   363,
+   479,
+   611,
+   660,
+   712,
+   730,
+   739,
+   749,
+   795,
+   797,
+   873,
+   913,
+   926,
+   943,
+   946,
+   948,
+   1147,
+   1149
+  ],
+  "style": [
+   "inline",
+   "shifted"
+  ]
+ },
+ {
+  "word": "rodseni",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "provoke": 1
+  },
+  "sites": [
+   205
+  ],
+  "style": [
+   "shifted"
+  ]
+ },
+ {
+  "word": "garimo",
+  "dec": 1,
+  "count": 2,
+  "english": {
+   "similarly": 1,
+   "similar": 1
+  },
+  "sites": [
+   206,
+   524
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "palezud",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "revenge": 1
+  },
+  "sites": [
+   207
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "cesariu",
+  "dec": 4,
+  "count": 4,
+  "english": {
+   "acceptable": 4
+  },
+  "sites": [
+   210,
+   280,
+   412,
+   981
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "čamrur",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "although": 1
+  },
+  "sites": [
+   214
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "karaķa",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "appropriate": 1
+  },
+  "sites": [
+   218
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "eoverin",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "stopping": 2
+  },
+  "sites": [
+   221,
+   286
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "aķvengro",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "further": 1
+  },
+  "sites": [
+   222
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "s'uťcer",
+  "dec": 0,
+  "count": 3,
+  "english": {
+   "acts": 3
+  },
+  "sites": [
+   223,
+   290,
+   974
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "fiplini",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "opposed": 2
+  },
+  "sites": [
+   227,
+   597
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ferbima",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "paying": 1
+  },
+  "sites": [
+   229
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "d'ešvu",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "back": 1
+  },
+  "sites": [
+   230
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "nubtsim",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "already": 1
+  },
+  "sites": [
+   232
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "amsimos",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "second": 1
+  },
+  "sites": [
+   235
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "fophť",
+  "dec": 0,
+  "count": 4,
+  "english": {
+   "consideration": 2,
+   "considered": 2
+  },
+  "sites": [
+   236,
+   296,
+   304,
+   401
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "biforič",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "intentions": 2
+  },
+  "sites": [
+   242,
+   364
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bicopim",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "incursion": 1
+  },
+  "sites": [
+   245
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "iza",
+  "dec": 4,
+  "count": 4,
+  "english": {
+   "into": 4
+  },
+  "sites": [
+   246,
+   632,
+   1098,
+   1162
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "monsimo",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "territory": 1
+  },
+  "sites": [
+   248
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "žoalia",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "primary": 1
+  },
+  "sites": [
+   255
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "čidķe",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "motivation": 1
+  },
+  "sites": [
+   256
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "apzipen",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "profit": 1
+  },
+  "sites": [
+   258
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "fuvaengro",
+  "dec": 15,
+  "count": 2,
+  "english": {
+   "whether": 2
+  },
+  "sites": [
+   259,
+   465
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "sivani",
+  "dec": 1,
+  "count": 2,
+  "english": {
+   "clearing": 1,
+   "clear": 1
+  },
+  "sites": [
+   262,
+   876
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "kaimas",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "treasure": 1
+  },
+  "sites": [
+   263
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "izda",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "out of": 1
+  },
+  "sites": [
+   264
+  ],
+  "style": [
+   "possible merge"
+  ]
+ },
+ {
+  "word": "ďoph",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "ruins": 1
+  },
+  "sites": [
+   265
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "biťit",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "inhabit": 1
+  },
+  "sites": [
+   267
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "lařove",
+  "dec": 4,
+  "count": 1,
+  "english": {
+   "claiming": 1
+  },
+  "sites": [
+   269
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ličši",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "land": 1
+  },
+  "sites": [
+   271
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "šošip",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "natural": 2
+  },
+  "sites": [
+   274,
+   542
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "palepho",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "resources": 1
+  },
+  "sites": [
+   275
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "enind",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "launching": 1
+  },
+  "sites": [
+   276
+  ],
+  "style": [
+   "shifted"
+  ]
+ },
+ {
+  "word": "d'ipsim",
+  "dec": 13,
+  "count": 3,
+  "english": {
+   "when": 3
+  },
+  "sites": [
+   281,
+   306,
+   377
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "kat",
+  "dec": 10,
+  "count": 8,
+  "english": {
+   "at": 8
+  },
+  "sites": [
+   285,
+   318,
+   513,
+   724,
+   893,
+   1033,
+   1040,
+   1130
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ikvaķer",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "preventing": 1
+  },
+  "sites": [
+   288
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "iz",
+  "dec": 3,
+  "count": 5,
+  "english": {
+   "from": 5
+  },
+  "sites": [
+   291,
+   551,
+   811,
+   864,
+   933
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bipekar",
+  "dec": 4,
+  "count": 4,
+  "english": {
+   "being": 4
+  },
+  "sites": [
+   292,
+   492,
+   1006,
+   1129
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "eřsimo",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "done": 1
+  },
+  "sites": [
+   293
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ķaoři",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "third": 1
+  },
+  "sites": [
+   295
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "neig",
+  "dec": 9,
+  "count": 3,
+  "english": {
+   "one": 3
+  },
+  "sites": [
+   297,
+   463,
+   843
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bimuri",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "discrimination": 1
+  },
+  "sites": [
+   299
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "nipuri",
+  "dec": 2,
+  "count": 2,
+  "english": {
+   "non": 2
+  },
+  "sites": [
+   311,
+   345
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "keziben",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "combatants": 1,
+   "combatant": 1
+  },
+  "sites": [
+   312,
+   346
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bikofke",
+  "dec": 3,
+  "count": 3,
+  "english": {
+   "including": 1,
+   "includes": 1,
+   "include": 1
+  },
+  "sites": [
+   313,
+   331,
+   903
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ķuceli",
+  "dec": 0,
+  "count": 3,
+  "english": {
+   "children": 3
+  },
+  "sites": [
+   314,
+   335,
+   622
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "basimos",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "females": 1
+  },
+  "sites": [
+   316
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "evani",
+  "dec": 0,
+  "count": 4,
+  "english": {
+   "least": 4
+  },
+  "sites": [
+   319,
+   514,
+   725,
+   894
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "kek",
+  "dec": 3,
+  "count": 3,
+  "english": {
+   "some": 3
+  },
+  "sites": [
+   320,
+   515,
+   999
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "šădka",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "races": 1
+  },
+  "sites": [
+   321
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ciševko",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "cultures": 2
+  },
+  "sites": [
+   323,
+   507
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "liad",
+  "dec": 30,
+  "count": 7,
+  "english": {
+   "can": 7
+  },
+  "sites": [
+   324,
+   399,
+   544,
+   838,
+   983,
+   997,
+   1060
+  ],
+  "style": [
+   "inline",
+   "shifted"
+  ]
+ },
+ {
+  "word": "fieli",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "fireball": 1
+  },
+  "sites": [
+   326
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "čaťen",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "so": 1
+  },
+  "sites": [
+   327
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "riřzel",
+  "dec": 0,
+  "count": 3,
+  "english": {
+   "area": 3
+  },
+  "sites": [
+   330,
+   577,
+   769
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ditřip",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "women": 1
+  },
+  "sites": [
+   333
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "gephala",
+  "dec": 2,
+  "count": 1,
+  "english": {
+   "well": 1
+  },
+  "sites": [
+   337
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ipķsim",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "warriors": 1
+  },
+  "sites": [
+   339
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ăstav",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "barbarians": 1
+  },
+  "sites": [
+   341
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "izze",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "since": 2
+  },
+  "sites": [
+   344,
+   716
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "fiřzip",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "threat": 2
+  },
+  "sites": [
+   351,
+   723
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "řudani",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "comparatively": 1
+  },
+  "sites": [
+   354
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "avriuge",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "defenseless": 1
+  },
+  "sites": [
+   355
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "paveķa",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "placing": 1
+  },
+  "sites": [
+   356
+  ],
+  "style": [
+   "shifted"
+  ]
+ },
+ {
+  "word": "šorari",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "finally": 1
+  },
+  "sites": [
+   357
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "gelan",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "behind": 1
+  },
+  "sites": [
+   365
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "zăřd",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "spells": 1
+  },
+  "sites": [
+   372
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "zucenia",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "obviously": 1
+  },
+  "sites": [
+   373
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "agkeri",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "target": 1
+  },
+  "sites": [
+   378
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "zicpari",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "likewise": 1
+  },
+  "sites": [
+   382
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "beraris",
+  "dec": 0,
+  "count": 3,
+  "english": {
+   "use": 3
+  },
+  "sites": [
+   383,
+   613,
+   649
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "čudař",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "torture": 1
+  },
+  "sites": [
+   385
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bilaengro",
+  "dec": 2,
+  "count": 4,
+  "english": {
+   "other": 4
+  },
+  "sites": [
+   387,
+   456,
+   870,
+   1153
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "fems'l",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "practices": 1
+  },
+  "sites": [
+   388
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "biķeg",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "inflict": 1
+  },
+  "sites": [
+   390
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "biťaip",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "undue": 1
+  },
+  "sites": [
+   391
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "žeze",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "victims": 1
+  },
+  "sites": [
+   394
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "adaje",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "beyond": 1
+  },
+  "sites": [
+   395
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "phusimo",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "pale": 1
+  },
+  "sites": [
+   396
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "miřipe",
+  "dec": 9,
+  "count": 4,
+  "english": {
+   "what": 4
+  },
+  "sites": [
+   398,
+   1051,
+   1094,
+   1106
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "kuresk",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "goes": 1
+  },
+  "sites": [
+   403
+  ],
+  "style": [
+   "shifted"
+  ]
+ },
+ {
+  "word": "saiz",
+  "dec": 0,
+  "count": 4,
+  "english": {
+   "within": 4
+  },
+  "sites": [
+   404,
+   640,
+   804,
+   993
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "adevo",
+  "dec": 10,
+  "count": 4,
+  "english": {
+   "these": 3,
+   "those": 1
+  },
+  "sites": [
+   405,
+   522,
+   835,
+   1038
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "anavsa",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "in name": 1
+  },
+  "sites": [
+   408
+  ],
+  "style": [
+   "possible merge"
+  ]
+ },
+ {
+  "word": "žučuř",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "practice": 1
+  },
+  "sites": [
+   413
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bisavim",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "universe": 2
+  },
+  "sites": [
+   416,
+   510
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "palebi",
+  "dec": 3,
+  "count": 6,
+  "english": {
+   "relationships": 6
+  },
+  "sites": [
+   418,
+   454,
+   580,
+   609,
+   644,
+   771
+  ],
+  "style": [
+   "heading",
+   "inline"
+  ]
+ },
+ {
+  "word": "guklove",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "implicit": 1
+  },
+  "sites": [
+   419
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "avriuti",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "definition": 1
+  },
+  "sites": [
+   422
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "razleni",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "altruism": 1
+  },
+  "sites": [
+   425
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "paleši",
+  "dec": 0,
+  "count": 4,
+  "english": {
+   "respect": 4
+  },
+  "sites": [
+   426,
+   461,
+   637,
+   1155
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "oķťim",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "life": 2
+  },
+  "sites": [
+   428,
+   917
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ivoven",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "sacrifices": 1
+  },
+  "sites": [
+   430
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "geřuri",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "sake": 1
+  },
+  "sites": [
+   432
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bilarie",
+  "dec": 1,
+  "count": 7,
+  "english": {
+   "others": 4,
+   "other": 3
+  },
+  "sites": [
+   434,
+   449,
+   624,
+   655,
+   778,
+   787,
+   828
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "edluri",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "sense": 1
+  },
+  "sites": [
+   437
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "zirke",
+  "dec": 11,
+  "count": 2,
+  "english": {
+   "about": 2
+  },
+  "sites": [
+   441,
+   486
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "mepimai",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "maintaining": 1
+  },
+  "sites": [
+   442
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "loimaip",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "quality": 1
+  },
+  "sites": [
+   445
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "paležu",
+  "dec": 2,
+  "count": 3,
+  "english": {
+   "relationship": 3
+  },
+  "sites": [
+   447,
+   467,
+   634
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "san",
+  "dec": 11,
+  "count": 9,
+  "english": {
+   "with": 9
+  },
+  "sites": [
+   448,
+   455,
+   570,
+   621,
+   777,
+   866,
+   959,
+   1124,
+   1154
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "filiker",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "making": 2
+  },
+  "sites": [
+   450,
+   889
+  ],
+  "style": [
+   "inline",
+   "shifted"
+  ]
+ },
+ {
+  "word": "ķičfe",
+  "dec": 2,
+  "count": 9,
+  "english": {
+   "character": 9
+  },
+  "sites": [
+   453,
+   495,
+   562,
+   595,
+   775,
+   785,
+   833,
+   882,
+   1024
+  ],
+  "style": [
+   "article omitted nearby",
+   "inline"
+  ]
+ },
+ {
+  "word": "ten",
+  "dec": 8,
+  "count": 2,
+  "english": {
+   "on": 2
+  },
+  "sites": [
+   458,
+   1003
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "žetfel",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "mutual": 2
+  },
+  "sites": [
+   460,
+   636
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bibičur",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "involves": 1
+  },
+  "sites": [
+   468
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "oķani",
+  "dec": 0,
+  "count": 4,
+  "english": {
+   "companionship": 1,
+   "companions": 3
+  },
+  "sites": [
+   469,
+   879,
+   931,
+   977
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "žeuri",
+  "dec": 0,
+  "count": 4,
+  "english": {
+   "adventuring": 4
+  },
+  "sites": [
+   472,
+   819,
+   860,
+   995
+  ],
+  "style": [
+   "inline",
+   "shifted"
+  ]
+ },
+ {
+  "word": "dočipe",
+  "dec": 0,
+  "count": 4,
+  "english": {
+   "party": 4
+  },
+  "sites": [
+   473,
+   781,
+   996,
+   1161
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "biniž",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "intimacy": 1
+  },
+  "sites": [
+   475
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ťeķim",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "marriage": 1
+  },
+  "sites": [
+   478
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "daťeni",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "built": 1
+  },
+  "sites": [
+   481
+  ],
+  "style": [
+   "shifted"
+  ]
+ },
+ {
+  "word": "kajči",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "nothing": 1
+  },
+  "sites": [
+   483
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "pizuri",
+  "dec": 5,
+  "count": 1,
+  "english": {
+   "human": 1
+  },
+  "sites": [
+   487
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ķoťiben",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "humanoid": 1
+  },
+  "sites": [
+   489
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ťožt",
+  "dec": 0,
+  "count": 3,
+  "english": {
+   "sexuality": 2,
+   "sexual": 1
+  },
+  "sites": [
+   490,
+   567,
+   619
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "viķare",
+  "dec": 5,
+  "count": 2,
+  "english": {
+   "does": 2
+  },
+  "sites": [
+   496,
+   1064
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ķunkar",
+  "dec": 7,
+  "count": 2,
+  "english": {
+   "mean": 2
+  },
+  "sites": [
+   499,
+   1120
+  ],
+  "style": [
+   "inline",
+   "shifted"
+  ]
+ },
+ {
+  "word": "palede",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "remaining": 1
+  },
+  "sites": [
+   500
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "lisimo",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "virgin": 1
+  },
+  "sites": [
+   502
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "paleaķ",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "religions": 1
+  },
+  "sites": [
+   505
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "luplove",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "encourage": 2
+  },
+  "sites": [
+   511,
+   939
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "luibeni",
+  "dec": 2,
+  "count": 1,
+  "english": {
+   "taking": 1
+  },
+  "sites": [
+   517
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "naťje",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "vows": 2
+  },
+  "sites": [
+   518,
+   526
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "kuphaipe",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "chastity": 1
+  },
+  "sites": [
+   520
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "dašipe",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "poverty": 1
+  },
+  "sites": [
+   528
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "zožima",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "abstinence": 1
+  },
+  "sites": [
+   530
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "buřkin",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "rooted": 1
+  },
+  "sites": [
+   531
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "das'išib",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "belief": 1
+  },
+  "sites": [
+   533
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "šekike",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "giving": 1
+  },
+  "sites": [
+   535
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "řežbe",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "enjoyment": 2
+  },
+  "sites": [
+   537,
+   1029
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "d'iari",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "thing": 1,
+   "things": 1
+  },
+  "sites": [
+   543,
+   1027
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "becmari",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "positive": 1
+  },
+  "sites": [
+   546
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "gaťsim",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "spiritual": 1
+  },
+  "sites": [
+   547
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "dophgra",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "benefits": 1
+  },
+  "sites": [
+   548
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "avrišo",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "derived": 1
+  },
+  "sites": [
+   550
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "višim",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "attitude": 1
+  },
+  "sites": [
+   553
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "phutlen",
+  "dec": 0,
+  "count": 3,
+  "english": {
+   "sex": 3
+  },
+  "sites": [
+   555,
+   599,
+   617
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "dazmdov",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "condone": 2
+  },
+  "sites": [
+   558,
+   605
+  ],
+  "style": [
+   "inline",
+   "shifted"
+  ]
+ },
+ {
+  "word": "danengro",
+  "dec": 3,
+  "count": 2,
+  "english": {
+   "however": 2
+  },
+  "sites": [
+   559,
+   852
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "iķeni",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "bound": 1
+  },
+  "sites": [
+   563
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "palesa",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "realize": 1
+  },
+  "sites": [
+   565
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ed'imo",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "laden": 1
+  },
+  "sites": [
+   569
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "limaim",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "traditions": 1
+  },
+  "sites": [
+   571
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "avrit",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "exploitation": 1
+  },
+  "sites": [
+   573
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "kiķani",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "abuse": 1
+  },
+  "sites": [
+   575
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bigiph",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "interpersonal": 1
+  },
+  "sites": [
+   579
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "kaj",
+  "dec": 8,
+  "count": 1,
+  "english": {
+   "where": 1
+  },
+  "sites": [
+   581
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "delaengro",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "power": 2
+  },
+  "sites": [
+   582,
+   626
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "d'onnin",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "dynamics": 1
+  },
+  "sites": [
+   583
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "d'afeķ",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "manifested": 1
+  },
+  "sites": [
+   586
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bipebim",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "unfortunate": 1
+  },
+  "sites": [
+   588
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "palega",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "really": 1
+  },
+  "sites": [
+   589
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "zăš",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "ways": 1
+  },
+  "sites": [
+   591
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "rešali",
+  "dec": 3,
+  "count": 1,
+  "english": {
+   "principle": 1
+  },
+  "sites": [
+   601
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "aķere",
+  "dec": 2,
+  "count": 4,
+  "english": {
+   "will": 2,
+   "willingly": 2
+  },
+  "sites": [
+   603,
+   631,
+   677,
+   754
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "avritd",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "exploitative": 1
+  },
+  "sites": [
+   606
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "voaliut",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "coercive": 1
+  },
+  "sites": [
+   608
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "žubibe",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "prostitution": 1
+  },
+  "sites": [
+   612
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ķavă",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "slaves": 1
+  },
+  "sites": [
+   615
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ťapiben",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "contact": 1
+  },
+  "sites": [
+   620
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "gazariu",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "enter": 1
+  },
+  "sites": [
+   628
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "feznuri",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "freely": 1
+  },
+  "sites": [
+   629
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "nis",
+  "dec": 7,
+  "count": 4,
+  "english": {
+   "also": 4
+  },
+  "sites": [
+   639,
+   847,
+   874,
+   902
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "palepei",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "respectful": 1
+  },
+  "sites": [
+   643
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "roruri",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "caution": 1
+  },
+  "sites": [
+   647
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "vuķnen",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "compulsion": 2
+  },
+  "sites": [
+   651,
+   710
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "diphden",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "magic": 1
+  },
+  "sites": [
+   652
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "dapžov",
+  "dec": 7,
+  "count": 1,
+  "english": {
+   "behavior": 1
+  },
+  "sites": [
+   656
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "avriar",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "exercise": 1
+  },
+  "sites": [
+   657
+  ],
+  "style": [
+   "shifted"
+  ]
+ },
+ {
+  "word": "zăřdid",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "spells": 1
+  },
+  "sites": [
+   658
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ťulži",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "dominate": 1,
+   "dominated": 1
+  },
+  "sites": [
+   661,
+   757
+  ],
+  "style": [
+   "inline",
+   "shifted"
+  ]
+ },
+ {
+  "word": "cudťim",
+  "dec": 11,
+  "count": 3,
+  "english": {
+   "person": 3
+  },
+  "sites": [
+   662,
+   671,
+   674
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "geas",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "geas": 1
+  },
+  "sites": [
+   663
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "šaimai",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "suggestion": 1
+  },
+  "sites": [
+   665
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "d'ipari",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "caster": 1
+  },
+  "sites": [
+   667
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ťosž",
+  "dec": 4,
+  "count": 1,
+  "english": {
+   "control": 1
+  },
+  "sites": [
+   669
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ťid'e",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "robbing": 1
+  },
+  "sites": [
+   672
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "šučun",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "free": 1
+  },
+  "sites": [
+   676
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "řuķar",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "allow": 1
+  },
+  "sites": [
+   678
+  ],
+  "style": [
+   "shifted"
+  ]
+ },
+ {
+  "word": "ťumgka",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "carries": 1
+  },
+  "sites": [
+   689
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "neunoal",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "tremendous": 1
+  },
+  "sites": [
+   691
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "uťiben",
+  "dec": 1,
+  "count": 2,
+  "english": {
+   "ethical": 2
+  },
+  "sites": [
+   692,
+   1108
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "paleripe",
+  "dec": 1,
+  "count": 2,
+  "english": {
+   "responsibility": 2
+  },
+  "sites": [
+   693,
+   910
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "gupcsim",
+  "dec": 20,
+  "count": 1,
+  "english": {
+   "may": 1
+  },
+  "sites": [
+   694
+  ],
+  "style": [
+   "shifted"
+  ]
+ },
+ {
+  "word": "dantije",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "anyone": 1
+  },
+  "sites": [
+   695
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "foviben",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "course": 2
+  },
+  "sites": [
+   702,
+   863
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "kameķa",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "forcing": 1
+  },
+  "sites": [
+   705
+  ],
+  "style": [
+   "shifted"
+  ]
+ },
+ {
+  "word": "aķvimo",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "furthermore": 1
+  },
+  "sites": [
+   706
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "cotžip",
+  "dec": 0,
+  "count": 3,
+  "english": {
+   "creature": 2,
+   "creatures": 1
+  },
+  "sites": [
+   708,
+   718,
+   764
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "balo",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "under": 1
+  },
+  "sites": [
+   709
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "zetin",
+  "dec": 2,
+  "count": 2,
+  "english": {
+   "same": 2
+  },
+  "sites": [
+   711,
+   748
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "cetni",
+  "dec": 8,
+  "count": 1,
+  "english": {
+   "helpless": 1
+  },
+  "sites": [
+   714
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "tod'engro",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "prisoner": 2
+  },
+  "sites": [
+   715,
+   751
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "lizaengro",
+  "dec": 3,
+  "count": 1,
+  "english": {
+   "longer": 1
+  },
+  "sites": [
+   720
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "zoče",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "poses": 1
+  },
+  "sites": [
+   721
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "d'uceli",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "duration": 1
+  },
+  "sites": [
+   727
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "šuřdo",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "spell": 1
+  },
+  "sites": [
+   729
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "peťťo",
+  "dec": 8,
+  "count": 5,
+  "english": {
+   "treated": 2,
+   "treats": 1,
+   "treatment": 1,
+   "treat": 1
+  },
+  "sites": [
+   732,
+   747,
+   800,
+   810,
+   1151
+  ],
+  "style": [
+   "inline",
+   "shifted",
+   "treatment / same ambiguity"
+  ]
+ },
+ {
+  "word": "šid'za",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "once": 1
+  },
+  "sites": [
+   733
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "nomiben",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "enemy": 1
+  },
+  "sites": [
+   735
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "avrida",
+  "dec": 2,
+  "count": 2,
+  "english": {
+   "example": 1,
+   "examples": 1
+  },
+  "sites": [
+   737,
+   914
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "punfimo",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "he": 2
+  },
+  "sites": [
+   738,
+   803
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "mudarel",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "killed": 1
+  },
+  "sites": [
+   742
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "pratelo",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "shown": 1
+  },
+  "sites": [
+   744
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "žisiben",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "mercy": 1
+  },
+  "sites": [
+   745
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "riad",
+  "dec": 2,
+  "count": 4,
+  "english": {
+   "who": 4
+  },
+  "sites": [
+   752,
+   844,
+   962,
+   1083
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "leari",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "had": 1
+  },
+  "sites": [
+   753
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "řavari",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "surrendered": 1
+  },
+  "sites": [
+   755
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "zetini",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "same": 1
+  },
+  "sites": [
+   758
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "porover",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "holds": 1
+  },
+  "sites": [
+   759
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "lacano",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "true": 1
+  },
+  "sites": [
+   760
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "paķsim",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "compelled": 1
+  },
+  "sites": [
+   763
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "řebima",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "charmed": 1
+  },
+  "sites": [
+   765
+  ],
+  "style": [
+   "shifted"
+  ]
+ },
+ {
+  "word": "mišela",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "perhaps": 2
+  },
+  "sites": [
+   766,
+   1009
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "dosťan",
+  "dec": 2,
+  "count": 1,
+  "english": {
+   "most": 1
+  },
+  "sites": [
+   767
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "phesuri",
+  "dec": 4,
+  "count": 2,
+  "english": {
+   "important": 2
+  },
+  "sites": [
+   768,
+   986
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bařengro",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "player": 1
+  },
+  "sites": [
+   773
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bičinn",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "interactions": 1
+  },
+  "sites": [
+   776
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "anidele",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "members": 1
+  },
+  "sites": [
+   779
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bibičr",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "involves": 1
+  },
+  "sites": [
+   782
+  ],
+  "style": [
+   "shifted"
+  ]
+ },
+ {
+  "word": "palezoa",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "respects": 2
+  },
+  "sites": [
+   786,
+   834
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "pořše",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "fairly": 1
+  },
+  "sites": [
+   790
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ičķko",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "values": 1
+  },
+  "sites": [
+   792
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "uzlaves",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "lives": 1
+  },
+  "sites": [
+   794
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "lugfala",
+  "dec": 2,
+  "count": 1,
+  "english": {
+   "highly": 1
+  },
+  "sites": [
+   796
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "taen",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "his": 2
+  },
+  "sites": [
+   798,
+   805
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "d'eruri",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "own": 1
+  },
+  "sites": [
+   799
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "zaknjka",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "rights": 1
+  },
+  "sites": [
+   806
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "avriol",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "expect": 1
+  },
+  "sites": [
+   808
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "zetins",
+  "dec": 5,
+  "count": 1,
+  "english": {
+   "same": 1
+  },
+  "sites": [
+   809
+  ],
+  "style": [
+   "treatment / same ambiguity"
+  ]
+ },
+ {
+  "word": "uťari",
+  "dec": 2,
+  "count": 5,
+  "english": {
+   "neutral": 5
+  },
+  "sites": [
+   814,
+   904,
+   930,
+   960,
+   1087
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "cuřipe",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "joined": 1,
+   "join": 1
+  },
+  "sites": [
+   817,
+   859
+  ],
+  "style": [
+   "inline",
+   "shifted"
+  ]
+ },
+ {
+  "word": "gelctă",
+  "dec": 0,
+  "count": 3,
+  "english": {
+   "parties": 3
+  },
+  "sites": [
+   820,
+   854,
+   900
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "kroz",
+  "dec": 5,
+  "count": 1,
+  "english": {
+   "through": 1
+  },
+  "sites": [
+   821
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "făčna",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "bonds": 2
+  },
+  "sites": [
+   822,
+   836
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "žaiben",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "friendship": 1
+  },
+  "sites": [
+   824
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "kužsipe",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "loyalty": 1
+  },
+  "sites": [
+   826
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "kinker",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "trust": 1
+  },
+  "sites": [
+   839
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ceťani",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "friend": 1
+  },
+  "sites": [
+   841
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "čučgi",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "typically": 1
+  },
+  "sites": [
+   853
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "tukimoe",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "purely": 1
+  },
+  "sites": [
+   856
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "eima",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "selfish": 1
+  },
+  "sites": [
+   857
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "paleas'",
+  "dec": 2,
+  "count": 1,
+  "english": {
+   "reasons": 1
+  },
+  "sites": [
+   858
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bupače",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "paladins": 1
+  },
+  "sites": [
+   861
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ťokť",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "associating": 1,
+   "association": 1
+  },
+  "sites": [
+   865,
+   958
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "avriřu",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "exalted": 1
+  },
+  "sites": [
+   871
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "pcs",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "pcs": 1
+  },
+  "sites": [
+   872
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "cekaengro",
+  "dec": 1,
+  "count": 2,
+  "english": {
+   "steer": 2
+  },
+  "sites": [
+   875,
+   953
+  ],
+  "style": [
+   "inline",
+   "shifted"
+  ]
+ },
+ {
+  "word": "bideťi",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "unless": 1
+  },
+  "sites": [
+   880
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "čiffal",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "attempting": 1
+  },
+  "sites": [
+   884
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "paleař",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "reform": 1
+  },
+  "sites": [
+   886
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "lako",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "herself": 1
+  },
+  "sites": [
+   887
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "suzali",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "progress": 1
+  },
+  "sites": [
+   890
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ķinben",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "neutrality": 1
+  },
+  "sites": [
+   892
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "saķd'i",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "prohibited": 1,
+   "prohibition": 1
+  },
+  "sites": [
+   896,
+   987
+  ],
+  "style": [
+   "inline",
+   "shifted"
+  ]
+ },
+ {
+  "word": "d'ephipe",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "weighty": 1
+  },
+  "sites": [
+   907
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "žakani",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "burden": 1
+  },
+  "sites": [
+   908
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "phašar",
+  "dec": 4,
+  "count": 1,
+  "english": {
+   "carry": 1
+  },
+  "sites": [
+   911
+  ],
+  "style": [
+   "shifted"
+  ]
+ },
+ {
+  "word": "riseni",
+  "dec": 4,
+  "count": 3,
+  "english": {
+   "they": 3
+  },
+  "sites": [
+   912,
+   928,
+   1095
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ephnos",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "good": 1
+  },
+  "sites": [
+   916
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "avriak",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "demonstrating": 1
+  },
+  "sites": [
+   918
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "vudi'g",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "virtue": 1
+  },
+  "sites": [
+   919
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "paledi",
+  "dec": 2,
+  "count": 1,
+  "english": {
+   "rewards": 1
+  },
+  "sites": [
+   921
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "nakon",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "following": 1
+  },
+  "sites": [
+   923
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "čačoa",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "righteous": 1
+  },
+  "sites": [
+   924
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "řifani",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "path": 1
+  },
+  "sites": [
+   925
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "evķar",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "serve": 1
+  },
+  "sites": [
+   927
+  ],
+  "style": [
+   "shifted"
+  ]
+ },
+ {
+  "word": "gotin",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "away": 1
+  },
+  "sites": [
+   932
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "žavš",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "ought": 1
+  },
+  "sites": [
+   937
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "zomalipe",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "goodness": 1
+  },
+  "sites": [
+   942
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "sevajut",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "gently": 1
+  },
+  "sites": [
+   944
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "phaža",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "bluntly": 1
+  },
+  "sites": [
+   947
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "biamds'",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "individual": 1
+  },
+  "sites": [
+   949
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "d'ařal",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "case": 1
+  },
+  "sites": [
+   950
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "palegop",
+  "dec": 2,
+  "count": 1,
+  "english": {
+   "requires": 1
+  },
+  "sites": [
+   951
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "d'ošipe",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "guilty": 1
+  },
+  "sites": [
+   956
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "kia",
+  "dec": 12,
+  "count": 2,
+  "english": {
+   "by": 2
+  },
+  "sites": [
+   957,
+   1042
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "fusdimo",
+  "dec": 4,
+  "count": 1,
+  "english": {
+   "simply": 1
+  },
+  "sites": [
+   967
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "boldeli",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "turning": 1
+  },
+  "sites": [
+   968
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "gutarķe",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "blind": 1
+  },
+  "sites": [
+   970
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "icuri",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "eye": 1
+  },
+  "sites": [
+   971
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "buřnin",
+  "dec": 15,
+  "count": 1,
+  "english": {
+   "questionable": 1
+  },
+  "sites": [
+   973
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "lăclov",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "option": 1
+  },
+  "sites": [
+   982
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "išalo",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "great": 1
+  },
+  "sites": [
+   989
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "avrieķ",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "deal": 1
+  },
+  "sites": [
+   990
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "oķčip",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "friction": 1
+  },
+  "sites": [
+   992
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bařkib",
+  "dec": 0,
+  "count": 4,
+  "english": {
+   "players": 4
+  },
+  "sites": [
+   1000,
+   1049,
+   1082,
+   1150
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "oķķel",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "idea": 1
+  },
+  "sites": [
+   1004
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ķaptiben",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "roguish": 1
+  },
+  "sites": [
+   1007
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bileimo",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "unsavory": 1
+  },
+  "sites": [
+   1008
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "niķar",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "little": 1
+  },
+  "sites": [
+   1011
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "tažnke",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "build": 1
+  },
+  "sites": [
+   1013
+  ],
+  "style": [
+   "shifted"
+  ]
+ },
+ {
+  "word": "ruvalie",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "paladin": 2
+  },
+  "sites": [
+   1015,
+   1125
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "dočini",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "party": 1
+  },
+  "sites": [
+   1017
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ilaniut",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "constantly": 2
+  },
+  "sites": [
+   1019,
+   1128
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "di'osiben",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "way": 1
+  },
+  "sites": [
+   1021
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "roťpha",
+  "dec": 3,
+  "count": 1,
+  "english": {
+   "approach": 1
+  },
+  "sites": [
+   1025
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ein",
+  "dec": 0,
+  "count": 3,
+  "english": {
+   "everyone": 3
+  },
+  "sites": [
+   1028,
+   1067,
+   1122
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "feari",
+  "dec": 0,
+  "count": 3,
+  "english": {
+   "game": 3
+  },
+  "sites": [
+   1031,
+   1054,
+   1118
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "nišani",
+  "dec": 6,
+  "count": 1,
+  "english": {
+   "risk": 1
+  },
+  "sites": [
+   1034
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "cičeķ",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "getting": 2
+  },
+  "sites": [
+   1035,
+   1097
+  ],
+  "style": [
+   "inline",
+   "shifted"
+  ]
+ },
+ {
+  "word": "binikipe",
+  "dec": 3,
+  "count": 1,
+  "english": {
+   "many": 1
+  },
+  "sites": [
+   1036
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "laķař",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "problems": 1
+  },
+  "sites": [
+   1039
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "vozds'a",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "outset": 1
+  },
+  "sites": [
+   1041
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bilcibe",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "working": 1
+  },
+  "sites": [
+   1043
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "fiťni",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "achieve": 1
+  },
+  "sites": [
+   1045
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bičfan",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "consensus": 1
+  },
+  "sites": [
+   1047
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ande",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "among": 1
+  },
+  "sites": [
+   1048
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "eš",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "regarding": 1
+  },
+  "sites": [
+   1050
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "desamno",
+  "dec": 2,
+  "count": 1,
+  "english": {
+   "kind": 1
+  },
+  "sites": [
+   1052
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "tu",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "you": 1
+  },
+  "sites": [
+   1055
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "čatķ",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "going": 2
+  },
+  "sites": [
+   1057,
+   1111
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bařkiben",
+  "dec": 2,
+  "count": 3,
+  "english": {
+   "play": 3
+  },
+  "sites": [
+   1059,
+   1072,
+   1086
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "mupťsi",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "eliminated": 1
+  },
+  "sites": [
+   1062
+  ],
+  "style": [
+   "shifted"
+  ]
+ },
+ {
+  "word": "băgko",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "needs": 2
+  },
+  "sites": [
+   1068,
+   1102
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "belzima",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "agree": 1
+  },
+  "sites": [
+   1070
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "doķani",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "stick": 1
+  },
+  "sites": [
+   1076
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bognos",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "straight": 1
+  },
+  "sites": [
+   1078
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "phaphfa",
+  "dec": 2,
+  "count": 1,
+  "english": {
+   "narrow": 1
+  },
+  "sites": [
+   1080
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "čageni",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "want": 1
+  },
+  "sites": [
+   1084
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "natiben",
+  "dec": 9,
+  "count": 1,
+  "english": {
+   "need": 1
+  },
+  "sites": [
+   1089
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "emali",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "know": 1
+  },
+  "sites": [
+   1091
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bifd'an",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "front": 1
+  },
+  "sites": [
+   1093
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "fapavno",
+  "dec": 1,
+  "count": 1,
+  "english": {
+   "whole": 1
+  },
+  "sites": [
+   1100
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bakimo",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "group": 1
+  },
+  "sites": [
+   1101
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "avridor",
+  "dec": 0,
+  "count": 2,
+  "english": {
+   "decide": 1,
+   "decides": 1
+  },
+  "sites": [
+   1104,
+   1166
+  ],
+  "style": [
+   "inline",
+   "shifted"
+  ]
+ },
+ {
+  "word": "avrifa",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "extent": 1
+  },
+  "sites": [
+   1107
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "avriži",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "debate": 1
+  },
+  "sites": [
+   1109
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "einipen",
+  "dec": 13,
+  "count": 1,
+  "english": {
+   "every": 1
+  },
+  "sites": [
+   1117
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "phis'mo",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "session": 1
+  },
+  "sites": [
+   1119
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "nikikan",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "happy": 1
+  },
+  "sites": [
+   1123
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ķapťi",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "rogue": 1
+  },
+  "sites": [
+   1127
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "gonover",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "cross": 1
+  },
+  "sites": [
+   1131
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "beškme",
+  "dec": 2,
+  "count": 1,
+  "english": {
+   "purposes": 1
+  },
+  "sites": [
+   1132
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "bakimos",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "group": 1
+  },
+  "sites": [
+   1134
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "lelar",
+  "dec": 15,
+  "count": 1,
+  "english": {
+   "make": 1
+  },
+  "sites": [
+   1136
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "neržim",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "central": 1
+  },
+  "sites": [
+   1139
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "řašd",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "role": 1
+  },
+  "sites": [
+   1142
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "fušeka",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "playing": 1
+  },
+  "sites": [
+   1143
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "avrileg",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "experience": 1
+  },
+  "sites": [
+   1144
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "idgeni",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "fine": 1
+  },
+  "sites": [
+   1146
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "led'ťu",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "long": 1
+  },
+  "sites": [
+   1148
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "keda",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "each": 1
+  },
+  "sites": [
+   1152
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "pharsim",
+  "dec": 4,
+  "count": 1,
+  "english": {
+   "do": 1
+  },
+  "sites": [
+   1158
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "cažimo",
+  "dec": 2,
+  "count": 1,
+  "english": {
+   "split": 1
+  },
+  "sites": [
+   1160
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "d'od'ar",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "two": 1
+  },
+  "sites": [
+   1163
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "gavekar",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "warring": 1
+  },
+  "sites": [
+   1164
+  ],
+  "style": [
+   "inline"
+  ]
+ },
+ {
+  "word": "ăszkoi",
+  "dec": 0,
+  "count": 1,
+  "english": {
+   "factions": 1
+  },
+  "sites": [
+   1165
+  ],
+  "style": [
+   "inline"
+  ]
+ }
+]

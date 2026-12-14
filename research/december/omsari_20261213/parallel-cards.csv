@@ -1,0 +1,26 @@
+﻿System card,FL paragraph,First word,Last word,PDF page,First word on page,Last word on page,Run length,Case and punctuation agree except outer quotes,PDF
+Fable 5.2 & Mythos 5.2,7,23,30,59,116,123,8,False,https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=59
+Fable 5.2 & Mythos 5.2,7,23,30,78,78,85,8,True,https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=78
+Fable 5.2 & Mythos 5.2,10,4,28,130,290,314,25,True,https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=130
+Fable 5.2 & Mythos 5.2,15,1,35,131,23,57,35,True,https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=131
+Fable 5.2 & Mythos 5.2,18,1,12,133,172,183,12,True,https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=133
+Fable 5.2 & Mythos 5.2,18,14,27,133,184,197,14,True,https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=133
+Fable 5.2 & Mythos 5.2,1,10,19,134,133,142,10,True,https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=134
+Haiku 5.5,7,23,30,30,107,114,8,False,https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=30
+Haiku 5.5,7,23,30,47,49,56,8,True,https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=47
+Sonnet 5.5,7,23,30,32,82,89,8,False,https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=32
+Sonnet 5.5,7,23,30,47,57,64,8,True,https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=47
+Opus 5.5,7,4,139,3,58,193,136,False,https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=3
+Opus 5.5,7,23,30,61,121,128,8,False,https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=61
+Opus 5.5,7,23,30,79,66,73,8,True,https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=79
+Opus 5.5,7,120,129,83,447,456,10,True,https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=83
+Opus 5.5,10,1,28,123,227,254,28,True,https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=123
+Opus 5.5,15,1,17,123,271,287,17,False,https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=123
+Opus 5.5,15,18,35,123,292,309,18,True,https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=123
+Opus 5.5,18,1,31,125,235,265,31,True,https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=125
+Opus 5.5,1,10,19,126,187,196,10,True,https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=126
+Fable 5.1 & Mythos 5.1,7,23,30,59,33,40,8,False,https://assets.claude.com/0339e6a7c5c7b87f5c07798616dc32c215d14235.pdf#page=59
+Fable 5.1 & Mythos 5.1,7,23,30,59,257,264,8,False,https://assets.claude.com/0339e6a7c5c7b87f5c07798616dc32c215d14235.pdf#page=59
+Fable 5.1 & Mythos 5.1,7,23,30,77,37,44,8,False,https://assets.claude.com/0339e6a7c5c7b87f5c07798616dc32c215d14235.pdf#page=77
+Opus 5,7,23,30,52,160,167,8,False,https://assets.claude.com/ceaf5c7ff2783855203fde8208ec311252dced5b.pdf#page=52
+Fable 5 & Mythos 5,1,12,19,133,37,44,8,True,https://assets.claude.com/57a52ea7d8f0e54e8a542e908266086df425cdf5.pdf#page=133

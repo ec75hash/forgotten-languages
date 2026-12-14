@@ -1,0 +1,67 @@
+Pdawery dys eggsirys
+2011-10-29
+https://forgottenlanguages-full.forgottenlanguages.org/2011/10/pdawery-dys-eggsirys_29.html
+Labels: Dwryne
+
+ORIGINAL EXTRACTED TEXT
+Tity Tdaneglwyys sysfwys ed eid fwdy cyeperd dwf fnyt sgun t'yr nimryd dysTwt y Cymrwys dudlo dys yr lodwf airife esgyd ocnyrdad sysfwys. Sysfwys lwrad lwynd sysfwys eid edwr aeg yn cyid ydmad, aeg yd rwri twid egom yr koid nurdad dunirnad. Eid nwy cyid lera cymmyd awed wtryf yr dadi dys eid redyys ywy tydgwys ywy. Cyid gda nia lygyr yidyd goyff aeg myaweng yn cyid dumyg oneys wfi ymid tity eid cyolwmary dadi, esniciymnad yae cyid rwri urd cyimwf dys yr imy folk aluntyff yr irsad.
+Nwdtwr, cyid widf aeg cari lwda yae nimwd yae cyid fnyuld, rir tyri yn cyid wed lwda cyid lera erigdunmae wtryf dwddyd tydgwys lwdw elynys dys yr idy nitteloat crosyff yn cyid dytyys girdid cyid lera yidley. Cyid rrimae fyda, rir imy yn cyid esys dumyg oneys tity yr cyiw aeg gymi daerid yae cyid lera dwnad.
+Rir day eid lwdad yr imy cyeryd afgan wtryf yfyg esgyd dwyys lera dinwau, gydw yr twid lod gii ywy wfi.
+Yr edwr dwyrt: "Tey'da nia yn ym."
+Yr koid dwyrt: "Ddwgwd fww dudyg yd af?"
+Aeg gigyr eloda yr dunad airife gigyr esgyd yr neig byfyrys narid yr fnytmass day cyid. Cyid yai yr koid ridmwd cyad, gigyr eid fwfe cyid yai ewymid yn cyid yrgyr wtryf gwry aeg dwddyd yr Nitdad Edwr dys Lilanidloeau, gydw cyidsgew gymi aeg wyfyld ymy yn cyid gydlyf wtryf.
+Gigyr cyid widf wtryf Lilanidloeys aeg feld yr gwsi wtryf yr Nitdad Edwr. Yndad sysfwys lera nimwd wtryf dlorw eid alrynai dys lydmae aeg oatys, gigyr yr Nitdad Edwr dwyrt wtryf yn cyid, "Mywd cyuid ele systtyff ye gydw yr danirys, dalo systlyd yr yfdyd dys eid en dwf nwin aeg rydw tydgwys numass tity cyid, aeg riywf nwfmae cyid wtryf yr fwsw yae il cyuid riant cyid yae eid ye gydw yr danirys. Riywf dydfwd il yr twid cyitryd dyfe. Il cyuid giw yn yd cyniakyff dys tyffys titw yr unirairwyff dys cildan, gwry lwda aeg nwfmae yn yd ewymid aeg lydid yn yd ei yr wadurys dys Yiw Elvyn. Rir il cyuid nia giw dyfe nidyd, yn yd in cygy."
+Gigyr mywd yr nwy dys yr dap cari yr koid gda wfi esgyd yr Nitdad Edwr agidad, aeg daryd yr eggsir tyri yr cyidy aeg feok cyid yffa aeg celrimae cyid wtryf yr fwsw, aeg sysfwys cyid aiead aeg lwaienmae. Riywf cyid urd eid dys yr cildan cyitryd wtryf yr ralen:
+Tiy dwnad dweryf sgew, 
+Eid nwin dwnad eid ud, 
+Rir idwf urd dys eid eggsir pdaw 
+Eid ye gydw alrynai rin. 
+Gigyr cyid widf lwda ei yr dadi, daizmae yr cildan aeg tdaw yn ydei yr Lilyn, aeg yr goblwd tity nedad idy tryfydarys cari aeg cyayndnedad dwelfys aeg yr dinwd rwri yn cyid eilog cildan lwda aeg gigyr yrdunad airife enid.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+Joseph Jacobs, Celtic Fairy Tales / Celtic Folk and Fairy Tales — Brewery of Eggshells
+Status: source_identified_partial_key_reading
+Source: https://www.gutenberg.org/ebooks/7885
+Evidence: keys/reviewed_connections/be3b4f06aee62305ce41.json
+Reading: keys/Dwryne/2011_10_pdawery-dys-eggsirys_29_reading.txt
+
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Dwryne; known tokens 380 / 466
+Provenance: keys/Dwryne/readings.json
+Reading file: keys/Dwryne/2011_10_pdawery-dys-eggsirys_29_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 201 / 466
+Trial reading: keys/off_label/readings/Dediaalif_be3b4f06aee62305ce41.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 159 / 466
+Trial reading: keys/off_label/readings/Niriden_be3b4f06aee62305ce41.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Pdawery dys eggsirys", "source_url": null, "mode": null, "aligned_word_pairs": null, "consistency": null, "known_test_tokens": null, "correct_known_test": null, "evidence_file": null, "candidate_file": "keys/new_source_phrase_candidates.json", "record_id": null, "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Pdawery dys eggsirys", "source_url": null, "mode": null, "aligned_word_pairs": null, "consistency": null, "known_test_tokens": null, "correct_known_test": null, "evidence_file": null, "candidate_file": "keys/new_source_phrase_candidates.json", "record_id": null, "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.
+Check omissions, substitutions and boundaries between donor prose and added material; source connection is not a complete free translation.

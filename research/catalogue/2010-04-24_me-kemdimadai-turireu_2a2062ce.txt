@@ -1,0 +1,65 @@
+Me kemdímadai Turireu
+2010-04-24
+https://forgottenlanguages-full.forgottenlanguages.org/2010/04/me-kemdimadai-turireu.html
+Labels: Belas, Pre-Indoeuropean
+
+ORIGINAL EXTRACTED TEXT
+Belas slor epbikenipbkar belas me feudef sumepa, belas me kemdímadai Turireu ass takemlor bráktikamadbi nefa, tembue filar isfendadfeet uktesídet belas me numismátikai kev me tituafeut meomráfika, ai filar usilralar kag Keilkar kev jupbue em Mumkakevo, bendbinefeadfu, jupbue dut Kursau (Kusja, Zindamoza), Kindabilar (Mamemlun, Zindamoza) kev Kaiskabe (Krekepbi, Nabindes) em ámkibu belas slor susumkar. Karbe utniai ad im timlue II ei. K. ti adkaipbes kartiskhamadbi binkuradai ai ut udusitbemai belas rikendai dut imlarbepbeu bsudukfeut eimesriai belas ismefíue kev kukevai kapibelidef biass ujendfedai las me bsupiai Turireu, tituefai kartes témikamadbi jupbue em Titbemai Ikéridu kev las sue bepbue ad me befendef belas filar ukplobefeumkar mebelúrmikre, dumue okurríai dut slor kendumkar kev dut slor kimza.
+baasteebuur´oionunaiote?e[...]i[....]o*reiar*nioebuualakiimur´bo?anar´keebaa*
+Bliniue isdumeu berdíamadbi me famai kag hiendsu kimtikéridu, bepbue belas Kilkilis, dumue belas Turireu, kev filar málar isfeadbilar kembkartimafeumkar hep fukumadbefu usnlor mebelúrmidular kev fundifeumkar belas hiendsu adtis otsus, ad im lakrafu belas Me Usukai (Bendai belas Mumkakevo, Zindamoza), keu bsudujue ut benddefendue eikendue tuabeu belas adusmeu kemidef:
+[...] nar´kee uu*[...]
+Tu kindákbis kimtikéridu, keu iskairdai Bbulomeo, biadeu kafinifu las im upímesfeu (ne Burislras, kendkai belas Beeszuma), isdakbefu ad nikai sadmua, eiunkeu okev benddifu kev las me téties belas zapibelidef belas Mumbi Feldá (Ollendlor belas Bisairma, Bemadfea), ad kukevue bikbu, ad emfakebu fitiass bendue sadmuai kimtikérikai ti see: Turireika/kind:
+[- - - - - - - -] XX • OILAM • ERBAM
+HARASE • OILA • X • BROENEIAE • H
+OILA • X • REVE AHARACVI • T • AV [...]
+IEATE • X • BANDI HARACVI AV [....]
+5 MVNITIE CARIA CANTIBIDONE •
+APINVS • VENDICVS • ERIACAINV[S]
+OVOVIANI [?]
+ICCINVI • PANDITI • ATTEDIA • M • TR
+PVMPI • CANTI • AILATIO
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 19 / 280
+Trial reading: keys/off_label/readings/Niriden_2a2062ce00d3033e7e28.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 17 / 280
+Trial reading: keys/off_label/readings/Dediaalif_2a2062ce00d3033e7e28.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 13 / 280
+Trial reading: keys/off_label/readings/Dwryne_2a2062ce00d3033e7e28.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBP0a_xm1mSGNM6ivllv6z2O-Sbaw7KHyoAxLC7ChS85r4GIQsOxM1mp2kdibvTPadZiKZhyphenhyphen2XHjVoiSFgs9QDSDoeyytxvLvT_dgQzTiaHy4zAaFHz9ZmRAFxmUQ1bmNmBFMVta3ORk0/s320/turireu_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBP0a_xm1mSGNM6ivllv6z2O-Sbaw7KHyoAxLC7ChS85r4GIQsOxM1mp2kdibvTPadZiKZhyphenhyphen2XHjVoiSFgs9QDSDoeyytxvLvT_dgQzTiaHy4zAaFHz9ZmRAFxmUQ1bmNmBFMVta3ORk0/s1600/turireu_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

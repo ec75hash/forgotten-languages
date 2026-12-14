@@ -1,0 +1,48 @@
+[
+  {
+    "family": "Dediaalif",
+    "source_posts": 62,
+    "source_groups": 29,
+    "dictionary_words": 3857,
+    "all_labeled_posts": 82,
+    "not_previously_source_matched": 20,
+    "heldout_test_tokens": 23597,
+    "heldout_known_tokens": 20695,
+    "heldout_correct": 20432,
+    "source_files": {
+      "fl_bibliographies_20261109/skeleton/donors/pg14209.txt": "260462075d03da0d7f074baf6a2e3e4883f5207c70f0ad41a7866a95a6ee9a15"
+    },
+    "note": "Leave-one-connected-source-range-out lexical transfer, deduplicated source occurrences. Whole duplicate/mirrored source intervals held out together. Source positions selected by punctuation structure, not heldout word identity."
+  },
+  {
+    "family": "Niriden",
+    "source_posts": 73,
+    "source_groups": 60,
+    "dictionary_words": 3456,
+    "all_labeled_posts": 87,
+    "not_previously_source_matched": 14,
+    "heldout_test_tokens": 54838,
+    "heldout_known_tokens": 52141,
+    "heldout_correct": 48642,
+    "source_files": {
+      "fl_shazam_20261110/2009_2011_20261113/keys/sources/pg8933.txt": "09e047ecaa657621f3a29a815af3969c3ac957f75a9cfd83187d0d7c36b5f3a0"
+    },
+    "note": "Leave-one-connected-source-range-out lexical transfer, deduplicated source occurrences. Whole duplicate/mirrored source intervals held out together. Source positions selected by punctuation structure, not heldout word identity."
+  },
+  {
+    "family": "Dwryne",
+    "source_posts": 44,
+    "source_groups": 21,
+    "dictionary_words": 1660,
+    "all_labeled_posts": 54,
+    "not_previously_source_matched": 10,
+    "heldout_test_tokens": 7823,
+    "heldout_known_tokens": 6288,
+    "heldout_correct": 5678,
+    "source_files": {
+      "fl_shazam_20261110/2009_2011_20261113/keys/sources/pg7885.txt": "de06e93eeb99abd6c72063d18a6ba30dfbc6a3ff26f7d9c8f1dd0159f69f1430",
+      "fl_shazam_20261110/2009_2011_20261113/keys/sources/pg35862.txt": "e7498dac1b8f58b48edeb3037b30816409f2ec757d1525f4586bf728d37b966f"
+    },
+    "note": "Leave-one-connected-source-range-out lexical transfer, deduplicated source occurrences. Whole duplicate/mirrored source intervals held out together. Source positions selected by punctuation structure, not heldout word identity."
+  }
+]

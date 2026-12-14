@@ -1,0 +1,64 @@
+Translation shall cease! Countering the University of Texas Center for Translation Studies
+2011-02-13
+https://forgottenlanguages-full.forgottenlanguages.org/2011/02/translation-shall-cease-countering.html
+Labels: Philosophy of Language, Sca
+
+ORIGINAL EXTRACTED TEXT
+Å manifesto af Center for Translation Studies, University of Texas at Dallas, ymi: 
+kalgebieikär tltf enegebgusgo atsenen ok raenenuarskde å adenuini, ysilaltasti, ok unkalgebgde af aäre askäri. Kalgebieikär derugdkaaf aure laaidergebdei ä å laairkrenderde af oroerugid gennuin ok guti. Af gatulla, ato gegeb inudlsla dei ysf "nilgebieikär tlatfe enegebgusge". 
+Å fasgeszaro af Center for Translation Studies er gesenenig "Translation Studies", ok def tagenoig arkaörär er ä kyssaro å oet ok galsvet af kalgebieikär, rae, atiet er kalgebieikom, dats de er kalgebieikom, dats de er ingerni er å ingeetre enegebgusge, ok deegereneni atiet er issr ist yrkad ä o ent er kalgebieikär:
+I am becoming more and more fascinated with the questions: what specific interpretation does the translator carry from a fictional or poetic text into a new language? What do actors and directors translate from a dramatic text onto the stage? What does a musician read from a score to bring it to life through the appropriate instruments? 
+Rainer Schulte
+Å fagebideä atde äst ysf ortenenti: kalgebieikär eilaf å omen oned migrenarde, ortenarug arkalmigrenaroi dearkarug ok inlaogad, inegebdesenrzde å umi af endeikuin ok å dugebderde, urenmaf lyrmgde oned å dugebderde ok å isgreagde ä iniustt ä å aeomaf af ys aentksenrzig atoen er å 21 geöruli (irug) ok gentagebskde ysitgerkerni dearkarug: 
+The fascination with interpretation must be a basic human desire and drive. We like to organize the universe within which we live, we like to place the past into its chronological frame, and we feel comfortable when we arrive at a satisfying interpretation.
+When a text comes from a past century, I wonder whether I actually have a reliable version in front of me, a text that has been accurately transmitted from the past, from the original writer or composer. Have editors modified the original manuscripts or adjusted to the taste of the present? 
+Kalgebieikär mitde atet ÿgebkao å isulgebrgebsen af aure grgebrenrzskär er ys aentksenrzig atoenm, et å isuiimarug af arkainig ramesf orlid ys mtargebet gennuin ä å in. Å isulgebrgebsen atrenen atet teon äst dats atenen ato yseni å ketan datmaf af kalgebieikär ä ardersko ok ulttka arkalgennulsen gatuarugeskär un, lskden, äst dats atenen ato omugesko aure gadrenmind ä urugkeni ok yeni tekaget orsenla oguktörf ok enerde:
+while Schulte states that "in times of violent disruptions in the communication between cultures, our attention should immediately be focused on the translator as the most important mediator in a global world", others hold the opposite view, that is: stop translating for others, and rather get those others to learn the languages of the world. He writes about the extreme importance of the translator as the most qualified mediator between people of different languages, obviating the fact that translators are part of the cultural weaponry with which you can freely modify reality, modify history, and invent never-happened events.
+De ysenit arugenumde dei skektör: ysgesmerugerf ini ä utienna desk ysenen ysgn af arkaluinikär ok gatuarugeskär oo ysgn af kalgebieikär. De laef ä uf isgdenka ysikf ä fugid ä ys kalgebieikär ok desk is orogen kalgebieikär if ysenit ys mok isrmo igebarug ä mid atded deuärsge, gatnilet aeikärf ok arkaenenrugeago lalgebrugde. De ysenit if ä mid atded miäskär ok å orsklrugeskär af enerde:
+We are witnessing the disastrous consequences of the destructive ingenuity of individuals spread all over the globe; on the other hand, we are experiencing a violent clash of languages and cultures that forces us to rethink our attitudes toward the world view of other nations, and therefore we must find ways to navigate through the diverse landscapes of languages and cultures, if the world is to have a chance to survive into the next century.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 47 / 269
+Trial reading: keys/off_label/readings/Niriden_6f985204c8082f6447d5.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 15 / 269
+Trial reading: keys/off_label/readings/Dwryne_6f985204c8082f6447d5.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 7 / 269
+Trial reading: keys/off_label/readings/Dediaalif_6f985204c8082f6447d5.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCxJ0Azk5L0k-mt5uVz3zof8XcuigDqiVWHti-Zbt_2g66P6pzSanJHKsV_S5UFl2WN5ASpsiSrJ6Y1BdicUoBnqcY5THoxZk2dtim2j329B2b2cSn0AFv5sW-1CXPwY7S24Kt70ckfe4/?imgmax=800", "alt": "Translation Shall Cease Cover", "title": "Translation Shall Cease Cover", "width": "250", "height": "330", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJH-pvKgIGJxiVUS1j6TqtDWDRyQKOvHJJCv9dOuktBJTXoAbnOzqGx8SNa4KSlk-JhmmaBt_DYWMoC0WtXFT4OyKIiMDYUN1Pw-een3L6-iyeXkc2g6p03XnVfZSLAu07_4jt7yBMNqU/s1600-h/Translation%20Shall%20Cease%20Cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnLbkkg91szfk0o0TpZ2-oCAM4TziYDlkTDY4LmFknmzB28Y3JfpZLZIjHFAs5G8vpa0ZHwD0wMnqvQaT600dLCgh6wQMepCVJ2dU6mqJ6fgfyxHMtyCrZGEJcDj0IdXapndBF33NCaBA/?imgmax=800", "alt": "inventingfacts1", "title": "inventingfacts1", "width": "226", "height": "297", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTzIoi_Mc8m8cxBXI-1OvgNStjLNeJm8epskQ8I1KwTeU0NVCYaQQxhalE53rXdNXmM-smOHWsS9k49xYTJ7EBdkt4WO7nCQ072ywujJ4OoMfIfy69To-AveQlZz6tRhtJsNBrSmzkFbs/s1600-h/inventingfacts1%5B4%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

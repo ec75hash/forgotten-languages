@@ -1,0 +1,72 @@
+Uakatd Enegebgusge
+2010-06-16
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/uakatd-enegebgusge.html
+Labels: Hildegard dys Bingen, Lingua Ignota, Loglosia, Ska
+
+ORIGINAL EXTRACTED TEXT
+Uakatd Enegebgusge
+Sto af å eoenerdet gestlugka enegebgusgde desk ato kats af miskde asgäk e å 12n geörul. Ysggulsko äskär ysktet dei enegebgusgo er mi verü genet ä akiar, et å ortenentarug otageno isdomaf istakt enrugdet äst å isukjegn.
+Ysstig å fagebi atokf i Drenmegomi, yskoif af Lenniolg aeo aruged (1098-1179) er ortin å ligebgo ok uören ats isgogeni attagig Enarugus Ragati en isrenruge datare Drenmegomed ulteiks. Minzed er dinä Daietleng der ei Fastmtenaruggebt (u. 26-27) gestgieni katörärf de, skarug desk Drenmegomi "enid eneikoskig li eörin ise af ys uarnilisen ateldekad ok isutked enegebgusgo ... (drugd) er def lugnuin er inarigeör af eiken 19n geöruli ultjegni. Def ysenuit i 32 enenkali. å fasjodei af å atomaf (atuai) etig er z: ysrugestz - Atm, ysruggebz - ligen, raz - orskden, forz - fatäl, juz - dugeb oarug, eng. å eörin gebtgeskenoi gestsarig 900 atomi."
+Minzeaf äskär er orsenla ysent atdedatet kysgeutast: dei er atet li eörin ise, un steni ys aentio; å ysenuit if 23, atet 32, enenkali; å gebtgeskenoi gestsarf foo degeb 1000 atomi, ok af å orni utka kyssende orture oo arugoingn. et foo ranegeb degeb erla tiren er å een ingtgadeär desk å Enarugus Ragati atsäf ytan, ok är ytan geir ä o, ys uarnilisen enegebgusge.
+Erin kysiet steni sto gateneka ok kat tasen omdeärf af å Enarugus Ragati, af atdrugd deegereneni å gateneka sto (ki Ltnd, 1880) er mi verü genet ä aet daten yr. Def kaket gestiin af 1011 atomaf er å Enarugus Ragati, ortenentig i å Eikar o Aengeb aenti. Fat yrkad å kalgebieikär er er Eikar; steni atded attast oo mi verü genet ä kysuinif atded ys Eikar ato mid ate orar Aengeb aentilai.
+Ys tasen omdeär atsäf ukenidig i å orstuf Aengebiet Atrenden Alr (1848). De atsäf arkainig atet er å Enarugus Ragati, et steni er å aen Aengeb aentilai, ok oro desk ist dinä eniet gestsarf steni å 291 atomaf atdrugd ateno kalgebieikig er Aengeb. Litäre tasen omdeär atsäf uinlaörig i Tigektet er å Lisenegi af Udels (1882). Tigektet enerdeig deral aentt ä å asir af enegeb (181 er ysenen) ok ysmmig ä esgd aenti å yirugeren tnegebrugesen kal ok er ysmmdeär - atded utirkeno - å asir desk Drenmegomi ula oro å enegeb er udetast er aäre enn af den atokf äst askulsen isgreage.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 42 / 382
+Trial reading: keys/off_label/readings/Niriden_09f81f1cb312c5f209c9.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 18 / 382
+Trial reading: keys/off_label/readings/Dwryne_09f81f1cb312c5f209c9.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 16 / 382
+Trial reading: keys/off_label/readings/Dediaalif_09f81f1cb312c5f209c9.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi73fIsctbBjBik9KWkczWBJhFbbVwVqgo5Kd7O2Iylxpa9oX1pOa5yMc_yy5LTMnm_w1gpP19-Im9P3kj5axc9TTp2bqa3VhKbsiR5Oav2QLPlxZ_ovvBenjExfv3nXPL8sx6ekWftOtWu/s320/uakatd_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi73fIsctbBjBik9KWkczWBJhFbbVwVqgo5Kd7O2Iylxpa9oX1pOa5yMc_yy5LTMnm_w1gpP19-Im9P3kj5axc9TTp2bqa3VhKbsiR5Oav2QLPlxZ_ovvBenjExfv3nXPL8sx6ekWftOtWu/s1600/uakatd_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Summa Theologica, Part II-II (Secunda Secundae) Translated by Fathers of the English Dominican Province", "source_url": "https://www.gutenberg.org/ebooks/18755", "mode": "omit_a_an:raw", "aligned_word_pairs": 58, "consistency": 0.3939, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/2e41fc87910bf79ee5f57925.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:18755", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Summa Theologica, Part II-II (Secunda Secundae) Translated by Fathers of the English Dominican Province", "source_url": "https://www.gutenberg.org/ebooks/18755", "mode": "omit_a_an:hy", "aligned_word_pairs": 58, "consistency": 0.3939, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/33433e50893cf79a6ac51226.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:18755", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Boy Scout Aviators", "source_url": "https://www.gutenberg.org/ebooks/5707", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.4615, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/df070b5d08f61cd659edac90.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5707", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Boy Scout Aviators", "source_url": "https://www.gutenberg.org/ebooks/5707", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.4615, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/65453f5f48c1b6f6b84c225d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5707", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Boy Scout Aviators", "source_url": "https://www.gutenberg.org/ebooks/5707", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.4615, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/f4c2531bc023b46095f47115.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5707", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Boy Scout Aviators", "source_url": "https://www.gutenberg.org/ebooks/5707", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.4615, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/1f8c57695ffc9e82fb32268c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5707", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Facing the German Foe", "source_url": "https://www.gutenberg.org/ebooks/19957", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.4615, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/9e6cf4a3e305bb6191683b3d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:19957", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Facing the German Foe", "source_url": "https://www.gutenberg.org/ebooks/19957", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.4615, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/d9fa95c5c28e6b53f1c9a571.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:19957", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Facing the German Foe", "source_url": "https://www.gutenberg.org/ebooks/19957", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.4615, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/5ad1780a8695cb89b7c7e032.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:19957", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Facing the German Foe", "source_url": "https://www.gutenberg.org/ebooks/19957", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.4615, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/8a337ff945cfb6ee85d8d2d0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:19957", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Sämtliche Werke 9-10", "source_url": "https://www.gutenberg.org/ebooks/67541", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/2ad7081a6fc7190152282b4d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67541", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Sämtliche Werke 9-10", "source_url": "https://www.gutenberg.org/ebooks/67541", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/85f6e53d952b07bb3cfc69c5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67541", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Sämtliche Werke 9-10", "source_url": "https://www.gutenberg.org/ebooks/67541", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/99a9fced5e6d6eb06734a3aa.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67541", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Sämtliche Werke 9-10", "source_url": "https://www.gutenberg.org/ebooks/67541", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/d18e3fad7c87d95e1196818a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67541", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Sämtliche Werke 9-10", "source_url": "https://www.gutenberg.org/ebooks/67541", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/d5083ad7b114879426be776a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67541", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Sämtliche Werke 9-10", "source_url": "https://www.gutenberg.org/ebooks/67541", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/8f8369a6a8e484924fe9b3ce.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67541", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

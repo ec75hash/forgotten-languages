@@ -1,0 +1,116 @@
+I tri Dasgyffy-goenafjys Gruff
+2011-11-14
+https://forgottenlanguages-full.forgottenlanguages.org/2011/11/i-tri-dasgyffy-goenafjys-gruff.html
+Labels: Niriden
+
+ORIGINAL EXTRACTED TEXT
+Enmym op ud tid ler velet tri Dasgyffy-goenafjys, ynir velet til goud ewymid til i sik-fsank til yatin irdalvir fet, id i nam aff yma tri vele 'Gruff'. 
+Op i yng ewymid vele ud prug ovan ud pdannyff ie altdu til krri; id undur i prug vonesy ud rirkveld eylwg Trulnyff, rit ogys cyom grot cyom cyosel, id ud nys cyom sang cyom ud aitinir. 
+Gigyr enet aff yma tinri i junsysai dasgyffy-goenaff Gruff til krri i prug. 
+'Daeys, tranin; daeys, tranin!' wid i prug. 
+'Ynir Dwf Le daestisyg ovan yin prug?' ragenmae i Trulnyff. 
+'O! etdu ed nur Eg, i tinieai dasgyffy-goenaff Gruff; id goenig ewymid til i sik-fsank til yatin yidelvir fet', danid i dasgyffy-goenafj, rit gigyr ud kmyud aiem. 
+'Nun, komig til goenbbmy du up', danid i Trulnyff. 
+'O, nej! pin niah dusysn rig. tilo kmyud, le Eg enym', danid i dasgyffy-goenafj; 'ynndun ud pit tsik i tvoet dasgyffy-goenaff Gruff korid, e dwf yika grotsysir.' 
+' Kynlir! edan av rit du', danid i Trulnyff. 
+Ud kmyud dumae na tinri i tvoet dasgyffy-goenaff Gruff til krri i prug. 
+'Daeys, tranin! Daeys, tranin!' wid i prug. 
+'Ynir Dwf Le daestisyg ovan yin prug?' ragenmae i Trulnyff. 
+'O! sysnna i tvoet dasgyffy-goenaff Gruff, id goenig ewymid til i sik- ew til yatin yidelvir fet', danid i dasgyffy-goenafj, ynir end niah gigyr ud kmyud aiem. 
+'Nun, komig til goenbbmy du up', danid i Trulnyff. 
+'O, nej! niah dusysn rig, ynndun ud kmyud tsik i grot dasgyffy-goenaff Gruff korid, e dwf yika grotsysir.' 
+'Ynri kynlir! edan av rit du', danid i Trulnyff. 
+Rin sysdakt len ewymid tinri i grot dasgyffy-goenaff Gruff. 
+'Daeys, tranin! 'Daeys, tranin! 'Daeys, tranin!' wid i prug, gydw i dasgyffy- goenaff vele gigyr edng le i prug kwetdad id groenmae undur alnir. 
+'Ynir Dwf Le danmtisyg ovan yin prug?' ragenmae i Trulnyff. 
+'Eid Dwf Eg! I grot dasgyffy-goenaff Gruff, danid i dasgyffy-goenafj, ynir altdu ud eylwg oeaya aiem aff ald esysn. 
+'Nun, komig til goenbmy du upp', ragenmae i Trulnyff. 
+Kynlir, korin enlwt! yn goid tvo dardunel, Id lil aitin jeer ogbymys ut aff jeer our; yn goid udur tvo kurlwg-aied, id lil kalainyff du til pitys, krop id afde. 
+Le vele va i grot dasgyffy-goenaff danid; id gigyr alnir fmyw aff i Trulnyff id aitisy ald ogys ut rit ald agd, id kalainyffmae alnir til pitys, krop id afd, id tilsmae alnir ut til i pdannyff, id na le alnir wid ewymid til i sik-fsank. Ler i dasgyffy-goenafjys goid gigyr fet ie velet nelbti kadam til cynedarnyff day nomymys; id ymys i fet som niah tulnyffud av im, velfag tey'da ail fet; id gigyr: 
+Cynip, cynanin, cynut, iys dunmy dwf ticid ut.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+Popular Tales from the Norse; original kind: checked; original source id: pg:8933
+Original evidence: {"wp": 163, "c": 0.9739, "sh": 0.24, "n": null}
+East of the Sun and West of the Moon: Old Tales from the North; original kind: checked; original source id: pg:30973
+Original evidence: {"wp": 163, "c": 0.9739, "sh": 0.24, "n": null}
+A Selection from the Norse Tales for the Use of Children; original kind: checked; original source id: pg:64189
+Original evidence: {"wp": 131, "c": 0.9663, "sh": 0.19, "n": null}
+pg:25545; original kind: checked; original source id: pg:25545
+Original evidence: {"wp": 89, "c": 0.98, "sh": 0.13, "n": null}
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Niriden; known tokens 415 / 452
+Provenance: keys/Niriden/readings.json
+Reading file: keys/Niriden/2011_11_i-tri-dasgyffy-goenafjys-gruff_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 95 / 452
+Trial reading: keys/off_label/readings/Dediaalif_e2fad5b76358993b6639.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 74 / 452
+Trial reading: keys/off_label/readings/Dwryne_e2fad5b76358993b6639.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "East of the Sun and West of the Moon: Old Tales from the North", "source_url": "https://www.gutenberg.org/ebooks/30973", "mode": "raw", "aligned_word_pairs": 163, "consistency": 0.9739, "known_test_tokens": 41, "correct_known_test": 37, "evidence_file": "bulk/evidence/53b61df27c2931fa5b0e50b7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30973", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "East of the Sun and West of the Moon: Old Tales from the North", "source_url": "https://www.gutenberg.org/ebooks/30973", "mode": "of", "aligned_word_pairs": 89, "consistency": 0.98, "known_test_tokens": 16, "correct_known_test": 14, "evidence_file": "bulk/evidence/93c20cdb6a9e03ef66555eaa.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30973", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "East of the Sun and West of the Moon: Old Tales from the North", "source_url": "https://www.gutenberg.org/ebooks/30973", "mode": "omit_a_an:raw", "aligned_word_pairs": 89, "consistency": 0.98, "known_test_tokens": 16, "correct_known_test": 14, "evidence_file": "bulk/evidence/c31289a80011da2d7850355e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30973", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "East of the Sun and West of the Moon: Old Tales from the North", "source_url": "https://www.gutenberg.org/ebooks/30973", "mode": "ofhy", "aligned_word_pairs": 54, "consistency": 0.9231, "known_test_tokens": 7, "correct_known_test": 7, "evidence_file": "bulk/evidence/98dbd624ba1e823a5f7a1eda.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30973", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Life and Letters of Robert Browning", "source_url": "https://www.gutenberg.org/ebooks/655", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.7143, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/78814a775858449f4fac6c6b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:655", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Life and Letters of Robert Browning", "source_url": "https://www.gutenberg.org/ebooks/655", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.7143, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/b04b0caa96dc0b17946025d5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:655", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mr. Durant of Salt Lake City, \"That Mormon\"", "source_url": "https://www.gutenberg.org/ebooks/56685", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/7b44cf2508f56c799087f25c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:56685", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mr. Durant of Salt Lake City, \"That Mormon\"", "source_url": "https://www.gutenberg.org/ebooks/56685", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/859dbda6a2a14ee013de0e55.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:56685", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Celebrated Crimes (Complete)", "source_url": "https://www.gutenberg.org/ebooks/2760", "mode": "raw", "aligned_word_pairs": 53, "consistency": 0.3636, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/ee0f11ac0c11032575dc11a4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2760", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Celebrated Crimes (Complete)", "source_url": "https://www.gutenberg.org/ebooks/2760", "mode": "hy", "aligned_word_pairs": 53, "consistency": 0.3636, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/e967a364b5d7f478ee7351d9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2760", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Celebrated Crimes (Complete)", "source_url": "https://www.gutenberg.org/ebooks/2760", "mode": "omit_a_an:raw", "aligned_word_pairs": 53, "consistency": 0.3636, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/508cca12b62360d259d7d3bd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2760", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Celebrated Crimes (Complete)", "source_url": "https://www.gutenberg.org/ebooks/2760", "mode": "omit_a_an:hy", "aligned_word_pairs": 53, "consistency": 0.3636, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/9a117205e8c26dd8a7c006bb.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2760", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The sea girl", "source_url": "https://www.gutenberg.org/ebooks/76268", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.4444, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/7cabcafc658881bba09b4398.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76268", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The sea girl", "source_url": "https://www.gutenberg.org/ebooks/76268", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.4444, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/8c792e420ae1152d5261a735.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76268", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Die Zelle und die Gewebe (Vol. 2/2)", "source_url": "https://www.gutenberg.org/ebooks/77679", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.4286, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/6490a15b8ddc660db08abd50.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77679", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Die Zelle und die Gewebe (Vol. 2/2)", "source_url": "https://www.gutenberg.org/ebooks/77679", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.4286, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/18be2b8aace20c194eac4045.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77679", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Die Zelle und die Gewebe (Vol. 2/2)", "source_url": "https://www.gutenberg.org/ebooks/77679", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.4286, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/4a971794800586b28e1ba273.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77679", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Die Zelle und die Gewebe (Vol. 2/2)", "source_url": "https://www.gutenberg.org/ebooks/77679", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.4286, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/f2019000398dccc7b300f0af.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77679", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Die Zelle und die Gewebe (Vol. 2/2)", "source_url": "https://www.gutenberg.org/ebooks/77679", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.4286, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/d897ab6dbe5a1a246621a252.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77679", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Die Zelle und die Gewebe (Vol. 2/2)", "source_url": "https://www.gutenberg.org/ebooks/77679", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.4286, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/ef00b18d5eb4eb8a36527777.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77679", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Works of John Bunyan — Volume 03", "source_url": "https://www.gutenberg.org/ebooks/6048", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/b5c3dd0f0f11bca09c7c9820.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6048", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Works of John Bunyan — Volume 03", "source_url": "https://www.gutenberg.org/ebooks/6048", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/4a9b50782c0647c7cad210a2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6048", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Works of John Bunyan — Complete", "source_url": "https://www.gutenberg.org/ebooks/6049", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/b526d24585218740d1a053fe.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6049", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Works of John Bunyan — Complete", "source_url": "https://www.gutenberg.org/ebooks/6049", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/c0d1c470daab9186a00fd260.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6049", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Basque Legends; With an Essay on the Basque Language", "source_url": "https://www.gutenberg.org/ebooks/34902", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/cb971aeea61ca6633491003a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:34902", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Basque Legends; With an Essay on the Basque Language", "source_url": "https://www.gutenberg.org/ebooks/34902", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/05b3cddd823e2b7b204f0b5a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:34902", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Venus Equilateral", "source_url": "https://www.gutenberg.org/ebooks/68008", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/f2b087224967da194230aa4b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68008", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Venus Equilateral", "source_url": "https://www.gutenberg.org/ebooks/68008", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/77050bceb912597aa4ccc86f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68008", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Venus Equilateral", "source_url": "https://www.gutenberg.org/ebooks/68008", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/8df3819e8ff5b8e24102bff1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68008", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Venus Equilateral", "source_url": "https://www.gutenberg.org/ebooks/68008", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/3a008722e35bdb51e12f70b3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68008", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Cambridge natural history, Vol. 04 (of 10)", "source_url": "https://www.gutenberg.org/ebooks/72233", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.375, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/ffd698f12e9e407f153c0c78.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72233", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "raw", "aligned_word_pairs": 163, "consistency": 0.9739, "known_test_tokens": 41, "correct_known_test": 37, "evidence_file": "bulk/early_donors/5b24fbd476cf99f312beb6a4.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Selection from the Norse Tales for the Use of Children", "source_url": "https://www.gutenberg.org/ebooks/64189", "mode": "raw", "aligned_word_pairs": 131, "consistency": 0.9663, "known_test_tokens": 34, "correct_known_test": 31, "evidence_file": "bulk/early_donors/197679543b4253ef8c05122a.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:64189", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "of", "aligned_word_pairs": 89, "consistency": 0.98, "known_test_tokens": 16, "correct_known_test": 14, "evidence_file": "bulk/early_donors/5255d5e7d9f45aa8b950bb54.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "omit_a_an:raw", "aligned_word_pairs": 89, "consistency": 0.98, "known_test_tokens": 16, "correct_known_test": 14, "evidence_file": "bulk/early_donors/e49727594c43a4837542a0e9.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Selection from the Norse Tales for the Use of Children", "source_url": "https://www.gutenberg.org/ebooks/64189", "mode": "of", "aligned_word_pairs": 69, "consistency": 0.9714, "known_test_tokens": 13, "correct_known_test": 11, "evidence_file": "bulk/early_donors/819713438641484a16492443.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:64189", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Selection from the Norse Tales for the Use of Children", "source_url": "https://www.gutenberg.org/ebooks/64189", "mode": "omit_a_an:raw", "aligned_word_pairs": 69, "consistency": 0.9714, "known_test_tokens": 13, "correct_known_test": 11, "evidence_file": "bulk/early_donors/f6bd1f3ef2fc446bb6a2fa2b.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:64189", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "ofhy", "aligned_word_pairs": 54, "consistency": 0.9231, "known_test_tokens": 7, "correct_known_test": 7, "evidence_file": "bulk/early_donors/6a15acb3c38a1ae0ebe7e71b.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Selection from the Norse Tales for the Use of Children", "source_url": "https://www.gutenberg.org/ebooks/64189", "mode": "ofhy", "aligned_word_pairs": 54, "consistency": 0.9231, "known_test_tokens": 7, "correct_known_test": 7, "evidence_file": "bulk/early_donors/7b1bae6252d1834773d846bf.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:64189", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

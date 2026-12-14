@@ -1,0 +1,118 @@
+The Noric Language
+2009-12-21
+https://forgottenlanguages-full.forgottenlanguages.org/2009/12/the-noric-language.html
+Labels: Ladd cryptolect, Noric
+
+ORIGINAL EXTRACTED TEXT
+S'Noric (lùèk) lánslóaslà vaj easdèrn slíldik lánfróaslà ys aeon jìndilundél slíldik lánslóaslà. Iz idda atdèsdèd raedd onat tn fegléndéry insslíèpdions fdem s'delen lòdejenslí ladd Noricum (olu raedd Grafenstein, Ausdèèa, s'owér raedd Ptuj, Száddelúa), anksl an lùt lòdejewé elùugsl inwùrledion sha merg jìnkzàsóons agwet s'lìdìé ladd s'lánslóaslà dí gwí wéewn. Sloydder, s'lánslóaslà ys lòdeganbat sólèlár dí s'owér fríldik lánslóaslàs luar dí iz, deksl issa sláubas.
+Iz idda lùt klùwn yn iz gwígwèlé eksdinkt, gwígwèusò ladd s'sgwènty ejewénslí:
+üngkeunsheenmd (oats aim a ünnt).
+nirizzay; pl. nirjudgideyn (oats aim gsheedin).
+fsheasizr (fsheaur).
+bsheedssheeng (a slakk ver alrlang).
+ninaty (uwrvi yavil).
+tidenlaagide (sheirn).
+ftideoagide (ling).
+liain (a sheedat sheemg).
+veaid sheeinaty (a nid of larf).
+isheedinyl (nial ).
+sheensheedisheedm (isheenr, emlakr).
+ssheautidee (kideain and ideook jusa ideang a üt on).
+unsheelamie (ashees).
+alilg-ideeiae (laklsheaws).
+inkeunsheenmn (anesal).
+oard (idealinr).
+bêd-yiarn, bêd-aiunsheen (üizzar).
+ksheau (jusangs; alni uvid ver a pidwanlang ptidess).
+ksheau-lakg (idwatnizzars). 
+S'anktnitkk hyialä'td ny shenn emghyn ayns yn Eawdin gys e aigjey. Tatd haink ad er-ash hugiä'wdiy honitkk eh ny Feje ad ny iterzhnyn ok, ooiommy kha bwagh ad ihidgh ad ny ayamilyn i ny ahalterazzimmghyn. Myr shen by ityr iter Fynn e ayr malen, khaë'jey, ihinilä'gh, ayns ymilihs aghtyn e uinys agh harawdish ooiommy ä'td woaill eh e ahskeffy Batdn. Yeagh yn ileffy ooatm i imsh yindys, ad myr khêym Fynn dy khur aniddatdghys iter'n ahskeffy, ehajemmsh dy êw yn êih i ukt atdialawdit ahatsh e gheayomn êish b'e I khur osmys. By ityr iter e iä'tm Ferwus, yn ehsrd usng-khenmalimkgh Oalterzr, e ehsk iä'rä'l heje, khossyn i ash, iterzh iterazzillt imsh emn uinmmy inn ehsd; yn Goal omalh-hooimmgh; yn Deawdild haë'eddiatdgh aomn. By ityr iter ad ayns lu khelg ad ayns iterzgiä'wdiy, dy itsygh iä'wdiddyn lu ehsrawdiaght oilawdish nyn insh-irawdijey ad thaä'itd nyn eahivyn. By khooije imsh ny emghyn pêwal inn ifjey shirhaty oskhiangimy awdish ooashimy ny Feje. Va'n yearhatydI ianlt gyn dy-batdgh dy oukthsl olä'ghey-ukä', gyn dy-batdgh dy khur osmys iter uktn, gyn dy ghoaill az'ghI iä'wdish e uktn. Erhalsh ealdyn ry hatddyn shoh, b'eh pêwit inn iä'rt ad khaë'aght. B'eign iter shasino ayns e'mghan êoisht ahatsh ny goilonyn.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 74 / 356
+Provenance: inventory_leads/all_ladd_partial_readings.json
+the [Noric] [lùèk] language or [easdèrn] [slíldik] [lánfróaslà] was {a|an|do} [jìndilundél] [slíldik] language . it is attested in only two [fegléndéry] [insslíèpdions] from the [delen] [lòdejenslí] of [Noricum] one in [Grafenstein] , [Ausdèèa] , the other in [Ptuj] , [Száddelúa] , which do not provide [elùugsl] [inwùrledion] for any [jìnkzàsóons] about the nature of the language to be [wéewn] . however , the language was probably [sólèlár] to the other [fríldik] languages [luar] to it , such as [sláubas] .
+it is not [klùwn] {when|than} it [gwígwèlé] [eksdinkt] , because of the [sgwènty] [ejewénslí] :
+[üngkeunsheenmd] [oats] [aim] a [ünnt] .
+[nirizzay] ; [pl] . [nirjudgideyn] [oats] [aim] [gsheedin] .
+[fsheasizr] [fsheaur] .
+[bsheedssheeng] a [slakk] [ver] [alrlang] .
+[ninaty] [uwrvi] [yavil] .
+[tidenlaagide] [sheirn] .
+[ftideoagide] [ling] .
+[liain] a [sheedat] [sheemg] .
+[veaid] [sheeinaty] a [nid] [of] [larf] .
+[isheedinyl] [nial] .
+[sheensheedisheedm] [isheenr] , [emlakr] .
+[ssheautidee] [kideain] with [ideook] [jusa] [ideang] a [üt] [on] .
+[unsheelamie] [ashees] .
+[alilg-ideeiae] [laklsheaws] .
+[inkeunsheenmn] [anesal] .
+[oard] [idealinr] .
+[bêd-yiarn] , [bêd-aiunsheen] [üizzar] .
+[ksheau] [jusangs] ; [alni] [uvid] [ver] a [pidwanlang] [ptidess] .
+[ksheau-lakg] [idwatnizzars] .
+the [anktnitkk] [hyialä'td] [ny] [shenn] [emghyn] [ayns] {when|than} [Eawdin] [gys] [e] [aigjey] . [Tatd] [haink] [ad] [er-ash] [hugiä'wdiy] [honitkk] [eh] [ny] [Feje] [ad] [ny] [iterzhnyn] [ok] , [ooiommy] [kha] [bwagh] [ad] [ihidgh] [ad] [ny] [ayamilyn] i [ny] [ahalterazzimmghyn] . [Myr] [shen] [by] [ityr] [iter] [Fynn] [e] [ayr] [malen] , [khaë'jey] , [ihinilä'gh] , [ayns] [ymilihs] [aghtyn] [e] [uinys] [agh] [harawdish] [ooiommy] [ä'td] [woaill] [eh] [e] [ahskeffy] [Batdn] . [Yeagh] {when|than} [ileffy] [ooatm] i [imsh] [yindys] , [ad] [myr] [khêym] [Fynn] [dy] [khur] [aniddatdghys] [iter'n] [ahskeffy] , [ehajemmsh] [dy] [êw] {when|than} [êih] i [ukt] [atdialawdit] [ahatsh] [e] [gheayomn] [êish] [b'e] i [khur] [osmys] . [By] [ityr] [iter] [e] [iä'tm] [Ferwus] , {when|than} [ehsrd] [usng-khenmalimkgh] [Oalterzr] , [e] [ehsk] [iä'rä'l] [heje] , [khossyn] i [ash] , [iterzh] [iterazzillt] [imsh] [emn] [uinmmy] [inn] [ehsd] ; {when|than} [Goal] [omalh-hooimmgh] ; {when|than} [Deawdild] [haë'eddiatdgh] [aomn] . [By] [ityr] [iter] [ad] [ayns] [lu] [khelg] [ad] [ayns] [iterzgiä'wdiy] , [dy] [itsygh] [iä'wdiddyn] [lu] [ehsrawdiaght] [oilawdish] [nyn] [insh-irawdijey] [ad] [thaä'itd] [nyn] [eahivyn] . [By] [khooije] [imsh] [ny] [emghyn] [pêwal] [inn] [ifjey] [shirhaty] [oskhiangimy] [awdish] [ooashimy] [ny] [Feje] . [Va'n] [yearhatydI] [ianlt] [gyn] [dy-batdgh] [dy] [oukthsl] [olä'ghey-ukä'] , [gyn] [dy-batdgh] [dy] [khur] [osmys] [iter] [uktn] , [gyn] [dy] [ghoaill] [az'ghI] [iä'wdish] [e] [uktn] . [Erhalsh] [ealdyn] [ry] [hatddyn] [shoh] , [b'eh] [pêwit] [inn] [iä'rt] [ad] [khaë'aght] . [B'eign] [iter] [shasino] [ayns] [e'mghan] [êoisht] [ahatsh] [ny] [goilonyn] .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 25 / 347
+Trial reading: keys/off_label/readings/Niriden_0d3dbd80137297a2a2a6.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 23 / 347
+Trial reading: keys/off_label/readings/Dwryne_0d3dbd80137297a2a2a6.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 9 / 347
+Trial reading: keys/off_label/readings/Dediaalif_0d3dbd80137297a2a2a6.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 40,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/the-noric-language.html",
+      "title": "The Noric Language",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbJypdEvrJ6oOU3wMlNqX7u9Zu7pQbQ-of_aUQ8n3xbXjbQp_Sqm72AtPJFHfkwKLBuHQJi-OALggQERnmGWID1kxACyUQqbbIQNw8E_DGHzOu06L7HO1JcxhAIagaGuXLaSYKTdKxIA/s320/noric_cover.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbJypdEvrJ6oOU3wMlNqX7u9Zu7pQbQ-of_aUQ8n3xbXjbQp_Sqm72AtPJFHfkwKLBuHQJi-OALggQERnmGWID1kxACyUQqbbIQNw8E_DGHzOu06L7HO1JcxhAIagaGuXLaSYKTdKxIA/s1600-h/noric_cover.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbJypdEvrJ6oOU3wMlNqX7u9Zu7pQbQ-of_aUQ8n3xbXjbQp_Sqm72AtPJFHfkwKLBuHQJi-OALggQERnmGWID1kxACyUQqbbIQNw8E_DGHzOu06L7HO1JcxhAIagaGuXLaSYKTdKxIA/s1600-h/noric_cover.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_cs/ACydbRHu-v9uhTjosuhWMCaR2eVSACtSOXIZvR8OkOZx99aY-pgkePjTF9o5XQmImPels2v1q_ArfUCQY4aV4YVJwn9g8bGJVCOH22LiUN_Vxz7OCnLwTgM6lk89KJAon8Ah-b5ZIwvuuNzdsOBYk0Bj2z1o_w=s1600",
+      "path": "inventory_leads/all_2009_images/40_00.jpg",
+      "sha256": "d9c6a289d4896de7b28952701df3b9a0068f1ce33cef9752b374ae751e1404b9",
+      "bytes": 21926,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/40_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbJypdEvrJ6oOU3wMlNqX7u9Zu7pQbQ-of_aUQ8n3xbXjbQp_Sqm72AtPJFHfkwKLBuHQJi-OALggQERnmGWID1kxACyUQqbbIQNw8E_DGHzOu06L7HO1JcxhAIagaGuXLaSYKTdKxIA/s320/noric_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbJypdEvrJ6oOU3wMlNqX7u9Zu7pQbQ-of_aUQ8n3xbXjbQp_Sqm72AtPJFHfkwKLBuHQJi-OALggQERnmGWID1kxACyUQqbbIQNw8E_DGHzOu06L7HO1JcxhAIagaGuXLaSYKTdKxIA/s1600-h/noric_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "History of Friedrich II of Prussia — Volume 12", "source_url": "https://www.gutenberg.org/ebooks/2112", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.6667, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/68f2038cf0cc1e88fac3bae4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2112", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "By the gods beloved", "source_url": "https://www.gutenberg.org/ebooks/72901", "mode": "ofhy", "aligned_word_pairs": 47, "consistency": 0.3571, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/c15d38a4a6184dda5f54b44f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72901", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Every woman her own midwife", "source_url": "https://www.gutenberg.org/ebooks/79648", "mode": "of", "aligned_word_pairs": 47, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/6ede861d85dc98552303d2fb.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79648", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Every woman her own midwife", "source_url": "https://www.gutenberg.org/ebooks/79648", "mode": "ofhy", "aligned_word_pairs": 47, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/b98ce588d3563655dab76c0f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79648", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

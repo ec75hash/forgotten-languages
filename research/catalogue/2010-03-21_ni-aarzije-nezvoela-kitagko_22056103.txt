@@ -1,0 +1,88 @@
+Ni Aarzije Nezvoela Kitagko
+2010-03-21
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/ni-aarzije-nezvoela-kitagko.html
+Labels: Cryptolect, Drizza, Unknown
+
+ORIGINAL EXTRACTED TEXT
+Ni Aarzije Nezvoela Kitagko
+Ni Klaalako jekzana ni Nezvoela Senekevosy 
+NI kitagko jicy jerivo ak ni Nezvoela rama jiw kezz ni kigoagriena ak ni jaga ta Jeretje zagovkarije jeetngou. Jaen, jako oma jeala takemdaog, ni Klaala keltaseevo jan jaije ji nalako kigoginzaj. Ni kaeruzlacy ta omjeemje niije kwazz jako goktaarezije taammvotejaza si negonazt, uasy se jako alra jaana da jelak; ni taletejaza jaarrerako naije jaa, jicy akzam jan, serittog jaije negonaz nov, jicy ni Klaalako nintazlvo kankeovnzije seina kigocz krin nin; negonazko naije omta jarekvo ak Karaije omjei nutzaryzetzije zaala nin jekzana jed omjeeza, jicy ominov jäna gezgoyzeko sejeezkanm ak temrajdaeraz kdajerjeiik.
+Uasy omjedaalra ni Klaalako naije jeala jaaov ta ni goegtaaz man-Mjeretrela senemamreneko ak ni Seazrem Jeretje, se omiezcy jaa jed netnaka si temmita istda niije kegean ta ni zagovkt, jako nita jeala jiw seina kiwm si et, ta ni zegjesy ak gikko jako oma enaratnlacy steko zarn. Niije jan kigo ni nitsy marsy rakelanzije jäerekez, niije jan jenegonaz (wseje zensedayzjt), jicy niije omeazcy nutzaryzeko miwrako ak tegomraije jicy ovmjelannovn. Jaesy ji tegosy ak negoaz gilrajlama ak ni omgozcy jako alra kigo jed ninovsy jatem rejaog si nin, jego (ta ni jaarkem zseradaean) jako jiije jmsy ak omgotjeem maecy si nin.
+Niije ki jisy kea jeda erazzu, jaesy niije sela jaa tzata jaicz jaije aamje ijrana jicy jaije negonazt, jicy ne ni omjeiza ni negonaz rama jako ni jer negra. Niena janjgcz omjem niije seina tani senekzemsy (ako kankeovnzije jeammovt) omseje nov zevo ta jrdaagan jicy jezez etyzj; omjem ni jat tea sela jaa kaerzije kjse jaanwaov ni relaz miwrako se jako ni jeenla istda senekerat. Ni aarzije kitagko jicy jerivo ak ni Nezvoela rama jan, takaog, akzam anmantovzacy jako ti negjerezije ovkiwog omseje temrajdaeraz miwra istda se jako jnmittejaza si kraw jed sezaana ketrejmrene jaanwaov nin jicy ni Maimza ak Klaa ta steko antmamn.
+Климов, Г. А. (1977) Типология языков активного строя. М.
+Крейнович, Е. А. (1934) Нивхский (гиляцкий) язык. Языки и письменность народов Севера. Ч. III. М.-Л.
+Крейнович, Е. А. (1958) Об инкорпорировании в нивхском языке. Вопросы языкознания. № 6.
+Крейнович, Е. А. (1966) Об инкорпорировании и примыкании в нивхском языке. Вопросы языкознания. № 3.
+Крейнович, Е. А. (1979) Нивхский язык. Языки Азии и Африки. III. М.
+Нивхско-русский словарь (1970), Составили В. Н. Савельева и Ч. М. Таксами. М.
+Панфилов, В. З. (1954) К вопросу об инкорпорировании. Вопросы языкознания. № 6.
+Панфилов, В. З. (1958) Сложные существительные в нивхском языке и их отличие от словосочетаний. (К проблеме слова). Вопросы языкознания. № 1.
+Панфилов, В. З. (1960) Проблема слова и «инкорпорирование» в нивхском языке. Вопросы языкознания. № 6.
+Панфилов, В. З. (1965) Грамматика нивхского языка. Ч. 2. М.-Л.
+Петрова, Т. И. (1967) Язык ороков (ульта). Л.
+Савельева, В. Н. (1954) Склонение имен существительных в нивхском языке. Ученые записки ЛГПИ им. А. И. Герцена. Т. 101, Л.
+Савельева, В. Н. и Ч. М. Таксами. М. (1970) Нивхско-русский словарь.
+Скорик, П. Я. (1977) Грамматика чукотского языка. Ч. II. Л.
+Суник, О. П. (1985) Ульчский язык: Исследования и материалы. Л.
+Kaneko, T. (2003) Why incorporation? Journal of Chiba University Eurasian Society. № 6.
+Mattissen, J. (2003) Dependent-Head Synthesis in Nivkh: a Contribution to a Typology of Polysynthesis. Amsterdam.
+Tamura, S. (2000) The Ainu Language. Tokyo.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+Myths & Legends of the Celtic Race; original kind: checked; original source id: pg:34081
+Original evidence: {"wp": 171, "c": 0.9889, "sh": 0.13, "n": null}
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 36 / 523
+Trial reading: keys/off_label/readings/Niriden_22056103d5c00bbdf2ec.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 7 / 523
+Trial reading: keys/off_label/readings/Dediaalif_22056103d5c00bbdf2ec.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 3 / 523
+Trial reading: keys/off_label/readings/Dwryne_22056103d5c00bbdf2ec.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiF3iD6VJm32xyOb6xJGzYL1U4wYmuMGxmJUgmAcZNSe5FQ8z0uOp7kBw6FsZ5oflOPIFZhDAwzOQ_PdGt3uNr-gaw80nMgga6Qwb5glvbCmnBAGDkvBBrW8SlvNNvv4GW_d21kTMN9yLwY/s320/milesian_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiF3iD6VJm32xyOb6xJGzYL1U4wYmuMGxmJUgmAcZNSe5FQ8z0uOp7kBw6FsZ5oflOPIFZhDAwzOQ_PdGt3uNr-gaw80nMgga6Qwb5glvbCmnBAGDkvBBrW8SlvNNvv4GW_d21kTMN9yLwY/s1600-h/milesian_cover.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2pP-RZefgZfSoTdVlmHRMztIo2CXypAUQcc9tXPyMJL9iit6rB95pgUb37j4HNtmjXLB1XZfc9yM4Ekc7DTeoABgM-JzrNWvYIeLEFcMGOz1XEY97DEi4otkSLv1HATmn_AI4yh7MZEa0/s320/mil_fig1.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2pP-RZefgZfSoTdVlmHRMztIo2CXypAUQcc9tXPyMJL9iit6rB95pgUb37j4HNtmjXLB1XZfc9yM4Ekc7DTeoABgM-JzrNWvYIeLEFcMGOz1XEY97DEi4otkSLv1HATmn_AI4yh7MZEa0/s1600-h/mil_fig1.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Naval battles of the world", "source_url": "https://www.gutenberg.org/ebooks/73068", "mode": "raw", "aligned_word_pairs": 51, "consistency": 0.3846, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/a6cf25b237a3c60dc23d1126.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73068", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Between two thieves", "source_url": "https://www.gutenberg.org/ebooks/70431", "mode": "hy", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/100b171cf318c925cd0ec578.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70431", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Erzählungen aus dem Ries", "source_url": "https://www.gutenberg.org/ebooks/75688", "mode": "raw", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/1c3eba0ecf45a08501100402.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75688", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Erzählungen aus dem Ries", "source_url": "https://www.gutenberg.org/ebooks/75688", "mode": "of", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/2ba0bb8779c14b91f1f7ba4b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75688", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Erzählungen aus dem Ries", "source_url": "https://www.gutenberg.org/ebooks/75688", "mode": "hy", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/83ac8f46034d32e68512eb1b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75688", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Erzählungen aus dem Ries", "source_url": "https://www.gutenberg.org/ebooks/75688", "mode": "ofhy", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/dca07f4561e3a40eccdd5b89.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75688", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Erzählungen aus dem Ries", "source_url": "https://www.gutenberg.org/ebooks/75688", "mode": "omit_a_an:raw", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/ed2704ed29f2d64864d33201.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75688", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Erzählungen aus dem Ries", "source_url": "https://www.gutenberg.org/ebooks/75688", "mode": "omit_a_an:hy", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/a56961c3352b4cbdf5e74fb1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75688", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Myths & Legends of the Celtic Race", "source_url": "https://www.gutenberg.org/ebooks/34081", "mode": "raw", "aligned_word_pairs": 171, "consistency": 0.9889, "known_test_tokens": 27, "correct_known_test": 26, "evidence_file": "bulk/early_donors/606bc9c2b54d8764b51fc280.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:34081", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Myths & Legends of the Celtic Race", "source_url": "https://www.gutenberg.org/ebooks/34081", "mode": "hy", "aligned_word_pairs": 102, "consistency": 0.9762, "known_test_tokens": 10, "correct_known_test": 9, "evidence_file": "bulk/early_donors/0c78c111881c36724ba02e5c.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:34081", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Myths & Legends of the Celtic Race", "source_url": "https://www.gutenberg.org/ebooks/34081", "mode": "omit_a_an:raw", "aligned_word_pairs": 81, "consistency": 1.0, "known_test_tokens": 7, "correct_known_test": 6, "evidence_file": "bulk/early_donors/b629b10b5ff818d0411e738e.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:34081", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Myths & Legends of the Celtic Race", "source_url": "https://www.gutenberg.org/ebooks/34081", "mode": "omit_a_an:hy", "aligned_word_pairs": 81, "consistency": 1.0, "known_test_tokens": 7, "correct_known_test": 6, "evidence_file": "bulk/early_donors/9f4903bfb2cd14e13c31a3a4.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:34081", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Myths & Legends of the Celtic Race", "source_url": "https://www.gutenberg.org/ebooks/34081", "mode": "of", "aligned_word_pairs": 52, "consistency": 1.0, "known_test_tokens": 5, "correct_known_test": 4, "evidence_file": "bulk/early_donors/b40d455fc13cce39aa00fbb6.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:34081", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Myths & Legends of the Celtic Race", "source_url": "https://www.gutenberg.org/ebooks/34081", "mode": "ofhy", "aligned_word_pairs": 52, "consistency": 1.0, "known_test_tokens": 5, "correct_known_test": 4, "evidence_file": "bulk/early_donors/57869e22b33ac0b6ed779b62.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:34081", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,69 @@
+Kaichek ye ang li-koyû hâ wuxi kaiké shao ye wobexi wezewo gai-zû
+2010-08-08
+https://forgottenlanguages-full.forgottenlanguages.org/2010/08/kaichek-ye-ang-li-koyu-ha-wuxi-kaike.html
+Labels: Cryptolect, Golden Lisu, Huexe, Sinitica, Xié
+
+ORIGINAL EXTRACTED TEXT
+Kaichek ye ang li-koyû hâ wuxi kaiké shao ye wobexi wezewo gai-zû 
+Ye ea lì shû xi kaí fûng fuxi lu-koé mewoxi hâ, Humanistic Spirit or Scientism?, zeza-tié-dô wuxi wo-yua 1980 hâ lìyishi hawà Shanghai hayxah-xi-dêng Shen Xiaolong, shihea hâ wuxi zhi hâ bi-ze-hoá xíngao niàn-shê memxi zhazwua hâ â «bozèxî» wuxi kaiké shao Ye wobexi fofichia hâ, bozèxî kaí fûng xiân ha hâ lai-tà hâ behyuchí wezewo gai-zû wuxi Mizlaxixi. Fông crux lì feng-bû, hâ seen lìyishi Shen huxi tiwfoshuoa kixkewtû hâ wuxi Ye wobexi Tachí Fofichia hâ mo biè lì kaí fûng memxi xetuywexi hâ lìulzaû mikefofxi, xetuywexi hâ máo-dùn xishi «fí-woxi-fe-xiá bitzà» lì Ye wobexi wezewo huxi «scienitism» lì kaiké shao Ye wobexi fofichia hâ:
+Given that what they are putting forward runs counter to much of the currently dominant descriptive methodologies and theoretical biases built up over the last hundred years, it is not surprising that in the top-down and seniority-based academic system of China, many of the propositions of Chinese Cultural Linguistics have been vehemently resisted by the middle-aged and older generation.
+Zhi hâ máo-dùn, lulixi ye Shen, ha hâ fông di-bó-shé dê tai-ké lì Ye wobexi wezewo xi mahechí hâ tachí fì hâ, huxi ha hâ zhu hâ fông bí-tiat dê da-shúà hâ heffufmexi wezewo gai-zû yao-lâxi-shì bixeluqô xi dè-la hâ.
+Shen ha hâ wì wóng fuxbelaxi dê behyuchí zihkixi biè fông rhau-lao lì kí-jàn huxi woâ-kuyô lì fofichia hâ hâ yia-lí wóng muo-lué dê wuxi Mizlaxixi, huxi xiân behyuchí tabifua ye ang wixi tayfakie fông "jetison" ye ang lì lì lò-wae wezewo gai-zû hâ kaí fûng fung kìkiwèxi dê titmuqô huó-wú zi-ye nià-shàxû xelû hâ.
+Humanistic Spirit or Scientism?
+Conflicting Ideologies in Modern Chinese Humanistic Language Reform
+Edward McDONALD - National University of Singapore
+Histoire Épistémologie Langage 24/II (2002) : 51-74 © SHESL, PUV
+ANN, T. K. (1982). Cracking the Chinese puzzles : Ann’s integrated method of learning the Chinese language by conceptualizing and philosophizing approach, Hong Kong, Stockflows.
+BARME, G. & JAIVIN, L. (eds) (1992). New Ghosts, Old Dreams: Chinese Rebel Voices, New York, Time Books, Random House.
+CHEN, W. (ed.) (1939[1987]). Zhongguo wenfa gexin luncong, Beijing, Commercial Press
+DEFRANCIS, J. (1984). The Chinese language: fact and fantasy, Honolulu, University of Hawaii Press.
+FEI, J. (ed.) (1997). Zhongguo yuwen xiandaihua bainian jishi, Beijing, Language Press
+SHAO JINMING (1991). Zhongguo lilun yuyanxue shi, Shanghai, East China Normal University Press.
+SHEN XIAOLONG (1988a). «Mao-he-li-shen: Zhongguo xiandai yufaxue de kunjing», Yuwen Xuexi. 1988.1, 40-42.
+WANG JUN, YAN YIMING, SU PEICHENG (eds) (1997). Yuwen xiandaihua luncong disanji, Beijing, Language Press.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 15 / 316
+Trial reading: keys/off_label/readings/Niriden_46b5604493c8f284213e.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 9 / 316
+Trial reading: keys/off_label/readings/Dediaalif_46b5604493c8f284213e.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 5 / 316
+Trial reading: keys/off_label/readings/Dwryne_46b5604493c8f284213e.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9zboTcUQGTFytVT0cFGq2rScu6Mp0q0SCt8siS3OKn1uFBX_YXYK7hxD_SnK3Xb_xIZxZeRMRrJu_SiyfotcP-uv9RJ3MmKBpjDQrZC8FS_oqW-LXzlIeWBSPNgQjUviVvARYWJbSxM4/?imgmax=800", "alt": "kaichekyeang_cover", "title": "kaichekyeang_cover", "width": "235", "height": "310", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcUsOBZRiYONIe4g_NCfw5AjYDRkw3wrSmomDvJe4oDyiKXD9pKs-2xZ7sJ1A7vM_ZvSXqTIozdPdIz2oaPDV0-2gwfk6UmmCHVkaK6vcRfctQu93k4FompZT0UvJjBYv-lXtWmQ-xKg/?imgmax=800", "alt": "sep3", "title": "sep3", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,185 @@
+APHELMI (láonslàim 37 id 38)
+2009-12-25
+https://forgottenlanguages-full.forgottenlanguages.org/2009/12/aphelmi-laonslaim-37-id-38.html
+Labels: Affel's Notebook, Affel's language
+
+ORIGINAL EXTRACTED TEXT
+APHELMI
+¨Zi ieths zi ë' ruenë'
+effa za'ta azilmu zi lam vi fituk sonä'r,
+Aphelmi?
+Ta ruanta ë' tukni a iekelems
+ieuw on zita,
+effo lam abidwar yeddim onugs,
+kaj kumltukr a edi suaed,
+isar yad zi ya lam ë' tukni;
+¨Zi fiviaim zi ë' sonaevi,
+Aphelmi,
+ta ruanza' taenza' eim insonshidibmiadam
+Sonaeni,
+al rite effa ain linë',
+zi ivi eszadmer hasä' yad iin,
+kaj lam e'sid,
+lam ÿfi,
+lam on atthsu, Aphelmi.
+Lam on atthsu,
+¨ë' atthtuks laadam
+Ahosid esä'lis yeddim tas
+isar yod alza' fil linë' ins alza',
+a naestês riteim yaddim shelmis,
+kaj ë' sonug yed êstê son unnas inlams,
+kaj azirso a yaddim mesuos
+unnas mesuos,
+soli ta jagevin sot effa unna onnugr sulam,
+Aphelmi,
+soli ta kumunnaä'vis tukrnis
+nibth unna sidkho,
+aametas soli rueraeds effa suomon,
+Aphelmi...
+... aametas soli nugfeaeds rueraeds effa ain ênso suomon.
+Lam ÿeta esuä'r esë' estiolaemü,
+al zi on aaedpza' soli thsota al zadunnalam,
+isar yed zi enzadnug soli oidwalme al inr,
+isar yed zi on arursiso
+soli shiza' fintê fil uë'ê;
+Kaj za'ta yod anë'idwaor on nibsid,
+kaj yod zi haya effa tuktir
+üso on imürä', Aphelmi,
+üso on imürä'.
+Rambidwazadron ulams mesuos
+zi tukvin
+za'aeds yaddim e'sidraies
+zi hayan êjuta la ritel.
+Isar elmu on apmoso, femoiramnë', Aphelmi.
+La idwadi on inzadnfiszi,
+kaj riterta unnas fitas
+entth la sidmu.
+Sidrê zi on medsid,
+kuez zi on kuzkelem:
+sonshidiidwaa za'ta,
+ta exislaevi sonshinir
+son othyas pthtsidaeds
+effo odï unnas sonshitaouts,
+kaj mesuoim vilmetas
+effo lam kidwalazadron effo elmes.
+Esrukha, Aphelmi:
+ë' essidê unnal utitukrnis fisÿes,
+a ain unnamoontê effa fesä'nia
+effa yaddim mesuos...
+enë'rsidta,
+isar zadaed e'sidraie
+zi ha êjuta...
+... la ritel.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 16 / 264
+Trial reading: keys/off_label/readings/Niriden_1babcf3af11207658e75.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 7 / 264
+Trial reading: keys/off_label/readings/Dwryne_1babcf3af11207658e75.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 1 / 264
+Trial reading: keys/off_label/readings/Dediaalif_1babcf3af11207658e75.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 49,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/aphelmi-laonslaim-37-id-38.html",
+      "title": "APHELMI (láonslàim 37 id 38)",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfQs1ZffhCyQm-ktD009X9D4O-eG46PM08_Tvh74PldLGKdTbgiAqf0rwzFzO5_Uk977rdybwHraboKvtqvoIefPGwnI98dsb2Xb9DeLze7IW8EPMzpRM1X_cF9gioPdSTerrvtmY0PQ/s320/page37_folio.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfQs1ZffhCyQm-ktD009X9D4O-eG46PM08_Tvh74PldLGKdTbgiAqf0rwzFzO5_Uk977rdybwHraboKvtqvoIefPGwnI98dsb2Xb9DeLze7IW8EPMzpRM1X_cF9gioPdSTerrvtmY0PQ/s1600-h/page37_folio.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfQs1ZffhCyQm-ktD009X9D4O-eG46PM08_Tvh74PldLGKdTbgiAqf0rwzFzO5_Uk977rdybwHraboKvtqvoIefPGwnI98dsb2Xb9DeLze7IW8EPMzpRM1X_cF9gioPdSTerrvtmY0PQ/s1600-h/page37_folio.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_img/APIUysjSsfx7dVKPS1xvxKdlbFF_IUr3eWRYe_ht0XqLn3H8pa6Sr95IIXwhXbE0B63ptiGBsZEXEYzJeJM=s1600",
+      "path": "inventory_leads/all_2009_images/49_00.jpg",
+      "sha256": "f50e2e77a5c1d81176c134211084b2e4d38fdacd3037f9c93564edb8b42d8f7b",
+      "bytes": 243170,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/49_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    },
+    {
+      "index_2009": 49,
+      "image_index": 1,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/aphelmi-laonslaim-37-id-38.html",
+      "title": "APHELMI (láonslàim 37 id 38)",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGeq15llHSwh-Vtah90njcoALUYIuCB-LWOQBoV0xONYTEIy5mmykIRO4FBuWVsY3Nxt7uLl_4X_2f_wg-gbKuN8z67W_VpcMoo59fw6O9MsaHUEMiF-4PCg8uDvRPZBMHpK0aPAjOnpM/s320/page38_folio.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGeq15llHSwh-Vtah90njcoALUYIuCB-LWOQBoV0xONYTEIy5mmykIRO4FBuWVsY3Nxt7uLl_4X_2f_wg-gbKuN8z67W_VpcMoo59fw6O9MsaHUEMiF-4PCg8uDvRPZBMHpK0aPAjOnpM/s1600-h/page38_folio.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGeq15llHSwh-Vtah90njcoALUYIuCB-LWOQBoV0xONYTEIy5mmykIRO4FBuWVsY3Nxt7uLl_4X_2f_wg-gbKuN8z67W_VpcMoo59fw6O9MsaHUEMiF-4PCg8uDvRPZBMHpK0aPAjOnpM/s1600-h/page38_folio.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_img/APIUysg-K_tLcV-6CMJeiWFjYKI83VQ01MdNwXZ4LDANxva1d5QXHgKLVo7r5vsvDRafZ-ibJ5pPifO9wQwI=s1600",
+      "path": "inventory_leads/all_2009_images/49_01.jpg",
+      "sha256": "572cb9e7348830da3625fd2170adc11cf953165502ebc2a0bc752213bfe6fcea",
+      "bytes": 178150,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/49_01.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 2,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfQs1ZffhCyQm-ktD009X9D4O-eG46PM08_Tvh74PldLGKdTbgiAqf0rwzFzO5_Uk977rdybwHraboKvtqvoIefPGwnI98dsb2Xb9DeLze7IW8EPMzpRM1X_cF9gioPdSTerrvtmY0PQ/s320/page37_folio.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfQs1ZffhCyQm-ktD009X9D4O-eG46PM08_Tvh74PldLGKdTbgiAqf0rwzFzO5_Uk977rdybwHraboKvtqvoIefPGwnI98dsb2Xb9DeLze7IW8EPMzpRM1X_cF9gioPdSTerrvtmY0PQ/s1600-h/page37_folio.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGeq15llHSwh-Vtah90njcoALUYIuCB-LWOQBoV0xONYTEIy5mmykIRO4FBuWVsY3Nxt7uLl_4X_2f_wg-gbKuN8z67W_VpcMoo59fw6O9MsaHUEMiF-4PCg8uDvRPZBMHpK0aPAjOnpM/s320/page38_folio.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGeq15llHSwh-Vtah90njcoALUYIuCB-LWOQBoV0xONYTEIy5mmykIRO4FBuWVsY3Nxt7uLl_4X_2f_wg-gbKuN8z67W_VpcMoo59fw6O9MsaHUEMiF-4PCg8uDvRPZBMHpK0aPAjOnpM/s1600-h/page38_folio.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The History of the Decline and Fall of the Roman Empire Table of Contents with links in the HTML file to the two Project Gutenberg editions (12 volumes)", "source_url": "https://www.gutenberg.org/ebooks/25717", "mode": "omit_a_an:raw", "aligned_word_pairs": 50, "consistency": 0.3, "known_test_tokens": 11, "correct_known_test": 2, "evidence_file": "bulk/evidence/1090b99cddd74fc313271e56.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:25717", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The History of the Decline and Fall of the Roman Empire Table of Contents with links in the HTML file to the two Project Gutenberg editions (12 volumes)", "source_url": "https://www.gutenberg.org/ebooks/25717", "mode": "omit_a_an:hy", "aligned_word_pairs": 50, "consistency": 0.3, "known_test_tokens": 11, "correct_known_test": 2, "evidence_file": "bulk/evidence/e1662b01fed281b46f58afcf.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:25717", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Ireland's disease", "source_url": "https://www.gutenberg.org/ebooks/69993", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 2, "correct_known_test": 1, "evidence_file": "bulk/evidence/764c598928899a098995b12c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69993", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Ireland's disease", "source_url": "https://www.gutenberg.org/ebooks/69993", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 2, "correct_known_test": 1, "evidence_file": "bulk/evidence/5465b390614fd8a93c0a15b4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69993", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A history of tithes", "source_url": "https://www.gutenberg.org/ebooks/71221", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.4118, "known_test_tokens": 7, "correct_known_test": 1, "evidence_file": "bulk/evidence/04a8f6e02758a98bf695d221.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71221", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A history of tithes", "source_url": "https://www.gutenberg.org/ebooks/71221", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4118, "known_test_tokens": 7, "correct_known_test": 1, "evidence_file": "bulk/evidence/2e89ced929e18f677e2497cc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71221", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Fairy Legends and Traditions of the South of Ireland", "source_url": "https://www.gutenberg.org/ebooks/39752", "mode": "omit_a_an:hy", "aligned_word_pairs": 53, "consistency": 0.375, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/2cc561f041b077b77e197ccf.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:39752", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Castle Of The Shadows", "source_url": "https://www.gutenberg.org/ebooks/19901", "mode": "of", "aligned_word_pairs": 52, "consistency": 0.4286, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/948245670ca57f7c2457be89.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:19901", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Castle Of The Shadows", "source_url": "https://www.gutenberg.org/ebooks/19901", "mode": "ofhy", "aligned_word_pairs": 52, "consistency": 0.4286, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/36c6c54d0c0e0263bd39cae7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:19901", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Kentaurenliebe. Die Toteninsel", "source_url": "https://www.gutenberg.org/ebooks/73808", "mode": "raw", "aligned_word_pairs": 50, "consistency": 0.4167, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/0d96da94b40b93f662edd67e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73808", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Kentaurenliebe. Die Toteninsel", "source_url": "https://www.gutenberg.org/ebooks/73808", "mode": "of", "aligned_word_pairs": 50, "consistency": 0.4167, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/6e7e7fa3ad759698b67e36e5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73808", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Kentaurenliebe. Die Toteninsel", "source_url": "https://www.gutenberg.org/ebooks/73808", "mode": "hy", "aligned_word_pairs": 50, "consistency": 0.4167, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/2d6932e2b3483f2f965348ca.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73808", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Kentaurenliebe. Die Toteninsel", "source_url": "https://www.gutenberg.org/ebooks/73808", "mode": "ofhy", "aligned_word_pairs": 50, "consistency": 0.4167, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/dfc2252e437614a0dc6c8497.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73808", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Kentaurenliebe. Die Toteninsel", "source_url": "https://www.gutenberg.org/ebooks/73808", "mode": "omit_a_an:raw", "aligned_word_pairs": 50, "consistency": 0.4167, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/fe932d6d8304c736c25738f8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73808", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Kentaurenliebe. Die Toteninsel", "source_url": "https://www.gutenberg.org/ebooks/73808", "mode": "omit_a_an:hy", "aligned_word_pairs": 50, "consistency": 0.4167, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/9c1af65b24f1ab656346bed6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73808", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Strange Adventures of Eric Blackburn", "source_url": "https://www.gutenberg.org/ebooks/21058", "mode": "raw", "aligned_word_pairs": 47, "consistency": 0.3846, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/843be9d912fb9486755349a5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:21058", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Strange Adventures of Eric Blackburn", "source_url": "https://www.gutenberg.org/ebooks/21058", "mode": "hy", "aligned_word_pairs": 47, "consistency": 0.3846, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/7965cc3cff86723e0afbca29.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:21058", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Strange Adventures of Eric Blackburn", "source_url": "https://www.gutenberg.org/ebooks/21058", "mode": "omit_a_an:raw", "aligned_word_pairs": 47, "consistency": 0.3846, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/3cd449a35882534ba736ec64.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:21058", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Strange Adventures of Eric Blackburn", "source_url": "https://www.gutenberg.org/ebooks/21058", "mode": "omit_a_an:hy", "aligned_word_pairs": 47, "consistency": 0.3846, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/4dc8ba5631c0ebc313c3e5da.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:21058", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The displaying of supposed witchcraft", "source_url": "https://www.gutenberg.org/ebooks/72654", "mode": "raw", "aligned_word_pairs": 47, "consistency": 0.3846, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/0e11b67901fd85baca29bc2d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72654", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The displaying of supposed witchcraft", "source_url": "https://www.gutenberg.org/ebooks/72654", "mode": "hy", "aligned_word_pairs": 47, "consistency": 0.3846, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/0f3bdf29cba04715377e3304.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72654", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Trimmed Lamp, and Other Stories of the Four Million", "source_url": "https://www.gutenberg.org/ebooks/3707", "mode": "omit_a_an:hy", "aligned_word_pairs": 45, "consistency": 0.4615, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/3c219659aaf9cd4bb9d0869a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3707", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "History of the Mackenzies, with genealogies of the principal families of the name", "source_url": "https://www.gutenberg.org/ebooks/3652", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/85258bb3bb32558bcfd9739c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3652", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Literary Lapses", "source_url": "https://www.gutenberg.org/ebooks/6340", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.3846, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/b7f49a20b3afbfe637106c7c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6340", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Literary Lapses", "source_url": "https://www.gutenberg.org/ebooks/6340", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.3846, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/08c39c5e15fd2a6a1b9324b8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6340", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Literary Lapses", "source_url": "https://www.gutenberg.org/ebooks/6340", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.3846, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/682b7898ba9dba7c7c6c2bc7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6340", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Literary Lapses", "source_url": "https://www.gutenberg.org/ebooks/6340", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.3846, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/9b835e6c69fa12685e85ca33.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6340", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Armourer's Prentices", "source_url": "https://www.gutenberg.org/ebooks/21222", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.375, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/e9a7d2e563a1265f5c57d8f9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:21222", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Fourteenth Century Verse & Prose", "source_url": "https://www.gutenberg.org/ebooks/43736", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/early_donors/9c94e56b19d1965b8329c01f.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:43736", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Fourteenth Century Verse & Prose", "source_url": "https://www.gutenberg.org/ebooks/43736", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/early_donors/5e98be0a352c51ded2438fa7.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:43736", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

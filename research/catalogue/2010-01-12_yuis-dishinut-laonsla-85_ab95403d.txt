@@ -1,0 +1,73 @@
+Yuis dishinut  (láonslà 85)
+2010-01-12
+https://forgottenlanguages-full.forgottenlanguages.org/2010/01/yuis-dishinut-laonsla-85.html
+Labels: Affel's Notebook, Affel's language, Vampyr
+
+ORIGINAL EXTRACTED TEXT
+
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+No nonzero off-label trial reading recorded.
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2010/01/yuis-dishinut-laonsla-85.html",
+      "date": "2010-01-12",
+      "title": "Yuis dishinut  (láonslà 85)",
+      "asset": {
+        "tag": "img",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigboy4UcwSZ8Y8wxr_rtr55NcAv7Zil7HjjzW-YL5LCZL8wGQnluodxTzEjLru8XWUaF9dIpU-cNO88ik3AcMbemtwV0CZNkAJieVhEcFlIu48dNKxohffjMmHCFVKvME39FASWh0Spd0/s400/page85_folio.jpg",
+        "alt": "",
+        "title": null,
+        "width": null,
+        "height": null,
+        "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigboy4UcwSZ8Y8wxr_rtr55NcAv7Zil7HjjzW-YL5LCZL8wGQnluodxTzEjLru8XWUaF9dIpU-cNO88ik3AcMbemtwV0CZNkAJieVhEcFlIu48dNKxohffjMmHCFVKvME39FASWh0Spd0/s1600-h/page85_folio.jpg",
+        "srcset": null
+      },
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigboy4UcwSZ8Y8wxr_rtr55NcAv7Zil7HjjzW-YL5LCZL8wGQnluodxTzEjLru8XWUaF9dIpU-cNO88ik3AcMbemtwV0CZNkAJieVhEcFlIu48dNKxohffjMmHCFVKvME39FASWh0Spd0/s1600/page85_folio.jpg",
+      "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigboy4UcwSZ8Y8wxr_rtr55NcAv7Zil7HjjzW-YL5LCZL8wGQnluodxTzEjLru8XWUaF9dIpU-cNO88ik3AcMbemtwV0CZNkAJieVhEcFlIu48dNKxohffjMmHCFVKvME39FASWh0Spd0/s1600/page85_folio.jpg",
+      "http_status": 200,
+      "image_file": "image_gaps/2010-01-12_0109_00.jpg",
+      "sha256": "54bd1e45cfb67d3da00958bb7aba762eae5a6ed5101ffbb2e8beeb54178c0057",
+      "bytes": 40009,
+      "mime": "image/jpeg",
+      "ocr_file": "image_gaps/2010-01-12_0109_00.txt",
+      "ocr_status": 0,
+      "ocr_text": "YUISDISHINUT\n\njam eins\nyaddim fissidfeacds:\n\nsoli ain idwao\nziant's effa absidjur\nalozialam\n\nvifilaeut,\n\nunnasid haia atsids\nalszadnta yad unlzi\nunnasidaed effa yad rumbth\nzimi suo sinzir,\n\nninidwae...\n\n. kaj vientthkelem al inr.\n\nLamé‘ins\nmes fissidfeacds.\n\nMenjué\" effa lmilam\nalinr.\n",
+      "ocr_stderr": "Detected 9 diacritics\n",
+      "status": "downloaded; OCR attempted",
+      "ocr_manifest": "image_gaps/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": true,
+  "image_assets_without_text_fingerprints": true,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigboy4UcwSZ8Y8wxr_rtr55NcAv7Zil7HjjzW-YL5LCZL8wGQnluodxTzEjLru8XWUaF9dIpU-cNO88ik3AcMbemtwV0CZNkAJieVhEcFlIu48dNKxohffjMmHCFVKvME39FASWh0Spd0/s400/page85_folio.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigboy4UcwSZ8Y8wxr_rtr55NcAv7Zil7HjjzW-YL5LCZL8wGQnluodxTzEjLru8XWUaF9dIpU-cNO88ik3AcMbemtwV0CZNkAJieVhEcFlIu48dNKxohffjMmHCFVKvME39FASWh0Spd0/s1600-h/page85_folio.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Image transcription remains unresolved; no ordinary body text was extracted from the archived HTML.
+No nonzero partial-key reading is currently recorded for the extracted text.

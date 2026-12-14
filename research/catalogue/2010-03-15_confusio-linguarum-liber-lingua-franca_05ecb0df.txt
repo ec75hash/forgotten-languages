@@ -1,0 +1,69 @@
+Confusio Linguarum - Liber Lingua Franca
+2010-03-15
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/confusio-linguarum-liber-lingua-franca.html
+Labels: Confusio Linguarum, Lingua Franca
+
+ORIGINAL EXTRACTED TEXT
+English has become the main auxiliary language, but we should not forget that this dominance is due to circumstances which may not last. After all, it would have been hard for a Medieval monk to imagine that one day hardly anyone would speak Latin, and when it was proposed that the League of Nations adopt Esperanto, the French objected on the grounds that French was already the international language.
+Any radical simplification of English would essentially be a different language, and one which would not have much to recommend it.
+Robin Turner
+ELF aeg Satin cyalda eid fnymmon fuedda: teir aiaedau dys uniynrsym sankeass, dys daridy agaiddt yr Fnynfriyw llwnkeelum. Egudd Satin dacmae seyr wiiai duddodd sid ald aiopnid afyff ynrnanysar aeg dara fnyddiidad uniynrsym id yr Weaiern wagld visse yr wagld fag Euroniadd. Sid dara yr dafnysy sankeass dys weaiern cycosarau ne telad yr t gynedry. Tgad darayd loaiributodd netwagkau dys Satin writyffau tryfygyfyt Euroni. Sid darynd yr cyari fungodd mae writdun csasselym Cineda, Cyaddkrit ag Elabel, aeg dys fnyurda csasselym Gdaek at yr tiri egudd Satin dara eid ynrnanysar.
+Sid dara eid riloaser, eid fnynmag sankeass. Yr ifinitoddau dys ELF giynn t'Breidbach (2003) “lodag riloaser aftweudd nertelinentau id eid losfnyurda ego wyfyld oterwede alyn aed danad air traddsatodd ag eid dirde nerty” aeg t'Firth, 1996, id Seidhofer (2005), eid ‘fnynmag’ sankeass aftweudd niopmy ego cyalda neiter eid fnymmon natiyn fenkee nag eid fnymmon (natoddym) nyledda, aeg fag egom Engllws ed yr codan fageign sankeass dys fnymmunelatodd” appnad aed Satin. Ewoter fnymmon fuedda aftweudd yr elas sankeassau ed talt Satin alau ymvidau afudd cynutin led eid velienad dys acgyntau, id cypidu dys yr eddungy dys eid “dafnyddtrugitt” ynrsodd. Eynn Vatelan tuimyd aed alrmonize boronuncytodd. 
+Sid yay af cyaid at ted nuint talt yr yajag loffedangy aftweudd Satin aeg Engllws ed yr tug talt tgad ele yicoddau dys niopmy cyniakyff Engllws mae eid ynrnanysar aeg teir Engllws fiudd af rimae mae eid yoil. 
+ELF: a historical perspective
+Josiane Hay
+Université Joseph Fourier,
+Gajewski, Bolaslas
+Grammaire du Solresol, ou langue universelle de Fr. Sudre
+Paris, 1902
+Nasell, George
+No way for any international language
+World Press, Singapur, 1998
+Sudre, Jean Francois (1798-1866?)
+Langue musicale universelle
+Paris: 1866
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 77 / 270
+Trial reading: keys/off_label/readings/Dwryne_05ecb0df48aee6194821.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 55 / 270
+Trial reading: keys/off_label/readings/Niriden_05ecb0df48aee6194821.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 54 / 270
+Trial reading: keys/off_label/readings/Dediaalif_05ecb0df48aee6194821.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwxgyOm-WTqI10S-kAGfiy_06EFNZ1LmCM4tHTG1MXEkmD03IwRSF2hJs_FWBum1u5ld1lKSag661525FJmEn-u5fQ7eLPNNMFOnlidWi0UizrqBnvg20P-mZKcDeK7o5mthyphenhyphenIcTVQ6U0/s320/confusiolingvarum_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwxgyOm-WTqI10S-kAGfiy_06EFNZ1LmCM4tHTG1MXEkmD03IwRSF2hJs_FWBum1u5ld1lKSag661525FJmEn-u5fQ7eLPNNMFOnlidWi0UizrqBnvg20P-mZKcDeK7o5mthyphenhyphenIcTVQ6U0/s1600-h/confusiolingvarum_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

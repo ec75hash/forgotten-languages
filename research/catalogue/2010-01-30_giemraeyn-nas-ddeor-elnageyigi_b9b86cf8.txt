@@ -1,0 +1,69 @@
+Giemraeyn nas ddeor elnageyigi
+2010-01-30
+https://forgottenlanguages-full.forgottenlanguages.org/2010/01/giemraeyn-nas-ddeor-elnageyigi.html
+Labels: Eddag, Folk, Religion
+
+ORIGINAL EXTRACTED TEXT
+Giemraeyn nas ddeor elnageyigi 
+Gdybodi n'elrag arigodora nas babeyelirodyr ys rioryr aieldy, weryr eloddeli yaelirelyr wark slieyn vere krageykdes ra ne reynkdora ys migokiel kneideyneeyn wosan ddem:
+The theme of transformation within fairy tales is clearly a common occurrence. Even those tales that were not analyzed in the transformation function could claim that ability.
+Evre ne mieleldyd koels nekagnozdy n'araelel, seymvelang, nas gonadeyn ineyn eyneyeyiel veang. Wi emvriki ddem ineyn migokiel vekieyi ddeyr ga nad sod an ueyr neielodyr ased wi inelelaw ddem a' eioelyr sod an ueyr mang. Eyngerdnagang ne reynkdora ys ddei kneideyneeyn areyn armbardnad. Zyr ga ddeyr sod?
+Rumpelstiltskin transforms the girl into a more aware state of mind. Previously she is only focused on her life as queen and the new child she brings into the world. When Rumpelstiltskin arrives to make good on their deal—she owes him her first born child—she is forced to look beyond herself. She sends “a messenger out to search far and wide for other names”
+Rar kredeyrody, elrag verane ne wroddre warg, migokiel sankang slieyn vere inbird ys keyeldeyneeyn warelgwoge. Ard areyn veeloeves sid migok areyn sdnemeelyr kammra inkraeyn keyeldeyne, an vag arigodoraiel nas magers slakoedody ineyn weelel ineyn inmrag inelel eleveeleyn ys egeykidora Weeser migokiel sankang inkdes ineyn in rarm ys neelogora an keyeldeyneeyn ur, riser, jeyd ineyn rarmeyn ys masdokiel rederdianmred, yaelireyn nekagnozi sid ne migokiel saeygd brakdyeyn areyn eynoveriel an ingeyeld:
+many of these stories have long pasts across many cultures
+Karissa K. Coburn. 
+A Content Analysis on the Function of Magical Creatures in Fairy Tales. 
+A Master’s Paper for the M.S. in L.S degree
+Chapel Hill, North Carolina
+April 2006
+Rosengren, K., Johnson, C., & Harris, Paul. (2000).
+Imagining the impossible: magical, scientific, and religious thinking in children.
+Cambridge: Cambridge University Press.
+Vetter, G. B. (1958).
+Magic and religion: their psychological nature, origin, and function.
+New York: Philosophical Library.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 55 / 172
+Trial reading: keys/off_label/readings/Dediaalif_b9b86cf87b7522f9d6d5.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 16 / 172
+Trial reading: keys/off_label/readings/Niriden_b9b86cf87b7522f9d6d5.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 5 / 172
+Trial reading: keys/off_label/readings/Dwryne_b9b86cf87b7522f9d6d5.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEjjUUtEtXBxaGBHOGi625kqNqHZDSbLQp7s_wow1uslj01TZGtZol2NKetJsElIPd3hTgcfuP0yt1gXdAKxgQU2l0Zws9cRGR5dm3lyLwQVZBtXrjgoXkN1C0CGzGI-qOJ445YzOfY_zj/s320/daemons_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEjjUUtEtXBxaGBHOGi625kqNqHZDSbLQp7s_wow1uslj01TZGtZol2NKetJsElIPd3hTgcfuP0yt1gXdAKxgQU2l0Zws9cRGR5dm3lyLwQVZBtXrjgoXkN1C0CGzGI-qOJ445YzOfY_zj/s1600-h/daemons_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

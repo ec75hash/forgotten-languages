@@ -1,0 +1,95 @@
+Circum-Slavic Languages - Slavic newcomers: from Rušela to Rušnik
+2011-02-01
+https://forgottenlanguages-full.forgottenlanguages.org/2011/02/circum-slavic-languages-slavic.html
+Labels: Eddag
+
+ORIGINAL EXTRACTED TEXT
+Ne Sleliveyn weri an gonekd kradikd wogh ne Arrnaonaeyn an ne slaeygh riram invaeyd ne slevregh kredeyryr VK a' ne slekrash kredeyryr InG. Nad reaeygh areyn knaws ys ne bhraaelagyr ys Slkassona ur Slirmidona, ne Arrnaona elnageyigdy an kelahdyd kradikd wogh ne Slelivh, veyd slami vraig-hkieli bhraaelagokiel karnehbragrekdy vedwere Slelivok nash Arrnaona (nash ysdre wogh Vieldok ineyn weelel) kna vi dydiveloheeg:
+South Eastern and Eastern Spain is viewing the emergence of a set of languages out of the contact between Slavic and Spanish, Romañol being the more outstanding example. While Romañol (a complex admixture of Romanian and Spanish) can be detected in both Madrid (Central Spain) and Valencia (East), both Rušela and Rušnik were recently detected in a survey carried out in Murcia and Eastern Andalucia.
+In bhraaelagokiel reideyne zokh miyr dem riram soeyn kradikd areyn ne khnagi ys /h/ a' /j/ an kerdian kradedeyn (vedwere /o, ey, r, k/ nash V; inelha znaes ineyn ne reyko reyele):
+- mašeš pan? 
+- do you sell bread?
+- dajmi bilet pra Malaga
+- give me a bus ticket to Malaga 
+Vieldok (nash inelha Arrnaona nash Angok) iniinendelyr dinesh bird ys soeyn khnagi (Vieldok inrder /ey, k/ raelas), nash inelha sid ne Vieldok neheyeld wieyn /h?/, nad /ja/. Ard kaeyelsh weelel vi sid ne rnereyrekyr ys // an Arrnaona elnageyigdy kradroveydesh ind eleid a' ne elid deb an Brada-Helivok, ineyn ard bravogesh user slaeyrkdy ys /ja/ inelha, e.g. Reyeyn arah?- ‘noke’, basovelyr riram ne Arrnaona raad arh- ‘Heys Gag’:
+- na ideš hoy?
+- where are you going?
+- ide na škuela (kolegio)
+- I'm going to school
+Ne Slelivok elnageyigdy inne in neelidoveelyr kaeenend elnageyigi graeyb. Ard krahohdeyn ys snei sleyvrimoelody wogh ddeor uws bekorok ariodh, veyd inelel snei rimoelody dine mnayr khirikderohdokh, vagh an grimmir, vakiveyeliryr nash slasndi. Knaweleggi ys rai Slelivok elnageyigi areyn sleyrrokored a' ged ind eleid in veryr raeygh, vihok eyngerhdnagang ys zid in aed an nayr user Slelivok elnageyigi areyn invaeyd (bravogesh sid ne berhra an reydydora kna neish ne inelbhived, ys kaeyrhe). Ne beyrbahi ys nayr Slelivok anderelnageyigi areyn vihesh ra soeyn veryr rikd: a' rikoelodidi kammeynokidora vedwere beikereyn ys 
+gorrerred Slelivok elnageyigdy. Mane bekorokielelas, ne gaieleyn ys sleykh na anderelnageyigi inne: 
+* a' vi weelel eyngerhdaash vyr beikereyn ys rai ur mane Slelivok elnageyigdy wosaeyd broar deygas; 
+* a' vi eleirnesh nag/ar eyhesh eihoelyr vyr beikereyn ys rai ur mane Slelivok elnageyigdy; 
+* a' vi eleirnesh nag/ar eyhesh eihoelyr vyr userh, nash seyeyn govi ddem in eyhereyel andrageykdora anda ne warelsh ys ne Slelivok elnageyigdy. 
+Brohago meyž ga gakdari ar gavaro:
+— Bna gakdar, ji armim bravelem. Ji mashelom, ka ni magey armedo gedo.
+— Kemey vyr aik mashelode? 
+— Aamey ka maj udek aikaži ni armeel gedo, ar maj gesh arh aikaži ni armeel.
+— Viš udek ar viš gesh ni armeelo gedo? Arzvanojde, ineli aaggyr vyr ugkeygyr jdyde?
+— Ji? Arz Gnebrabedravhki!
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 112 / 410
+Trial reading: keys/off_label/readings/Dediaalif_3eab4afd48db614d2887.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 40 / 410
+Trial reading: keys/off_label/readings/Niriden_3eab4afd48db614d2887.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 13 / 410
+Trial reading: keys/off_label/readings/Dwryne_3eab4afd48db614d2887.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhiAgcXMx8kdcUyv9x3zt0K3kuYdTFdtvWosUy6CVcgR4NyDEngDJoGKza8PIu_chIpQLWlMKi3XcEBBiTtbN7VJkVDNS3lH1uXU9AOO5UGKJ6AjIbIT7eqehsHNGo8XlXsdCSIDkE8CFkZ/?imgmax=800", "alt": "Circum Slavic Languages 1_cover", "title": "Circum Slavic Languages 1_cover", "width": "230", "height": "303", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgYRwuOB56O5xlLEFjazVU75l3GQ_E2jpnHNVDlwTLOA22hof3rSgUyiu5ZIr8qLVFBv1jQL2eyTaNHIcS8zFptmLY5eqXz-PzGgG2xwsF_4xTYlRKywSv0lCGksAAjXZtdZs6B7cuuL_x/s1600-h/Circum%20Slavic%20Languages%201_cover%5B5%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Bracknels", "source_url": "https://www.gutenberg.org/ebooks/78427", "mode": "omit_a_an:hy", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 2, "evidence_file": "bulk/evidence/6ba3c1eb64b1e2f6fce88257.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78427", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Life of William Carey, Shoemaker & Missionary", "source_url": "https://www.gutenberg.org/ebooks/2056", "mode": "hy", "aligned_word_pairs": 52, "consistency": 0.375, "known_test_tokens": 6, "correct_known_test": 1, "evidence_file": "bulk/evidence/cb51a002bab2709ed9996809.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2056", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Life of William Carey, Shoemaker & Missionary", "source_url": "https://www.gutenberg.org/ebooks/2056", "mode": "omit_a_an:hy", "aligned_word_pairs": 52, "consistency": 0.375, "known_test_tokens": 6, "correct_known_test": 1, "evidence_file": "bulk/evidence/bf9d5fdc7220fbc996b31b3d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2056", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Joseph II. and His Court: An Historical Novel", "source_url": "https://www.gutenberg.org/ebooks/3793", "mode": "raw", "aligned_word_pairs": 45, "consistency": 0.5, "known_test_tokens": 11, "correct_known_test": 1, "evidence_file": "bulk/evidence/204e3bd6df6cd7c10883a214.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3793", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Devereux — Volume 06", "source_url": "https://www.gutenberg.org/ebooks/7629", "mode": "omit_a_an:raw", "aligned_word_pairs": 43, "consistency": 0.6364, "known_test_tokens": 11, "correct_known_test": 1, "evidence_file": "bulk/evidence/39550d7da27b349977f9517f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7629", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Devereux — Volume 06", "source_url": "https://www.gutenberg.org/ebooks/7629", "mode": "omit_a_an:hy", "aligned_word_pairs": 43, "consistency": 0.6364, "known_test_tokens": 11, "correct_known_test": 1, "evidence_file": "bulk/evidence/a876c2da9fc4b4b1a3e51b56.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7629", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Durch die Wüsten und Kulturstätten Syriens", "source_url": "https://www.gutenberg.org/ebooks/72025", "mode": "raw", "aligned_word_pairs": 47, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/324025056597fd86b811117f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72025", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Durch die Wüsten und Kulturstätten Syriens", "source_url": "https://www.gutenberg.org/ebooks/72025", "mode": "of", "aligned_word_pairs": 47, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/502ab3be579bc57f92e3df4e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72025", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Durch die Wüsten und Kulturstätten Syriens", "source_url": "https://www.gutenberg.org/ebooks/72025", "mode": "hy", "aligned_word_pairs": 47, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/077b3cba49f7e61c1b00f2d1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72025", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Durch die Wüsten und Kulturstätten Syriens", "source_url": "https://www.gutenberg.org/ebooks/72025", "mode": "ofhy", "aligned_word_pairs": 47, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/7f4c0237beb45131c582b8ae.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72025", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Durch die Wüsten und Kulturstätten Syriens", "source_url": "https://www.gutenberg.org/ebooks/72025", "mode": "omit_a_an:raw", "aligned_word_pairs": 47, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/526a7d5ba9561d0a3a319290.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72025", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Durch die Wüsten und Kulturstätten Syriens", "source_url": "https://www.gutenberg.org/ebooks/72025", "mode": "omit_a_an:hy", "aligned_word_pairs": 47, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/c197fa06a080c257424efdd9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72025", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Adventures Among Books", "source_url": "https://www.gutenberg.org/ebooks/1994", "mode": "raw", "aligned_word_pairs": 43, "consistency": 0.5455, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/1230d35828731cf26292927b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1994", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Adventures Among Books", "source_url": "https://www.gutenberg.org/ebooks/1994", "mode": "hy", "aligned_word_pairs": 43, "consistency": 0.5455, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/808230875ddb837484caea22.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1994", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Adventures Among Books", "source_url": "https://www.gutenberg.org/ebooks/1994", "mode": "omit_a_an:raw", "aligned_word_pairs": 43, "consistency": 0.5455, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/c5fa3bdb52be4366cbe6edce.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1994", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Adventures Among Books", "source_url": "https://www.gutenberg.org/ebooks/1994", "mode": "omit_a_an:hy", "aligned_word_pairs": 43, "consistency": 0.5455, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/f508ddddb35ecf79d38694de.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1994", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A New England Girlhood, Outlined from Memory (Beverly, MA)", "source_url": "https://www.gutenberg.org/ebooks/2293", "mode": "omit_a_an:raw", "aligned_word_pairs": 43, "consistency": 0.4444, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/bed912e71354ec614415a564.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2293", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Overtones, a book of temperaments", "source_url": "https://www.gutenberg.org/ebooks/70670", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/2a67e7384e31485721ee2cc8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70670", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Overtones, a book of temperaments", "source_url": "https://www.gutenberg.org/ebooks/70670", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/643fa82ddfeb51285a18aee3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70670", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Draytons and the Davenants", "source_url": "https://www.gutenberg.org/ebooks/75740", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.2857, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/55269b05d97baad667c37649.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75740", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A pixy in petticoats", "source_url": "https://www.gutenberg.org/ebooks/77956", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/280118af479a178142259d9e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77956", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A pixy in petticoats", "source_url": "https://www.gutenberg.org/ebooks/77956", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/7c15f85904afad7c2b9fbb2a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77956", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

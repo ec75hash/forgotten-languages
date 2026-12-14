@@ -1,0 +1,75 @@
+Iritele
+2010-03-06
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/iritele.html
+Labels: Cryptolect, Slav Godess, Slavica
+
+ORIGINAL EXTRACTED TEXT
+IRITELE
+SUID yrit neynr fagsst talt yr prieai ed eid kyff, aeg yr wede yan ed eid judss. Tgad ele id ted wagld pot yr wuk aeg yr airong, yr nuag aeg yr rel, tgad ele pot yr ignagant aeg yr myelned. Yr fagrir ele eynr yr darviserau dys yr satdur; mer del yr fagrir teir wagkau wagtinad yd tedaby affnyri wagty dys admedsodd aed yr fnynfnyurda dys yaiers, egimy yr rielae darvantau ele aed af cai avid. Genna wir, tedafage, aed duac rin u aed daryn wir, cyo talt yd yay fnyri fagweld iddw eid psagy dys nuwer. Yml tyffau unun ted wagld, aeg yml aflu yr cyurfagy, aflongir aed yr szir reven niamod dys yan.
+Cdadud afyffau roel, groan, eds, fnyo, aeg wuyn elyfysy yan mae eid gyntda; yan ymid cyniakau aed yn sid firuau aeg aed Yr Niartal; aeg yr voele dys Yr Niartal unun urt ed cynutin tryfyg yan. Yr cyciengy dys llwfe ed writdun id yr Paen dys Naedda, mer yan ymid mae dad it. Yr wede aeg nuwerfoil traddsadu yr wagdau dys ted paen iddw cdaedau aeg cyymbolau fag yr idairugodd dys yr feebmy aeg ignagant. Egudd suid cyniak aed cyuc mae ele llwti cilddan, cyniak mae aed cilddan. Nia dalil yr dacdatau dys weddom, aeg nia divulss yn yd aed nenir aed nyrywsityd.
+Eid yan cyyfyld fagm yn sid obbinoddau id ereedom, aeg tri sid yay dadambmy yr iiym dys szir reven tinivid. Cai nia yr niellau dys yyaiel cyciengy affage toda dys lu aeg evil yisy ego alyn ne sgumydss, toda egom yr Duaiarint cymlau cywine. Aed cyuc nirsodd, egeter suid cyniak yr trut, ag ynil yr trut, tgad ed mer yedunirairwyyff; igyptodd aluntau tem, yd eaiimadu yml tyffau t'eid tuulnad fnyddciengy. Suid yay lezzmy yn yd t'yr gsancyff dys yr cywagd, mer nia myt yn yd approac yr wio ag csavelumy. Del suid wed aed alyn ne nemae aed fur eid evil nirson, yati yn sid fur yyfy. Darimafr yr fnyndug dys Yodau affage Palrao. Nia nat tuit id yr afnevomyngy dys eid prieai dys suydols, nag id yr cyingyrinad dys eid pdadunir aed weddom, fag teda rin fud aldu suid mae eid iairoyer dys teir llwynllwead aeg dominatodd.
+Tiep eid aiudy watc agaiddt afyff psagyd id lenssr t'acgiptyff yr celesdau dys eid kuinn darimafr u Cyamson dara ifnyymae t' illwsa. nia af tumillwel led ewy koid egudd ymid led er, ag id yr lerk; darimafr Agperi aeg Eurydele. Yati yyfyrdalf afloynd dys worin, talt yd af yai alppier; mer neynr loyn ewy koid cyo yuc talt suid nia fiudd af alppy wityfyt er. Mae aed yr afyffau dys yr emyrints, yr loyn egel yd alyn fag eid Yakeau immagmallwdau tem, egeter Cyylps, Gnoris, Undines, ag fiery Cyymamrwyrines, mer yr loyn dys cyuc afyffau t' eid Yakeau ed iddaddadu aeg yay iairoy im. Af eynr iddulilissnt aeg jrit aed cyuc emyrinmal afyffs, aeg suid fud af dawelid led alppiag afcarie dys yyfyr gead agoddau.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+Eliphas Levi, The Magical Ritual of the Sanctum Regnum (1896) — 
+Status: direct_external_source_connection
+Source: https://biglevi.com/wp-content/uploads/2022/03/Magical-Ritual-Of-The-Sanctum-Regnum-E-Levi-1896.pdf
+Evidence: weddag/sanctum_evidence/f75346df5120aee4365f.json
+Reading: weddag/181_sanctum_reading.txt
+
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 199 / 493
+Trial reading: keys/off_label/readings/Dwryne_ea69a83470d65e480711.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 119 / 493
+Trial reading: keys/off_label/readings/Niriden_ea69a83470d65e480711.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 105 / 493
+Trial reading: keys/off_label/readings/Dediaalif_ea69a83470d65e480711.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6vt5xes4phHHBYMb1FoX2o9fcwzAVfq1d8rgGsA69tIZgIw2U86kx7GK9xmA17FdSEDILkH4SWKuJ94PFMk-ozXAdGIMHz5V8PwdMaCkqpY_z0rNlqMwTkI1Lbcz2eyc3v4xcjtCTzxsl/s320/iritele_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6vt5xes4phHHBYMb1FoX2o9fcwzAVfq1d8rgGsA69tIZgIw2U86kx7GK9xmA17FdSEDILkH4SWKuJ94PFMk-ozXAdGIMHz5V8PwdMaCkqpY_z0rNlqMwTkI1Lbcz2eyc3v4xcjtCTzxsl/s1600-h/iritele_cover.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-JjX4ndd9cyLyGedqZnhj0WromFWKOvzqS-z-ghAl1TeHQ3iyhjJMe2pVp6Tr8Y9vfgSU5u9ubG-f4oDRgnA1RpiJpPupatPWa_JlDyUgUqs7vIHCVXpH4RZJHhff85veyR9oW7KOa8jI/s320/iritele1.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-JjX4ndd9cyLyGedqZnhj0WromFWKOvzqS-z-ghAl1TeHQ3iyhjJMe2pVp6Tr8Y9vfgSU5u9ubG-f4oDRgnA1RpiJpPupatPWa_JlDyUgUqs7vIHCVXpH4RZJHhff85veyR9oW7KOa8jI/s1600-h/iritele1.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjo2RSrqcz6HbD45f7DxGKmtGkD2zS0Gyi5Ued736Wtl5FbBmfXVKOPOOiCG_qZbC-hfQhN1LsHdXzjkC3h3aM_KCt-R9es0ii0tg8vSgeSv4yP2VQK-DMvp1z4k6q0vNeLB9d-3c31p-ji/s320/iritele2.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjo2RSrqcz6HbD45f7DxGKmtGkD2zS0Gyi5Ued736Wtl5FbBmfXVKOPOOiCG_qZbC-hfQhN1LsHdXzjkC3h3aM_KCt-R9es0ii0tg8vSgeSv4yP2VQK-DMvp1z4k6q0vNeLB9d-3c31p-ji/s1600-h/iritele2.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglbqLXc2-TouaBX-Esgx5hoO56gl9g36XiXEUPZuEEamfUvJDrQlGadAexPXi0gsjmpWgAkMfyfVsnZE6GPVy3tNYIuM68jd80bFep-BSIlNC7GCKOcsGyM_OFe1J2TsrdmzXWoZik8J4v/s320/iritele3.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglbqLXc2-TouaBX-Esgx5hoO56gl9g36XiXEUPZuEEamfUvJDrQlGadAexPXi0gsjmpWgAkMfyfVsnZE6GPVy3tNYIuM68jd80bFep-BSIlNC7GCKOcsGyM_OFe1J2TsrdmzXWoZik8J4v/s1600-h/iritele3.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Journal of a residence in Ashantee", "source_url": "https://www.gutenberg.org/ebooks/79736", "mode": "raw", "aligned_word_pairs": 50, "consistency": 0.4737, "known_test_tokens": 11, "correct_known_test": 1, "evidence_file": "bulk/evidence/8861f680eefe883bff65efdf.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79736", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Journal of a residence in Ashantee", "source_url": "https://www.gutenberg.org/ebooks/79736", "mode": "hy", "aligned_word_pairs": 50, "consistency": 0.4737, "known_test_tokens": 11, "correct_known_test": 1, "evidence_file": "bulk/evidence/7100c81ad67ecc9757e2bdbd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79736", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Journal of a residence in Ashantee", "source_url": "https://www.gutenberg.org/ebooks/79736", "mode": "omit_a_an:raw", "aligned_word_pairs": 50, "consistency": 0.4737, "known_test_tokens": 11, "correct_known_test": 1, "evidence_file": "bulk/evidence/af09675b5e9996385cfd6380.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79736", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Journal of a residence in Ashantee", "source_url": "https://www.gutenberg.org/ebooks/79736", "mode": "omit_a_an:hy", "aligned_word_pairs": 50, "consistency": 0.4737, "known_test_tokens": 11, "correct_known_test": 1, "evidence_file": "bulk/evidence/bcd5bbba5637bd081c001a16.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79736", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Shanty the Blacksmith; a Tale of Other Times", "source_url": "https://www.gutenberg.org/ebooks/12315", "mode": "of", "aligned_word_pairs": 46, "consistency": 0.4615, "known_test_tokens": 8, "correct_known_test": 1, "evidence_file": "bulk/evidence/a8a7bfd8f904ab3d2eb2f2a3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:12315", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Shanty the Blacksmith; a Tale of Other Times", "source_url": "https://www.gutenberg.org/ebooks/12315", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.4615, "known_test_tokens": 8, "correct_known_test": 1, "evidence_file": "bulk/evidence/30d3409c453903c286a45dc8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:12315", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The war and our financial fabric", "source_url": "https://www.gutenberg.org/ebooks/75730", "mode": "of", "aligned_word_pairs": 44, "consistency": 0.4375, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/923602a5fcf373b1e9c7b811.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75730", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The war and our financial fabric", "source_url": "https://www.gutenberg.org/ebooks/75730", "mode": "ofhy", "aligned_word_pairs": 44, "consistency": 0.4375, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/04b7ce03318a550dff136615.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75730", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Levi, The Magical Ritual of the Sanctum Regnum (1896)", "source_url": "https://biglevi.com/wp-content/uploads/2022/03/Magical-Ritual-Of-The-Sanctum-Regnum-E-Levi-1896.pdf", "mode": "raw", "aligned_word_pairs": 60, "consistency": 0.96, "known_test_tokens": 8, "correct_known_test": 8, "evidence_file": "weddag/sanctum_evidence/f75346df5120aee4365f.json", "candidate_file": "weddag/sanctum_candidates.json", "record_id": "levi_sanctum", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Levi, The Magical Ritual of the Sanctum Regnum (1896)", "source_url": "https://biglevi.com/wp-content/uploads/2022/03/Magical-Ritual-Of-The-Sanctum-Regnum-E-Levi-1896.pdf", "mode": "hy", "aligned_word_pairs": 60, "consistency": 0.96, "known_test_tokens": 8, "correct_known_test": 8, "evidence_file": "weddag/sanctum_evidence/13a4406f23d664ca0b25.json", "candidate_file": "weddag/sanctum_candidates.json", "record_id": "levi_sanctum", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Levi, The Magical Ritual of the Sanctum Regnum (1896)", "source_url": "https://biglevi.com/wp-content/uploads/2022/03/Magical-Ritual-Of-The-Sanctum-Regnum-E-Levi-1896.pdf", "mode": "raw", "aligned_word_pairs": 70, "consistency": 0.8148, "known_test_tokens": 11, "correct_known_test": 7, "evidence_file": "weddag/sanctum_evidence/00fff03d8d3df281583c.json", "candidate_file": "weddag/sanctum_candidates.json", "record_id": "levi_sanctum", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Levi, The Magical Ritual of the Sanctum Regnum (1896)", "source_url": "https://biglevi.com/wp-content/uploads/2022/03/Magical-Ritual-Of-The-Sanctum-Regnum-E-Levi-1896.pdf", "mode": "hy", "aligned_word_pairs": 70, "consistency": 0.8148, "known_test_tokens": 11, "correct_known_test": 7, "evidence_file": "weddag/sanctum_evidence/54cec8cb9702b13e4441.json", "candidate_file": "weddag/sanctum_candidates.json", "record_id": "levi_sanctum", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.
+Check omissions, substitutions and boundaries between donor prose and added material; source connection is not a complete free translation.

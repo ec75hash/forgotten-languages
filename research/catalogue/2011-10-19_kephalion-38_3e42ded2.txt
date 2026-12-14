@@ -1,0 +1,84 @@
+Kephalion 38
+2011-10-19
+https://forgottenlanguages-full.forgottenlanguages.org/2011/10/kephalion-38.html
+Labels: Dediaalif
+
+ORIGINAL EXTRACTED TEXT
+Feah nuylin fele'aiah yudu'ain feah haelodiryr wuilis
+Dweyinah wil inhkeyn feah feilin Mnao gwileityl feah nuylin mang: 
+Fatiylis hiosh feah nuylin fele'aiah dareitil wufith yudu'ain gwuleisish dweyinah rureim'ai yudu'ain sinim aaa areyn dweyinah laishil yudu'ain nith gageyn inne gwusuitim hom, yudu'ain saitth sinim redereyn feah gwuitis shuish'ai feah riahil sinim vangeyn feah tish wuilis gwusuitim tait ta'ai'ai kaeynheleyn (as ta'ai'ai helebeldyeyn geyirgona hraeyn shuish'ai elovang aynisyl gwidiahin faisyl kish shirailit feah kahmaeyn areyn mige) yudu'ain sinim anherdeyn shein ta'ai'ai andelelekdeyiel qeyielodody sekaishim feah ta'ai'ai elomveyn shuish'ai tait vagas. 
+Kadait'ai areyn sinim naw? 
+Feah tish wuilis hdnageyn khianesh gwidiahin feah vagas! 
+Yudu'ain gwailil sinim areyn gwidiahin vragige, 
+Gwefithim dwuyaahish dwithyl gemraok neveleloraeyn kithah gwidiahin hom. 
+Hekrag, Gwefithim inhk, tudwitth sinim areyn dweyinah dwinaitin gag, eynkhnagang yudu'ain armmeiheyrivele, 
+dwithyl kaeyelsh sinim wufith yudu'ain gwuleisish aynuthim gwidiahin feah beddandyeyn shuish'ai feah vagas? 
+Sorg, wakeitit me, dwithyl areyn dweyinah kukuthim nain feah mang, yudu'ain dwithyl areyn sinim tugwaylim kiahin feah geroelemred shuish'ai feah vagas? 
+Raeyrs, tudwitth feah nuylin fele'aiah shohdeyn gwidiahin hiandh, daitit kna'd faseim dwuyaahish tait elokredyeyn fakainis sinim arh? 
+Gwefithim yewiyl asaey, sha'aim fatiylis gwuleisish berheyihovi yudu'ain wakeitit sakuilis fish Gwefithim dwait asaey? 
+Rors, wakeitit sakuilis gwileityl aynain mohhora. 
+Elaak, nudais arhn'd dwadaitish widath me. 
+Gwidiahin yirilil yikait tikeimyl ubbneheyn yudu'ain berhekeydi asaey. 
+Mnao ysrereyn tait wil dweyinah vohora: 
+Feah aynita'ai nevelidora 
+Gwefithim shuayne'ait eynveoelesh yudu'ain gekelinesh widath feah kheyrkh. Gwidiahin aynain bnehreki 
+Gwefithim gekeline yirilil nevelidora inelrae. 
+Feah wil inhkh: 
+Tithit fatiylis eynveoeleg, fatiylis gosh dwuit gwidiahin setein bnehreki dwilit Gwefithim aynisit widath aynuluishis gwileityl feah nuylin mang.
+Fish areyn feah nuylin mang?
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Dediaalif; known tokens 203 / 262
+Provenance: keys/Dediaalif/readings.json
+Reading file: keys/Dediaalif/2011_10_kephalion-38_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+No nonzero off-label trial reading recorded.
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 5,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHQPEL36EjypKDjC2M4RKeKRkqWYhOREInMJERkJYJ7JrpRKWvd4DTTNMJcqQW5z9a4xGDvtLSHBcyiOsQLY3XAn9wnfGSp9X6LZn8Acpf5n6aGr0R5TyN_FBxr9ZFt8wKmJZggU2Q_jI/?imgmax=800", "alt": "Kephalion-38-1-to-20-lig", "title": "Kephalion-38-1-to-20-lig", "width": "395", "height": "524", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIw-8eFCboYcOWW69TOs2M_Hyxrh3NoNip_uRxp4ydXsb3seUrTzQXmk0waxF_VYCQVdDuItHiy-jdgu32dXDczj1HZgMfDhSbf45g00MiTYcBS4zKAs6Hyri2flpV-uR8JAc3CndQ2Kw/?imgmax=800", "alt": "Kephalion-38-20-to-final-lig", "title": "Kephalion-38-20-to-final-lig", "width": "394", "height": "525", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLKCl7TnsTOcMlaM29VvdBztD7JwmcvBa9bbU8kUHKVQbcdqfSALHY2uB8L2LRqAC2QrQBO1pGhKTqKBGNTMJqhu4AC3Agdp2RjKLjFZ_4Y3xIR7oHcHMiaAqPQ85W0C9A_znHXzWPoyY/?imgmax=800", "alt": "kephalion-prietus", "title": "kephalion-prietus", "width": "242", "height": "188", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3Jz0Fc8SwiLT_Q6maLgem3bom0hNoL01dJlTkm1igF4ByWHhvDN5RT0h4qJzPizw-dAuF_5SOnqCGaMjV2aMPk_lNKSU73KW5_ceUd2N3cmL-t8TOUBvPRmpoJdSuxaYoVH4xQaWsnd0/?imgmax=800", "alt": "Kephalion-38-hebrew-fig1", "title": "Kephalion-38-hebrew-fig1", "width": "396", "height": "528", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgma8pNAFq3AuYkVemKim-WCMcS6YMTDZ2G-_J2O4m9oH-7rjT4NKCEWXRHiI_fWOTYfu6rdLCqUIrTY8Cy8uQnDPWuTnXHdPjZgg92aRicFiasWIShAaXpefhdGUnm4xefGhyphenhyphenfBuSfK3o/?imgmax=800", "alt": "Kephalion-38-hebrew-fig2", "title": "Kephalion-38-hebrew-fig2", "width": "399", "height": "530", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+{"status": "unverified_source_or_bibliographic_lead", "provenance_file": "keys/key_only_source_leads.json", "original_record": {"postURL": "https://forgottenlanguages-full.forgottenlanguages.org/2011/10/kephalion-38.html", "title": "Kephalion 38", "donor_family": "Manichaean Kephalaia, chapter 38 / Light Mind material", "readingspath": "keys/Dediaalif/2011_10_kephalion-38_reading.txt", "status": "key_only_source_section_lead", "note": "Key trained only on The Kybalion reads the Light Mind/old man exchange. Published scholarship confirms this theme in Kephalaion 38, but the exact English donor edition has not been aligned.", "supporting_source": "https://hts.org.za/index.php/HTS/article/view/1922/3416"}}
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Miscellanies Upon Various Subjects", "source_url": "https://www.gutenberg.org/ebooks/4254", "mode": "of", "aligned_word_pairs": 59, "consistency": 0.4286, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/9b53de6e9acb81b5b65fbcfa.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4254", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Miscellanies Upon Various Subjects", "source_url": "https://www.gutenberg.org/ebooks/4254", "mode": "ofhy", "aligned_word_pairs": 59, "consistency": 0.4286, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/c4af2ba8f86f87951f098ebb.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4254", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Problems in American Democracy", "source_url": "https://www.gutenberg.org/ebooks/6460", "mode": "raw", "aligned_word_pairs": 45, "consistency": 0.4667, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/9888b268f892a13c9649bacf.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6460", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Problems in American Democracy", "source_url": "https://www.gutenberg.org/ebooks/6460", "mode": "omit_a_an:raw", "aligned_word_pairs": 45, "consistency": 0.4667, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/e9238a36442f7c87e5114748.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6460", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Nowadays Girls in the Adirondacks", "source_url": "https://www.gutenberg.org/ebooks/76084", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/64eb1f177ead72506e14665b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76084", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Nowadays Girls in the Adirondacks", "source_url": "https://www.gutenberg.org/ebooks/76084", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/69269d23214a2def2a0f4935.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76084", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Piccadilly Jim", "source_url": "https://www.gutenberg.org/ebooks/2005", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/00c5a392cf14ea8407d13e8e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2005", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Piccadilly Jim", "source_url": "https://www.gutenberg.org/ebooks/2005", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/4f0bf831523b19694b03b819.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2005", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The King James Version of the Bible", "source_url": "https://www.gutenberg.org/ebooks/10", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4706, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/7edaded2458d9e9a3b07e85c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The King James Version of the Bible", "source_url": "https://www.gutenberg.org/ebooks/10", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4706, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/a8afb73f8d9abd39bcc3740f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The King James Bible", "source_url": "https://www.gutenberg.org/ebooks/10900", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4706, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/4174ae3d467b6f09c26c7476.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10900", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The King James Bible", "source_url": "https://www.gutenberg.org/ebooks/10900", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4706, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/2064d2ce3623369791cf0894.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10900", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Kephalion 38", "source_url": null, "mode": null, "aligned_word_pairs": null, "consistency": null, "known_test_tokens": null, "correct_known_test": null, "evidence_file": null, "candidate_file": "keys/new_source_phrase_candidates.json", "record_id": null, "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Kephalion 38", "source_url": null, "mode": null, "aligned_word_pairs": null, "consistency": null, "known_test_tokens": null, "correct_known_test": null, "evidence_file": null, "candidate_file": "keys/new_source_phrase_candidates.json", "record_id": null, "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

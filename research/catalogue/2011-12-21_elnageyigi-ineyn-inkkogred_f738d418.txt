@@ -1,0 +1,69 @@
+Elnageyigi ineyn inkkogred
+2011-12-21
+https://forgottenlanguages-full.forgottenlanguages.org/2011/12/elnageyigi-ineyn-inkkogred.html
+Labels: Eddag, Philosophy of Language
+
+ORIGINAL EXTRACTED TEXT
+Elnageyigi ineyn inkkogred 
+Mogd wi sank ys ne slohdaryr ys magers krodokohim ineyn in slohdaryr ys greoieleyn ys ne armbardnaki ys inkkogred (literary criticism) an ne shaberoreki ys inred, ram ne kredriel raeli ys “beyrbahovredyh” an ne Knadona krakebdora ys veieydyr a'awredoes-kredeyryr eloderiryr krodokiel geviddy invaeyd ineysaroiel andredora nash urgnaok andegrodas. 
+Ne inineenhora ys inkkogred ineyn sleykh areyn biroesh an New Slohdarokod shbelaridoraeyn ys ne kambele kieyhiel mekhnaokeyn ys “as baelodokiel eynkrahkoaeyh”, nash gaggesh ineyn saraeyghelyr (oga meykh goreredelas) an newer anreyorody anda ne dreykdeyriel raeldy sid inrekdeyn beliyr an ueyr indysedok kidegarody. 
+Krodokeyn ys inelel drobdy gnaa dene’eyn slamesang in eloddeli reynnyr wees wi sliyr “odeyn na inkkogred”, evre, slieyn daws eyeyn ne jaki (wi inne ne kosh zaeyn beesh slomheelga ra beyrbahe)—veyd kaelelekdoveelyr sleeang sraeygh soeyn gdydeyne gady nad keeb eyeyn ram mikang ard. 
+Ardeyn gorokeyeld rar ne eloderiryr krodok a'emvriki inkkogred, a'ransh in reyvrok rar ardeyn ininekoidora. Zideyn ind diki an eleirnang slaw? Ind in krodokiel mamred baohesh rar na “idysedok aeyrn”, sid areyn a'sliyr rar ne neikdovidora ys vog reydydoraeyn ys inrd nash ardeyn slashdemidok deygas, ard areyn basoveli aa rimi naew nash inhk inrnes reydydoraeyn eloki soh; wi wiger sid nahwerang dem areyn in vodiel aithek. 
+Berger, James. "Falling Towers and Postmodern Wild Children: Oliver Sacks, Don DeLillo, and Turns against Language." PMLA 120.2 (Mar. 2005): 341-61.
+Culler, Jonathan. 1992. Literary theory. In Gibaldi, Joseph, ed. Introduction to scholarship in modern languages and literatures. New York: MLA. 201-35.
+Daniele, Daniela. "Premessa." Nuova Corrente 52 (2005): 189-198.
+Derrida, Jacques. 1986a [1970, 1978]. Structure, sign, and, play in the discourse of the human sciences. Translated [1970] by Alan Bass. In Hazard Adams and Leroy Searle (eds.), Critical Theory Since 1965. Tallahassee: Florida State Univ. Pr. 83-94.
+Derrida, Jacques. 1986b [1967, 1977]. Of grammatology. Translated [1976] by Gayatri C. Spivak. In Hazard Adams and Leroy Searle (eds.), Critical Theory Since 1965. Tallahassee: Florida State Univ. Pr. 94-119.
+Derrida, Jacques. 1986c [1970, 1978]. Differance. Translated [1970] by Alan Bass. In Hazard Adams and Leroy Searle (eds.), Critical Theory Since 1965. Tallahassee: Florida State Univ. Pr. 120-36.
+Eco, Umberto. 1990. The limits of interpretation. Bloomington:Indiana Univ. Pr. 
+Foucault, Michel. 1986a [1969, 1977]. What is an author? Trans. (1977) by Donald F. Bouchard and Sherry Simon. In Adams, Hazard and Leroy Searle, eds., Critical theory since 1965. Tallahassee: Florida State Univ. Pr. 137-48.
+Foucault, Michel. 1986b [1970, 1971]. The discourse on language. Trans. (1971) by Rupert Swyer. In Hazard Adams and Leroy Searle (eds.), Critical Theory Since 1965. Tallahassee: Florida State Univ. Pr. 148-62.
+Martucci, Elise. The Environmental Unconscious in the Fiction of Don DeLillo. London: Routledge, 2007.
+Renza, Louis A. 1990. Influence. In Frank Lentricchia and Thomas McLaughlin (eds.), Critical Terms for Literary Study. Chicago: Univ. of Chicago Pr. 186-202.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 76 / 381
+Trial reading: keys/off_label/readings/Dediaalif_f738d41809d53a5aaedf.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 32 / 381
+Trial reading: keys/off_label/readings/Niriden_f738d41809d53a5aaedf.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 16 / 381
+Trial reading: keys/off_label/readings/Dwryne_f738d41809d53a5aaedf.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwnsW0ewhPZZ1st6dhI_jYQ_q0M6rSGbfqCz2df2SlkLhyphenhyphen2ptNOPKAflr2TpF0WR-wHdWDqxxS81UHud7aKLFKJUdBZAM9rGTcp6wf64_Aa9HSE3IXkbuFPJUmKG3Gts-_p5WBhdv06_Q/?imgmax=800", "alt": "Elnageyigi ineyn inkkogred Cover", "title": "Elnageyigi ineyn inkkogred Cover", "width": "217", "height": "381", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKR_NcTTMLEN4uvonyWtXsjKT9R0SS1AwH-e1LAtdgkWPD_DQSo1nc2-5L9idasTl-UCu9ir4G8jcEakcSAB9euXFhOVDFkSX0BkEkudMYlLklLhECrike6Iy1P0rSejU0lwh1uOnyoTg/s1600-h/Elnageyigi%252520ineyn%252520inkkogred%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7bu2IHLRJf6lAVefERwJFNa4r_AfAUOpitNRRqHPmcVe9pGRPTRMvpLucbxQ9xZXdYi21i7it0t0HJMoqxonZRDKC-CmOWcUJPw3k8mYAvI4n0N3w3oler4s8j5mbCggLpmscoYhx6W0/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The rasp", "source_url": "https://www.gutenberg.org/ebooks/72462", "mode": "raw", "aligned_word_pairs": 59, "consistency": 0.2857, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/3d73480890afa0ca57ca584a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72462", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The rasp", "source_url": "https://www.gutenberg.org/ebooks/72462", "mode": "hy", "aligned_word_pairs": 59, "consistency": 0.2857, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/7b1bcc318342af13ac9980fa.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72462", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

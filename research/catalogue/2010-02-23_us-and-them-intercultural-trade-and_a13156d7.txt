@@ -1,0 +1,66 @@
+Us and Them: Intercultural trade and Sephardim
+2010-02-23
+https://forgottenlanguages-full.forgottenlanguages.org/2010/02/us-and-them-intercultural-trade-and.html
+Labels: Sephardim
+
+ORIGINAL EXTRACTED TEXT
+Olu lórt ladd s'liwérn urgann ekslòèenslí idda sòjíal akslípdénfrí, id s'Sewòrwèk ejìlùlèk ebadès ladd Amsdèrym raedd s'sòddendèend slíndìè yé sòjíalat id yldìelat akslípdèd raedd aeon yy yt ys lòdeganbat ulúue raedd s'earat liwérn nurlid.
+S'gyrwérs gwítgadn s'wítk id sòwòrwèm raedd Amsdèrym wíèng wès dilé yé lòrléablà. Tslis lòrléagwìbaty ys aiwéd ifeshi s'jìléiwéks iwéndity laedis s'ebadè sòwòrwèk lérgwènts wémsòlddes, leny ladd num yé issa lík (vaj lié) igwíèan, dèens-lìdiolìl, id lérgwèndilà-oèendèd yn slians. S'ejìlùlèk id sòjíal opmárdìlúdies sha s'sòwòrwèm raedd s'Amsdèrym ladd s'sòddendèend slíndìry lòésùslà s'yrént wèsyssóons derdeunwèng gzáganbabadion id s'wùrledion id leindèlìnslí laedis iwéndity raedd aeon líldi-yldìel nurlid:
+Sephardic identity was multi-layered and incorporated categories of local provenance, nation, language, migratory patterns, ethnicity, and religion.
+These observations would seem to point to the fact that Venetians and Jews operated in the same way, had a common language of communication, and were in constant contact, both on Venetian soil and abroad.
+The Jews of this Oriental Diaspora retained their distinct ethnic and religious identity, including their language and culture, until the destruction of their communities in the twentieth century.
+Us and Them: Inter-cultural Trade and Sephardim, 1595-1640
+Jessica Vance Roitman,
+1971 - 321 l. am PDF.
+Kardasis, V., Diaspora Merchants in the Black Sea: The Greeks in Southern Russia, 1775-1861,
+Klein, P.W., De zeventiende eeuw, in J.H. Stuijvenberg, ed., De economische Geschiedenis van Nederland, (Groningen: Wolters-Noordhoff, 1977)
+Metzger, Thérèse, Les manuscripts hébreux copies et décorés à Lisbonne dans les dernières décennies du XVe siècle, (Paris: Fundação Calouste Gulbenkian and Centro cultural português, 1977)
+Pieterse, Wilhelmina Christina, Daniel Levi de Barrios als Geschiedschrijver van de Portugees-Israelietische Gemeente te Amsterdam in zijn "Triumpho del Govierno Popular", (Amsterdam; Scheltema & Holkema, 1968)
+Roth, Cecil, A History of the Marranos, (Philadelphia: Jewish Publication Society of America, 1932)
+Schappes, Morris U., A Documentary History of the Jews of the United States, 1654-1875, 3rd ed. (New York: Schocken, 1971)
+Wiznitzer, Arnold, The Number of Jews in Dutch Brazil (1630-1654), Jewish Social Studies, xvi, (1954) (Lanham, MD: Lexington Books, 2001)
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 18 / 215
+Trial reading: keys/off_label/readings/Dwryne_a13156d76aa39e590014.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 17 / 215
+Trial reading: keys/off_label/readings/Niriden_a13156d76aa39e590014.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 12 / 215
+Trial reading: keys/off_label/readings/Dediaalif_a13156d76aa39e590014.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-nfZl0hBK_O4Q1tDT5S7MkK_bPW_WYKv2jBgRC3qq4bldtOsGC2sUnoiqxv999E9r8PpOd9ByqqQYMjPpNabnIvgXVJ5vDZIvC3TudHOwPx979zM4JjfbqM1nzTEw2vucjz7zJnB3d6lP/s320/usandthem_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-nfZl0hBK_O4Q1tDT5S7MkK_bPW_WYKv2jBgRC3qq4bldtOsGC2sUnoiqxv999E9r8PpOd9ByqqQYMjPpNabnIvgXVJ5vDZIvC3TudHOwPx979zM4JjfbqM1nzTEw2vucjz7zJnB3d6lP/s1600-h/usandthem_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

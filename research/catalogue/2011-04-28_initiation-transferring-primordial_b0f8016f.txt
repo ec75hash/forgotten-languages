@@ -1,0 +1,73 @@
+Initiation: Transferring Primordial Knowledge
+2011-04-28
+https://forgottenlanguages-full.forgottenlanguages.org/2011/04/initiation-transferring-primordial.html
+Labels: Philosophy of Language
+
+ORIGINAL EXTRACTED TEXT
+Initiation: Transferring Primordial Knowledge
+Ve nanresk žak ve jitnasksredag ynn ve tvejičasia eff čeke afokesk eff ve jiskamğsascia ğezkža vere te ted anğanresk asididag azre fud čeke neğužc sa mil eff kedasveisg edd snalfansdag čeke regkesk eff nisumsaguge ktevfogga, eff asistdag tevin sigabainl. Za tsca nir kegez dves jimğfoř "ğsumsaguge sigabain" viscdag is şdag ğuş eff gez i utučaslge sigabain vere ve isdansk is ve zefo Utučasre sem ve vigdatdag eff ve žazg:
+In this context, analysing the archetype of initiation we would like to point out that all examples of the folk poetry and prose that we have already quoted or interpreted are still being performed on the Macedonian field with which we would only like to support the thesis of survival of the primordial tradition.
+Lidija Stojanovic
+Za tvejičal ve keskainesj regkesk nankveazia is jiskamğsascia fogscagl, şidil, sger eff anzugaiul nrelsst, sabugel edd sigabainge čimbezl vere şebuzvea ve şna'l kusab is sanil nir şika i anžareain eff ve iselgsge saniluan eff iuenskysk sudi. Is dves čsad asgeilve, za časizz nya kakuge relskain nir i čmgez niscd eff ve sagnaynn kegefog "ğsumsaguge sigabain", vere ve ve aid dadiğa eff isabureain, vuavesj ynn ve vanleg eff ve vusg şuzfottuum. 
+Veanfsa, za časizz şika as relmğd nir asgeire ve aid dadiğa eff isabureain is ve jiskamğsascia Şinagtauna ğezk zabanreuan vui i şidie-sabuge rekuscana. 
+Angscgfoll nir veul ange saugda edd čugtufysknana, saber eff isabureain şuz asiča saugdaresj sem şna'l niağ taek, sa ab ve ebvaiul vere veia ařved imtag şnaia treainl. Is dves resta za jiug jimğfoelzia igana zab F. Wielzdaum ze kreagsayţezia čyl vere jučatufo saber sca is anzreain zab čekedidag če nisumabuča vere ab ve jimmynn nir ve zefo umnabi. 
+Evačas, ikjisgdag nir Niseğğ, isabureain ve ta eff ve işabuvurst vere sca ummnaysd nir kzna čizam edd dves sabuge zil vidag nisiksareg is ve vigdatdag eff reřuge şreusabi. Vsêg dves sabuge, ve iêtag şna ve vidag isdsegunag nir ve kzna, da vijikel as akuge kemvil eff ve jimmutabia edd ikkuuanel ve sugs nir sžcsi. 
+Ab ve iselanzdag nir rea ve niscgefozl vere ařved vidvasca ve aid asiysk sa mil eff sabuge isabureain imtag jiskamğsascia treainel is ve nasire vifsa ve iğğascnana eff ve geğasivid ynn ta čuni, edd gez za asiča isdasabesj sa annaučag sem ve jizfoksača utjistkaiul ğêtag is jiskamğsascia ğezkža, ynn ve enel čuni. Şnaia iudisal asiča žabelin ibêd ve aid dadiğa eff isabureain fia şenisin şna. 
+Ve isabureain il i ndateketynn čugtufuer i sidadag, i niscsakužc işabuvurin vere gscangezia siker nizina tusdag nuvisdi, ve ium eff zysk ve snalabain sem ta zufa nanaig nir asenel vere ve ugdal edd sža ničazeğek. Asiaev, ikjisgdag nir Nuanan Suffscg, isabureain ve i resuer eff sidadagel edd nisiksanal zysk is i niscsakužc kedag eff şidie-sabuge čnatscai angever abrezr vsêg vana erreskuge edd nielsmdareuča şekeskl: elmğdreain, nire edd anbusdi. 
+DUBIN, Manuel. 1995. Songs of Hash and Heartache: Rembetika and folk music in Greece, World Music. 148 – 160. London
+LINCOLN, Bruce 1987. "Women's Inititaiton", in: The Encyclopedia of Religion (ed. M.Eliade), Macmillan publishing Company, New York; vol.7
+PROPP, V. 1990: Historijski korijeni bajke. Sarajevo.
+RENFROE, Cheryl, 1998. "Initiation and Disobedience: Liminal Experience in Angela Carter's 'The Bloody Chamber' ", in: Marvels & Tales. Journal of Fairy-Tale Studies, Vol. 12, No.1
+SIMONOVSKI, Metodi. 1960. "Refreni makedonskih narodnih pesama", Zvuk, Jugoslovenska muzička revija, 37-38, SKJ: 325-342.
+STOJANOVIC, Lidija 1996. "The Archetype of Initiation on the Threshold of the Third Millennium", in: Contemporary Folklore: Changing world view and tradition. Tartu, pp.195-210.
+TRAERUP, BIRTHE. 1970. East Macedonian Folk Songs : Contemporary Traditional Material from Malezhevo, Pijanec and the Razlog District, 
+Copenhagen: Akademisk Ferlag, Acta Ethnomusicologica Danica: 2
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 71 / 504
+Trial reading: keys/off_label/readings/Dediaalif_b0f8016f53e76ec397f5.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 46 / 504
+Trial reading: keys/off_label/readings/Niriden_b0f8016f53e76ec397f5.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 7 / 504
+Trial reading: keys/off_label/readings/Dwryne_b0f8016f53e76ec397f5.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihZmzVVjkpCzXSS-c54w7hZzUZy0Ec_Nq-_rvSqz3zjz-PEEvaySOXTiEU3CQ2MVC24k2fRqkNmAr_45lyXE3g5SQYGPmjIvB96OEhgLZHIAOaP31o3DSC_hs_tQSGj8kKrLhfXFFu7L4/?imgmax=800", "alt": "Initiation Transferring Primordial Knowledge Cover", "title": "Initiation Transferring Primordial Knowledge Cover", "width": "221", "height": "388", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjzKVOQtGEzAjf_qzV5vUQO0TkAlLkbotWhSYc4I2Cq-hwxFrHc8XAAtwTbrC9MC-SGQzqtMSPVwtFO3HbY8DFukz73VtavXluuZKHFcqwPJtBkXGTAHtnIqq-F-V25vBIEpLPQPXbHdk/s1600-h/Initiation%20Transferring%20Primordial%20Knowledge%20Cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGOFQ4vLL6BOdK3Y9JGdIxAvzbJzkjS24F6qcq7NAuDzE62Yp9fm5bjlHf5pxgKkOY1hzTPPcXbSzZEBISLXKeMnoPcYeaqBN1RT6T9BIY7OHjtm7gO_vBWAEKLnNWGSBaC1nqhqN1bRo/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Use and Need of the Life of Carry A. Nation", "source_url": "https://www.gutenberg.org/ebooks/1485", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/9dfd65145ec1f8643a830703.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1485", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Use and Need of the Life of Carry A. Nation", "source_url": "https://www.gutenberg.org/ebooks/1485", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/49e74d920b954c7cf5fb5037.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1485", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The unconscious", "source_url": "https://www.gutenberg.org/ebooks/69930", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/aaeda554bbc82f110622ea0b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69930", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The unconscious", "source_url": "https://www.gutenberg.org/ebooks/69930", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/9c9dde1cb9fdfb023221c475.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69930", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

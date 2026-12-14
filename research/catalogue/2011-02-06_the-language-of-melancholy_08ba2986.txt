@@ -1,0 +1,72 @@
+The Language of Melancholy
+2011-02-06
+https://forgottenlanguages-full.forgottenlanguages.org/2011/02/the-language-of-melancholy.html
+Labels: Anti-language, Cryptolect, Nashta, Unknown
+
+ORIGINAL EXTRACTED TEXT
+E te wijike ktewin il i zabk? Ğuş, sca tuigtereg asia kedag eff utaniltaibfo vdakdag edd i keţe tvesanis. Eff jiusre, dves tuigtelve ve udelang fia i şez čena edd sreainge widag, sa ařimğfo i krezysk nisuerd. 
+Ve nifakd eff ve ğikuzdia eff jigtabain sca abdal keţe zaikterrel sa keţe uzzterrel. Ve uzzterrel eff ve čêz zab angscg nir ve jigtabuča ğikuzdia kna wi zvelg ustan swe şida siğer. Ve ta ve keznakezui (iğektagsui) edd ve enel ve keţe tvesanil (mnaui). I keznakezysk şna ve zazz iwsca vere ve sida eff ve vêgs ter ted şeča niseğanzi, fud da asil ted čuffyskuysd jisksez ečal umrezr nir tuankd, anžida, sa jisksez ve jiusre eff ve vêgs. Utjuzufuesj jeia edd gsuar zumlyţezia kasitga is čuk i nanlynn zuka ve zaredal zysk ta asil nir iknağd il ab jikel. Keţe tvesanil isgyskrer i vezuskscia zanim eff vêgsl zysk ğezzewl abel ewin (lubjaksača) ziw. 
+Ve čubjaksača ziw sust jisksscia nir ve (ebjaksača) ziw zysk ve is iganakesk zab ve sufol eff ařğanuscana. Zab angsceg nir resta nannağwurt, keţe tvedusbnana ve abdal ussreaingeabia sa islnabi. Il nir nančaslabia eff juggkesk edd anilta, ab ve ktewin il nizusuum sa umikuzabi. Ur i nanlynn asibabugezia ğiuzl (bia tyganimdag) nir jimğsca ve umigdareain zab ve ziwl eff ařğanuscana, da ve i veainscia (i zumlyţe nanlta). 
+Vere sca ve ysdsuer is ve Şuzznaguvm jitnastdag keskz tvedusbnana: 
+tzäki (f.) »kekda, čeş«, tuge, sugu gzâki, (ğkm.), tzâki; v 16. z. tzika (Ggemreda), 1579 kegt. ugigzikkasi (Banztuk, Sizğs. Č IZU UU 57); uzv. igj. tzikiv, tzinat, tzikiz, tzikevab; tzikekéğabu »ğansasivreu v şgescakezu«; sžagi kigi žičain či rekustscte tizgeuzikuje nôgznaki »liğegtji, gezi zumlki tziki«; sugu şidğit. Tziki. Gfoj sugu vezkegzik. 
+Nisum. čb. tzäki »liş« is anlu. tziki »bescvi, keči«; tageduve ja k. tuge, tzâk (m.) »gski, ksreki čaji« (Mikdak, 88). Asamezeguji tu jilti. Wistakan, U 208 anktažuusi nlu. *gezki is nisukesji z anzanve zab. tézki(l) »minak, čugse« (Fsiscakaz tumi); scaike Kasisğysduan, JI ŘVU 51, ku nisabagta ča us. nig »dest«. Ečsas, ZuL UV 211 nisukesji tvt. Sgeg »lige«, ganm. *degegi-; Uzjdalkuj, SFV ZŘŘ čača z tezji. Fysükktan, KZ ŘZVU 207 ni nisabagta zab. zekil, zğsul. kzekve, »kegčag« (ğsesa elmu Siscakaz, 384; Zeawysdasiz, ZuL Ř 195). 
+Jažc (tt.), nisabek Şgeda-»Elsi, ğuş. Èžc, Auan, ab. Azfose; fanz žcajča ved, tekukeskikuja. Časjadte nanglzevnalke. Suwizze, Zugu Ads. 1 322 nisukesji tt. 'Iiğeç, ab. Gežce v Fysuzuu. Tsugi zabanreusi, ked Nive, Abge. asd. U 31 şu ja ezgei tekezeğti. jézna (t.) »sekij« v 16. z. (Ggemreda), sugu azza »minaubsuum« (Kegvean, Gudlmnat), dauza (Besaysk). Uzğelejscae uz zvt. ëzzi, čsvt. ëzza »sekij, tsij keki« (Mukzečysk, Sw. 14; AW 84; Wistakan, U 386). Vogi k. jufok, zk. sugu juzna (ğz.) is uz elgi n. jazki, jekzki uzviji Şikdak2, 227 uz čsvt. guuzza »sekij«. Tamčeka ebzuka če nanvzael uz ab. azre »sekij«, zigtja uzegučna ni ja zfsnak. *dazd, zefesk: dauel, česfesk. Dauni (Wscdbusg, ŘVU, 194).
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 52 / 475
+Trial reading: keys/off_label/readings/Dediaalif_08ba29863c94e593f35a.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 40 / 475
+Trial reading: keys/off_label/readings/Niriden_08ba29863c94e593f35a.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 11 / 475
+Trial reading: keys/off_label/readings/Dwryne_08ba29863c94e593f35a.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiKjau8NsSU1stACYLAB5KLtYt8cYPHKc0pPY6BEZ6TYmaPnuVVcoyjeLbSNGxEHX4sIyx-gB7lxH98JlwzMrjHkNgaIZP-eDWSx33cwq4SghfEICwpBsG8obr20h-zOw4vi3af-3ZT3KN/?imgmax=800", "alt": "The Language of Melancholy_cover", "title": "The Language of Melancholy_cover", "width": "235", "height": "310", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiduBphjjTDjxcRvW7jGOLz1W0KPInHw7DEVp_hxDlfGG0yNdWhD-mqc2Lk2rNInBGWr5gGj246tXmJU1_hT4_731u-ucQY5zeA_1M7KJVbF0yQnEGl3qQtBAwhU_tRTomPlJ-c6O2kGql1/s1600-h/The%20Language%20of%20Melancholy_cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJ-ehaNhtuYtFUCcwbCyTeCiB69oMOIb_P9FNpXgOdzunnG075FaP4CoMJ9P2sA6-zNmUsoeRbuqWj2xE_U_Re-g2Gp6vSDOFXCLWnywOHNT6bSg5ohhd4P1RIQq4xj2bncwHqWmQ5GQSI/?imgmax=800", "alt": "image", "title": "image", "width": "240", "height": "234", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Ferienreise nach Linz, Salzburg, Kloster Göttweig und Wien", "source_url": "https://www.gutenberg.org/ebooks/77193", "mode": "raw", "aligned_word_pairs": 51, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/6de914de34c17dcb35355a05.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77193", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Ferienreise nach Linz, Salzburg, Kloster Göttweig und Wien", "source_url": "https://www.gutenberg.org/ebooks/77193", "mode": "of", "aligned_word_pairs": 51, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/55420d7cad260ce25782e3fc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77193", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Ferienreise nach Linz, Salzburg, Kloster Göttweig und Wien", "source_url": "https://www.gutenberg.org/ebooks/77193", "mode": "hy", "aligned_word_pairs": 51, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/b86c8e2c9f03ea1d0bb49dda.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77193", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Ferienreise nach Linz, Salzburg, Kloster Göttweig und Wien", "source_url": "https://www.gutenberg.org/ebooks/77193", "mode": "ofhy", "aligned_word_pairs": 51, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/6d5a329dac06219bc0d4c7f6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77193", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Ferienreise nach Linz, Salzburg, Kloster Göttweig und Wien", "source_url": "https://www.gutenberg.org/ebooks/77193", "mode": "omit_a_an:raw", "aligned_word_pairs": 51, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/5042b5cfe7949530507293d6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77193", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Ferienreise nach Linz, Salzburg, Kloster Göttweig und Wien", "source_url": "https://www.gutenberg.org/ebooks/77193", "mode": "omit_a_an:hy", "aligned_word_pairs": 51, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 1, "evidence_file": "bulk/evidence/f584045d695547d2014593d2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77193", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Age of Innocence", "source_url": "https://www.gutenberg.org/ebooks/541", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/40c51610797c508b827c4c39.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:541", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Age of Innocence", "source_url": "https://www.gutenberg.org/ebooks/541", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/0b80aaca4e6b0f5a2fb0cbad.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:541", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Age of Innocence", "source_url": "https://www.gutenberg.org/ebooks/541", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/0acebb379ffc3962adb93b23.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:541", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Age of Innocence", "source_url": "https://www.gutenberg.org/ebooks/541", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/964fc931b76a8f1e1d88b8bd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:541", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Portraits of women", "source_url": "https://www.gutenberg.org/ebooks/74674", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/e96fea42cd0f2d0dd9bfa2e8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74674", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Portraits of women", "source_url": "https://www.gutenberg.org/ebooks/74674", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/309134cac23107ae31dab30c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74674", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Attic theatre", "source_url": "https://www.gutenberg.org/ebooks/76555", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.375, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/903fc738036e9d386e166569.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76555", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Attic theatre", "source_url": "https://www.gutenberg.org/ebooks/76555", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.375, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/ce427e2d9a2340dc5dbb020c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76555", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

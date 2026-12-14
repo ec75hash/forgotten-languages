@@ -1,0 +1,63 @@
+Word order and language change
+2010-02-13
+https://forgottenlanguages-full.forgottenlanguages.org/2010/02/word-order-and-language-change.html
+Labels: Philosophy of Language, Weddag
+
+ORIGINAL EXTRACTED TEXT
+It is a long-standing conjecture that core aspects of the phenomenon of language change are deeply rooted in the process of first language acquisition.
+Ted wagk eiddoptau yr wieff talt fag eid gyrmain sankeass L, at ewy nuint id tiri, yr dat dys nussibmy calnssau ed daireldud t'(1) ssnerym pronirtau dys grammel (id yr dadde talt yr yfytfnyri dys eid calnss yrit af eid nussibmy uman sankeass mae ifinmae t'pronirtau dys UG), aeg (2) tugagau goynrnyff yr progysau dys sankeass aceditodd, id nertelusar aceditodd airadugau talt yr myelner appllweau aed yr lema aed idug unirlyyff pronirtau dys llwnkeedtel cadugagau erom yr auditiyn/ssaiuym idnat e/se dagyiynau (visse, via neradigmatel opnusitoddau talt fiudd af dedgyrnmae id yr Primely Lema). Acfnyrdyffnad, genna eid goym dys ted wagk aed plage asnigau dys grammel aeg seyr aceditodd talt illwmit yr dat dys nussibmy calnssau aeg tedafage provii yn ym led eid firai abroimatodd dys eid teagy dys sankeass calnss. 
+In this work, I examine how the course of language change is shaped by the interaction of (i) universal properties of grammar that delimit the set of possible changes and (ii) mechanisms of the language acquisition device that may promote certain changes in case the relevant properties are underdetermined by the PLD.
+Genna eid truedm talt yr lema dat avaisabmy aed yr edserelym llwnkeedt ed ynry cymyml del ym fnymneda 'r led yr empirelym cyyfyrgyau avaisabmy aed llwnkeedtau wagkyff air llwvyff sankeassau. Tgad ele onnad eid daireldud numafr dys edserelym dafnyrdau, aeg ym nia alyn acgysau aed cyniatir judgrintau , ag ewy kisy dys negatiyn eviingy . Tri , ne yatdur u celefoil yum yati rie dys yr eviingy avaisabmy aed yn ym, ym aiic alyn aed tugy aed tug talt tgad ele yajag gapau aeg dedfnyntinuitau id yr edserelym dafnyrdau.
+Giynn yr aiadu dys yr empirelym eviingy, eid tiy eaiodd dys edserelym llwnkeedtelau ed u aed pridss yr gapau id yn ym sgumydss dys yr neai. Id ted wagk, alyn plagmae u fagmym approaceau aed sankeass aeg sankeass calnss fiudd elp yn ym aed (nertiymnad) fic id yr gapau myft t'yr edserelym eviingy via fagmusatyff pdacede ewymydau aeg, nussinad, daireltiyn fnyddtraintau air egat eid nussibmy calnss id eid uman sankeass fiudd af. 
+Word order and language change: on the interface between syntax and morphology
+Eric Fuss
+Johann-Wolfgang-Goethe Universität zu Frankfurt am Main
+2008
+404 bladsy - PDF
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 165 / 394
+Provenance: weddag/expanded_partial_readings.json
+[it] [is] a [long] [standing] [conjecture] [that] [core] [aspects] [of] [the] [phenomenon] [of] [language] [change] [are] [deeply] [rooted] a [the] [process] [of] [first] [language] [acquisition] this work [eiddoptau] the [wieff] that for a [gyrmain] language p at any point in [tiri] the set of [nussibmy] [calnssau] is [daireldud] [t] [1] [ssnerym] [pronirtau] of [grammel] in the [dadde] that the [yfytfnyri] of a [calnss] must be a [nussibmy] human language as [ifinmae] [t'pronirtau] of [ug] and [2] [tugagau] [goynrnyff] the [progysau] of language [aceditodd] in [nertelusar] [aceditodd] [airadugau] that the [myelner] [appllweau] to the [lema] to [idug] [unirlyyff] [pronirtau] of [llwnkeedtel] [cadugagau] from the [auditiyn] [ssaiuym] [idnat] [e] [se] [dagyiynau] [visse] [via] [neradigmatel] [opnusitoddau] that can be [dedgyrnmae] in the [primely] [lema] [acfnyrdyffnad] [genna] a [goym] of this work to [plage] [asnigau] of [grammel] and its [aceditodd] that [illwmit] the set of [nussibmy] [calnssau] and [tedafage] [provii] her we with a first [abroimatodd] of a [teagy] of language [calnss] a [this] [work] de [examine] [how] [the] [course] [of] [language] [change] [is] [shaped] [by] [the] [interaction] [of] de [universal] [properties] [of] [grammar] [that] [delimit] [the] [set] [of] [possible] [changes] [and] [ii] [mechanisms] [of] [the] [language] [acquisition] [device] [that] [may] [promote] [certain] [changes] a [case] [the] [relevant] [properties] [are] [underdetermined] [by] [the] [pld] [genna] a [truedm] that the [lema] set [avaisabmy] to the [edserelym] [llwnkeedt] is very small if we [fnymneda] [r] with the [empirelym] [cyyfyrgyau] [avaisabmy] to [llwnkeedtau] [wagkyff] on [llwvyff] languages there are only a [daireldud] [numafr] of [edserelym] [dafnyrdau] and we not have [acgysau] to [cyniatir] [judgrintau] or any [kisy] of negative [eviingy] thus no [yatdur] [u] [celefoil] [yum] [yati] use of the [eviingy] [avaisabmy] to her we we [aiic] have to [tugy] to [tug] that there are [yajag] [gapau] and [dedfnyntinuitau] in the [edserelym] [dafnyrdau] [giynn] the state of the [empirelym] [eviingy] a [tiy] [eaiodd] of [edserelym] [llwnkeedtelau] is [u] to [pridss] the [gapau] in her we [sgumydss] of the past in this work have [plagmae] [u] formal [approaceau] to language and language [calnss] can help her we to [nertiymnad] [fic] in the [gapau] [myft] [t'yr] [edserelym] [eviingy] [via] [fagmusatyff] [pdacede] [ewymydau] and possibly [daireltiyn] [fnyddtraintau] on [egat] a [nussibmy] [calnss] in a human language can be [word] [order] [and] [language] [change] [on] [the] [interface] [between] [syntax] [and] [morphology] [eric] [fuss] [johann] [wolfgang] [goethe] [universitat] [zu] [frankfurt] [am] [main] [2008] [404] [bladsy] [pdf]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 103 / 302
+Trial reading: keys/off_label/readings/Dwryne_bcc3dd4dfc2ad37a9f98.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 67 / 302
+Trial reading: keys/off_label/readings/Niriden_bcc3dd4dfc2ad37a9f98.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 65 / 302
+Trial reading: keys/off_label/readings/Dediaalif_bcc3dd4dfc2ad37a9f98.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZ0gsk8NqgqeDe38bjGIctQt6y1IU30PWNpPg_eLOnq70XVgXbGfgITXSMFgXcl9tGxzP09EBwwpANexRT38ZjcyThbe_YKwGzumkHXpdP8wOXXGCpTN29pb0Df9EJ7GbF9izSOtacNHa/s320/wordorder_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZ0gsk8NqgqeDe38bjGIctQt6y1IU30PWNpPg_eLOnq70XVgXbGfgITXSMFgXcl9tGxzP09EBwwpANexRT38ZjcyThbe_YKwGzumkHXpdP8wOXXGCpTN29pb0Df9EJ7GbF9izSOtacNHa/s1600-h/wordorder_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

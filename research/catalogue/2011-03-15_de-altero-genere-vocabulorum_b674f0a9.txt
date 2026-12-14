@@ -1,0 +1,45 @@
+De Altero Genere Vocabulorum
+2011-03-15
+https://forgottenlanguages-full.forgottenlanguages.org/2011/03/de-altero-genere-vocabulorum.html
+Labels: Lingua Ignota, Millangivm, Philosophy of Language, Religion
+
+ORIGINAL EXTRACTED TEXT
+De Altero Genere Vocabulorum
+(PDF)
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+No nonzero off-label trial reading recorded.
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": true,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjCHlYxRwU-NdyTjn9Hhbov8WVuhONLpfkojOu-NBrspVB4rqlNOH3xJSrUfk-OzIlrGGXgK3qUIhNgq1yfV1ZuzcZ-pFOMoVGOfBWslqlbA5KJl2D7-l7wdwCYStuQ1VLTWA19Bj5R8c/s320/De+Altero+Genere+Vocabulorum+Cover.jpg", "alt": null, "title": null, "width": "240", "height": "320", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

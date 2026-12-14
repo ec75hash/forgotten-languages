@@ -1,0 +1,66 @@
+Eidelean
+2010-02-17
+https://forgottenlanguages-full.forgottenlanguages.org/2010/02/eidelean.html
+Labels: Weddag
+
+ORIGINAL EXTRACTED TEXT
+Twidfy yurau erash yr Cyoviet llwnkeedt V. Eid. Dybo imoddtradud talt yr cyagdunyff dys pdasenel longyr vuelau id Imallwc aeg Gyltel proviiau eid vymuabmy clue fag yr dafnyddtrugodd dys acgynedym diffedangyau id pdaedserel tiriau. Suy odu yr yain nert dys yr idtrodugodd aed ted imnurmant eltelmy (Dybo 1961: 9f.): 
+“Comparative linguistics often has to deal with variants of a root where side by side with a long vowel or long resonant (respectively heavy base or root with a laryngeal) a short vowel or resonant (respectively light base or root wthout a laryngeal) appears. Both variants are usually supposed to go back to Indo-European times."
+Yr ewymysed dys yr Gyltel aeg Imallwc yaduriym erom yr nuint dys wieff dys Iddo-Euroniol acgynseedd cyuau talt long vuelau aeg dasonantau darayd pdadarynd id teda sankeassau unir yr aidasau onnad aeg darayd cyagdunmae id uddtdasdad nusitodd, probanad ymdady id yr nirywd dys Gylse-Imallwc uninad, at eid tiri dys cloda fnynmag led yr diymegau unirlyyff yr Prose-Ssrmanel sankeass. 
+Tink suy talt yr dason fag yr nerymmyl iynloprint id Ired aeg Elriniol yrit af cyyfygt id yr abdangy dys eid dedtingodd aftweudd primely aeg dafnynlery endyffau id yr tradditiyn yiddmy neradigm dys yr Iddo-Euroniol prose-sankeass. Id yr tematel aeg atematel agiyn fmyodd, yr imnirfeg dara calragerizmae t'dafnynlery endyffau egel darayd dedting erom yr aeonid endyffau dys yr pdadant dudde. Ted dedtingodd dara abdant nia onnad erom yr nirfeg aeg yr idtradditiyn yiddmy, egel ald eid aiatiyn rianyff, mer ymso erom yr tradditiyn yiddmy, egel cyaldad yr dynamel vymue dys yr agiyn neradigmau. 
+Euler, Wolfram 1993 “Oskisch-Umbrisch, Venetisch und Lateinisch: grammatische Kategorien zur inneritalischen Sprachverwandtschaft”, Oskisch-Umbrisch: Texte und Grammatik, Wiesbaden: Reichert, 96-105.
+Evans, D. Ellis 1977 The contribution of (non-Celtiberian) Continental Celtic to the reconstruction of the Celtic ‘Grundsprache, Indogermanisch und Keltisch, Wiesbaden: Reichert, 66-88.
+Jackson, Kenneth Hurlstone 1953 Language and history in early Britain, Edinburgh: UniversityPress.
+Kortlandt, Frederik 1979 Toward a reconstruction of the Balto-Slavic verbal system, Lingua 49, 51-70.
+Lewis, Henry & Pedersen, Holger 1974 A Concise Comparative Celtic Grammar, Göttingen:Vandenhoeck & Ruprecht.
+Lindstadt, Jan 2008 "Lost in cryptolects - The case for Weddag", Nirian FL Press.
+Michailovsky, Boyd 1981 Grammaire de la langue hayu (Népal), PhD. University of California, Berkeley.
+Staaij, Robert Johannes van der 1995 A reconstruction of Proto-Italic, Diss. Leiden.
+Vaillant, André 1966 Grammaire comparée des langues slaves III: Le verbe, Paris: Klincksieck.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 115 / 402
+Provenance: weddag/expanded_partial_readings.json
+[twidfy] [yurau] [erash] the [cyoviet] [llwnkeedt] [v] a [dybo] [imoddtradud] that the [cyagdunyff] of [pdasenel] [longyr] [vuelau] in [imallwc] and [gyltel] [proviiau] a [vymuabmy] [clue] for the [dafnyddtrugodd] of [acgynedym] [diffedangyau] in [pdaedserel] [tiriau] [suy] [odu] the [yain] [nert] of the [idtrodugodd] to this [imnurmant] [eltelmy] [dybo] [1961] [9f] [comparative] [linguistics] [often] [has] [to] [deal] [with] [variants] [of] a [root] [where] [side] [by] [side] [with] a [long] [vowel] [or] [long] [resonant] [respectively] [heavy] [base] [or] [root] [with] a [laryngeal] a [short] [vowel] [or] [resonant] [respectively] [light] [base] [or] [root] [wthout] a [laryngeal] [appears] [both] [variants] [are] [usually] [supposed] [to] [go] [back] [to] [indo] [european] [times] the [ewymysed] of the [gyltel] and [imallwc] [yaduriym] from the point of [wieff] of [iddo] [euroniol] [acgynseedd] shows that [long] [vuelau] and [dasonantau] were [pdadarynd] in these languages under the [aidasau] only and were [cyagdunmae] in [uddtdasdad] [nusitodd] [probanad] [ymdady] in the [nirywd] of [gylse] [imallwc] [uninad] at a [tiri] of [cloda] [fnynmag] with the [diymegau] [unirlyyff] the [prose] [ssrmanel] language [tink] [suy] that the reason for the [nerymmyl] [iynloprint] in [ired] and [elriniol] must be [cyyfygt] in the [abdangy] of a [dedtingodd] between [primely] and [dafnynlery] [endyffau] in the [tradditiyn] middle [neradigm] of the [iddo] [euroniol] [prose] language in the [tematel] and [atematel] [agiyn] [fmyodd] the [imnirfeg] was [calragerizmae] [t'dafnynlery] [endyffau] which were [dedting] from the [aeonid] [endyffau] of the [pdadant] [dudde] this [dedtingodd] was [abdant] not only from the [nirfeg] and the [idtradditiyn] middle which had a [aiatiyn] meaning but also from the [tradditiyn] middle which [cyaldad] the [dynamel] [vymue] of the [agiyn] [neradigmau] [euler] [wolfram] [1993] [oskisch] [umbrisch] [venetisch] [und] [lateinisch] [grammatische] [kategorien] [zur] [inneritalischen] [sprachverwandtschaft] [oskisch] [umbrisch] [texte] [und] [grammatik] [wiesbaden] [reichert] [96] [105] [evans] d [ellis] [1977] [the] [contribution] [of] [non] [celtiberian] [continental] [celtic] [to] [the] [reconstruction] [of] [the] [celtic] [grundsprache] [indogermanisch] [und] [keltisch] [wiesbaden] [reichert] [66] [88] [jackson] [kenneth] [hurlstone] [1953] [language] [and] [history] a [early] [britain] [edinburgh] [universitypress] [kortlandt] [frederik] [1979] [toward] a [reconstruction] [of] [the] [balto] [slavic] [verbal] [system] [lingua] [49] [51] [70] [lewis] [henry] [pedersen] [holger] [1974] a [concise] [comparative] [celtic] [grammar] [gottingen] [vandenhoeck] [ruprecht] [lindstadt] [jan] [2008] [lost] a [cryptolects] [the] [case] [for] [weddag] [nirian] [fl] [press] [michailovsky] [boyd] [1981] [grammaire] [de] [la] [langue] [hayu] [nepal] [phd] [university] [of] [california] [berkeley] [staaij] [robert] [johannes] [van] [der] [1995] a [reconstruction] [of] [proto] [italic] [diss] [leiden] [vaillant] [andre] [1966] [grammaire] [comparee] [des] [langues] [slaves] iii [le] [verbe] [paris] [klincksieck]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 81 / 322
+Trial reading: keys/off_label/readings/Dwryne_2071007686b1439c3c41.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 51 / 322
+Trial reading: keys/off_label/readings/Dediaalif_2071007686b1439c3c41.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 40 / 322
+Trial reading: keys/off_label/readings/Niriden_2071007686b1439c3c41.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOI25dtQ6ezqLRGwUr_0WiIKnHuGY4uaN-KnWQeb0MvAYfHU2UZOV-zZsJb0DTy-mLsSOBdpG2v1Fvk0JoaZmGqybwBeZgsIe1SO5psrtVocJbP3B6mo96jR_2XJzonJtXC-HPh4srdwI/s320/eidelean_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOI25dtQ6ezqLRGwUr_0WiIKnHuGY4uaN-KnWQeb0MvAYfHU2UZOV-zZsJb0DTy-mLsSOBdpG2v1Fvk0JoaZmGqybwBeZgsIe1SO5psrtVocJbP3B6mo96jR_2XJzonJtXC-HPh4srdwI/s1600-h/eidelean_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

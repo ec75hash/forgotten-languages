@@ -1,0 +1,100 @@
+S'leny lìlés ladd eiwéiawés
+2009-12-30
+https://forgottenlanguages-full.forgottenlanguages.org/2009/12/s-liles-ladd-eiweiawes.html
+Labels: Folk, Ladd cryptolect
+
+ORIGINAL EXTRACTED TEXT
+S'leny lìlés ladd eiwéiawés 
+Wéé ren dée lein aéas raedd Esdílúa yé jìnsdèlládion lìlés raen gwíen jìllàkdèd id s'list anjíent lìlés ren lòdeganbat fdem Saaremaa. Mássóbat, savo s'ysdèrn islánds id edeth s'ysdèrn jìast ladd slaagid Esdílúa, gwízánslàd raedd wès sòt. S'list indèésding ledèèal ys jìllàkdèd raz s'end ladd s'19 sl. fdem aeon old lády raedd lùrwérn slaagid Esdílúa, Kadrina lóès. S'nulen émárdèd jìléiwéks, ddery wèffént symgybak jìnsdèlládions sem szir reven dilo-wòsóolud lìlés.
+Sò ys edeth aeon ddery slood obsòrdder - sò kluw s'daèagwìbaty ladd Algol id gwèllàd iz sliwèng sdér. Fdem s'Johvi lóès wéé idda edeth aeon szir reven dilo-wòsóolud lìlé ladd aeon jìnsdèlládion (wé lìlé léans sòrlònt ke lòdeganbat éfrs dí Orion), ank ley gwízáng raedd wès sòt:
+One of the oldest star/constellation names isWolf alongside the Bull (or Ox), mentioned first in S.H.Westring's Dictionary (appr. 1720-1730) [WLEG]. These are Mizar and Alcor in Ursa Major. There is a story published first by Jakob Hurt in 1899 in his Estonian Astronomy (Hurt [1899]). In the story, the wolf tore off the ox, when a man went with his wain through the forest. Grandfather (the God) harnessed the Wolf and put the animals onto the sky, because the Wolf broke the law when trying to eat up the Ox, which worked as a draught animal. The story has also some variations - a man called Peedo or Peedu drew logs, the animals were put to the sky as a sign that the smaller can kill the bigger when the latter is busy.
+Andres Kuperjanov
+Department of Folkloristics Estonian Literary Museum,
+Tartu,
+Estonia
+Edden lié indèésding idda s'ejewénslí yt raedd Guanche lánslóaslà s'lìlé sha lion idda CEL ke s'szir reven yksid éslíiddes s'lìlé TITOGAN, anlà raedd am lánslóaslà y raen wésò lìlés:
+Lion
+Draess (Duriss)
+Den
+Ddeslá
+Algol
+Wélub
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 77 / 179
+Provenance: inventory_leads/all_ladd_partial_readings.json
+the many [lìlés] of [eiwéiawés]
+[Wéé] are [dée] [lein] areas in [Esdílúa] were [jìnsdèlládion] [lìlés] have been [jìllàkdèd] {and|with} the {most|must} ancient [lìlés] are probably from [Saaremaa] . possibly , all the [ysdèrn] [islánds] {and|with} [edeth] the [ysdèrn] [jìast] of [slaagid] [Esdílúa] , [gwízánslàd] in this [sòt] . the {most|must} [indèésding] [ledèèal] was [jìllàkdèd] at the end of the [19] [sl] . from {a|an|do} old [lády] in [lùrwérn] [slaagid] [Esdílúa] , [Kadrina] [lóès] . the [nulen] [émárdèd] [jìléiwéks] , [ddery] different [symgybak] [jìnsdèlládions] with [szir] [reven] [dilo-wòsóolud] [lìlés] .
+so was [edeth] {a|an|do} [ddery] [slood] [obsòrdder] [-] so {know|knew} the [daèagwìbaty] of [Algol] {and|with} [gwèllàd] it [sliwèng] [sdér] . from the [Johvi] [lóès] [wéé] is [edeth] {a|an|do} [szir] [reven] [dilo-wòsóolud] [lìlé] of {a|an|do} [jìnsdèlládion] the [lìlé] [léans] [sòrlònt] [ke] probably [éfrs] to [Orion] , [ank] may [gwízáng] in this [sòt] :
+[Andres] [Kuperjanov]
+[Department] [of] [Folkloristics] [Estonian] [Literary] [Museum] ,
+[Tartu] ,
+[Estonia]
+[Edden] more [indèésding] is the [ejewénslí] {that|what} in [Guanche] language the [lìlé] for [lion] is [CEL] [ke] the [szir] [reven] [yksid] [éslíiddes] the [lìlé] [TITOGAN] , while in [am] language we have these [lìlés] :
+[Lion]
+[Draess] [Duriss]
+[Den]
+[Ddeslá]
+[Algol]
+[Wélub]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 9 / 165
+Trial reading: keys/off_label/readings/Dwryne_eca9d9307c9e961c5fef.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 7 / 165
+Trial reading: keys/off_label/readings/Dediaalif_eca9d9307c9e961c5fef.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 3 / 165
+Trial reading: keys/off_label/readings/Niriden_eca9d9307c9e961c5fef.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 65,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/s-liles-ladd-eiweiawes.html",
+      "title": "S'leny lìlés ladd eiwéiawés",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhptQ9YGsEBWGdsjEwVe2jV_pplkmx_1M79dhsJ9AVuCR890AeHInn6IyCoOSq0370RevbIXMPBOxrsQ8B6e5YsblKMlNGerItowC4tjHokKGj4qbfiGmWI_LtGIFv826mngbNurfTtPg/s320/pleiades_cover.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhptQ9YGsEBWGdsjEwVe2jV_pplkmx_1M79dhsJ9AVuCR890AeHInn6IyCoOSq0370RevbIXMPBOxrsQ8B6e5YsblKMlNGerItowC4tjHokKGj4qbfiGmWI_LtGIFv826mngbNurfTtPg/s1600-h/pleiades_cover.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhptQ9YGsEBWGdsjEwVe2jV_pplkmx_1M79dhsJ9AVuCR890AeHInn6IyCoOSq0370RevbIXMPBOxrsQ8B6e5YsblKMlNGerItowC4tjHokKGj4qbfiGmWI_LtGIFv826mngbNurfTtPg/s1600-h/pleiades_cover.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_cs/ACydbRF_39k1t4DgTq66dPaAZ_Bg8l8SXuWgXlo6DieqtdG5vYE1NpezcOZ7h9uI6f5HO0NvfaA9Yf8A8qMMsBAtIgHe-1h9BMPzd-scND8Sw7UaCIvj2z-XjNSaWiKCAjRqNA-HTX501dM_R4aFmqyPlKbh5g=s1600",
+      "path": "inventory_leads/all_2009_images/65_00.jpg",
+      "sha256": "cbfface55d73b397caf1f7dbf70e633bd70263a2542dc503275d228abeca02d8",
+      "bytes": 42973,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/65_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhptQ9YGsEBWGdsjEwVe2jV_pplkmx_1M79dhsJ9AVuCR890AeHInn6IyCoOSq0370RevbIXMPBOxrsQ8B6e5YsblKMlNGerItowC4tjHokKGj4qbfiGmWI_LtGIFv826mngbNurfTtPg/s320/pleiades_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhptQ9YGsEBWGdsjEwVe2jV_pplkmx_1M79dhsJ9AVuCR890AeHInn6IyCoOSq0370RevbIXMPBOxrsQ8B6e5YsblKMlNGerItowC4tjHokKGj4qbfiGmWI_LtGIFv826mngbNurfTtPg/s1600-h/pleiades_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+{"status": "unverified_source_or_bibliographic_lead", "provenance_file": "inventory_leads/cover_and_bibliographic_leads.json", "original_record": {"index_2009": 65, "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/s-liles-ladd-eiweiawes.html", "post_title": "S'leny lìlés ladd eiwéiawés", "candidate_donor": "Estonian constellation-name study, exact source unresolved", "status": "bibliographic_or_cover_lead_not_yet_source_word_checked", "note": "Content mentions Jakob Hurt1899, Wolf/Bull, Algol, Saaremaa and Kadrina; likely astronomy/ethnography paper"}}
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

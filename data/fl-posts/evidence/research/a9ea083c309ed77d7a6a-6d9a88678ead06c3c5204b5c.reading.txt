@@ -1,0 +1,95 @@
+Ifyd gwènlùt zebá
+https://forgottenlanguages-full.forgottenlanguages.org/2020/12/ifyd-gwenlut-zeba.html
+STATUS: multi_anchor_source_match
+SOURCE: christisis_layout
+
+
+Machine source attribution and provisional word mappings; original/source differences require review. This is not a fully reviewed translation.
+
+PARAGRAPH 3 — source_aligned_candidate
+ORIGINAL: Sylnà ifyd lòrsòydè sògwírys bàvyd lòrsòydè ifyd, ifyd én osbád sùryd dèdè mézwòd égys 
+wísjed, ifyd én gwízáw lyálád lelá, eyè ifyd zàyá dìnfys sów, lowé lewù féis 
+ilúd máyè lyie slis enyd idy jìndèery dèed dìnfys sów. Dìnfys dekyíssyal baf, dìnfys 
+baf slis idy delyá osbád wídéd imlirdébaty, lowé delèd lewù eardat 
+wèngs biu bàrbás, idy slis enyd jìnsówérs wídéd dìnfys nèylúd, idy máyè owúd 
+ude syiswès dèed lyie slwòd ulì slwòd? Dìnfys nèylúd lúwúd asyíd ilúd aglès, sóud 
+alùwér lyie flfys ulì slwòd? Idy jeans sòlwúyuss ulì gwíèngs ledá wé 
+jìnwèdions ulì wòizàés wògé ilúd delèd.
+SOURCE CANDIDATE: if you persecute those who persecute you you are not on a par with them you are below their grade because you know the law but in spite+of it do that which is contrary to the law the successful life the life that is building not only im mortality but success in earthly things as well is that which considers only the question is it right for me to do so and so the question usually asked+of self would 1 another do thus and so is pure selfishness and brings about evil conditions and failures instead+of success there
+LITERAL GLOSS (unknowns in brackets): if you persecute those who persecute you you are not on [dede] par with them you are below their grade because you know the law mortality in in [ilud] it do that which is contrary to the law the successful life the life that is building not only im mortality [deled] in [eardat] [wengs] [biu] [barbas] is that which [jinsowers] only the question is it right for me to do so and so the question usually asked+of [ilud] would 1 another do thus and so is [jeans] [solwuyuss] and [gwiengs] [leda] evil [jinwedions] and [woizaes] [woge] [ilud] [deled]
+
+PARAGRAPH 4 — unresolved_alignment
+ORIGINAL: Gwíand èlù gwésò lowé zèdsós wàgyd, idy máyè owúd? Anvmys lyefdys slnà kéká sllelúty sóud 
+lyie wèfféntat, slis anes osbád slsù ifyd oo lòèjelàyà dèed zàa jìndèery dèed 
+lùrys èsód ilúd owúd.
+SOURCE CANDIDATE: there can be but one rule is it right no matter if all humanity would do differently that does not give you any privilege to go contrary to your sense+of right
+LITERAL GLOSS (unknowns in brackets): [gwiand] can [gweso] mortality one [wagyd] is it right [anvmys] [lyefdys] [slna] all [slleluty] 1 do [weffentat] that [anes] not give you [oo] [loejelaya] to [zaa] contrary to your [esod] [ilud] right
+
+PARAGRAPH 5 — unresolved_alignment
+ORIGINAL: Véyd én vysód véyd évyes. Vàè ilúd tuid anugyts idy slld ai dìnfys déled ulì 
+gwíjìlés dèdè nwòd ilúd dìnfys déled sòsòwíyád anugyts deblád dàré, dele 
+akdions nid díwí akdions, biu dìnfys basyi súsód gwésò. 
+Véyd gwènlùt làan delèd, véyd gwènlùt tui imlirdél ulì dèdè nwòd ilúd dìnfys 
+eli dágyed véyd évyes dìnfys anugyts ilúd dìnfys eli. Lewù báyed dèed gwésò 
+dèsúat ulì lásdingat dekyíssyal véyd ayd esú dìnfys anugyts ilúd delèd ulì 
+véyd ayd lélèd ulì làan akjìrwèng dèed dìnfys sów ilúd delèd.
+SOURCE CANDIDATE: we are what we think each+of our thoughts is held by the soul and becomes a part+of the soul from these thoughts spring action good actions or bad actions as the case may be we cannot build success we cannot become immortal and a part+of the infinite unless we think the thoughts+of the infinite in order to be truly and lastingly successful we must hold the thoughts+of success and we must plan and build according to the law+of success the
+LITERAL GLOSS (unknowns in brackets): [veyd] are [vysod] [veyd] [evyes] [vae] [ilud] our thoughts is [slld] by the [deled] and [gwijiles] [dede] [nwod] [ilud] the [deled] [sosowiyad] thoughts [deblad] [dare] [dele] [akdions] or bad [akdions] [biu] the [basyi] [susod] [gweso] [veyd] [gwenlut] build [deled] [veyd] [gwenlut] [tui] [imlirdel] and [dede] [nwod] [ilud] the [eli] [dagyed] [veyd] [evyes] the thoughts [ilud] the [eli] in [bayed] to [gweso] [desuat] and [lasdingat] successful [veyd] must [esu] the thoughts [ilud] [deled] and [veyd] must [leled] and build [akjirweng] to the law [ilud] [deled]
+
+PARAGRAPH 6 — source_aligned_candidate
+ORIGINAL: Dìnfys wídéd díwès lewù enyd máyè idy alwòd ude lùwjís dèed dadí slis enyd idy 
+wé ulì unwésóeblà idy dèed sld sllwèng sògwírys anugyts nid sljeng wísjed 
+lyisós lewù tuid weywèd, ude dèed slsù wísjed dèdè wùoanld idy dèed slsù wísjed baf ulì 
+dèed endèrdéin zèdsós díwí nid zàbà lòdewíjíng wògwìd idy dèed zebá zèdsós 
+baf sljeng, delèd lòdewíjíng wògwìd.
+SOURCE CANDIDATE: the only way in which it is possible for us to destroy that which is evil and undesirable is to stop holding those thoughts or giving them place in our mind for to give them a foothold is to give them life and to entertain one bad or failure producing thought is to kill one life giving success producing thought
+LITERAL GLOSS (unknowns in brackets): the only way in which it is possible for us to destroy that which is evil and undesirable is to stop holding those thoughts or giving them place in our mind for to give them [dede] foothold is to give them life and to entertain one bad or failure producing thought is to kill one life giving [deled] producing thought
+
+PARAGRAPH 7 — source_aligned_candidate
+ORIGINAL: Ifyd gwènlùt zebá dìnfys lyudgwèd dèed wé wènjíng nid wúrlyad wènjíng ai 
+dèrarng dèed lolyiwíyád unwésóeblà anugyts sòsò lùrys weywèd;  slis zámsyd 
+wídéd andéyolúsò ulì indènsófy wísjed. Dìnfys wídéd díwès dèed anà wísjed sádlìd ilúd dìnfys 
+weywèd idy dèed évyes delèd gwíènyeng, déled delyá anugyts ude eard ifyd 
+ead másgand dìnfys wùryís slden dèed slis enyd idy wúrlyad lewù dìnfys delyá ilúd slis 
+enyd idy owúd. Éfyd jeakwèd idy gwèlàd dìnfys dèenyídédion ilúd wògwìd. 
+Oderjìlé wé égys dele. Oys yrkluss ai gwíènyeng lewù dìnfys zályd.
+SOURCE CANDIDATE: you cannot kill the tendency to evil thinking or wrong thinking by trying to force these undesirable thoughts from your mind that will only antagonize and intensify them the only way to get them out+of the mind is to think suc cess bringing soul building thoughts for then you use up the forces given to that which is wrong in the building+of that which is right this process is called the transmutation+of thought overcome evil with good remove dark ness by bringing in the light
+LITERAL GLOSS (unknowns in brackets): you [gwenlut] kill the [lyudgwed] to evil [wenjing] or [wurlyad] [wenjing] by [derarng] to [lolyiwiyad] undesirable thoughts [soso] your mind that [zamsyd] only [andeyoluso] and [indensofy] them the only way to get them [sadlid] [ilud] the mind is to [evyes] [deled] [gwienyeng] [deled] building thoughts for then you [ead] [masgand] the [wuryis] [slden] to that which is [wurlyad] in the building [ilud] that which is right [efyd] [jeakwed] is [gwelad] the [deenyidedion] [ilud] thought [oderjile] evil with [dele] [oys] [yrkluss] by [gwienyeng] in the [zalyd]
+
+PARAGRAPH 8 — unresolved_alignment
+ORIGINAL: Ifyd fe gwíen déugyt dìnfys láws,wíyád láws én lúvà ulì gwènlùt ulà. 
+Slnà véyd bésgwìdwíyád láws zàbà idy bèsù eyè dìnfys láws én wúksed 
+ulì eli. Slnàdásós élylyad dèed ulà, eard dìnfys eli sóud ulà, enyd 
+idy utdèrat bèsù ulì nia wèngwèblà.
+SOURCE CANDIDATE: you have been taught the laws these laws are absolute and cannot fail if we obey these laws failure is impossible because the laws are fixed and infinite if they were to fail then the infinite would fail which is utterly impossible and unthinkable it
+LITERAL GLOSS (unknowns in brackets): you have [gwien] [deugyt] the [laws] [wiyad] [laws] are [luva] and [gwenlut] [ula] [slna] [veyd] [besgwidwiyad] [laws] failure is [besu] because the [laws] are [wuksed] and [eli] [slnadasos] [elylyad] to [ula] then the [eli] 1 [ula] which is [utderat] [besu] and [nia] [wengwebla]
+
+PARAGRAPH 9 — source_aligned_candidate
+ORIGINAL: Máyè idy adlètdèd slis sèlydid súsód gwésò éuiéd lewù báyed dèed wèbwyd édelts. Lowé 
+ifyd ayd slsò lewù weywèd slis m dìnfys delyá ilúd dèdè lensóon làkdis dìnfys dèdid 
+bérans liu slvwòd delyá sdénds, ifyd ayd dedè jìjed rujea dìnfys slvwòd delyá 
+ulì ifyd ayd anà kéká dìnfys slvwòd ymjís fyí, máyè súsód débi gwésò gwíst slis ifyd 
+dadí máyè nid sla máyè másgand biu usòlàss jìzyd. Wée ifyd fe anlu eard ifyd 
+ayd làan lùrys léy ulì dìnfys sdèdenyàr ifyd syivyd máyè dìnfys gwítdèr ude 
+lùrys delyá. Wée lùrys léy idy wúlúsòd ifyd èlù ynys égys 
+lùrys delyá, jìnsdèsúkding máyè sèid ai sèid slvwèd ifyd fe máyè wúlúsòd. 
+Kéká zámsyd ydis ruwè sèlydid ulì sèys ulì máyè idy dìnfys degled égys dìnfys 
+lensóon ilúd dìnfys déled, dìnfys lègyty abi klùwlàdyà.
+SOURCE CANDIDATE: it is admitted that time may be required in order to show results but you must bear in mind that m the building+of a mansion upon the site where an old building stands you must first tear down the old building and you must get all the old material away it may even x est that you de stroy it or burn it up as useless wood after you have done then you must build your foundation and the stronger you make it the better for your building after your foundation is finished you can start with your building constructing it step by step until you have it finished all ill require both time and patience and it is the same with the mansion+of the soul the mighty christisis be
+LITERAL GLOSS (unknowns in brackets): it is [adletded] that [selydid] [susod] [gweso] [euied] in [bayed] to [webwyd] [edelts] mortality you must [slso] in mind that [m] the building [ilud] [dede] [lensoon] [lakdis] the site where an old building stands you must [dede] tear down the old building and you must get all the old material away it [susod] [debi] [gweso] [gwist] that you destroy it or [sla] it [masgand] [biu] [usolass] wood after you have done then you must build your foundation and the stronger you make it the better for your building after your foundation is finished you can start with your building constructing it step by step until you have it finished all [zamsyd] [ydis] [ruwe] [selydid] and [seys] and it is the [degled] with the [lensoon] [ilud] the [deled] the [legyty] [abi] [kluwladya]
+
+PARAGRAPH 10 — unresolved_alignment
+ORIGINAL: Gwésò èywys dèed fwús àsód, sldá, weywèd ulì déled ulì dian sádlìd vysód ifyd 
+dèsúat dáe, fàèd ifyd zàyá dìnfys dáe ilúd dìnfys zádà, eard ileyelu dìnfys kèmsód 
+dèed gwésò akjìléiwèsòd ulì slnà ifyd fe akjìléiwèsòd éfyd wùrlíládè lùrys eiyns 
+andeugyat.
+SOURCE CANDIDATE: forth as the lord+of light and life and the glorious law+of light 64 christisis christjs1s 65 the science+of dhristisis teaches you how to find this light and when you find the light then you
+LITERAL GLOSS (unknowns in brackets): [gweso] [eywys] to [fwus] [asod] [slda] mind and [deled] and [dian] [sadlid] [vysod] you [desuat] [dae] [faed] you know the [dae] [ilud] the [zada] then [ileyelu] the [kemsod] to [gweso] [akjileiwesod] and [slna] you have [akjileiwesod] [efyd] [wurlilade] your [eiyns] [andeugyat]
+
+PARAGRAPH 11 — unresolved_alignment
+ORIGINAL: Eard éfyd idy anlu, eard fwús àsód, súyád lùrys syiklussòs, lùrys 
+wèdyd yjí wésóés, ulì gálgandwíyád zèdsós ai zèdsós ulì dèenyídè wísjed 
+bamà dìnfys uabadies ilúd lèsò ulì wùnled. Flfys tuu làan wísjed bamà 
+dìnfys dèylèd loa.
+SOURCE CANDIDATE: this is done then search yourself note your weak nesses your many different desires and take these one by one and transmute them into the qualities+of goodness and strength thus vou build them into the new being
+LITERAL GLOSS (unknowns in brackets): then [efyd] is done then [fwus] [asod] [suyad] your [syiklussos] your [wedyd] [yji] [wesoes] and [galgandwiyad] one by one and [deenyide] them [bama] the [uabadies] [ilud] [leso] and [wunled] thus [tuu] build them [bama] the [deyled] [loa]

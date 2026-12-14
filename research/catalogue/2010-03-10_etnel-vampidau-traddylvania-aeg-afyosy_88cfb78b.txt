@@ -1,0 +1,66 @@
+Etnel vampidau: Traddylvania aeg afyosy
+2010-03-10
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/etnel-vampidau-traddylvania-aeg-afyosy.html
+Labels: Folk, Unknown, Vampyr
+
+ORIGINAL EXTRACTED TEXT
+Etnel vampidau: Traddylvania aeg afyosy 
+Id Aukeai 1830, Thomas Scott nabllwsmae yr firai yap dys egat dara tudd sgun mae Van Diemen’s Land, nu cymmyd Tasmania. At ted tiri, dattmyrau, led yr elp dys yr yillwmary, darayd rutmyssnad cmyelyff yfyt abagigineau id eid agganedmae yoynrint egel afgan id yr cyyfyt-uai (Hobart aeg yr nurby edsandau) aeg cywept acrosau yr edsasy feweldau yr weai. Egudd Scott ddaw yn sid yap, oynr allf dys Van Diemen’s Land dara fnylonedmae. Mer ymtyfyg yr uncalrdud damainir, yr idde fageaiau aeg yyfynmaidd cyyfyt-weai dys yr idfamyfyau ‘psack llwin’, dara myft psank, sid dara neynrtelae giynn eid nari: Traddylvania. 
+Teda leyau, yr nari ‘Traddylvania’ alau afudd yage ag lae fnympmydunad appropriadud t'vampida feltodd aeg vampida filmau:
+it is by being so ‘at home’ with other languages that Dracula remains always a ‘stranger’. 
+Eid yigt af cyurpredmae, id tug, aed daymede talt genna eid aguym fnyungid–nert dys yr Aritriol-Ungeliol empida id 1830, sadur air eid nert dys Ungely, aeg cyingy yr esy dys yr firai Wagld Wel eid nert dys Ryfymania. Eid dys yr ninyllwelitau dys vampida feltodd ed talt sid alau – led gdat cyucgysau – edrnmae eid daym psagy iddw eid tunmasy: 
+Captured by the Turks, he learnt their language and practices, returning to Wallachia both to ‘cleanse’ it and to defend it from an enemy he was now familiar with and for whom he was often mistaken. 
+Genna imnussibmy, nu, aed ur yr nari wityfyt tinkyff dys vampidau; yr ynry wagd idvotiau eid imass dys cyorityff unafllwevabmy, cyorityff egel idalbitau eid imaginely cynegy rater taln eid daym eid. Mer yr yap dys Scott fnympllwcaduau yr peledda. Sid pdagyiau yr nunasaredmae associatodd dys Traddylvania aeg vampidau, egel iynlonid id yr sadur nert dys yr nineduidf gynedry aeg dara fnyddollwledud id Bram Storker noynl Dranysa (1897), yr yoai idfluidfiym dys yml vampida nelratiynau. Mer sid ymso, niralpau, ewtelineduau talt sadur associatodd: 
+So from the earliest times, the stranger from another time, the ‘barbarian’ who speaks an incomprehensible language and follows ‘outlandish’ customs, but also the woman, whose biological difference stimulates fantasies of castration and devoration…
+Sid cyuau talt ‘Traddylvania’ ymdady oniraduau mae eid traddferabmy cyign egel celrau seyr rianyff aed radan psagyau, psagyau egel, mae agg, mae onnad af imaginmae. Id ted cada, sid nominaduau eid dagodd egel llweau unir yr cyaldu dys, mer ed aiic, fag yr yorint, yfytsii fnylonedatodd. 
+Gelder, Ken (1994) Reading the vampire, Routledge. 
+Monleon, Jose B. (1990), A Specter is Haunting Europe: A Sociohistorical Approach to the Fantastic, Princeton, New Jersey: Princeton University Press. 
+Newman, Kim (1993), ‘Bloodlines’, Sight and Sound 
+Showalter, Elaine (1990), Sexual Anarchy: Gender and Culture at the Fin-de-siècle, New York: Penguin. 
+Twitchell, James (1988), The Vampire Myth’, in Margaret L. Carter (ed.), Dracula: The Vampire and the Critics, Ann Arbor: UMI Research Press.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 106 / 366
+Trial reading: keys/off_label/readings/Dwryne_88cfb78b74b0f987cdb7.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 74 / 366
+Trial reading: keys/off_label/readings/Dediaalif_88cfb78b74b0f987cdb7.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 66 / 366
+Trial reading: keys/off_label/readings/Niriden_88cfb78b74b0f987cdb7.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcqeYjRDkSTbu_EXIc-mmfY4yIqTvi7aAxb8GPGW7c0hXvfErnCpkXyuTlRJZhPTGhmTl1Q9YueSQtKKwBSS8pXvWDED6HLn-TNhKhSPp-wdo9fO0qBFLtaD1r1Z4WdWEugnc1R4JhLopp/?imgmax=800", "alt": "readingvampyr_cover", "title": "readingvampyr_cover", "width": "254", "height": "343", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpXAWdVsIY24SPzuGN8_aTACwaBRzkvDXAizQJtd6GA-JR1oSbeV3pQU8gYz1vs2fk9lIjR59YSDsDPmYlDvr1Q1lSBP-pFppQCedmTpWBp3o1pIRrdRvFjYT0udCgSFm__KzVP7Qloi1C/s1600-h/readingvampyr_cover%5B3%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The seven books of Paulus Ægineta, volume 2 (of 3)", "source_url": "https://www.gutenberg.org/ebooks/70532", "mode": "raw", "aligned_word_pairs": 72, "consistency": 0.4333, "known_test_tokens": 12, "correct_known_test": 0, "evidence_file": "bulk/evidence/3adda60f9a93fe0a87ce4967.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70532", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The seven books of Paulus Ægineta, volume 2 (of 3)", "source_url": "https://www.gutenberg.org/ebooks/70532", "mode": "hy", "aligned_word_pairs": 72, "consistency": 0.4333, "known_test_tokens": 12, "correct_known_test": 0, "evidence_file": "bulk/evidence/e737f27157025db527ed9fea.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70532", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

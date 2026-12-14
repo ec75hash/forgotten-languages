@@ -1,0 +1,95 @@
+I dlomryd id i il
+2011-11-23
+https://forgottenlanguages-full.forgottenlanguages.org/2011/11/i-dlomryd-id-i-il.html
+Labels: Niriden
+
+ORIGINAL EXTRACTED TEXT
+Enmym op ud tid ler vele ud dlomryd ynir vele cynedarnyffig enlwt ud yng dankong nutys, gigyr alnir fonin ud le vele vurm-edunud, id sysdakt aff le ynri fefwys alnir rit i il. 
+'Ed etdu vel, nun', danid i dlomryd, 'va ie cyasysn, le i il kanud yatin aldelvir cyom kmyud cyom alnir ynemyd, id trrit aldelvir cyuy durg ud tisyol?' 
+'Ja etdu ed', danid i il. 
+'O! etdu ed, ed? len sadan rig dasysn du doud etdu, id sysdakt daep til iys nut', danid i dlomryd. 
+Gigyr i il gida etdu. 
+Nun, ynn alnir altdu dapt kynlir cyuy durg i vurm dwf ol, i dlomryd aldunnid etdu ewymid rit ud tisy. 
+'Nun, yn goid du cyitir', alnir danid, id dadun i lwrad til ald zak. 
+Gigyr ynn alnir altdu cynedarnyffmae op ud pit, alnir tinri til ud cymity, id alnir cykymdunmae cyuy id afdunmae i cymit ymys e'd edan ked nog til dank le lwrad gydw alnir. 
+'Enye, talt vel edan ud myet job', danid i cymit, id tilok ald kmyeneai cykinkrir, mynid i lwrad op i enwel, id sysnyn etdu ud plodan, rin etdu wyfyld niah pdasgyff. 
+Gigyr alnir tilok enrwygad cykinkrir ud kmyud grotsysir, rin le wsom niah edng nog oir. 
+Len alnir tilok ud grotsysr ail, rin etdu vele ail i cyam aiagi; id gigyr i cymit goid wdagafn, id grsomnid ald rirkveld cymydsys-skinkrir. 
+'Nun, lil dank du til pits', alnir danid, id sadan driyn aff i lwrad rit yma ald yakt id alpt. Id gigyr i lwrad fmyw til ywkys rit ud afng le myw av tvodul i lek aff i cymity, id i esa ri kwetdad id groenmae cyom obynl etdu velet kmyr til tulnyff. 
+'Velfag! ymys Eg niah intin i il yridun alrir pin cyuy le nut', danid i cymit. 
+'Ag alnir vele; duda upgiynin daet', danid i dlomryd, cyom alnir wid fagt sakig.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+Folk Tales Every Child Should Know; original kind: checked; original source id: pg:15164
+Original evidence: {"wp": 240, "c": 0.9338, "sh": 0.74, "n": null}
+Popular Tales from the Norse; original kind: checked; original source id: pg:8933
+Original evidence: {"wp": 207, "c": 0.975, "sh": 0.63, "n": null}
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Niriden; known tokens 298 / 312
+Provenance: keys/Niriden/readings.json
+Reading file: keys/Niriden/2011_11_i-dlomryd-id-i-il_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 70 / 312
+Trial reading: keys/off_label/readings/Dwryne_1382b9be4d2355c5dd6f.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 58 / 312
+Trial reading: keys/off_label/readings/Dediaalif_1382b9be4d2355c5dd6f.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Girl and Her Fortune", "source_url": "https://www.gutenberg.org/ebooks/43137", "mode": "of", "aligned_word_pairs": 65, "consistency": 0.3667, "known_test_tokens": 16, "correct_known_test": 2, "evidence_file": "bulk/evidence/bb03d7c248be49401cf7f5d5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:43137", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Girl and Her Fortune", "source_url": "https://www.gutenberg.org/ebooks/43137", "mode": "ofhy", "aligned_word_pairs": 65, "consistency": 0.3667, "known_test_tokens": 16, "correct_known_test": 2, "evidence_file": "bulk/evidence/72743d7e408ccffe3067fbe6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:43137", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Historia de la instrucción pública en Puerto Rico hasta el año de 1898", "source_url": "https://www.gutenberg.org/ebooks/77353", "mode": "raw", "aligned_word_pairs": 45, "consistency": 0.2632, "known_test_tokens": 3, "correct_known_test": 1, "evidence_file": "bulk/evidence/b4ccccfe3bca01a7b7781047.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77353", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Historia de la instrucción pública en Puerto Rico hasta el año de 1898", "source_url": "https://www.gutenberg.org/ebooks/77353", "mode": "of", "aligned_word_pairs": 45, "consistency": 0.2632, "known_test_tokens": 3, "correct_known_test": 1, "evidence_file": "bulk/evidence/7a93b971b7ac02b3c137acbe.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77353", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Historia de la instrucción pública en Puerto Rico hasta el año de 1898", "source_url": "https://www.gutenberg.org/ebooks/77353", "mode": "hy", "aligned_word_pairs": 45, "consistency": 0.2632, "known_test_tokens": 3, "correct_known_test": 1, "evidence_file": "bulk/evidence/aeaf9d5334fef0e2069004ef.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77353", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Historia de la instrucción pública en Puerto Rico hasta el año de 1898", "source_url": "https://www.gutenberg.org/ebooks/77353", "mode": "ofhy", "aligned_word_pairs": 45, "consistency": 0.2632, "known_test_tokens": 3, "correct_known_test": 1, "evidence_file": "bulk/evidence/9533e33cf2b6cc28630e2864.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77353", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Historia de la instrucción pública en Puerto Rico hasta el año de 1898", "source_url": "https://www.gutenberg.org/ebooks/77353", "mode": "omit_a_an:raw", "aligned_word_pairs": 45, "consistency": 0.2632, "known_test_tokens": 3, "correct_known_test": 1, "evidence_file": "bulk/evidence/da0bbde326fb7d7cc9d85274.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77353", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Historia de la instrucción pública en Puerto Rico hasta el año de 1898", "source_url": "https://www.gutenberg.org/ebooks/77353", "mode": "omit_a_an:hy", "aligned_word_pairs": 45, "consistency": 0.2632, "known_test_tokens": 3, "correct_known_test": 1, "evidence_file": "bulk/evidence/0e99e9f19eb1225cbade182b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77353", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Alice, or the Mysteries — Book 07", "source_url": "https://www.gutenberg.org/ebooks/9769", "mode": "raw", "aligned_word_pairs": 54, "consistency": 0.4118, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/3561d49d3ca7b7486090f88f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:9769", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Alice, or the Mysteries — Book 07", "source_url": "https://www.gutenberg.org/ebooks/9769", "mode": "hy", "aligned_word_pairs": 54, "consistency": 0.4118, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/a011cdf4f5ef01dd621e6382.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:9769", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Alice, or the Mysteries — Complete", "source_url": "https://www.gutenberg.org/ebooks/9774", "mode": "raw", "aligned_word_pairs": 54, "consistency": 0.4118, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/c91ece2cab0e46479e845c45.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:9774", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Alice, or the Mysteries — Complete", "source_url": "https://www.gutenberg.org/ebooks/9774", "mode": "hy", "aligned_word_pairs": 54, "consistency": 0.4118, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/98daac22cd75b36ea3eee80d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:9774", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Epicoene; Or, The Silent Woman", "source_url": "https://www.gutenberg.org/ebooks/4011", "mode": "omit_a_an:raw", "aligned_word_pairs": 45, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/7c6eb2b4b1f28e89e786bb39.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4011", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Children's Bible", "source_url": "https://www.gutenberg.org/ebooks/23580", "mode": "hy", "aligned_word_pairs": 45, "consistency": 0.375, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/5e77d87585e830b2aa2b8ddc.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23580", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Toby Tyler; Or, Ten Weeks with a Circus", "source_url": "https://www.gutenberg.org/ebooks/32393", "mode": "hy", "aligned_word_pairs": 45, "consistency": 0.3333, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/2471bc69ad01c081bbcaa7c3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:32393", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Poems", "source_url": "https://www.gutenberg.org/ebooks/38877", "mode": "omit_a_an:hy", "aligned_word_pairs": 45, "consistency": 0.5, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/9975cd14e869258820cf6877.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:38877", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Love and liberty", "source_url": "https://www.gutenberg.org/ebooks/73772", "mode": "hy", "aligned_word_pairs": 45, "consistency": 0.4211, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/172defc31d3dc52ed05b54c2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73772", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Love and liberty", "source_url": "https://www.gutenberg.org/ebooks/73772", "mode": "ofhy", "aligned_word_pairs": 45, "consistency": 0.4211, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/db20dca91038a3c505221049.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73772", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "An historical account of all the voyages round the world, performed by English navigators, vol. 3 of 4", "source_url": "https://www.gutenberg.org/ebooks/78019", "mode": "of", "aligned_word_pairs": 45, "consistency": 0.5, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/c4d437b57db3aff9aef10388.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78019", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "An historical account of all the voyages round the world, performed by English navigators, vol. 3 of 4", "source_url": "https://www.gutenberg.org/ebooks/78019", "mode": "ofhy", "aligned_word_pairs": 45, "consistency": 0.5, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/a68d88862510af454bbff117.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78019", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Folk Tales Every Child Should Know", "source_url": "https://www.gutenberg.org/ebooks/15164", "mode": "raw", "aligned_word_pairs": 240, "consistency": 0.9338, "known_test_tokens": 63, "correct_known_test": 55, "evidence_file": "bulk/early_donors/88069a28fe68bb43337b7ece.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:15164", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Folk Tales Every Child Should Know", "source_url": "https://www.gutenberg.org/ebooks/15164", "mode": "of", "aligned_word_pairs": 221, "consistency": 0.9281, "known_test_tokens": 58, "correct_known_test": 53, "evidence_file": "bulk/early_donors/c976fa41a3e4b02bd61682e2.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:15164", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "raw", "aligned_word_pairs": 207, "consistency": 0.975, "known_test_tokens": 52, "correct_known_test": 48, "evidence_file": "bulk/early_donors/0228d0348dba862de02b57ee.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "of", "aligned_word_pairs": 188, "consistency": 0.9722, "known_test_tokens": 49, "correct_known_test": 46, "evidence_file": "bulk/early_donors/d4e44df25d6b7a859d732f24.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Folk Tales Every Child Should Know", "source_url": "https://www.gutenberg.org/ebooks/15164", "mode": "hy", "aligned_word_pairs": 171, "consistency": 0.93, "known_test_tokens": 41, "correct_known_test": 36, "evidence_file": "bulk/early_donors/9e723321174fb584288e885f.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:15164", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "hy", "aligned_word_pairs": 138, "consistency": 0.9733, "known_test_tokens": 32, "correct_known_test": 30, "evidence_file": "bulk/early_donors/09e1d7aeafc44f8d69c24fee.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Folk Tales Every Child Should Know", "source_url": "https://www.gutenberg.org/ebooks/15164", "mode": "ofhy", "aligned_word_pairs": 132, "consistency": 0.9014, "known_test_tokens": 29, "correct_known_test": 25, "evidence_file": "bulk/early_donors/7c74d5d2f6580f96f6ef7520.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:15164", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "ofhy", "aligned_word_pairs": 99, "consistency": 0.9565, "known_test_tokens": 23, "correct_known_test": 20, "evidence_file": "bulk/early_donors/d87f7c1ed9b95b89b9dcfcad.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "omit_a_an:raw", "aligned_word_pairs": 88, "consistency": 0.9474, "known_test_tokens": 14, "correct_known_test": 14, "evidence_file": "bulk/early_donors/ded0f0875b8caef61954e1ff.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Folk Tales Every Child Should Know", "source_url": "https://www.gutenberg.org/ebooks/15164", "mode": "omit_a_an:raw", "aligned_word_pairs": 88, "consistency": 0.9474, "known_test_tokens": 14, "correct_known_test": 14, "evidence_file": "bulk/early_donors/fccf547df2b1047dc946dbf4.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:15164", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 1.0, "known_test_tokens": 4, "correct_known_test": 4, "evidence_file": "bulk/early_donors/8910616be68daa9d89ed97fb.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Folk Tales Every Child Should Know", "source_url": "https://www.gutenberg.org/ebooks/15164", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 1.0, "known_test_tokens": 4, "correct_known_test": 4, "evidence_file": "bulk/early_donors/a2e98421bac837e4b136b67a.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:15164", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

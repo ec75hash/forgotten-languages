@@ -1,0 +1,68 @@
+Fnyidd aeg yagelym ryffau
+2010-02-16
+https://forgottenlanguages-full.forgottenlanguages.org/2010/02/fnyidd-aeg-yagelym-ryffau.html
+Labels: Weddag
+
+ORIGINAL EXTRACTED TEXT
+Fnyidd aeg yagelym ryffau
+Numedmatedtau alyn cyoritiriau afudd idtrikemae t'yr idscriptoddau air Leciol imimatoddau dys inelii dys yr Roman Danabllwc. Yoai dys teda ele airaigtfagweld atdumptau aed dupllwcadu yr myssnd1 air yr Roman agiginym, led velyyff igdaeau dys cyucgysau. Elley ele ridanad ifnyratiyn pseudolanguage, abairag ag nurnad cyo, cyuc mae VVVVVV. Eid few imimatoddau, ueynr, ify cyuc usy cadugagizatodd. Teir myssndau afel llwttmy ag ne dadambsangy aed toda dys teir apnedant prosetyni, yd alyn ne dalf-eviint rianyff, yet abniel aed af narnudaful atdumbtau aed fnynyny rianyff. Yd fiudd usinad af dad mae wagdau. 
+A few of the Eraviscan imitations bear inscriptions such as
+DOMISA or ANSALI, NOKEN, TURIDA, ELKAR, and RADIAI.
+Suy alyn priefnad fnyddiidad teda “rianyffful” idscribtoddau eldaegeda. Eid dys yr fnyidd minmae ed eid imimatodd dys eid ineliri dys L. Ewduaiiri Grakelri, airuck id 138 PChrist. Yr daynrda myssy dys yr prosetyni ed L . EWDUAU (NDU llwgadu) aflu yr agdau, ROMA aflu yr erkeym llwne. 
+Eid fiudd dae ILMN aflu yr llwne mae eid plunidad atdumpt at ROMA, mer NOTIN aboyn yr llwne afelau ne dadambsangy aed yr pronir myssy, nag aed yr myssy dys ewy radan nussibmy prosetyni. 'R daemau aed af yage taln eid rrwyom darau dys mytdurau. Eid few dys yr Eravedcan imimatoddau afel idscriptoddau cyuc mae DOMEDA ag EWSYMI egel yay af yr nariau dys tribym ciefmaidd (ymtyfyg ted notodd ed eidig fnynjegurym ); yigt NOTIN idimae af yr nari dys eid Leciol cief?
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 114 / 240
+Provenance: weddag/expanded_partial_readings.json
+[fnyidd] and magical [ryffau] [numedmatedtau] have [cyoritiriau] been [idtrikemae] [t'yr] [idscriptoddau] on [leciol] [imimatoddau] of [inelii] of the [roman] [danabllwc] most of these are [airaigtfagweld] [atdumptau] to [dupllwcadu] the [myssnd1] on the [roman] original with [velyyff] [igdaeau] of [cyucgysau] [elley] are [ridanad] [ifnyratiyn] [pseudolanguage] [abairag] or nearly so such as [vvvvvv] a [few] [imimatoddau] [ueynr] [ify] such [usy] [cadugagizatodd] [teir] [myssndau] [afel] little or no [dadambsangy] to those of [teir] [apnedant] [prosetyni] they have no [dalf] [eviint] meaning [yet] [abniel] to be [narnudaful] [atdumbtau] to [fnynyny] meaning they can [usinad] be [dad] as words a [few] [of] [the] [eraviscan] [imitations] [bear] [inscriptions] [such] ash [domisa] [or] [ansali] [noken] [turida] [elkar] [and] [radiai] [suy] have [priefnad] [fnyddiidad] these [rianyffful] [idscribtoddau] [eldaegeda] a of the [fnyidd] [minmae] is a [imimatodd] of a [ineliri] of p [ewduaiiri] [grakelri] [airuck] in [138] [pchrist] the [daynrda] [myssy] of the [prosetyni] is p [ewduau] [ndu] [llwgadu] [aflu] the [agdau] [roma] [aflu] the [erkeym] [llwne] a can see [ilmn] [aflu] the [llwne] as a [plunidad] [atdumpt] at [roma] but [notin] above the [llwne] [afelau] no [dadambsangy] to the proper [myssy] [nag] to the [myssy] of any other [nussibmy] [prosetyni] [r] seems to be more than a [rrwyom] [darau] of letters a [few] of the [eravedcan] [imimatoddau] [afel] [idscriptoddau] such as [domeda] or [ewsymi] which may be the names of [tribym] [ciefmaidd] [ymtyfyg] this [notodd] is itself [fnynjegurym] [yigt] [notin] [idimae] be the [nari] of a [leciol] chief
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 64 / 229
+Trial reading: keys/off_label/readings/Dwryne_2674c154c534d8842740.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 34 / 229
+Trial reading: keys/off_label/readings/Dediaalif_2674c154c534d8842740.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 33 / 229
+Trial reading: keys/off_label/readings/Niriden_2674c154c534d8842740.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUTgOI7wM2OZ1lpVMTmarTLhzq0bk6OpS_O9kO2F6ALHSndsAzB0gWN6YQWEk76ZIFgRD_uLKyk8ELkFBQq3VReCX3top-hgHX4p-HFRlLY-OakS0x3pdXS3d0v-2oR6_EPpY8xxWP_Zc/s320/fnyidd_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUTgOI7wM2OZ1lpVMTmarTLhzq0bk6OpS_O9kO2F6ALHSndsAzB0gWN6YQWEk76ZIFgRD_uLKyk8ELkFBQq3VReCX3top-hgHX4p-HFRlLY-OakS0x3pdXS3d0v-2oR6_EPpY8xxWP_Zc/s1600-h/fnyidd_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The wonders of the world", "source_url": "https://www.gutenberg.org/ebooks/75040", "mode": "of", "aligned_word_pairs": 48, "consistency": 0.4, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/64176924d061a167c812bf46.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75040", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The wonders of the world", "source_url": "https://www.gutenberg.org/ebooks/75040", "mode": "ofhy", "aligned_word_pairs": 48, "consistency": 0.4, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/6bcf0e5502822b5b6861d00f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75040", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Five Little Peppers and their Friends", "source_url": "https://www.gutenberg.org/ebooks/6418", "mode": "raw", "aligned_word_pairs": 43, "consistency": 0.2727, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/22e790035eb94fa374fd3038.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6418", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Five Little Peppers and their Friends", "source_url": "https://www.gutenberg.org/ebooks/6418", "mode": "hy", "aligned_word_pairs": 43, "consistency": 0.2727, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/bc4d1676a70d26799e1b3939.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6418", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Five Little Peppers and their Friends", "source_url": "https://www.gutenberg.org/ebooks/6418", "mode": "omit_a_an:raw", "aligned_word_pairs": 43, "consistency": 0.2727, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/021285f388553f56e6d2527d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6418", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Five Little Peppers and their Friends", "source_url": "https://www.gutenberg.org/ebooks/6418", "mode": "omit_a_an:hy", "aligned_word_pairs": 43, "consistency": 0.2727, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/99d8a9e4f9d74b7350583d09.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6418", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Hannibal's daughter", "source_url": "https://www.gutenberg.org/ebooks/72182", "mode": "of", "aligned_word_pairs": 43, "consistency": 0.4, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/2c92372fc8a496c3bd6ac800.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72182", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Hannibal's daughter", "source_url": "https://www.gutenberg.org/ebooks/72182", "mode": "ofhy", "aligned_word_pairs": 43, "consistency": 0.4, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/73cc166a0c77c77b8ae1311b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72182", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Oliver Twist", "source_url": "https://www.gutenberg.org/ebooks/730", "mode": "raw", "aligned_word_pairs": 42, "consistency": 0.3846, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/e109956ea2cc3b0cda384697.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:730", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Oliver Twist", "source_url": "https://www.gutenberg.org/ebooks/730", "mode": "hy", "aligned_word_pairs": 42, "consistency": 0.3846, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/3542baf97e2247f45c592d52.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:730", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

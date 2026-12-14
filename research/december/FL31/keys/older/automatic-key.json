@@ -1,0 +1,7048 @@
+{
+ "December": {
+  "acră": {
+   "near": {},
+   "far": {
+    "more": 1
+   },
+   "choices": {
+    "more": 1
+   },
+   "alone": "more",
+   "vote": "more",
+   "june": "",
+   "old": "more",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "adago": {
+   "near": {
+    "there": 2
+   },
+   "far": {},
+   "choices": {
+    "there": 2
+   },
+   "alone": "there",
+   "vote": "there",
+   "june": "there",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "ade": {
+   "near": {
+    "d&d": 4,
+    "this": 2
+   },
+   "far": {
+    "this": 101
+   },
+   "choices": {
+    "this": 103,
+    "d&d": 4
+   },
+   "alone": "",
+   "vote": "this",
+   "june": "d&d",
+   "old": "this",
+   "posts": 16,
+   "sources": 10,
+   "strong": ""
+  },
+  "adela": {
+   "near": {},
+   "far": {
+    "could": 49
+   },
+   "choices": {
+    "could": 49
+   },
+   "alone": "could",
+   "vote": "could",
+   "june": "",
+   "old": "could",
+   "posts": 33,
+   "sources": 28,
+   "strong": "could"
+  },
+  "adevo": {
+   "near": {
+    "these": 3,
+    "those": 1
+   },
+   "far": {
+    "these": 108,
+    "those": 79,
+    "gifts": 1,
+    "this": 1
+   },
+   "choices": {
+    "these": 111,
+    "those": 80,
+    "gifts": 1,
+    "this": 1
+   },
+   "alone": "",
+   "vote": "these",
+   "june": "these",
+   "old": "these",
+   "posts": 60,
+   "sources": 54,
+   "strong": ""
+  },
+  "adšar": {
+   "near": {},
+   "far": {
+    "after": 22
+   },
+   "choices": {
+    "after": 22
+   },
+   "alone": "after",
+   "vote": "after",
+   "june": "",
+   "old": "after",
+   "posts": 17,
+   "sources": 17,
+   "strong": "after"
+  },
+  "agkar": {
+   "near": {},
+   "far": {
+    "set": 21
+   },
+   "choices": {
+    "set": 21
+   },
+   "alone": "set",
+   "vote": "set",
+   "june": "",
+   "old": "set",
+   "posts": 15,
+   "sources": 14,
+   "strong": "set"
+  },
+  "agker": {
+   "near": {},
+   "far": {
+    "target": 10
+   },
+   "choices": {
+    "target": 10
+   },
+   "alone": "target",
+   "vote": "target",
+   "june": "",
+   "old": "target",
+   "posts": 5,
+   "sources": 5,
+   "strong": "target"
+  },
+  "ai": {
+   "near": {},
+   "far": {
+    "ai": 36
+   },
+   "choices": {
+    "ai": 36
+   },
+   "alone": "ai",
+   "vote": "ai",
+   "june": "",
+   "old": "ai",
+   "posts": 3,
+   "sources": 3,
+   "strong": "ai"
+  },
+  "akibe": {
+   "near": {},
+   "far": {
+    "access": 3
+   },
+   "choices": {
+    "access": 3
+   },
+   "alone": "access",
+   "vote": "access",
+   "june": "",
+   "old": "access",
+   "posts": 3,
+   "sources": 3,
+   "strong": "access"
+  },
+  "akkalo": {
+   "near": {},
+   "far": {
+    "weak": 2
+   },
+   "choices": {
+    "weak": 2
+   },
+   "alone": "weak",
+   "vote": "weak",
+   "june": "",
+   "old": "weak",
+   "posts": 2,
+   "sources": 2,
+   "strong": "weak"
+  },
+  "alphin": {
+   "near": {},
+   "far": {
+    "measure": 2
+   },
+   "choices": {
+    "measure": 2
+   },
+   "alone": "measure",
+   "vote": "measure",
+   "june": "",
+   "old": "measure",
+   "posts": 2,
+   "sources": 2,
+   "strong": "measure"
+  },
+  "amgimo": {
+   "near": {},
+   "far": {
+    "enough": 9
+   },
+   "choices": {
+    "enough": 9
+   },
+   "alone": "enough",
+   "vote": "enough",
+   "june": "",
+   "old": "enough",
+   "posts": 6,
+   "sources": 6,
+   "strong": "enough"
+  },
+  "an": {
+   "near": {
+    "in": 16
+   },
+   "far": {},
+   "choices": {
+    "in": 16
+   },
+   "alone": "in",
+   "vote": "in",
+   "june": "in",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "analiza": {
+   "near": {},
+   "far": {
+    "analysis": 6
+   },
+   "choices": {
+    "analysis": 6
+   },
+   "alone": "analysis",
+   "vote": "analysis",
+   "june": "",
+   "old": "analysis",
+   "posts": 6,
+   "sources": 6,
+   "strong": "analysis"
+  },
+  "aphari": {
+   "near": {},
+   "far": {
+    "motion": 2
+   },
+   "choices": {
+    "motion": 2
+   },
+   "alone": "motion",
+   "vote": "motion",
+   "june": "",
+   "old": "motion",
+   "posts": 2,
+   "sources": 2,
+   "strong": "motion"
+  },
+  "atsimo": {
+   "near": {
+    "scale": 1
+   },
+   "far": {
+    "fashion": 1
+   },
+   "choices": {
+    "fashion": 1,
+    "scale": 1
+   },
+   "alone": "",
+   "vote": "",
+   "june": "scale",
+   "old": "fashion",
+   "posts": 2,
+   "sources": 2,
+   "strong": ""
+  },
+  "avel": {
+   "near": {},
+   "far": {
+    "come": 25
+   },
+   "choices": {
+    "come": 25
+   },
+   "alone": "come",
+   "vote": "come",
+   "june": "",
+   "old": "come",
+   "posts": 19,
+   "sources": 15,
+   "strong": "come"
+  },
+  "avriak": {
+   "near": {
+    "demonstrating": 1
+   },
+   "far": {},
+   "choices": {
+    "demonstrating": 1
+   },
+   "alone": "demonstrating",
+   "vote": "demonstrating",
+   "june": "demonstrating",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "avrida": {
+   "near": {
+    "example": 1,
+    "examples": 1
+   },
+   "far": {},
+   "choices": {
+    "example": 1,
+    "examples": 1
+   },
+   "alone": "",
+   "vote": "",
+   "june": "",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "avrier": {
+   "near": {
+    "existence": 1
+   },
+   "far": {},
+   "choices": {
+    "existence": 1
+   },
+   "alone": "existence",
+   "vote": "existence",
+   "june": "existence",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "avrin": {
+   "near": {},
+   "far": {
+    "proof": 10
+   },
+   "choices": {
+    "proof": 10
+   },
+   "alone": "proof",
+   "vote": "proof",
+   "june": "",
+   "old": "proof",
+   "posts": 6,
+   "sources": 6,
+   "strong": "proof"
+  },
+  "avriuti": {
+   "near": {
+    "definition": 1
+   },
+   "far": {},
+   "choices": {
+    "definition": 1
+   },
+   "alone": "definition",
+   "vote": "definition",
+   "june": "definition",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "aķaš": {
+   "near": {},
+   "far": {
+    "now": 32
+   },
+   "choices": {
+    "now": 32
+   },
+   "alone": "now",
+   "vote": "now",
+   "june": "",
+   "old": "now",
+   "posts": 21,
+   "sources": 19,
+   "strong": "now"
+  },
+  "aķere": {
+   "near": {
+    "will": 2,
+    "willingly": 2
+   },
+   "far": {
+    "will": 133,
+    "shall": 8,
+    "wilt": 6
+   },
+   "choices": {
+    "will": 135,
+    "shall": 8,
+    "wilt": 6,
+    "willingly": 2
+   },
+   "alone": "",
+   "vote": "will",
+   "june": "",
+   "old": "will",
+   "posts": 50,
+   "sources": 36,
+   "strong": ""
+  },
+  "ařeli": {
+   "near": {},
+   "far": {
+    "software": 4
+   },
+   "choices": {
+    "software": 4
+   },
+   "alone": "software",
+   "vote": "software",
+   "june": "",
+   "old": "software",
+   "posts": 2,
+   "sources": 2,
+   "strong": "software"
+  },
+  "aťķar": {
+   "near": {},
+   "far": {
+    "spend": 4
+   },
+   "choices": {
+    "spend": 4
+   },
+   "alone": "spend",
+   "vote": "spend",
+   "june": "",
+   "old": "spend",
+   "posts": 3,
+   "sources": 3,
+   "strong": "spend"
+  },
+  "balo": {
+   "near": {
+    "under": 1
+   },
+   "far": {
+    "under": 22,
+    "below": 4,
+    "beneath": 2
+   },
+   "choices": {
+    "under": 23,
+    "below": 4,
+    "beneath": 2
+   },
+   "alone": "",
+   "vote": "under",
+   "june": "under",
+   "old": "under",
+   "posts": 21,
+   "sources": 14,
+   "strong": ""
+  },
+  "bařkiben": {
+   "near": {
+    "play": 3
+   },
+   "far": {},
+   "choices": {
+    "play": 3
+   },
+   "alone": "play",
+   "vote": "play",
+   "june": "play",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "beltsim": {
+   "near": {
+    "context": 2
+   },
+   "far": {},
+   "choices": {
+    "context": 2
+   },
+   "alone": "context",
+   "vote": "context",
+   "june": "context",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "berari": {
+   "near": {
+    "use": 2
+   },
+   "far": {
+    "use": 39
+   },
+   "choices": {
+    "use": 41
+   },
+   "alone": "use",
+   "vote": "use",
+   "june": "use",
+   "old": "use",
+   "posts": 19,
+   "sources": 14,
+   "strong": "use"
+  },
+  "bezali": {
+   "near": {
+    "harm": 1
+   },
+   "far": {
+    "harm": 6
+   },
+   "choices": {
+    "harm": 7
+   },
+   "alone": "harm",
+   "vote": "harm",
+   "june": "harm",
+   "old": "harm",
+   "posts": 6,
+   "sources": 2,
+   "strong": "harm"
+  },
+  "bečfiben": {
+   "near": {
+    "their": 8
+   },
+   "far": {},
+   "choices": {
+    "their": 8
+   },
+   "alone": "their",
+   "vote": "their",
+   "june": "their",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "bešel": {
+   "near": {},
+   "far": {
+    "sit": 1
+   },
+   "choices": {
+    "sit": 1
+   },
+   "alone": "sit",
+   "vote": "sit",
+   "june": "",
+   "old": "sit",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "beškme": {
+   "near": {
+    "purposes": 1
+   },
+   "far": {},
+   "choices": {
+    "purposes": 1
+   },
+   "alone": "purposes",
+   "vote": "purposes",
+   "june": "purposes",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "bi": {
+   "near": {
+    "without": 2
+   },
+   "far": {
+    "without": 44,
+    "two": 1
+   },
+   "choices": {
+    "without": 46,
+    "two": 1
+   },
+   "alone": "",
+   "vote": "without",
+   "june": "without",
+   "old": "without",
+   "posts": 31,
+   "sources": 24,
+   "strong": ""
+  },
+  "bid'uar": {
+   "near": {
+    "inherently": 3
+   },
+   "far": {},
+   "choices": {
+    "inherently": 3
+   },
+   "alone": "inherently",
+   "vote": "inherently",
+   "june": "inherently",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "bielian": {
+   "near": {
+    "unnecessary": 1
+   },
+   "far": {},
+   "choices": {
+    "unnecessary": 1
+   },
+   "alone": "unnecessary",
+   "vote": "unnecessary",
+   "june": "unnecessary",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "bikofke": {
+   "near": {
+    "include": 1,
+    "includes": 1,
+    "including": 1
+   },
+   "far": {},
+   "choices": {
+    "include": 1,
+    "includes": 1,
+    "including": 1
+   },
+   "alone": "",
+   "vote": "",
+   "june": "",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "bilaengro": {
+   "near": {
+    "other": 4
+   },
+   "far": {},
+   "choices": {
+    "other": 4
+   },
+   "alone": "other",
+   "vote": "other",
+   "june": "other",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "bilarie": {
+   "near": {
+    "others": 4,
+    "other": 3
+   },
+   "far": {},
+   "choices": {
+    "others": 4,
+    "other": 3
+   },
+   "alone": "",
+   "vote": "others",
+   "june": "others",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "bilķar": {
+   "near": {},
+   "far": {
+    "avoid": 12
+   },
+   "choices": {
+    "avoid": 12
+   },
+   "alone": "avoid",
+   "vote": "avoid",
+   "june": "",
+   "old": "avoid",
+   "posts": 9,
+   "sources": 8,
+   "strong": "avoid"
+  },
+  "binikipe": {
+   "near": {
+    "many": 1
+   },
+   "far": {},
+   "choices": {
+    "many": 1
+   },
+   "alone": "many",
+   "vote": "many",
+   "june": "many",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "bipekar": {
+   "near": {
+    "being": 4
+   },
+   "far": {},
+   "choices": {
+    "being": 4
+   },
+   "alone": "being",
+   "vote": "being",
+   "june": "being",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "biťani": {
+   "near": {},
+   "far": {
+    "legitimate": 2
+   },
+   "choices": {
+    "legitimate": 2
+   },
+   "alone": "legitimate",
+   "vote": "legitimate",
+   "june": "",
+   "old": "legitimate",
+   "posts": 2,
+   "sources": 2,
+   "strong": "legitimate"
+  },
+  "biťrar": {
+   "near": {},
+   "far": {
+    "appear": 8
+   },
+   "choices": {
+    "appear": 8
+   },
+   "alone": "appear",
+   "vote": "appear",
+   "june": "",
+   "old": "appear",
+   "posts": 7,
+   "sources": 7,
+   "strong": "appear"
+  },
+  "bižimo": {
+   "near": {},
+   "far": {
+    "state": 20
+   },
+   "choices": {
+    "state": 20
+   },
+   "alone": "state",
+   "vote": "state",
+   "june": "",
+   "old": "state",
+   "posts": 9,
+   "sources": 9,
+   "strong": "state"
+  },
+  "bliš": {
+   "near": {
+    "nearby": 1
+   },
+   "far": {},
+   "choices": {
+    "nearby": 1
+   },
+   "alone": "nearby",
+   "vote": "nearby",
+   "june": "nearby",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "bogzalo": {
+   "near": {},
+   "far": {
+    "present": 3
+   },
+   "choices": {
+    "present": 3
+   },
+   "alone": "present",
+   "vote": "present",
+   "june": "",
+   "old": "present",
+   "posts": 3,
+   "sources": 3,
+   "strong": "present"
+  },
+  "boldel": {
+   "near": {},
+   "far": {
+    "turn": 22
+   },
+   "choices": {
+    "turn": 22
+   },
+   "alone": "turn",
+   "vote": "turn",
+   "june": "",
+   "old": "turn",
+   "posts": 16,
+   "sources": 13,
+   "strong": "turn"
+  },
+  "boturi": {
+   "near": {},
+   "far": {
+    "key": 4
+   },
+   "choices": {
+    "key": 4
+   },
+   "alone": "key",
+   "vote": "key",
+   "june": "",
+   "old": "key",
+   "posts": 3,
+   "sources": 3,
+   "strong": "key"
+  },
+  "bufari": {
+   "near": {},
+   "far": {
+    "toy": 1
+   },
+   "choices": {
+    "toy": 1
+   },
+   "alone": "toy",
+   "vote": "toy",
+   "june": "",
+   "old": "toy",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "buřnin": {
+   "near": {
+    "questionable": 1
+   },
+   "far": {},
+   "choices": {
+    "questionable": 1
+   },
+   "alone": "questionable",
+   "vote": "questionable",
+   "june": "questionable",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "băkengro": {
+   "near": {
+    "no": 2
+   },
+   "far": {},
+   "choices": {
+    "no": 2
+   },
+   "alone": "no",
+   "vote": "no",
+   "june": "no",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "cažimo": {
+   "near": {
+    "split": 1
+   },
+   "far": {},
+   "choices": {
+    "split": 1
+   },
+   "alone": "split",
+   "vote": "split",
+   "june": "split",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "cekaengro": {
+   "near": {
+    "steer": 2
+   },
+   "far": {},
+   "choices": {
+    "steer": 2
+   },
+   "alone": "steer",
+   "vote": "steer",
+   "june": "steer",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "cesariu": {
+   "near": {
+    "acceptable": 4
+   },
+   "far": {},
+   "choices": {
+    "acceptable": 4
+   },
+   "alone": "acceptable",
+   "vote": "acceptable",
+   "june": "acceptable",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "cetni": {
+   "near": {
+    "helpless": 1
+   },
+   "far": {
+    "help": 14
+   },
+   "choices": {
+    "help": 14,
+    "helpless": 1
+   },
+   "alone": "",
+   "vote": "help",
+   "june": "helpless",
+   "old": "help",
+   "posts": 7,
+   "sources": 2,
+   "strong": ""
+  },
+  "cezpuri": {
+   "near": {},
+   "far": {
+    "conclusive": 1
+   },
+   "choices": {
+    "conclusive": 1
+   },
+   "alone": "conclusive",
+   "vote": "conclusive",
+   "june": "",
+   "old": "conclusive",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "ciguri": {
+   "near": {},
+   "far": {
+    "condition": 5
+   },
+   "choices": {
+    "condition": 5
+   },
+   "alone": "condition",
+   "vote": "condition",
+   "june": "",
+   "old": "condition",
+   "posts": 4,
+   "sources": 4,
+   "strong": "condition"
+  },
+  "cino": {
+   "near": {},
+   "far": {
+    "small": 16
+   },
+   "choices": {
+    "small": 16
+   },
+   "alone": "small",
+   "vote": "small",
+   "june": "",
+   "old": "small",
+   "posts": 11,
+   "sources": 10,
+   "strong": "small"
+  },
+  "cod'eni": {
+   "near": {},
+   "far": {
+    "vulnerable": 1
+   },
+   "choices": {
+    "vulnerable": 1
+   },
+   "alone": "vulnerable",
+   "vote": "vulnerable",
+   "june": "",
+   "old": "vulnerable",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "cudťim": {
+   "near": {
+    "person": 3
+   },
+   "far": {},
+   "choices": {
+    "person": 3
+   },
+   "alone": "person",
+   "vote": "person",
+   "june": "person",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "cufmes": {
+   "near": {},
+   "far": {
+    "ones": 9
+   },
+   "choices": {
+    "ones": 9
+   },
+   "alone": "ones",
+   "vote": "ones",
+   "june": "",
+   "old": "ones",
+   "posts": 7,
+   "sources": 6,
+   "strong": "ones"
+  },
+  "cufmimo": {
+   "near": {},
+   "far": {
+    "money": 1
+   },
+   "choices": {
+    "money": 1
+   },
+   "alone": "money",
+   "vote": "money",
+   "june": "",
+   "old": "money",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "d'aimo": {
+   "near": {
+    "which": 1
+   },
+   "far": {
+    "which": 1
+   },
+   "choices": {
+    "which": 2
+   },
+   "alone": "which",
+   "vote": "which",
+   "june": "which",
+   "old": "which",
+   "posts": 2,
+   "sources": 2,
+   "strong": "which"
+  },
+  "d'ipsim": {
+   "near": {
+    "when": 3
+   },
+   "far": {},
+   "choices": {
+    "when": 3
+   },
+   "alone": "when",
+   "vote": "when",
+   "june": "when",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "dad'ali": {
+   "near": {},
+   "far": {
+    "privacy": 2
+   },
+   "choices": {
+    "privacy": 2
+   },
+   "alone": "privacy",
+   "vote": "privacy",
+   "june": "",
+   "old": "privacy",
+   "posts": 2,
+   "sources": 2,
+   "strong": "privacy"
+  },
+  "dan": {
+   "near": {
+    "or": 12
+   },
+   "far": {},
+   "choices": {
+    "or": 12
+   },
+   "alone": "or",
+   "vote": "or",
+   "june": "or",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "danengro": {
+   "near": {
+    "however": 2
+   },
+   "far": {},
+   "choices": {
+    "however": 2
+   },
+   "alone": "however",
+   "vote": "however",
+   "june": "however",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "dapžov": {
+   "near": {
+    "behavior": 1
+   },
+   "far": {},
+   "choices": {
+    "behavior": 1
+   },
+   "alone": "behavior",
+   "vote": "behavior",
+   "june": "behavior",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "datgima": {
+   "near": {},
+   "far": {
+    "purpose": 12
+   },
+   "choices": {
+    "purpose": 12
+   },
+   "alone": "purpose",
+   "vote": "purpose",
+   "june": "",
+   "old": "purpose",
+   "posts": 11,
+   "sources": 11,
+   "strong": "purpose"
+  },
+  "daťeni": {
+   "near": {
+    "built": 1
+   },
+   "far": {
+    "built": 2
+   },
+   "choices": {
+    "built": 3
+   },
+   "alone": "built",
+   "vote": "built",
+   "june": "built",
+   "old": "built",
+   "posts": 3,
+   "sources": 3,
+   "strong": "built"
+  },
+  "defari": {
+   "near": {},
+   "far": {
+    "layer": 1
+   },
+   "choices": {
+    "layer": 1
+   },
+   "alone": "layer",
+   "vote": "layer",
+   "june": "",
+   "old": "layer",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "dele": {
+   "near": {},
+   "far": {
+    "word": 2
+   },
+   "choices": {
+    "word": 2
+   },
+   "alone": "word",
+   "vote": "word",
+   "june": "",
+   "old": "word",
+   "posts": 2,
+   "sources": 2,
+   "strong": "word"
+  },
+  "desamno": {
+   "near": {
+    "kind": 1
+   },
+   "far": {
+    "kind": 20
+   },
+   "choices": {
+    "kind": 21
+   },
+   "alone": "kind",
+   "vote": "kind",
+   "june": "kind",
+   "old": "kind",
+   "posts": 15,
+   "sources": 14,
+   "strong": "kind"
+  },
+  "diphden": {
+   "near": {
+    "magic": 1
+   },
+   "far": {},
+   "choices": {
+    "magic": 1
+   },
+   "alone": "magic",
+   "vote": "magic",
+   "june": "magic",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "dolkar": {
+   "near": {},
+   "far": {
+    "satisfy": 2
+   },
+   "choices": {
+    "satisfy": 2
+   },
+   "alone": "satisfy",
+   "vote": "satisfy",
+   "june": "",
+   "old": "satisfy",
+   "posts": 2,
+   "sources": 2,
+   "strong": "satisfy"
+  },
+  "dophgra": {
+   "near": {
+    "benefits": 1
+   },
+   "far": {},
+   "choices": {
+    "benefits": 1
+   },
+   "alone": "benefits",
+   "vote": "benefits",
+   "june": "benefits",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "dosťan": {
+   "near": {
+    "most": 1
+   },
+   "far": {},
+   "choices": {
+    "most": 1
+   },
+   "alone": "most",
+   "vote": "most",
+   "june": "most",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "ducsimo": {
+   "near": {},
+   "far": {
+    "run": 3
+   },
+   "choices": {
+    "run": 3
+   },
+   "alone": "run",
+   "vote": "run",
+   "june": "",
+   "old": "run",
+   "posts": 3,
+   "sources": 3,
+   "strong": "run"
+  },
+  "dur": {
+   "near": {},
+   "far": {
+    "far": 24
+   },
+   "choices": {
+    "far": 24
+   },
+   "alone": "far",
+   "vote": "far",
+   "june": "",
+   "old": "far",
+   "posts": 20,
+   "sources": 18,
+   "strong": "far"
+  },
+  "eač": {
+   "near": {},
+   "far": {
+    "phrase": 1
+   },
+   "choices": {
+    "phrase": 1
+   },
+   "alone": "phrase",
+   "vote": "phrase",
+   "june": "",
+   "old": "phrase",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "efžjev": {
+   "near": {},
+   "far": {
+    "always": 19
+   },
+   "choices": {
+    "always": 19
+   },
+   "alone": "always",
+   "vote": "always",
+   "june": "",
+   "old": "always",
+   "posts": 13,
+   "sources": 10,
+   "strong": "always"
+  },
+  "einipen": {
+   "near": {
+    "every": 1
+   },
+   "far": {},
+   "choices": {
+    "every": 1
+   },
+   "alone": "every",
+   "vote": "every",
+   "june": "every",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "emali": {
+   "near": {
+    "know": 1
+   },
+   "far": {
+    "know": 11
+   },
+   "choices": {
+    "know": 12
+   },
+   "alone": "know",
+   "vote": "know",
+   "june": "know",
+   "old": "know",
+   "posts": 8,
+   "sources": 7,
+   "strong": "know"
+  },
+  "ephno": {
+   "near": {
+    "good": 29
+   },
+   "far": {},
+   "choices": {
+    "good": 29
+   },
+   "alone": "good",
+   "vote": "good",
+   "june": "good",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "ephs'je": {
+   "near": {},
+   "far": {
+    "procedure": 2
+   },
+   "choices": {
+    "procedure": 2
+   },
+   "alone": "procedure",
+   "vote": "procedure",
+   "june": "",
+   "old": "procedure",
+   "posts": 2,
+   "sources": 2,
+   "strong": "procedure"
+  },
+  "erani": {
+   "near": {},
+   "far": {
+    "emanate": 1
+   },
+   "choices": {
+    "emanate": 1
+   },
+   "alone": "emanate",
+   "vote": "emanate",
+   "june": "",
+   "old": "emanate",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "esčalo": {
+   "near": {},
+   "far": {
+    "capable": 6
+   },
+   "choices": {
+    "capable": 6
+   },
+   "alone": "capable",
+   "vote": "capable",
+   "june": "",
+   "old": "capable",
+   "posts": 5,
+   "sources": 5,
+   "strong": "capable"
+  },
+  "ezali": {
+   "near": {},
+   "far": {
+    "chain": 2
+   },
+   "choices": {
+    "chain": 2
+   },
+   "alone": "chain",
+   "vote": "chain",
+   "june": "",
+   "old": "chain",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "fabipen": {
+   "near": {},
+   "far": {
+    "alleviate": 1
+   },
+   "choices": {
+    "alleviate": 1
+   },
+   "alone": "alleviate",
+   "vote": "alleviate",
+   "june": "",
+   "old": "alleviate",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "fapavno": {
+   "near": {
+    "whole": 1
+   },
+   "far": {
+    "whole": 9,
+    "entirely": 1
+   },
+   "choices": {
+    "whole": 10,
+    "entirely": 1
+   },
+   "alone": "",
+   "vote": "whole",
+   "june": "whole",
+   "old": "whole",
+   "posts": 10,
+   "sources": 9,
+   "strong": ""
+  },
+  "farfker": {
+   "near": {},
+   "far": {
+    "rule": 7
+   },
+   "choices": {
+    "rule": 7
+   },
+   "alone": "rule",
+   "vote": "rule",
+   "june": "",
+   "old": "rule",
+   "posts": 5,
+   "sources": 3,
+   "strong": "rule"
+  },
+  "fezipen": {
+   "near": {},
+   "far": {
+    "practical": 3
+   },
+   "choices": {
+    "practical": 3
+   },
+   "alone": "practical",
+   "vote": "practical",
+   "june": "",
+   "old": "practical",
+   "posts": 3,
+   "sources": 3,
+   "strong": "practical"
+  },
+  "fiať": {
+   "near": {
+    "its": 3
+   },
+   "far": {},
+   "choices": {
+    "its": 3
+   },
+   "alone": "its",
+   "vote": "its",
+   "june": "its",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "fišfim": {
+   "near": {
+    "cause": 5,
+    "causing": 1
+   },
+   "far": {},
+   "choices": {
+    "cause": 5,
+    "causing": 1
+   },
+   "alone": "",
+   "vote": "cause",
+   "june": "cause",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "fiťni": {
+   "near": {
+    "achieve": 1
+   },
+   "far": {
+    "achieve": 7
+   },
+   "choices": {
+    "achieve": 8
+   },
+   "alone": "achieve",
+   "vote": "achieve",
+   "june": "achieve",
+   "old": "achieve",
+   "posts": 6,
+   "sources": 3,
+   "strong": "achieve"
+  },
+  "folķer": {
+   "near": {},
+   "far": {
+    "check": 1
+   },
+   "choices": {
+    "check": 1
+   },
+   "alone": "check",
+   "vote": "check",
+   "june": "",
+   "old": "check",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "foķali": {
+   "near": {},
+   "far": {
+    "agent": 9
+   },
+   "choices": {
+    "agent": 9
+   },
+   "alone": "agent",
+   "vote": "agent",
+   "june": "",
+   "old": "agent",
+   "posts": 2,
+   "sources": 2,
+   "strong": "agent"
+  },
+  "foķmes": {
+   "near": {},
+   "far": {
+    "seem": 13
+   },
+   "choices": {
+    "seem": 13
+   },
+   "alone": "seem",
+   "vote": "seem",
+   "june": "",
+   "old": "seem",
+   "posts": 11,
+   "sources": 11,
+   "strong": "seem"
+  },
+  "fugnač": {
+   "near": {
+    "limits": 2
+   },
+   "far": {},
+   "choices": {
+    "limits": 2
+   },
+   "alone": "limits",
+   "vote": "limits",
+   "june": "limits",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "funel": {
+   "near": {},
+   "far": {
+    "across": 6
+   },
+   "choices": {
+    "across": 6
+   },
+   "alone": "across",
+   "vote": "across",
+   "june": "",
+   "old": "across",
+   "posts": 4,
+   "sources": 4,
+   "strong": "across"
+  },
+  "fusdimo": {
+   "near": {
+    "simply": 1
+   },
+   "far": {
+    "simply": 26
+   },
+   "choices": {
+    "simply": 27
+   },
+   "alone": "simply",
+   "vote": "simply",
+   "june": "simply",
+   "old": "simply",
+   "posts": 15,
+   "sources": 8,
+   "strong": "simply"
+  },
+  "fuseli": {
+   "near": {
+    "act": 5
+   },
+   "far": {},
+   "choices": {
+    "act": 5
+   },
+   "alone": "act",
+   "vote": "act",
+   "june": "act",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "fuvaengro": {
+   "near": {
+    "whether": 2
+   },
+   "far": {},
+   "choices": {
+    "whether": 2
+   },
+   "alone": "whether",
+   "vote": "whether",
+   "june": "whether",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "garimo": {
+   "near": {
+    "similar": 1,
+    "similarly": 1
+   },
+   "far": {
+    "similar": 18
+   },
+   "choices": {
+    "similar": 19,
+    "similarly": 1
+   },
+   "alone": "",
+   "vote": "similar",
+   "june": "",
+   "old": "similar",
+   "posts": 18,
+   "sources": 16,
+   "strong": ""
+  },
+  "ged'bip": {
+   "near": {
+    "often": 3
+   },
+   "far": {},
+   "choices": {
+    "often": 3
+   },
+   "alone": "often",
+   "vote": "often",
+   "june": "often",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "gephala": {
+   "near": {
+    "well": 1
+   },
+   "far": {
+    "well": 50,
+    "fuel": 1
+   },
+   "choices": {
+    "well": 51,
+    "fuel": 1
+   },
+   "alone": "",
+   "vote": "well",
+   "june": "well",
+   "old": "well",
+   "posts": 30,
+   "sources": 29,
+   "strong": ""
+  },
+  "gičvă": {
+   "near": {},
+   "far": {
+    "technique": 2
+   },
+   "choices": {
+    "technique": 2
+   },
+   "alone": "technique",
+   "vote": "technique",
+   "june": "",
+   "old": "technique",
+   "posts": 2,
+   "sources": 2,
+   "strong": "technique"
+  },
+  "gupcsim": {
+   "near": {
+    "may": 1
+   },
+   "far": {},
+   "choices": {
+    "may": 1
+   },
+   "alone": "may",
+   "vote": "may",
+   "june": "may",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "ibima": {
+   "near": {},
+   "far": {
+    "shift": 5
+   },
+   "choices": {
+    "shift": 5
+   },
+   "alone": "shift",
+   "vote": "shift",
+   "june": "",
+   "old": "shift",
+   "posts": 3,
+   "sources": 3,
+   "strong": "shift"
+  },
+  "ifķer": {
+   "near": {},
+   "far": {
+    "take": 27
+   },
+   "choices": {
+    "take": 27
+   },
+   "alone": "take",
+   "vote": "take",
+   "june": "",
+   "old": "take",
+   "posts": 21,
+   "sources": 16,
+   "strong": "take"
+  },
+  "ikvķer": {
+   "near": {},
+   "far": {
+    "prevent": 4
+   },
+   "choices": {
+    "prevent": 4
+   },
+   "alone": "prevent",
+   "vote": "prevent",
+   "june": "",
+   "old": "prevent",
+   "posts": 3,
+   "sources": 3,
+   "strong": "prevent"
+  },
+  "ilima": {
+   "near": {},
+   "far": {
+    "weather": 1
+   },
+   "choices": {
+    "weather": 1
+   },
+   "alone": "weather",
+   "vote": "weather",
+   "june": "",
+   "old": "weather",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "iluri": {
+   "near": {
+    "just": 3
+   },
+   "far": {
+    "just": 49
+   },
+   "choices": {
+    "just": 52
+   },
+   "alone": "just",
+   "vote": "just",
+   "june": "just",
+   "old": "just",
+   "posts": 24,
+   "sources": 16,
+   "strong": "just"
+  },
+  "imimo": {
+   "near": {},
+   "far": {
+    "advantage": 4
+   },
+   "choices": {
+    "advantage": 4
+   },
+   "alone": "advantage",
+   "vote": "advantage",
+   "june": "",
+   "old": "advantage",
+   "posts": 4,
+   "sources": 4,
+   "strong": "advantage"
+  },
+  "inķer": {
+   "near": {},
+   "far": {
+    "level": 10
+   },
+   "choices": {
+    "level": 10
+   },
+   "alone": "level",
+   "vote": "level",
+   "june": "",
+   "old": "level",
+   "posts": 8,
+   "sources": 8,
+   "strong": "level"
+  },
+  "irad": {
+   "near": {},
+   "far": {
+    "onto": 1
+   },
+   "choices": {
+    "onto": 1
+   },
+   "alone": "onto",
+   "vote": "onto",
+   "june": "",
+   "old": "onto",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "ivženi": {
+   "near": {},
+   "far": {
+    "planning": 1
+   },
+   "choices": {
+    "planning": 1
+   },
+   "alone": "planning",
+   "vote": "planning",
+   "june": "",
+   "old": "planning",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "iz": {
+   "near": {
+    "from": 5
+   },
+   "far": {
+    "from": 234
+   },
+   "choices": {
+    "from": 239
+   },
+   "alone": "from",
+   "vote": "from",
+   "june": "from",
+   "old": "from",
+   "posts": 75,
+   "sources": 58,
+   "strong": "from"
+  },
+  "iza": {
+   "near": {
+    "into": 4
+   },
+   "far": {
+    "into": 85
+   },
+   "choices": {
+    "into": 89
+   },
+   "alone": "into",
+   "vote": "into",
+   "june": "into",
+   "old": "into",
+   "posts": 46,
+   "sources": 31,
+   "strong": "into"
+  },
+  "izna": {
+   "near": {},
+   "far": {
+    "inside": 4
+   },
+   "choices": {
+    "inside": 4
+   },
+   "alone": "inside",
+   "vote": "inside",
+   "june": "",
+   "old": "inside",
+   "posts": 4,
+   "sources": 4,
+   "strong": "inside"
+  },
+  "ičšen": {
+   "near": {
+    "people": 1
+   },
+   "far": {},
+   "choices": {
+    "people": 1
+   },
+   "alone": "people",
+   "vote": "people",
+   "june": "people",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "išalo": {
+   "near": {
+    "great": 1
+   },
+   "far": {
+    "great": 29
+   },
+   "choices": {
+    "great": 30
+   },
+   "alone": "great",
+   "vote": "great",
+   "june": "great",
+   "old": "great",
+   "posts": 19,
+   "sources": 14,
+   "strong": "great"
+  },
+  "iťtari": {
+   "near": {},
+   "far": {
+    "touch": 1
+   },
+   "choices": {
+    "touch": 1
+   },
+   "alone": "touch",
+   "vote": "touch",
+   "june": "",
+   "old": "touch",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "ižar": {
+   "near": {},
+   "far": {
+    "produce": 7,
+    "conceive": 1
+   },
+   "choices": {
+    "produce": 7,
+    "conceive": 1
+   },
+   "alone": "",
+   "vote": "produce",
+   "june": "",
+   "old": "produce",
+   "posts": 6,
+   "sources": 6,
+   "strong": ""
+  },
+  "jektengro": {
+   "near": {
+    "another": 3
+   },
+   "far": {},
+   "choices": {
+    "another": 3
+   },
+   "alone": "another",
+   "vote": "another",
+   "june": "another",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "jeķ": {
+   "near": {},
+   "far": {
+    "one": 112
+   },
+   "choices": {
+    "one": 112
+   },
+   "alone": "one",
+   "vote": "one",
+   "june": "",
+   "old": "one",
+   "posts": 49,
+   "sources": 43,
+   "strong": "one"
+  },
+  "ka": {
+   "near": {
+    "to": 32,
+    "toward": 2
+   },
+   "far": {
+    "to": 1503,
+    "toward": 6,
+    "towards": 5,
+    "in": 1
+   },
+   "choices": {
+    "to": 1535,
+    "toward": 8,
+    "towards": 5,
+    "in": 1
+   },
+   "alone": "",
+   "vote": "to",
+   "june": "to",
+   "old": "to",
+   "posts": 91,
+   "sources": 78,
+   "strong": ""
+  },
+  "kacko": {
+   "near": {},
+   "far": {
+    "outcome": 2
+   },
+   "choices": {
+    "outcome": 2
+   },
+   "alone": "outcome",
+   "vote": "outcome",
+   "june": "",
+   "old": "outcome",
+   "posts": 2,
+   "sources": 2,
+   "strong": "outcome"
+  },
+  "kaj": {
+   "near": {
+    "where": 1
+   },
+   "far": {
+    "and": 183,
+    "at": 165,
+    "where": 38,
+    "i": 8,
+    "me": 5
+   },
+   "choices": {
+    "and": 183,
+    "at": 165,
+    "where": 39,
+    "i": 8,
+    "me": 5
+   },
+   "alone": "",
+   "vote": "and",
+   "june": "where",
+   "old": "and",
+   "posts": 67,
+   "sources": 54,
+   "strong": ""
+  },
+  "karaķa": {
+   "near": {
+    "appropriate": 1
+   },
+   "far": {
+    "appropriate": 5
+   },
+   "choices": {
+    "appropriate": 6
+   },
+   "alone": "appropriate",
+   "vote": "appropriate",
+   "june": "appropriate",
+   "old": "appropriate",
+   "posts": 5,
+   "sources": 4,
+   "strong": "appropriate"
+  },
+  "kat": {
+   "near": {
+    "at": 8
+   },
+   "far": {},
+   "choices": {
+    "at": 8
+   },
+   "alone": "at",
+   "vote": "at",
+   "june": "at",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "kaťeli": {
+   "near": {},
+   "far": {
+    "sounds": 2
+   },
+   "choices": {
+    "sounds": 2
+   },
+   "alone": "sounds",
+   "vote": "sounds",
+   "june": "",
+   "old": "sounds",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "ke": {
+   "near": {
+    "that": 23
+   },
+   "far": {
+    "than": 86,
+    "because": 71,
+    "as": 1
+   },
+   "choices": {
+    "than": 86,
+    "because": 71,
+    "that": 23,
+    "as": 1
+   },
+   "alone": "",
+   "vote": "than",
+   "june": "that",
+   "old": "than",
+   "posts": 71,
+   "sources": 59,
+   "strong": ""
+  },
+  "kek": {
+   "near": {
+    "some": 3
+   },
+   "far": {
+    "some": 34
+   },
+   "choices": {
+    "some": 37
+   },
+   "alone": "some",
+   "vote": "some",
+   "june": "some",
+   "old": "some",
+   "posts": 12,
+   "sources": 5,
+   "strong": "some"
+  },
+  "kekiben": {
+   "near": {},
+   "far": {
+    "error": 1
+   },
+   "choices": {
+    "error": 1
+   },
+   "alone": "error",
+   "vote": "error",
+   "june": "",
+   "old": "error",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "kelem": {
+   "near": {},
+   "far": {
+    "like": 17
+   },
+   "choices": {
+    "like": 17
+   },
+   "alone": "like",
+   "vote": "like",
+   "june": "",
+   "old": "like",
+   "posts": 10,
+   "sources": 6,
+   "strong": "like"
+  },
+  "ker": {
+   "near": {},
+   "far": {
+    "because": 1,
+    "works": 1
+   },
+   "choices": {
+    "because": 1,
+    "works": 1
+   },
+   "alone": "",
+   "vote": "",
+   "june": "",
+   "old": "",
+   "posts": 2,
+   "sources": 2,
+   "strong": ""
+  },
+  "keturi": {
+   "near": {
+    "it": 6
+   },
+   "far": {
+    "it": 377,
+    "he": 2,
+    "on": 1,
+    "this": 1
+   },
+   "choices": {
+    "it": 383,
+    "he": 2,
+    "on": 1,
+    "this": 1
+   },
+   "alone": "",
+   "vote": "it",
+   "june": "it",
+   "old": "it",
+   "posts": 69,
+   "sources": 53,
+   "strong": ""
+  },
+  "kežgan": {
+   "near": {
+    "observe": 1
+   },
+   "far": {},
+   "choices": {
+    "observe": 1
+   },
+   "alone": "observe",
+   "vote": "observe",
+   "june": "observe",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "kia": {
+   "near": {
+    "by": 2
+   },
+   "far": {
+    "by": 253,
+    "be": 1,
+    "but": 1,
+    "from": 1
+   },
+   "choices": {
+    "by": 255,
+    "be": 1,
+    "but": 1,
+    "from": 1
+   },
+   "alone": "",
+   "vote": "by",
+   "june": "by",
+   "old": "by",
+   "posts": 71,
+   "sources": 61,
+   "strong": ""
+  },
+  "kid'ari": {
+   "near": {},
+   "far": {
+    "conversation": 3
+   },
+   "choices": {
+    "conversation": 3
+   },
+   "alone": "conversation",
+   "vote": "conversation",
+   "june": "",
+   "old": "conversation",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "kiel": {
+   "near": {},
+   "far": {
+    "over": 27,
+    "of": 1
+   },
+   "choices": {
+    "over": 27,
+    "of": 1
+   },
+   "alone": "",
+   "vote": "over",
+   "june": "",
+   "old": "over",
+   "posts": 18,
+   "sources": 17,
+   "strong": ""
+  },
+  "kinker": {
+   "near": {
+    "trust": 1
+   },
+   "far": {
+    "trust": 5
+   },
+   "choices": {
+    "trust": 6
+   },
+   "alone": "trust",
+   "vote": "trust",
+   "june": "trust",
+   "old": "trust",
+   "posts": 4,
+   "sources": 2,
+   "strong": "trust"
+  },
+  "kinoř": {
+   "near": {},
+   "far": {
+    "plain": 5
+   },
+   "choices": {
+    "plain": 5
+   },
+   "alone": "plain",
+   "vote": "plain",
+   "june": "",
+   "old": "plain",
+   "posts": 3,
+   "sources": 3,
+   "strong": "plain"
+  },
+  "kiķani": {
+   "near": {
+    "abuse": 1
+   },
+   "far": {
+    "abuse": 1
+   },
+   "choices": {
+    "abuse": 2
+   },
+   "alone": "abuse",
+   "vote": "abuse",
+   "june": "abuse",
+   "old": "abuse",
+   "posts": 2,
+   "sources": 1,
+   "strong": ""
+  },
+  "kodari": {
+   "near": {},
+   "far": {
+    "continues": 1
+   },
+   "choices": {
+    "continues": 1
+   },
+   "alone": "continues",
+   "vote": "continues",
+   "june": "",
+   "old": "continues",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "konoj": {
+   "near": {},
+   "far": {
+    "whose": 25
+   },
+   "choices": {
+    "whose": 25
+   },
+   "alone": "whose",
+   "vote": "whose",
+   "june": "",
+   "old": "whose",
+   "posts": 18,
+   "sources": 15,
+   "strong": "whose"
+  },
+  "kroz": {
+   "near": {
+    "through": 1
+   },
+   "far": {
+    "through": 61
+   },
+   "choices": {
+    "through": 62
+   },
+   "alone": "through",
+   "vote": "through",
+   "june": "through",
+   "old": "through",
+   "posts": 34,
+   "sources": 28,
+   "strong": "through"
+  },
+  "kudsimo": {
+   "near": {
+    "world": 3
+   },
+   "far": {},
+   "choices": {
+    "world": 3
+   },
+   "alone": "world",
+   "vote": "world",
+   "june": "world",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "laķař": {
+   "near": {
+    "problems": 1
+   },
+   "far": {
+    "problems": 21
+   },
+   "choices": {
+    "problems": 22
+   },
+   "alone": "problems",
+   "vote": "problems",
+   "june": "problems",
+   "old": "problems",
+   "posts": 14,
+   "sources": 13,
+   "strong": "problems"
+  },
+  "lařove": {
+   "near": {
+    "claiming": 1
+   },
+   "far": {},
+   "choices": {
+    "claiming": 1
+   },
+   "alone": "claiming",
+   "vote": "claiming",
+   "june": "claiming",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "leari": {
+   "near": {
+    "had": 1
+   },
+   "far": {
+    "had": 53,
+    "have": 1
+   },
+   "choices": {
+    "had": 54,
+    "have": 1
+   },
+   "alone": "",
+   "vote": "had",
+   "june": "had",
+   "old": "had",
+   "posts": 34,
+   "sources": 28,
+   "strong": ""
+  },
+  "lelar": {
+   "near": {
+    "make": 1
+   },
+   "far": {
+    "make": 41
+   },
+   "choices": {
+    "make": 42
+   },
+   "alone": "make",
+   "vote": "make",
+   "june": "make",
+   "old": "make",
+   "posts": 29,
+   "sources": 19,
+   "strong": "make"
+  },
+  "lena": {
+   "near": {
+    "but": 8
+   },
+   "far": {
+    "but": 211,
+    "many": 47,
+    "he": 1
+   },
+   "choices": {
+    "but": 219,
+    "many": 47,
+    "he": 1
+   },
+   "alone": "",
+   "vote": "but",
+   "june": "but",
+   "old": "but",
+   "posts": 71,
+   "sources": 55,
+   "strong": ""
+  },
+  "lengero": {
+   "near": {
+    "them": 4
+   },
+   "far": {
+    "their": 227,
+    "them": 78
+   },
+   "choices": {
+    "their": 227,
+    "them": 82
+   },
+   "alone": "",
+   "vote": "their",
+   "june": "them",
+   "old": "their",
+   "posts": 70,
+   "sources": 58,
+   "strong": ""
+  },
+  "ležuri": {
+   "near": {},
+   "far": {
+    "overlook": 1
+   },
+   "choices": {
+    "overlook": 1
+   },
+   "alone": "overlook",
+   "vote": "overlook",
+   "june": "",
+   "old": "overlook",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "liad": {
+   "near": {
+    "can": 7
+   },
+   "far": {},
+   "choices": {
+    "can": 7
+   },
+   "alone": "can",
+   "vote": "can",
+   "june": "can",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "lizaengro": {
+   "near": {
+    "longer": 1
+   },
+   "far": {},
+   "choices": {
+    "longer": 1
+   },
+   "alone": "longer",
+   "vote": "longer",
+   "june": "longer",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "lugfala": {
+   "near": {
+    "highly": 1
+   },
+   "far": {
+    "highly": 11
+   },
+   "choices": {
+    "highly": 12
+   },
+   "alone": "highly",
+   "vote": "highly",
+   "june": "highly",
+   "old": "highly",
+   "posts": 10,
+   "sources": 10,
+   "strong": "highly"
+  },
+  "luibeni": {
+   "near": {
+    "taking": 1
+   },
+   "far": {},
+   "choices": {
+    "taking": 1
+   },
+   "alone": "taking",
+   "vote": "taking",
+   "june": "taking",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "makalo": {
+   "near": {},
+   "far": {
+    "useful": 8
+   },
+   "choices": {
+    "useful": 8
+   },
+   "alone": "useful",
+   "vote": "useful",
+   "june": "",
+   "old": "useful",
+   "posts": 8,
+   "sources": 8,
+   "strong": "useful"
+  },
+  "maškar": {
+   "near": {},
+   "far": {
+    "between": 55
+   },
+   "choices": {
+    "between": 55
+   },
+   "alone": "between",
+   "vote": "between",
+   "june": "",
+   "old": "between",
+   "posts": 31,
+   "sources": 31,
+   "strong": "between"
+  },
+  "metoda": {
+   "near": {},
+   "far": {
+    "method": 3,
+    "methods": 1
+   },
+   "choices": {
+    "method": 3,
+    "methods": 1
+   },
+   "alone": "",
+   "vote": "method",
+   "june": "",
+   "old": "method",
+   "posts": 4,
+   "sources": 4,
+   "strong": ""
+  },
+  "miřipe": {
+   "near": {
+    "what": 4
+   },
+   "far": {},
+   "choices": {
+    "what": 4
+   },
+   "alone": "what",
+   "vote": "what",
+   "june": "what",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "miřno": {
+   "near": {},
+   "far": {
+    "open": 11
+   },
+   "choices": {
+    "open": 11
+   },
+   "alone": "open",
+   "vote": "open",
+   "june": "",
+   "old": "open",
+   "posts": 7,
+   "sources": 7,
+   "strong": "open"
+  },
+  "muciben": {
+   "near": {},
+   "far": {
+    "might": 95
+   },
+   "choices": {
+    "might": 95
+   },
+   "alone": "might",
+   "vote": "might",
+   "june": "",
+   "old": "might",
+   "posts": 28,
+   "sources": 20,
+   "strong": "might"
+  },
+  "munano": {
+   "near": {},
+   "far": {
+    "high": 21
+   },
+   "choices": {
+    "high": 21
+   },
+   "alone": "high",
+   "vote": "high",
+   "june": "",
+   "old": "high",
+   "posts": 14,
+   "sources": 13,
+   "strong": "high"
+  },
+  "mupfest": {
+   "near": {},
+   "far": {
+    "directly": 7
+   },
+   "choices": {
+    "directly": 7
+   },
+   "alone": "directly",
+   "vote": "directly",
+   "june": "",
+   "old": "directly",
+   "posts": 6,
+   "sources": 6,
+   "strong": "directly"
+  },
+  "mupťsi": {
+   "near": {
+    "eliminated": 1
+   },
+   "far": {},
+   "choices": {
+    "eliminated": 1
+   },
+   "alone": "eliminated",
+   "vote": "eliminated",
+   "june": "eliminated",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "na": {
+   "near": {
+    "not": 21
+   },
+   "far": {
+    "not": 393
+   },
+   "choices": {
+    "not": 414
+   },
+   "alone": "not",
+   "vote": "not",
+   "june": "not",
+   "old": "not",
+   "posts": 76,
+   "sources": 59,
+   "strong": "not"
+  },
+  "nasul": {
+   "near": {},
+   "far": {
+    "bad": 2
+   },
+   "choices": {
+    "bad": 2
+   },
+   "alone": "bad",
+   "vote": "bad",
+   "june": "",
+   "old": "bad",
+   "posts": 2,
+   "sources": 2,
+   "strong": "bad"
+  },
+  "natiben": {
+   "near": {
+    "need": 1
+   },
+   "far": {},
+   "choices": {
+    "need": 1
+   },
+   "alone": "need",
+   "vote": "need",
+   "june": "need",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "navimo": {
+   "near": {},
+   "far": {
+    "choice": 9
+   },
+   "choices": {
+    "choice": 9
+   },
+   "alone": "choice",
+   "vote": "choice",
+   "june": "",
+   "old": "choice",
+   "posts": 5,
+   "sources": 5,
+   "strong": "choice"
+  },
+  "naķuri": {
+   "near": {},
+   "far": {
+    "critic": 5
+   },
+   "choices": {
+    "critic": 5
+   },
+   "alone": "critic",
+   "vote": "critic",
+   "june": "",
+   "old": "critic",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "neig": {
+   "near": {
+    "one": 3
+   },
+   "far": {},
+   "choices": {
+    "one": 3
+   },
+   "alone": "one",
+   "vote": "one",
+   "june": "one",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "nibeni": {
+   "near": {},
+   "far": {
+    "changes": 8
+   },
+   "choices": {
+    "changes": 8
+   },
+   "alone": "changes",
+   "vote": "changes",
+   "june": "",
+   "old": "changes",
+   "posts": 5,
+   "sources": 5,
+   "strong": "changes"
+  },
+  "nipuri": {
+   "near": {
+    "non": 2
+   },
+   "far": {
+    "non": 21
+   },
+   "choices": {
+    "non": 23
+   },
+   "alone": "non",
+   "vote": "non",
+   "june": "non",
+   "old": "non",
+   "posts": 11,
+   "sources": 11,
+   "strong": "non"
+  },
+  "nis": {
+   "near": {
+    "also": 4
+   },
+   "far": {
+    "also": 66
+   },
+   "choices": {
+    "also": 70
+   },
+   "alone": "also",
+   "vote": "also",
+   "june": "also",
+   "old": "also",
+   "posts": 30,
+   "sources": 26,
+   "strong": "also"
+  },
+  "nišani": {
+   "near": {
+    "risk": 1
+   },
+   "far": {
+    "risk": 5
+   },
+   "choices": {
+    "risk": 6
+   },
+   "alone": "risk",
+   "vote": "risk",
+   "june": "risk",
+   "old": "risk",
+   "posts": 4,
+   "sources": 2,
+   "strong": "risk"
+  },
+  "nubtsim": {
+   "near": {
+    "already": 1
+   },
+   "far": {},
+   "choices": {
+    "already": 1
+   },
+   "alone": "already",
+   "vote": "already",
+   "june": "already",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "nudzar": {
+   "near": {},
+   "far": {
+    "create": 12
+   },
+   "choices": {
+    "create": 12
+   },
+   "alone": "create",
+   "vote": "create",
+   "june": "",
+   "old": "create",
+   "posts": 10,
+   "sources": 9,
+   "strong": "create"
+  },
+  "nuniben": {
+   "near": {
+    "such": 3
+   },
+   "far": {
+    "such": 128
+   },
+   "choices": {
+    "such": 131
+   },
+   "alone": "such",
+   "vote": "such",
+   "june": "such",
+   "old": "such",
+   "posts": 51,
+   "sources": 45,
+   "strong": "such"
+  },
+  "nunreni": {
+   "near": {},
+   "far": {
+    "given": 20
+   },
+   "choices": {
+    "given": 20
+   },
+   "alone": "given",
+   "vote": "given",
+   "june": "",
+   "old": "given",
+   "posts": 16,
+   "sources": 14,
+   "strong": "given"
+  },
+  "nuķes": {
+   "near": {},
+   "far": {
+    "less": 21
+   },
+   "choices": {
+    "less": 21
+   },
+   "alone": "less",
+   "vote": "less",
+   "june": "",
+   "old": "less",
+   "posts": 14,
+   "sources": 13,
+   "strong": "less"
+  },
+  "nužti": {
+   "near": {
+    "possible": 1
+   },
+   "far": {},
+   "choices": {
+    "possible": 1
+   },
+   "alone": "possible",
+   "vote": "possible",
+   "june": "possible",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "od'ipen": {
+   "near": {},
+   "far": {
+    "consequence": 1
+   },
+   "choices": {
+    "consequence": 1
+   },
+   "alone": "consequence",
+   "vote": "consequence",
+   "june": "",
+   "old": "consequence",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "onťimo": {
+   "near": {},
+   "far": {
+    "preparation": 3
+   },
+   "choices": {
+    "preparation": 3
+   },
+   "alone": "preparation",
+   "vote": "preparation",
+   "june": "",
+   "old": "preparation",
+   "posts": 3,
+   "sources": 3,
+   "strong": "preparation"
+  },
+  "opfiben": {
+   "near": {
+    "both": 1
+   },
+   "far": {},
+   "choices": {
+    "both": 1
+   },
+   "alone": "both",
+   "vote": "both",
+   "june": "both",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "orcani": {
+   "near": {},
+   "far": {
+    "obscure": 1
+   },
+   "choices": {
+    "obscure": 1
+   },
+   "alone": "obscure",
+   "vote": "obscure",
+   "june": "",
+   "old": "obscure",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "ottķer": {
+   "near": {},
+   "far": {
+    "survey": 2,
+    "evaluate": 1
+   },
+   "choices": {
+    "survey": 2,
+    "evaluate": 1
+   },
+   "alone": "",
+   "vote": "survey",
+   "june": "",
+   "old": "survey",
+   "posts": 2,
+   "sources": 2,
+   "strong": ""
+  },
+  "oř": {
+   "near": {},
+   "far": {
+    "tense": 1
+   },
+   "choices": {
+    "tense": 1
+   },
+   "alone": "tense",
+   "vote": "tense",
+   "june": "",
+   "old": "tense",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "pabkar": {
+   "near": {},
+   "far": {
+    "heal": 5
+   },
+   "choices": {
+    "heal": 5
+   },
+   "alone": "heal",
+   "vote": "heal",
+   "june": "",
+   "old": "heal",
+   "posts": 4,
+   "sources": 2,
+   "strong": "heal"
+  },
+  "paleas'": {
+   "near": {
+    "reasons": 1
+   },
+   "far": {},
+   "choices": {
+    "reasons": 1
+   },
+   "alone": "reasons",
+   "vote": "reasons",
+   "june": "reasons",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "palebi": {
+   "near": {
+    "relationships": 6
+   },
+   "far": {},
+   "choices": {
+    "relationships": 6
+   },
+   "alone": "relationships",
+   "vote": "relationships",
+   "june": "relationships",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "palede": {
+   "near": {
+    "remaining": 1
+   },
+   "far": {},
+   "choices": {
+    "remaining": 1
+   },
+   "alone": "remaining",
+   "vote": "remaining",
+   "june": "remaining",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "paledi": {
+   "near": {
+    "rewards": 1
+   },
+   "far": {},
+   "choices": {
+    "rewards": 1
+   },
+   "alone": "rewards",
+   "vote": "rewards",
+   "june": "rewards",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "palegop": {
+   "near": {
+    "requires": 1
+   },
+   "far": {},
+   "choices": {
+    "requires": 1
+   },
+   "alone": "requires",
+   "vote": "requires",
+   "june": "requires",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "palepei": {
+   "near": {
+    "respectful": 1
+   },
+   "far": {},
+   "choices": {
+    "respectful": 1
+   },
+   "alone": "respectful",
+   "vote": "respectful",
+   "june": "respectful",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "paleripe": {
+   "near": {
+    "responsibility": 2
+   },
+   "far": {},
+   "choices": {
+    "responsibility": 2
+   },
+   "alone": "responsibility",
+   "vote": "responsibility",
+   "june": "responsibility",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "palesa": {
+   "near": {
+    "realize": 1
+   },
+   "far": {},
+   "choices": {
+    "realize": 1
+   },
+   "alone": "realize",
+   "vote": "realize",
+   "june": "realize",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "paležu": {
+   "near": {
+    "relationship": 3
+   },
+   "far": {},
+   "choices": {
+    "relationship": 3
+   },
+   "alone": "relationship",
+   "vote": "relationship",
+   "june": "relationship",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "pačkă": {
+   "near": {
+    "evil": 26
+   },
+   "far": {
+    "evil": 192
+   },
+   "choices": {
+    "evil": 218
+   },
+   "alone": "evil",
+   "vote": "evil",
+   "june": "evil",
+   "old": "evil",
+   "posts": 11,
+   "sources": 3,
+   "strong": "evil"
+  },
+  "pesdima": {
+   "near": {},
+   "far": {
+    "honest": 1
+   },
+   "choices": {
+    "honest": 1
+   },
+   "alone": "honest",
+   "vote": "honest",
+   "june": "",
+   "old": "honest",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "peťťo": {
+   "near": {
+    "treated": 2,
+    "treat": 1,
+    "treatment": 1,
+    "treats": 1
+   },
+   "far": {},
+   "choices": {
+    "treated": 2,
+    "treat": 1,
+    "treatment": 1,
+    "treats": 1
+   },
+   "alone": "",
+   "vote": "treated",
+   "june": "treated",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "phaphfa": {
+   "near": {
+    "narrow": 1
+   },
+   "far": {},
+   "choices": {
+    "narrow": 1
+   },
+   "alone": "narrow",
+   "vote": "narrow",
+   "june": "narrow",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "pharsim": {
+   "near": {
+    "do": 1
+   },
+   "far": {},
+   "choices": {
+    "do": 1
+   },
+   "alone": "do",
+   "vote": "do",
+   "june": "do",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "phašar": {
+   "near": {
+    "carry": 1
+   },
+   "far": {
+    "carry": 2
+   },
+   "choices": {
+    "carry": 3
+   },
+   "alone": "carry",
+   "vote": "carry",
+   "june": "carry",
+   "old": "carry",
+   "posts": 3,
+   "sources": 3,
+   "strong": "carry"
+  },
+  "phesuri": {
+   "near": {
+    "important": 2
+   },
+   "far": {
+    "import": 2
+   },
+   "choices": {
+    "import": 2,
+    "important": 2
+   },
+   "alone": "",
+   "vote": "",
+   "june": "important",
+   "old": "import",
+   "posts": 3,
+   "sources": 3,
+   "strong": ""
+  },
+  "phinar": {
+   "near": {},
+   "far": {
+    "assess": 1
+   },
+   "choices": {
+    "assess": 1
+   },
+   "alone": "assess",
+   "vote": "assess",
+   "june": "",
+   "old": "assess",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "phisimo": {
+   "near": {},
+   "far": {
+    "sent": 2
+   },
+   "choices": {
+    "sent": 2
+   },
+   "alone": "sent",
+   "vote": "sent",
+   "june": "",
+   "old": "sent",
+   "posts": 2,
+   "sources": 2,
+   "strong": "sent"
+  },
+  "phosuri": {
+   "near": {},
+   "far": {
+    "impact": 3
+   },
+   "choices": {
+    "impact": 3
+   },
+   "alone": "impact",
+   "vote": "impact",
+   "june": "",
+   "old": "impact",
+   "posts": 3,
+   "sources": 3,
+   "strong": "impact"
+  },
+  "phuncen": {
+   "near": {
+    "if": 5
+   },
+   "far": {},
+   "choices": {
+    "if": 5
+   },
+   "alone": "if",
+   "vote": "if",
+   "june": "if",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "pivphar": {
+   "near": {},
+   "far": {
+    "prepare": 2
+   },
+   "choices": {
+    "prepare": 2
+   },
+   "alone": "prepare",
+   "vote": "prepare",
+   "june": "",
+   "old": "prepare",
+   "posts": 2,
+   "sources": 2,
+   "strong": "prepare"
+  },
+  "pizuri": {
+   "near": {
+    "human": 1
+   },
+   "far": {},
+   "choices": {
+    "human": 1
+   },
+   "alone": "human",
+   "vote": "human",
+   "june": "human",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "pišani": {
+   "near": {},
+   "far": {
+    "systems": 3
+   },
+   "choices": {
+    "systems": 3
+   },
+   "alone": "systems",
+   "vote": "systems",
+   "june": "",
+   "old": "systems",
+   "posts": 3,
+   "sources": 3,
+   "strong": "systems"
+  },
+  "poks'na": {
+   "near": {},
+   "far": {
+    "supports": 2
+   },
+   "choices": {
+    "supports": 2
+   },
+   "alone": "supports",
+   "vote": "supports",
+   "june": "",
+   "old": "supports",
+   "posts": 2,
+   "sources": 2,
+   "strong": "supports"
+  },
+  "porover": {
+   "near": {
+    "holds": 1
+   },
+   "far": {
+    "hold": 2
+   },
+   "choices": {
+    "hold": 2,
+    "holds": 1
+   },
+   "alone": "",
+   "vote": "hold",
+   "june": "holds",
+   "old": "hold",
+   "posts": 3,
+   "sources": 2,
+   "strong": ""
+  },
+  "pořali": {
+   "near": {},
+   "far": {
+    "principle": 9,
+    "principles": 2,
+    "event": 1
+   },
+   "choices": {
+    "principle": 9,
+    "principles": 2,
+    "event": 1
+   },
+   "alone": "",
+   "vote": "principle",
+   "june": "",
+   "old": "principle",
+   "posts": 9,
+   "sources": 9,
+   "strong": ""
+  },
+  "prot": {
+   "near": {
+    "against": 6
+   },
+   "far": {
+    "against": 30,
+    "anti": 1
+   },
+   "choices": {
+    "against": 36,
+    "anti": 1
+   },
+   "alone": "",
+   "vote": "against",
+   "june": "against",
+   "old": "against",
+   "posts": 19,
+   "sources": 11,
+   "strong": ""
+  },
+  "puliben": {
+   "near": {},
+   "far": {
+    "laboratory": 4
+   },
+   "choices": {
+    "laboratory": 4
+   },
+   "alone": "laboratory",
+   "vote": "laboratory",
+   "june": "",
+   "old": "laboratory",
+   "posts": 4,
+   "sources": 4,
+   "strong": "laboratory"
+  },
+  "rešali": {
+   "near": {
+    "principle": 1
+   },
+   "far": {
+    "prince": 1
+   },
+   "choices": {
+    "prince": 1,
+    "principle": 1
+   },
+   "alone": "",
+   "vote": "",
+   "june": "principle",
+   "old": "prince",
+   "posts": 2,
+   "sources": 2,
+   "strong": ""
+  },
+  "riad": {
+   "near": {
+    "who": 4
+   },
+   "far": {},
+   "choices": {
+    "who": 4
+   },
+   "alone": "who",
+   "vote": "who",
+   "june": "who",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "riseni": {
+   "near": {
+    "they": 3
+   },
+   "far": {},
+   "choices": {
+    "they": 3
+   },
+   "alone": "they",
+   "vote": "they",
+   "june": "they",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "rižža": {
+   "near": {
+    "force": 1,
+    "forces": 1
+   },
+   "far": {},
+   "choices": {
+    "force": 1,
+    "forces": 1
+   },
+   "alone": "",
+   "vote": "",
+   "june": "",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "rorlin": {
+   "near": {},
+   "far": {
+    "robust": 1
+   },
+   "choices": {
+    "robust": 1
+   },
+   "alone": "robust",
+   "vote": "robust",
+   "june": "",
+   "old": "robust",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "roťpha": {
+   "near": {
+    "approach": 1
+   },
+   "far": {},
+   "choices": {
+    "approach": 1
+   },
+   "alone": "approach",
+   "vote": "approach",
+   "june": "approach",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "san": {
+   "near": {
+    "with": 9
+   },
+   "far": {},
+   "choices": {
+    "with": 9
+   },
+   "alone": "with",
+   "vote": "with",
+   "june": "with",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "saruri": {
+   "near": {},
+   "far": {
+    "translates": 1
+   },
+   "choices": {
+    "translates": 1
+   },
+   "alone": "translates",
+   "vote": "translates",
+   "june": "",
+   "old": "translates",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "sekjev": {
+   "near": {},
+   "far": {
+    "only": 82
+   },
+   "choices": {
+    "only": 82
+   },
+   "alone": "only",
+   "vote": "only",
+   "june": "",
+   "old": "only",
+   "posts": 34,
+   "sources": 33,
+   "strong": "only"
+  },
+  "si": {
+   "near": {
+    "is": 35,
+    "be": 14
+   },
+   "far": {
+    "is": 879,
+    "are": 320,
+    "art": 1,
+    "be": 1,
+    "for": 1,
+    "lies": 1
+   },
+   "choices": {
+    "is": 914,
+    "are": 320,
+    "be": 15,
+    "art": 1,
+    "for": 1,
+    "lies": 1
+   },
+   "alone": "",
+   "vote": "is",
+   "june": "is",
+   "old": "is",
+   "posts": 88,
+   "sources": 77,
+   "strong": ""
+  },
+  "sivani": {
+   "near": {
+    "clear": 1,
+    "clearing": 1
+   },
+   "far": {},
+   "choices": {
+    "clear": 1,
+    "clearing": 1
+   },
+   "alone": "",
+   "vote": "",
+   "june": "",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "soske": {
+   "near": {},
+   "far": {
+    "what": 38,
+    "why": 6,
+    "whatever": 2
+   },
+   "choices": {
+    "what": 38,
+    "why": 6,
+    "whatever": 2
+   },
+   "alone": "",
+   "vote": "what",
+   "june": "",
+   "old": "what",
+   "posts": 18,
+   "sources": 12,
+   "strong": ""
+  },
+  "suķimo": {
+   "near": {},
+   "far": {
+    "combines": 1
+   },
+   "choices": {
+    "combines": 1
+   },
+   "alone": "combines",
+   "vote": "combines",
+   "june": "",
+   "old": "combines",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "sušeli": {
+   "near": {},
+   "far": {
+    "possibility": 8
+   },
+   "choices": {
+    "possibility": 8
+   },
+   "alone": "possibility",
+   "vote": "possibility",
+   "june": "",
+   "old": "possibility",
+   "posts": 8,
+   "sources": 8,
+   "strong": "possibility"
+  },
+  "tažnke": {
+   "near": {
+    "build": 1
+   },
+   "far": {},
+   "choices": {
+    "build": 1
+   },
+   "alone": "build",
+   "vote": "build",
+   "june": "build",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "ten": {
+   "near": {
+    "on": 2
+   },
+   "far": {
+    "on": 5
+   },
+   "choices": {
+    "on": 7
+   },
+   "alone": "on",
+   "vote": "on",
+   "june": "on",
+   "old": "on",
+   "posts": 3,
+   "sources": 2,
+   "strong": "on"
+  },
+  "ter": {
+   "near": {
+    "of": 53
+   },
+   "far": {
+    "of": 2032,
+    "for": 148
+   },
+   "choices": {
+    "of": 2085,
+    "for": 148
+   },
+   "alone": "",
+   "vote": "of",
+   "june": "of",
+   "old": "of",
+   "posts": 96,
+   "sources": 80,
+   "strong": ""
+  },
+  "toripen": {
+   "near": {},
+   "far": {
+    "adds": 1
+   },
+   "choices": {
+    "adds": 1
+   },
+   "alone": "adds",
+   "vote": "adds",
+   "june": "",
+   "old": "adds",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "tužali": {
+   "near": {},
+   "far": {
+    "acting": 5
+   },
+   "choices": {
+    "acting": 5
+   },
+   "alone": "acting",
+   "vote": "acting",
+   "june": "",
+   "old": "acting",
+   "posts": 2,
+   "sources": 2,
+   "strong": "acting"
+  },
+  "umkiben": {
+   "near": {},
+   "far": {
+    "feasible": 3
+   },
+   "choices": {
+    "feasible": 3
+   },
+   "alone": "feasible",
+   "vote": "feasible",
+   "june": "",
+   "old": "feasible",
+   "posts": 2,
+   "sources": 2,
+   "strong": "feasible"
+  },
+  "uzăšo": {
+   "near": {},
+   "far": {
+    "numbers": 4
+   },
+   "choices": {
+    "numbers": 4
+   },
+   "alone": "numbers",
+   "vote": "numbers",
+   "june": "",
+   "old": "numbers",
+   "posts": 4,
+   "sources": 4,
+   "strong": "numbers"
+  },
+  "uťari": {
+   "near": {
+    "neutral": 5
+   },
+   "far": {
+    "neutral": 8
+   },
+   "choices": {
+    "neutral": 13
+   },
+   "alone": "neutral",
+   "vote": "neutral",
+   "june": "neutral",
+   "old": "neutral",
+   "posts": 6,
+   "sources": 4,
+   "strong": "neutral"
+  },
+  "uťiben": {
+   "near": {
+    "ethical": 2
+   },
+   "far": {},
+   "choices": {
+    "ethical": 2
+   },
+   "alone": "ethical",
+   "vote": "ethical",
+   "june": "ethical",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "vapeli": {
+   "near": {},
+   "far": {
+    "limit": 3
+   },
+   "choices": {
+    "limit": 3
+   },
+   "alone": "limit",
+   "vote": "limit",
+   "june": "",
+   "old": "limit",
+   "posts": 3,
+   "sources": 3,
+   "strong": "limit"
+  },
+  "ve": {
+   "near": {
+    "and": 33
+   },
+   "far": {},
+   "choices": {
+    "and": 33
+   },
+   "alone": "and",
+   "vote": "and",
+   "june": "and",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "vizuri": {
+   "near": {},
+   "far": {
+    "benign": 3
+   },
+   "choices": {
+    "benign": 3
+   },
+   "alone": "benign",
+   "vote": "benign",
+   "june": "",
+   "old": "benign",
+   "posts": 3,
+   "sources": 2,
+   "strong": "benign"
+  },
+  "viķare": {
+   "near": {
+    "does": 2
+   },
+   "far": {
+    "does": 57
+   },
+   "choices": {
+    "does": 59
+   },
+   "alone": "does",
+   "vote": "does",
+   "june": "does",
+   "old": "does",
+   "posts": 28,
+   "sources": 21,
+   "strong": "does"
+  },
+  "višimo": {
+   "near": {},
+   "far": {
+    "sample": 1
+   },
+   "choices": {
+    "sample": 1
+   },
+   "alone": "sample",
+   "vote": "sample",
+   "june": "",
+   "old": "sample",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "voaliut": {
+   "near": {
+    "coercive": 1
+   },
+   "far": {},
+   "choices": {
+    "coercive": 1
+   },
+   "alone": "coercive",
+   "vote": "coercive",
+   "june": "coercive",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "yat": {
+   "near": {
+    "are": 9
+   },
+   "far": {},
+   "choices": {
+    "are": 9
+   },
+   "alone": "are",
+   "vote": "are",
+   "june": "are",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "zafali": {
+   "near": {},
+   "far": {
+    "affect": 6
+   },
+   "choices": {
+    "affect": 6
+   },
+   "alone": "affect",
+   "vote": "affect",
+   "june": "",
+   "old": "affect",
+   "posts": 5,
+   "sources": 5,
+   "strong": "affect"
+  },
+  "zamzo": {
+   "near": {},
+   "far": {
+    "multi": 2
+   },
+   "choices": {
+    "multi": 2
+   },
+   "alone": "multi",
+   "vote": "multi",
+   "june": "",
+   "old": "multi",
+   "posts": 2,
+   "sources": 2,
+   "strong": "multi"
+  },
+  "zetin": {
+   "near": {
+    "same": 2
+   },
+   "far": {},
+   "choices": {
+    "same": 2
+   },
+   "alone": "same",
+   "vote": "same",
+   "june": "same",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "zetins": {
+   "near": {
+    "same": 1
+   },
+   "far": {},
+   "choices": {
+    "same": 1
+   },
+   "alone": "same",
+   "vote": "same",
+   "june": "same",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "zicpari": {
+   "near": {
+    "likewise": 1
+   },
+   "far": {
+    "likewise": 1
+   },
+   "choices": {
+    "likewise": 2
+   },
+   "alone": "likewise",
+   "vote": "likewise",
+   "june": "likewise",
+   "old": "likewise",
+   "posts": 2,
+   "sources": 1,
+   "strong": ""
+  },
+  "zirke": {
+   "near": {
+    "about": 2
+   },
+   "far": {
+    "about": 90,
+    "around": 10
+   },
+   "choices": {
+    "about": 92,
+    "around": 10
+   },
+   "alone": "",
+   "vote": "about",
+   "june": "about",
+   "old": "about",
+   "posts": 48,
+   "sources": 40,
+   "strong": ""
+  },
+  "čaleli": {
+   "near": {
+    "been": 1
+   },
+   "far": {
+    "unintended": 2
+   },
+   "choices": {
+    "unintended": 2,
+    "been": 1
+   },
+   "alone": "",
+   "vote": "unintended",
+   "june": "been",
+   "old": "unintended",
+   "posts": 3,
+   "sources": 3,
+   "strong": ""
+  },
+  "čib": {
+   "near": {},
+   "far": {
+    "language": 22,
+    "document": 1
+   },
+   "choices": {
+    "language": 22,
+    "document": 1
+   },
+   "alone": "",
+   "vote": "language",
+   "june": "",
+   "old": "language",
+   "posts": 13,
+   "sources": 13,
+   "strong": ""
+  },
+  "čiķer": {
+   "near": {},
+   "far": {
+    "point": 19
+   },
+   "choices": {
+    "point": 19
+   },
+   "alone": "point",
+   "vote": "point",
+   "june": "",
+   "old": "point",
+   "posts": 15,
+   "sources": 15,
+   "strong": "point"
+  },
+  "čolimo": {
+   "near": {},
+   "far": {
+    "hidden": 7
+   },
+   "choices": {
+    "hidden": 7
+   },
+   "alone": "hidden",
+   "vote": "hidden",
+   "june": "",
+   "old": "hidden",
+   "posts": 4,
+   "sources": 4,
+   "strong": "hidden"
+  },
+  "čorima": {
+   "near": {},
+   "far": {
+    "current": 6
+   },
+   "choices": {
+    "current": 6
+   },
+   "alone": "current",
+   "vote": "current",
+   "june": "",
+   "old": "current",
+   "posts": 3,
+   "sources": 3,
+   "strong": "current"
+  },
+  "čudsim": {
+   "near": {
+    "must": 5
+   },
+   "far": {},
+   "choices": {
+    "must": 5
+   },
+   "alone": "must",
+   "vote": "must",
+   "june": "must",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "ķa": {
+   "near": {
+    "as": 17,
+    "should": 6,
+    "would": 1
+   },
+   "far": {
+    "as": 507,
+    "would": 69,
+    "to": 1
+   },
+   "choices": {
+    "as": 524,
+    "would": 70,
+    "should": 6,
+    "to": 1
+   },
+   "alone": "",
+   "vote": "as",
+   "june": "as",
+   "old": "as",
+   "posts": 89,
+   "sources": 73,
+   "strong": ""
+  },
+  "ķaoven": {
+   "near": {},
+   "far": {
+    "tools": 10
+   },
+   "choices": {
+    "tools": 10
+   },
+   "alone": "tools",
+   "vote": "tools",
+   "june": "",
+   "old": "tools",
+   "posts": 5,
+   "sources": 6,
+   "strong": "tools"
+  },
+  "ķasere": {
+   "near": {},
+   "far": {
+    "containing": 4
+   },
+   "choices": {
+    "containing": 4
+   },
+   "alone": "containing",
+   "vote": "containing",
+   "june": "",
+   "old": "containing",
+   "posts": 2,
+   "sources": 2,
+   "strong": "containing"
+  },
+  "ķenare": {
+   "near": {
+    "have": 4
+   },
+   "far": {
+    "have": 162,
+    "has": 125,
+    "hast": 4
+   },
+   "choices": {
+    "have": 166,
+    "has": 125,
+    "hast": 4
+   },
+   "alone": "",
+   "vote": "have",
+   "june": "have",
+   "old": "have",
+   "posts": 71,
+   "sources": 56,
+   "strong": ""
+  },
+  "ķipuri": {
+   "near": {},
+   "far": {
+    "analogy": 1,
+    "richer": 1
+   },
+   "choices": {
+    "analogy": 1,
+    "richer": 1
+   },
+   "alone": "",
+   "vote": "",
+   "june": "",
+   "old": "",
+   "posts": 2,
+   "sources": 2,
+   "strong": ""
+  },
+  "ķičfe": {
+   "near": {
+    "character": 9
+   },
+   "far": {},
+   "choices": {
+    "character": 9
+   },
+   "alone": "character",
+   "vote": "character",
+   "june": "character",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "ķunkar": {
+   "near": {
+    "mean": 2
+   },
+   "far": {
+    "mean": 13
+   },
+   "choices": {
+    "mean": 15
+   },
+   "alone": "mean",
+   "vote": "mean",
+   "june": "mean",
+   "old": "mean",
+   "posts": 11,
+   "sources": 9,
+   "strong": "mean"
+  },
+  "řankar": {
+   "near": {},
+   "far": {
+    "miss": 1
+   },
+   "choices": {
+    "miss": 1
+   },
+   "alone": "miss",
+   "vote": "miss",
+   "june": "",
+   "old": "miss",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "řuipen": {
+   "near": {
+    "even": 3
+   },
+   "far": {
+    "eve": 4
+   },
+   "choices": {
+    "eve": 4,
+    "even": 3
+   },
+   "alone": "",
+   "vote": "eve",
+   "june": "even",
+   "old": "eve",
+   "posts": 3,
+   "sources": 2,
+   "strong": ""
+  },
+  "řusiben": {
+   "near": {},
+   "far": {
+    "visible": 3
+   },
+   "choices": {
+    "visible": 3
+   },
+   "alone": "visible",
+   "vote": "visible",
+   "june": "",
+   "old": "visible",
+   "posts": 2,
+   "sources": 2,
+   "strong": "visible"
+  },
+  "řuķar": {
+   "near": {
+    "allow": 1
+   },
+   "far": {
+    "allow": 7
+   },
+   "choices": {
+    "allow": 8
+   },
+   "alone": "allow",
+   "vote": "allow",
+   "june": "allow",
+   "old": "allow",
+   "posts": 7,
+   "sources": 6,
+   "strong": "allow"
+  },
+  "šaimai": {
+   "near": {
+    "suggestion": 1
+   },
+   "far": {},
+   "choices": {
+    "suggestion": 1
+   },
+   "alone": "suggestion",
+   "vote": "suggestion",
+   "june": "suggestion",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "šanari": {
+   "near": {},
+   "far": {
+    "better": 12
+   },
+   "choices": {
+    "better": 12
+   },
+   "alone": "better",
+   "vote": "better",
+   "june": "",
+   "old": "better",
+   "posts": 8,
+   "sources": 5,
+   "strong": "better"
+  },
+  "šekike": {
+   "near": {
+    "giving": 1
+   },
+   "far": {},
+   "choices": {
+    "giving": 1
+   },
+   "alone": "giving",
+   "vote": "giving",
+   "june": "giving",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "ťeceni": {
+   "near": {},
+   "far": {
+    "goal": 14,
+    "goals": 1
+   },
+   "choices": {
+    "goal": 14,
+    "goals": 1
+   },
+   "alone": "",
+   "vote": "goal",
+   "june": "",
+   "old": "goal",
+   "posts": 7,
+   "sources": 8,
+   "strong": ""
+  },
+  "ťigdov": {
+   "near": {},
+   "far": {
+    "cases": 2
+   },
+   "choices": {
+    "cases": 2
+   },
+   "alone": "cases",
+   "vote": "cases",
+   "june": "",
+   "old": "cases",
+   "posts": 2,
+   "sources": 2,
+   "strong": "cases"
+  },
+  "ťipimo": {
+   "near": {},
+   "far": {
+    "differ": 3
+   },
+   "choices": {
+    "differ": 3
+   },
+   "alone": "differ",
+   "vote": "differ",
+   "june": "",
+   "old": "differ",
+   "posts": 3,
+   "sources": 3,
+   "strong": "differ"
+  },
+  "ťosž": {
+   "near": {
+    "control": 1
+   },
+   "far": {},
+   "choices": {
+    "control": 1
+   },
+   "alone": "control",
+   "vote": "control",
+   "june": "control",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "žakani": {
+   "near": {
+    "burden": 1
+   },
+   "far": {
+    "burden": 2
+   },
+   "choices": {
+    "burden": 3
+   },
+   "alone": "burden",
+   "vote": "burden",
+   "june": "burden",
+   "old": "burden",
+   "posts": 2,
+   "sources": 2,
+   "strong": "burden"
+  },
+  "žueni": {
+   "near": {},
+   "far": {
+    "organization": 2
+   },
+   "choices": {
+    "organization": 2
+   },
+   "alone": "organization",
+   "vote": "organization",
+   "june": "",
+   "old": "organization",
+   "posts": 2,
+   "sources": 2,
+   "strong": "organization"
+  }
+ },
+ "June": {
+  "adaje": {
+   "near": {},
+   "far": {
+    "beyond": 13
+   },
+   "choices": {
+    "beyond": 13
+   },
+   "alone": "beyond",
+   "vote": "beyond",
+   "june": "",
+   "old": "beyond",
+   "posts": 10,
+   "sources": 8,
+   "strong": "beyond"
+  },
+  "ade": {
+   "near": {},
+   "far": {
+    "this": 64
+   },
+   "choices": {
+    "this": 64
+   },
+   "alone": "this",
+   "vote": "this",
+   "june": "",
+   "old": "this",
+   "posts": 9,
+   "sources": 9,
+   "strong": "this"
+  },
+  "adevo": {
+   "near": {},
+   "far": {
+    "these": 97,
+    "those": 57,
+    "gifts": 1,
+    "this": 1
+   },
+   "choices": {
+    "these": 97,
+    "those": 57,
+    "gifts": 1,
+    "this": 1
+   },
+   "alone": "",
+   "vote": "these",
+   "june": "",
+   "old": "these",
+   "posts": 50,
+   "sources": 51,
+   "strong": ""
+  },
+  "ande": {
+   "near": {},
+   "far": {
+    "in": 139,
+    "among": 27
+   },
+   "choices": {
+    "in": 139,
+    "among": 27
+   },
+   "alone": "",
+   "vote": "in",
+   "june": "",
+   "old": "in",
+   "posts": 26,
+   "sources": 27,
+   "strong": ""
+  },
+  "apzipen": {
+   "near": {},
+   "far": {
+    "profit": 1
+   },
+   "choices": {
+    "profit": 1
+   },
+   "alone": "profit",
+   "vote": "profit",
+   "june": "",
+   "old": "profit",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "atsimo": {
+   "near": {},
+   "far": {
+    "fashion": 1
+   },
+   "choices": {
+    "fashion": 1
+   },
+   "alone": "fashion",
+   "vote": "fashion",
+   "june": "",
+   "old": "fashion",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "aķere": {
+   "near": {},
+   "far": {
+    "will": 122,
+    "shall": 9,
+    "wilt": 6,
+    "presently": 1
+   },
+   "choices": {
+    "will": 122,
+    "shall": 9,
+    "wilt": 6,
+    "presently": 1
+   },
+   "alone": "",
+   "vote": "will",
+   "june": "",
+   "old": "will",
+   "posts": 42,
+   "sources": 34,
+   "strong": ""
+  },
+  "aķvimo": {
+   "near": {},
+   "far": {
+    "further": 1
+   },
+   "choices": {
+    "further": 1
+   },
+   "alone": "further",
+   "vote": "further",
+   "june": "",
+   "old": "further",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "bakimo": {
+   "near": {},
+   "far": {
+    "groups": 1
+   },
+   "choices": {
+    "groups": 1
+   },
+   "alone": "groups",
+   "vote": "groups",
+   "june": "",
+   "old": "groups",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "balo": {
+   "near": {},
+   "far": {
+    "under": 14,
+    "below": 3,
+    "beneath": 2
+   },
+   "choices": {
+    "under": 14,
+    "below": 3,
+    "beneath": 2
+   },
+   "alone": "",
+   "vote": "under",
+   "june": "",
+   "old": "under",
+   "posts": 15,
+   "sources": 13,
+   "strong": ""
+  },
+  "becmari": {
+   "near": {},
+   "far": {
+    "positive": 7
+   },
+   "choices": {
+    "positive": 7
+   },
+   "alone": "positive",
+   "vote": "positive",
+   "june": "",
+   "old": "positive",
+   "posts": 6,
+   "sources": 6,
+   "strong": "positive"
+  },
+  "berari": {
+   "near": {},
+   "far": {
+    "use": 27
+   },
+   "choices": {
+    "use": 27
+   },
+   "alone": "use",
+   "vote": "use",
+   "june": "",
+   "old": "use",
+   "posts": 12,
+   "sources": 12,
+   "strong": "use"
+  },
+  "bezali": {
+   "near": {},
+   "far": {
+    "harm": 3
+   },
+   "choices": {
+    "harm": 3
+   },
+   "alone": "harm",
+   "vote": "harm",
+   "june": "",
+   "old": "harm",
+   "posts": 2,
+   "sources": 1,
+   "strong": ""
+  },
+  "bi": {
+   "near": {},
+   "far": {
+    "without": 35,
+    "two": 1
+   },
+   "choices": {
+    "without": 35,
+    "two": 1
+   },
+   "alone": "",
+   "vote": "without",
+   "june": "",
+   "old": "without",
+   "posts": 25,
+   "sources": 23,
+   "strong": ""
+  },
+  "băgko": {
+   "near": {},
+   "far": {
+    "needs": 16
+   },
+   "choices": {
+    "needs": 16
+   },
+   "alone": "needs",
+   "vote": "needs",
+   "june": "",
+   "old": "needs",
+   "posts": 12,
+   "sources": 11,
+   "strong": "needs"
+  },
+  "cetni": {
+   "near": {},
+   "far": {
+    "help": 2
+   },
+   "choices": {
+    "help": 2
+   },
+   "alone": "help",
+   "vote": "help",
+   "june": "",
+   "old": "help",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "d'aimo": {
+   "near": {},
+   "far": {
+    "which": 1
+   },
+   "choices": {
+    "which": 1
+   },
+   "alone": "which",
+   "vote": "which",
+   "june": "",
+   "old": "which",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "d'ipari": {
+   "near": {},
+   "far": {
+    "caster": 1,
+    "performing": 1
+   },
+   "choices": {
+    "caster": 1,
+    "performing": 1
+   },
+   "alone": "",
+   "vote": "",
+   "june": "",
+   "old": "",
+   "posts": 2,
+   "sources": 2,
+   "strong": ""
+  },
+  "d'uceli": {
+   "near": {},
+   "far": {
+    "duration": 2
+   },
+   "choices": {
+    "duration": 2
+   },
+   "alone": "duration",
+   "vote": "duration",
+   "june": "",
+   "old": "duration",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "daťeni": {
+   "near": {},
+   "far": {
+    "built": 2
+   },
+   "choices": {
+    "built": 2
+   },
+   "alone": "built",
+   "vote": "built",
+   "june": "",
+   "old": "built",
+   "posts": 2,
+   "sources": 2,
+   "strong": "built"
+  },
+  "desamno": {
+   "near": {},
+   "far": {
+    "kind": 19
+   },
+   "choices": {
+    "kind": 19
+   },
+   "alone": "kind",
+   "vote": "kind",
+   "june": "",
+   "old": "kind",
+   "posts": 13,
+   "sources": 13,
+   "strong": "kind"
+  },
+  "edluri": {
+   "near": {},
+   "far": {
+    "sense": 8
+   },
+   "choices": {
+    "sense": 8
+   },
+   "alone": "sense",
+   "vote": "sense",
+   "june": "",
+   "old": "sense",
+   "posts": 7,
+   "sources": 7,
+   "strong": "sense"
+  },
+  "edna": {
+   "near": {},
+   "far": {
+    "a": 891,
+    "an": 172,
+    "alternativea": 1,
+    "equally": 1,
+    "hemingway": 1,
+    "proposed": 1,
+    "terms": 1,
+    "witnessed": 1
+   },
+   "choices": {
+    "a": 891,
+    "an": 172,
+    "alternativea": 1,
+    "equally": 1,
+    "hemingway": 1,
+    "proposed": 1,
+    "terms": 1,
+    "witnessed": 1
+   },
+   "alone": "",
+   "vote": "a",
+   "june": "",
+   "old": "a",
+   "posts": 78,
+   "sources": 72,
+   "strong": ""
+  },
+  "ein": {
+   "near": {},
+   "far": {
+    "every": 13
+   },
+   "choices": {
+    "every": 13
+   },
+   "alone": "every",
+   "vote": "every",
+   "june": "",
+   "old": "every",
+   "posts": 9,
+   "sources": 9,
+   "strong": "every"
+  },
+  "emali": {
+   "near": {},
+   "far": {
+    "know": 9
+   },
+   "choices": {
+    "know": 9
+   },
+   "alone": "know",
+   "vote": "know",
+   "june": "",
+   "old": "know",
+   "posts": 5,
+   "sources": 5,
+   "strong": "know"
+  },
+  "enin": {
+   "near": {},
+   "far": {
+    "call": 2
+   },
+   "choices": {
+    "call": 2
+   },
+   "alone": "call",
+   "vote": "call",
+   "june": "",
+   "old": "call",
+   "posts": 2,
+   "sources": 2,
+   "strong": "call"
+  },
+  "evani": {
+   "near": {},
+   "far": {
+    "least": 18
+   },
+   "choices": {
+    "least": 18
+   },
+   "alone": "least",
+   "vote": "least",
+   "june": "",
+   "old": "least",
+   "posts": 12,
+   "sources": 11,
+   "strong": "least"
+  },
+  "evķar": {
+   "near": {},
+   "far": {
+    "serve": 10,
+    "caine": 1,
+    "cost": 1
+   },
+   "choices": {
+    "serve": 10,
+    "caine": 1,
+    "cost": 1
+   },
+   "alone": "",
+   "vote": "serve",
+   "june": "",
+   "old": "serve",
+   "posts": 7,
+   "sources": 6,
+   "strong": ""
+  },
+  "eřsimo": {
+   "near": {},
+   "far": {
+    "intercede": 1
+   },
+   "choices": {
+    "intercede": 1
+   },
+   "alone": "intercede",
+   "vote": "intercede",
+   "june": "",
+   "old": "intercede",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "eš": {
+   "near": {},
+   "far": {
+    "regarding": 6,
+    "concerning": 3
+   },
+   "choices": {
+    "regarding": 6,
+    "concerning": 3
+   },
+   "alone": "",
+   "vote": "regarding",
+   "june": "",
+   "old": "regarding",
+   "posts": 6,
+   "sources": 6,
+   "strong": ""
+  },
+  "fapavno": {
+   "near": {},
+   "far": {
+    "whole": 8,
+    "entirely": 1
+   },
+   "choices": {
+    "whole": 8,
+    "entirely": 1
+   },
+   "alone": "",
+   "vote": "whole",
+   "june": "",
+   "old": "whole",
+   "posts": 8,
+   "sources": 8,
+   "strong": ""
+  },
+  "fiťni": {
+   "near": {},
+   "far": {
+    "achieve": 2
+   },
+   "choices": {
+    "achieve": 2
+   },
+   "alone": "achieve",
+   "vote": "achieve",
+   "june": "",
+   "old": "achieve",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "foviben": {
+   "near": {},
+   "far": {
+    "course": 10
+   },
+   "choices": {
+    "course": 10
+   },
+   "alone": "course",
+   "vote": "course",
+   "june": "",
+   "old": "course",
+   "posts": 7,
+   "sources": 6,
+   "strong": "course"
+  },
+  "fusdimo": {
+   "near": {},
+   "far": {
+    "simply": 13
+   },
+   "choices": {
+    "simply": 13
+   },
+   "alone": "simply",
+   "vote": "simply",
+   "june": "",
+   "old": "simply",
+   "posts": 8,
+   "sources": 7,
+   "strong": "simply"
+  },
+  "făčna": {
+   "near": {},
+   "far": {
+    "bonds": 1
+   },
+   "choices": {
+    "bonds": 1
+   },
+   "alone": "bonds",
+   "vote": "bonds",
+   "june": "",
+   "old": "bonds",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "garimo": {
+   "near": {},
+   "far": {
+    "similar": 16
+   },
+   "choices": {
+    "similar": 16
+   },
+   "alone": "similar",
+   "vote": "similar",
+   "june": "",
+   "old": "similar",
+   "posts": 15,
+   "sources": 15,
+   "strong": "similar"
+  },
+  "gelan": {
+   "near": {},
+   "far": {
+    "behind": 7
+   },
+   "choices": {
+    "behind": 7
+   },
+   "alone": "behind",
+   "vote": "behind",
+   "june": "",
+   "old": "behind",
+   "posts": 5,
+   "sources": 4,
+   "strong": "behind"
+  },
+  "gephala": {
+   "near": {},
+   "far": {
+    "well": 46,
+    "fuel": 1
+   },
+   "choices": {
+    "well": 46,
+    "fuel": 1
+   },
+   "alone": "",
+   "vote": "well",
+   "june": "",
+   "old": "well",
+   "posts": 28,
+   "sources": 28,
+   "strong": ""
+  },
+  "geřuri": {
+   "near": {},
+   "far": {
+    "sake": 1
+   },
+   "choices": {
+    "sake": 1
+   },
+   "alone": "sake",
+   "vote": "sake",
+   "june": "",
+   "old": "sake",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "gonover": {
+   "near": {},
+   "far": {
+    "cross": 4
+   },
+   "choices": {
+    "cross": 4
+   },
+   "alone": "cross",
+   "vote": "cross",
+   "june": "",
+   "old": "cross",
+   "posts": 4,
+   "sources": 4,
+   "strong": "cross"
+  },
+  "gotin": {
+   "near": {},
+   "far": {
+    "away": 9
+   },
+   "choices": {
+    "away": 9
+   },
+   "alone": "away",
+   "vote": "away",
+   "june": "",
+   "old": "away",
+   "posts": 6,
+   "sources": 5,
+   "strong": "away"
+  },
+  "idgeni": {
+   "near": {},
+   "far": {
+    "fine": 1
+   },
+   "choices": {
+    "fine": 1
+   },
+   "alone": "fine",
+   "vote": "fine",
+   "june": "",
+   "old": "fine",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "iluri": {
+   "near": {},
+   "far": {
+    "just": 29
+   },
+   "choices": {
+    "just": 29
+   },
+   "alone": "just",
+   "vote": "just",
+   "june": "",
+   "old": "just",
+   "posts": 16,
+   "sources": 15,
+   "strong": "just"
+  },
+  "inač": {
+   "near": {},
+   "far": {
+    "comes": 9
+   },
+   "choices": {
+    "comes": 9
+   },
+   "alone": "comes",
+   "vote": "comes",
+   "june": "",
+   "old": "comes",
+   "posts": 6,
+   "sources": 6,
+   "strong": "comes"
+  },
+  "iz": {
+   "near": {},
+   "far": {
+    "from": 196
+   },
+   "choices": {
+    "from": 196
+   },
+   "alone": "from",
+   "vote": "from",
+   "june": "",
+   "old": "from",
+   "posts": 64,
+   "sources": 55,
+   "strong": "from"
+  },
+  "iza": {
+   "near": {},
+   "far": {
+    "into": 69
+   },
+   "choices": {
+    "into": 69
+   },
+   "alone": "into",
+   "vote": "into",
+   "june": "",
+   "old": "into",
+   "posts": 36,
+   "sources": 28,
+   "strong": "into"
+  },
+  "izze": {
+   "near": {},
+   "far": {
+    "since": 17
+   },
+   "choices": {
+    "since": 17
+   },
+   "alone": "since",
+   "vote": "since",
+   "june": "",
+   "old": "since",
+   "posts": 13,
+   "sources": 13,
+   "strong": "since"
+  },
+  "ičķko": {
+   "near": {},
+   "far": {
+    "values": 5
+   },
+   "choices": {
+    "values": 5
+   },
+   "alone": "values",
+   "vote": "values",
+   "june": "",
+   "old": "values",
+   "posts": 4,
+   "sources": 4,
+   "strong": "values"
+  },
+  "iķeni": {
+   "near": {},
+   "far": {
+    "bound": 5,
+    "bounds": 2
+   },
+   "choices": {
+    "bound": 5,
+    "bounds": 2
+   },
+   "alone": "",
+   "vote": "bound",
+   "june": "",
+   "old": "bound",
+   "posts": 7,
+   "sources": 4,
+   "strong": ""
+  },
+  "išalo": {
+   "near": {},
+   "far": {
+    "great": 25
+   },
+   "choices": {
+    "great": 25
+   },
+   "alone": "great",
+   "vote": "great",
+   "june": "",
+   "old": "great",
+   "posts": 15,
+   "sources": 13,
+   "strong": "great"
+  },
+  "ka": {
+   "near": {},
+   "far": {
+    "to": 1211,
+    "towards": 5,
+    "toward": 3,
+    "in": 1,
+    "real": 1
+   },
+   "choices": {
+    "to": 1211,
+    "towards": 5,
+    "toward": 3,
+    "in": 1,
+    "real": 1
+   },
+   "alone": "",
+   "vote": "to",
+   "june": "",
+   "old": "to",
+   "posts": 82,
+   "sources": 74,
+   "strong": ""
+  },
+  "kadalo": {
+   "near": {},
+   "far": {
+    "said": 36
+   },
+   "choices": {
+    "said": 36
+   },
+   "alone": "said",
+   "vote": "said",
+   "june": "",
+   "old": "said",
+   "posts": 22,
+   "sources": 13,
+   "strong": "said"
+  },
+  "kaj": {
+   "near": {},
+   "far": {
+    "and": 180,
+    "at": 130,
+    "where": 30,
+    "i": 8,
+    "me": 5,
+    "multiand": 1
+   },
+   "choices": {
+    "and": 180,
+    "at": 130,
+    "where": 30,
+    "i": 8,
+    "me": 5,
+    "multiand": 1
+   },
+   "alone": "",
+   "vote": "and",
+   "june": "",
+   "old": "and",
+   "posts": 56,
+   "sources": 49,
+   "strong": ""
+  },
+  "kajči": {
+   "near": {},
+   "far": {
+    "nothing": 9
+   },
+   "choices": {
+    "nothing": 9
+   },
+   "alone": "nothing",
+   "vote": "nothing",
+   "june": "",
+   "old": "nothing",
+   "posts": 7,
+   "sources": 5,
+   "strong": "nothing"
+  },
+  "karaķa": {
+   "near": {},
+   "far": {
+    "appropriate": 4
+   },
+   "choices": {
+    "appropriate": 4
+   },
+   "alone": "appropriate",
+   "vote": "appropriate",
+   "june": "",
+   "old": "appropriate",
+   "posts": 3,
+   "sources": 3,
+   "strong": "appropriate"
+  },
+  "kazari": {
+   "near": {},
+   "far": {
+    "conflict": 1,
+    "conflicts": 1
+   },
+   "choices": {
+    "conflict": 1,
+    "conflicts": 1
+   },
+   "alone": "",
+   "vote": "",
+   "june": "",
+   "old": "",
+   "posts": 2,
+   "sources": 2,
+   "strong": ""
+  },
+  "ke": {
+   "near": {},
+   "far": {
+    "than": 68,
+    "because": 64,
+    "as": 1
+   },
+   "choices": {
+    "than": 68,
+    "because": 64,
+    "as": 1
+   },
+   "alone": "",
+   "vote": "than",
+   "june": "",
+   "old": "than",
+   "posts": 63,
+   "sources": 57,
+   "strong": ""
+  },
+  "keda": {
+   "near": {},
+   "far": {
+    "each": 34
+   },
+   "choices": {
+    "each": 34
+   },
+   "alone": "each",
+   "vote": "each",
+   "june": "",
+   "old": "each",
+   "posts": 21,
+   "sources": 21,
+   "strong": "each"
+  },
+  "kek": {
+   "near": {},
+   "far": {
+    "some": 14
+   },
+   "choices": {
+    "some": 14
+   },
+   "alone": "some",
+   "vote": "some",
+   "june": "",
+   "old": "some",
+   "posts": 5,
+   "sources": 4,
+   "strong": "some"
+  },
+  "keturi": {
+   "near": {},
+   "far": {
+    "it": 324,
+    "he": 2,
+    "on": 1,
+    "seti": 1,
+    "this": 1
+   },
+   "choices": {
+    "it": 324,
+    "he": 2,
+    "on": 1,
+    "seti": 1,
+    "this": 1
+   },
+   "alone": "",
+   "vote": "it",
+   "june": "",
+   "old": "it",
+   "posts": 61,
+   "sources": 50,
+   "strong": ""
+  },
+  "kia": {
+   "near": {},
+   "far": {
+    "by": 214,
+    "be": 1,
+    "but": 1,
+    "from": 1
+   },
+   "choices": {
+    "by": 214,
+    "be": 1,
+    "but": 1,
+    "from": 1
+   },
+   "alone": "",
+   "vote": "by",
+   "june": "",
+   "old": "by",
+   "posts": 63,
+   "sources": 58,
+   "strong": ""
+  },
+  "kieles": {
+   "near": {},
+   "far": {
+    "up": 17,
+    "upon": 16
+   },
+   "choices": {
+    "up": 17,
+    "upon": 16
+   },
+   "alone": "",
+   "vote": "up",
+   "june": "",
+   "old": "up",
+   "posts": 18,
+   "sources": 15,
+   "strong": ""
+  },
+  "kinker": {
+   "near": {},
+   "far": {
+    "trust": 2
+   },
+   "choices": {
+    "trust": 2
+   },
+   "alone": "trust",
+   "vote": "trust",
+   "june": "",
+   "old": "trust",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "kovkari": {
+   "near": {},
+   "far": {
+    "fact": 15
+   },
+   "choices": {
+    "fact": 15
+   },
+   "alone": "fact",
+   "vote": "fact",
+   "june": "",
+   "old": "fact",
+   "posts": 12,
+   "sources": 12,
+   "strong": "fact"
+  },
+  "kroz": {
+   "near": {},
+   "far": {
+    "through": 54
+   },
+   "choices": {
+    "through": 54
+   },
+   "alone": "through",
+   "vote": "through",
+   "june": "",
+   "old": "through",
+   "posts": 29,
+   "sources": 26,
+   "strong": "through"
+  },
+  "kuresk": {
+   "near": {},
+   "far": {
+    "goes": 5
+   },
+   "choices": {
+    "goes": 5
+   },
+   "alone": "goes",
+   "vote": "goes",
+   "june": "",
+   "old": "goes",
+   "posts": 4,
+   "sources": 4,
+   "strong": "goes"
+  },
+  "lacano": {
+   "near": {},
+   "far": {
+    "true": 17
+   },
+   "choices": {
+    "true": 17
+   },
+   "alone": "true",
+   "vote": "true",
+   "june": "",
+   "old": "true",
+   "posts": 13,
+   "sources": 13,
+   "strong": "true"
+  },
+  "laķař": {
+   "near": {},
+   "far": {
+    "problems": 20
+   },
+   "choices": {
+    "problems": 20
+   },
+   "alone": "problems",
+   "vote": "problems",
+   "june": "",
+   "old": "problems",
+   "posts": 12,
+   "sources": 12,
+   "strong": "problems"
+  },
+  "leari": {
+   "near": {},
+   "far": {
+    "had": 49,
+    "have": 1
+   },
+   "choices": {
+    "had": 49,
+    "have": 1
+   },
+   "alone": "",
+   "vote": "had",
+   "june": "",
+   "old": "had",
+   "posts": 30,
+   "sources": 25,
+   "strong": ""
+  },
+  "lelar": {
+   "near": {},
+   "far": {
+    "make": 31
+   },
+   "choices": {
+    "make": 31
+   },
+   "alone": "make",
+   "vote": "make",
+   "june": "",
+   "old": "make",
+   "posts": 20,
+   "sources": 17,
+   "strong": "make"
+  },
+  "lena": {
+   "near": {},
+   "far": {
+    "but": 176,
+    "many": 45,
+    "much": 1
+   },
+   "choices": {
+    "but": 176,
+    "many": 45,
+    "much": 1
+   },
+   "alone": "",
+   "vote": "but",
+   "june": "",
+   "old": "but",
+   "posts": 62,
+   "sources": 53,
+   "strong": ""
+  },
+  "lengero": {
+   "near": {},
+   "far": {
+    "their": 184,
+    "them": 71,
+    "folkloric": 1
+   },
+   "choices": {
+    "their": 184,
+    "them": 71,
+    "folkloric": 1
+   },
+   "alone": "",
+   "vote": "their",
+   "june": "",
+   "old": "their",
+   "posts": 61,
+   "sources": 56,
+   "strong": ""
+  },
+  "lisimo": {
+   "near": {},
+   "far": {
+    "thing": 2,
+    "virgin": 2
+   },
+   "choices": {
+    "thing": 2,
+    "virgin": 2
+   },
+   "alone": "",
+   "vote": "",
+   "june": "",
+   "old": "",
+   "posts": 2,
+   "sources": 2,
+   "strong": ""
+  },
+  "lugfala": {
+   "near": {},
+   "far": {
+    "highly": 10
+   },
+   "choices": {
+    "highly": 10
+   },
+   "alone": "highly",
+   "vote": "highly",
+   "june": "",
+   "old": "highly",
+   "posts": 8,
+   "sources": 8,
+   "strong": "highly"
+  },
+  "mazoř": {
+   "near": {},
+   "far": {
+    "first": 40,
+    "primary": 1
+   },
+   "choices": {
+    "first": 40,
+    "primary": 1
+   },
+   "alone": "",
+   "vote": "first",
+   "june": "",
+   "old": "first",
+   "posts": 29,
+   "sources": 23,
+   "strong": ""
+  },
+  "mišela": {
+   "near": {},
+   "far": {
+    "perhaps": 29
+   },
+   "choices": {
+    "perhaps": 29
+   },
+   "alone": "perhaps",
+   "vote": "perhaps",
+   "june": "",
+   "old": "perhaps",
+   "posts": 15,
+   "sources": 14,
+   "strong": "perhaps"
+  },
+  "mudarel": {
+   "near": {},
+   "far": {
+    "kill": 1
+   },
+   "choices": {
+    "kill": 1
+   },
+   "alone": "kill",
+   "vote": "kill",
+   "june": "",
+   "old": "kill",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "na": {
+   "near": {},
+   "far": {
+    "not": 293,
+    "subsequently": 1
+   },
+   "choices": {
+    "not": 293,
+    "subsequently": 1
+   },
+   "alone": "",
+   "vote": "not",
+   "june": "",
+   "old": "not",
+   "posts": 67,
+   "sources": 57,
+   "strong": ""
+  },
+  "nakon": {
+   "near": {},
+   "far": {
+    "following": 7
+   },
+   "choices": {
+    "following": 7
+   },
+   "alone": "following",
+   "vote": "following",
+   "june": "",
+   "old": "following",
+   "posts": 6,
+   "sources": 5,
+   "strong": "following"
+  },
+  "netkar": {
+   "near": {},
+   "far": {
+    "part": 43
+   },
+   "choices": {
+    "part": 43
+   },
+   "alone": "part",
+   "vote": "part",
+   "june": "",
+   "old": "part",
+   "posts": 28,
+   "sources": 26,
+   "strong": "part"
+  },
+  "nipuri": {
+   "near": {},
+   "far": {
+    "non": 21
+   },
+   "choices": {
+    "non": 21
+   },
+   "alone": "non",
+   "vote": "non",
+   "june": "",
+   "old": "non",
+   "posts": 10,
+   "sources": 10,
+   "strong": "non"
+  },
+  "nis": {
+   "near": {},
+   "far": {
+    "also": 53
+   },
+   "choices": {
+    "also": 53
+   },
+   "alone": "also",
+   "vote": "also",
+   "june": "",
+   "old": "also",
+   "posts": 24,
+   "sources": 25,
+   "strong": "also"
+  },
+  "niķar": {
+   "near": {},
+   "far": {
+    "little": 3
+   },
+   "choices": {
+    "little": 3
+   },
+   "alone": "little",
+   "vote": "little",
+   "june": "",
+   "old": "little",
+   "posts": 3,
+   "sources": 3,
+   "strong": "little"
+  },
+  "nišani": {
+   "near": {},
+   "far": {
+    "risk": 3
+   },
+   "choices": {
+    "risk": 3
+   },
+   "alone": "risk",
+   "vote": "risk",
+   "june": "",
+   "old": "risk",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "nomiben": {
+   "near": {},
+   "far": {
+    "enemy": 5
+   },
+   "choices": {
+    "enemy": 5
+   },
+   "alone": "enemy",
+   "vote": "enemy",
+   "june": "",
+   "old": "enemy",
+   "posts": 4,
+   "sources": 4,
+   "strong": "enemy"
+  },
+  "nuniben": {
+   "near": {},
+   "far": {
+    "such": 108
+   },
+   "choices": {
+    "such": 108
+   },
+   "alone": "such",
+   "vote": "such",
+   "june": "",
+   "old": "such",
+   "posts": 43,
+   "sources": 43,
+   "strong": "such"
+  },
+  "oķani": {
+   "near": {},
+   "far": {
+    "turbulence": 1
+   },
+   "choices": {
+    "turbulence": 1
+   },
+   "alone": "turbulence",
+   "vote": "turbulence",
+   "june": "",
+   "old": "turbulence",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "pačkă": {
+   "near": {},
+   "far": {
+    "evil": 68
+   },
+   "choices": {
+    "evil": 68
+   },
+   "alone": "evil",
+   "vote": "evil",
+   "june": "",
+   "old": "evil",
+   "posts": 3,
+   "sources": 2,
+   "strong": "evil"
+  },
+  "phašar": {
+   "near": {},
+   "far": {
+    "carry": 2
+   },
+   "choices": {
+    "carry": 2
+   },
+   "alone": "carry",
+   "vote": "carry",
+   "june": "",
+   "old": "carry",
+   "posts": 2,
+   "sources": 2,
+   "strong": "carry"
+  },
+  "phesuri": {
+   "near": {},
+   "far": {
+    "import": 2
+   },
+   "choices": {
+    "import": 2
+   },
+   "alone": "import",
+   "vote": "import",
+   "june": "",
+   "old": "import",
+   "posts": 2,
+   "sources": 2,
+   "strong": "import"
+  },
+  "phuphin": {
+   "near": {},
+   "far": {
+    "brought": 2
+   },
+   "choices": {
+    "brought": 2
+   },
+   "alone": "brought",
+   "vote": "brought",
+   "june": "",
+   "old": "brought",
+   "posts": 2,
+   "sources": 2,
+   "strong": "brought"
+  },
+  "porover": {
+   "near": {},
+   "far": {
+    "hold": 1
+   },
+   "choices": {
+    "hold": 1
+   },
+   "alone": "hold",
+   "vote": "hold",
+   "june": "",
+   "old": "hold",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "pratelo": {
+   "near": {},
+   "far": {
+    "shown": 7
+   },
+   "choices": {
+    "shown": 7
+   },
+   "alone": "shown",
+   "vote": "shown",
+   "june": "",
+   "old": "shown",
+   "posts": 7,
+   "sources": 7,
+   "strong": "shown"
+  },
+  "prot": {
+   "near": {},
+   "far": {
+    "against": 16,
+    "anti": 1,
+    "of": 1
+   },
+   "choices": {
+    "against": 16,
+    "anti": 1,
+    "of": 1
+   },
+   "alone": "",
+   "vote": "against",
+   "june": "",
+   "old": "against",
+   "posts": 12,
+   "sources": 11,
+   "strong": ""
+  },
+  "punfimo": {
+   "near": {},
+   "far": {
+    "he": 1
+   },
+   "choices": {
+    "he": 1
+   },
+   "alone": "he",
+   "vote": "he",
+   "june": "",
+   "old": "he",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "rešali": {
+   "near": {},
+   "far": {
+    "prince": 1,
+    "words": 1
+   },
+   "choices": {
+    "prince": 1,
+    "words": 1
+   },
+   "alone": "",
+   "vote": "",
+   "june": "",
+   "old": "",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "saiz": {
+   "near": {},
+   "far": {
+    "within": 31
+   },
+   "choices": {
+    "within": 31
+   },
+   "alone": "within",
+   "vote": "within",
+   "june": "",
+   "old": "within",
+   "posts": 22,
+   "sources": 20,
+   "strong": "within"
+  },
+  "si": {
+   "near": {},
+   "far": {
+    "is": 712,
+    "are": 254,
+    "be": 1,
+    "for": 1,
+    "i'm": 1,
+    "lies": 1
+   },
+   "choices": {
+    "is": 712,
+    "are": 254,
+    "be": 1,
+    "for": 1,
+    "i'm": 1,
+    "lies": 1
+   },
+   "alone": "",
+   "vote": "is",
+   "june": "",
+   "old": "is",
+   "posts": 79,
+   "sources": 74,
+   "strong": ""
+  },
+  "ten": {
+   "near": {},
+   "far": {
+    "on": 1
+   },
+   "choices": {
+    "on": 1
+   },
+   "alone": "on",
+   "vote": "on",
+   "june": "",
+   "old": "on",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "ter": {
+   "near": {},
+   "far": {
+    "of": 1691,
+    "for": 83,
+    "and": 1,
+    "literature": 1,
+    "pf": 1,
+    "to": 1
+   },
+   "choices": {
+    "of": 1691,
+    "for": 83,
+    "and": 1,
+    "literature": 1,
+    "pf": 1,
+    "to": 1
+   },
+   "alone": "",
+   "vote": "of",
+   "june": "",
+   "old": "of",
+   "posts": 86,
+   "sources": 76,
+   "strong": ""
+  },
+  "tu": {
+   "near": {},
+   "far": {
+    "you": 105,
+    "thou": 37,
+    "thee": 7,
+    "ye": 2,
+    "your": 2,
+    "wilt": 1
+   },
+   "choices": {
+    "you": 105,
+    "thou": 37,
+    "thee": 7,
+    "ye": 2,
+    "your": 2,
+    "wilt": 1
+   },
+   "alone": "",
+   "vote": "you",
+   "june": "",
+   "old": "you",
+   "posts": 24,
+   "sources": 14,
+   "strong": ""
+  },
+  "uťari": {
+   "near": {},
+   "far": {
+    "neutral": 5
+   },
+   "choices": {
+    "neutral": 5
+   },
+   "alone": "neutral",
+   "vote": "neutral",
+   "june": "",
+   "old": "neutral",
+   "posts": 3,
+   "sources": 3,
+   "strong": "neutral"
+  },
+  "vičlav": {
+   "near": {},
+   "far": {
+    "sides": 2
+   },
+   "choices": {
+    "sides": 2
+   },
+   "alone": "sides",
+   "vote": "sides",
+   "june": "",
+   "old": "sides",
+   "posts": 2,
+   "sources": 2,
+   "strong": "sides"
+  },
+  "viķare": {
+   "near": {},
+   "far": {
+    "does": 41
+   },
+   "choices": {
+    "does": 41
+   },
+   "alone": "does",
+   "vote": "does",
+   "june": "",
+   "old": "does",
+   "posts": 20,
+   "sources": 19,
+   "strong": "does"
+  },
+  "zirke": {
+   "near": {},
+   "far": {
+    "about": 74,
+    "around": 9
+   },
+   "choices": {
+    "about": 74,
+    "around": 9
+   },
+   "alone": "",
+   "vote": "about",
+   "june": "",
+   "old": "about",
+   "posts": 40,
+   "sources": 37,
+   "strong": ""
+  },
+  "zožima": {
+   "near": {},
+   "far": {
+    "abstinence": 1
+   },
+   "choices": {
+    "abstinence": 1
+   },
+   "alone": "abstinence",
+   "vote": "abstinence",
+   "june": "",
+   "old": "abstinence",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "čaleli": {
+   "near": {},
+   "far": {
+    "unintended": 1
+   },
+   "choices": {
+    "unintended": 1
+   },
+   "alone": "unintended",
+   "vote": "unintended",
+   "june": "",
+   "old": "unintended",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "čudař": {
+   "near": {},
+   "far": {
+    "torture": 3
+   },
+   "choices": {
+    "torture": 3
+   },
+   "alone": "torture",
+   "vote": "torture",
+   "june": "",
+   "old": "torture",
+   "posts": 2,
+   "sources": 2,
+   "strong": "torture"
+  },
+  "ķa": {
+   "near": {},
+   "far": {
+    "as": 442,
+    "would": 68,
+    "i'd": 1,
+    "to": 1
+   },
+   "choices": {
+    "as": 442,
+    "would": 68,
+    "i'd": 1,
+    "to": 1
+   },
+   "alone": "",
+   "vote": "as",
+   "june": "",
+   "old": "as",
+   "posts": 80,
+   "sources": 71,
+   "strong": ""
+  },
+  "ķavă": {
+   "near": {},
+   "far": {
+    "serfs": 1,
+    "slaves": 1
+   },
+   "choices": {
+    "serfs": 1,
+    "slaves": 1
+   },
+   "alone": "",
+   "vote": "",
+   "june": "",
+   "old": "",
+   "posts": 2,
+   "sources": 2,
+   "strong": ""
+  },
+  "ķenare": {
+   "near": {},
+   "far": {
+    "have": 140,
+    "has": 108,
+    "hast": 4
+   },
+   "choices": {
+    "have": 140,
+    "has": 108,
+    "hast": 4
+   },
+   "alone": "",
+   "vote": "have",
+   "june": "",
+   "old": "have",
+   "posts": 62,
+   "sources": 54,
+   "strong": ""
+  },
+  "ķunkar": {
+   "near": {},
+   "far": {
+    "mean": 9
+   },
+   "choices": {
+    "mean": 9
+   },
+   "alone": "mean",
+   "vote": "mean",
+   "june": "",
+   "old": "mean",
+   "posts": 7,
+   "sources": 7,
+   "strong": "mean"
+  },
+  "řebima": {
+   "near": {},
+   "far": {
+    "charm": 1
+   },
+   "choices": {
+    "charm": 1
+   },
+   "alone": "charm",
+   "vote": "charm",
+   "june": "",
+   "old": "charm",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "řifani": {
+   "near": {},
+   "far": {
+    "path": 8
+   },
+   "choices": {
+    "path": 8
+   },
+   "alone": "path",
+   "vote": "path",
+   "june": "",
+   "old": "path",
+   "posts": 4,
+   "sources": 3,
+   "strong": "path"
+  },
+  "řudani": {
+   "near": {},
+   "far": {
+    "comparative": 2
+   },
+   "choices": {
+    "comparative": 2
+   },
+   "alone": "comparative",
+   "vote": "comparative",
+   "june": "",
+   "old": "comparative",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "řuipen": {
+   "near": {},
+   "far": {
+    "eve": 4
+   },
+   "choices": {
+    "eve": 4
+   },
+   "alone": "eve",
+   "vote": "eve",
+   "june": "",
+   "old": "eve",
+   "posts": 2,
+   "sources": 1,
+   "strong": ""
+  },
+  "řuķar": {
+   "near": {},
+   "far": {
+    "allow": 5
+   },
+   "choices": {
+    "allow": 5
+   },
+   "alone": "allow",
+   "vote": "allow",
+   "june": "",
+   "old": "allow",
+   "posts": 4,
+   "sources": 4,
+   "strong": "allow"
+  },
+  "šorari": {
+   "near": {},
+   "far": {
+    "finally": 4
+   },
+   "choices": {
+    "finally": 4
+   },
+   "alone": "finally",
+   "vote": "finally",
+   "june": "",
+   "old": "finally",
+   "posts": 3,
+   "sources": 3,
+   "strong": "finally"
+  },
+  "ťapiben": {
+   "near": {},
+   "far": {
+    "contact": 6
+   },
+   "choices": {
+    "contact": 6
+   },
+   "alone": "contact",
+   "vote": "contact",
+   "june": "",
+   "old": "contact",
+   "posts": 4,
+   "sources": 4,
+   "strong": "contact"
+  },
+  "žaiben": {
+   "near": {},
+   "far": {
+    "treatment": 4,
+    "friends": 2
+   },
+   "choices": {
+    "treatment": 4,
+    "friends": 2
+   },
+   "alone": "",
+   "vote": "treatment",
+   "june": "",
+   "old": "treatment",
+   "posts": 5,
+   "sources": 5,
+   "strong": ""
+  },
+  "žakani": {
+   "near": {},
+   "far": {
+    "burden": 2
+   },
+   "choices": {
+    "burden": 2
+   },
+   "alone": "burden",
+   "vote": "burden",
+   "june": "",
+   "old": "burden",
+   "posts": 1,
+   "sources": 1,
+   "strong": ""
+  },
+  "žeuri": {
+   "near": {},
+   "far": {
+    "control": 8,
+    "advent": 1
+   },
+   "choices": {
+    "control": 8,
+    "advent": 1
+   },
+   "alone": "",
+   "vote": "control",
+   "june": "",
+   "old": "control",
+   "posts": 4,
+   "sources": 4,
+   "strong": ""
+  },
+  "žisiben": {
+   "near": {},
+   "far": {
+    "mercy": 10
+   },
+   "choices": {
+    "mercy": 10
+   },
+   "alone": "mercy",
+   "vote": "mercy",
+   "june": "",
+   "old": "mercy",
+   "posts": 4,
+   "sources": 3,
+   "strong": "mercy"
+  }
+ },
+ "coverage": {
+  "near": {
+   "forms": 151,
+   "positions": 1138
+  },
+  "far": {
+   "forms": 197,
+   "positions": 1152
+  },
+  "choices": {
+   "forms": 285,
+   "positions": 1678
+  },
+  "alone": {
+   "forms": 239,
+   "positions": 1192
+  },
+  "vote": {
+   "forms": 276,
+   "positions": 1656
+  },
+  "old": {
+   "forms": 195,
+   "positions": 1146
+  },
+  "june": {
+   "forms": 145,
+   "positions": 1128
+  },
+  "strong": {
+   "forms": 123,
+   "positions": 617
+  },
+  "total": {
+   "forms": 775,
+   "positions": 2757
+  },
+  "more": {
+   "forms": 46,
+   "positions": 486
+  }
+ },
+ "control": {
+  "near": {
+   "forms": 0,
+   "positions": 0
+  },
+  "far": {
+   "forms": 123,
+   "positions": 494
+  },
+  "choices": {
+   "forms": 123,
+   "positions": 494
+  },
+  "alone": {
+   "forms": 87,
+   "positions": 166
+  },
+  "vote": {
+   "forms": 118,
+   "positions": 489
+  },
+  "old": {
+   "forms": 118,
+   "positions": 489
+  },
+  "june": {
+   "forms": 0,
+   "positions": 0
+  },
+  "strong": {
+   "forms": 61,
+   "positions": 132
+  },
+  "total": {
+   "forms": 455,
+   "positions": 1166
+  },
+  "more": {
+   "forms": 36,
+   "positions": 328
+  }
+ }
+}

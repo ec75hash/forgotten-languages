@@ -1,0 +1,90 @@
+FABLES ARTICLE — SOURCE PROVENANCE INVESTIGATION
+Research date: 2026-11-09, continued after local midnight UTC.
+
+CURRENT QUESTION
+Identify the texts used to construct the visible and hidden passages.
+Do not substitute thematic interpretation, market-event verification, or
+claims about an operation's actors/intent for identifying source passages.
+
+TARGET
+https://forgottenlanguages-full.forgottenlanguages.org/2026/06/fables-about-keyholes-and-bugs-palantir.html
+Archive metadata: published 2026-06-18T18:10:00+02:00 (16:10 UTC).
+The 24 hidden paragraphs are NOT fully decoded. READING_PROGRESS.txt's
+English technical/financial readings remain working reconstructions.
+
+1. SCHOOL CASUALTY PASSAGE — STRONG TEXTUAL SOURCE LEAD
+Wikipedia: 2026 Minab school attack, revision 1359947952.
+Revision timestamp: 2026-06-18T06:35:21Z, before the target's publication.
+Permanent URL: https://en.wikipedia.org/w/index.php?oldid=1359947952
+Retrieved successfully through the public MediaWiki revisions API using
+rvstart=2026-06-18T16:10:00Z, rvlimit=1, rvprop=ids|timestamp|content.
+The web tool's separate attempt to open the permanent URL timed out.
+
+The source sentence gives a total of 156, then 120 students, the sex split
+73/47, and 26 teachers, with the same parenthetical statement about women.
+FL uses that same ordered breakdown and parenthetical structure, changing
+the introductory wording and inserting a conjunction before the teachers.
+FL ends there. Wikipedia continues with seven parents, a bus driver, a
+pharmacy technician, and a fetus: the omitted categories total ten.
+CORRECTION: 120+26=146 does not establish an invented total of 156; the
+longer source accounts for the other ten. FL's passage is incomplete.
+
+The source sentence cites an Asriran final-toll report and a Washington Post
+March 11 report. We have NOT yet compared the Asriran wording or traced the
+sentence's first insertion into Wikipedia. Direct borrowing from Wikipedia
+versus a shared intermediary remains unresolved.
+
+Independent pre-FL corroboration of the distinctive breakdown:
+Sky Group, June 15, 2026, announcing Sky News' investigation:
+https://skygroup.sky/en-gb/article/sky-news-takes-viewers-inside-minab-in-new-film-investigating-primary-school-strike-in-iran
+It gives the same 120 / 73 / 47 / 26 figures, but a verified total of 152.
+Do not treat the current Sky page as proof it was the direct donor.
+
+2. RETAIL / LOGISTICS SETUP — STRONG FACTUAL SOURCE LEAD
+NVIDIA Newsroom, October 28, 2025:
+https://nvidianews.nvidia.com/news/nvidia-palantir-ai-enterprise-data-intelligence
+Official announcement describes Lowe's using the Palantir-NVIDIA stack for
+a digital replica of its global supply-chain network and AI optimization.
+This closely matches the factual setup in FL's final English quote, which
+spells the retailer Loewe's and surrounds the setup with an alleged attack.
+The announcement does not supply that attack narrative.
+Related official NVIDIA video, same date:
+https://www.youtube.com/watch?v=AsnE98temZo
+Search-indexed title: Palantir and NVIDIA Optimize Lowe's Operations.
+The indexed description describes responsive, thinking supply-chain networks.
+Direct web retrieval of the video was throttled; no transcript was read.
+No extended verbatim passage match has yet been established here.
+
+3. MODEL SUSPENSION — IDENTIFIABLE PUBLIC FACTUAL INPUT
+Anthropic statement, June 12, 2026:
+https://www.anthropic.com/news/fable-mythos-access
+Publicly announces disabling Fable 5 / Mythos 5 in response to an export-
+control directive, six days before FL's post. This supplies a public source
+for FL's suspension premise, not for its narrator's privileged-access claim.
+No distinctive extended verbatim copying has been established here.
+
+4. TARGETING RATE — PUBLIC SOURCE FAMILY, DIRECT DONOR UNKNOWN
+Airwars / Independent original investigation by Namir Shabibi and Joe Dyke,
+March 10, 2026:
+https://airwars.org/the-first-civilian-confirmed-killed-in-an-ai-assisted-strike/
+Reports Whitworth's stated capability of 1,000 targeting decisions per hour.
+FL uses a closely related numerical claim. This rate appeared in multiple
+pre-FL reports; do not name this investigation as the proven direct donor.
+
+STILL UNSOURCED
+No upstream passage has been identified for the hidden technical account,
+the alleged diplomatic crisis, Jenny's attack narrative, or the hidden
+greater-than-20-percent market collapse. Exact phrase searches yielded FL
+and later reposts for some claims, and unrelated material for others.
+Search absence does not establish invention or AI authorship. English
+reconstructions of hidden German are not exact original search strings.
+
+The Book of Vile Darkness source lead belongs to sibling Lurian, NOT to
+this target article. It may help recover the language key; it is not a
+source attribution for the Fables article.
+
+NEXT
+Trace the casualty sentence's earlier revision/source history. Search for
+sustained textual correspondences, preserve source dates and exact edits,
+and distinguish a direct donor from shared factual background. Continue
+decoding the German clauses to obtain reliable upstream search strings.

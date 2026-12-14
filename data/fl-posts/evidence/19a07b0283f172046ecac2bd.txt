@@ -1,0 +1,584 @@
+Chapter 11
+The Emotional Nature of Post-Cognitive
+Singularities
+Jordi Vallverdú
+11.1 Technological Singularity: Key Concepts
+Let’s begin by defining three, key concepts: Singularity, Post-cognition and
+Para-emotions.
+(i) Singularity:
+It is widely accepted that the world is on course for a technological Singularity—“an
+event or phase that will radically change human civilization and perhaps even
+human nature itself” (Sotala and Yampolskiy 2015).
+On what basis do we anticipate such a radical Singularity event? Such changes
+can be inferred from two different scenarios:
+(a) The emergence of artificial, super-intelligent agents (i.e. software-based synthetic minds), and
+(b) The emergence of a ‘post’-human race (a thesis defended by trans-humanists
+positing a technology-driven evolutionary change in humans’ mental and
+physical capabilities).
+It is argued that such changes would follow an accelerated growth pattern,
+reaching a singular point relatively soon. In its final stages, this process will create
+an ‘intelligence explosion’.
+Consequently, two different kinds of entities are predicted under the Singularity
+umbrella: enhanced humans and artificial devices (initially created by human
+beings). In this chapter I will refer to both as kinds of ‘entities’, rejecting the
+distinction between ‘natural’ and ‘artificial’ as outmoded and just plain wrong.
+Both entities will be under global, evolutionary pressures.
+J. Vallverdú (✉)
+Philosophy Department, Universitat Autònoma de Barcelona,
+E08193 Bellaterra (BCN), Catalonia, Spain
+e-mail: Jordi.Vallverdu@uab.cat
+© Springer-Verlag GmbH Germany 2017
+V. Callaghan et al. (eds.), The Technological Singularity,
+The Frontiers Collection, DOI 10.1007/978-3-662-54033-6_11
+193A simultaneous, Singularity-class emergence of synthetic agents and the evolution of transhumans must not be accomplished or happen at the same time. Yet it
+seems that the arc of development for both such Singularity events is following
+similar timescales and is also conceptually plausible.
+An excellent overview on the technological Singularity is found in the first
+volume of The Frontiers Collection (Eden et al. 2013) as well as in the first chapter
+of this book. Some of authors identify the Singularity as a catastrophic risk for
+humanity (Eden et al. 2013, p. 1).
+(ii) Post-cognition:
+The new level of cognition produced by post-Singularity Entities is what I call
+‘post-cognitive’.
+Until very recently, humans accumulated knowledge about the world through use of
+their own brains, with some help from instruments. The advent of computers has changed
+this, leading to what I call a Fourth Paradigm of e-Science and e-Humanities, which
+features cooperation between humans and machines (Vallverdú 2009; Casacuberta and
+Vallverdú 2014). Now, in some cases, expert systems and advanced AI programs are
+generating new knowledge autonomously. Of course this has been a process getting here
+and now we can identify four, big historical cognitive steps (Fig. 11.1)
+These four steps, described in more detail, are:
+1. The Natural Stage: The Natural stage featured an elementary level of cognition
+where humans processed basic information and responded to their environments
+with automatic and pre-wired decision-making strategies such as in FoxP genes
+which has been shown in fruit flies (DasGupta et al. 2014).
+2. The Cultural Stage: This Cultural Stage saw the creation of cultural elements
+(such as thinking concepts, grammar, tools and basic machines) which have
+allowed the human species to reach a new level of knowledge, growth and
+innovation. These cultural elements have contributed to the worldwide spread
+and survival of our species and have made it possible for modern humans to
+manifest their cognitive and mechanical ideas. As a result, the co-evolution
+between biological and cultural forces became inextricably intertwined.
+Fig. 11.1 The big, historical cognitive steps
+194 J. Vallverdú3. The Computational Stage: The Computational Stage covered the period when
+humans harnessed machines that are capable of performing some calculations
+that were previously done in human brains. Most progress only occurred in
+second half of 20th Century with the creation of universal programmable
+machines, in spite of earlier theoretical efforts from thinkers like Llull, Leibniz,
+Babbage, Frege or Boole, who rank among a long list of those who worked in
+this area.
+These programmable machines have enabled the emergence of Artificial Intelligence and a new era of epistemological advances that are now ubiquitous in
+human environments.
+4. The Meta-statistical Stage (Trans-human/super-intelligences): The
+Meta-statistical stage is anticipated and refers to an era when there will be
+post-Singularity intelligences, such as upgraded humans or evolved machines.
+Both of these forms of intelligence will be able to deal with big amounts of data
+in real time as well as analyze new types of data using several statistical
+approaches. This super-intelligent approach will generate a new understanding
+of the universe—an understanding that will go beyond our current human
+capacity.
+(iii) Para-emotions:
+I am not arguing that future super-intelligences and post-humans will be functionally equivalent beings to each other. However, as I will demonstrate in the next
+section, I believe the role of emotions in both of these entities is likely to be
+comparable. Emotions will have deep interrelations and consequences for both.
+All living entities share the same ways to select useful information from the
+environment and process it efficiently. They use emotions for this purpose. And
+despite the complexity of human emotions, it is clear that emotions will be also
+present in Transhumans (or Super-Humans, as Damasio 2013 called them), not
+because Transhumans will think emotions are good or interesting but because
+emotions are necessary for complex behavior in uncertain environments.
+The emotional interactions of post-Singularity intelligences will go beyond that
+of our current emotional systems. As such, they might best be described as
+‘para-emotions’ because of the deep implications of the new informational structures. A longer description will be made on Sect. 11.3.
+11.1.1 Tools and Methods
+My epistemological approach is a rationalist one, based on the analysis of inferential processes that can follow the actual ranges of data about cognitive entities
+(natural and artificial). What I need to clarify is that it is not possible to establish
+linear inferences from our data and these possible future scenarios. There are
+11 The Emotional Nature of Post-Cognitive Singularities 195possible, multi-causation paths towards certain future entities, but there are not
+certainties.
+At the same time, some of the ideas about emotional evolution have been
+partially obtained by previous computational simulations that explored the relationships between actions and proto-emotional states as well as the evolution of
+human’s emotional syntax (Vallverdú and Casacuberta 2011; Vallverdú et al.
+2013).
+Finally, some of the ideas that appear here can be put under the umbrella of
+Gedankenexperiments, or mental experiments, which are commonly used within the
+philosophical and mathematical arenas, but also in the sciences (Laymon 1985;
+Horowitz and Massey 1991; Shanks 1998, Gendler 2000; Reiss 2003; Sorensen
+1992). We might think of Galileo’s mental experiments as examples.
+11.1.2 Singularity: Main Hypotheses
+I propose several hypotheses about the nature of post-Singularity Entities, their
+nature, intelligence and the role of emotions in their ability to interact innovatively
+with a complex world:
+(a) The entities that will emerge from the Singularity will be physical in
+nature.
+Humans are the result of a long and continuous evolutionary process that has
+involved body changes. And in certain historical periods, there was also a tight
+co-evolution of biological and cultural forces. This process has been well
+explained recently in the Embodied and Extended Cognition Paradigms (Clark
+2008; Wilson and Clark 2009; Wilson and Keil 1999).
+Bodies shape intentionality. Some entities cannot understand the purpose of
+their existence, but in all cases, a living existence seeks survival and reproduction, with plenty of possible strategies.
+Looking into the future, we cannot know the exact form, shape or even the matter
+from which post-Singularity intelligences will be made or built; they will have
+bodies of some kind. So we can think of them as them ‘embodied’ intelligences.
+And, even in the extreme, if these entities are electronic and exist in a “cloud
+computing” space, they will still be reliant on physical architecture or hardware. So
+they, too, will have a physical form. I’ll call these post-Singularity intelligent
+bodies, meta-bodies.
+(b) The entities that emerge from the Singularity will also be ‘living systems’.
+To be ‘alive’ implies that an entity will interact with the environment to try to
+fulfill its physical necessities, unlike stones. Post-Singularity Entities will
+interact with their environment, so they can be thought of as ‘living systems’.
+This includes non-human, intelligent systems that engage in active interaction
+with the surrounding world.
+196 J. VallverdúIrrespective of their specific nature—biologically evolved or man-made–these
+meta-bodies will have physical necessities, surely energetic, and these will drive
+their initial intentionality. These necessities will label, or mark, some branches of
+information as more important and valuable to the body than others. Such preferred
+branches will constitute a proto-emotional system to orient the post-Singularity
+Entities. Therefore, embodied intelligence will not be ‘informationally’ neutral. The
+entity will ‘ask’ for specific informational inputs that can be energetically or
+epistemologically valuable.
+Intelligence is also a property of living, physical entities and intelligence will
+most certainly be present in post-Singularity Entities. After all, intelligence is a
+mechanism to find solutions under situations of uncertainty with low levels of
+information.
+Future knowledge will be statistical in nature, so I’ll call the cognitive processes
+of these new Singularity Entities ‘post-cognitive’.
+(c) The meta-bodies of the entities that emerge from the Singularity will have
+embodiment requirements. These requirements will direct the choice of
+post-cognitive strategies they will ‘run’ under limited information scenarios (as with any living entity in the universe). Consequently, the entities will
+need innovative methods to manage all the information. They’ll need emotions,
+which will function as heuristics. Para-emotions for post-Singularity Entities
+will be critical shortcut rules to dictate and manage the reactions of the
+meta-bodies.
+In order to be truly innovative, these heuristics will need to be able to generate
+metaheuristics—more generalized, higher-level techniques—that will free the entity
+from sequentially-bound thinking. Metaheuristics will be based on intensive statistical tools and methods, yet these innovative metacognitive skills will be ruled by
+the Entities’ para-emotions.
+The specific syntax and semantics of the para-emotions for each meta-body will
+be defined by its body structure.
+On the basis of these hypotheses, it is clear that the Singularity Entities, if they are
+intelligent, will have bodies and emotions. This conclusion leads to the idea that
+there will be an emergence of meta-cognition–a level of cognition that goes beyond
+current human understanding, but is, at the same time, ruled by understandable rules.
+11.1.3 Implications of Post-singularity Entities
+with Advanced, Meta-cognitive Intelligence Ruled
+by Para-emotions
+The ethics and morality of these Entities will be completely different from human
+ethics, because their informational organization is different, although they will be
+under the same threat of entropy. It is a logical inference to suppose that Singularity
+11 The Emotional Nature of Post-Cognitive Singularities 197Entities, having para-emotions, will understand the virtues of modularity, as well as
+cooperation and that, too, will be social.
+Even without knowing the exact details of their bodies, we can start to think
+about how these Entities might be and start to define some important aspects of the
+legal, epistemological, conceptual and social universe that we should prepare for if
+or when a Singularity event occurs. This is the content of this chapter: to define
+mechanisms for Singularity understanding and to face the possible output scenarios
+in a rational way. As a consequence of this analysis of the path towards
+meta-bodies, meta-cognition, and para-emotions, I need to revisit some of the ideas
+presented in the previous volume (1) of this current book about Singularities.
+11.2 Post-cognitive Singularity Entities
+and their Physical Nature
+11.2.1 Being a Singularity Entity
+In order to be (super) intelligent—in a broad sense and far beyond the intelligence
+seen in highly specialized, algorithm-based computer programming that’s used in
+today’s Artificial Intelligence—you need to be an Entity first. At the same time, the
+notion of ‘being an entity’ referenced here does not follow from a classic reductionist materialistic approach which would include classic bodies in this category
+exclusively.
+Software programs are also material—or physical– because they must run in
+some physical framework. Not only matter but even the energy-transient states
+existing in the universe are informational states.
+But let me analyze independently both kinds of possible singularities:
+11.2.1.1 Super-intelligent Entities
+The nature of super-intelligences (Bostrom 2014) is something out of our control
+and can only be imagined by our minds. At the same time, it is possible to consider
+the different approaches that have been followed in Artificial Intelligence (AI) in
+order to achieve intelligent systems.
+Expert systems, from a classic Logic Theorist to DENDRAL or MYCIN, are the
+result of the code implementation of very precise rules of an epistemic community.
+They are free from misunderstandings, confusions, biases, tiredness and prejudices.
+They work very efficiently thanks to a great computation power and huge memories. But they are also dumb and blind to new approaches or deep innovations. They
+are heuristic followers, not meta-heuristic creators. Some supercomputers, like
+Deep Blue playing chess, or Watson playing jeopardy (both from IBM) have
+achieved outstanding results defeating humans in fields traditionally considered
+198 J. Vallverdúbeyond mechanical procedures and are the result of the uniqueness of (brilliant)
+human minds. Yet they are complex experts that still depend on humans for their
+improvement and update.
+There were other attempts like CYC, which tried to achieve a real artificial mind
+with consciousness. In this case a machine was taught a large list of possible
+meanings and data about the world, creating a holistic ontology.1
+There are also impressive AI projects like the very recent Big Mechanisms
+funded by USA’s DARPA, that are trying to find multi-causal relationships among
+huge amounts of non-classified data. According to DARPA’s project description,
+“the overarching goal of the program is to develop technologies for a new kind of
+science in which research is integrated more or less immediately—automatically or
+semi-automatically—into causal, explanatory models of unprecedented completeness and consistency”.
+2 That is, they are trying to automate the scientific method
+working on a scale that is out of the current human mind’s range. Finally, some
+emulators are approaching artificial and natural cognitive systems. The Blue Brain
+project, one of the leading and more heavily funded EU projects is an example of
+this.
+All these examples are of computer programs running on computational
+infrastructures, but they could be embedded (completely or remotely) into artificial
+robotic bodies. In fact, much less intelligent but effective systems are already
+running on our streets—automated cars.
+The process to a develop a fully functional, automated vehicle started officially
+in 2003, when Japanese authorities selected special urban areas in order to test
+robots: they were called robotto tokku. This was the first step for the regulation of
+autonomous systems in human environments. This work was followed later by
+Italian studies (Salvini 2010). Now today, the automated, driverless car from
+Google is operating legally in several American states.3 Autonomous, sophisticated
+robots and machines are dealing with real human environments and even taking part
+of important epistemic and social decisions. The controls we can fix about their
+existence, limits, legal responsibilities or status depends on what humans decide
+today, despite the ontological questions we might have about their nature.
+11.2.1.2 Transhumans
+That human nature has been changed by technological means it is something
+obvious:
+1
+See: http://www.cyc.com/, accessed on May 25th, 2014. 2
+From: http://www.darpa.mil/Our_Work/I2O/Programs/Big_Mechanism.aspx, accessed on May
+25th 2014.
+3
+Se Nevada Laws http://www.leg.state.nv.us/Session/76th2011/Reports/history.cfm?ID=1011,
+accessed on May 25th 2014.
+11 The Emotional Nature of Post-Cognitive Singularities 199(a) Technologically: humans use glasses, clothes, cochlear implants, prosthetics,
+books, navigation systems, languages, exoskeletons to name a few.
+(b) Biologically: we practice repairing/modeling surgeries and deploy vaccinations,
+assisted reproductive technologies, biotechnologies (e.g. stem cells, cloning),
+synthetic biology and more.
+The several possibilities around direct, human intervention into the human body
+has been covered by many classic dystopian works such as Frankenstein, The Boys
+from Brazil, Matrix, Brave New World, 12 Monkeys, Robocop or Gattacca. These
+rank among a long list of classic or cyberpunk cultural products. There is even one
+special text of science fiction that has been very interesting for this author’s purposes: the 21st Voyage of The Star Diaries, written by Stanislav Lem (1957–1971).
+Therein, Lem defends a hilarious, but terribly plausible future at least at a certain
+level, in which humans check several body changes and finally need to create a
+regulatory agency to prevent chaos.
+Some shining attempts towards new biological interactions between human and
+machines (or machines and biological devices) have been achieved during recent
+decades:
+i. Cyborgs 1.0 and 2.0: These were the first projects by Kevin Warwick, then at
+Reading University, to have official chip implants employed for individual
+control of ambient devices as well as to communicate remotely with the
+researcher’s wife.
+ii. Stelarc: Stelarc, an artist, was provisionally implanted with a third arm in the
+first stage of his research and, later, a third ear. This was his artistic approach
+to the cyborg future created by these modifications to his own body.
+iii. EcoBots: EcoBots were the first robots with metabolic systems. EcoBot I, II
+and III have been three different robots created in 2002, 2004 and 2010
+respectively. EcoBot-III was developed in 2010, as part of a European
+FP-6-funded project. It became the world’s first robot to exhibit true
+self-sustainability, albeit in a primitive form. It was “a robot with guts”, as its
+creators describe it.4
+iv. Robot operated by biochip-living rat neurons: This was an EPSRC-sponsored
+project in which a cultured neural network using biological neurons from a rat
+was trained to control a mobile robot platform. This research was also led by
+Prof. Warwick who, for this project, teamed up with a different group of
+colleagues from his Cyborg projects.
+v. Neil Harbisson: Harbisson is the world’s first, officially recognized Cyborg.
+Harbisson, who is a British artist with achromatopsia which renders him
+completely colourblind is able to see colour through an implant. Harbisson
+uses a permanent color sensor that transforms colors into sound signals. He
+4
+See: http://www.brl.ac.uk/researchthemes/bioenergyselfsustainable/ecobotiii.aspx, accessed on
+May 25th 2014.
+200 J. Vallverdúfounded the Cyborg Foundation and his official passport photo includes the
+antenna connected to his head.
+Consequently, we are really at the beginning of a new period in which humans
+will be able to modify their biological natures as well as connect our biology to
+machines with cybernetic loops or even with intelligent machines.
+Very recently, for example, Georgia Tech’s Prof. Gil Weinberg created a robotic
+drumming prosthesis with two sticks that allows a one-hand amputee human to
+control it thanks to EMG muscle sensors. But what it is really interesting here is
+that, while the human drummer controls one stick through this prosthesis, the
+second one processes the sounds and movements of the first and improvises parallel
+patterns. Here, a human body is upgraded with a robot that also collaboratively
+generates new sets of information. This is now ‘only’ a sensorimotor interaction but
+in the future, brain implants following the same principles could enhance a new
+level of support or reactive power to classic operations as well as establish a
+symbiotic, deep interaction between upgraded brains and embedded AI systems.
+Considering some of the previous examples, it is clear that there are legal,
+technological, biological and cultural ways to start to define a new kind of human
+that will be completely different from previous stages of our natural evolution.
+Cognitive characteristics like plasticity, perception, learning, prediction, innovation,
+creativity made by temporary-enough yet stable entities is now closer to robots and
+AI machines (Prokopenko 2014).
+11.2.2 Post Singularity Entities as Living Systems?
+There is a second question related to being a non-human, post-Singularity Entity:
+Can it be considered life?
+There have been several debates about the definition of life. We can look at a
+research institution that looks for evidence of life beyond our planet, NASA.5
+NASA can help us to go beyond Earth-centric concepts of life or human-centric
+concepts of life, and spur us to think about living systems in novel ways. NASA
+researchers have also taken a ‘philosophical’ approach to this question, going
+beyond the classic question: “Is a virus alive?”
+Beyond viruses, there are many more ‘borderline’ cases to take into account, like
+self-replicating proteins, or even non-traditional objects that have some information
+content, things that reproduce, consume, and die (like computer programs, forest
+fires, etc.).6
+5
+See: http://www.nasa.gov/vision/universe/starsgalaxies/life's_working_definition.html, accessed
+on May 25th 2014.
+6
+See: http://www.nasa.gov/vision/universe/starsgalaxies/life's_working_definition.html, accessed
+on May 25th 2014.
+11 The Emotional Nature of Post-Cognitive Singularities 201When we are thinking about one of the potential post-Singularity Entities, who
+are of human origin as trans-humans would be, it is clear to us that irrespective of
+any of the possible sets of changes applied to the base human nature, transhumans
+will still be classified as ‘living’.
+But with AI superintelligences, we’re faced with the question of whether they
+might also be granted status as ‘living’ entities.
+Margaret Boden considered metabolism is the criterion for life in her paper: “Is
+Metabolism Necessary?” (Boden 1999). She argued that the presence of a metabolism is a central criterion of life, rejecting automatically “living” status for any
+entity without one. This segregation pursued a second goal as well: to justify, again,
+the uniqueness of human beings, who are considered the smartest among all living
+entities in our planet.
+Clearly, the recent development of EcoBots has proven that robots can have
+metabolisms and that effectively connects machines and life.
+And now… what do we can say about conscious superintelligences?
+Superintelligences can be run on several platforms, synthetic or biological. In the
+end, consciousness is a combination of electrical and chemical informational coding
+processes—a superstructure that has emerged for evolutionary purposes as a
+valuable trait useful for individual and social survival.
+Perhaps the classic symbol-grounded hypothesis of how the mind works is not
+really the way that natural entities perform their brain activities, but there are new
+ways or mechanisms to process artificial information that could justify the idea of
+an artificial decision-making procedure—a procedure that might be viewed as
+‘consciousness’.
+Life has gone from the evolution of bodies to minds; then, from minds, spring
+intense modifications to those original bodies. Herein is the difference between past
+living entities and those of the present and future. We are viewing the end of
+physical, rigid sequentialism. Information keeping, modification, mixture, and
+transmission have changed under a new operational paradigm.
+11.3 Para-emotional Systems
+“The mind is its own place and in itself, can make a Heaven of Hell, a Hell of
+Heaven,” wrote John Milton (1667, Paradise Lost, Book I, 254–255). The meaning
+of the world is not provided by Nature itself, but it is an interpretation of (social)
+entities. So any informational device that has emerged from evolutionary forces has
+designed methods of information selection and is marked by following a multilayered range of meanings: from emotional (tasteful, funny, terrifying, etc.) to
+cognitive (plausible, useful, complex, etc.).
+The academic literature of last decades has demonstrated the deep interrelations
+between cognition and emotions (Thagard 2006), even suggesting that emotional
+states allowed the emergence of human consciousness (Damasio 1999; Llinás
+2001).
+202 J. VallverdúAs an obvious consequence of this process, the deep connections between body
+structure and emotion-cognitive informational processing must be inferred. And
+this goes one step beyond the embodied cognition paradigm, because it points
+attention toward the bodily structure and not toward the cognitive function that
+operated through the body (as has been done until now).
+Different bodies perform different cognitions. This is true if we consider the role
+of specific emotions in higher cognitive processes, including the presence or
+absence of pain signals which completely determine human actions (as in patients
+with Riley-Day syndrome, see Vallverdú 2013b).
+We can imagine a totally different post-Singularity/post-cognitive scenario in
+which transhumans process different emotional signals, have increased/decreased
+emotional paths or have entirely new emotional patterns.
+Pain is, for example, directly related to the thickness of the myelin layer covering
+nerves, yet the experience of pain might be very different in transhumans who may
+have different augmentations that could alter their sensations. Haptic devices that
+provide a sensory interface between a user and a computer, upgraded signal capture
+and processing or the creation of stable or new synesthetic models are only some of the
+possible options among a long list by which transhumans could feel totally different the
+information they’re receiving about the world. Transhumans will also think differently
+about the world. Both are complimentary sides of the same coin, emotions and
+thinking are the heads and tails of any complex informational entity (Vallverdú 2013a).
+Emotion, as a necessary cognitive variable, is something necessary for AI,
+despite all the possible debates about qualia (Megill 2014).
+Analyses of the most recent approaches to machines and emotions have been
+undertaken and looked at vast amounts of existing literature on emotions and
+machines (Vallverdú and Casacuberta 2009; Vallverdú 2012, 2014). Researchers
+can easily distinguish between three main areas of research: (a) affective computing
+(Picard 1997), (b) social robotics (Breazeal 2002) and (c) emotional modelling
+(Sloman (1982, 1997, 2002);7 Hudlicka 2011).
+It can be roundly affirmed that all these approaches have implemented ‘emotions’ as complementary elements (Delancey 2001), but never as nuclear aspects of
+their systems (Vallverdú et al. 2010). However, very recently, AI experts have
+agreed on the necessity of designing robots and AI entities with emotional architectures (Arbib and Fellous 2004; Minsky 2007).
+At a certain level, it can be affirmed that the emotional revolution in cognitive
+sciences and neurology headed by Damasio (1994) has not still reached AI communities, at least from a real integration of these theses (Ziemke and Lowe 2009).
+There are few exceptions, and K. Jaffe et al. (2014) is one of these, following the
+extremely powerful research approaches of Axelrod (1986). But even in the case of
+Jaffe, he made computer simulations on the role of shame for social cohesion, but
+did not try to integrate shame into artificial devices. He claims that the introduction
+of shame in virtual environments helps to create pro-social behavior, as well as to
+7
+See at http://www.cs.bham.ac.uk/research/projects/cogaff/, accessed May 24th 2014.
+11 The Emotional Nature of Post-Cognitive Singularities 203provide a stabilizing force for such societies. His approach is closer to a computational approach to sociology than it is to the defense and implementation of
+emotional rules in artificial cognitive devices.
+Table 11.1 recaps the basic ideas presented:
+As far as this author can see, integrating emotional characteristics into artificial
+cognitive devices it is an absolutely necessary next step for several reasons:
+i. Emotions are necessary to regulate correct imitative processes,
+ii. Emotions help to generate a social environment,
+iii. Emotions act as a social stabilizer (with moral thresholds),
+iv. Cognitive processes run into complex and uncertain contexts (as human
+beings do) and need emotional drives to be able to perform any kind of
+successful activity.
+For all these reasons, AI architectures should implement emotional elements into
+their processing cognitive cores.
+Despite the great expert systems successes, top-down approaches have failed
+when they try to capture the delicacies and details of daily life. Even the replications
+of basic morphological or cognitive aspects (e.g. vision, unstable locomotion, grip
+and manipulation actions) are still far from the skills of contemporary AI and
+robotics experts.
+For example, the last DARPA robotics challenges8 showed the achievement of
+great results from the Japanese Shaft robot in 2014 or Korea’s KAIST’s
+DRC-HUBO, winner in 2015, but the long distance to reach humans is still visible.
+If morphological computation has been a recent and still unexplored research
+field (Casacuberta et al. 2010), there is an even newer approach that could be
+labelled ‘morphological emotion’; although, morphological emotion remains
+completely out of research agendas.
+Morphological emotion is the integration of emotional architectures into the
+hardwiring or core section of any artificial entity or device. In this approach, emotions
+would not be added, external or complimentary aspects of these systems. Rather, they
+but would be built in as intrinsic mechanisms of these entities or devices.
+Without the range of a rich pool of emotional states, cognitive systems would be
+highly predictable and less adaptive to variations in the environment. Emotions,
+Table 11.1 The main
+comparison between actual
+and future intelligent entities’
+skills
+Actual Future
+Body Human Transhuman
+AI/Robotics Superintelligence
+Emotion Para-emotion
+Cognition Post-cognition
+Bodies Meta-bodies
+Heuristics (sequential) Meta-heuristics (statistical)
+8
+See http://www.theroboticschallenge.org/, accessed on February 26th 2014.
+204 J. Vallverdúmoods and feelings create operational differences among entities that share a very
+similar bodily structure, allowing new patterns of behavior and strategies to emerge.
+And all this happens inside bodies or systems that have specific needs, which are
+basically feeding and survival (and sometimes replication). Then, as happens with
+genetic algorithms crossing possibilities, they act as whole, complex systems guided by emotional feedback that contributes to a sense from the world—a specific
+sense useful only for that entity.
+This means that, by including emotional procedures, there is the possibility of
+creating better AI under a framework of big mechanisms but at low statistical cost.
+Of course, data do not create sense. The structure of the informational entity,
+whether natural or artificial, is the key to understanding how models emerge and why
+entities create patterns of activity and select the data they do. Emotions, natural as well
+as artificial, are the light by which any entity captures the world in relation to itself.
+Singularity meta-bodies will run according to new sets of para-emotions—new
+kinds of emotional states—that will regulate these devices’ actions. What will the
+content of these emotions be? This is not clear.
+First of all, this is because the possibility of rewiring and reshaping the physical
+content of the informational Singularity minds will add a completely open and
+dynamic scenario. Until now, humanity has been exclusively the result of natural
+evolution and our capacity to control body and mind functioning has been very basic.
+Secondly, due to the possibility of new bodies, the emotional semantics will be
+different as well as their possible syntaxes. Not only will the post-Singularity
+meta-bodies collect more information, but the ways these bodies will process and
+feel that information will change radically.
+We feel hungry because we need to introduce specific molecules into our bodies
+to help construct and maintain our body, and at the same time we take enjoyment
+(or not) from the associated tastes and smells.
+From different bodies there will emerge different necessities and different haptic
+experiences will be built. As a result of all this, there will emerge a different
+interaction with the world.
+Which will be the specific para-emotions emerging in post-Singularity entities is
+also not clear. However, the para-emotions will follow the interactive necessities of
+their own organization.
+The emergence of complex social emotions, like shame, happened in a similar
+way. Shame emerged through complex social interactions. It is far from the basic and
+original, proto-emotional states. Shame emerged in order to enable more subtle and
+complex social interactions among human beings. Shame or guilt could not be
+predicted five million of years ago as necessary emotional states for human societies.
+In the same way, it is obvious that some para-emotions with their own rules will
+emerge within Singularity communities, although their exact meaning is beyond of
+our current reality. Researchers are still working on how to create bonds between
+humans and medical machines (Vallverdú and Casacuberta 2014), for example.
+Computer simulations support this research allowing dozens of complex variables
+to be introduced and the possible outcomes analyzed. This allows for the prediction
+of new sets of para-emotional rules and experiences.
+11 The Emotional Nature of Post-Cognitive Singularities 20511.4 Conclusions
+Most of the time, the potential for outstanding cognitive performance among transhumans and super intelligences is considered but the emotional aspects of these
+entities is neglected. AGI (Artificial General Intelligence) challenges are an important
+matter to consider seriously and with academic tools (Sotala and Yampolskiy 2015).
+This chapter has shown how cognition and emotions are related, and also how
+these new informational entities will lead us to a post-cognitive era and new levels
+of para-emotions. Under the assumption of totally new physicalities, we must also
+infer the emergence of new information processing models as well as new driving
+intentionalities.
+My point is that any new physical structure asks for new goals and at the same
+time will contain emotional demands that also change the global rules of driving
+life. As a consequence, post-singularity entities will not only understand the world
+differently but they also feel it in a, or several, new ways. The fear towards the
+incommensurable gap and distance between us (humanity as it exists in the early
+part of the 21st Century) and them (post-Singularity Entities) is not only cognitive
+but also emotional. Their actions will be out of any true understanding by humans.
+However, this gap is not a serious problem for any consequent non-fundamentalist
+ethicist (Vallverdú 2013d). The real problem will be the existential disclosure
+between them and us, which will follow totally different goals and will be mediated
+by different—or even opposite—emotional syntaxes. At this point, interaction with
+and between these new Singularity Entities will follow new social patterns, still to be
+defined. But this process will surely not be done by us.
+There will need to be a reformulation of ethical goals and rules for these
+post-Singularity entities, as was discussed in a previous volume (Vallverdú 2013c).
+Emphasis has been always put on ontological (what ‘is to be X’) or epistemological
+(‘how X will know about Y’) aspects of post-singularity devices, while ethical ones
+(‘what I can do’) have been not so intensively discussed.
+The only thing we can be sure of about future post-singularity entities is that they
+will not be like us.
+Acknowledgements This work was supported by the TECNOCOG research group (at UAB)
+under the project “Innovación en la práctica científica: enfoques cognitivos y sus consecuencias
+filosóficas” (FF2011-23238). I especially thank Ashley Whitaker & Toni E. Ritchie for their
+interest in my teaching and research as well as for their linguistic revisions. Toni offered disinterestedly his time and supervised the last drafts with a remarkable and contagious enthusiasm… I
+am in debt to you.
+References
+Arbib, M., & Fellous, J.-M. (2004) “Emotions: from brain to robot”, Trends in Cognitive Sciences,
+8(12), 554–559.
+Amnon H. Eden, James H. Moor, Johnny H. Søraker & Eric Steinhart (EDS.), (2013), Singularity
+Hypotheses. A Scientific and Philosophical Assessment, Berlin: Springer.
+206 J. VallverdúAaron Sloman. (1997). Synthetic minds. In Proceedings of the first international conference on
+Autonomous agents (AGENTS ‘97). ACM, New York, NY, USA, 534–535.
+Axelrod, R. (1986) “An Evolutionary Approach to Norms”, The American Political Science
+Review, 80(4), pp. 1095–1111.
+Boden, M. (1999) “Is Metabolism Necessary?”, British Journal of Philosophy of Science, 50:
+231–248.
+Bostrom, N. (2014) Superintelligence: Paths, Dangers, Strategies. Oxford: OUP.
+Breazeal, C. (2002) Designing sociable robots, Cambridge (MA): MIT Press.
+Casacuberta, D., Ayala, S. & Vallverdú, J. (2010) “Embodying Cognition: A Morphological
+Perspective”, in Jordi Vallverdú (Ed.) Thinking Machines and The Philosophy of computer
+Science: Concepts and Principles, Hershey: IGI Global.
+Casacuberta, D. & Vallverdú, J. (2014) “E-Science and the data deluge”, Philosophical
+Psychology, 27(1): 126–140.
+Clark, A. (2008) Supersizing the Mind: Embodiment, Action, and Cognitive Extension, New York:
+OUP.
+Damasio, A. (1994) Descartes error, USA: Putnam Publishing.
+Damasio, A. (1999), The Feeling of What Happens. London: Heinemann.
+Damasio, A. (2013) “Preparing for SuperHumans”, talk at XXI Future Trends Forum, Fundación
+Innovación Bankinter, Spain, 03–05/12/2013.
+DasGupta, S., Howcroft, C., & Miesenböck, G. (2014) “FoxP influences the speed and accuracy of
+a perceptual decision in Drosophila”, Science, 344: 901–904.
+DeLancey, C. (2001) Passionate Engines: What Emotions Reveal about Mind and Artificial
+Intelligence, Oxford: OUP.
+Gendler, Tamar (2000) Thought Experiment: On the Powers and Limits of Imaginary Cases.
+New York and London: Garland.
+Horowitz, Tamara and Gerald Massey (eds.) (1991), Thought Experiments in Science and
+Philosophy. Lanham: Rowman and Littlefield.
+Hudlicka, E. (2011) “Guidelines for Designing Computational Models of Emotions”, International
+Journal of Synthetic Emotions, 2(1), 26–78.
+Jaffe, K. Et al (2014) “On the biological and cultural evolution of shame: Using internet search
+tools to weight values in many cultures”, Computers and Society, arXiv:1401.1100 [cs.CY].
+Laymon, Ronald (1985), “Idealizations and the Testing of Theories by Experimentation”, in Peter
+Achinstein and Owen Hannaway (eds.), Observation Experiment and Hypothesis in Modern
+Physical Science. Cambridge, Mass.: M.I.T. Press, 147–173.
+Llinás, R.R. (2001). I of the Vortex. From neurons to Self. Cambridge, MA: MIT Press.
+Megill, J. (2014) “Emotion, Cognition and AI”, Minds and Machines, 24: 189–199.
+Minsky, M. (2007) The emotion machine: Commonsense thinking, artificial intelligence, and the
+future of the human mind. USA: Simon & Schuster. Picard, R. (1997) Affective Computing,
+Cambridge (MA): MIT Press.
+Prokopenko, M. (2014) “Grand challenges for computational intelligence”, Frontiers o Robotics
+and AI, 1(2):1–3.
+Rosalind W. Picard. (1997). Affective Computing. MIT Press, Cambridge, MA, USA.
+Reiss, Julian (2003), “Causal Inference in the Abstract or Seven Myths about Thought
+Experiments”, in Causality: Metaphysics and Methods Research roject. Technical Report
+03/02.LSE.
+Salvini, P. (2010) “An Investigation on Legal Regulations for Robot Deployment in Urban Areas:
+A Focus on Italian Law”, Advanced Robotics, 24: 1901–1917.
+Shanks, Niall (ed.). (1998), Idealization in Contemporary Physics. Amsterdam: Rodopi.
+Sloman, A. (2002). How many separately evolved emotional beasties live within us? In Trappl, R.;
+Petta, P.; and Payr, S., eds., Emotions in Humans and Artifacts. Cambridge, MA: MIT Press.
+35–114.

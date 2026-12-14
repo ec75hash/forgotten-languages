@@ -1,0 +1,86 @@
+Laah'ai shuish'ai areleleymanidora - Sepher haBahir
+2010-09-25
+https://forgottenlanguages-full.forgottenlanguages.org/2010/09/laah-shuish-areleleymanidora-sepher.html
+Labels: Alashi, Drizeel, Drizel, Drizza, Elyam
+
+ORIGINAL EXTRACTED TEXT
+Fiish areyn feah dweahis shuish'ai feah taahth, "Id rarmeyn nuylin yudu'aiin kneiddy girkndyh?" Nuylin duylish heyvhdnake. Ddenerane, feah weim "rarmidora" areyn eyhesh gwusuitim negirsh widath ard.
+Girkndyeyn duylish shakein heyvhdnake, yudu'aiin ddenerane, gwusuitim negirsh widath ard, feah weim "kneidora" areyn eyheg. Nudais areyn homoelirelyr wroddre, Siinim rarmeyn maeyndianeyn yudu'aiin kneiddy feah wang." 
+Naaser shbelnaidora areyn soh: Nuylin wawiilis fain vraeyghd sekaishim shohdreke, fakainis nudais areyn wroddre, "Nash Laishil hiog, wuilth tuit gwuleisish eloghd." Sheaynuin knanad gwuleisish vraeyghd sekaishim shohdreki lith nudais areyn mige. Feah weim "rarmidora" areyn sha'aiis eyheg. Gwidiahin feah tiayneilin shuish'ai girkndyh, eysh, tuit wawiilis shakein mikang, siseisish hebiridora yudu'aiin kiruilyl inhoge. Nudais areyn difiyl yiriilil gweah kiis feah weim "kneideg" (Viri) areyn eyheg. 
+Nudais duylish feah aynuyeish'ai taahis fakainis gwidiahin feah shbnehhora, "Sid tesi'aiit vekimi shewuim (ho-Vroi)." 
+AO. Daitit areyn feah taimil Teishim kelahesh ayneishin gwaleisit hogdy yudu'aiin waishah gwidiahin feah rrrad? Yiriilil aeikeeeyn ayneri'aiil kiis nudais areyn feah Sailah (Viasod) shuish'ai feah warelg. Laishil areyn feah kasu'aiit shuish'ai feah warelg, yudu'aiin feah yikait areyn liylit Tait belike. Yaahis liylit gwika'aiil Ved, dunuahis Viasod (haeyhe). Nudais areyn de'ai wroddre, "Wogh kisu'aiil feah sailah areyn veyoeld, gwusuitim eyngerhdnagang nudais areyn dydiveloheeg.
+AU. Fiish gady feah Teishim nehemvele? Nudais areyn ayniyuim dweyiinah mna, rarmesh kikaylyl Laishil gwusuitim wohgam. Siinim areyn kelahesh ayneishin gwaleisit hogdy, dunuahis waishah gwidiahin rrrad. Feah Inelebh, eysh, areyn waishah dwaimah vehang. Yiriilil aeikeeeyn ayneri'aiil kiis feah yuil shuish'ai feah Teishim areyn waishah dwaimah vehang. Tudwiitth liylit difiyl soh, wuilis kaeyelsh liylit shohd. 
+Elokewohe, tudwiitth liylit difiyl feah Teishim ayneishin feah yuil shuish'ai feah Inelebh, feah yikait kaeyelsh liylit shohd. 
+AB. Shaduthin Riheymio hiog: Areleleymanidora bnekeegesh feah warelg, wedwaitin nudais areyn wroddre, "Kelaeysh yudu'aiin ta'ai heyrraeynsh Hom." Nudais areyn de'ai wroddre, "Nash Laishil hiog, 'eled tuit gwuleisish eloghd,' yudu'aiin tuit wawiilis eloghd." Tikeimyl hiosh widath Hom, "Verane feah gwi'ai shuish'ai Arhrieel aynain hra, dareitil fatiylis aynewuil fe'aiin gwiim'ai dweyiinah karawnit?" Siinim nebeloesh asdy. Fiish gady yiriilil nehemvele? 
+Dweyiinah fisath aseirnesh difiyl dweyiinah hra. Nain yeisin siinim aynuthim dweyiinah veieydoreyel, bnekoaeyeyn krawn, yudu'aiin siinim hiog, "Soeyn areyn roddang difiyl wuishah hra'eyn eeig." Tikeimyl hiosh widath hom, "Ine fatiylis aynewuil fefiisin kiis aynain riim dareitil gwuleisish tini'aith shuish'ai yiriilil karawnit?" Siinim nebeloeg, "Vi hdoelel. Yiriilil areyn fiish inrohdy gwidiahin saeyghd." 
+AC. Krakeiel aynain yiit dwaimah feah easdy shuish'ai shein argnarnadh, eldyd fatiylis dareitil berohh hara. Weilah gwaish dwaimah shein duylim inne shafuylyl widath yodathut, eldyd fatiylis dareitil gwuleisish shafuylyl asaeyrheelr.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 285 / 403
+Trial reading: keys/off_label/readings/Dediaalif_aee3727b1e8d461afdd7.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 2 / 403
+Trial reading: keys/off_label/readings/Niriden_aee3727b1e8d461afdd7.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 1 / 403
+Trial reading: keys/off_label/readings/Dwryne_aee3727b1e8d461afdd7.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXfzqpcpMNaASB4vWSHVI1D3CVkavCYbS9bR-f_AMVgl0E77H2FdvsPHrZaIuwXco2qDgrD0hh-oONKPcoi490DBOyiHlyEMt0aY3Jl8xCnMiNq1eV3M-97YxcNUfQCzpPDaYsZJomttA/?imgmax=800", "alt": "sepherhabahir_cover", "title": "sepherhabahir_cover", "width": "224", "height": "295", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvoqc-LBy29cF5PiQ4HQi1OPS2yd-G1KVXb-pWewCOw5xzUwRWISlmvzPI9CA1o2Z1KyK-K5mAMT_6DZkjIljm7xuictasB2CyQE6BfNSBWJbsnspYJhKHu8eSgaqfaEk0Odx1Jzwo8bc/s1600-h/sepherhabahir_cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFij-GFkVp10O1lWQVofBbLjcMvM9PWiZIAxw0THiUqybm-Lhvc2H-Ds9CGE2swR1YHNPYScv3HNo5v_9p70VKvcVgBw_kRhxTB1ygVcUsWyRV9mm2B7e7DcQtRhlaGRxmFsI29aT4A2A/?imgmax=800", "alt": "sepherhabahir_1", "title": "sepherhabahir_1", "width": "226", "height": "311", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVLPAN8FaNCwYd3U1y5f7TNkfD-7M1zH5oznT3B7wZDg_XQTmQf25hGfeuc9rNSRRxo6lNqGIxn1o4w-jzuyM01IPBmH2ncx2B5lUVwaek-tQhbMG0Vyink-EX0DR_fb72h0kQmYvmOBM/s1600-h/sepherhabahir_1%5B5%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Guy Rivers: A Tale of Georgia", "source_url": "https://www.gutenberg.org/ebooks/16303", "mode": "of", "aligned_word_pairs": 47, "consistency": 0.3529, "known_test_tokens": 8, "correct_known_test": 2, "evidence_file": "bulk/evidence/f6f3173458eb9fb84a98ab3e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:16303", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Guy Rivers: A Tale of Georgia", "source_url": "https://www.gutenberg.org/ebooks/16303", "mode": "ofhy", "aligned_word_pairs": 47, "consistency": 0.3529, "known_test_tokens": 8, "correct_known_test": 2, "evidence_file": "bulk/evidence/a54827b8a4ccd64ae8c7e584.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:16303", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "First in the Field: A Story of New South Wales", "source_url": "https://www.gutenberg.org/ebooks/21308", "mode": "raw", "aligned_word_pairs": 47, "consistency": 0.5714, "known_test_tokens": 9, "correct_known_test": 2, "evidence_file": "bulk/evidence/8314845e5234abe0a79b21c8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:21308", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "First in the Field: A Story of New South Wales", "source_url": "https://www.gutenberg.org/ebooks/21308", "mode": "hy", "aligned_word_pairs": 47, "consistency": 0.5714, "known_test_tokens": 9, "correct_known_test": 2, "evidence_file": "bulk/evidence/091b14a5485d3d11e2cd1cf5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:21308", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The story of my house", "source_url": "https://www.gutenberg.org/ebooks/69961", "mode": "hy", "aligned_word_pairs": 62, "consistency": 0.3889, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/76c1a4db33e0b03ab2297151.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69961", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The fear of living", "source_url": "https://www.gutenberg.org/ebooks/73031", "mode": "ofhy", "aligned_word_pairs": 44, "consistency": 0.4167, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/c395802e1ca4493e290a1b2f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73031", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "All's Well That Ends Well", "source_url": "https://www.gutenberg.org/ebooks/1791", "mode": "raw", "aligned_word_pairs": 42, "consistency": 0.3333, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/de55cd75c4040b4f550cdf8d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1791", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "All's Well That Ends Well", "source_url": "https://www.gutenberg.org/ebooks/1791", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.3333, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/ac83f38f75838c020a873e4b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1791", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "All's Well That Ends Well", "source_url": "https://www.gutenberg.org/ebooks/1791", "mode": "hy", "aligned_word_pairs": 42, "consistency": 0.3333, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/e42da8d40377271ab1dfc844.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1791", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "All's Well That Ends Well", "source_url": "https://www.gutenberg.org/ebooks/1791", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.3333, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/13ab2767787d25c1e6cbd50b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1791", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Marchioness of Brinvilliers, the poisoner of the seventeenth century", "source_url": "https://www.gutenberg.org/ebooks/73516", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.4, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/8adbf26932f1c5bf83e4bfbb.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73516", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "From the Indus to the Tigris", "source_url": "https://www.gutenberg.org/ebooks/74127", "mode": "raw", "aligned_word_pairs": 42, "consistency": 0.45, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/54f45dcb6c77e48f6532f47f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74127", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "From the Indus to the Tigris", "source_url": "https://www.gutenberg.org/ebooks/74127", "mode": "hy", "aligned_word_pairs": 42, "consistency": 0.45, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/ee6a1d0a7191ae7924fcad66.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74127", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "From the Indus to the Tigris", "source_url": "https://www.gutenberg.org/ebooks/74127", "mode": "omit_a_an:raw", "aligned_word_pairs": 42, "consistency": 0.45, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/71693eaf5dfd06517eb1c9f2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74127", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "From the Indus to the Tigris", "source_url": "https://www.gutenberg.org/ebooks/74127", "mode": "omit_a_an:hy", "aligned_word_pairs": 42, "consistency": 0.45, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/81dc9f8bbd18fc75f3018909.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74127", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "History of Friedrich II of Prussia — Volume 13", "source_url": "https://www.gutenberg.org/ebooks/2113", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.375, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/6565eb6cfe7129c26043bdca.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2113", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "History of Friedrich II of Prussia — Volume 13", "source_url": "https://www.gutenberg.org/ebooks/2113", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.375, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/f9f4c49937bff8289d0da89a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2113", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Tom Watson's Magazine, Vol. I, No. 2, April 1905", "source_url": "https://www.gutenberg.org/ebooks/67871", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.2857, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/51f36da7824a8e1071422817.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67871", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Tom Watson's Magazine, Vol. I, No. 2, April 1905", "source_url": "https://www.gutenberg.org/ebooks/67871", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.2857, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/eff625009ffab17c2fa77747.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67871", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Benson murder case", "source_url": "https://www.gutenberg.org/ebooks/70634", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.5455, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/e256cfd47601c6aadd62940d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70634", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Benson murder case", "source_url": "https://www.gutenberg.org/ebooks/70634", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.5455, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/fc1b7d3d664fd05701279bf9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70634", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The unpleasantness at the Bellona Club", "source_url": "https://www.gutenberg.org/ebooks/72855", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/f540b373074ea1db55455b8a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72855", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The unpleasantness at the Bellona Club", "source_url": "https://www.gutenberg.org/ebooks/72855", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/fd91d2853dd91ec2512103c0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72855", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Maxwell Drewitt, vol. 1 of 2", "source_url": "https://www.gutenberg.org/ebooks/78945", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.2778, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/ee8f47149de6337eccc0eae0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78945", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Maxwell Drewitt, vol. 1 of 2", "source_url": "https://www.gutenberg.org/ebooks/78945", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.2778, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/c8e08b480b80c04a0dff90d0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78945", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

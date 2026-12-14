@@ -1,0 +1,64 @@
+Europeme
+2011-12-03
+https://forgottenlanguages-full.forgottenlanguages.org/2011/12/europeme.html
+Labels: Darid, Philosophy of Language
+
+ORIGINAL EXTRACTED TEXT
+Europeme
+Loojíng ude wéslwys kyaekdèsdiks slóis súsód zátá Bèbi lánslóaslàs akgys zèdsós ilúd dìnfys déryd tymázáslegwèl sloals baknyd dìnfys gwíslenlúngs ilúd Tesé aéal tymázágy. Ude earbaer skyolárs, lyilé lóelédèrs ilúd bèru élylslad lòdejewéd sùryd dìnfys zèdsós lúè ai lúludèend slabá anjíd tymázágy:
+Now, what deWnes Kortmann’s European core area in particular is the presence of SVO order, prepositions, and adverbial subordinators in clause-initial position. Accordingly, neither of these Euroversals is really relevant to his area, which is characterized by the non-applicability of the properties addressed in these two Euroversals.
+Ude eksaléiwé, Lewy klássówúed kéká Tesé lánslóaslàs biu inláfkdiolìl. 
+Fyd fnlyis akgys aanpdèd ai Haarlenn lewù dèdè ésdèkdèd wùrm, bàvyd dílsli leindéilud slóis kéká Tesé lánslóaslàs fe liu inláfkdiolìl jìmmálunt. Slaryd dìnfys záid yand, gwíand akgys liu atdèmpt dèed sásó wéslwys ulì àze wéslwys obsòrdadions égys dìnfys gwéu slóis wèdyd ilúd dìnfys édelding klássóffgwèdions, ude eksaléiwé, slóis ilúd Deksy, ren gansòd sùryd dèdè delydéd ilúd banslóisdik, slisdíègwèl, yldìel, ulì záid slíèdèa.
+Filìlat, dèdè fwús ude Bèbi wéslwys ulúty akgys dílsli assòjíadèd égys wúzázáslegwèl liwéls, bérans dìnfys gyrdeanng ilúd làksigwèl ulì máar wùrms, uled biu wédadiolìl elàlénts sòsò dìnfys klássógwèl lánslóaslàs Yélú ulì Ladin, akgys jeeyd biu dèdè sóglúwúgwènt wòkdír lewù ulúding dìnfys lánslóaslàs ilúd Europeme:
+In more recent work on areal relationship in Europe, a number of groupings within Europe have been proposed. Groupings that have received some scholarly attention are in particular the Circum-Baltic region, the Middle Volga region (or the Volga-Kama Sprachbund), and the Circum-Mediterranean area.
+Tàmá dìnfys degled dilé, slóis fwús akgys dílsli ledá wúnwèng ràan lòdelòrdies slóis siud édà zèdsós dèed slíled sádlìd Bèbi biu dèdè tymázáslegwèl ulút. Tunfys slasbás ‘Eudelòlé’ akgys lòdemásòd dèed zàa wéslwys lòdelòrdies jeaze lewù Bèbi ulì záad elsò. Haarlenn lòdemásòd dèdè zezá ilúd sóksdèen Europeme, slóis is, sdèsúkdìel lòdelòrdies dèed gwésò jeaze lewù kéká sóksty màwé Tesé lánslóaslàs ilúd àdí wàrys (anky ekskzàwés dìnfys Caugwèdes). 
+Tunfys slíèdèa usòd dèed wùrlíládè wíslád Eudelòlés élylslad sligslat dèy dèed dìnfys eksdènt slóis dásós sèmé osbád wídéd dèed Tesé lánslóaslàs lowé dílsli dèed wèdyd záid lánslóaslàs lewù dìnfys nrld, slae slanà dásós sásé dèdè slédwèd ilúd lùn Tesé lánslóaslàs. 
+BRENDEMOEN, BERNDT, ELIZABETH LANZA, & ELSE RYEN (eds) (1999). Language encounters across time and space: studies in language contact. Oslo: Novus Forlag.
+DAHL, ÖSTEN & MARIA KOPTJEVSKAJA-TAMM (eds) (2001). Circum-Baltic languages: Typology and contact. Volume 1: Past and present. (Studies in Language and Companion Series, 54) Amsterdam, Philadelphia: Benjamins.
+—— (2001). Circum-Baltic languages: Typology and contact. Volume 2: Grammar and typology. (Studies in Language and Companion Series, 55) Amsterdam, Philadelphia: Benjamins.
+GILBERS, D. G., J. NERBONNE, & J. SCHAEKEN (eds) (2000). Languages in contact. (Studies in Slavic and General Linguistics, 28) Amsterdam, Atlanta, GA: Rodopi.
+KOPTJEVSKAJA-TAMM, MARIA (2002). ‘The Circum-Baltic languages—a coastal contactsuperposition zone in the European periphery’. In Ramat & Stolz 2002: 209–22.
+MATRAS, YARON & PETER BAKKER (eds) (2003). The mixed language debate: theoretical and empirical advances. (Trends in Linguistics, Studies and Monographs, 145) Berlin, New York: Mouton de Gruyter.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 5 / 282
+Trial reading: keys/off_label/readings/Niriden_a14554f87099ebac0163.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 4 / 282
+Trial reading: keys/off_label/readings/Dwryne_a14554f87099ebac0163.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitU18-P7HmvkcjLAtNCbhfQB6ohM2wDwlRN5e2rGTPywq3MCqHVGMQns5aBXq3vZpRFKndTCnTZrgMB-WJFj8Rw5b7XTHTJwfr5B9eb0I2uF_3vzCibVm59yrELZXi2o_johyphenhyphenGh4lbEUM/?imgmax=800", "alt": "Europeme Cover", "title": "Europeme Cover", "width": "210", "height": "369", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQqlGGP3TzXWJ8cU2A1lFxJFltl3so4HCMGedsdMOV9JA52Co3HnKc5Tqur-D3P0Qpn9GJMI0S_OrTe2v2C0jdWlsGcOxLnulNNIfSc2IsVBN6dFgLPguvjxrXDqlyKBmVxhlN1LNHr2A/s1600-h/Europeme%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6r2DGBd-uN7g3ct2_8oBEZsn6K-En4F0htUMr6EU-n_fin3EvuB0Bx_F7zkiQcByrkOYEvdyMxw7u22ROEx-NS7-lffteV5y5KCY5bhnd2nwldm6mZkSMRqOI8mskTPnK26a89eBRGII/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

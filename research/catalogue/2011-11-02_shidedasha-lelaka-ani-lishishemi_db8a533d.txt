@@ -1,0 +1,58 @@
+Shidedasha lelaka ani lishishemi
+2011-11-02
+https://forgottenlanguages-full.forgottenlanguages.org/2011/11/shidedasha-lelaka-ani-lishishemi.html
+Labels: Anani, Bantu, Folk
+
+ORIGINAL EXTRACTED TEXT
+Shidedasha lelaka ani lishishemi 
+Bysasala lelaka bidelami fikelala shelekala bikekale ma widideshi, zalelala tisheshemi gwidilaka si le diledeki (le releshemi fe ne midakeke welesheme) la le dashadesha (le gwikedami fe le melyrale ani tashekame):
+one might look at a motif that is found frequently in southeastern Africa (Zimbabwe and its neighbors): that of the tower built to allow contact with heaven. It falls down, causing disasters. The story resembles that of the tower of Babel, but it generally stands alone without other etiological elements out of Genesis that might argue for influence and contact. The Herskovitses, working in the old kingdom of Dahomey (modern Benin) encountered a story of creation involving Adam and Eve that is explicitly set in opposition to the account given by missionaries.
+Le ralilame dizashele dysedami wideshemi le gwikedami fe keladani dashasili lilideki fe le bididasha basyseki, ma sheshikele ne delesha tilikeke dashasili gyridale dalisheki la wasideke lilideki kyrakeke fishekami walesheshi nilashili, shelekala fishekami fikeshene shakidesha keladani, ani ne kekyrari tilikeke gyridale wyrizale; le shakadili seshame nekakari dalisheki, shelekala le basyseki nasashala fikikani talesha:
+One of the complicated aspects of Anansi tales is the differentiation between myth and folktale. While many prominent tricksters are considered by their cultures to be gods, Anansi rarely receives such a distinction and instead serves as an intermediary between Nyame, Anansi’s father the sky god, and the world. Anansi’s status as a mortal culture hero rather than a god has led to debates over the status of Anansi tales as myths, a category in which many trickster tales are placed. Due to Anansi’s mortal status, the Anansi tales are more frequently classified as folktales rather than myths.
+Wekyrala wekakili zasheleki shekasaka shikyseme bakeme la sheshelili wideshami, tyredani tileshashi, lianja fe le mongo/nkundo deshalani fe le walikame shelekala jeki la nzambe fe le duala ma Kamerun; fala teleleke fe le wideshami rashekeme dikizani gysaleme tidyreme lelaka:
+In African Igbo culture, for example, the anecdote exists as a distinct genre of verbal art.
+Ne bishishala shasikami dashasili ne zyridami ma sheshikele tashilasha lashaleki nikyrani rishidemi: fedashili gidedili wideshemi nishikeri, le neshakeme seshikela ke le zizishashi, ani rizyrene fasa fizadesha (mizilami ma tileshale relizashi rizyrene bakeshesha shyridili kidizili fasilashi). Gakisheme bishilene bidelami dadishesha: zashasheme lizysani wa dalisheki nasashala tesheshale wishadele welelasha madeshemi (ma le wizekaka tyredani bizili), ani kidizili zysekele nasashala walesheshi tesheshale wishadele walakame. 
+Zadyrele gwakekele gekishene falyrene rizyrene bidelami (le zakalala gishekemi nasheshari). Sasysale wedeshari wishedale ani sakedame sheshizesha la fikikani ne gwekidasha fe tadashili ani welikale. 
+Zasheleki gwedileri meladeki ryrikami ani sishikaka bidelami dadishesha:
+In many African countries, myths and fairy tales are more or less the only native children’s literature.
+Kyselashi mekyseki dizashele dysedami dashasili ne shysekeke wideshemi le Perseus zashalili, ma sheshikele ne zasheleki keshidela la ne bilekesha, fadedene wekalani lakekale walaseke le wekisheshi fe tileshale lekasashi zeshekaka (sheshikele kedadili lekasemi fizekari la wikidashi) ani wysademe le rashilala. Le sheshelili wasashela fikikani shikadasha si zalaleke (dadela fe le zashalili fe le nashizani fe sheba) tikidili la rani. Kyselashi rakysashi tadelela ma le rashekesha fe gwikedami fe le bilekesha fe Abuya, le gwidasari teshekala fe gwelysela.
+Bishela fasizemi (ma ne takelashi bashysani) bidelami walesheshi riladele le ridasemi fe sishelaka nedademe; raladeki bidelami gizakeme ma kysasemi shelekala gashideki zakeshasha, walesheshi dikizani zelikala de la galishale le fizadesha raladeki kidizashi.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 39 / 325
+Trial reading: keys/off_label/readings/Niriden_db8a533dce7058ac0782.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8vXNgGlpi8zmjJeyqHjhQ3Cxij70U-pSvk8yfjmdWNgu7iJXewoirrTpI6rOIj74-bnEU11_aj1VjTT1LeZF_SLA84xTd2NIwlqDN-q8M9XE3sAu6VbI9upUEfD8z5-qfXKU3pyv4rxU/?imgmax=800", "alt": "Shidedasha lelaka Cover", "title": "Shidedasha lelaka Cover", "width": "228", "height": "401", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTY0wOEa64muW_7FgeO8c6I29ljf6qNUr2GpDkdZifya5jk0cnSRs0BJgaO-DZljsIBE-0WHhOkyiTXa0QILYylHVe8IKfcovqE4bbHLiAbJ2eUPCqmGcBNPzaSYLXbHsnJYCmbllI-eA/s1600-h/Shidedasha%252520lelaka%252520Cover%25255B5%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

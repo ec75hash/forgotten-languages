@@ -1,0 +1,67 @@
+Memoryless Languages
+2011-01-16
+https://forgottenlanguages-full.forgottenlanguages.org/2011/01/memoryless-languages.html
+Labels: Phonosemantics
+
+ORIGINAL EXTRACTED TEXT
+Mawù balylyis ardiklàs máyè bawí gwíen sòwn yóis dìnfys yàeflèk élòésòndédions ilúd wùlulés agwìwé ai dìnfys Shenton-Skees yàolédèk wèsdègwédion, enyd idda, biu dèdè lyefdys ilúd wòkt, dèdè liwèwúed (1-wèsòiyíd) yàolédèk wèsdègwédion:
+The orthography of the present-day standard Slovak is based on some rules with a predominant phonemic principle. Based on the phonemic principle, a phoneme, which is able to distinguish word meanings and forms, should be represented by the same grapheme (though there are some exceptions).
+Máyè èlù gwésò obdéilud sòsò dìnfys yàolédèk zésò ai dìnfys Gram-Charlier ekyónsóon (kf. Shenton & Skees 1970; Berg 1985; Johsonn, Kotz & Kemp 1992: 442 ff.). Oder, dèdè lòdegangwìbaty zésò èlù gwésò jìnsdèsúkdèd sòsò dèdè dalèd zésò P* ai liwèfarnne P* lewù dìnfys wùlzáanng y, 
+bérans µ* idda dìnfys dedè ofys ilúd P* ledá uflìd (léan) ulì dìnfys lóelédèr dèdè yalwúle usò jìnwèdions. Ma yàluel,
+bérans n idda uled liu indèyàr yóis µ* > n ulì µ* = n+1. Mawù tuid basyi
+ude x = 1, 2, 3, ... égys 0 
+bérans 0 
+Bernhard, Gerald; Altmann, Gabriel 2007 “The phoneme-grapheme relation in Italian”. Analyses of Script - Properties of Characters and Writing Systems. Mouton de Gruyter.
+Best, Karl-Heinz; Altmann, Gabriel 2005 “Some properties of graphemic systems.” In: Glottometrics, 9; 29–39.
+Macutek, Ján 2007 “On the distribution of graphemic representations”. Analyses of Script - Properties of Characters and Writing Systems. Mouton de Gruyter.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 5 / 160
+Trial reading: keys/off_label/readings/Niriden_151ac44ae08d948df337.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 5 / 160
+Trial reading: keys/off_label/readings/Dwryne_151ac44ae08d948df337.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 4 / 160
+Trial reading: keys/off_label/readings/Dediaalif_151ac44ae08d948df337.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 6,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7XbryUy3LGeTxqRiu_n-pMfLAnK7EymPO3E-4-W-pjBSRf-jPRFVPSMAka4OOgLQByY6ygQhyphenhyphenIS4ibfyCmK4Zbz8D2hZP_Pgi5gJhdBWOpFJgm9ABx4lOubWmWcGgNGCZM4dS2Riabcs/?imgmax=800", "alt": "memoryless-languages_cover", "title": "memoryless-languages_cover", "width": "232", "height": "306", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxOi5RZHTXkWwb8iMdY1gWhSpOZAWFAugW_q33uqBYiAE4KsrIywS-Tj5-l4O6s28FDPHYx5MaqJE3sDs7FVK_V2OkwP1l-elCIHHtYdnyg6GJscoH86hEKDIjhs1ZIeX_AyAccUV38qw/s1600-h/memoryless-languages_cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA5hYM21DTxEVWRBbWUeMfDe6CpAAku4Bgk82P8QDaNyUs1yny1ji1pwkirJXfL3u91nJZif5jzRk4ujPl1rNi3ovnFVcbJIIFrO0CmsZWxR-oAawPOY5fpMpQc8aGtjvcZPpWWR53NcY/?imgmax=800", "alt": "image", "title": "image", "width": "155", "height": "44", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgt1Na6KwxjgfhDwc0BfOpBwjsNWxLxM9olw9K1onct0sFw2FXnf7t41ggVtiKao05D1gYqQuAQfkwUyNK1j59HsfG7GLtiur1ZY95Ool1nKfpVyylpQteM3LLjmNbNs1ivj0lyjgNYisY/s1600-h/image%5B4%5D.png", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPATFfK4amRgrKuk22lj6eLjr2vSnqCuNS_rvy2TdVO7r6z_E4nHBrzYUjwvsQXnA-jZwA2zxTkyB1rBz1_6YEo5StDpGlSR2KQdl7PO-sdhuLTuFw7BqbimwIXJpMtMnyqy05Jyv1tN0/?imgmax=800", "alt": "image", "title": "image", "width": "84", "height": "68", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNvbukpoWjjXQow5pVjBCiVWQsy-ya1OjNiFJYonSRoJ-4MQ5XkuPM23hR0R-eNrAka2-fklHSaVKGMG6HqCUF-b8S65d9-OltU2pnNYfGgH4lGhJ0QY2SxelrWCGIfqjGkR0kYvTXN0E/s1600-h/image%5B9%5D.png", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrneZKvT9RslDc5NGxq8lAN2gjdTjEoU706L8PGo78EmviKDCesngbyVz85kZD2SX8xGiQ7UwkyvutGyatClpU7KT9-7EpwAPa4xqxvufVXjeGvhDgW99uiVo5N3L5YVt1I4a-NGXeYcM/?imgmax=800", "alt": "image", "title": "image", "width": "129", "height": "36", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgG88RPbVXR8y0NGvVenuF6gg2PWwDin93ftiB5oZWN2nItbqEREYmqYioIEAGJFo47Y67N9uwquBe3z6stL-AIxePsdYzBecw_VxxYP3z5Fn4LNgZWOi0vQajXavWzFqfAvStEEhY1eTA/s1600-h/image%5B14%5D.png", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtnqUvHs-f3odrH1SAL7q2l-dOlqU8KsGx4RZ47AnKS6xIj4h-h-R5uI52jFQuQy9Jhm2s_K3_bLVIDLjdcmy4o_ljgUSkG0UV95abzi6_WMP8mrU-h2Nhu0NWOGFN_Pzt046FTLJS9NE/?imgmax=800", "alt": "image", "title": "image", "width": "228", "height": "57", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvkogoQHQ8tR6k8SQbgeU6PRXw503Vo0x0cYAyY48PCJDG0jfpvixjFJEjEi6eAZcdLoOfmgbEcOmyJ3jOUsWLHJaja_shRVWhs_pt1H2p6eNmSdVzDLiGzA-VEaYkH2kbA9KHy0rAQCQ/s1600-h/image%5B19%5D.png", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHLMUbtuE67y6C94fVUNWc_i-hJ54BwmDNv6eC7nxecSzKNJpW7z37lh1kVMU5apwi2YWzxSJg1vy4pToyS2w-Z-m4-bdL-AiWJFzssfnF49iqrDUMuz413GYU45nk5YoOVVmeL61CY_c/?imgmax=800", "alt": "sep3", "title": "sep3", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "History for ready reference, Volume 7", "source_url": "https://www.gutenberg.org/ebooks/73639", "mode": "of", "aligned_word_pairs": 51, "consistency": 0.4615, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/877b3b8363c139de3a8ec060.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73639", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "History for ready reference, Volume 7", "source_url": "https://www.gutenberg.org/ebooks/73639", "mode": "ofhy", "aligned_word_pairs": 51, "consistency": 0.4615, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/5fd3d0bba158c17db3579199.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73639", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

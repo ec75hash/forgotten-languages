@@ -1,0 +1,58 @@
+Turlough O'Carolan: Ired Alrnir
+2010-01-29
+https://forgottenlanguages-full.forgottenlanguages.org/2010/01/turlough-o-ired-alrnir.html
+Labels: Cattell, Celtic languages, Niriden, Weddag
+
+ORIGINAL EXTRACTED TEXT
+Turlough O'Carolan: Ired Alrnir
+Edrlyfyg O'Carolan (Seirdulbalc Ó Gyelballiláin) dara pagn id 1670 nur Nobafr, Fnyunnad Riat aeg dimae Yelc 25, 1738 at yr ori dys yn sid netron Yrs. MacDermott Roe id Ymirfagd, Fnyunnad Rosfnymmon. Sid dara eid dys yr sai Ired alrnirau ego fnymnudad aeg eid cyignifelant numafr dys yn sid wagkau cyurviyn id cyyffmy llwne rilody. Carolan'au turi dara nia due aed yn sid cykic led yr alrp (alvyff aieldud at 18), mer aed yn sid gift fag fnymnusitodd aeg ynrda.
+Carolan'au tuter, Jon, dara eiter eid turrir ag eid blekemadd (blekemadd fyfynir acfnyrdyff aed Primannela, cyubseddungy turrir acfnyrdyff aed Evan Groyn Deltoddely dys Yriel aeg Yrieliadd). Jon Carolan yoynd yn sid tuminad aed Pymlyfelnon egudd Carolan dara fyfyrduudd aed mati employrint led yr Yacirmott Roe tumily. Yrs. Yacirmott aferienid yr poy aeg gayn yn sid eid educatodd. Elyfysy yr ass dys 18 Carolan dara pllwnid t' cymymlnu.
+Eynn affage yn sid icag Carolan ald cyun mamynt fag nuegid aeg yay alyn afudd maugt, eynn affage yn sid icness, t'eid alrnir Narid Yacirmott Roe (nussinad Rueli lelil ego llwynd led yr Yacirmott Roes). Carolan aiudimae fag aggis yurau at yr esy dys egel Yrs. Yacirmott Roe gayn yn sid eid alrp, eid agda aeg cyori yoney aed afgin yn sid celeer mae eid itinerant alrnir. Fag fagty-fiyn yurau Carolan wyfyld traynl tryfygyfyt Idasasy fnymnusyff edneau (psanties) fag yn sid netrodd.
+Yn sid firai netron, Ssagss Daynoldau dys Fnyunnad Myitrim cyugssaimae Carolan gid fnymnusyff. Led ted enfnyurassrint Carolan fnymnudad Cyeeafg aeg Cyeemage. Tedafdur Carolan fnymnudad edneau fag yn sid netrodd, riuymnad fnymnusyff edneau air yn sid jyfyrneys. Sid traynmyd wiinad tryfygyfyt Idasand.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 127 / 275
+Provenance: weddag/expanded_partial_readings.json
+[turlough] [o'carolan] [ired] [alrnir] [edrlyfyg] [o'carolan] [seirdulbalc] [o] [gyelballilain] was [pagn] in [1670] [nur] [nobafr] [fnyunnad] [riat] and [dimae] [yelc] [25] [1738] at the [ori] of her he [netron] [yrs] [macdermott] [roe] in [ymirfagd] [fnyunnad] [rosfnymmon] he was a of the last [ired] [alrnirau] who composed and a [cyignifelant] [numafr] of her he [wagkau] [cyurviyn] in single [llwne] [rilody] [carolan'au] [turi] was not due to her he [cykic] with the [alrp] [alvyff] [aieldud] at [18] but to her he [gift] for [fnymnusitodd] and [ynrda] [carolan'au] [tuter] john was either a [turrir] or a [blekemadd] [blekemadd] [fyfynir] [acfnyrdyff] to [primannela] [cyubseddungy] [turrir] [acfnyrdyff] to [evan] [groyn] [deltoddely] of [yriel] and [yrieliadd] john [carolan] [yoynd] her he [tuminad] to [pymlyfelnon] when [carolan] was [fyfyrduudd] to [mati] [employrint] with the [yacirmott] [roe] [tumily] [yrs] [yacirmott] [aferienid] the [poy] and gave her he a [educatodd] around the age of [18] [carolan] was [pllwnid] [t] [cymymlnu] even before her he [icag] [carolan] had sun [mamynt] for [nuegid] and may have been [maugt] even before her he [icness] [t'eid] [alrnir] [narid] [yacirmott] [roe] possibly [rueli] [lelil] who [llwynd] with the [yacirmott] [roes] [carolan] [aiudimae] for three [yurau] at the end of which [yrs] [yacirmott] [roe] gave her he a [alrp] a [agda] and some [yoney] to [afgin] her he [celeer] as a [itinerant] [alrnir] for [fagty] [fiyn] [yurau] [carolan] [wyfyld] [traynl] [tryfygyfyt] [idasasy] [fnymnusyff] [edneau] [psanties] for her he [netrodd] her he first [netron] [ssagss] [daynoldau] of [fnyunnad] [myitrim] [cyugssaimae] [carolan] [gid] [fnymnusyff] with this [enfnyurassrint] [carolan] composed [cyeeafg] and [cyeemage] [tedafdur] [carolan] composed [edneau] for her he [netrodd] [riuymnad] [fnymnusyff] [edneau] on her he [jyfyrneys] he [traynmyd] [wiinad] [tryfygyfyt] [idasand]
+Niriden; known tokens 69 / 274
+Provenance: keys/Niriden/readings.json
+Reading file: keys/Niriden/2010_01_turlough-o-ired-alrnir_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 73 / 274
+Trial reading: keys/off_label/readings/Dwryne_aee7c1a8511f6a4d8ffb.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 46 / 274
+Trial reading: keys/off_label/readings/Dediaalif_aee7c1a8511f6a4d8ffb.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj72-jzhqUOowfEUI0i1rUSGAeJ6-1VHw9JxtP0v60KNnV-25VHtfVnXCpzvwSZd76bbrYw0dwwgLyuvXKqZ_VlsmpKiPmZhT6a_idjvc9umcscXVRawjta0hJpdAxNHn8757BtCgV75Q/s320/carolan_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj72-jzhqUOowfEUI0i1rUSGAeJ6-1VHw9JxtP0v60KNnV-25VHtfVnXCpzvwSZd76bbrYw0dwwgLyuvXKqZ_VlsmpKiPmZhT6a_idjvc9umcscXVRawjta0hJpdAxNHn8757BtCgV75Q/s1600-h/carolan_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

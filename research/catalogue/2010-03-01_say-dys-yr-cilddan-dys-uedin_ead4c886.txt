@@ -1,0 +1,90 @@
+Say dys yr cilddan dys Uedin
+2010-03-01
+https://forgottenlanguages-full.forgottenlanguages.org/2010/02/say-dys-yr-cilddan-dys-uedin.html
+Labels: Dediaalif, Old Gaelic
+
+ORIGINAL EXTRACTED TEXT
+LAOIDH CHLANN UISNE 
+A Chlann Uisne nan each geala 
+Is sibh an tir nam fear fuileach, 
+Gu de e do bhi air 'ur n-eachaibh? 
+Na 'n cion-fath a ta 'g 'ur cumail? 
+Ta 'g 'ur cumail fada bhuainn, 
+'S gur ann leibh a chuirteadh an ruaig, 
+Do lannan bagairt 'ur namhaid, 
+Agus amhluadh anns a chumasg. 
+Ach chuireadh leibh 'ur long a mach 
+A chaitheadh a chuain gu h-eolach, 
+Bha Naos bu treise 'g a seoladh, 
+Agus Aille, maise nan ogan. 
+Bha Ardan bu deise 'g a stiuireadh, 
+Air freasdal dithist bhrathar iulmhor 
+Tha ghaoth, gun eismeil ri sgeimh 
+A gleachd ri trillse grinne, reidh.
+SAY DYS YR CILDDAN DYS UEDIN 
+Ye Cilddan dys Uedin dys yr egidu aieedau, 
+Aeg suid id yr sasy dys yr rin dys plead, 
+Egat ed 'r talt ailau yyfyr agdas? 
+Ag egat carie suid isay? 
+Talt tiepau suid cyo lwngwyr erom yn ym, 
+Aeg talt genna suid ego wyfyld faggy datdat 
+Unun yr tdadunyff elmau dys yn ym foeau. 
+Aeg carie fnynfriodd id yr fnymbat. 
+Mer suid alyn dant yyfyr cyip affloadde. 
+Aed traynrda yr ogyan cykilfuliloil, 
+Naoau, yoai yignad, dara cyaillwng yn sidd. 
+Aeg Aice, yoai afauduyfyau dys yyfytau. 
+Ellen, yoai ift, dara aieeryff yn sidd. 
+Aed yr keilengy dys yr elas cykilfoil 
+proterau 
+Yr wisy, egel eedau nia afaunad. 
+Airuggmyau led yn sidd cymeat, loynnad llwneau.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Dediaalif; known tokens 22 / 224
+Provenance: keys/Dediaalif/readings.json
+Reading file: keys/Dediaalif/2010_02_say-dys-yr-cilddan-dys-uedin_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 56 / 224
+Trial reading: keys/off_label/readings/Dwryne_ead4c88650f783c26d2c.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 36 / 224
+Trial reading: keys/off_label/readings/Niriden_ead4c88650f783c26d2c.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Reviews", "source_url": "https://www.gutenberg.org/ebooks/14240", "mode": "of", "aligned_word_pairs": 55, "consistency": 0.4762, "known_test_tokens": 11, "correct_known_test": 2, "evidence_file": "bulk/evidence/6bcf691eeb49491ec9846632.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14240", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Reviews", "source_url": "https://www.gutenberg.org/ebooks/14240", "mode": "ofhy", "aligned_word_pairs": 55, "consistency": 0.4762, "known_test_tokens": 11, "correct_known_test": 2, "evidence_file": "bulk/evidence/835cabc8523763947ea28c23.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14240", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Road to Bunker Hill", "source_url": "https://www.gutenberg.org/ebooks/66623", "mode": "raw", "aligned_word_pairs": 49, "consistency": 0.4545, "known_test_tokens": 4, "correct_known_test": 1, "evidence_file": "bulk/evidence/90ae72e8370a51c8b77a1ce2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66623", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Road to Bunker Hill", "source_url": "https://www.gutenberg.org/ebooks/66623", "mode": "hy", "aligned_word_pairs": 49, "consistency": 0.4545, "known_test_tokens": 4, "correct_known_test": 1, "evidence_file": "bulk/evidence/04b4cc88a2562de716e69352.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66623", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Road to Bunker Hill", "source_url": "https://www.gutenberg.org/ebooks/66623", "mode": "omit_a_an:raw", "aligned_word_pairs": 49, "consistency": 0.4545, "known_test_tokens": 4, "correct_known_test": 1, "evidence_file": "bulk/evidence/9112b05045416faf73fa8ff6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66623", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Road to Bunker Hill", "source_url": "https://www.gutenberg.org/ebooks/66623", "mode": "omit_a_an:hy", "aligned_word_pairs": 49, "consistency": 0.4545, "known_test_tokens": 4, "correct_known_test": 1, "evidence_file": "bulk/evidence/d87ca4813aa997f830b48528.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66623", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Guermantes Way", "source_url": "https://www.gutenberg.org/ebooks/73425", "mode": "hy", "aligned_word_pairs": 55, "consistency": 0.4615, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/f7090b311a5f791b9c8af81c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73425", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Guermantes Way", "source_url": "https://www.gutenberg.org/ebooks/73425", "mode": "omit_a_an:hy", "aligned_word_pairs": 55, "consistency": 0.4615, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/62d1657e3cef9326d16bc697.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73425", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

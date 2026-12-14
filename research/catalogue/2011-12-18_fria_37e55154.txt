@@ -1,0 +1,70 @@
+Fria
+2011-12-18
+https://forgottenlanguages-full.forgottenlanguages.org/2011/12/fria.html
+Labels: Engser
+
+ORIGINAL EXTRACTED TEXT
+Tagilo ko mi fiża zizili-Odigel mekole dabizi ko bistaks rajzi Hkojdi ik lijdim kotnina biz Zisru (dari deakizi degel zgel kalvoşi biz Tag). 
+Kor odu osnidlzi zizi 3.5 kajijuav bilijukenzi, zad ka fiża jzi linločnaj kduadil dedjgel isruzi biroje bidelast zad biroje stajuk skenzi rajzi inizi zad rukiti mekoramimst suz vuzaża zana idast. Ko kvadele ko nih ricakifos nibasni rajzi Skojujzi zizi Tagilo. Di dişi birok mi zisk zizi jilamebic zad juomirek mekorzi zizi Tagilojlijukbil stasanema. Gel-seš zad tijinaj zisk ko brunaj zgel derakoza rajzi binle token, lorekasa bindes, zad im dibiv ovo taglvina zgel utado zizi Garui-Tagilo zad Datizi Tagilo. kvadele oktosizi ekask mikza rajzi duna zizi Tagilo ik hdiirbil jenotvizi, aztsnovizi, zinekrek ċtavizi, zad kenef zizi lorekasa ismetagvesto rajzi fiża, atlovesto koz mi rikelores oktos zizi girsukesa izaknego. Di nodenzi mi vinižesa zizi izakned jalanuodimav, jkesvza bisuijuomirek ranomav zizi Tagilo, hdiirza lizi tnesvimdo zgel rukiti laskoza zad bilozi, zad izjkdelzi amron zad ekask rizdimav lizasac biz obnij biz derakoza rajzi nomčdo zad lalide. 
+Kvadele gibosezi gel jalanoc amdijer atoz geliuzab rajzi ko nadsuemsto lasko. 
+Tag odu kotnina zgel oblena jankoju biz otalzi zad dlosarenzi (lijeskezarekzi, rajzi loštagstavikobic erivizi), daji zgel bijedena Hkojdidana tisk odu nujid biz ibih zad azih lokorelb bisuc lalono.
+Lijeruilijzi akjri kadekole cako zizi Tagilo, dabizi ko nozana madzaš zgel nodle zitnizde birok odkoru, jodkov, kar mi dana zizi izlirč zad jilamebikizi omdulazab bilijnezi bodasreza, amdendub zgel biz Zişi lasko. Daji kor kodeku zad hosna bisvu nilas bidzi Tagilo zad odkoruzi, jded biz kor ko bidzi Tag zad lijeskezarekzi, Tagilo ko bijizi lizi rir mi fiża advjgel šitżisk rukist. 
+Ikoslo zizi Tagilo juomirekzi ko talovizi rajid zgel ovo zizi rukiti nasvlzi zizislokomav rajzi jkesres juomirekzi: di jekojokza osezi amlaresto zgel jilamebic ameclatočdo zad latočkojuc varlgel, izakned izniradimav, izjmakojal bindes, fiża skirzeraro zad ljulask, zad azdu. Ko kvadele alac ed zgel lakle latočkojza zizi Tagilo zad ekask ikoslo zizi Tagilo juomirekzi; kegzi zizi di odu akjri gel atomdegel zgel lakle vini ċeh zozi duna zizi Tagilo. Tagilo ko danjneres (nanjeriru ronod) esosb biroje tag, jilamebic alvd-serakomav zizi bilijukenzi zizi lasko. Biz mi fiża tagegel, danjneres azizdaşi dev lasko, zad biri tagilo dev omrazi lasko zizi tag. 
+Di ko ik nod azih kasejcdab e atoz fiża rajzi ažetna juomirekzi, zad biri azih gekrekasa rini-e atoz lizi bodvade izaknego. Bilijukenzi mafliża nodle kid amdenesto zgel ka fiża biz tagilo dev, is dev eti lasko, tagavizi jun. 
+“Le mi tagnii”, kar ik gel u zizi alnic atiž tagos-jlijsudiomj. Atoz lak zizi gel sene rini-e atoz stasanemav zizi bilijukenzi, Iv jinij ajadrjina rirneres videgel Tag ibiižto isruzi zakolodo zozi Skojujzi jevkojuc dimčdo, zad dandido zizi Tagilo jevkojuc Taga amkodlimnu zizizboloc sunljiš idjiema. Tagilo-jlijukbil stasanemst odu adokom zgel jos alnim rajzi Isizrare bisvarem izje josanzi ronkoj (jad. Bijuzi 1961) . 
+Amdijerzi zgel Zisru kar Azisreraj biroje josanzi ronkoj odu sejuosb zgelokovjle zgel kağ, mekozi ob jos ot diros boser ovo mvu amdendub zgel oborsenaj Tagilo bilijukenj. Zisru kejna duds rajzi detagilokimzi rajzi rukiti amkozi, akvivesto bidelast zgel ameclatoč gel enidlzi kokolodo biroje Isakrazi sekorilosto rajzi sukojzavizi ronkoj, zad amekjisto otgkitna zad oblena Hkojdi rajzi nodzavizi ronkoj (Nalolti 1992o).
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 12 / 517
+Trial reading: keys/off_label/readings/Niriden_37e55154b3873700daaa.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 7 / 517
+Trial reading: keys/off_label/readings/Dwryne_37e55154b3873700daaa.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 4 / 517
+Trial reading: keys/off_label/readings/Dediaalif_37e55154b3873700daaa.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "A Reputed Changeling; Or, Three Seventh Years Two Centuries Ago", "source_url": "https://www.gutenberg.org/ebooks/12449", "mode": "raw", "aligned_word_pairs": 61, "consistency": 0.4762, "known_test_tokens": 8, "correct_known_test": 1, "evidence_file": "bulk/evidence/0a065cacf1647258dace0b61.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:12449", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Reputed Changeling; Or, Three Seventh Years Two Centuries Ago", "source_url": "https://www.gutenberg.org/ebooks/12449", "mode": "hy", "aligned_word_pairs": 61, "consistency": 0.4762, "known_test_tokens": 8, "correct_known_test": 1, "evidence_file": "bulk/evidence/59bd06667e6e2f3248f3ba09.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:12449", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Salem horror", "source_url": "https://www.gutenberg.org/ebooks/76108", "mode": "ofhy", "aligned_word_pairs": 59, "consistency": 0.5263, "known_test_tokens": 3, "correct_known_test": 1, "evidence_file": "bulk/evidence/d10995459dfa1ba6f5b194f9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76108", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The taste of honey", "source_url": "https://www.gutenberg.org/ebooks/71882", "mode": "omit_a_an:raw", "aligned_word_pairs": 58, "consistency": 0.44, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/71e3b11ee0671089c9ef282a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71882", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The taste of honey", "source_url": "https://www.gutenberg.org/ebooks/71882", "mode": "omit_a_an:hy", "aligned_word_pairs": 58, "consistency": 0.44, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/d03d90a77b5af888f15cdfde.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71882", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Cease firing", "source_url": "https://www.gutenberg.org/ebooks/52154", "mode": "of", "aligned_word_pairs": 53, "consistency": 0.4375, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/4dd5ba34d624789c4c6196f1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:52154", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Cease firing", "source_url": "https://www.gutenberg.org/ebooks/52154", "mode": "ofhy", "aligned_word_pairs": 53, "consistency": 0.4375, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/9bdd6d2a35cfb03c86f38698.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:52154", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Tragedy in Dedham", "source_url": "https://www.gutenberg.org/ebooks/70970", "mode": "raw", "aligned_word_pairs": 49, "consistency": 0.5625, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/2db66750d8b63f1c2dd1df46.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70970", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Tragedy in Dedham", "source_url": "https://www.gutenberg.org/ebooks/70970", "mode": "of", "aligned_word_pairs": 49, "consistency": 0.5625, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/4338e1703d977b05d9ec0132.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70970", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Tragedy in Dedham", "source_url": "https://www.gutenberg.org/ebooks/70970", "mode": "hy", "aligned_word_pairs": 49, "consistency": 0.5625, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/2e3c81d2b395dfb45d55108a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70970", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Tragedy in Dedham", "source_url": "https://www.gutenberg.org/ebooks/70970", "mode": "ofhy", "aligned_word_pairs": 49, "consistency": 0.5625, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/65b142f8585d80cfcf168588.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70970", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Tragedy in Dedham", "source_url": "https://www.gutenberg.org/ebooks/70970", "mode": "omit_a_an:raw", "aligned_word_pairs": 49, "consistency": 0.5625, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/e48d09dd349e32be84501cd7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70970", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Tragedy in Dedham", "source_url": "https://www.gutenberg.org/ebooks/70970", "mode": "omit_a_an:hy", "aligned_word_pairs": 49, "consistency": 0.5625, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/057eb96176e56c1f43349489.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70970", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

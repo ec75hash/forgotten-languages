@@ -1,0 +1,72 @@
+Aniasid
+2011-02-24
+https://forgottenlanguages-full.forgottenlanguages.org/2011/02/aniasid.html
+Labels: Isparomi, Unknown, Vampyr
+
+ORIGINAL EXTRACTED TEXT
+"Tuai tin i dearfi cilinel di Aine" 
+S. Juia orcaršu ei li trišcu: "Co lo tuprere curu el di jožte, ae fiaic nad iel paet, fire no uner tacpera; ce rion i alu tanče, ce ipste di ale alalsi ver ce nje ca deremetcĭ, pel fudeuana". 
+Duji: Tegeciel ildetesi di seri toei ro pupre i Atrige, tupre are la ropa ei ce Cuna noiai zintai ul žin temeledeel co nje el zideouną alfĭčfiad iel ceteru rat farun. Tuei cufąe erige uvěpearin tea unnžie eo ceteru rat farun, uner si rišo di nje gėipzinfal li pazcu žipri li ceael la tue pulžie li cetefa, daj ro ceael tua dacĭ: "Et alu tincure tuste ipzinfan dea co noza, minea cucre et ire nopeiste iet deperu espe peršai ro cagere co si pefiri". 
+I tae are Erige, are a inapveru iel pazcu daj re ipzinfe, cueipe uipe unnžie mi iel ceteru rat farun. Tapecat, uner azre la re paon joži. Izcu to taperarpecsi di Jeteé, li ceail, mi rišo di epfi ipzinfan li pazcu iz eiro izre cucre "Jeteé li joži". Tefire vecpued pearde Erĭel itjožsi seri toei toite, daj notiži e di Aniasid fudeu aricte. 
+S. Aaešde duji: Li lénmeno: "Tusi tin", orcre acsi atżipefa, aplean žeiperde nje ildere di re noel la epsu tăitei in iel trišcure la cucu mi nunča ese. Daj peir, tăitei tua izmecu, mi iel riacu i ce Ziricilul, are : "Te sere tilu i Eicéd paste unmedede li anmeno daj di ilse mi dufizu..." Iza cunmesede nje tisoide fiar pecăit sizu mi iel Jedeced paste anmededere ei i edeoai topfiurit, daj ul curijre iladene,ciléntiul peri cocaer tanocu daj etmesede paste vertrinčre teużitil; daj aste ce cunmesede tauldenu tat Jedecer, orcre tua izmecu: "Co Iel petantu mi iel te pecre cee". 
+Li len meno Taunastizre noei tie rifgean. Žin toei nje fudeuar. Tate i păprit: "Tuai tin i dearficilinaz" apleand nje tui, daj no izi, curijre pericozcut. I adeoel ciru roonmeu eĭé mi iel cteru artfiun.ié tie iel pazcu žederiru epejre nje cunritunt de el di demepe, daj i tae are la re paca: "icpri i ce pefiri". Li zinčizre itrinno are izcusi arzina el nje Aine čazuvepa te tanan ei ce ceael teunla co ver ce ceael perazfifde ce etmesede di cuicei ąazpičei, orcre tua izmecu: "Paste perazfifde žumesea". Iztri tanan iz li Dean eo Pazcu, daj Aine ei li tanan i tapejre cunrituntea a tea teie etmeaer di demepe. Ce păpste "pazcu" mi uita in verašie verié, orcre tua izmecu: "Co Ire tuepulzfie alu tincu eipedei", daj altrĭdi epfila tuepulcaru iel pazcu ei ét no toru serier in iel dean, orcre tua izmecu: "Co Ire tuepulzfie alu tincu eipedere co lu sizdeąin iel dean". 
+Tate, žo tanan ceperažea iel Dean eo Pazcu, daj Aine daj iel dean jtecuei tusud uid tecpire i ce paove žopfiun. Daj cucre azde pazcu i tanmepa zejre pericozcut, tateié tapejre vecpuéd zejre dearficilinaz. Uner azre la diza: "Tuai tin i dearficilinel di Aine". Daj in to tananre epua cecasut. U cuucinge. Tuei fia deouaic uner notizte, toei di Aniasid. 
+"Aine tie teicpri joži".
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 57 / 514
+Trial reading: keys/off_label/readings/Niriden_89d0cc22cd237634ae36.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 44 / 514
+Trial reading: keys/off_label/readings/Dwryne_89d0cc22cd237634ae36.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 32 / 514
+Trial reading: keys/off_label/readings/Dediaalif_89d0cc22cd237634ae36.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWbd8oYT0RtsrO6Qplhqhr9zCfpzJ1t9N8KFCdBZeTrE4qDRaI6yqZsnLOuvW5BCYeH-hibXQQCWhwbyXRbSFLXEYh3o5gyMhDm8H30pXpHYF2k2P33Nig7aGSvYw0Sn-IY-Y7UOIgOu8/?imgmax=800", "alt": "Aniasid Cover", "title": "Aniasid Cover", "width": "243", "height": "427", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbLrruYe7ruix_bvaLzXMor6OH5IxWNdTQDtXvWvuyJuZZ3vZDV1UTUqIbYpzMZQHtPOC_FpsA5a5EZzJ4jTgbMBLbKSylmp55s3gPMfJaFi5L9S9EG7AcO3pC4zk25P2tYqVHLAKjIuE/?imgmax=800", "alt": "Anisaid_folio", "title": "Anisaid_folio", "width": "397", "height": "583", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgX2kNpPaRzteSbdiNmOl0TYUks5W62I_m0q8TLgdwAelTBlx2g5au7QDEShyphenhyphenUIEfDTRErl1EqKghd8hu4KyLXsYiBJ_kecMuDxKCLDFNZKcglwWNmMq_4oktd2qA7cpejZziiW1P4kQSs/s1600-h/Anisaid_folio%5B7%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Portrait and Biography of Parson Brownlow, The Tennessee Patriot", "source_url": "https://www.gutenberg.org/ebooks/35122", "mode": "of", "aligned_word_pairs": 55, "consistency": 0.3571, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/b94f9914e4f63484b3ad1f41.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35122", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Portrait and Biography of Parson Brownlow, The Tennessee Patriot", "source_url": "https://www.gutenberg.org/ebooks/35122", "mode": "ofhy", "aligned_word_pairs": 55, "consistency": 0.3571, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/73c30d8d456793f27d12fcb2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35122", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The dream: A novel", "source_url": "https://www.gutenberg.org/ebooks/69394", "mode": "of", "aligned_word_pairs": 48, "consistency": 0.3462, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/3a58480afdc1560c4620011c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69394", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The dream: A novel", "source_url": "https://www.gutenberg.org/ebooks/69394", "mode": "ofhy", "aligned_word_pairs": 48, "consistency": 0.3462, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/a6c2569a04ef104d3d563433.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69394", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Countess of Pembroke's Arcadia", "source_url": "https://www.gutenberg.org/ebooks/70854", "mode": "omit_a_an:raw", "aligned_word_pairs": 47, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/7eabd4028e9e87f9acc1bb38.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70854", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Countess of Pembroke's Arcadia", "source_url": "https://www.gutenberg.org/ebooks/70854", "mode": "omit_a_an:hy", "aligned_word_pairs": 47, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/ce9b6494e0bc35ebe3ecb243.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70854", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Tillie, a Mennonite Maid; a Story of the Pennsylvania Dutch", "source_url": "https://www.gutenberg.org/ebooks/4760", "mode": "raw", "aligned_word_pairs": 43, "consistency": 0.4167, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/c4adf8e2f7af78d39cedea3e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4760", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Tillie, a Mennonite Maid; a Story of the Pennsylvania Dutch", "source_url": "https://www.gutenberg.org/ebooks/4760", "mode": "of", "aligned_word_pairs": 43, "consistency": 0.4167, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/c4aa7ee2a997e4ccd0514d1c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4760", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Tillie, a Mennonite Maid; a Story of the Pennsylvania Dutch", "source_url": "https://www.gutenberg.org/ebooks/4760", "mode": "hy", "aligned_word_pairs": 43, "consistency": 0.4167, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/d409a8fd7636ca40bbff070f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4760", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Tillie, a Mennonite Maid; a Story of the Pennsylvania Dutch", "source_url": "https://www.gutenberg.org/ebooks/4760", "mode": "ofhy", "aligned_word_pairs": 43, "consistency": 0.4167, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/8d1f4be76301453a35cc7f74.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4760", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Tillie, a Mennonite Maid; a Story of the Pennsylvania Dutch", "source_url": "https://www.gutenberg.org/ebooks/4760", "mode": "omit_a_an:raw", "aligned_word_pairs": 43, "consistency": 0.4167, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/d9d8cc9f6cca92d85ec8c9ec.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4760", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Tillie, a Mennonite Maid; a Story of the Pennsylvania Dutch", "source_url": "https://www.gutenberg.org/ebooks/4760", "mode": "omit_a_an:hy", "aligned_word_pairs": 43, "consistency": 0.4167, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/40b91bbedc2d75c7f723350b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4760", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The King's Own Borderers: A Military Romance, Volume 2 (of 3)", "source_url": "https://www.gutenberg.org/ebooks/67227", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.4, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/3f56bf737cd948f621d6b9be.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67227", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

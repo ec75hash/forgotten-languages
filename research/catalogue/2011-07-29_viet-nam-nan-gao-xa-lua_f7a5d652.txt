@@ -1,0 +1,92 @@
+Viet-nam nan-gáo xâ-lúa
+2011-07-29
+https://forgottenlanguages-full.forgottenlanguages.org/2011/07/viet-nam-nan-gao-xa-lua.html
+Labels: Purple Lisu
+
+ORIGINAL EXTRACTED TEXT
+Viet-nam nan-gáo xâ-lúa 
+Xeà chángié ka-mâi facheà, xen-gáo zúa viet-nam xâ-lúa, don-geá gámài yáo dá-gấi yáo wálái cha-míe kèlaố zúa shamàó námúa dàdáò xâ-lúa. Xachou don-geá pî-lấi dáguâ yáo là-mào yâláó yáo mà-guâ gán-gáò zúa lán-gào, don-geá wà-máò chàlài wàchào yáo lán-gao sén-guâ gángié fàmài zúa pálóu nuâ zúa zà-chòu, lélâo xái zúa xèlái, lélâo la-cháó gà-mùa, lélâo mà-dúa dáo dàlàó zâlài màmie:
+Nên ra tay kiếm tay cờ 
+Chẳng nên thì chớ, chẳng nhờ tay ai. 
+Làm trai cho dáng nên trai 
+Xuống Đông, Đông tĩnh, lên Đoài, Đoài yên
+Chàmào má-chíe de-lao fámeà zúa shamàó pànào; xà-muâ, don-geá xadùa zóngaố ma-mìe gin-gou zá-daô lélâo kenguâ lá-gùa chan-gái chélấo tìleá sá-chou fàmài zúa viet-nam nen-gúa bà-gái xíe fé gìlấo:
+Bà ơi cháu quí bà thay, 
+Quí bà vì nỗi bà hay cho quà
+Nâ-lào kagiè bá-dấo zúa bongiè pá-dái kongoû pángao ma-chaồ wáo zá-dàó, viet-nam nuâ gélaồ báchài yàlaô wáo zàgào kín-gầi zúa yi-láo kagiè yengầo zá-daô là-nâô zaô shachûa zúa pànào. Zúa sà-chấo, zágaố má-chíe gà-naồ sha-gầo yoû pànoû gín-geà kagiè gi-lòu bíngeà, shámai da-cheá zi-líe zúa 18 zagoû; bêlûa, pálóu má-chíe lon-gầi zóngaố dánái dáo màcheà xâ-lúa yáo nà-náò xeà nén-góu zîlea viet-nam zúa zà-chòu:
+Sông sâu nước chẩy làm vầy 
+Ai xui em đến chốn này gập anh ? 
+Đào tơ sen ngó xanh xanh 
+Ngọc lành phải giá, gái lành phải duyên. 
+Cho hay tiên lại gặp tiên 
+Phụng hoàng há để đứng chen đàn gà?
+Xái, cha-míe níngùa wà-máò yàduâ zá-daô nuâ, lá-gùa wà-máò chàlài tà-chùa ýiláo xái shà-gàó, né-lìe kagiè la-cháó dà-láó: xêlài, kengàó, yàchúa, bón-gie zúa péleà, sengié zúa fà-díe lámấo zúa shén-gié, kagiè bilàò shìe. Sá-chou pon-góu pî-lấi dàdáò xái viet-nam nen-gúa bè-leà kagiè ga-nài xèlái, yén-gáo kagiè yen-geà. Zá-daô pî-lấi tá-nầi màgeà mà-nái tengié, chăng dílúa dî-láó zámùa fé mèlài shéngáo, pa-náó wen-gàò gài nan-gáo xâ-lúa:
+Một nhà sinh được ba vua: 
+Vua còn , vua mất , vua thua chạy giài.
+Gen-gáó zúa tà-lao din-gou fon-gáó yáo dá-gùa fé sén-gáo né-lìe kagiè lá-chao kèlài. Dílúa wàneá sóngao zá-daô nan-gáo xâ-lúa pá-gea gin-gié, lâ-lầi kagiè námúa nélûa. Dín-gaô mingầi pálóu lá-gùa xíe nan-gáo xâ-lúa?
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 2 / 327
+Trial reading: keys/off_label/readings/Dwryne_f7a5d65229c9ee4c8820.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 1 / 327
+Trial reading: keys/off_label/readings/Niriden_f7a5d65229c9ee4c8820.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 1 / 327
+Trial reading: keys/off_label/readings/Dediaalif_f7a5d65229c9ee4c8820.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_GxVKPjhAp3Q6cbec6o8cJxAHPRtK27EXDjG_KbwS7lr3bLh8tF81t-43a9ia6Sz2QOjvtzN7iuPUJPsUDSt3c-QQuG_jcEcw9-1ty-joH9-k5-l6zp_ikxB7yRnUspZI3BIlvEOKfvQ/?imgmax=800", "alt": "Viet-Nam-Nan-Gao Cover", "title": "Viet-Nam-Nan-Gao Cover", "width": "229", "height": "403", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJph9itT7CvZtmijeE9ChpDWCMzVl8M6rj9eEbFvzm0lCbEFxBTq3nsmEZNXRh4aJRq4pY0yHaCe2qNg6pMXn2h3uWoMAaWmqyaRrq-BCO0XpVFN3GX56r0dEgthQU8Gu8f8nHGBVq9bI/s1600-h/Viet-Nam-Nan-Gao%252520Cover%25255B5%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Summa Theologica, Part II-II (Secunda Secundae) Translated by Fathers of the English Dominican Province", "source_url": "https://www.gutenberg.org/ebooks/18755", "mode": "of", "aligned_word_pairs": 47, "consistency": 0.4, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/1af777931432926ca007061f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:18755", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Rest days", "source_url": "https://www.gutenberg.org/ebooks/79292", "mode": "hy", "aligned_word_pairs": 47, "consistency": 0.3636, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/0a5164d48f645ac829dc0c60.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79292", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Rest days", "source_url": "https://www.gutenberg.org/ebooks/79292", "mode": "omit_a_an:hy", "aligned_word_pairs": 47, "consistency": 0.3636, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/855e28d67e58f7608408fc4d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79292", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Frank Reade, Jr., with his new steam horse in the great American desert or, The sandy trail of death", "source_url": "https://www.gutenberg.org/ebooks/68067", "mode": "of", "aligned_word_pairs": 46, "consistency": 0.3529, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/b6b6508f45756e02f8e699b7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68067", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Frank Reade, Jr., with his new steam horse in the great American desert or, The sandy trail of death", "source_url": "https://www.gutenberg.org/ebooks/68067", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.3529, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/f122a3170982fcd02da2f85e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68067", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Married in haste", "source_url": "https://www.gutenberg.org/ebooks/79843", "mode": "hy", "aligned_word_pairs": 46, "consistency": 0.4615, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/a3b1646b02cce6e04f983ac9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79843", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Married in haste", "source_url": "https://www.gutenberg.org/ebooks/79843", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.4615, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/fb60fef39bcb4a01feafa2e0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79843", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Married in haste", "source_url": "https://www.gutenberg.org/ebooks/79843", "mode": "omit_a_an:hy", "aligned_word_pairs": 46, "consistency": 0.4615, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/aba1fa3f2adfdf5086ae00be.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79843", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The weird of the wanderer", "source_url": "https://www.gutenberg.org/ebooks/78126", "mode": "ofhy", "aligned_word_pairs": 45, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/6c0bc50c5c7f546bafb2a68a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78126", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Strong poison", "source_url": "https://www.gutenberg.org/ebooks/78157", "mode": "raw", "aligned_word_pairs": 43, "consistency": 0.2857, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/893624113c186c7e1549683f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78157", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Strong poison", "source_url": "https://www.gutenberg.org/ebooks/78157", "mode": "of", "aligned_word_pairs": 43, "consistency": 0.2857, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/4072ac74dfbecf8209f394d7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78157", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Strong poison", "source_url": "https://www.gutenberg.org/ebooks/78157", "mode": "hy", "aligned_word_pairs": 43, "consistency": 0.2857, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/87b46f63a0675c92c8dd94a3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78157", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Strong poison", "source_url": "https://www.gutenberg.org/ebooks/78157", "mode": "ofhy", "aligned_word_pairs": 43, "consistency": 0.2857, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/fe914a7a59f80aab54a20951.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78157", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Handbuch der Germanischen Mythologie", "source_url": "https://www.gutenberg.org/ebooks/77891", "mode": "raw", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/11a7a1fcb1493c7ac6e28075.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77891", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Handbuch der Germanischen Mythologie", "source_url": "https://www.gutenberg.org/ebooks/77891", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/34e9cf6ebb7179689f9b781a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77891", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Handbuch der Germanischen Mythologie", "source_url": "https://www.gutenberg.org/ebooks/77891", "mode": "hy", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/2bcd44737c7dd79f35c18a50.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77891", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Handbuch der Germanischen Mythologie", "source_url": "https://www.gutenberg.org/ebooks/77891", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/4246ab3c010b0afd51012aca.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77891", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Handbuch der Germanischen Mythologie", "source_url": "https://www.gutenberg.org/ebooks/77891", "mode": "omit_a_an:raw", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/db6fca89933abb0b259c7f14.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77891", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Handbuch der Germanischen Mythologie", "source_url": "https://www.gutenberg.org/ebooks/77891", "mode": "omit_a_an:hy", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/45e6425d5f41de8b7b5d89ea.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77891", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Black Experience in America", "source_url": "https://www.gutenberg.org/ebooks/67", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.6, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/e04de801084fa261468d0e22.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "New York Times Current History; The European War, Vol 2, No. 4, July, 1915 April-September, 1915", "source_url": "https://www.gutenberg.org/ebooks/26377", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/56b88f102230c7e888736b35.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:26377", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "New York Times Current History; The European War, Vol 2, No. 4, July, 1915 April-September, 1915", "source_url": "https://www.gutenberg.org/ebooks/26377", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/bf64ebb636c570b43e1b0454.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:26377", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

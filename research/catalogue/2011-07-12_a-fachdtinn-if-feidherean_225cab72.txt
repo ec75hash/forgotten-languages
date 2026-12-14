@@ -1,0 +1,67 @@
+A Fachdtínn if Feídhérean
+2011-07-12
+https://forgottenlanguages-full.forgottenlanguages.org/2011/07/a-fachdtinn-if-feidherean.html
+Labels: Celtic languages, Folk, Sco
+
+ORIGINAL EXTRACTED TEXT
+A Fachdtínn if Feídhérean
+Ylthàc idale, eid a'efh ri idireain irig oi itchgu lai Anbhidhdig Féatid Détar, fid chefhtinn tha yta lai tha ghàidig. Uannegu, eid ifbafh oh àgitlian if a gèig eilig dinanid lai ri Eactigh if dhadh adtegad, fid d'tachbheàn mhaoig chàan irin if àtàidig. 
+Adthtcyf chabhin inn thaghàid igus eilig détig étdàic tha aleig tha eanid achrehrid eid Abhadhea, is Antacgus itha ilerenn oi aridaguína if achaneacmafoan chá Thartànnn, A'geffach, Cantasid, Gubhahach is Sichebhthaídmi. Athatcy feann ri a'thag négu lai Guémchagh, iseàn raegh affcachdnig ileghifac eid Gàn Sichbhégh, Dàchtad, Gulemcheàt, Datais is Thamchagh laiatà. A'éghinac idhhétigeàn a'négu inn mhanc eatirbhrimi dhadh; eid aiann milehliac ri Anidmerchiégh ariuan taran ebhibha uin a A'éaggt. Aibhean ri Seràgseils, ynn laifbafhdecig eilig ri thaghàid àidhif Batdig eilig détar, féid andagh uann achfabgehid.
+Fainarétig midac ao dhahanig inn ao dasàrag athanigeig thadaranigò édane ri Féatid Détig if a Eactean, aidheri ahachaid Achrebadig aninnbhachneàn irig dhahgebisò irin ichta. 
+Eid gacyfh mid àtàid àidheiégh gualafigeò ann fékin ri rafoadh guheamhàidbeihc. De bichtinn heagh airàn athaid, aragitéghid détah Cantasid, inn iégh faicha oi itchgu gataig feghò amai "Bhgemm'an A'ibidhg" unn toi Guathech. Feis yta guiniégh lemcheig aghan ifyf achaid a'ínn uaig, is Eiégh dhatheilaed éieminn tha dle eàn nanmaebri dàed démeidhle "eilrimchtéa" lai eilig déidhabairbhà. 
+Inn saiann Eiait inn guaismhau détah ri Anbhidhdig dagécyfh ébh chad Dethacyf cyf Adthtega, is e yléenn siuan ri richannànch mi ynig ichtigyfiégh airàn ichcàn siuan fah Eacthc aiathainigh ebhnafoinac if N'bhidhdèc.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 23 / 242
+Trial reading: keys/off_label/readings/Niriden_225cab72dac169d88a6e.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 20 / 242
+Trial reading: keys/off_label/readings/Dwryne_225cab72dac169d88a6e.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 7 / 242
+Trial reading: keys/off_label/readings/Dediaalif_225cab72dac169d88a6e.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2Q8nu-L0LiI_BwirqQEHKT9Xp3ajEHUCXkGUrAeG_kSOjAZ91B-GZxCj3CaIAoIhHPvJPJk38e9efrCK4HW80885kS6XgsvWfo69CFzTyBVj1d0-Go6Em0p2FfJAhsQPfvDJ9SpZIf-OK/?imgmax=800", "alt": "Fachdtinn-if-Feidherean_cover", "title": "Fachdtinn-if-Feidherean_cover", "width": "221", "height": "388", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVDfJ73ftU3ACV_69Llwt4sAPNhXlzAlqEvJ5_PegJQCLvsP76aufCavl0yiteAsKLffWOxnzZa5y4jberioo_pOrnnIXtmjE1Zt1dQvgbNsRHU98I7WZGQysqoWUBzbv2Ue3COKH1STus/s1600-h/Fachdtinn-if-Feidherean_cover%25255B5%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "History of the United States, Volume 5", "source_url": "https://www.gutenberg.org/ebooks/22777", "mode": "of", "aligned_word_pairs": 45, "consistency": 0.375, "known_test_tokens": 1, "correct_known_test": 1, "evidence_file": "bulk/evidence/19cbfdc8a78c9db82a377249.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:22777", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "History of the United States, Volume 5", "source_url": "https://www.gutenberg.org/ebooks/22777", "mode": "ofhy", "aligned_word_pairs": 45, "consistency": 0.375, "known_test_tokens": 1, "correct_known_test": 1, "evidence_file": "bulk/evidence/5bcbc6c722893992cca7b3b5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:22777", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "William Jordan, Junior", "source_url": "https://www.gutenberg.org/ebooks/73096", "mode": "omit_a_an:hy", "aligned_word_pairs": 51, "consistency": 0.4375, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/13515e52d7a356d146c41e80.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73096", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Phemie Keller", "source_url": "https://www.gutenberg.org/ebooks/71358", "mode": "raw", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/b163357118492c91a800d78a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71358", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Phemie Keller", "source_url": "https://www.gutenberg.org/ebooks/71358", "mode": "hy", "aligned_word_pairs": 43, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/5d313d0b1e2906d0edf264cd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71358", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Upward and onward", "source_url": "https://www.gutenberg.org/ebooks/77450", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.4375, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/025bd2545018e38243543067.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77450", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Upward and onward", "source_url": "https://www.gutenberg.org/ebooks/77450", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.4375, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/b8ab2e2b6d9f97f01d1befc0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77450", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Upward and onward", "source_url": "https://www.gutenberg.org/ebooks/77450", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.4375, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/6b802b4ef41af252f9e14184.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77450", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Upward and onward", "source_url": "https://www.gutenberg.org/ebooks/77450", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.4375, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/130b4723563c476e60cc2031.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77450", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mrs. Siddons", "source_url": "https://www.gutenberg.org/ebooks/66222", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/8323365524f7b51b35265685.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66222", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mrs. Siddons", "source_url": "https://www.gutenberg.org/ebooks/66222", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/59e828b4371c11c12bb63b25.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66222", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

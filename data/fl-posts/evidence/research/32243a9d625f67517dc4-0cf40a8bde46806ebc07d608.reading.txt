@@ -1,0 +1,220 @@
+Natural Non-Biological Cognitive Systems: On proto-observing structures
+https://forgottenlanguages-full.forgottenlanguages.org/2020/12/natural-non-biological-cognitive.html
+STATUS: multi_anchor_source_match
+SOURCE: Predrag Slijepcevic, Natural Intelligence and Anthropic Reasoning (2020), conclusion
+https://arxiv.org/abs/2001.01109
+
+Machine source attribution and provisional word mappings; original/source differences require review. This is not a fully reviewed translation.
+
+PARAGRAPH 4 — unresolved_alignment
+ORIGINAL: Had albeieyl yek aynnen ţeiniz išhaab albaiţ eyšçeir hiž albeieyl 
+al gantei alhuedd barkugan almeiym yarţeiat al ziržaimiž 
+almeid al darbeir aydžu danjieyš, zirreiniz barjas albidir 
+famşaedd eyšgaiš almeid karnah gantei aynţeiš alneeyl AI tirgaiaţ. 
+Almeeyç aljeiniž išhaab yek yarnaiud alfeiat alhiya aççeieyç 
+aynleiž. Ganşu, al aljeut alhiya danjieyš išhaab yek aynnen 
+zaddum, nurşaedd almaiz al gantei alhuedd alhus gankaiayn albe 
+alhuedd ţeiniz. Famşaiidd, al darbeir alhiya al gantei 
+yarmuniž išhaab alhil yek alčiz alfeiaid danjieyš.
+SOURCE CANDIDATE: intelligence as a biological trait is almost exclusively interpreted as the human only capacity to understand the world through the consciousness based cognition which can be further enhanced through merging human bodies with ai technologies kurzweil 1990 bostrom 2014 price 2016 this position is a typical form of anthropic bias the bias towards the brain neural intelligence and its derivative ai dubbed by a prominent botanist brain chauvinism trewavas 2017 is apparent in the ap concept which ascribes traits of observation and true observation exclusively to homo sapiens section 2 however the message of this study based on the evidence form different disciplines of biology section 4 is that the process of cognition is a biological universal rather than the human only or higher animal only trait furthermore the consciousness of the human type is not a condition for cognition
+LITERAL GLOSS (unknowns in brackets): intelligence as a biological trait is [albait] exclusively [hiz] as the human only [barkugan] to [yarteiat] the [zirzaimiz] [almeid] the consciousness based cognition [zirreiniz] can be [famsaedd] [eysgais] [almeid] [karnah] human [aynteis] with ai [tirgaiat] this [aljeiniz] is a [yarnaiud] [alfeiat] of [acceieyc] [aynleiz] [gansu] the process of cognition is a biological universal rather than the human only or higher animal only trait furthermore the consciousness of the human type is not a [alciz] for cognition
+
+PARAGRAPH 5 — source_aligned_candidate
+ORIGINAL: Al šaţueyš alnadir almeiym nuržueyš al taam alhiya 
+danjieyš albeieyl yek aynnen zaddum išhaab almeiym almut išhiz 
+albeieyl al larnaih alnaç eyšleit aljeut alhus alhemiž 
+eyšleiym:
+SOURCE CANDIDATE: the simplest way to recognise the status of cognition as a biological universal is to view it as the nature wide epistemic process or natural epistemology
+LITERAL GLOSS (unknowns in brackets): the [satueys] way to recognise the [taam] of cognition as a biological universal is to [almut] it as the [larnaih] [alnac] [eysleit] process or natural [eysleiym]
+
+PARAGRAPH 7 — unresolved_alignment
+ORIGINAL: Danjieyš albeieyl yek aynnen zaddum sadrieyš yek alfeiat 
+alhiya alhemiž eyšleiym sadšeaţ alfeiaid lyrjiedd, albeieyl aydseial 
+alhemiž açfumiž, almeiym alžet almeiym tirmas eyškiidd u eyšreiim 
+lyrjidun eyškiaš hain zirreiniz, albeieyl eyšleiya hain, ayddedir 
+tarmuaid almeiym al fadseiz alhiya alhemiž alkiţ:
+SOURCE CANDIDATE: cognition as a biological universal represents a form of natural epistemology required for organisms as 36 autonomous natural agents to adjust to their environments and establish organism environment interactions which as epistemological interactions are subject to the filter of natural selection
+LITERAL GLOSS (unknowns in brackets): cognition as a biological universal [sadrieys] a [alfeiat] of natural [eysleiym] [sadseat] for [lyrjiedd] as [aydseial] natural [acfumiz] to [alzet] to [tirmas] [eyskiidd] and [eysreiim] [lyrjidun] [eyskias] [hain] [zirreiniz] as [eysleiya] [hain] [ayddedir] [tarmuaid] to the [fadseiz] of natural [alkit]
+
+PARAGRAPH 9 — unresolved_alignment
+ORIGINAL: Al bartei mirţidir alhiya alhemiž eyšleiym, nur almam zirkaiş 
+alşaţ išhiz albeieyl al tirmian aynbaye aynhegan al larnaih 
+alnaç danjih aljeut, išhaab algar almeiym guye had algeal al 
+aççeigan farçam, išbeiš yek ziršuim eyšşeiniž aljaţ. Almeeyç 
+mirţidir aynfeiat alţuakh algeal al barreim alhiya yarmit 
+sadšuč miržeut šamel alčeayn al aççeigan hiya alhiya had.
+SOURCE CANDIDATE: the concept of natural intelligence is to recognise that intelligence is not associated exclusively with the human type cognitive process the evidence from the four disciplines of biology in this regard section 4 is overwhelming the human type intelligence
+LITERAL GLOSS (unknowns in brackets): the [bartei] [mirtidir] of natural [eysleiym] [nur] that [zirkais] [alsat] it as the [tirmian] basis [aynhegan] the [larnaih] [alnac] cognitive process is how to [guye] intelligence in the [acceigan] [farcam] [isbeis] a [zirsuim] [eysseiniz] [aljat] this [mirtidir] becomes [altuakh] in the [barreim] of [yarmit] [sadsuc] [mirzeut] [samel] [alceayn] the [acceigan] [hiya] of intelligence
+
+PARAGRAPH 10 — unresolved_alignment
+ORIGINAL: Yek yarnaiud alduz išhaab yek mirrudir altaab almeiym zirreiniz al 
+mifžaiidd aldiidd alnawyn aynfeiaš yek fardaeyl ai aydžu danşeniz. 
+Almeeyç išhaab al kadnuayn darbuč alhiya al duaç alhiya 
+tirgaeyç šaziiš alhus ai aydžu tartaieyš had.
+SOURCE CANDIDATE: a typical example is a prediction of an influential futurist ray kurzweil according to which the planet earth will become a gigantic ai based computer by the year 2099 kurzweil 2010 this according to kurzweil is the logical consequence of the emergence of technological singularity or ai based superintelligence
+LITERAL GLOSS (unknowns in brackets): a [yarnaiud] [alduz] is a [mirrudir] [altaab] to [zirreiniz] the [mifzaiidd] [aldiidd] [alnawyn] [aynfeias] a [fardaeyl] ai based [danseniz] this is the logical [darbuc] of the [duac] of [tirgaeyc] [saziis] or ai based [tartaieys] intelligence
+
+PARAGRAPH 11 — unresolved_alignment
+ORIGINAL: Ganşu, almeeyç 
+mirrudir danšeiž garčai al alfai almam alhemiž danşeiš alhuč 
+al mifžainiž alkeiye gaidun eyšţih alfeiaid aynnaaš alhiya 
+žedun algeal al alfeiat alhiya aydteiiç sadfiaţ alhiya 
+biogeočemiça debgen alhiya lyrjeih dišţaz:
+SOURCE CANDIDATE: principle davies 2003 given the abundance of the molecular material for life and the ubiquity of stable stars and habitable planets the
+LITERAL GLOSS (unknowns in brackets): [gansu] this [mirrudir] [danseiz] [garcai] the [alfai] that natural [danseis] on the planetary scale [gaidun] [eystih] for [aynnaas] of [zedun] in the [alfeiat] of [aydteiic] [sadfiat] of [biogeocemica] [debgen] of [lyrjeih] [distaz]
+
+PARAGRAPH 13 — source_aligned_candidate
+ORIGINAL: Šaţeym, seti aydkeniz almam al alhuedd alfeiat alhiya had almam 
+darreiç eyšţieyl lyrmuye Sol-3 išhaab dišçaieyç al 
+ganteiţ yarmuniž had alhus yek gankaiayn alfeiat alhiya had sadçuim 
+alfeis al mirlaaç aynnen eyšşeim, allaut alfeiat alhiya  
+"machinocene". Ganşu, band aljeiç lyrhaut garčaayl al mirkuut 
+almam al mifžainiž alkeiye tarkaye, allus albeieyl al 
+bacteriosferiz, barjas danreiaid alneeyl al biogeniz tarkaye 
+mirlumiž eyšţuat širraš dišzedir algeal al darra almeid 
+al aljeut alhiya aynnen" tropism". Išhiz išhaab alge almeiym 
+tarhual almam aynnen tropism išhaab alhil yek mifbeš ţeiniz. Algeal 
+algueyl alneeyl al famjiya denrič alhiya aynneç, al 
+bacteriosferiz alhair albidir barkit alhiya alţaş aççuaç al 
+virosferiz, almeid keiut sadhidir, alkuym hiya, alhemiž algiaç u 
+"autopoiesis".
+SOURCE CANDIDATE: similarly seti assumes that the only form of intelligence that could exist outside the planet earth is either the humanity type intelligence or a higher form of intelligence resulting 37 from the post biological evolution e g some form of machinocene however both options ignore the possibility that the planetary scale structures such as the bacteriosphere can communicate with the biogenic structures potentially existing somewhere else in the cosmos section 5 3 through the process of biological tropism it is important to stress that biological tropism is not a passive trait in line with the four disciplines of biology the bacteriosphere may be capable of actively anticipating the virosphere through modelling relations sign interpretation natural learning and autopoiesis
+LITERAL GLOSS (unknowns in brackets): [sateym] [seti] [aydkeniz] that the only [alfeiat] of intelligence that [darreic] exist [lyrmuye] [sol] [3] is [discaieyc] the [ganteit] type intelligence or a higher [alfeiat] of intelligence [sadcuim] from the [mirlaac] biological [eysseim] some [alfeiat] of [machinocene] [gansu] [band] [aljeic] [lyrhaut] [garcaayl] the possibility that the planetary scale structures such as the bacteriosphere can communicate with the biogenic structures potentially existing somewhere else in the cosmos [almeid] the process of biological [tropism] it is [alge] to [tarhual] that biological [tropism] is not a [mifbes] trait in [algueyl] with the [famjiya] [denric] of [aynnec] the bacteriosphere may be [barkit] of [altas] [accuac] the [virosferiz] [almeid] [keiut] [sadhidir] [alkuym] [hiya] natural [algiac] and [autopoiesis]
+
+PARAGRAPH 14 — source_aligned_candidate
+ORIGINAL: Yek alheç alliam algeal dišţit aççeieyç aynleiž alnaimiz išhiz 
+danmu almeiym huaid al danteam alhiya alhemiž had išhaab almeiym 
+nuržueyš almam had išhaab alhil aydkei eyšçeir alneeyl al 
+gantei yarmuniž danjih aljeut. Al eyšşaiud alfeis al 
+famjiya denrič alhiya aynneç algeal almeeyç saddež išhaab 
+lyrşeeyç: al gantei yarmuniž had išhaab alhuedd yek famkeiud 
+algeal al širçail alhiya alhemiž had:
+SOURCE CANDIDATE: a necessary step in eliminating anthropic bias when it comes to interpreting the concept of natural intelligence is to recognise that intelligence is not associated exclusively with the human type cognitive process the evidence from the four disciplines of biology in this regard section 4 is overwhelming the human type intelligence is only a fragment in the spectrum of natural intelligence
+LITERAL GLOSS (unknowns in brackets): a [alhec] [alliam] in [distit] [acceieyc] [aynleiz] [alnaimiz] it comes to interpreting the concept of natural intelligence is to recognise that intelligence is not associated exclusively with the human type cognitive process the evidence from the [famjiya] [denric] of [aynnec] in this [saddez] is [lyrseeyc] the human type intelligence is only a [famkeiud] in the [sircail] of natural intelligence
+
+PARAGRAPH 16 — source_aligned_candidate
+ORIGINAL: Ganşu, fardiya eyšţuat 
+darheir aydkei alneeyl huaid gantei yarmuniž had u algar ai, albeieyl 
+yek denbeit alhiya almeeyç yarmuniž alhiya had, išhaab guym alneeyl 
+išhiz, yek barsuiç aydban išhaab sadšeaţ almeiym famša farnagan 
+had albeieyl yek aynnen ţeiniz. Alduš tirrid šakez aynneş neal 
+debşeiž alhiya had algeal al eyšşeiniž alku, nuršaim alfeis 
+guym mirţidir širnuš, eyšşeiniž fadtaiam, garçeam mirţumiz 
+albeieyl yek alfeiat alhiya alzaič u allam alhuč, tirneiiç aydminiz, 
+išgeit alhiya tirmas zadteiab algeal alhel sarzaniž alhus mifseab 
+denrič, barkaial albidir zadsih žeiiš albeieyl al aynbaye 
+alfeiaid al alfemiz danteam alhiya alhemiž had albil alhiya 
+dençail alhiya išdeiiš ayddeid alneeyl zadžaeyš heeyç u al 
+išţeym alhiya darbiş algeal al tirmian alku.
+SOURCE CANDIDATE: however given existing controversies associated with interpreting human type intelligence and how ai as a derivative of this type of intelligence is integrated with it a cautious approach is required to fully grasp intelligence as a biological trait even though several biologists proposed definitions of intelligence in the evolutionary sense ranging from integrated problem solving treawavas and baluska 2011 evolutionary fitness trewavas 2017 calvo et al 2019 information processing as a form of adaptation slijepcevic 2018 2019 etc these attempts irrespective of their validity in 38 narrow scientific or philosophical disciplines cannot be used yet as the basis for the general concept of natural intelligence because of disparity of investigative areas with vested interests and the lack of consensus in the theoretical sense
+LITERAL GLOSS (unknowns in brackets): [gansu] [fardiya] existing controversies associated with interpreting human type intelligence and how ai as a derivative of this type of intelligence is integrated with it a cautious [aydban] is [sadseat] to [famsa] [farnagan] intelligence as a biological trait [aldus] [tirrid] [sakez] [aynnes] [neal] [debseiz] of intelligence in the [eysseiniz] [alku] [nursaim] from integrated [mirtidir] [sirnus] [eysseiniz] [fadtaiam] information [mirtumiz] as a [alfeiat] of [alzaic] and [allam] on [tirneiic] [aydminiz] [isgeit] of [tirmas] [zadteiab] in [alhel] scientific or [mifseab] [denric] [barkaial] be [zadsih] [zeiis] as the basis for the general concept of natural intelligence because of disparity of investigative areas with vested interests and the lack of consensus in the [tirmian] [alku]
+
+PARAGRAPH 17 — unresolved_alignment
+ORIGINAL: Endosymbione u tirmas gansis lyrčimiž sadres denzieyl diščeir 
+alhiya kadgeit. Albeieyl yek darbuč, tirmas açnaial barjas famžeiye 
+eyšjeiaid alhiab danmeiim alhiya aynneiaš barki u açli al 
+yarmit, išbaam širtaiedd almeiym tirseiud algeal eyškiidd almam 
+ziržih albidir garţaiz almeiym dišçaieyç açmaeyç:
+SOURCE CANDIDATE: it is therefore possible that proto observers such as viruses originated on mars and then transferred to earth the timescale for the emergence of proto observers in this case would be similar to the timescale
+LITERAL GLOSS (unknowns in brackets): [endosymbione] and [tirmas] [gansis] [lyrcimiz] [sadres] [denzieyl] [disceir] of [kadgeit] as a [darbuc] [tirmas] [acnaial] can [famzeiye] [eysjeiaid] [alhiab] [danmeiim] of [aynneias] [barki] and [acli] the [yarmit] [isbaam] [sirtaiedd] to [tirseiud] in [eyskiidd] that would be [gartaiz] to [discaieyc] [acmaeyc]
+
+PARAGRAPH 19 — unresolved_alignment
+ORIGINAL: Alfeiaid alduz, 
+tirneiiç išbeedd sadhin lyrčimiž išfaiud yek aydteiiç endo çam 
+alguç zirçumiz yek eyššagan ganšuaç. Alfeis yek eyšşeiniž 
+şeiym, aydteiedd farţual yek darša aynnaaid alneiş algaiam alleiym 
+alhuč eyššaeyl. Alhil tarzaţ, aydteiedd išdaal karčač aynneiaš 
+mirţueyš almam ayddedir bartei almeiym diššiz famšaut. Tirneiiç 
+garmaya al alhuedd išçuwyn famhaiym alhiya mirçeym eyšfaiş 
+mirziaid, mifsid u bein, albeieyl alnaid albeieyl algeimiž karkain 
+alhiya laržiat rer, allus albeieyl larteim fadtamiž.
+SOURCE CANDIDATE: biological grounding the purpose of this study is to justify the concept of natural intelligence by comparing arguments from four disciplines of biology not biased towards neural intelligence relational biology evolutionary epistemology biosemiotics and the systems view of life with arguments that are rooted in and biased towards the neural type intelligence such as those used
+LITERAL GLOSS (unknowns in brackets): for [alduz] [tirneiic] [isbeedd] [sadhin] [lyrcimiz] [isfaiud] a [aydteiic] [endo] [cam] [alguc] [zircumiz] a [eyssagan] [gansuac] from a [eysseiniz] [seiym] [aydteiedd] [fartual] a [darsa] [aynnaaid] [alneis] [algaiam] [alleiym] on [eyssaeyl] not [tarzat] [aydteiedd] [isdaal] many [aynneias] [mirtueys] that [ayddedir] [bartei] to [dissiz] [famsaut] [tirneiic] [garmaya] the only [iscuwyn] [famhaiym] of [mirceym] [eysfais] [mirziaid] [mifsid] and [bein] as [alnaid] as [algeimiz] [karkain] of [larziat] [rer] such as [larteim] [fadtamiz]
+
+PARAGRAPH 20 — unresolved_alignment
+ORIGINAL: Eyššaeyl ayddedir albaakh almeiym mifkiaç tirneiiç famše alhuedd alčeayn 
+zeiniž alhiya tirmas açšiniz alhus aldail endo çamiž aydkeič 
+alneeyl aydteiedd:
+SOURCE CANDIDATE: of many universes multiverse one or only a few of which including our universe contains life tegmark
+LITERAL GLOSS (unknowns in brackets): [eyssaeyl] [ayddedir] [albaakh] to [mifkiac] [tirneiic] [famse] only [alceayn] [zeiniz] of [tirmas] [acsiniz] or [aldail] [endo] [camiz] [aydkeic] with [aydteiedd]
+
+PARAGRAPH 22 — unresolved_alignment
+ORIGINAL: Alnait allaut endo çamiž hain algai ayngei išçuwyn alfeiaid karčač 
+žedun, išhiz išhaab gançai almeiym sadkeş almam laržeayn aydkeič 
+zirne danšeiž zadfaniž išrun yek fadneiž debmugan açgeiž, alhus 
+alduš yek fadneiž žedun açgeiž:
+SOURCE CANDIDATE: one form of natural intelligence among many other forms natural intelligence is equivalent to natural epistemology plotkin 1987 trewavas 2017 slijepcevic 2018 calvo et al 2019 a biologically neutral position
+LITERAL GLOSS (unknowns in brackets): [alnait] some [endo] [camiz] [hain] have [ayngei] [iscuwyn] for many [zedun] it is [gancai] to [sadkes] that [larzeayn] [aydkeic] [zirne] [danseiz] [zadfaniz] [isrun] a [fadneiz] [debmugan] [acgeiz] or [aldus] a [fadneiz] [zedun] [acgeiz]
+
+PARAGRAPH 24 — unresolved_alignment
+ORIGINAL: Alduš albaiž al alha tarla 
+aydkeič, lyrlaiya yarţeim alhiya yartuut karkain išhaab eyšzeaţ 
+tirma almeiym alhiab aydbaz almeiym tarlaian al mifşaian u 
+farbadun aynbaye alhiya tirneiiç sadhin. Endo çamiz sadkal sarčaimiž 
+alneeyl larlaimiz, alčaç lyrfai almeaç zirkaiş išçueyš alfeiaid 
+tarţaye išhaab almam lyrlaiya aldail yarţeim išhaab išrun al 
+tirçaiç alhiya al ganžeayn. Alfeiya alneič mum almeiym 
+šaneimiz algu alhuč al karkain alčeayn zirreiniz endosymbiose 
+ayddedir eyšreimiz u kadzaayn, u almeiym sadžah yek det alhiya 
+mirteniz zadfaniž hain almam šameiwyn diššu nuršaim alfeis al 
+aldaž lyrbaiz almeiym lyrlaiya lyrşuam albeş žaniž.
+SOURCE CANDIDATE: anthropic bias the function of anthropic reasoning on the other hand is to attempt to eliminate various forms of anthropic biases 5 this can be achieved by pushing the borders of human understanding of the world to its limits by combining the cutting edge scientific evidence with the type of argumentation necessary to avoid pitfalls of the sampling bias thus anthropic reasoning seems to be a suitable method
+LITERAL GLOSS (unknowns in brackets): [aldus] [albaiz] the long [tarla] [aydkeic] [lyrlaiya] [yarteim] of [yartuut] [karkain] is [eyszeat] [tirma] to [alhiab] [aydbaz] to [tarlaian] the [mifsaian] and [farbadun] basis of [tirneiic] [sadhin] [endo] [camiz] [sadkal] [sarcaimiz] with [larlaimiz] but one [almeac] [zirkais] [iscueys] for [tartaye] is that [lyrlaiya] [aldail] [yarteim] is [isrun] the [tircaic] of the [ganzeayn] [alfeiya] [alneic] [mum] to [saneimiz] [algu] on the [karkain] [alceayn] [zirreiniz] [endosymbiose] [ayddedir] [eysreimiz] and [kadzaayn] and to [sadzah] a [det] of [mirteniz] [zadfaniz] [hain] that [sameiwyn] [dissu] [nursaim] from the [aldaz] [lyrbaiz] to [lyrlaiya] [lyrsuam] [albes] [zaniz]
+
+PARAGRAPH 25 — unresolved_alignment
+ORIGINAL: Ganşu, algeal allaut eyššaedd kadjeiš endosymbione algai ayngei 
+kadseis šačiut, šašuč almam çamiz barjas yarfeym yek kadzaiç 
+eyšşeiniž garzil, alduš algaye symbione zirne kadseis šačiut. 
+Almeeyç jiud almeiym al iščagan mirkuut almam çamiz gaidun mir 
+yek sargiş algeal aljaal kadzaiç eyšşeiniž garzimiz albeieyl 
+alnaid, alduš algaye alhil albait eyšţuat sadriayl alhiya allus 
+farsur allidun algai al çamiž aydkeiat:
+SOURCE CANDIDATE: containing microbes davies 2003 it is therefore possible that proto observers such as viruses originated on mars and then transferred to earth the timescale for the emergence of proto observers in this case would be similar to the timescale applicable to the cosmic imperative
+LITERAL GLOSS (unknowns in brackets): [gansu] in some [eyssaedd] [kadjeis] [endosymbione] have [ayngei] [kadseis] [saciut] [sasuc] that [camiz] can [yarfeym] a [kadzaic] [eysseiniz] [garzil] [aldus] if [symbione] [zirne] [kadseis] [saciut] this [jiud] to the [iscagan] possibility that [camiz] [gaidun] [mir] a [sargis] in [aljaal] [kadzaic] [eysseiniz] [garzimiz] as [alnaid] [aldus] if not [albait] existing [sadriayl] of such [farsur] [allidun] have the [camiz] [aydkeiat]
+
+PARAGRAPH 27 — unresolved_alignment
+ORIGINAL: Çamiz fadfaiye yek eyšşeiniž garzil, alduš tirrid tarniye, al 
+çamiž aydkeiat išhaab kadseis algeal allaut kadjeiš, tarraiwyn 
+alčeayn aljaal symbione alhus alčeayn ganšuaç alzaih. Almeeyç 
+šasial almam al danteam symbiogenesi išhaab larčeiya ziršiž 
+açžeimiž almaiz almeiym al lyrkaayn alhiya eyššaeyl u mifsiidd 
+eyššaeyl. Ganşu, dišbič eyšşeiniž almaz alheym yek alzeieyš 
+baršeial larşaym almeiym larkeiç, alkiţ u dišjei? Algeal aljaal 
+zirzei : dišbič al danteam symbiogenesi aynjei algeal al 
+alkeiut danteayl nuršaiut albeieyl al debdueyl nuržuh kadţuakh 
+baršaya?
+SOURCE CANDIDATE: peirce 1906 a pragmatist philosopher invented the triadic concept of sign consisting of a sign vehicle an object and an interpretant this triadic concept is accepted by modern biosemiotics however the process of turning the concept of semiosis which was at best a combination of disparate and frequently contrasting philosophical linguistic and psychological concepts in the 1960s into a fully fledged scientific
+LITERAL GLOSS (unknowns in brackets): [camiz] [fadfaiye] a [eysseiniz] [garzil] [aldus] [tirrid] [tarniye] the [camiz] [aydkeiat] is [kadseis] in some [kadjeis] [tarraiwyn] [alceayn] [aljaal] [symbione] or [alceayn] [gansuac] [alzaih] this [sasial] that the concept [symbiogenesi] is more [zirsiz] [aczeimiz] than to the [lyrkaayn] of [eyssaeyl] and [mifsiidd] [eyssaeyl] [gansu] [disbic] [eysseiniz] [almaz] [alheym] a [alzeieys] [barseial] [larsaym] to [larkeic] [alkit] and [disjei] in [aljaal] [zirzei] [disbic] the concept [symbiogenesi] [aynjei] in the same [danteayl] [nursaiut] as the [debdueyl] [nurzuh] [kadtuakh] [barsaya]
+
+PARAGRAPH 28 — unresolved_alignment
+ORIGINAL: Çamiž sadhin ayddedir mirţeiz lardeiedd išçuwyn alfeis aynneç. 
+Algeal yek çamiž sadhimiz albu açşar u mifžeigan, allaut lyrjidun 
+danfai hais alneeyl açteş yarmuniž alhiya lyrjidun almeiym eyšhiayn 
+išjaym lyrşuam tarzu, allam almam band aljeiç aldueyš almuan šamum 
+al alkeiut farţeiţ. Almeeyç aynnen mifsaeyl, eyštiidd yek 
+almuim almeiş algeit alhiya sadhimiz, išhaab zadsih karraš almeiym 
+barzeaš yek farşaiayn aljaiţ alhiya al aldail gantei alhaian 
+sadhidir, alnaiş kadçeiş dankir zadsiym debkeniz almam ayddedir alhil 
+alduš aydsen almeiym al gantei alču danjieyš (alguam alčaiaid 
+šaçiţ, širluan debkeniz dankiym alhuč al zirlah) u almaya 
+dišçaut širniž u alhaiat debrah aydžu alhuč allus debkeniz.
+SOURCE CANDIDATE: traits of observation and true observation exclusively to homo sapiens section 2 however the message of this study based on the evidence form different disciplines of biology section 4 is that the process of cognition is a biological universal rather than the human only or higher animal only trait furthermore the consciousness of the human type is not a condition for cognition lanza and berman 2009 trewavas
+LITERAL GLOSS (unknowns in brackets): [camiz] [sadhin] [ayddedir] [mirteiz] [lardeiedd] [iscuwyn] from [aynnec] in a [camiz] [sadhimiz] [albu] [acsar] and [mifzeigan] some [lyrjidun] [danfai] [hais] with another type of [lyrjidun] to [eyshiayn] its [lyrsuam] [tarzu] [allam] that [band] [aljeic] [aldueys] [almuan] [samum] the same [farteit] this biological [mifsaeyl] [eystiidd] a [almuim] [almeis] [algeit] of [sadhimiz] is [zadsih] [karras] to [barzeas] a [farsaiayn] [aljait] of the [aldail] human [alhaian] [sadhidir] [alnais] [kadceis] [dankir] [zadsiym] [debkeniz] that [ayddedir] not [aldus] [aydsen] to the human [alcu] cognition like brain [sacit] [sirluan] [debkeniz] [dankiym] on the [zirlah] and [almaya] [discaut] [sirniz] and [alhaiat] [debrah] based on such [debkeniz]
+
+PARAGRAPH 29 — unresolved_alignment
+ORIGINAL: Ganhamiž kadçeiş ayddedir allam haye almeiym ganteym almam al 
+tirkadun haimiz širšaid alguam yek yarţeiut:
+SOURCE CANDIDATE: at an earth like planet given that the first planets were
+LITERAL GLOSS (unknowns in brackets): [ganhamiz] [kadceis] [ayddedir] [allam] [haye] to [ganteym] that the term [haimiz] [sirsaid] like a [yarteiut]
+
+PARAGRAPH 31 — unresolved_alignment
+ORIGINAL: Dišçeat alhuč al denčaiaid alhiya çamiž haimiz zirkaiş 
+barjas garbaieyl çamiž çiaç albeieyl tirriayl danşidun dengeiidd 
+almam barjas aydseiayl fadnaian garçeam alfeis al zadsiym, hiut 
+allus garçeam almeiym keit al zadsiţ u almaya alhaiat debrah 
+alneeyl al yarnud farhuim alhiya šawyn al zadsiţ tirdaiakh, 
+danbaiya aljeir išhiiš alhus sadbit yek šaka alfeiaid tirme u 
+fadšainiž almeiym eyšşeiym u aynfeiaš larčeiya dišşuh alčeayn 
+algiaç alfeis mirtem haimiz:
+SOURCE CANDIDATE: at the present state of development as a form of knowledge acquisition ii humanity like civilisations living somewhere else in the universe and iii civilisations with the observing capacities superior to the capacities of human or human like civilisations living somewhere else in the universe2 from this
+LITERAL GLOSS (unknowns in brackets): [disceat] on the [dencaiaid] of [camiz] [haimiz] [zirkais] can [garbaieyl] [camiz] [ciac] as [tirriayl] [dansidun] [dengeiidd] that can [aydseiayl] [fadnaian] information from the [zadsiym] [hiut] such information to [keit] the [zadsit] and [almaya] [alhaiat] [debrah] with the [yarnud] [farhuim] of [sawyn] the [zadsit] [tirdaiakh] [danbaiya] [aljeir] [ishiis] or [sadbit] a [saka] for [tirme] and [fadsainiz] to [eysseiym] and [aynfeias] more [dissuh] [alceayn] [algiac] from previous [haimiz]

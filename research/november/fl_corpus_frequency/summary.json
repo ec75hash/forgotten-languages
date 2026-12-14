@@ -1,0 +1,509 @@
+{
+  "retrieved_at_utc": "2026-11-08T23:46:44.026446+00:00",
+  "sitemap_posts": 10328,
+  "extracted_posts": 10328,
+  "missing": [],
+  "method": "All live sitemap post URLs; NFC-normalized post-body HTML text only. Header title elements, sidebars, comments, scripts/styles, and archive duplicates excluded. Images were not OCRed. Unicode word boundaries for exact word-form counts.",
+  "totals": {
+    "characters": 51869407,
+    "ni_exact_lower": 2078,
+    "ni_exact_casefold": 2260,
+    "ni_substring_lower": 9640,
+    "ni_substring_casefold": 9991,
+    "niyu_exact_lower": 0,
+    "niyu_substring_lower": 0,
+    "niyu_substring_casefold": 0,
+    "cyrillic_characters": 1083602
+  },
+  "posts_with_exact_ni": 130,
+  "posts_with_niyu_substring": 0,
+  "top_ni_posts": [
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2011/12/blog-post_18.html",
+      "title": "Аммзвоеатремаз Здата",
+      "characters": 7227,
+      "text_sha256": "c81b848a417a6c2894b145be058c32c643f92f12e82c9d9395ffbf6d18f2d84b",
+      "ni_exact_lower": 102,
+      "ni_exact_casefold": 105,
+      "ni_substring_lower": 157,
+      "ni_substring_casefold": 162,
+      "niyu_exact_lower": 0,
+      "niyu_substring_lower": 0,
+      "niyu_substring_casefold": 0,
+      "cyrillic_characters": 5397
+    },
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2015/04/blog-post_12.html",
+      "title": "Не ни гоегта ак Серидако",
+      "characters": 7412,
+      "text_sha256": "c39c2143050fd70009c8ca411ee6f5c2dc4c5a565bd3ce6ff67537062690a6f8",
+      "ni_exact_lower": 93,
+      "ni_exact_casefold": 98,
+      "ni_substring_lower": 150,
+      "ni_substring_casefold": 161,
+      "niyu_exact_lower": 0,
+      "niyu_substring_lower": 0,
+      "niyu_substring_casefold": 0,
+      "cyrillic_characters": 5106
+    },
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2015/10/j-j.html",
+      "title": "Омjеи омако ни каегjезана ак китаг Алагемунена?",
+      "characters": 5076,
+      "text_sha256": "ad7da39b2aff4768546087684c21dcbdc2533a958d6bfc5074ce77fc86c8648e",
+      "ni_exact_lower": 84,
+      "ni_exact_casefold": 88,
+      "ni_substring_lower": 116,
+      "ni_substring_casefold": 126,
+      "niyu_exact_lower": 0,
+      "niyu_substring_lower": 0,
+      "niyu_substring_casefold": 0,
+      "cyrillic_characters": 3261
+    },
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2013/10/jj-medieval-medical-astrology.html",
+      "title": "Ногеалаз Ногемаз Jатнризигиjе - Medieval Medical Astrology",
+      "characters": 8500,
+      "text_sha256": "5b288b77e7365260f172b8cd6cf755f8d3e865f60ac4ae4def89b3d9f10df359",
+      "ni_exact_lower": 77,
+      "ni_exact_casefold": 81,
+      "ni_substring_lower": 113,
+      "ni_substring_casefold": 128,
+      "niyu_exact_lower": 0,
+      "niyu_substring_lower": 0,
+      "niyu_substring_casefold": 0,
+      "cyrillic_characters": 4730
+    },
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2019/10/j-j.html",
+      "title": "Зегjесй Омако Тjеивтаг На",
+      "characters": 6240,
+      "text_sha256": "edc136e09e0ddc6df6cd3fa2bbe40586c5315f6ce55a44bb9ba7382b584c2c33",
+      "ni_exact_lower": 63,
+      "ni_exact_casefold": 76,
+      "ni_substring_lower": 93,
+      "ni_substring_casefold": 111,
+      "niyu_exact_lower": 0,
+      "niyu_substring_lower": 0,
+      "niyu_substring_casefold": 0,
+      "cyrillic_characters": 4506
+    },
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2012/10/jj-j-j.html",
+      "title": "Тамансй Реттела Jезмjенемаз Jаик крин ни Ногеалаз Jега",
+      "characters": 7448,
+      "text_sha256": "3b3dfc2ed02b661f2b14665201859a3b0391e917c206bc19420ba05c11f36ea6",
+      "ni_exact_lower": 67,
+      "ni_exact_casefold": 69,
+      "ni_substring_lower": 95,
+      "ni_substring_casefold": 99,
+      "niyu_exact_lower": 0,
+      "niyu_substring_lower": 0,
+      "niyu_substring_casefold": 0,
+      "cyrillic_characters": 4433
+    },
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2012/10/terra-incognita-languages-in-terra.html",
+      "title": "Злагеагво та Terra Incognita – Languages in Terra Incognita",
+      "characters": 8078,
+      "text_sha256": "70a62e55c45a121c4d99b4da1832dafd1853eb4bea0e5ab477cc27c5a6cd089c",
+      "ni_exact_lower": 61,
+      "ni_exact_casefold": 65,
+      "ni_substring_lower": 77,
+      "ni_substring_casefold": 83,
+      "niyu_exact_lower": 0,
+      "niyu_substring_lower": 0,
+      "niyu_substring_casefold": 0,
+      "cyrillic_characters": 3273
+    },
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2017/03/threats-of-high-strangeness-and.html",
+      "title": "Threats of High Strangeness and the Cognitive Paradigm: SV17q graceful loss-of-control after the Yulara Event",
+      "characters": 16901,
+      "text_sha256": "168893cb5d080d4103af9cd9592efbd9826bad7290f39318637827d004053d48",
+      "ni_exact_lower": 61,
+      "ni_exact_casefold": 64,
+      "ni_substring_lower": 90,
+      "ni_substring_casefold": 98,
+      "niyu_exact_lower": 0,
+      "niyu_substring_lower": 0,
+      "niyu_substring_casefold": 0,
+      "cyrillic_characters": 6862
+    },
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2013/11/artificial-skies-generating-ionospheric.html",
+      "title": "Artificial Skies: Generating ionospheric disturbances using HF-induced scatter targets",
+      "characters": 8381,
+      "text_sha256": "5da4300503d85396ac7203261b265af4ff545ddbddf69420dc8415e7213f77d0",
+      "ni_exact_lower": 60,
+      "ni_exact_casefold": 62,
+      "ni_substring_lower": 74,
+      "ni_substring_casefold": 77,
+      "niyu_exact_lower": 0,
+      "niyu_substring_lower": 0,
+      "niyu_substring_casefold": 0,
+      "cyrillic_characters": 3570
+    },
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2018/03/gratia-gratis-data-correlations-between.html",
+      "title": "Gratia Gratis Data: Correlations between Apparitions and Sightings",
+      "characters": 7817,
+      "text_sha256": "1c7ac0d566b4b8ac07a04213ecd837e9cf812bae44c6eebadcce07818f799d65",
+      "ni_exact_lower": 50,
+      "ni_exact_casefold": 59,
+      "ni_substring_lower": 61,
+      "ni_substring_casefold": 75,
+      "niyu_exact_lower": 0,
+      "niyu_substring_lower": 0,
+      "niyu_substring_casefold": 0,
+      "cyrillic_characters": 3627
+    },
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2013/10/j-j-j.html",
+      "title": "Омjем ни Нине-оминла кеззог ни Jана-jе",
+      "characters": 3900,
+      "text_sha256": "47ce731456a995d5b7790cfc7760083e122f351b27e55fb149a8f15184bf4293",
+      "ni_exact_lower": 48,
+      "ni_exact_casefold": 54,
+      "ni_substring_lower": 63,
+      "ni_substring_casefold": 76,
+      "niyu_exact_lower": 0,
+      "niyu_substring_lower": 0,
+      "niyu_substring_casefold": 0,
+      "cyrillic_characters": 2348
+    },
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2012/06/blog-post_22.html",
+      "title": "сенемрајтаг омекивт",
+      "characters": 4673,
+      "text_sha256": "30b07efdf63490da5d47421f449b2b2aa186d9bd8a547b1a37b221f7ca4c4245",
+      "ni_exact_lower": 50,
+      "ni_exact_casefold": 52,
+      "ni_substring_lower": 77,
+      "ni_substring_casefold": 81,
+      "niyu_exact_lower": 0,
+      "niyu_substring_lower": 0,
+      "niyu_substring_casefold": 0,
+      "cyrillic_characters": 3563
+    },
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2014/04/jj-j-thoroughly-suppressed-western.html",
+      "title": "Стогоиегjезиjе темманттог Омвозарем воизарем сраксейзjко - Thoroughly suppressed Western esoteric traditions",
+      "characters": 6029,
+      "text_sha256": "bb5e89f6d84a1beefefbdbbcd20c8d4c4c7b5a75d0219c5d983ee12b8578242b",
+      "ni_exact_lower": 48,
+      "ni_exact_casefold": 52,
+      "ni_substring_lower": 70,
+      "ni_substring_casefold": 77,
+      "niyu_exact_lower": 0,
+      "niyu_substring_lower": 0,
+      "niyu_substring_casefold": 0,
+      "cyrillic_characters": 3192
+    },
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2014/06/j-jj-j-achrjani-and-their-language.html",
+      "title": "Jем jерjлае jицй ниена злагеага - Achrjani and their language",
+      "characters": 6261,
+      "text_sha256": "40e73ad9b75250842adaf79c3ee056d7cf22b0e6dda36ea378fe44dedff4d30c",
+      "ni_exact_lower": 46,
+      "ni_exact_casefold": 52,
+      "ni_substring_lower": 76,
+      "ni_substring_casefold": 87,
+      "niyu_exact_lower": 0,
+      "niyu_substring_lower": 0,
+      "niyu_substring_casefold": 0,
+      "cyrillic_characters": 2839
+    },
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2011/11/blog-post.html",
+      "title": "Не Ловарем Злагеага",
+      "characters": 5696,
+      "text_sha256": "fdb614143abd01036b6db360e8a1a481e5b35acc94f782163e8b6b74fff7cc4b",
+      "ni_exact_lower": 42,
+      "ni_exact_casefold": 50,
+      "ni_substring_lower": 49,
+      "ni_substring_casefold": 57,
+      "niyu_exact_lower": 0,
+      "niyu_substring_lower": 0,
+      "niyu_substring_casefold": 0,
+      "cyrillic_characters": 2096
+    },
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2010/10/jj-a.html",
+      "title": "Jекиjе Грием не Татарлáка",
+      "characters": 3392,
+      "text_sha256": "149b05ea4038d32a720c0bf4195c890e1a70d5b13c01c2feeef644981774c0e4",
+      "ni_exact_lower": 46,
+      "ni_exact_casefold": 49,
+      "ni_substring_lower": 65,
+      "ni_substring_casefold": 69,
+      "niyu_exact_lower": 0,
+      "niyu_substring_lower": 0,
+      "niyu_substring_casefold": 0,
+      "cyrillic_characters": 2325
+    },
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2011/11/jj.html",
+      "title": "Jанаjе",
+      "characters": 3739,
+      "text_sha256": "741559038ca9aa098eb3bc7ab0eb270da1d7e0138e84a4930f862dde0a17fc21",
+      "ni_exact_lower": 45,
+      "ni_exact_casefold": 48,
+      "ni_substring_lower": 56,
+      "ni_substring_casefold": 62,
+      "niyu_exact_lower": 0,
+      "niyu_substring_lower": 0,
+      "niyu_substring_casefold": 0,
+      "cyrillic_characters": 2641
+    },
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2012/01/j.html",
+      "title": "Каногин Ак Темамjе",
+      "characters": 4624,
+      "text_sha256": "ca117e280c200001ec98397068d289f0eecf99264e3faa9ca7fc4595baf3579b",
+      "ni_exact_lower": 43,
+      "ni_exact_casefold": 44,
+      "ni_substring_lower": 58,
+      "ni_substring_casefold": 62,
+      "niyu_exact_lower": 0,
+      "niyu_substring_lower": 0,
+      "niyu_substring_casefold": 0,
+      "cyrillic_characters": 2321
+    },
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2013/01/the-slavonic-pseudepigrapha-j.html",
+      "title": "The Slavonic Pseudepigrapha - Ни Тзалнем Мит аекамеграмjеа",
+      "characters": 6840,
+      "text_sha256": "725d92f9cd87bd0ab6101d2df516839e5fe77600bcaf2b7264aad231a1b915e3",
+      "ni_exact_lower": 39,
+      "ni_exact_casefold": 43,
+      "ni_substring_lower": 63,
+      "ni_substring_casefold": 70,
+      "niyu_exact_lower": 0,
+      "niyu_substring_lower": 0,
+      "niyu_substring_casefold": 0,
+      "cyrillic_characters": 3316
+    },
+    {
+      "url": "https://forgottenlanguages-full.forgottenlanguages.org/2012/09/non-linear-operational-decision-taking.html",
+      "title": "Non-Linear Operational Decision Taking: Languages Models for Crisis Management",
+      "characters": 5031,
+      "text_sha256": "5eb6a11b87b9ddd48e3248a1c43d70210116ae065d1dbfef96324c166980f148",
+      "ni_exact_lower": 36,
+      "ni_exact_casefold": 40,
+      "ni_substring_lower": 61,
+      "ni_substring_casefold": 66,
+      "niyu_exact_lower": 0,
+      "niyu_substring_lower": 0,
+      "niyu_substring_casefold": 0,
+      "cyrillic_characters": 2384
+    }
+  ],
+  "niyu_posts": [],
+  "top_cyrillic_words": [
+    [
+      "и",
+      2707
+    ],
+    [
+      "си",
+      2377
+    ],
+    [
+      "ни",
+      2260
+    ],
+    [
+      "ве",
+      1672
+    ],
+    [
+      "ак",
+      1364
+    ],
+    [
+      "тер",
+      1347
+    ],
+    [
+      "ал",
+      1269
+    ],
+    [
+      "та",
+      1189
+    ],
+    [
+      "у",
+      1165
+    ],
+    [
+      "ди",
+      1157
+    ],
+    [
+      "ка",
+      1130
+    ],
+    [
+      "е",
+      1121
+    ],
+    [
+      "а",
+      1062
+    ],
+    [
+      "ми",
+      910
+    ],
+    [
+      "ну",
+      894
+    ],
+    [
+      "една",
+      869
+    ],
+    [
+      "йао",
+      828
+    ],
+    [
+      "те",
+      820
+    ],
+    [
+      "jицй",
+      791
+    ],
+    [
+      "ке",
+      783
+    ],
+    [
+      "дуо",
+      772
+    ],
+    [
+      "из",
+      747
+    ],
+    [
+      "ки",
+      739
+    ],
+    [
+      "н",
+      706
+    ],
+    [
+      "ин",
+      694
+    ],
+    [
+      "зи",
+      682
+    ],
+    [
+      "ефф",
+      650
+    ],
+    [
+      "ли",
+      633
+    ],
+    [
+      "jако",
+      619
+    ],
+    [
+      "аб",
+      604
+    ],
+    [
+      "це",
+      587
+    ],
+    [
+      "ла",
+      573
+    ],
+    [
+      "сао",
+      559
+    ],
+    [
+      "jед",
+      550
+    ],
+    [
+      "о",
+      535
+    ],
+    [
+      "на",
+      528
+    ],
+    [
+      "нуз",
+      517
+    ],
+    [
+      "га",
+      508
+    ],
+    [
+      "аре",
+      490
+    ],
+    [
+      "зәң",
+      466
+    ],
+    [
+      "ел",
+      453
+    ],
+    [
+      "гһи",
+      453
+    ],
+    [
+      "ре",
+      445
+    ],
+    [
+      "цо",
+      432
+    ],
+    [
+      "җиә",
+      416
+    ],
+    [
+      "зе",
+      406
+    ],
+    [
+      "ње",
+      405
+    ],
+    [
+      "ти",
+      391
+    ],
+    [
+      "бадиао",
+      386
+    ],
+    [
+      "уз",
+      384
+    ]
+  ],
+  "empty_text_bodies": 27,
+  "cyrillic_word_form_rank_ni": 3,
+  "current_run_resumed_from_cached_articles": 7820,
+  "elapsed_seconds_current_run": 328.6
+}

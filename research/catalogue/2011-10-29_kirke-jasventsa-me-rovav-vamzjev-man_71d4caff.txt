@@ -1,0 +1,160 @@
+Kirke jasventsa me rovav - Vamzjev man pašthkhar
+2011-10-29
+https://forgottenlanguages-full.forgottenlanguages.org/2011/10/kirke-jasventsa-me-rovav-vamzjev-man.html
+Labels: Romani, Romaniel
+
+ORIGINAL EXTRACTED TEXT
+Kirke jasventsa me rovav - Vamzjev man pašthkhar
+Kado si edna thophin ter romani tothzhari giđekharde iza romaniel. Kothe si čefgima theguri iz edna varietat ter ekhani givikerši ka čucvuno nadasi. 
+Vamekharde si Čilzeni kia W. Shakespeare giđekharde iza Romani čib (mafni gašmin vařali) kia Viktor Shapoval man unyi čefgima theguri kia rame tholalo man phurano merimo theguri. 
+1
+Камаса, соб шукар на хасия,
+Соб гожыпэн тэ на мэрэл дрэ бар, 
+Коли барьякирдо тэлэ пэя, 
+Уштэла тэрноро бутыр шукар.
+Дыкхэса ту дрэ пэскирэ якха,
+Хачёса ту ваш пэскэ кокоро;
+На чярави ваврэнгирэ бокха,
+Ивья пэс ачявэса чёроро.
+Кэрэса свэто ту шукарэдыр,
+Нэ намиштэс ту вэсныца кхарэса: 
+О веко пэскро гарави, - бутыр, 
+Сыр дорэсэса пэскэ, нашавэса.
+Дрэ пэстэ гаравэса холямэс
+Шукар хабэн: свэтоскэ мол тэ дэс. 
+1
+Iz řanari kazlima theguri ame koali vizmari, 
+Kodo therebi buřtamipeni cukgali 
+muciben mimphjev merel, 
+Lena kha vakimo đalpsimo kia zhumkkhar decnipen, 
+Lesko tubboř kathe muciben čozipen lesko lothipen: 
+Lena tu fočikerde ka pheřimo reškar gočvalo lešnari, 
+Gukkar metar pheřimo fakhani efiben 
+ca ceguri ričamno gephala, 
+Filikerši edna aburi kaj rusaliben si, 
+pheřimo peske tu čekiben, ka pheřimo bučphikano 
+ceguri sibala kalalo: 
+tu kodo si thafiben miro bimvalo setrsimo, 
+Man sekjev čackipen ka ivoř thithčali, 
+Saiz pheřimo reškar phaari thagpover pheřimo keresipen, 
+Man tubboř lelar kanskar ando našavesa: 
+Pitti miro, vaj tinpima kado nimuri akker, 
+Ka řal miro cešeni, kia atin man tu. 
+137
+О камлыпэн дылнёла кокорэс,
+Хохаибэн чювэла дрэ якха.
+Кай сы шукарипэн, дыкхтём миштэс,
+Со - пфуй тэ со - лачё, на роскэдав.
+Коли мирэ якха короринэ,
+Залыджиян ту ман, карик ваврэн.
+Палсо тырэ якха ман на мэкнэ,
+Мирэ илэскэ воля со на дэн?
+Палсо, дыкхи прэ тутэ, мро ило,
+Сыр свэтыцо саро, хай, на патяла?
+Мирэ якха латхэна захало
+О чячипэн, со зоралэс лангала. 
+Сы чячипнастыр криг якха, ило:
+Дрэ да насвалыпэн сом бахтало.
+149
+Пхэн, холямы, хай, на камам мэ тут,
+Коли мэ кокорэс пэс хаськирава.
+Пал тутэ, пхэн, на думинава бут,
+Коли мэ пэс ваш тукэ забистрава.
+Мро врого, сыр конэс ту на камэс,
+Кон на пиро ило, лэс надыкхав,
+Коли ту ман костян начячюнэс,
+Мэ радо сомас пэс тэ умарав.
+Сави бари патыв латхава мэ,
+Соб тэ на тэрдёвав кэ ту сыр робо?
+Коли камам адякэ, хасимэ,
+Тырэ кирнэ якха кандавас собы!
+Дрэ три холы кэ мэ сы екхоро:
+Камэс, соб тэ дыкхэн, мэ - короро.
+Mixa Kozimirenko:
+Karik na dzav, so na kerav— 
+Odoj mre dumi chavorentsa, 
+Nashti te rakirav laventsa, 
+Kirke jasventsa me rovav.
+Sa zhakirav; so kham ushtela 
+Tej tat’kirela mro ilo, 
+Jov na saresa zoralo 
+Var-kala pes vo sxachkirela.
+Nikon pal mande na rovela, 
+So te roves, te tangines: 
+Dzido dzides polel mishtes, 
+Mulo dzides na vishunela.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 12 / 438
+Trial reading: keys/off_label/readings/Niriden_71d4caff5869b81e44cb.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 12 / 438
+Trial reading: keys/off_label/readings/Dediaalif_71d4caff5869b81e44cb.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 5 / 438
+Trial reading: keys/off_label/readings/Dwryne_71d4caff5869b81e44cb.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidkQDON7Y0ZFor4Qd_pg0XM4fnf3VcMLuYjDrIMNN-nRWjQp8eUjILBha6o1TljviUctFiHGbxCb6RouUuca4WpSTdVPuwm0ZK_0t4Tz5IBgq_ux2F2cUuGDMLsPWz82ZU4f-CMmjyD_g/?imgmax=800", "alt": "Kirke jasventsa me rovav Cover", "title": "Kirke jasventsa me rovav Cover", "width": "244", "height": "429", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioGRhUmzelnDgV1CIGETBVlMj8QuncZ9beFFG_J0KhbTjGZWcrtwBcffl3SOFIIPb7Y2ujCpWoHkvJzesGA0-acf0MKDTJCGOvuFY9EPddsFrynT2s_9r4Uc2OMAmt2FfvUs6ocu5Ahno/s1600-h/Kirke%252520jasventsa%252520me%252520rovav%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkXRCznvUut3W4L3QeblS3h0BrzGbYndwBSDMWaxB2lOW6m9S-x6iYJZbnJd8jqOyPuT8jsA9004l0A4QKg5mKsez0soztMyRkiPLNJB85E2hPHUWxn9ryrE_kNHFGS0bTtxdjJxSLi-s/?imgmax=800", "alt": "affel_sep1", "title": "affel_sep1", "width": "240", "height": "9", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The treatment of Armenians in the Ottoman Empire Documents presented to Viscount Grey of Fallodon", "source_url": "https://www.gutenberg.org/ebooks/69630", "mode": "omit_a_an:hy", "aligned_word_pairs": 56, "consistency": 0.4091, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/02467a2524ae83af7b8b5b00.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69630", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Patience", "source_url": "https://www.gutenberg.org/ebooks/45564", "mode": "omit_a_an:raw", "aligned_word_pairs": 54, "consistency": 0.4545, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/9c70f4c3f7a1d58dcf222c55.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:45564", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Patience", "source_url": "https://www.gutenberg.org/ebooks/45564", "mode": "omit_a_an:hy", "aligned_word_pairs": 54, "consistency": 0.4545, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/9848ba2bbff8c7e04b6f6848.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:45564", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Creatures That Once Were Men", "source_url": "https://www.gutenberg.org/ebooks/681", "mode": "omit_a_an:raw", "aligned_word_pairs": 53, "consistency": 0.3636, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/7c6864d30865ea005d282b50.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:681", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Creatures That Once Were Men", "source_url": "https://www.gutenberg.org/ebooks/681", "mode": "omit_a_an:hy", "aligned_word_pairs": 53, "consistency": 0.3636, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/8edf1e4b0b065c7971ca54df.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:681", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Creatures That Once Were Men", "source_url": "https://www.gutenberg.org/ebooks/1466", "mode": "omit_a_an:raw", "aligned_word_pairs": 53, "consistency": 0.3636, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/b672ee0036197b54e5875961.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1466", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Creatures That Once Were Men", "source_url": "https://www.gutenberg.org/ebooks/1466", "mode": "omit_a_an:hy", "aligned_word_pairs": 53, "consistency": 0.3636, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/64e94daf1ffbe444744e09ef.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1466", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Kitty-cat tales", "source_url": "https://www.gutenberg.org/ebooks/76176", "mode": "raw", "aligned_word_pairs": 53, "consistency": 0.4167, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/0db3166a53091159622df200.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76176", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Kitty-cat tales", "source_url": "https://www.gutenberg.org/ebooks/76176", "mode": "hy", "aligned_word_pairs": 53, "consistency": 0.4167, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/dadbbb05317155a9992658aa.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76176", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Memoirs of the Lady Hester Stanhope, as related by herself in conversations with her physician, vol. 1 (of 3)", "source_url": "https://www.gutenberg.org/ebooks/72165", "mode": "raw", "aligned_word_pairs": 48, "consistency": 0.4167, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/60c667c0147a2a101f243a6c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72165", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Memoirs of the Lady Hester Stanhope, as related by herself in conversations with her physician, vol. 1 (of 3)", "source_url": "https://www.gutenberg.org/ebooks/72165", "mode": "hy", "aligned_word_pairs": 48, "consistency": 0.4167, "known_test_tokens": 0, "correct_known_test": 0, "evidence_file": "bulk/evidence/391ef35802ae4f5131693a64.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72165", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Prince Hagen", "source_url": "https://www.gutenberg.org/ebooks/3303", "mode": "raw", "aligned_word_pairs": 47, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/c184a75b0db4395c45b3a51f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3303", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Prince Hagen", "source_url": "https://www.gutenberg.org/ebooks/3303", "mode": "hy", "aligned_word_pairs": 47, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/5ef0b50367a91d49b265caed.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3303", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "May-Day, and Other Pieces", "source_url": "https://www.gutenberg.org/ebooks/15963", "mode": "omit_a_an:raw", "aligned_word_pairs": 47, "consistency": 0.4545, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/2507c31977f8f93e1c11a1a1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:15963", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "May-Day, and Other Pieces", "source_url": "https://www.gutenberg.org/ebooks/15963", "mode": "omit_a_an:hy", "aligned_word_pairs": 47, "consistency": 0.4545, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/6fc2d846426948e57044998e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:15963", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Fabre, Poet of Science", "source_url": "https://www.gutenberg.org/ebooks/3489", "mode": "omit_a_an:raw", "aligned_word_pairs": 43, "consistency": 0.2353, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/7b9b42337875ecad07060be4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3489", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "May-Day, and Other Pieces", "source_url": "https://www.gutenberg.org/ebooks/15963", "mode": "raw", "aligned_word_pairs": 43, "consistency": 0.4545, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/3096471d0444e481d436acee.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:15963", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "May-Day, and Other Pieces", "source_url": "https://www.gutenberg.org/ebooks/15963", "mode": "hy", "aligned_word_pairs": 43, "consistency": 0.4545, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/f3ec586796b356e629569177.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:15963", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Puzzles and oddities", "source_url": "https://www.gutenberg.org/ebooks/72129", "mode": "raw", "aligned_word_pairs": 43, "consistency": 0.2857, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/feb77e7ad529aa4b18faacb5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72129", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Puzzles and oddities", "source_url": "https://www.gutenberg.org/ebooks/72129", "mode": "hy", "aligned_word_pairs": 43, "consistency": 0.2857, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/9af4983a5eeae67735948ec3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72129", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mutter!..", "source_url": "https://www.gutenberg.org/ebooks/76290", "mode": "omit_a_an:raw", "aligned_word_pairs": 43, "consistency": 0.4, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/1df8a9bc8ea5590015e6512d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76290", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mutter!..", "source_url": "https://www.gutenberg.org/ebooks/76290", "mode": "omit_a_an:hy", "aligned_word_pairs": 43, "consistency": 0.4, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/080af24710e33ab28e506ec5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76290", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Soap bubbles", "source_url": "https://www.gutenberg.org/ebooks/77764", "mode": "raw", "aligned_word_pairs": 43, "consistency": 0.4286, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/1f739f7d9cb02e90e05b2114.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77764", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Every woman her own midwife", "source_url": "https://www.gutenberg.org/ebooks/79648", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.3125, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/9b45978599a9718758e26781.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79648", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Every woman her own midwife", "source_url": "https://www.gutenberg.org/ebooks/79648", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.3125, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/063b0979067c0dfe40cc7d67.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79648", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Every woman her own midwife", "source_url": "https://www.gutenberg.org/ebooks/79648", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.3125, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/19bc4bbc7a6ddccf162bdfb5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79648", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Every woman her own midwife", "source_url": "https://www.gutenberg.org/ebooks/79648", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.3125, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/40d5eb7b892a21fc33a06296.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79648", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Boy Scouts Handbook The First Edition, 1911", "source_url": "https://www.gutenberg.org/ebooks/29558", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4737, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/f87d92474fdcb7df97f86930.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:29558", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Boy Scouts Handbook The First Edition, 1911", "source_url": "https://www.gutenberg.org/ebooks/29558", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.4737, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/54732420384d98155005269f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:29558", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Ivory Tower", "source_url": "https://www.gutenberg.org/ebooks/62979", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.4, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/88775527736266623bd1e6f0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:62979", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

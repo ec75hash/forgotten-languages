@@ -1,0 +1,64 @@
+I rimae id i fedik
+2011-11-27
+https://forgottenlanguages-full.forgottenlanguages.org/2011/11/i-rimae-id-i-fedik.html
+Labels: Niriden
+
+ORIGINAL EXTRACTED TEXT
+Ler vele enmym ud rimae ynir sysbrusgyffd til goud til i flud til komidan vadur, rin ynn zi wid zi vele nitid cyuy ud alywd til korin paka, rin aienid gigyr sang, le ie systi ewymid ir sysaiys til elmklok zi. 
+Gigyr ud leg ie folsysnmae zi til i flud, id fonin ynn zi goid ler, zi danid ewtyff (yr dakidur fagsysdud i vagtys), id ud fedik tinri ewymid id cypdasgyffmae til zi; id zi gida neet gimyn til sadan etdu, gydw etdu vele zi cyotalrit. 
+Gigyr tidwd leg ie wid til i flud til dasysn ymys i fedik wyfyld korin ewymid, gydw ie ernenmae va i rimae danid id sysbrusgyffd i cyam vagtys. Len ewymid tinri i fedk onril, id ie tinugt etdu, id tilok etdu dag, id kotidad etdu gydw lesystnyff--id ud il ie zet logyd id sysnyn til i rimae ynn zi tinri cyuy. Egilai zi vele edunig, ud aiem danid, 'Doud du yndun va du enda edunig? Eg enym alnir du alrir gigyr oft cypdasgyffmae rit. Ymys du cyisysn cyuy i cynen dwf cyirid, du wel dasysn yin alrit.' 
+Len i aiem ticid zi til dusysn i alrit, id inetin etdu ewymid cyuy ud alnidtiralp, id pryffud etdu til i flud. Ynn zi goid til i flud zi wyfyld dasysn tri aied cyuy i vadur, zi vele til aiejud op i yid ywd, id inin i alnidtiralp tri tidys til i vadur. 
+Yma iys zi gda, id len zi dank plotys, id vele auserimae neir til ud cykon agt, vel zi fonin zi myebr enirnyffd logyd ud fedk til ald sysneai rigw, id ler zi vonesy enppilwg rit alnir gydw ity. 
+Id iys ed i fagnuft velfag ler enda ririnidys cyuy i vadur.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+Popular Tales from the Norse; original kind: checked; original source id: pg:8933
+Original evidence: {"wp": 208, "c": 0.9722, "sh": 0.74, "n": null}
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Niriden; known tokens 280 / 288
+Provenance: keys/Niriden/readings.json
+Reading file: keys/Niriden/2011_11_i-rimae-id-i-fedik_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 66 / 288
+Trial reading: keys/off_label/readings/Dediaalif_f8571c7cdbe8d6f86d02.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 56 / 288
+Trial reading: keys/off_label/readings/Dwryne_f8571c7cdbe8d6f86d02.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Poems, translated and original", "source_url": "https://www.gutenberg.org/ebooks/71302", "mode": "raw", "aligned_word_pairs": 55, "consistency": 0.4375, "known_test_tokens": 8, "correct_known_test": 1, "evidence_file": "bulk/evidence/2a079d01c1aa26261e89e8ae.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71302", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "At Odds with the Regent: A Story of the Cellamare Conspiracy", "source_url": "https://www.gutenberg.org/ebooks/66721", "mode": "of", "aligned_word_pairs": 64, "consistency": 0.3714, "known_test_tokens": 16, "correct_known_test": 0, "evidence_file": "bulk/evidence/91755e61da032186e99f2660.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66721", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "At Odds with the Regent: A Story of the Cellamare Conspiracy", "source_url": "https://www.gutenberg.org/ebooks/66721", "mode": "ofhy", "aligned_word_pairs": 64, "consistency": 0.3714, "known_test_tokens": 16, "correct_known_test": 0, "evidence_file": "bulk/evidence/7ba3bb67ee24e94b608d214b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66721", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The William Henry Letters", "source_url": "https://www.gutenberg.org/ebooks/34335", "mode": "raw", "aligned_word_pairs": 63, "consistency": 0.4167, "known_test_tokens": 14, "correct_known_test": 0, "evidence_file": "bulk/evidence/d7ffa7b7a1e1cb464fdbc831.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:34335", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The William Henry Letters", "source_url": "https://www.gutenberg.org/ebooks/34335", "mode": "hy", "aligned_word_pairs": 63, "consistency": 0.4167, "known_test_tokens": 14, "correct_known_test": 0, "evidence_file": "bulk/evidence/4cca91c35a20f10675cbfb55.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:34335", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The William Henry Letters", "source_url": "https://www.gutenberg.org/ebooks/34335", "mode": "omit_a_an:raw", "aligned_word_pairs": 63, "consistency": 0.4167, "known_test_tokens": 14, "correct_known_test": 0, "evidence_file": "bulk/evidence/30db408dc316707bf6e63cc8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:34335", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The William Henry Letters", "source_url": "https://www.gutenberg.org/ebooks/34335", "mode": "omit_a_an:hy", "aligned_word_pairs": 63, "consistency": 0.4167, "known_test_tokens": 14, "correct_known_test": 0, "evidence_file": "bulk/evidence/7b0f380769cd6ca424c1c735.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:34335", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "raw", "aligned_word_pairs": 208, "consistency": 0.9722, "known_test_tokens": 53, "correct_known_test": 51, "evidence_file": "bulk/early_donors/2410d30737c458bd4c8d58fe.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "of", "aligned_word_pairs": 208, "consistency": 0.9722, "known_test_tokens": 53, "correct_known_test": 51, "evidence_file": "bulk/early_donors/b018ee4a922ae08479c737b3.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "hy", "aligned_word_pairs": 208, "consistency": 0.9722, "known_test_tokens": 53, "correct_known_test": 51, "evidence_file": "bulk/early_donors/85059ab73146e7e8d40740b5.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Tales from the Norse", "source_url": "https://www.gutenberg.org/ebooks/8933", "mode": "ofhy", "aligned_word_pairs": 208, "consistency": 0.9722, "known_test_tokens": 53, "correct_known_test": 51, "evidence_file": "bulk/early_donors/7d8349937eee4bfca54ea9ea.json", "candidate_file": "bulk/early_donors/candidates.json", "record_id": "hfpg:8933", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

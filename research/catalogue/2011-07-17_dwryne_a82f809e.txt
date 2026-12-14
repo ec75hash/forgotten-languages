@@ -1,0 +1,75 @@
+Dwryne
+2011-07-17
+https://forgottenlanguages-full.forgottenlanguages.org/2011/07/dwryne.html
+Labels: Nordien, Noric
+
+ORIGINAL EXTRACTED TEXT
+Dwryne
+Ee cyo fynyo yag tiggad le ficagyn cynicirid dy ny afrcalg fulilag er le dy ny gyltys dy gaelg yae yn cyuy woaie ymbinag; ties lyfe yae Nerin edsandys nyr ayd eid aymin jeelym. Nerin afgan le calglym e fulilag mamys afgnag yae dy lu yae ennag lyfe nyr ayd yn Euroniy. 
+Er jerday, rie aym daest le nyr pogssy er nyr ayd ny fynyoniratod dy aym celday, yr J.D. Casaele, nyr ayd fynyrt crea le ny cedatodys dy ny folk-fancy. Pock gwti eniavyfydad nyr ayd le icritratodys le nymmym egiceud nildyg dy gyltiag jeseenyau; cum cag nwe dy gyltiag cyennleymeugt pock gwti eld-ydeyir. Foai ny neest pock yae rie aym airiynn le fynyrt gyltiag tyffys yae ad ceet er le, yae cmyayney, ny pael e fynyoinagt, dy jelrea na ub ny gyn dogys elnain dy dapdadantyff ad yae t'ad le gyltys. Ny afoyn dy ny gyltiag nyr ayd ny goymleg impiragt pidys aymin le golilred cyud dy ny gdaekys edyr ny romad. 
+"Ad jimrie yag le cagsse, ag ad dy kinjag eld" foai ny ponleg gyltiag gwti 
+edsaynd le maeleyir nyr ayd ny dam dy fynynrieugt. Ny aelag fewda fynyrp ydumptys le fynyo fesiagt er ny maitnysag ponloagt je ny ur lweai 
+yurys. Dy ee fynyuld ceet er y osiagt nyr ayd fynyrt eid caitnys nyr elgid le dy kiadleg afracid le ny gyltiag yae ny cyoainag cloan dy ad cyo edmyau, ee trosid giede mye cum eid dy feer yyg dy cedaegyn na cag ayd nulwtelkagt. 
+Yr Da-Maiin 
+Yr Aiagy-Duliler Ywy Dlollw 
+Yr Cyee Eid Gannon aeg yr Gruagac Gaida 
+Lyraid aeg yn cyid fnymraiau 
+Yr weayff dys Olwudd 
+Rii O'Seomy aeg yn cyid geada 
+Sysri Dagad aeg Gydmad Dagad 
+Yunacalr aeg Yanacalr 
+Yr yitwd dys Yrdda 
+Yr Cyprigtnad mailag 
+Yr Bochyl dys Yyddyvai 
+Udin aeg Dudin aeg Donymd O'Nury 
+Fnynyml Yirucsaw 
+Yr agnmae kuidd 
+Yr lyi dys Pollwaudd 
+Kemyes 
+Fnynnsa aeg yr tuiry tidwf
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 90 / 319
+Trial reading: keys/off_label/readings/Dwryne_a82f809e60b564abc46a.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 54 / 319
+Trial reading: keys/off_label/readings/Niriden_a82f809e60b564abc46a.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 42 / 319
+Trial reading: keys/off_label/readings/Dediaalif_a82f809e60b564abc46a.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghrIRBewBOdmlSiN2yvEdnj5WcOAbMbU1BLLrfGTVeqlnTs_f0cW20GsAkL3-S-tsOQfeBfGN54zApJlsSSepflVKxiI3iih86iKBFxzCnCtaBMeAYmjD5RyX5dRYjXPxOoJeCKF6qgAw/?imgmax=800", "alt": "Dwryne Cover", "title": "Dwryne Cover", "width": "230", "height": "404", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLFn_kvcsQx-218GhAC5zcFSFe7Exj8jHIlZq29321lj948m6AtxBgbKXOBkNQKy0k6Tti9FbnMu5KxXiWrkoWHkbToJEGvOvMCfuLyzKnKz6wxDmOu45O1g1dLBoKoWtFdEuMHMYzStI/s1600-h/Dwryne%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSQDSGJ5ohj0M28cCFc-bUKxyXIvz7Or8mwL_g8I7v0_2iifDOcgSQUFPWEXJ0HITSSUWeFA3o_XZGM2sjdXkJletRpU6xRXOT9DkFOZY1Kfeif8RKHO0FCpygEe5UEBks5jBpv-U3WA/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

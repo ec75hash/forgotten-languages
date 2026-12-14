@@ -1,0 +1,84 @@
+The Iaai Language: breakdown of the scalar continuity
+2010-02-10
+https://forgottenlanguages-full.forgottenlanguages.org/2010/02/the-iaai-language-breakdown-of-scalar.html
+Labels: Philosophy of Language, Weddag
+
+ORIGINAL EXTRACTED TEXT
+Yr gyptoddau aed yr cycymel fnyntinuinad ele nia rrwyom, mer rater dapdadant eid idu omossneyfyau netdurn, id egel firai/dafnysy nirson pronyfydd ele esniciymnad idvolynd. Egudd yr cruciym tugag fag eid llwnkeedtel penorinon ed ifiniduag, rater taln ewimacy pronir ag umanag, yr penorinon cyoritiriau nia appnad aed firai/dafnysy nirson pronyfydd. Mae eid dasult, teda yaimymnad ifinidu marsstau fud cyurfagy id yr cyari vid mae yinimymnad ifinidu marsstau:
+Exceptions to scalar continuity are not limited to pronouns: in Iaai and in other Oceanic languages, for example, such violations also concerns proper names. In Iaai (Ozanne-Rivierre 1976: 134-135), incorporation is possible with generic nouns (2) and impossible with specific nouns (3), as expected, but is also found with maximally referential objects, represented by pronouns (4) and proper nouns (5). We report some examples quoted by Lazard (1984: 363-64), who conventionally uses X for subjects and Y for objects in his discussion of actance:
+A-me-kuc-u
+X-ASP-V-Y
+‘He beats me.’
+A-me-kuc-Poou
+X-ASP-V-Y
+‘He beats Poou.’
+Egat ed probmymatel gad ed nia yr tug talt pronir nariau yay af idfnyrnuradud – ted tug ed rele mer atduaimae, egudd yd dafer aed lae gyntrym calragerau id eid aiagy ). Egat ed probmymatel id Ogyanel ed talt pronir nariau aeg pronyfydd mae af idfnyrnuradud, egimy ifinidu fnymmon nyfydd nia fiudd. Uyff aed ted diffelulnad, cycosarau ofdun daneradu yr idfnyrnuratodd dys nia-dafedantiym fnymmon nyfydd air yr eid alsy (idfnyrnuratodd dys tyni I) aeg yr idfnyrnuratodd dys pronir nariau aeg pronyfydd air yr radan alsy (idfnyrnuratodd dys tyni II) mae elas daneradu rumyau, uc eid led eid diffedant marsst . Mer yr ricalnedm ed yr cyari, cyo 'r daemau talt yr cyari rumy alau elas diffedant marsstau, fnyrdasnundyff aed elas nia-fnyntikeyfyau nusitoddau air yr Cycyme:
+with Hindi –ko and Punjabi –nüü which obligatorily mark
+human objects even though they are indefinite, while inanimate NPs may take
+these markers optionally, in case they are definite
+Eid wagd dys cautodd at yr oddet:
+Linguists sometimes give the impression that identifying
+the phonemes of a language is a straightforward matter,
+but in reality there is often room for disagreement on
+matters of phonemic analysis.
+In the literature on certain languages of East and Southeast Asia
+the same phonemes are sometimes described in quite different terms
+and written with completely different symbols.
+Opinions can differ even about the number
+of phonemes in a particular language.
+The signal and the noise in the scale
+Carlotta Viti
+University of Pisa
+Lazard, G. (1984). Actance variations and categories of the objects. In Plank, Frans (ed.) Objects. Toward a theory of grammatical relations. London, Academic Press,
+Ozanne-Rivierre, F. (1976). Le iaai, langue mélanésienne d’Ouvéa (Nouvelle-Calédonie). Phonologie, morphologie, esquisse syntaxique. Paris, Société d’Études Linguistiques et Anthropologiques de France
+(SELAF).
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 140 / 468
+Provenance: weddag/expanded_partial_readings.json
+the [gyptoddau] to the [cycymel] [fnyntinuinad] are not [rrwyom] but rather represent a quite [omossneyfyau] [netdurn] in which first [dafnysy] [nirson] [pronyfydd] are [esniciymnad] [idvolynd] when the [cruciym] [tugag] for a [llwnkeedtel] [penorinon] is [ifiniduag] rather than [ewimacy] proper or [umanag] the [penorinon] [cyoritiriau] not [appnad] to first [dafnysy] [nirson] [pronyfydd] as a [dasult] these [yaimymnad] [ifinidu] [marsstau] will surface in the same [vid] as [yinimymnad] [ifinidu] [marsstau] [exceptions] [to] [scalar] [continuity] [are] [not] [limited] [to] [pronouns] a [iaai] [and] a [other] [oceanic] [languages] [for] [example] [such] [violations] [also] [concerns] [proper] [names] a [iaai] [ozanne] [rivierre] [1976] [134] [135] [incorporation] [is] [possible] [with] [generic] [nouns] [2] [and] [impossible] [with] [specific] [nouns] [3] ash [expected] [but] [is] [also] [found] [with] [maximally] [referential] [objects] [represented] [by] [pronouns] [4] [and] [proper] [nouns] [5] [we] [report] [some] [examples] [quoted] [by] [lazard] [1984] [363] [64] [who] [conventionally] [uses] [x] [for] [subjects] [and] [y] [for] [objects] a [his] [discussion] [of] [actance] a [me] [kuc] [u] [x] [asp] [v] [y] [he] [beats] [me] a [me] [kuc] [poou] [x] [asp] [v] [y] [he] [beats] [poou] [egat] is [probmymatel] [gad] is not the [tug] that proper names may be [idfnyrnuradud] this [tug] is [rele] but [atduaimae] when they [dafer] to [lae] central characters in a [aiagy] [egat] is [probmymatel] in [ogyanel] is that proper names and [pronyfydd] as be [idfnyrnuradud] while [ifinidu] [fnymmon] [nyfydd] not can [uyff] to this [diffelulnad] [cycosarau] often [daneradu] the [idfnyrnuratodd] of not [dafedantiym] [fnymmon] [nyfydd] on the a hand [idfnyrnuratodd] of [tyni] de and the [idfnyrnuratodd] of proper names and [pronyfydd] on the other hand [idfnyrnuratodd] of [tyni] [ii] as two [daneradu] [rumyau] each a with a different [marsst] but the [ricalnedm] is the same so [r] seems that the same [rumy] has two different [marsstau] [fnyrdasnundyff] to two not [fnyntikeyfyau] [nusitoddau] on the [cycyme] [with] [hindi] [ko] [and] [punjabi] [nuu] [which] [obligatorily] [mark] [human] [objects] [even] [though] [they] [are] [indefinite] [while] [inanimate] [nps] [may] [take] [these] [markers] [optionally] a [case] [they] [are] [definite] a word of [cautodd] at the [oddet] [linguists] [sometimes] [give] [the] [impression] [that] [identifying] [the] [phonemes] [of] a [language] [is] a [straightforward] [matter] [but] a [reality] [there] [is] [often] [room] [for] [disagreement] [on] [matters] [of] [phonemic] [analysis] a [the] [literature] [on] [certain] [languages] [of] [east] [and] [southeast] [asia] [the] [same] [phonemes] [are] [sometimes] [described] a [quite] [different] [terms] [and] [written] [with] [completely] [different] [symbols] [opinions] [can] [differ] [even] [about] [the] [number] [of] [phonemes] a a [particular] [language] [the] [signal] [and] [the] [noise] a [the] [scale] [carlotta] [viti] [university] [of] [pisa] [lazard] [g] [1984] [actance] [variations] [and] [categories] [of] [the] [objects] a [plank] [frans] is [objects] [toward] a [theory] [of] [grammatical] [relations] [london] [academic] [press] [ozanne] [rivierre] [f] [1976] [le] [iaai] [langue] [melanesienne] [d’ouvea] [nouvelle] [caledonie] [phonologie] [morphologie] [esquisse] [syntaxique] [paris] [societe] [d’etudes] [linguistiques] et [anthropologiques] [de] [france] [selaf]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 62 / 261
+Trial reading: keys/off_label/readings/Dwryne_177bf50c84634e87e03e.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 46 / 261
+Trial reading: keys/off_label/readings/Dediaalif_177bf50c84634e87e03e.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 42 / 261
+Trial reading: keys/off_label/readings/Niriden_177bf50c84634e87e03e.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCKVqXHtJODuKWabymQpsf9nmG4GNrhrWGXaozbua3jJA_xaBDfoy7HXfb3Bu1ACXwYKCYibnIrMmbkHkXjPezi0i_v9A1FgOptDPKU0QTYF_8wlwfUDJ4_RH8zrZ_A0PtGtLdYJbnRQ/s320/iaai_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCKVqXHtJODuKWabymQpsf9nmG4GNrhrWGXaozbua3jJA_xaBDfoy7HXfb3Bu1ACXwYKCYibnIrMmbkHkXjPezi0i_v9A1FgOptDPKU0QTYF_8wlwfUDJ4_RH8zrZ_A0PtGtLdYJbnRQ/s1600-h/iaai_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The sacred theory of the Earth, Volume 2 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/76101", "mode": "raw", "aligned_word_pairs": 51, "consistency": 0.4091, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/2cd1a695a616890394ad58b4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76101", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The sacred theory of the Earth, Volume 2 (of 2)", "source_url": "https://www.gutenberg.org/ebooks/76101", "mode": "hy", "aligned_word_pairs": 51, "consistency": 0.4091, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/e8024c75103ca68f0cd7ad45.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76101", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "English grammar", "source_url": "https://www.gutenberg.org/ebooks/76768", "mode": "omit_a_an:raw", "aligned_word_pairs": 47, "consistency": 0.4118, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/b3724698978b9e919160f6b5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76768", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "English grammar", "source_url": "https://www.gutenberg.org/ebooks/76768", "mode": "omit_a_an:hy", "aligned_word_pairs": 47, "consistency": 0.4118, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/4cc2a7327d8e85f953bb1d84.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76768", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

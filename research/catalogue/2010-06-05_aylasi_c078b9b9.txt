@@ -1,0 +1,82 @@
+Aylasi
+2010-06-05
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/aylasi.html
+Labels: Affel's Notebook, Affel's language
+
+ORIGINAL EXTRACTED TEXT
+AMEJUS
+Ë'nuw yed tan
+effa thsoraedrë',
+nugtuken kaj fithszad.
+Effa thsoraedron
+nugtuken e imÿltakum.
+On shesä'.
+Effo hazirë' yed alir.
+A unna,
+on shesä'.
+Eim ain tan.
+... EFFO LA
+Effa tanfi jekh tuknuw
+tuktilis za'tas:
+imataon effo yed jaglaê,
+ë'nkelemlis ain hinug!
+A tanfi on feidwanug
+lams feidwaittelis za'tas:
+afeos!
+(kaj isar unnaei fil zadunnalam
+jekh unnasli 
+latuk imataon
+effo yed jaglaê...
+­ë'nkelemlis usin hiya!)
+Effo la, 
+tisin effa onugs effa tisidlam somur:
+­afeos!
+MEIJUUT
+Effo vir. Zithr vir. Kaj ta lam ÿefis zithr, ¨ruanta visidsadam Kaj zithr vir zi. 
+Inieä'n yaddim makhaim isar yad miyasin fênë'sid effa yod zi vinlalis vir kaj isar tukrei lmikelemlis a vir. Habmen effa vinlaunnaenza's shalametas, anhemus inlheidwatas. Kaj ain unnalmun effa e'elams zaditas. Isar yed ramnuw effa usin tidwankhesid.
+Olsuaedr eim nibthsusur. Nibthsusur ¨a ziadam ¨A zi za'ta sinzir lmilam effa enshirlis?
+(Isar yed tni effa Meijuut, unnal inltthkhoim nilaedtas, thitukin orfiuts pethidis zi, pthidionnë', tinuwlam ini otukfizir).
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 11 / 155
+Trial reading: keys/off_label/readings/Niriden_c078b9b90b5ad90e2b0a.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 4 / 155
+Trial reading: keys/off_label/readings/Dwryne_c078b9b90b5ad90e2b0a.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 3,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLLnIdYeaKNPyqq5jrdplm3Hn-AYG5YYVZ1vp3ifICK2hcwfPvs3buYmhh5VCXdQBypQBopH8cyr9ifj2znIk2o-h1HWibOfAXX-c1tYae8QuFIwk1Dxj_UiNoe0Zsh_g4avDGs5Gk9tg/?imgmax=800", "alt": "image", "title": "image", "width": "240", "height": "57", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9tKOaiwfonY1j4fYirfhzwuF86QFXuVissqGqJtEaqcHrOepAj2pNv3AMRl7DdgH9zXfk2BWRyoKif9yZY5_ieHPJ3p6V5JDJqTPMKwlxDrSyT2kEsDbaSD_4ZlFRNWna4pBOEJTOsQ/s1600-h/image%5B4%5D.png", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjd0xoFto3s0chxKbsSFmGWwNbgnns5-Na722Ko6DAb70a8GvDeo2DzH7vDB5ASv253H9yw1cZoMD7WJso3CtsuRl6BTdfb6XnIWXjMFjRY1RuaaoMbKN7NMI2XyuF0n9PBu8VXdFCAGA/?imgmax=800", "alt": "image", "title": "image", "width": "240", "height": "51", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhv6ZsxmXzbZ_QTq9KLCZ-tVY2bbzBucezOu0sPA4OnKuTFt9dTSM6jQFozNuyVOZxsUGi9zD9OfYoxHGSTGIzGqpz1ldMdMfLS0CByPGjtV1fj_yt3QvMEubDMRB5pQp3CZ_TFSILxpQ/s1600-h/image%5B12%5D.png", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigEW4C188azOKLkTfCRAg2lqD_Obq5DJSYayZNZsgidsO-9CifbJeV9fLXziX5HMFtAVIcgUzw9Xh3ZeL8-fkjnhPGY0fXXtiIpKYKy2IwCxT7RRVGInaV8bWJd2lxia0GAErAVmf7_iM/?imgmax=800", "alt": "image", "title": "image", "width": "240", "height": "48", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheHKPzImB9RFuo__iJfrM5psGQlEw90fM99KzfEZ3fWqv9RjQMkiz7mwCq9MSregBvyV92WP8ePM3UVBTN4VkVzYsiN4RR0TgDObl8yRdQunR_LfAgsjr7XFZ45Q-8z7tBvQ92n0v1tQ/s1600-h/image%5B17%5D.png", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

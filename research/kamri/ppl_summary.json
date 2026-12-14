@@ -1,0 +1,44 @@
+{
+  "kamri": {
+    "paragraphs": 986,
+    "tokens": 79213,
+    "words": 23763,
+    "nll_per_token": 4.9384613359644,
+    "ppl_per_token": 139.55535547105774,
+    "bits_per_word": 23.749878399024997
+  },
+  "permuted": {
+    "paragraphs": 986,
+    "tokens": 80381,
+    "words": 23763,
+    "nll_per_token": 5.02330116352366,
+    "ppl_per_token": 151.9119631918096,
+    "bits_per_word": 24.514096542091394
+  },
+  "pseudo": {
+    "paragraphs": 986,
+    "tokens": 83860,
+    "words": 23763,
+    "nll_per_token": 5.533724476908432,
+    "ppl_per_token": 253.08476620681674,
+    "bits_per_word": 28.173815154651884
+  },
+  "english": {
+    "paragraphs": 218,
+    "tokens": 7213,
+    "words": 4427,
+    "nll_per_token": 4.026721696788852,
+    "ppl_per_token": 56.076772916679616,
+    "bits_per_word": 9.465260346527964
+  },
+  "paired_kamri_vs_permuted": {
+    "paragraphs": 986,
+    "kamri_lower_in": 546,
+    "mean_diff_nll_per_token": -0.1357068252058083
+  },
+  "paired_kamri_vs_pseudo": {
+    "paragraphs": 986,
+    "kamri_lower_in": 889,
+    "mean_diff_nll_per_token": -0.5632555083192957
+  }
+}

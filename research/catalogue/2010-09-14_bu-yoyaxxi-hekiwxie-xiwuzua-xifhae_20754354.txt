@@ -1,0 +1,81 @@
+Bu yoyaxxi hekiwxie  xiwuzua xifhae
+2010-09-14
+https://forgottenlanguages-full.forgottenlanguages.org/2010/09/bu-yoyaxxi-hekiwxie-xiwuzua-xifhae.html
+Labels: Golden Lisu, Huexe, Sinitica, Xié
+
+ORIGINAL EXTRACTED TEXT
+Mawhuzxi xolmomxi xi 
+zulikolua miffea hâ 
+Bu yoyaxxi hekiwxie xiwuzua xifhae. 
+zulikolua mifea folua woykeyxi bube 
+fayuyokua faxhimoa huwaxi; 
+Xifhae hâ fowixexi woykeyxi bube 
+fayuyokua faxhimoa lí chê tié 
+yataxi lì kolotikua ia wuxi mekazixi; 
+Tuhufozoa xizufè hâ lifoxi 
+lezi yí shi-zi bawebahe. 
+fe-li-shú lì ketoa 
+ia wuxi keoa yeng folua bue; 
+kae hebhaxi yeng howobuxi 
+zuxabo mahexi hâ 
+fayuyokua wuxi xuxua.
+GRAHAM, A.C. “The Grammar of the Mohist Dialectical Chapters.” In Hansson, 55-141.
+CHAPPELL, Hilary. “Synchrony and Diachrony of Sinitic Languages: A Brief History of Chinese Dialects.” In Chappell, ed., 3-28.
+CHEN, Ellen Marie. “The Dialectic of Chih (Reason) and Tao (Nature) in the ‘Han Fei-Tzu.’” JCP 3.1 (1975): 1-22.
+COBLIN, W. South. “Some Sound Changes in the Western Han Dialect of Shu.” JCL 14.2 (1986): 184-226.
+DAWERTS, Robert. "Xie language and its poetry". Merita Publishing House (2007).
+SAGART, Laurent. “Vestiges of Archaic Chinese Derivational Affixes in Modern Chinese Dialects.” In Chappell, ed., 123-42.
+SERRUYS, Paul L-M. The Chinese Dialects of Han Time According to Fang Yen. University of California Publications in East Asiatic Philology 2. Berkeley and Los Angeles, 1959.
+SERRUYS, Paul [L-M]. “Chinese Dialectology Based on Written Documents.” MS 21 (1962): 320-44.
+SURREY, Jan. "Hue language and script", JoFL, 2010.
+TAKASHIMA, Ken-ichi, and Anne O. Yue. “Evidence of Possible Dialect Mixture in Oracle-Bone Inscriptions.” In Memory of Professor Li Fang-kuei: Essays of Linguistic Change and the Chinese Dialects. Seattle: University of Washington, 2000
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 4 / 120
+Trial reading: keys/off_label/readings/Niriden_2075435404e7982ae8e3.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 4 / 120
+Trial reading: keys/off_label/readings/Dwryne_2075435404e7982ae8e3.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 3 / 120
+Trial reading: keys/off_label/readings/Dediaalif_2075435404e7982ae8e3.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgszcBO-18Sd3a_VlPYQ_Emu3akaqoOyqrJSEK_LNOqIcRfaoYcJc6cqM2nCQws8dLBupmTA2_dcZvnFgxpfTcK7pb0tneGUDumA6aRAzdVXs7cG2ZYuTdFosrh5j7Sihvuc0WfDi0TcdY/?imgmax=800", "alt": "poemxie_cover", "title": "poemxie_cover", "width": "226", "height": "298", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiR5S-u_ETKA-siXsP2p-BUTNF294FrmjpuGl6l86gOlcWkbDebMBwzVQ74mftPuw4OVYCrtwX4HGXby983783Tu3ho6TuK3fZTdJoMK84CcDq11lxSzyFbFFbsPWhVMmK7MImJi0WDq2k/?imgmax=800", "alt": "sep4", "title": "sep4", "width": "240", "height": "17", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Buffalo Roost: A Story of a Young Men's Christian Association Boys' Department", "source_url": "https://www.gutenberg.org/ebooks/14175", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/0afb966c4471c0997c3f6453.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14175", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Very good, Jeeves", "source_url": "https://www.gutenberg.org/ebooks/77923", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/33d97e282beecffa7255ac87.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77923", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Very good, Jeeves", "source_url": "https://www.gutenberg.org/ebooks/77923", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/61140ee020721c9b8aaea80d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77923", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Very good, Jeeves", "source_url": "https://www.gutenberg.org/ebooks/77923", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/cca075485cfd586d9982f2d0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77923", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Very good, Jeeves", "source_url": "https://www.gutenberg.org/ebooks/77923", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/ca2ce1c9f775b333aa19ce1e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77923", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,56 @@
+Minaokeena Inard
+2010-06-07
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/minaokeena-inard.html
+Labels: Cryptolect, Eddag, Huexe, Sinitica
+
+ORIGINAL EXTRACTED TEXT
+MINAOKEENA INARD, n'aerm nererrang a' uvjekdeyn wog indysedok inieiel sid weri migi rar nag/ar eyes an insakoidora wog ne Minaokeena neelogora. Soeyn meyk-berekeydeg, miraaseodok, mosorairyr warels neelogora sodes an bidy vedwere ne mog-3rs nas n'elidi 15g kredeyrody inkraeyn in vid aerrodaryr dnedkang vedwere ne Megoderrnaena negora nas slaeysers Kani.
+Neelidoveelyr eloddeli areyn knaws invaeyd n'wverielel, ki. 1,200-aseir slodaryr ys Mnaokeena inrd, slanki nad raelyr inne ne sleyrvovang inardodok slaeyrkdy elomodeg, veyd ddeyr inela gerovi riram kambele nas ysdre baarelyr gakeymredes keyeldeyriel, elangeyodok, nas neelogoaeyeyn kraded. Wog bekoiel inddredora a' ardeyn Arrnaona inbekd, soeyn redryr nas voveloagribyr inne gdyognes a' bravogi in vroega andrageykdora a' ne deygyr ys Minaokeena inrd sraeyg in sleyrveyr ys ardeyn nemianeyn nas ddeor viok kirikderodok, zok areyn raelelawes vyr in gokeysora ys ne vaak inard, ne mad rivanes inrdodok megoeym rar ne raelelawereyn ys ne “Neelogora ys ne Elogd.”
+Ne vid mijarodyr ys ne Minaokeena inard knaws aagiyr gerovdy riram eiders Kredriel Inoi, weene soeyn neelogora wieyn sleyiardes vyr ne reyelang eelodi ys ne Aeyrkok-beikang Eyogeyr, vedwere ne mog-8g nas eirelyr 11g kredeyrody.
+Ind sid aome, ne Eyogeyreyn slis in bawerreyel moelodiryr bnereki inelrag ne narsers vargereyn ys Kani, brysodang selnagameelyr riram moelodiryr slervokdy a' ne Anag kaeyrd ineyn weelel ineyn ne sliregeyirgang ys Sloelk Rais arige. Ne Eyogeyr’ rok braarsob areyn evogred an n'eiders Kredriel Inona Minaokeena nemian, mad simbeldy ys zok weri gokaveres geyrang n'eirelyr 20g kredeyryr an ne negora ys ne Aeyrrna uioeyn an anjonag (narswdyders Kani) vyr Germna sbegodoraeyn sid nekeyes slami 5,000 Minaokeena ardem, inelmad inelel ys zok weri ririgmredeyn ys mnaeykrobd.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 60 / 263
+Trial reading: keys/off_label/readings/Dediaalif_deda3ee60970bfe1312e.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 39 / 263
+Trial reading: keys/off_label/readings/Niriden_deda3ee60970bfe1312e.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 10 / 263
+Trial reading: keys/off_label/readings/Dwryne_deda3ee60970bfe1312e.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjT00grV0nTvUik9aZCm2Av2iYkv6rJtzvjV-CzrnYlbyXcDwhMqjNE9K2IMpl2c7dyl-InpKXQwlyQG7qHTlDkXMT1u57CYz0dFsECaS_dZ4QrrPuaYilClY74fUYk5wE-hgweRoqfYAFr/?imgmax=800", "alt": "huexe2_cover", "title": "huexe2_cover", "width": "222", "height": "404", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj88XVWJqcRfnh5zluQJoi3fIdoCpGtgVmA_Pgc4fgO03vnL5u71ht2lyhUhl4dXXtaBhj8jEfSb_hyphenhyphenXv9K2p2Bry5nY7nlPvHI79VcBqrQpoQjCmXs_OcR2NSbJiuWq-RgGw-gXPBMpKFX/s1600-h/huexe2_cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggaMNRX1D4Ly3naXvWIpM5FkdhNEMlf8gHgK1AK_Dyw-3JGcSLLJ6ttD8bksO0W23-r11OHsLWem3R1O4Z9uBmuK-WQBbFXJffV3yHisjuBuOgpFj9p4btFDCe7-PT3RTLUtfhDKV7iVaZ/?imgmax=800", "alt": "huexe2_1", "title": "huexe2_1", "width": "232", "height": "336", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdU-rZI6-ypEM3C7RTOXOqkZPpAJJkK-ZFdDrSWXI_wo0tS876UsiEnhd_wrDUrT-_rzzf8lEPTBq50mD7UNQr6-UoJe2dgf2LsGlwv1_bQYLr1uVGK56l_vm4JGGZlHMLRFFO4uJPAL8A/s1600-h/huexe2_1%5B5%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

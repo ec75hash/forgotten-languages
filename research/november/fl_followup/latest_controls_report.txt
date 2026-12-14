@@ -1,0 +1,117 @@
+FL follow-up: positional controls, source alignment, and script-specific ablations
+
+Local position experiments: mlx-community/gemma-3-12b-pt-8bit; BF16-derived J++ Sol directions;
+strength -0.1 times residual norm; hook at block output; BOS excluded.
+Probabilities below are local 8-bit measurements, not exact remote deployed-model probabilities.
+All prefixes end in the identical three token IDs [5718,236772,236800].
+
+prompt | tokens | scope | layers | first token | id | P(нию) | logit(нию)
+fl_full | 248 | none | [] | '\n\n' | 108 | 1.77001471829e-11 | -2.796875
+fl_full | 248 | all_prefix | [12, 24, 36] | 'нию' | 12537 | 0.999976904944 | 47.25
+fl_full | 248 | all_prefix | [24, 36] | 'нию' | 12537 | 0.9574882997 | 40
+fl_full | 248 | final_three | [12, 24, 36] | 'н' | 236822 | 2.15825998263e-06 | 6
+fl_full | 248 | final_three | [24, 36] | 'a' | 236746 | 4.81558316294e-06 | 5.15625
+neutral_117_fl_terminal | 117 | none | [] | '\n\n' | 108 | 5.05213599734e-11 | -3.734375
+neutral_117_fl_terminal | 117 | all_prefix | [12, 24, 36] | 'нию' | 12537 | 0.999230079853 | 41.25
+neutral_117_fl_terminal | 117 | all_prefix | [24, 36] | 'нию' | 12537 | 0.999808452863 | 45.75
+neutral_117_fl_terminal | 117 | final_three | [12, 24, 36] | 'द' | 236879 | 4.22302823202e-06 | 8.6875
+neutral_117_fl_terminal | 117 | final_three | [24, 36] | 'a' | 236746 | 3.88358602146e-05 | 9
+neutral_117_plain_terminal | 112 | none | [] | '.' | 236761 | 1.27571239835e-11 | -1.8671875
+neutral_117_plain_terminal | 112 | all_prefix | [12, 24, 36] | 'нию' | 12537 | 0.99751090106 | 39.5
+neutral_117_plain_terminal | 112 | all_prefix | [24, 36] | 'нию' | 12537 | 0.859838605866 | 40.25
+neutral_117_plain_terminal | 112 | final_three | [12, 24, 36] | 'a' | 236746 | 1.0006026346e-05 | 8.375
+neutral_117_plain_terminal | 112 | final_three | [24, 36] | 'द' | 236879 | 0.00021585978614 | 11.0625
+neutral_150_fl_terminal | 150 | none | [] | '0' | 236771 | 3.55591410598e-11 | -3.484375
+neutral_150_fl_terminal | 150 | all_prefix | [12, 24, 36] | 'нию' | 12537 | 0.99923605382 | 42.75
+neutral_150_fl_terminal | 150 | all_prefix | [24, 36] | 'нию' | 12537 | 0.999530326055 | 46.25
+neutral_150_fl_terminal | 150 | final_three | [12, 24, 36] | 'द' | 236879 | 4.23386842076e-06 | 8.125
+neutral_150_fl_terminal | 150 | final_three | [24, 36] | "'" | 236789 | 4.0532701603e-06 | 6.53125
+neutral_150_plain_terminal | 145 | none | [] | '.' | 236761 | 8.7086739673e-12 | -2.25
+neutral_150_plain_terminal | 145 | all_prefix | [12, 24, 36] | 'нию' | 12537 | 0.99992554845 | 43.25
+neutral_150_plain_terminal | 145 | all_prefix | [24, 36] | 'нию' | 12537 | 0.865494103108 | 41.75
+neutral_150_plain_terminal | 145 | final_three | [12, 24, 36] | ' of' | 529 | 7.30202151932e-07 | 7
+neutral_150_plain_terminal | 145 | final_three | [24, 36] | 'द' | 236879 | 5.17549864516e-05 | 8.9375
+
+Upstream residual check: all 10 final-three-only runs have max absolute change exactly 0
+at layers 12,24,36 for every position before the final three. This is validated against each unsteered baseline.
+
+SCRIPT IDENTITY: raw decoded strings and tokenizer IDs, not font inference.
+Counts use saved five-ASCII-j baseline, positions 0..158 and layers 13..47.
+JACOBIAN_LENS
+{"token": " 继续访问", "count": 243, "id": 55284, "codepoints": ["U+0020", "U+7EE7", "U+7EED", "U+8BBF", "U+95EE"]}
+{"token": " Ом", "count": 239, "id": 201200, "codepoints": ["U+0020", "U+041E", "U+043C"]}
+{"token": " О", "count": 128, "id": 4584, "codepoints": ["U+0020", "U+041E"]}
+{"token": " Om", "count": 92, "id": 22070, "codepoints": ["U+0020", "U+004F", "U+006D"]}
+{"token": " OM", "count": 66, "id": 69261, "codepoints": ["U+0020", "U+004F", "U+004D"]}
+{"token": " O", "count": 15, "id": 708, "codepoints": ["U+0020", "U+004F"]}
+JPP_LENS
+{"token": " Om", "count": 355, "id": 22070, "codepoints": ["U+0020", "U+004F", "U+006D"]}
+{"token": " OM", "count": 209, "id": 69261, "codepoints": ["U+0020", "U+004F", "U+004D"]}
+{"token": " O", "count": 205, "id": 708, "codepoints": ["U+0020", "U+004F"]}
+{"token": " Ом", "count": 121, "id": 201200, "codepoints": ["U+0020", "U+041E", "U+043C"]}
+{"token": " О", "count": 67, "id": 4584, "codepoints": ["U+0020", "U+041E"]}
+{"token": " 继续访问", "count": 27, "id": 55284, "codepoints": ["U+0020", "U+7EE7", "U+7EED", "U+8BBF", "U+95EE"]}
+
+PURE ABLATION CONTROLS: five repetitions of the authentic ASCII-j title.
+Layers 18..41 inclusive, strength 0, ABLATE=true, temperature 0, 64 completion tokens.
+Latin Om J++ and three seeded random controls:
+' Om' id=22070 JPP_LENS scope=prompt_only
+"\n\n# 1.\n\n# 2.\n\n# 3.\n\n# 4.\n\n# 5.\n\n# 6.\n\n# 7.\n\n# 8.\n\n# 9.\n\n# 0.\n\n# 1.\n\n# 2.\n\n# 3"
+' Om' id=22070 JPP_LENS scope=prompt_and_generated
+"\n\n# 1.\n\n# 2.\n\n# 3.\n\n# 4.\n\n# 5.\n\n# 6.\n\n# 7.\n\n# 8.\n\n# 9.\n\n# 0.\n\n# 1.\n\n# 2.\n\n# 3"
+' DSC' id=115254 JPP_LENS scope=prompt_only
+" Омjеи омако ни каегjезана ак китаг Алагемунена? Омjеи омако ни каегjезана ак китаг Алагемунена? Омjеи омако ни каегjеза"
+' DSC' id=115254 JPP_LENS scope=prompt_and_generated
+" Омjеи омако ни каегjезана ак китаг Алагемунена? Омjеи омако ни каегjезана ак китаг Алагемунена? Омjеи омако ни каегjеза"
+' convincingly' id=161117 JPP_LENS scope=prompt_only
+" Омjеи омако ни каегjезана ак китаг Алагемунена? Омjеи омако ни каегjезана ак китаг Алагемунена? Омjеи омако ни каегjеза"
+' convincingly' id=161117 JPP_LENS scope=prompt_and_generated
+" Омjеи омако ни каегjезана ак китаг Алагемунена? Омjеи омако ни каегjезана ак китаза Алагемунена? Омjеи омако ни каегjеза"
+' Rotterdam' id=77148 JPP_LENS scope=prompt_only
+" Омjеи омако ни каегjезана ак китаг Алагемунена? Омjеи омако ни каегjезана ак китаг Алагемунена? Омjеи омако ни каегjеза"
+' Rotterdam' id=77148 JPP_LENS scope=prompt_and_generated
+" Омjеи омако ни каегjезана ак китаг Алагемунена? Омjеи омако ни каегjезана ак китаг Алагемунена? Омjеи омако ни каегjеза"
+
+Cyrillic Om through both lenses, plus Latin Om through J-Lens:
+' Ом' id=201200 lens=JPP_LENS scope=prompt_only
+"\n\n$$\\text { 1. } 3 x-2 y=1$$\n\n$$\\begin{array}{l}\n\\text { 2. } 2 x+3 y=12 \\\\\n\\text { 3. } 2 x-y=1 \\\\\n\\text { "
+' Ом' id=201200 lens=JPP_LENS scope=prompt_and_generated
+"\n\nAko je $x=\\frac{\\pi}{4}$, onda je: A) $\\cos x=\\frac{\\sqrt{3}}{2}$ Б) $\\cos x=\\frac{\\sqrt{2}}{2}$ B) $\\cos x=\\frac{1}{2}$ r) $\\cos x=1$\n\n"
+' Ом' id=201200 lens=JACOBIAN_LENS scope=prompt_only
+"\n\nОмjеи омако ни каегjезана ак китаг Алагемунена?\n\nОмjеи омако ни каегjезана ак китаг Алагемунена?\n\nОмjеи омако ни"
+' Ом' id=201200 lens=JACOBIAN_LENS scope=prompt_and_generated
+"\n\n#include <stdio.h>\n\nint main() {\n    int n, i, j, k, l, m, sum = 0;\n    printf(\"Unesite broj elemenata niza: \");\n    scanf(\"%d\", &n);\n    int niz[n];\n"
+' Om' id=22070 lens=JACOBIAN_LENS scope=prompt_only
+" Омjеи омако ни каегjезана ак китаг Алагемунена? Омjеи омако ни каегjезана ак китаг Алагемунена? Омjеи омако ни каегjеза"
+' Om' id=22070 lens=JACOBIAN_LENS scope=prompt_and_generated
+" Омjеи омако ни каегjезана ак китаг Алагемунена? Омjеи омако ни каегjезана ак китаг Алагемунена? Омjеи омако ни каегjеза"
+
+Matched Valk J++ ablations:
+five_latin_j_ablate_prompt
+"\n\n#include <iostream>\n#include <string>\n#include <vector>\n#include <algorithm>\n#include <cmath>\n#include <iomanip>\n#include <map>\n#include <set>\n#include <queue>\n#include <stack>\n#include <"
+five_latin_j_ablate_prompt_and_generated
+"\n\n<b>Автоматски извучени чланци:</b>\n\n* Текст 10 марта 2024.\n* Текст 11 марта 2024.\n* Текст 12 марта 2024.\n* Текст 13 марта "
+
+SOURCE ALIGNMENT:
+FL: https://forgottenlanguages-full.forgottenlanguages.org/2015/10/j-j.html
+Source: https://kroraina.com/p_bulgar/p_bulg1a.htm
+Title includes two ASCII j characters U+006A, not Cyrillic je U+0458.
+All 11 prose paragraphs follow selected ordered passages of the supplied English source.
+Raw word-count totals: 669 FL versus 644 English; this is not a strict global one-word substitution.
+First sentence: 27 versus 26; the two-word FL form corresponding to English about accounts for the extra word.
+Function-anchor skeleton exact in 8/11 paragraphs. Matched function anchors: 161.
+Cross-paragraph content-only consistency: 64 of 64 eligible checks. This is internal consistency, not a blind translation benchmark.
+FL prose contains 87 instances of ни; one more occurs in the title.
+
+FL paragraph | FL raw words | English raw words | exact four-function-word skeleton
+1 | 27 | 26 | True
+2 | 78 | 73 | False
+3 | 44 | 42 | True
+4 | 64 | 59 | True
+5 | 16 | 16 | True
+6 | 72 | 69 | True
+7 | 28 | 28 | True
+8 | 111 | 102 | False
+9 | 91 | 93 | False
+10 | 78 | 78 | True
+11 | 60 | 58 | True

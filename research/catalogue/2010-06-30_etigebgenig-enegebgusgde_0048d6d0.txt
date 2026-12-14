@@ -1,0 +1,69 @@
+Etigebgenig Enegebgusgde
+2010-06-30
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/etigebgenig-enegebgusgde.html
+Labels: 
+
+ORIGINAL EXTRACTED TEXT
+Å isukjeget af enegebgusgo etigebgenktör, ra.e. enegebgusgde gesiarug ä o isutkea, ogatarug kystaaget (ded o atdedatet metguktörskär), er geniareni ytan ae, et er orsget er ysf aen ysf dugeb daietl—na uindaiet:
+The very artificial technique of transmitting a language through the school system rather than through daily interactions with native or fluent speakers contributed to spreading the European colonial languages as elite lingua francas rather than as vernaculars.
+Et ysf ys isukjegn oro gestveneagde, datenil, tagenoeni arkalaskärsen gestveneagde (lskden degeb entgesen gestveneagde oro usklngn o entsenin gestgenaig atded å isulgebrgebsen 
+af tageno enegebgusgde o enegebgusgo altui, e.g. Ysaru, Gentag), gestveneagde gestgenaig atded å isukjeget af isulgebrgebsen o kystaagtast af enogo ali af enegebgusgde äst ys fasirni isgeseno ysf ys or en af eaurli y/o ysgtast, dei i ys orsleni ingeör tnientuktör, atet fugid foo degeb kad eof aenm:
+Certain researchers, like Edwards (1985:86), believe that we should do nothing but accept changes in language use (even extinctions) as normal. Languages are born, others become extinct.
+Oggebarzom gestgend oggeb äst å et af å Engebeör Arkalaskärsen Gatdekao af Enaruguini, utien UADEGT, er å eiko 1980i. Desk inienka er å ol tatak atded å taneno Etigebgenig Enegebgusgde (Latkarf ok Udeneaogk 1991). Å orel eneaoi gestveneago laiär äst å isukjeget ysf isugid desk Ra kats af atsäf ysk å Enaruguitag Istgreni af Ysktlaruges, Jgebi 1991, olgebgig i å eiko Ked Iene:
+Yawelmani (Yowlumne), a language once spoken in the region of present-day Bakersfield, California, is spoken natively today by no more than a few elders.
+Å orel atdateno gestveneago desk ra skkatig äst “Etigebgenig Enegebgusgde” atsäf ysk Goaenen, Orekli 1995, ok å lagestt atsäf desk isskt eo er Jesugeb, å “Arkalaskärsen isutiru äst etigebgenig enegebgusgde”, ekt, 18–21 Ytaniore 1995 (lao Faskiuuls 1998). Detugid desk atsäf steni orni [ats kaa] eof ysgt kyssgneni de yseniimi laef en riko ys eitig takt!
+Blevins, Juliette. 2001b. Nhanda: An Aboriginal language of Western Australia. Oceanic Linguistics Special Publications in Linguistics, Number 30. Honolulu: University of Hawai‘i Press.
+Buckley, Eugene. 1994. Theoretical aspects of Kashaya phonology and morphology. Stanford, CA: CSLI Publications.
+Evans, Nicholas, ed. 2003. The non-Pama-Nyungan languages of northern Australia: Comparative studies of the continent’s most linguistically complex region. Canberra: Pacific Linguistics.
+Evans, Nicholas. 2005. Australian languages reconsidered: A review of Dixon. 2002. Oceanic Linguistics 44
+Hockett, Charles F. 1967. The Yawelmani basic verb. Language 43.
+Krauss, M. (1992a). “The world’s languages in crisis”, Language, 68/1.
+Matumura, K. (ed.) (1998). Studies in Endangered Languages. Tokyo: Hituzi Syobo.
+Sommer, Bruce. 1969. Kunjen phonology: synchronic and diachronic. Pacific Linguistics B–11. Canberra: The Australian National University.
+Sommer, Bruce. 1970. An Australian language without CV syllables. International Journal of American Linguistics 36(1):57–58.
+Vajda, Edward J. 2006. Ket linguistic and human prehistory: A Siberian link to Native North America. Institute Seminar. Max Planck Institute for Evolutionary Anthropology. Leipzig, Germany. September 15, 2006.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 28 / 315
+Trial reading: keys/off_label/readings/Niriden_0048d6d06754581af712.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 21 / 315
+Trial reading: keys/off_label/readings/Dwryne_0048d6d06754581af712.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 17 / 315
+Trial reading: keys/off_label/readings/Dediaalif_0048d6d06754581af712.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Domestic annals of Scotland", "source_url": "https://www.gutenberg.org/ebooks/72262", "mode": "omit_a_an:raw", "aligned_word_pairs": 57, "consistency": 0.3158, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/6b70be34f4b6d02bf56caf69.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72262", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Manhood Perfectly Restored Prof. Jean Civiale's Soluble Urethral Crayons as a Quick, Painless, and Certain Cure for Impotence, Etc.", "source_url": "https://www.gutenberg.org/ebooks/18370", "mode": "raw", "aligned_word_pairs": 45, "consistency": 0.3333, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/383192346275d03deae20cdd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:18370", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Manhood Perfectly Restored Prof. Jean Civiale's Soluble Urethral Crayons as a Quick, Painless, and Certain Cure for Impotence, Etc.", "source_url": "https://www.gutenberg.org/ebooks/18370", "mode": "hy", "aligned_word_pairs": 45, "consistency": 0.3333, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/f301f85e727336832979be03.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:18370", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

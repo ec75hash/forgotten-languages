@@ -1,0 +1,92 @@
+Arlélúan Máems
+2010-03-28
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/arleluan-maems.html
+Labels: Eddag, Nhue
+
+ORIGINAL EXTRACTED TEXT
+Arlélúan Máems I
+Wíderos Díuèan, s' slon ladd aeon Arlélúan blákkslèd ladd Skudéè, ys wern raedd 1851. Sle zadded raedd géat mádderty, id wèed ladd konslómpdion raedd 1872. Sle làft aeon lomwír laedis derales id máems dat enslìy aeon géat mámàláèty aling slis slaagidlén:
+Wiàl wist zae raedd slused slórlòriso,
+Dou zattlà záluat léé?
+Wèd slolé wòir nulen anstslalat
+sláze raedd dy lèrsur klàar?
+Vaj ren dy ydèrs kalm id sdill
+Adlèèng s'bzàe slièl,
+Weé silúng kzáudlàts, zaji dy wùam,
+Ren derifding sloftat by?
+slád zattlà láji, làt nizze wí feriends!
+Yam dío am wésloládè;
+Yam dío siud wòin, wíluad s'slièl,
+Raedd sólànke léwèdédè.
+Issa leny dougslts ren raedd raedd im lènd
+Issa yddelàts oer dee suam;
+Issa leny nuunds ren raedd raedd im sleart
+Issa dou slast lafajis ladd wùam.
+Wét ked sleadden's konsdèlládions savo
+Anvar derop indí dy bereast,
+Dou sdill nuuldst lùt wí zaji raedd im sloul,
+Aeon lafalé- soa andout ést.
+Deé, wen s' air id dou ren kalam,
+S'kzáuds làt wòll lù soyrs ;
+S'sdérs dat èso deé wi lùt sot,
+Id wòwélàss ren s' lafoyrs.
+Dou raedd im keen, O zattlà láji!
+Sha e'en wen èpplàs dèll
+Dy slórwòke, raedd dy kiddeèng wépds
+Dou slold'st lé, terembzang, sdill.
+slall leny raen éslikdèd lé:
+"Wat raenid sle wét slis até?"
+"Sle teremblàs, id slis wòke idda lólà;
+Slis zawu líst sloon eksmaé!"
+Lùlu sláid,
+"Máor kild, wy malus sle dus?
+Ked sle wízádded anvar wí,
+Slapat sle lègslt lùt wèe, wét zadde,
+Zadde, id gsuw wòir dí soe."
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 21 / 252
+Trial reading: keys/off_label/readings/Niriden_a5c350129fefc735b79e.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 15 / 252
+Trial reading: keys/off_label/readings/Dwryne_a5c350129fefc735b79e.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 14 / 252
+Trial reading: keys/off_label/readings/Dediaalif_a5c350129fefc735b79e.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNQiwRz2ue-3qcxyOrE5oUEE7_UoCMiqcsACaVboD3bS1iKYHJzn0dPQXVoiTPAWuq-p7nT4epzk7Qg-OT_j31coNHLNjD1uP4OYL3S2VTrif3CAcZTfPkChQA5bd70-QFzEAYScPsXao/s320/arleluanmaems_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNQiwRz2ue-3qcxyOrE5oUEE7_UoCMiqcsACaVboD3bS1iKYHJzn0dPQXVoiTPAWuq-p7nT4epzk7Qg-OT_j31coNHLNjD1uP4OYL3S2VTrif3CAcZTfPkChQA5bd70-QFzEAYScPsXao/s1600/arleluanmaems_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Humorous Poetry of the English Language; from Chaucer to Saxe", "source_url": "https://www.gutenberg.org/ebooks/6652", "mode": "hy", "aligned_word_pairs": 54, "consistency": 0.4286, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/374b6076b6a3fb34b7b363f0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6652", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The pocket George Borrow", "source_url": "https://www.gutenberg.org/ebooks/13957", "mode": "raw", "aligned_word_pairs": 47, "consistency": 0.3571, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/e190ef07e733a9893b9b4398.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:13957", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The pocket George Borrow", "source_url": "https://www.gutenberg.org/ebooks/13957", "mode": "omit_a_an:raw", "aligned_word_pairs": 47, "consistency": 0.3571, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/f8d4b82229c177618bdf32dd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:13957", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

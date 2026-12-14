@@ -1,0 +1,82 @@
+Sòslíét Slátulúk Wèalàkt
+2009-12-01
+https://forgottenlanguages-full.forgottenlanguages.org/2009/12/sosliet-slatuluk-wealakt.html
+Labels: Ladd cryptolect
+
+ORIGINAL EXTRACTED TEXT
+Sòslíét lelosslíèpts raedd old slátulúk wèalàkt
+ Normal 0 21 Wésò skslools jìmwùrdingat endeéd yt dewdy máor kslilwéén éslíidded làssòns sdèelòd raedd liebaty id jíjek jerdìe. Wéy lòdejewéd s' adwéd gwíluwút ladd slíemang wésò ruungsdèrs gwésy savo yy eddery denyy—wé onat yy yt list yé lùt raz nrk. wès aplòdeaksl jìuld lùt sòrdde odder s' záng dèrm, sloydder, id mábadijíans gwíslán expzáèng opdions. alanugsl lessùkslusòtts slad wéslíéed raedd 1647 yt vareso sòttlàlént ladd 50 wòlèbaes líst raen aeon slàemler skslool id savo sdédès slad enjìueslàd ulúddersùl ewígwèdion, lessùkslusòtts wèd lùt implàlént jìmmàlsòry ewígwèdion láws undeal 1852. list ladd s' owér sdédès sòon wùlzáyd deit, id ifeshi s' end ladd s' 19d slíndìry, aléègwè essòndialat slad lìdionanwé jìmmàlsòry ewígwèdion. less ewígwèdion làd dí aeon éjìnslípdìababadion ladd slow slàemler ys déugslt. elàléndéry skslools édéilud s' wúrst slankdion, banjíng slàemler id éawèng dí lòdejewé sdìwénts akslíss dí immárdént liel làssòns.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+James D. Williams, The Teacher's Grammar Book, second edition (2005) — 
+Status: source_identified_word_checked_partial_reading
+Source: https://api.pageplace.de/preview/DT0400.9781135606503_A24665497/preview-9781135606503_A24665497.pdf
+Evidence: inventory_leads/donor_evidence/ff73e16de44010cd18087591.json
+Reading: None
+
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 130 / 146
+Provenance: inventory_leads/all_ladd_partial_readings.json
+[Sòslíét] [lelosslíèpts] in old slavonic [wèalàkt]
+[Normal] [0] [21] these schools [jìmwùrdingat] [endeéd] {that|what} [dewdy] [máor] [kslilwéén] [éslíidded] lessons [sdèelòd] in [liebaty] {and|with} [jíjek] [jerdìe] . they provided the added benefit of keeping these youngsters busy all day every sunday—the only day {that|what} {most|must} were not at work . this approach could not serve over the long term , however , {and|with} politicians began exploring options . although massachusetts had decreed in 1647 {that|what} any settlement of 50 families {most|must} have {a|an|do} grammar school {and|with} all states had encouraged universal education , massachusetts did not implement compulsory education laws until 1852 . {most|must} of the other states soon followed suit , {and|with} {by|of} the end of the 19th century , america essentially had nationwide compulsory education . mass education led to {a|an|do} reconceptualization of how grammar was taught . elementary schools retained the first function , linking grammar {and|with} reading to provide students access to important moral lessons .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 7 / 146
+Trial reading: keys/off_label/readings/Dediaalif_0cdb4e20e581a76f379f.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 7 / 146
+Trial reading: keys/off_label/readings/Dwryne_0cdb4e20e581a76f379f.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 6 / 146
+Trial reading: keys/off_label/readings/Niriden_0cdb4e20e581a76f379f.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 18,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/sosliet-slatuluk-wealakt.html",
+      "title": "Sòslíét Slátulúk Wèalàkt",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9mww742xV1m2fs-SwvvltJtswyKMj2ZamWCOPQVXPHox1yL13IgnTCGwOWqfh12L5-QHb0mlZ8EnzPELY3CJTZu0S3aAoVNEujJ2eYQUeVq4mnhAADJVIpPFv4p9c_JtS5lsRBtt2DQ/s400/wealakt_cover.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9mww742xV1m2fs-SwvvltJtswyKMj2ZamWCOPQVXPHox1yL13IgnTCGwOWqfh12L5-QHb0mlZ8EnzPELY3CJTZu0S3aAoVNEujJ2eYQUeVq4mnhAADJVIpPFv4p9c_JtS5lsRBtt2DQ/s1600/wealakt_cover.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9mww742xV1m2fs-SwvvltJtswyKMj2ZamWCOPQVXPHox1yL13IgnTCGwOWqfh12L5-QHb0mlZ8EnzPELY3CJTZu0S3aAoVNEujJ2eYQUeVq4mnhAADJVIpPFv4p9c_JtS5lsRBtt2DQ/s1600/wealakt_cover.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9mww742xV1m2fs-SwvvltJtswyKMj2ZamWCOPQVXPHox1yL13IgnTCGwOWqfh12L5-QHb0mlZ8EnzPELY3CJTZu0S3aAoVNEujJ2eYQUeVq4mnhAADJVIpPFv4p9c_JtS5lsRBtt2DQ/s1600/wealakt_cover.jpg",
+      "path": "inventory_leads/all_2009_images/18_00.jpg",
+      "sha256": "743399a84c5abb340d869877ccce1a7e961799cc60ea49bcc0288930825b71fe",
+      "bytes": 19170,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/18_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9mww742xV1m2fs-SwvvltJtswyKMj2ZamWCOPQVXPHox1yL13IgnTCGwOWqfh12L5-QHb0mlZ8EnzPELY3CJTZu0S3aAoVNEujJ2eYQUeVq4mnhAADJVIpPFv4p9c_JtS5lsRBtt2DQ/s400/wealakt_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9mww742xV1m2fs-SwvvltJtswyKMj2ZamWCOPQVXPHox1yL13IgnTCGwOWqfh12L5-QHb0mlZ8EnzPELY3CJTZu0S3aAoVNEujJ2eYQUeVq4mnhAADJVIpPFv4p9c_JtS5lsRBtt2DQ/s1600/wealakt_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Harper's Young People, October 3, 1882 An Illustrated Weekly", "source_url": "https://www.gutenberg.org/ebooks/59639", "mode": "omit_a_an:hy", "aligned_word_pairs": 72, "consistency": 0.3636, "known_test_tokens": 12, "correct_known_test": 0, "evidence_file": "bulk/evidence/cd2ff3c438466f462ca03974.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:59639", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "williams", "source_url": "https://api.pageplace.de/preview/DT0400.9781135606503_A24665497/preview-9781135606503_A24665497.pdf", "mode": "raw", "aligned_word_pairs": 121, "consistency": 1.0, "known_test_tokens": 17, "correct_known_test": 17, "evidence_file": "inventory_leads/donor_evidence/ff73e16de44010cd18087591.json", "candidate_file": "inventory_leads/new_donor_candidates.json", "record_id": "williams", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "williams", "source_url": "https://api.pageplace.de/preview/DT0400.9781135606503_A24665497/preview-9781135606503_A24665497.pdf", "mode": "hy", "aligned_word_pairs": 121, "consistency": 1.0, "known_test_tokens": 17, "correct_known_test": 17, "evidence_file": "inventory_leads/donor_evidence/d803e108158603336cd05dc7.json", "candidate_file": "inventory_leads/new_donor_candidates.json", "record_id": "williams", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.
+Check omissions, substitutions and boundaries between donor prose and added material; source connection is not a complete free translation.

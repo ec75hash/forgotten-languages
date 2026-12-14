@@ -1,0 +1,71 @@
+Shilakl Lebab (first miniature, in persoarab script)
+2009-09-24
+https://forgottenlanguages-full.forgottenlanguages.org/2009/09/shilakl-lebab-first-miniature-in.html
+Labels: Unknown
+
+ORIGINAL EXTRACTED TEXT
+Shilakl Lebab
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+No nonzero off-label trial reading recorded.
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 4,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/09/shilakl-lebab-first-miniature-in.html",
+      "title": "Shilakl Lebab (first miniature, in persoarab script)",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf1Wq40mmyEvXAp3RQY6tv3LELD0gvknXZVbrm9LUzg8wFNmRwghLO1gGpWHj6_Gty-F4mgtKXWMALGJpQFUfeFfTfvJyF5FaSErEYNB7WXk1AZqltXxVuiIGH42GJ7HehXIh_Ltw3Zg/s400/LEBAB.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf1Wq40mmyEvXAp3RQY6tv3LELD0gvknXZVbrm9LUzg8wFNmRwghLO1gGpWHj6_Gty-F4mgtKXWMALGJpQFUfeFfTfvJyF5FaSErEYNB7WXk1AZqltXxVuiIGH42GJ7HehXIh_Ltw3Zg/s1600-h/LEBAB.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf1Wq40mmyEvXAp3RQY6tv3LELD0gvknXZVbrm9LUzg8wFNmRwghLO1gGpWHj6_Gty-F4mgtKXWMALGJpQFUfeFfTfvJyF5FaSErEYNB7WXk1AZqltXxVuiIGH42GJ7HehXIh_Ltw3Zg/s1600-h/LEBAB.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_img/APIUysgA07NB-IpWgSpthQN5G66ReLQZwxA96TmvGigxt5hiKRbuTuaeNJHnf88Hw3xBhCn7U0AT6EDwqjw=s1600",
+      "path": "inventory_leads/all_2009_images/04_00.jpg",
+      "sha256": "bc386018120d3c666781a99b0207380372919471d6c72d21dbbb7812824fd82a",
+      "bytes": 75915,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/04_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [
+    {
+      "index_2009": 4,
+      "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2009/09/shilakl-lebab-first-miniature-in.html",
+      "local_image": "inventory_leads/early_images/04.jpg",
+      "status": "downloaded_ocr_attempted_visually_inspected_partial_transcription_pending",
+      "observation": "Arabic-script text over illuminated background. No Arabic/Persian tesseract language installed; visual inspection does not yield a verified decoding."
+    }
+  ],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": true,
+  "visually_confirmed_transcription_pending": true,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf1Wq40mmyEvXAp3RQY6tv3LELD0gvknXZVbrm9LUzg8wFNmRwghLO1gGpWHj6_Gty-F4mgtKXWMALGJpQFUfeFfTfvJyF5FaSErEYNB7WXk1AZqltXxVuiIGH42GJ7HehXIh_Ltw3Zg/s400/LEBAB.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf1Wq40mmyEvXAp3RQY6tv3LELD0gvknXZVbrm9LUzg8wFNmRwghLO1gGpWHj6_Gty-F4mgtKXWMALGJpQFUfeFfTfvJyF5FaSErEYNB7WXk1AZqltXxVuiIGH42GJ7HehXIh_Ltw3Zg/s1600-h/LEBAB.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

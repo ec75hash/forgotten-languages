@@ -1,0 +1,59 @@
+Řašđali ter zifra theguri
+2011-12-24
+https://forgottenlanguages-full.forgottenlanguages.org/2011/12/rasali-ter-zifra-theguri.html
+Labels: Alchemy, Religion, Romaniel
+
+ORIGINAL EXTRACTED TEXT
+Řašđali ter zifra theguri 
+Řašđali ter zifra theguri man vethkar khuburi ando balcari si nanikerde monsimo. Kado si cešeni, ando netkar, ka kovkari kodo nuniben khuburi khenare zisřar čatheni alavakherde iza pičbeni čeřsin dařvaliben theguri kodo ame pišge theguri kašrkher naguri lengero vikari vaj šisari. 
+Ando judeano-čiristiano liima, akhiben phevani, ame vikhar na etjev cečima kha ka soske kothe si cathamno nařsimo theguri man na ađkhani, soske kothe si ađkhani familija theguri ter rosnin man na duj-cathamno, vaj soske Jesu, kana voj denon ka gukkar edna cetimo ter lesko titsimo theguri, timano sekjev panzh begni man duj mašo. 
+Ucuri si na nuceli ka ugover soske panzh phesšoj irčari si vizhikerde, mešto fullalo, vaj soske qur'an khaserel theguri 114 surah theguri mešto 120. Naguri edna regari šelni, lokhari čristiano theguri si pišgi vizhikerde ka gindil zirke soske githari đalpsimo akker tavekherde ter kha edna "trinidade" man na edna "quaterniti", vaj akhiben kodo šunover, edna "pentad". Nuniben fikheli si fonkhipen kha "nunreni" man khenare corne ka posdkhar edna integralna netkar ter pičbeni khissani gabali. 
+Zifra theguri mai niš akker timano ando ecimo misuri man řegeticalni rigčali. Kha nuniben, von phiar ando edna bulyho zamzoveriben ando veno uphsimo balcari. Vethkar jekh, akhiben phevani, marja khorej gođekarde kia řonipen theguri man filozofaři kha vethkar ter jekhiben man, ede theguri ando tukđiben liima theguri, ter řenčaliben ter githari, pičbeni duj marja edna vethkar ter khadima, cafiben man dujiben, lena niš ter nudzaroj girtni, kha ando odeni ter zoroastriano theguri man maničeani. Kovkari kodo vethkar trin marja maduri ka vekar šalkheriben theguri man pamikeriben si tovekharde kia šakthvalo čisimo agdipen theguri rizikerde iz grego-romano, paše bopčuri man iraniano mitologija. 
+Nuniben agdipen theguri zisřarelo iphani ando nyevo pitagoreano, nyevo fusimo man valentiniano maduri, man vešimo zisřarelo thidali ka misuri ter kale čristiano teologija ter "trinidade". Štar marja suluno ter uctamno fenomeni nuniben kha štar keřkheni, štar lovipen theguri, thaj čaluri štar evimo theguri, pičbeni panzh marja edna vethkar nuzaj bilekharde ca řašekharde, šivar man okhthima.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 21 / 328
+Trial reading: keys/off_label/readings/Niriden_43e4f95e7dbb8d7a553c.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 5 / 328
+Trial reading: keys/off_label/readings/Dediaalif_43e4f95e7dbb8d7a553c.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 1 / 328
+Trial reading: keys/off_label/readings/Dwryne_43e4f95e7dbb8d7a553c.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizCZqrhuMSI3sNOgv0RfU4eJsbTruJVrTP90_OGRF-6iotv8dBupdiBdEJn8DrUyX_YCXzfR4wpCTy87Tw1BF96dZUQyQPHWt9cSUeE-Z2vhyphenhyphen2ftikpNbCsaUttGmIZ5M8Rec2y2B8zWE/?imgmax=800", "alt": "Rasdjali ter zifra theguri Cover", "title": "Rasdjali ter zifra theguri Cover", "width": "220", "height": "290", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikuNEE67j0k_fhYxJMF08WpWhkp5imu426KB3BsKp42uRucPciJHIaiWQbP7NckP08k2qeR2Xpeh_Qyjkg3IJlMqTmYL_lUKb1luHzLzDeaRalUDSpSioKpLq7onTA_pOWfiwLriLUi-o/s1600-h/Rasdjali%252520ter%252520zifra%252520theguri%252520Cover%25255B5%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "A Christmas Greeting: A Series of Stories", "source_url": "https://www.gutenberg.org/ebooks/31103", "mode": "omit_a_an:raw", "aligned_word_pairs": 48, "consistency": 0.4444, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/badaedfca1d85bd603b82bc0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:31103", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "My diaries, being a personal narrative of events 1888-1914, Part 1 (1888-1900)", "source_url": "https://www.gutenberg.org/ebooks/79491", "mode": "of", "aligned_word_pairs": 48, "consistency": 0.375, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/44fab22702df60be016f7aad.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79491", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "My diaries, being a personal narrative of events 1888-1914, Part 1 (1888-1900)", "source_url": "https://www.gutenberg.org/ebooks/79491", "mode": "ofhy", "aligned_word_pairs": 48, "consistency": 0.375, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/f33fdafeb032e6d28b3981ce.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79491", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

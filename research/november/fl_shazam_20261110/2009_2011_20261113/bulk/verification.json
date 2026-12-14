@@ -1,0 +1,23 @@
+{
+  "verified_utc": "2026-11-13T03:36:51.770663+00:00",
+  "all_shelf_files_scanned": true,
+  "source_files": 25131,
+  "source_bytes": 8846248180,
+  "source_errors": 0,
+  "candidate_evidence_files": 31854,
+  "scripts": {
+    "follow_twilight.py": "5fe9e8c7c805fb0d4d876c2bbe81d50e8e8afbdc59615514574bb1961356350d",
+    "scan_shelf.py": "698e365ee5745eeeb71ef276cb8beb23740f84509878ae20d2e0f24daa42b4f5",
+    "scan_early_donors.py": "2462b37f41b7bdbfda733a1757587132b873329cf22b4666e26d892e9a8b146d",
+    "scan_shelf_v1.py": "161fdb221dc3fd36b581bda4c4f406122a37684976ef59825496f7605cc58554"
+  },
+  "cache_equivalence_test": "fl_shazam_20261110/2009_2011_20261113/bulk/cache_equivalence.json",
+  "limitation": "The canonical query table counts attached Ladd s\u2019 forms as one token. A detached-article alternative needs a separately rebuilt query table; root and inventory agent handle that prospectively.",
+  "dependency": "pyarrow26.0.1 installed only in bulk/.deps; existing environments unchanged.",
+  "completed_scanners": [
+    "legacy_cached_sources",
+    "loose_shelf_six_variants",
+    "selected_early_parquet_donors"
+  ],
+  "restart_note": "Initial two-worker scanner checkpoint resumed with exact-equivalent caching and four nice10 workers after parent authorization. Old version retained as scan_shelf_v1.py. Resource-tracker warning belongs to own initial scanner shutdown, not a source failure."
+}

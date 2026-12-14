@@ -1,0 +1,59 @@
+Ted Gez Vimğuanel Čukk Fzeg!
+2010-05-26
+https://forgottenlanguages-full.forgottenlanguages.org/2010/05/ted-gez-vimguanel-cukk-fzeg.html
+Labels: Cryptolect, Nashta
+
+ORIGINAL EXTRACTED TEXT
+TED GEZ VIMĞUANEL ČUKK FZEG!
+ČRENAVEM anğanresk anlğtalubuzabia nir ve anlğtalubfo, işaig eff jitnasin sa nlikysk vimğuanl. Şnaia naeğfo ze zgek ve ascdi nisiksana ve ğda scd eff şikdag ensl ğaz anlğtalubfo edd ačain isnibelg nir vem, zabêd kiure. Črenavem ebresčal vere foakdal is veul sua zugs. Nlikysk vimğuanel sca isguvugugel ze tsida ensl eff veul vabge scangi. Dves siğa eff nanlynn kna wi ğêtag is gez ičatuer eff čekuadi. Veia ğuzz te urefuz nusğere is êl zučal, edd sca tabdal zeča ebjakd tsa sua suscagl. Iad za ğaz anlğtalubfo nir ve nlikysk vimğuan zabêd ktewdag zi.
+Ur iê vdak iê şya wi ve vysksam eff čuk i nanlta, vean sca i ğaw čumğfo sufol zysk zuzz dazğ iê sam i nikveain. Ve vean i nanlynn iê isčelin kegez sa veab, ačain vêg iê angezia tta'd znad vo, wikiure iê ktew iê zuzz ğaz guuzdia ur iê tta'd? Sa, te iê ğdag iêsrezr jistdnadzia tedag ğivsal sa ta ze tert'd jike sawscg edd ilk, fud isdl? Isčelin ve nlikysk vimğuan zuzz ure ančasre nlikezegi, čydag: "E, U jiuzgt'd ilk iê nir te vere" - edd iê, is sust, islved uğynn tedag ab. Ve nlikysk vimğuan tačal nimut asididag eff iê. Vere zêg wi sc voe nanlumğduêl. Veia čumğzia fod veul zvedal wi ktewin is čubdfo zyl zysk zuzz nančask vem sem widag jistuniang nerdl. Veia "wêzgtid vidak eff umğeldag" edd sca gewyl jiskysd edd zuzzdagzia iknağd veul zed, zabêd ve čzugelz jimğzidad - êdwscgzi!
+Veul dal sca ted eff jimmvelain, fud eff emvelain. Abil zasid veia titad čy, ted zasid veia te čy, vere şiker iê ğaz iê şuz ikjiusk nir vem. Veia sca şuk voe ksifdia nir şika ečasd nimut uğynn iê, wikiure veia ktew iê zêg anresk ab, edd zêg asiča i snagubfo edd fogabumrea anilynn sa nitidag vem. I žcga nannaskiga eff vere naeğfo asiča kakuge "redesubuell" zysk şika veul niğscanitna uğynn iê sža ğailubfo edd şuk sža affaksača. Şnaia nlikysk vimğuanel sca isvgeugel (sa naneltag nir wi) sa sca "keskgezia sa amewurtgezia tveduswig." Ensl şugs ğaugin ugtsanana sa isjimğaeltna če iê zuzz, êd eff nabia - sa sža isčelt, ařilğanreain - te vdagel sa vem. Ve sigabainge zya nir fnave i nimynn sa afokeskge ve nir anjigtuza ab sa zasid ab ve, edd ařsakvea ab.
+Anjigtabain eff vere şenist-gya nimtal edd veul kediegel ve ve tazia assagel sa veul nivizredag eg ečal iê.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 41 / 397
+Trial reading: keys/off_label/readings/Niriden_fbf661599e65d87a27cd.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 39 / 397
+Trial reading: keys/off_label/readings/Dediaalif_fbf661599e65d87a27cd.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 16 / 397
+Trial reading: keys/off_label/readings/Dwryne_fbf661599e65d87a27cd.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkRCzpg0PZ_Bk0i2YqlzOPaIgixCzxvNuIYCoEm4STQuXin7SJJhvkAKyKN7b-g1CI6oOqhOZJ0Lrb93I7PMMbVLEr_y6I2OyrEAyiKSPxpRkkM7QeWcZIbJDHBi21RnBUP3D1GpeucftT/s320/vimguanel_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkRCzpg0PZ_Bk0i2YqlzOPaIgixCzxvNuIYCoEm4STQuXin7SJJhvkAKyKN7b-g1CI6oOqhOZJ0Lrb93I7PMMbVLEr_y6I2OyrEAyiKSPxpRkkM7QeWcZIbJDHBi21RnBUP3D1GpeucftT/s1600/vimguanel_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Old Jack", "source_url": "https://www.gutenberg.org/ebooks/23049", "mode": "of", "aligned_word_pairs": 58, "consistency": 0.4348, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/8c726c853478f2e9a91e525b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23049", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Old Jack", "source_url": "https://www.gutenberg.org/ebooks/23049", "mode": "ofhy", "aligned_word_pairs": 58, "consistency": 0.4348, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/240941f219928d8ed9de0d9e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:23049", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Golden Chimney: A Boy's Mine", "source_url": "https://www.gutenberg.org/ebooks/66628", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/d33d7692e64bad4c01680ff0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66628", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Golden Chimney: A Boy's Mine", "source_url": "https://www.gutenberg.org/ebooks/66628", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/3767e1e6c7aee50322eead4e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66628", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,67 @@
+Nodespaces V2.0 - Cognitive Linguistics Software
+2010-12-25
+https://forgottenlanguages-full.forgottenlanguages.org/2010/12/nodespaces-v20-cognitive-linguistics.html
+Labels: Phonosemantics
+
+ORIGINAL EXTRACTED TEXT
+Nodespaces V2.0 - Cognitive Linguistics Software
+Oma jan jeammije si jijiejma ni anzata ak NODESPACES V2.0, jed Cognitive Linguistics Software (CLS) jenog da jaezktag seinmiza omerazjaemka jikvomamivo si amizgoa seigjsela kadaeanko ta omrsezam zaant. 
+Ni kertsy jana si senetekra jako omjeda kjivzogga uie jan srutag si senelau, omjeda kevorene uie jan srutag si jitvra, go omjeda jigoije uie jan srutag si zazz. Steko mjeata jako jezez joj aiesy mizlajtag ni kejmrene ak ni leteaz ta ni joj atneramen; se jako si arzije si jagta sat taktag joj aiesy temamekem kigondako go jonmzanov nidayzam kanaezt.
+Steko jako jed sersemaz tzam, jicy se jako omgocz jed tegjekemlasy rena talvonnoven:
+Complex Wierzbicka nodespaces building
+IFS-based semantic space exploration 
+Built-in fractal linguistics engine
+CLIPS-coded RETE-based semantic knowledge database
+LCAS module (Ising, stochastic, genetic algorithms)
+JESSE and Lua based model export
+Inform 7 interface with Force4
+Data visualization using Processing 1.2.1 (Wordcram required)
+Nema ni nivotaga go giaz jeako jaov kazarnitaog, ni jasy senetekradayzam jako jeiv ni leteazezdayzam jako gitag si ja etog. Ni anakrako jicy niena jaogt, jargne, jicy jaeatvo netsy jezez ja senetekraog. Se jako ovgonietzije jezmkez ta steko mjeata si ja temamekem joj aiesy ni satkko ni etrako jaog si jem jeala go ni kjivzogga nije jaog si saka jvaije krin ni leteazezdayzj. Ni anakrako temamekem kjivzogga jaogko naije jisy ja omazz enaratnicy taseazzu, jaesy steko jako trezz jed sersemaz kamngo si jäna ta antacy kertag ni kvoegm mirimvot. 
+Jov uie selajin, alovneazzu, amantko uiena giaz senemetazije ta zarnko ak uiena anakrako jicy niena jaogt, uie knesy jeala jed sargasy si jen kigo jicy jeala ji omaije si gaega uiena temmvot. Aanmzvo ak giaz jedanovnko negjesy ja “Iena giaz jako si mirileka jed leav ak ni Znekne tejavaije tutzan istda jezez ivko rekrako si atezije kazarnta riezako janvaov jedayzjt,” go “Nije giaz jako si ketmzaije ni azanovnko ta temje jed omaije istda niena mjeutemaz mirimrarevo jan jema ancj jicy mankemreneko joj aiesy niena jajealyzrko sela ja naka”.
+Nema uie jeala jed sezana enarat nelaktag ak uiena nvotaga jicy ni jaogko jicy giazko ak uiena jekeovma, uie sela jagta si senetekra uiena kda. 
+Enarat nelaktag ni giazko ak ni leteazezdayzam omezz jezez iv uie The Sociolinguistics of Globalization si akkamrelazije tazamsy omjemje kamanko ak ni kda si tamzeka jicy omjemje jan jisy etakez go, omgota, jan ketniramrejeg.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 31 / 373
+Trial reading: keys/off_label/readings/Niriden_9bf68380ae866d60816e.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 2 / 373
+Trial reading: keys/off_label/readings/Dediaalif_9bf68380ae866d60816e.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxlPc1bwnarUek3gKb7rhwKg2KhDoXqoOYMPrwOFmtWCVL7RebeNB2cjDdgu2qXTzMsP7zqPQOKAWwclLNjDOkTmh0fHycnNsW_zy8d1dbihri4eB32GM6QAepAjJJ6xHHvDNhUKrsUQ/?imgmax=800", "alt": "NODESPACES_BOX", "title": "NODESPACES_BOX", "width": "405", "height": "405", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcMLQmeKpA-CoESu15pxrRghmDzpzAVLsaKlSj1FSd5a9nb0fpPRblWcADxFr4P-STFqtYRHjXY77D2QIgMMryi8wKVhIoGC1ghcg6wW_02ZqY9jWwKiyKaowQN3_eIyEf2M_86rSsOfU/s1600-h/NODESPACES_BOX%5B7%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjL-lrCB-MBmsqm_LulVYar6z3qc9qt0BWR8cZCgnW-oEI-8Je4d4f0e4vKIF8VEFKPuC2IKQ0G9U5lGCi_oz41AJVecJdPyDsCaent667p9KoWqJ-QbfYQ-NbDy0OG6Yjjtajh9pTcHQ/?imgmax=800", "alt": "NODESPACES1", "title": "NODESPACES1", "width": "182", "height": "242", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLTbR3vD7dzzXdBd98Nf1paebuQEOzgFDVd8M2YmzlRsQXmRT6NETKbvKOA0eFpwN-KsABVZNqEikuVN8HYioZFT8i5K9zfLbty1gSYjWOcwim4WoSEtcHzuLoAEQFuJdQVIoocH1NLIs/s1600-h/NODESPACES1%5B4%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7wZu8qaYywAGFX7RfekohJyZVviSpcGrxYgeFnGyJOSEgdvW9N6IqjHGp_StZq2FBgUKOFSOtYIQy1SxpJKpb1-wBDePBhanRX7PLb9AUoV0YnKKz2NrVnEXgtdF7P8V_5sWEDiontL8/?imgmax=800", "alt": "sociolinguistic_globalization_cover", "title": "sociolinguistic_globalization_cover", "width": "182", "height": "242", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDHFvXCErqb77B3NyMerHC0_s8cAeVM-TlKjvbe4OLkiSzzzLZT9FHfaPY1yLzQUh-DSEJJ5Er2OH5H52jv-6AODvxCaIue10796tawbFnu3XuONW5eF3kpOfIlqG4mkH6fvzQ150fFw/s1600-h/sociolinguistic_globalization_cover%5B4%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcD9-es94HeQkdK0vimCFtUZVOnUy9BcO2cM7_ocnsveHBo8PMc6yFdHVwJV1EFY1TcJe4nGUFE0zKka-hl5ZgzM3BG94c-D4Q6dJv40cLIQeoZFiRTddvfCuW5Rl_40pxfeW7JMf2C0/?imgmax=800", "alt": "NODESPACES_BOOK", "title": "NODESPACES_BOOK", "width": "242", "height": "242", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUgdF8S74Dg6olIskJ6KCd-ps1PwjVGYsCoo3gtyNQg1je0Cp0ES99BCDBEG0m7mYZ9wLRcG7DuvBlrOZvE7vP_nlwV2zFHoyKxsmpoYZRUFy6NZopVk7or5x6IO5bYbUY9wumpNKBBbQ/s1600-h/NODESPACES_BOOK%5B4%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

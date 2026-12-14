@@ -1,0 +1,86 @@
+The Latin Dialect of the Ager Faliscus
+2009-12-29
+https://forgottenlanguages-full.forgottenlanguages.org/2009/12/the-latin-dialect-of-ager-faliscus.html
+Labels: Ladd cryptolect
+
+ORIGINAL EXTRACTED TEXT
+1. Faliscan is one of the three best documented Latin dialects (the other two being those of Rome and of Praeneste). The useable Faliscan material consists of c.355 inscriptions, and although in many cases these contain little more than names, they provide a surprisingly large amount of linguistic data.
+2. The Faliscan material is relatively old. Most inscriptions date back to the first half of the third or the second half of the fourth century, a period for which there are few documents for most of the other Italic languages, while even for the earliest period the number of Faliscan inscriptions is comparatively large.
+3. The interest of Faliscan is enhanced by the location of the area where it was spoken. Lying between the areas where Etruscan, Sabellic languages, and Latin were the native languages, and surviving the domination of the Etruscan culture, as well as, for a long time, the expansion of Rome, it is of considerable interest for the study of language contact in ancient Italy.
+Wèalàkt id Lánslóaslà
+Issa s'lein lòdeblàm ladd wès sdìdy idda ywér wòbasgwèn idda aeon wèalàkt vaj aeon inwélònwént lánslóaslà, sòlé wèsyssóon ladd s'yy yam wéwúlu wèalàkt idda lenydíry. Iz anvar gwí lùdèd raz s'outsòt yt yam usò s'dèrim wèalàkt’ sleé onat sha aeon slàoslàewúgwèl daèant ladd aeon lánslóaslà, id lùt, issa idda sòlédilés anlu, sha sòjíal vaj szir ayns-slàdeup daèants (sòjíolàkts vaj iwèolàkts) issa yll. S'ledèèal unwér wèsyssóon sleé sóléidy anes lùt alzáw isòláding dek daèants, sloydder yljìlé id indèésding wès siud gwí .
+S'uesdion ladd s'wéwúlúdion ladd wèalàkt gwèn, fudd s'nulà, gwí aplòdeaslíd fdem aeon sòjíobanslóisdik id fdem aeon sdèsúkdìel máint ladd jeew. S'ekskzàsóddeat sòjíobanslóisdik wéwúlúdion ladd wèalàkt idda lòrslaps gwíst demleèzed ifeshi s'ansòslíekk agwet aeon lánslóafrà gwíing aeon wèalàkt sem aeon szir reven ymra: raedd owér nurds, iz idda s'mábadiks gwíslind s'lánslóaslà yt wéjíwé, lánslóaslà gwíing sòléwèng usòd ifeshi aeon slàdeup yt raenid sòlé léadeé ladd mábadigwèl inwélònwénslí, id wèalàkt, ifeshi aeon slàdeup yt idda aeon iwéndiwúablà debslàdeup ladd aeon lárfràr jìmlílúty gwét raenid lù inwélònwént sdédìs.
+Gabriël Cornelis Leonides Maria Bakkum
+742 l., PDF (www.zineb.webs.com)
+2009.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 103 / 193
+Provenance: inventory_leads/all_ladd_partial_readings.json
+[Wèalàkt] {and|with} language
+as the [lein] [lòdeblàm] of this study is [ywér] [wòbasgwèn] is {a|an|do} [wèalàkt] or {a|an|do} [inwélònwént] language , some discussion of the day [yam] [wéwúlu] [wèalàkt] is [lenydíry] . it [anvar] be noted at the [outsòt] {that|what} [yam] [usò] the [dèrim] [wèalàkt’] [sleé] only for {a|an|do} geographical variant of {a|an|do} language , {and|with} not , as is [sòlédilés] [anlu] , for [sòjíal] or [szir] [ayns-slàdeup] [daèants] [sòjíolàkts] or [iwèolàkts] as well . the [ledèèal] [unwér] discussion [sleé] [sóléidy] [anes] not [alzáw] [isòláding] [dek] [daèants] , however [yljìlé] {and|with} [indèésding] this [siud] be .
+the [uesdion] of the [wéwúlúdion] of [wèalàkt] [gwèn] , on the [nulà] , be [aplòdeaslíd] from {a|an|do} [sòjíobanslóisdik] {and|with} from {a|an|do} structural point of view . the [ekskzàsóddeat] [sòjíobanslóisdik] [wéwúlúdion] of [wèalàkt] is perhaps [gwíst] [demleèzed] {by|of} the [ansòslíekk] about {a|an|do} [lánslóafrà] [gwíing] {a|an|do} [wèalàkt] with {a|an|do} [szir] [reven] [ymra] : in other [nurds] , it is the [mábadiks] [gwíslind] the language {that|what} [wéjíwé] , language [gwíing] [sòléwèng] used {by|of} {a|an|do} [slàdeup] {that|what} has some [léadeé] of [mábadigwèl] [inwélònwénslí] , {and|with} [wèalàkt] , {by|of} {a|an|do} [slàdeup] {that|what} is {a|an|do} [iwéndiwúablà] [debslàdeup] of {a|an|do} [lárfràr] [jìmlílúty] but has [lù] [inwélònwént] [sdédìs] .
+[Gabriël] [Cornelis] [Leonides] [Maria] [Bakkum]
+[742] [l] . , [PDF] [www] . [zineb] . [webs] . [com]
+[2009] .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 18 / 181
+Trial reading: keys/off_label/readings/Dwryne_075d11f1db8d0a1d5bd8.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 7 / 181
+Trial reading: keys/off_label/readings/Dediaalif_075d11f1db8d0a1d5bd8.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 5 / 181
+Trial reading: keys/off_label/readings/Niriden_075d11f1db8d0a1d5bd8.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 63,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/the-latin-dialect-of-ager-faliscus.html",
+      "title": "The Latin Dialect of the Ager Faliscus",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5OrNUiLkVHISk6sIT79waxuhIHFJ_FcuyWbCJM1I459KImChxiIK81NxNR8opYyJVtXD1JYEwmBRwgCrWNh_BvYIQJ8kOlJe89SuK8wnAmYt2bhQqpr76LFPA1xuxPph4LKESHNcoYA/s320/faliscus_cover1.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5OrNUiLkVHISk6sIT79waxuhIHFJ_FcuyWbCJM1I459KImChxiIK81NxNR8opYyJVtXD1JYEwmBRwgCrWNh_BvYIQJ8kOlJe89SuK8wnAmYt2bhQqpr76LFPA1xuxPph4LKESHNcoYA/s1600-h/faliscus_cover1.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5OrNUiLkVHISk6sIT79waxuhIHFJ_FcuyWbCJM1I459KImChxiIK81NxNR8opYyJVtXD1JYEwmBRwgCrWNh_BvYIQJ8kOlJe89SuK8wnAmYt2bhQqpr76LFPA1xuxPph4LKESHNcoYA/s1600-h/faliscus_cover1.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_img/APIUysjeIa3KkmSLnRv3YFzRR_wlsUASKcluqh3-1QOHG0NQHEsQ6PtWxmczu0tQ7HZpEjdD82cq1lFgipk=s1600",
+      "path": "inventory_leads/all_2009_images/63_00.jpg",
+      "sha256": "b357b8613f25a5e2704c0043774a2b9c4922d31d823c6f82027929ecddf19751",
+      "bytes": 18071,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/63_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5OrNUiLkVHISk6sIT79waxuhIHFJ_FcuyWbCJM1I459KImChxiIK81NxNR8opYyJVtXD1JYEwmBRwgCrWNh_BvYIQJ8kOlJe89SuK8wnAmYt2bhQqpr76LFPA1xuxPph4LKESHNcoYA/s320/faliscus_cover1.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5OrNUiLkVHISk6sIT79waxuhIHFJ_FcuyWbCJM1I459KImChxiIK81NxNR8opYyJVtXD1JYEwmBRwgCrWNh_BvYIQJ8kOlJe89SuK8wnAmYt2bhQqpr76LFPA1xuxPph4LKESHNcoYA/s1600-h/faliscus_cover1.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

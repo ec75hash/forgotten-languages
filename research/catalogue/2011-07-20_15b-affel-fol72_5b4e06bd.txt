@@ -1,0 +1,75 @@
+15b - Affel fol.72
+2011-07-20
+https://forgottenlanguages-full.forgottenlanguages.org/2011/07/15b-affel-fol72.html
+Labels: Dediaalif
+
+ORIGINAL EXTRACTED TEXT
+
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Dediaalif; known tokens 0 / 0
+Provenance: keys/Dediaalif/readings.json
+Reading file: keys/Dediaalif/2011_07_15b-affel-fol72_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+No nonzero off-label trial reading recorded.
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2011/07/15b-affel-fol72.html",
+      "date": "2011-07-20",
+      "title": "15b - Affel fol.72",
+      "asset": {
+        "tag": "img",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXSltdo6J7PBAlqThm38dd_WhHjB3jK4f4_9DO3wotvnxK2z685FnJal2-BFOdsiGnKOWVgTRvC6e142PB3Mgwi2JJbNtcg8_ETU2Gkhz1JpPwNdXi7iqvhu9ezYRcENcjdCCydh0uNEc/?imgmax=800",
+        "alt": "Affel's Notebook Folio 72 Text",
+        "title": "Affel's Notebook Folio 72 Text",
+        "width": "391",
+        "height": "554",
+        "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvMIPxCNV5hwRF7vepyjJuELzzvJRw6j4SSolaoqzl3kCiuN2A9z3JSu7tbkwfKdVoMq0_8ILlGSCzcsDKdqh2o1RXQvRy5PFx-Mp6DUP37SFSXjI9XpIBEYwzrOmrOutiny8ahDaKmw0/s1600-h/Affel%252527s%252520Notebook%252520Folio%25252072%252520Text%25255B6%25255D.jpg",
+        "srcset": null
+      },
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvMIPxCNV5hwRF7vepyjJuELzzvJRw6j4SSolaoqzl3kCiuN2A9z3JSu7tbkwfKdVoMq0_8ILlGSCzcsDKdqh2o1RXQvRy5PFx-Mp6DUP37SFSXjI9XpIBEYwzrOmrOutiny8ahDaKmw0/s1600/Affel%252527s%252520Notebook%252520Folio%25252072%252520Text%25255B6%25255D.jpg",
+      "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvMIPxCNV5hwRF7vepyjJuELzzvJRw6j4SSolaoqzl3kCiuN2A9z3JSu7tbkwfKdVoMq0_8ILlGSCzcsDKdqh2o1RXQvRy5PFx-Mp6DUP37SFSXjI9XpIBEYwzrOmrOutiny8ahDaKmw0/s1600/Affel%252527s%252520Notebook%252520Folio%25252072%252520Text%25255B6%25255D.jpg",
+      "http_status": 200,
+      "image_file": "image_gaps/2011-07-20_0654_00.jpg",
+      "sha256": "19b131b3d1b4d4eedf9796424f6e2545634ad69c61bf2af804693f1dfcffdb92",
+      "bytes": 87718,
+      "mime": "image/jpeg",
+      "ocr_file": "image_gaps/2011-07-20_0654_00.txt",
+      "ocr_status": 0,
+      "ocr_text": "4 Ryser Wayagsr,\n\nAEN EROS petite\nMETAS Pal RAE CHEE WTAPE\nSeog aagen oem rgrin\n\n% sips Meo wleee\nESAADs RS WME CSAEES\n\nfoe eg, CSR\n\nI pees\n\n",
+      "ocr_stderr": "",
+      "status": "downloaded; OCR attempted",
+      "ocr_manifest": "image_gaps/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": true,
+  "image_assets_without_text_fingerprints": true,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXSltdo6J7PBAlqThm38dd_WhHjB3jK4f4_9DO3wotvnxK2z685FnJal2-BFOdsiGnKOWVgTRvC6e142PB3Mgwi2JJbNtcg8_ETU2Gkhz1JpPwNdXi7iqvhu9ezYRcENcjdCCydh0uNEc/?imgmax=800", "alt": "Affel's Notebook Folio 72 Text", "title": "Affel's Notebook Folio 72 Text", "width": "391", "height": "554", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvMIPxCNV5hwRF7vepyjJuELzzvJRw6j4SSolaoqzl3kCiuN2A9z3JSu7tbkwfKdVoMq0_8ILlGSCzcsDKdqh2o1RXQvRy5PFx-Mp6DUP37SFSXjI9XpIBEYwzrOmrOutiny8ahDaKmw0/s1600-h/Affel%252527s%252520Notebook%252520Folio%25252072%252520Text%25255B6%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Image transcription remains unresolved; no ordinary body text was extracted from the archived HTML.
+No nonzero partial-key reading is currently recorded for the extracted text.

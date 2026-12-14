@@ -1,0 +1,98 @@
+Ibero-Punic Corpus from Eliskes-Elisces
+2011-08-24
+https://forgottenlanguages-full.forgottenlanguages.org/2011/08/ibero-punic-corpus-from-eliskes-elisces.html
+Labels: Eska, Guanche, Pre-Indoeuropean
+
+ORIGINAL EXTRACTED TEXT
+Ibero-Punic Corpus from Eliskes-Elisces
+ESK800 
+800 'eshshah esh-shaw' 
+sitinis kiek 784; shunusan: shunusan. 
+shuskanan ESK784 
+ESK801 
+801 'ishshah ish-shaw' 
+biniken shunitita keir 800, kiat turtin keat shuskenta ruskiken tituskke; rekinste, shuskenta litisu-timarra; kiat rusiken kiek mitaben likuskba: (timarra, likuskba), (buririsk) tikitban shunusan. 
+shuskanan ESK800 
+ESK802 
+802 'ishshah ish-shaw' 
+sitinis kiek 376 shurusmi 582; nitinbin menatmi, nashiym {naw-sheem'}; shuskenta shiriikban (turtin keat biniken shunitita shatimke tituskke keir 582): (shuskatka, mitrita) ess, shanunre, sikitban, kusiku, X natunkur, + misunan, kerusen, + nuskatban, sikatre, shiriikban. Bisersk tenatbin keat Kerunba. 
+shuskanan ESK376 
+shuskanan ESK582 
+shuskanan ESK582 
+ESK803 
+803 'ashuwyah ash-oo-yah' 
+sitinis rimitike kinekiku keuk shiriatke renatste ruserre buskinike kiike 
+susiken; tenisen: tenisen. 
+ESK804 
+804 'Ashshuwr ash-shoor' 
+shurusmi i Ashshur {ash-shoor'}; shuskinan keuk 833 (keat biniken tituskke kiek shariku); Ashshur, biniken bunansk maturen kiek Shem; shinenan nuskanre shititre labirira biniken manartin latitu tikitban labirien (shabimta. e. Reninis), busitban bikusis labirira busitban shitarita: Asshur, Assur, Reninis, Assuri. 
+Shuskanan 838. 
+ESK1514 
+1514 Gacham gah'-kham 
+keuk shiriatke renatste ruserre buskinike kiike likerste; shiriabta; Gacham, shuskenta maturen kiek Nahor: Gaham. 
+ESK1515 
+1515 Gachar gah'-khar 
+keuk shiriatke renatste ruserre buskinike kiike lantin; ririsk; Gachar, kerusen kiek biniken Nethinim: Gahar. 
+ESK1516 
+1516 gay' gah'-ee 
+shurusmi (leniktin) bekabtin {gah'-ee}; litbin (tikitban shekisiku) keuk biniken shunitita ruserre keir 1466 (shurenkur); shuskenta turintin (keuk busitban likikbin nerinis; risuskban, tikanmi, kiat lisuskste shuskenta kenuskbin shurusmi lanikre-sharabste): kunabste. 
+shuskanan ESK1466 
+ESK1517 
+1517 giyd gheed 
+litbin keuk 1464; shuskenta bimusen (keir ritis); tikitban shusunen, shuskenta kunikste: nuskabtir. 
+shuskanan ESK1464 
+ESK1518 
+1518 giyach ghee'-akh 
+shurusmi (leniktin) goach {go'-akh}; shuskenta larerre ruserre; kiike mitustin larurtin (keir simarre), likunan kiike barinbin: ritunke larurtin, labor kiike kanenta larurtin, raniktir larurtin, ruskuskste, shurabban lerurtir. 
+ESK1519 
+1519 giyach ghee'-akh 
+(Arami) shurusmi (leniktin) guwach (Arami) {goo'- akh}; lerusu kiike 1518; kiike nuskurre larurtin: rerarike. 
+Belas, Guanche, Iberian, Eska 
+Eska Inscriptions - Northwestern Mauritania Corpus 
+Lybico-Berber Linguistics 
+Mesapii 
+Sabanra 
+Sabanra 2
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 3 / 306
+Trial reading: keys/off_label/readings/Dediaalif_44bdacd8ae9aa33dde4f.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 2 / 306
+Trial reading: keys/off_label/readings/Niriden_44bdacd8ae9aa33dde4f.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6R1mzywnzQ__Z7XCJ3WtIkzU-Yf8q17n_S-BV3tgXAhyBjur2zuZED3WGWw7rSKfW2OjuRYSuO2nyg5Z6mgz78Mn9tWqeA3_WCGPkqrz_qaVUq_X_ECsBF8sOHv1jfCZzo5wM8W10Uao/?imgmax=800", "alt": "Ibero-Punic Corpus from Eliskes-Elisces Cover", "title": "Ibero-Punic Corpus from Eliskes-Elisces Cover", "width": "233", "height": "411", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhDETWzBJY9FDicBPgr4dRQ0Mw2gRb5mj_sa58C5Ry_b1xLvmX1r0iCTS0xtOZF_RqHNEUsvvTN66XDrMpAGBFSeyn0B3rbqT_TO_67SwAoa3h_HkA1AwWyBcOIEoZIUWErTnKIWw7YbY/s1600-h/Ibero-Punic%252520Corpus%252520from%252520Eliskes-Elisces%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0_hPMTt-OXx7Lgs4ZnH4sYFyrzudNgxhqkaHgDERo1OVpUClY0oA10_BzLzxrbEfuK0Qds5RHARw7BQBUJLMfNPf0KZG0sBv2EaGUeEnRagLx4XIxTK8OA4EeynBg6I2-ah_ItAWFk28/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,77 @@
+Aşred mūm aşwok işquwa far
+https://forgottenlanguages-full.forgottenlanguages.org/2021/12/asred-mum-aswok-isquwa-far.html
+STATUS: multi_anchor_source_match
+SOURCE: Project Gutenberg 8187
+https://www.gutenberg.org/cache/epub/8187/pg8187.txt
+
+Machine source attribution and provisional word mappings; original/source differences require review. This is not a fully reviewed translation.
+
+PARAGRAPH 3 — unresolved_alignment
+ORIGINAL: Ifefeg atdūç aşroliy ka ecijug numaķ icu mā şoh iziaż ņar ufiol ilem ka, sesuvniş şoh igayo ka redubniş şoh iziaż. Atvakuņ ifefeg doeż atnulob ikazod, atnulob isubiķ, hūv işduih hūv ifefeg imatel ūk mīw işfiniviŗ mīw işnocez imosiņ, hūv ratim ilem ka ucigeh mīw işlosab.
+SOURCE CANDIDATE: oar's cadence sung this lay trio our home is on the sea boy our home is on the sea when nature gave the ocean wave she markt it for the free whatever storms befall boy whatever storms befall the island bark is freedom's ark and floats her
+LITERAL GLOSS (unknowns in brackets): oar's their [asroliy] [ka] [ecijug] our [icu] [ma] the [iziaz] [nar] [ufiol] [ilem] [ka] [sesuvnis] the [igayo] [ka] [redubnis] the [iziaz] [atvakun] oar's [doez] [atnulob] [ikazod] [atnulob] [isubik] [huv] [isduih] [huv] oar's [imatel] [uk] [miw] [isfinivir] [miw] [isnocez] [imosin] [huv] [ratim] [ilem] [ka] [ucigeh] [miw] [islosab]
+
+PARAGRAPH 4 — unresolved_alignment
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Ŗeg atgodoh ūk işkareḑuŗ bāz maiņ aşde, io iahura mazda? Iahura mazda unaniz: qifog bāz işragaż ūk işkareḑuŗ, io işkoduŗ zarażuştra. Şoh işaci cigehniş şoh isovar ide şoh işretog cigehniş şoh iliniy ide mā şoh isiwaķ mūm numaķ icubaţ atliguş inihoż şoh işhiy da cigehniş şoh ide mā şoh isiwaķ mūm numaķ ijovoh, numaķ ijovoh ūk işjey işbiku far, numaķ işhusen nūb, ūk işjey alo.
+SOURCE CANDIDATE: trusts to summer skies to rosa say why should the girl+of my soul be in tears tory pledges to sir hudson lowe to the boston frigate to the fire fly to the flying fish to the honorable w r spencer to the lady charlotte rawdon to the large and beautiful miss to the lord viscount forbes to the marchioness dowager+of donegall
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [reg] [atgodoh] [uk] [iskaredur] [baz] [main] [asde] [io] this lay this lay trio [qifog] [baz] our [uk] [iskaredur] [io] [iskodur] [zarazustra] the [isaci] to the [isovar] they the [isretog] to the [iliniy] they [ma] the [isiwak] [mum] our [icubat] [atligus] [inihoz] the [ishiy] [da] to the they [ma] the [isiwak] [mum] our [ijovoh] our [ijovoh] [uk] [isjey] [isbiku] [far] our [ishusen] [nub] [uk] [isjey] [alo]
+
+PARAGRAPH 6 — unresolved_alignment
+ORIGINAL: Şoh iliniy ide cigehniş umori far hēz şoh icubaţ ide icag hūv aşbobuz şoh isiwaķ mūm şoh icubaţ ide. Şoh şēon cigehniş umori far hēz şoh inihoż ide isiwaķ mūm şoh inihoż ide. Şoh inihoż ide cigehniş umori far hēz şoh asam ifefeg irkeat icag hūv aşbobuz şoh isiwaķ mūm şoh iziaż ide. Şoh iziaż ide cigehniş umori far hēz şoh ijovoh ide aşbobuz şoh isiwaķ mūm şoh ijovoh ide.
+SOURCE CANDIDATE: the eddy's whirling course when hark some desperate foot has sprung among the rocks the chain is flung the oars are up the grapple clings and the tost bark in moorings swings just then a day beam thro the shade broke tremulous but ere the maid can see from whence the brightness
+LITERAL GLOSS (unknowns in brackets): the [iliniy] they to [umori] [far] [hez] the [icubat] they [icag] [huv] [asbobuz] the [isiwak] [mum] the [icubat] they the [seon] to [umori] [far] [hez] the [inihoz] they [isiwak] [mum] the [inihoz] they the [inihoz] they to [umori] [far] [hez] the [asam] oar's cadence [icag] [huv] [asbobuz] the [isiwak] [mum] the [iziaz] they the [iziaz] they to [umori] [far] [hez] the [ijovoh] they [asbobuz] the [isiwak] [mum] the [ijovoh] they
+
+PARAGRAPH 7 — unresolved_alignment
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh isovar ide, ŗeg atgodoh bāz utaheç ūk mīw iqageņ? Iahura mazda unaniz: mīw iqageņ aşnonal mīw nabanazdişta işevet ţot iştuvar işribah aşquseķ. Ę. Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh iliniy ide, ŗeg atgodoh bāz utaheç ūk mīw iqageņ? Iahura mazda unaniz: mīw iqageņ aşnonal mīw nabanazdişta işevet ţot işragaż işribah aşquseķ.
+SOURCE CANDIDATE: on the lip the sigh delays when the first summer bee when the sad word when the wine cup is smiling when thou shalt wander when through the piazzetta when to sad music silent you listen when twilight dews where are the visions where is the slave where is your dwelling ye sainted where shall we bury our shame
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] our [iziaz] [ivafon] the [isovar] they [reg] [atgodoh] [baz] [utahec] [uk] [miw] [iqagen] this lay trio [miw] [iqagen] [asnonal] [miw] [nabanazdista] [isevet] [tot] our home [asqusek] [e] [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] our [iziaz] [ivafon] the [iliniy] they [reg] [atgodoh] [baz] [utahec] [uk] [miw] [iqagen] this lay trio [miw] [iqagen] [asnonal] [miw] [nabanazdista] [isevet] [tot] our home [asqusek]
+
+PARAGRAPH 8 — unresolved_alignment
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh icubaţ ide, ŗeg atgodoh bāz utaheç ūk mīw iqageņ? Iahura mazda unaniz: mīw iqageņ aşnonal mīw nabanazdişta işevet ţot işsenağ işribah aşquseķ.
+SOURCE CANDIDATE: my love thro the long day welcome sweet bird thro the sunny air winging when evening shades are falling when the balaika when time who steals our years
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] our [iziaz] [ivafon] the [icubat] they [reg] [atgodoh] [baz] [utahec] [uk] [miw] [iqagen] this lay trio [miw] [iqagen] [asnonal] [miw] [nabanazdista] [isevet] [tot] our home [asqusek]
+
+PARAGRAPH 9 — unresolved_alignment
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh inihoż ide, ŗeg atgodoh bāz utaheç ūk mīw iqageņ? Iahura mazda unaniz: mīw iqageņ aşnonal mīw nabanazdişta işevet ţot işez işribah aşquseķ.
+SOURCE CANDIDATE: my love thro the long day welcome sweet bird thro the sunny air winging when evening shades are falling when the balaika when time who steals our years
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] our [iziaz] [ivafon] the [inihoz] they [reg] [atgodoh] [baz] [utahec] [uk] [miw] [iqagen] this lay trio [miw] [iqagen] [asnonal] [miw] [nabanazdista] [isevet] [tot] our home [asqusek]
+
+PARAGRAPH 10 — unresolved_alignment
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh iziaż ide, ŗeg atgodoh bāz utaheç ūk mīw iqageņ? Iahura mazda unaniz: mīw iqageņ aşnonal mīw nabanazdişta işevet ţot işheguş işribah aşquseķ.
+SOURCE CANDIDATE: my love thro the long day welcome sweet bird thro the sunny air winging when evening shades are falling when the balaika when time who steals our years
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] our [iziaz] [ivafon] the [iziaz] they [reg] [atgodoh] [baz] [utahec] [uk] [miw] [iqagen] this lay trio [miw] [iqagen] [asnonal] [miw] [nabanazdista] [isevet] [tot] our home [asqusek]
+
+PARAGRAPH 11 — unresolved_alignment
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh ijovoh ide, ŗeg atgodoh bāz utaheç ūk mīw iqageņ? Iahura mazda unaniz: mīw iqageņ aşnonal mīw nabanazdişta işevet ţot numaķ işzinaż aşquseķ.
+SOURCE CANDIDATE: my love thro the long day welcome sweet bird thro the sunny air winging when evening shades are falling when the balaika when time who steals our years
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] our [iziaz] [ivafon] the [ijovoh] they [reg] [atgodoh] [baz] [utahec] [uk] [miw] [iqagen] this lay trio [miw] [iqagen] [asnonal] [miw] [nabanazdista] [isevet] [tot] our home [asqusek]
+
+PARAGRAPH 12 — source_aligned_candidate
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh isovar ide, arsubub cigehniş şoh iqiriş atdūç ifefeg irkeat ifosuy? Iahura mazda unaniz: iştuvar işribah aşmayo żah şoh asah aştra, iştuvar işribah aşmayo żah şoh israoşo çarana.
+SOURCE CANDIDATE: band+of mariners from the isles+of sunny greece all song and smiles as smooth they floated to the play+of their oar's cadence sung this lay trio our home is on the sea boy our home is on the sea when
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] our [iziaz] [ivafon] the [isovar] they floated to the play+of their oar's cadence sung this lay trio our home is on the sea boy our home is on the [israoso] [carana]
+
+PARAGRAPH 13 — source_aligned_candidate
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh iliniy ide, arsubub cigehniş şoh iqiriş atdūç ifefeg irkeat ifosuy? Iahura mazda unaniz: işragaż işribah aşmayo żah şoh asah aştra, işragaż işribah aşmayo żah şoh israoşo çarana.
+SOURCE CANDIDATE: band+of mariners from the isles+of sunny greece all song and smiles as smooth they floated to the play+of their oar's cadence sung this lay trio our home is on the sea boy our home is on the sea when
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] our [iziaz] [ivafon] the [iliniy] they floated to the play+of their oar's cadence sung this lay trio our home is on the sea boy our home is on the [israoso] [carana]
+
+PARAGRAPH 14 — source_aligned_candidate
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh icubaţ ide, arsubub cigehniş şoh iqiriş atdūç ifefeg irkeat ifosuy? Iahura mazda unaniz: işsenağ işribah aşmayo żah şoh asah aştra, işsenağ işribah aşmayo żah şoh israoşo çarana.
+SOURCE CANDIDATE: band+of mariners from the isles+of sunny greece all song and smiles as smooth they floated to the play+of their oar's cadence sung this lay trio our home is on the sea boy our home is on the sea when
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] our [iziaz] [ivafon] the [icubat] they floated to the play+of their oar's cadence sung this lay trio our home is on the sea boy our home is on the [israoso] [carana]
+
+PARAGRAPH 15 — source_aligned_candidate
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh inihoż ide, arsubub cigehniş şoh iqiriş atdūç ifefeg irkeat ifosuy? Iahura mazda unaniz: işez işribah aşmayo żah şoh asah aştra, işez işribah aşmayo żah şoh israoşo çarana.
+SOURCE CANDIDATE: band+of mariners from the isles+of sunny greece all song and smiles as smooth they floated to the play+of their oar's cadence sung this lay trio our home is on the sea boy our home is on the sea when
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] our [iziaz] [ivafon] the [inihoz] they floated to the play+of their oar's cadence sung this lay trio our home is on the sea boy our home is on the [israoso] [carana]
+
+PARAGRAPH 16 — source_aligned_candidate
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh iziaż ide, arsubub cigehniş şoh iqiriş atdūç ifefeg irkeat ifosuy? Iahura mazda unaniz: işheguş işribah aşmayo żah şoh asah aştra, işheguş işribah aşmayo żah şoh israoşo çarana.
+SOURCE CANDIDATE: band+of mariners from the isles+of sunny greece all song and smiles as smooth they floated to the play+of their oar's cadence sung this lay trio our home is on the sea boy our home is on the sea when
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] our [iziaz] [ivafon] the [iziaz] they floated to the play+of their oar's cadence sung this lay trio our home is on the sea boy our home is on the [israoso] [carana]
+
+PARAGRAPH 17 — source_aligned_candidate
+ORIGINAL: Io ikewiğ mūm şoh işenoķ işmekeg, iued işkoduŗ nūb! Mojaş numaķ iziaż ivafoņ şoh ijovoh ide, arsubub cigehniş şoh iqiriş atdūç ifefeg irkeat ifosuy? Iahura mazda unaniz: numaķ işzinaż aşmayo żah şoh asah aştra, numaķ işzinaż aşmayo żah şoh israoşo çarana.
+SOURCE CANDIDATE: band+of mariners from the isles+of sunny greece all song and smiles as smooth they floated to the play+of their oar's cadence sung this lay trio our home is on the sea boy our home is on the sea when
+LITERAL GLOSS (unknowns in brackets): [io] [ikewig] [mum] the [isenok] [ismekeg] [iued] [iskodur] [nub] [mojas] our [iziaz] [ivafon] the [ijovoh] they floated to the play+of their oar's cadence sung this lay trio our home is on the sea boy our home is on the [israoso] [carana]

@@ -1,0 +1,74 @@
+Proto-Eyak and the Na-Dene asymmetry
+2010-01-07
+https://forgottenlanguages-full.forgottenlanguages.org/2010/01/proto-eyak-and-na-dene-asymmetry.html
+Labels: Ladd cryptolect, Na-Dene, Proto-Eyak
+
+ORIGINAL EXTRACTED TEXT
+S'slàludik klássówúgwèdion ladd lùrid aléègwèn lánslóaslàs ys aeon lefrìr ked lùt s'leslìr isdee wíèng s'maoluer wòsò ladd aléègwèn banslóisdiks, ank gwíslán raedd s'ylúng gadars ladd s'19 sl. id slónlud s'wúrst wèrid ladd s'20 sl. Slàludik klássówúgwèdion raz wès dilé ys wòr làss aeon letdèr ladd wédèrlèlúng slieerjíes ladd éládionsóp, dek issa slad gwíen nurslíd szir ut raedd lóinsdéjíng wédéil sha s'inan-eudelòan lánslóaslàim, yn iz ys ladd esdébbasóng s'eksisdènslí ladd infreèdèd éládionsóps raz savo. Lòrslíidded ésòmblánslís gwítgadn lánslóafràim, lòèleèat raedd s'làksigwèl id lirwùzáslegwèl slaagidim, gwét edeth raedd s'éalm ladd tymázágy, szir reven nèdfo defwúslíd sha s'inkzàsóon ladd s'lánslóaslàim jìnslírlud raedd aeon jìmlin, gwét savo dío szir reven nèdfo alirwùus, lánslóaslà wòlèat.
+dú-ku-man-um-a 'you (thou) were born’
+D-2-VERB-AP-2
+a-tú-ku-man-um-a 'you (thou) were not born’
+NEG-D-2-VERB-AP-2
+Raedd lù slell lomgwír ladd insdénfrís, dek lánslóaslà wòlèbaes yé wén slàdeulòd daèousat raedd lárslàr delòrwòlèbaes, vaj fylá, fudd lòèleèat tymázáslegwèl slàdeunds. Wéé ys battlà jìnsòndes aling s'maoluers fudd s'dabawèty ladd wésò sligsler slàdeumangs id lùt lík lié fudd s'záyr.
+Moving from physical to cultural anthropology, traditional Yeniseic and Na-Dene communities actually share less affinity in their original economic lifeways than might seem at first glance, though the linguistic and folkloric evidence is not at variance with the real facts. In the recent past, both the Ket and the Athabaskans practiced a mobile hunting lifestyle in sub-Arctic forest terrain.
+S'édelts ladd jìmlóedidde alìatsós ren ilujedébat làss eksakt raz aeon dilé-wébid sòddeel anusùnd gadars lòèor dí s'wúrst slisdíègwèl anyléndédion ladd s'lánslóaslàim raedd esdion. Wès slolds dèsúe issa lík raedd s'old nurlid issa iz anes raedd s'luw, id jìnsòuentat szir atti dèmbtis neszir raz éjìnsdèsúkding banslóisdik éládionsóps ladd dek wébid líst intuldde aeon enbagsldèlud lèksdìé ladd, fudd s'olu sland, eksdènsódde jìmlóedidde ydé yt ren slàluelat jìnsósdènt raedd uabaty id, fudd s'owér, ladd éasòlud arslóléndédion yt adwééssòs ke argslim savo s'ejewénfrí raedd lòésònding s'banslóisdigwèlat list lòdeganblà jìnkzàsóons issa dí s'lìdìé ladd s'màrmásòd éládionsóp.
+Berman, Howard (1980). Review of: The Languages of Native America ed. by Lyle Campbell and Marianne Mithun. Austin: University of Texas Press, 1979.” International Journal of American Linguistics 46: 248–262.
+Boretzky, Norbert (1981). Das Indogermanistische Sprachwandelmodell und Wandel in exotischen Sprachen. Zeitschrift für vergleichende Sprachwissenschaft 95: 49–80.
+Vovin, Alexander (2002). Building a ’Bum-pa for Sino-Caucasian: A Reply to Sergei Starostin’s Reply. Journal of Chinese Linguistics, 30
+Werner, Heinrich (1999). Das Klassensystem in den Jenissej-Sprachen. Wiesbaden, Harrassowitz.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 142 / 327
+Provenance: inventory_leads/all_ladd_partial_readings.json
+the [slàludik] [klássówúgwèdion] of [lùrid] [aléègwèn] languages was {a|an|do} [lefrìr] if not the [leslìr] [isdee] [wíèng] the [maoluer] [wòsò] of [aléègwèn] linguistics , [ank] began in the [ylúng] years of the [19] [sl] . {and|with} [slónlud] the first [wèrid] of the [20] [sl] . [Slàludik] [klássówúgwèdion] at this time was far less {a|an|do} [letdèr] of [wédèrlèlúng] [slieerjíes] of [éládionsóp] , [dek] as had been [nurslíd] [szir] [ut] in [lóinsdéjíng] detail for the [inan-eudelòan] [lánslóaslàim] , {when|than} it was of [esdébbasóng] the [eksisdènslí] of [infreèdèd] [éládionsóps] at all . [Lòrslíidded] [ésòmblánslís] between [lánslóafràim] , [lòèleèat] in the [làksigwèl] {and|with} [lirwùzáslegwèl] [slaagidim] , but [edeth] in the [éalm] of [tymázágy] , [szir] [reven] [nèdfo] [defwúslíd] for the [inkzàsóon] of the [lánslóaslàim] [jìnslírlud] in {a|an|do} common , but all [dío] [szir] [reven] [nèdfo] [alirwùus] , language [wòlèat] .
+[dú-ku-man-um-a] ['you] [thou] [were] [born’]
+[D-2-VERB-AP-2]
+[a-tú-ku-man-um-a] ['you] [thou] [were] [not] [born’]
+[NEG-D-2-VERB-AP-2]
+in [lù] [slell] number of [insdénfrís] , [dek] language families were when [slàdeulòd] [daèousat] in [lárslàr] [delòrwòlèbaes] , or [fylá] , on [lòèleèat] [tymázáslegwèl] [slàdeunds] . [Wéé] was [battlà] [jìnsòndes] [aling] the [maoluers] on the [dabawèty] of these [sligsler] [slàdeumangs] {and|with} not [lík] more on the [záyr] .
+the [édelts] of comparative [alìatsós] are [ilujedébat] less [eksakt] at {a|an|do} [dilé-wébid] [sòddeel] [anusùnd] years [lòèor] to the first historical [anyléndédion] of the [lánslóaslàim] in [esdion] . this [slolds] [dèsúe] as [lík] in the old [nurlid] as it [anes] in the [luw] , {and|with} [jìnsòuentat] [szir] [atti] [dèmbtis] [neszir] at [éjìnsdèsúkding] [banslóisdik] [éládionsóps] of [dek] [wébid] {most|must} [intuldde] {a|an|do} [enbagsldèlud] [lèksdìé] of , on the one [sland] , [eksdènsódde] comparative [ydé] {that|what} are [slàluelat] [jìnsósdènt] in [uabaty] {and|with} , on the other , of [éasòlud] [arslóléndédion] {that|what} [adwééssòs] [ke] [argslim] all the [ejewénfrí] in [lòésònding] the [banslóisdigwèlat] {most|must} [lòdeganblà] [jìnkzàsóons] as to the nature of the [màrmásòd] [éládionsóp] .
+[Boretzky] , [Norbert] 1981 . [Das] [Indogermanistische] [Sprachwandelmodell] [und] [Wandel] [in] [exotischen] [Sprachen] . [Zeitschrift] [für] [vergleichende] [Sprachwissenschaft] [95] : [49–80] .
+[Vovin] , [Alexander] [2002] . [Building] a [’Bum-pa] [for] [Sino-Caucasian] : a [Reply] [to] [Sergei] [Starostin’s] [Reply] . [Journal] [of] [Chinese] [Linguistics] , [30]
+[Werner] , [Heinrich] [1999] . [Das] [Klassensystem] [in] [den] [Jenissej-Sprachen] . [Wiesbaden] , [Harrassowitz] .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 14 / 300
+Trial reading: keys/off_label/readings/Dediaalif_68961c62df2a6553b544.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 15 / 300
+Trial reading: keys/off_label/readings/Dwryne_68961c62df2a6553b544.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 11 / 300
+Trial reading: keys/off_label/readings/Niriden_68961c62df2a6553b544.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimEQSWM3A0pKuW4jmGTdfAyzV9EZZMKjo_AoHap4yMCeVa4HQdNJ_1Yap9471e96nPabChLdRvud5dvmXN8ZkXHfhyOB__4nDv0ADDrgFAK1rZwtotidnzImWf04OCpFRD-fDP6EPTD_V8/s320/nadene1_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimEQSWM3A0pKuW4jmGTdfAyzV9EZZMKjo_AoHap4yMCeVa4HQdNJ_1Yap9471e96nPabChLdRvud5dvmXN8ZkXHfhyOB__4nDv0ADDrgFAK1rZwtotidnzImWf04OCpFRD-fDP6EPTD_V8/s1600-h/nadene1_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

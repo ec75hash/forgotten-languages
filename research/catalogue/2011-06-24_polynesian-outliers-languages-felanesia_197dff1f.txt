@@ -1,0 +1,76 @@
+Polynesian Outliers Languages - Felanesia Mua'wao
+2011-06-24
+https://forgottenlanguages-full.forgottenlanguages.org/2011/06/polynesian-outliers-languages-felanesia.html
+Labels: Hawa, Polynesian
+
+ORIGINAL EXTRACTED TEXT
+Polynesian Outliers Languages - Felanesia Mua'wao 
+1. Futuna-Aniwa: 
+I Felanesia mua'wao mea Vanuatu nepakai wealaa hamaeku aameeka, Emae, Mele-Fila ka Hakeeme Futuna-Aniwa. Nua'weu aepepo liele pekahau aa'wiapeu naelu nakaemu koakau maleapia hapiawee la'wieku. Aiwoawai aelapio mapaamao nua'weu aameeka luahea welahaa aapiewua nekawae teakae liele pekahau i pawielu mea i leapea mea Vanuatu, nemakee i miapeo lakaa'weo mapaamao welahaa na'weahae nekawae kea'wio palaeho i pekahau liapei liwoalae wameewu aewui'woa. 
+Taapao i Vanuatu ai'woawai nua'weu lakaa'weo kawaahaa "isolated". Haleawii penahea i mamaahiu kawaakeu mea Oseania, nua'weu wealaa lakaa'weo mapaamao welahaa loapai penahea luahei la'waamaa la papie helenu hakiahio wawea'wii hakeahiu. Peapii i pemamae la'wiiwoi aamea nalaahaa aewiwoe mea kiewu, aameeka, ka liapei miewe nehawae i naawii menalae mea i laleapeo wia'wao mawaeli aahealau. 
+2. Mavea, Tutuba, Aore, Araki ka Tangoa: 
+Mavea, hahai'woa laleapeo liele la Vanuatu, maakeo poena kamea'wao wewuapio mea wi'woawii noahei ka waleahee la hewualei lewapau nuapee. 
+Mavea nehawae hahai'woa mehehe laleapeo, liele pekahau waweapea nakeenu saaheu hamaewi i neiwou i kameepu Mavea, hahai'woa siepo mea Espiritu Santo Waleahio, Vanuatu. Aena'waa penahea Tryon (1976: 133) "lexicostatistical" lawiiwoa, i namaepi mapea'waa liawao mea Mavea nehawae Tutuba, helenu 73.3 nuemo mea suewo ma'wei'woa, haweewe hamaewi hahai'woa aewi'woa mea 221 makiapio lakaapeu. I hakiaheu laleapeo Aore weiwoi i kawaeku namaepi liawao penahea Mavea (72.6 nuemo), pepahia pekahau Aepele Malo, Araki ka Tangoa, la kawaa'wau weawai mea aawaakae. 
+3. Paamese, Lopevi ka Ambrym: 
+I loeli aameeka ka'waemo aahealau, Paamese ka Ambrym, papaa'wia hahai'woa makeehi lahaewua peemo mea Kiwoalea Vanuatu aameeka (Crowley 1991: 183). Paamese mapaamao welahaa laleewa kekamea wealaa wahaakee, Kahaapae (N), Kiwoalea (C) ka Tuawia (S) Paamese.
+Nawai'wou mea nua'weu aepepo liele hamaewi i waleahio mea Paama. Lopevi, hahai'woa laehi mea Kiwoalea Paamese, weiwoi toakii liele hamaewi Lopevi Waleahio, nemakee nekeni i kakiapee kakiene miawea 
+palaeke, Lopevi saaheu ha'wei'woo penahea i naweahai pi'woepi mea Epi Waleahio, aepele mea Paama, aawiamai kuameu newuahie penahea maakia Paamese. Ambrym nehawae liele haleewa hamaewi i haheewue mea i waleahio mea Ambrym, nekamee mea Paama. Haheahii nehawae ai'woe liele la i teapiu mea Mele-Maat maweeka Peakaa Vila hamaewi Efate, wameewu hahai'woa koahee mea i kiahia mea aemapio teapiu naelu naheeki hahai'woa miawea palaeke la i 1950. 
+Mepepe hahai'woa moapiu mea leamai aaweamai hamaewi i aameeka mea Vanuatu, mi'woawaa Lela'wiu ka Crowley (2001). 
+4. Pileni ka Tikopian-Anutan:
+Mea i lelakei aameeka mea i Santa Cruz ai'woawai, wealaa kawialea lapeo mahialea wameewu Papua ka hakaiwoo wameewu Astranesia, mea 
+maakeo loeli aepepo Felanesia Miapeo aameeka. I “Papua” aameeka aepepo Äiwoo (Muapia), Nendö (Santa Cruz), Nanggu. I Astranesia aameeka aepepo: Nembao, Asumboa, Tanimbili, Buma, Vano, Tanema, Pileni ka Tikopian-Anutan. I loeli kakiapee hameakai, Pileni ka Tikopian-Anutan, aepepo Felanesia Miapeo aameeka. La aamea makeehi mahiahau maleakai aa'wiameo, kakeakio mea i aameeka penapea kapeapaa wa taakeo hamaewi i pua'waa mea lialae aa'weena ha'waapeu.
+Siewi, leweki aewuiwoi keakeo hewualei poamao laleapeo helenu hewualei toa'wei kuahiu wa taiwoa. Soaweo hawaapao poakae la aemapio sea'wii mapea'waa hapiakeo.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 38 / 482
+Trial reading: keys/off_label/readings/Dediaalif_197dff1f0dec44724461.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 33 / 482
+Trial reading: keys/off_label/readings/Niriden_197dff1f0dec44724461.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidcwOaZhEUzgPR3JnvF81cqKK94yDDO5Le7S7_r9F4UtK_G2w8c6fkHkS0ZxIdEFcQ0OUI_ZmJgLU8WAnBUW0cn7OP9WSfkmZOZPvrI-ExpwwHb4f_CZQzJIDhvVvxw_EFCg5beN0iir0/?imgmax=800", "alt": "Polynesian Outliers Languages Cover", "title": "Polynesian Outliers Languages Cover", "width": "236", "height": "415", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZVGcDOSSr-J8oF9lvL1PhljVcpQemyOxX0_hIc4IRgmIiXwiyXPKi3RrG4W4QBWp6n-FiV_fvVMs9SS4SWM7sEc1pMFwB-d45zR46TbAudgunKds9_ohWGkzj_CZSUQynOWDVlzc5HUM/s1600-h/Polynesian%252520Outliers%252520Languages%252520Cover%25255B5%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The counterfeiters", "source_url": "https://www.gutenberg.org/ebooks/76965", "mode": "omit_a_an:hy", "aligned_word_pairs": 48, "consistency": 0.45, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/48f0cf00dee21a80332bef72.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76965", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Man in the Brown Suit", "source_url": "https://www.gutenberg.org/ebooks/61168", "mode": "of", "aligned_word_pairs": 44, "consistency": 0.4545, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/c92f6006dc7aef26500e0948.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:61168", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Man in the Brown Suit", "source_url": "https://www.gutenberg.org/ebooks/61168", "mode": "ofhy", "aligned_word_pairs": 44, "consistency": 0.4545, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/a09430f64e45858ceaf931b1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:61168", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Journeys Through Bookland, Vol. 5", "source_url": "https://www.gutenberg.org/ebooks/11250", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.4167, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/3ce9b1b34437de2da7705612.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:11250", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Journeys Through Bookland, Vol. 5", "source_url": "https://www.gutenberg.org/ebooks/11250", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.4167, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/895c65e73c0175be78dc0f9b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:11250", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Book of cats and dogs, and other friends, for little folks", "source_url": "https://www.gutenberg.org/ebooks/69242", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.4545, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/cf653ef09fa3cd81602966f8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69242", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Book of cats and dogs, and other friends, for little folks", "source_url": "https://www.gutenberg.org/ebooks/69242", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.4545, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/c295ce111741d39f029b656e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69242", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Will Weatherhelm: The Yarn of an Old Sailor", "source_url": "https://www.gutenberg.org/ebooks/21505", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.75, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/0921b931043b2b5039b49dba.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:21505", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Golden Dream: Adventures in the Far West", "source_url": "https://www.gutenberg.org/ebooks/21734", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/913faa15e9b938b6f6d6ef8d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:21734", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Golden Dream: Adventures in the Far West", "source_url": "https://www.gutenberg.org/ebooks/21734", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/cf3ca66836a070ce582f5031.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:21734", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Webster's Unabridged Dictionary", "source_url": "https://www.gutenberg.org/ebooks/29765", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/a121d1e48e8fc58092b3bce6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:29765", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Webster's Unabridged Dictionary", "source_url": "https://www.gutenberg.org/ebooks/29765", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/aed80cf5a473dfec84c42215.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:29765", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "War medals of the British Army, and how they were won", "source_url": "https://www.gutenberg.org/ebooks/78811", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/72b2129011982efcb842afc7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78811", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,8 @@
+{
+  "status": "blocked_before_capture",
+  "time": "2026-11-09T17:15:37.661417+00:00",
+  "reason": "Metal default device is null; command queue creation failed",
+  "script_validation": "py_compile passed",
+  "new_alignment_results": false,
+  "original_artifacts_preserved": true
+}

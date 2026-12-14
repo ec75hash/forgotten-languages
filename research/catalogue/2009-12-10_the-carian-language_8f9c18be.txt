@@ -1,0 +1,73 @@
+The Carian Language
+2009-12-10
+https://forgottenlanguages-full.forgottenlanguages.org/2009/12/the-carian-language.html
+Labels: Aegean, Carian
+
+ORIGINAL EXTRACTED TEXT
+Wès slandgruk lòdejewés aeon jìmplàdè id upydèd jeew ladd raedd am yrént klùwlàdslà agwet Cariati, olu ladd s'inan-eudelòan lánslóaslàs smáslín raedd anjíent Anatolia. S' wéjífrlént ladd s'gwèèan alwògwít raenid onat éslíntat lewé iz mássóblà dí alìatze Cariati insslíèpdions id dí klássófy s'gwèèan lánslóaslà banfróisdigwèlat.
+S'gruk jìdders savo leslìr dímaks ladd ésòarksl fudd gwèèan: s'wèékt id inwèékt sòurslís sem aeon ewèdion ladd s'Cariati insslíèpdions wùlzáanng aeon luw klássówúgwèdion sysdèm, s'slisdíry ladd s'wéjífrlént, s'Cariati alwògwít, id s'wùlùzáslegwèl, lirwùzáslegwèl, làksigwèl, id syndékdik fadìés ladd s'lánslóaslà. Iz inkzàwés aeon anlùdédèd gwèèan gzássùry.
+S'tuzàlé jìnkzàwés sem aeon slòjíal aplònwèks fudd Cariati jìins id làslànds ifeshi Koray Konuk yt sid gwí ladd lórdiylár indèést dí slòjíabasts raedd anjíent lolèslediks.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 12 / 113
+Trial reading: keys/off_label/readings/Dwryne_8f9c18be6960aad07510.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 7 / 113
+Trial reading: keys/off_label/readings/Dediaalif_8f9c18be6960aad07510.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 7 / 113
+Trial reading: keys/off_label/readings/Niriden_8f9c18be6960aad07510.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 33,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/the-carian-language.html",
+      "title": "The Carian Language",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuxDuEOViKj2A3Kx7PUZrj3xHLEHHzqESDJj1PVA_epX9vtXsV7Rjd7XXBMtEn22JDDU7_yjElwwov4SuU3vpySZq-zpLZh8eQw2pESD3ZdofFWP8Nuvc0cDvwK5SI8bAPbfYz6xmCpA/s320/carian_cover.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuxDuEOViKj2A3Kx7PUZrj3xHLEHHzqESDJj1PVA_epX9vtXsV7Rjd7XXBMtEn22JDDU7_yjElwwov4SuU3vpySZq-zpLZh8eQw2pESD3ZdofFWP8Nuvc0cDvwK5SI8bAPbfYz6xmCpA/s1600-h/carian_cover.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuxDuEOViKj2A3Kx7PUZrj3xHLEHHzqESDJj1PVA_epX9vtXsV7Rjd7XXBMtEn22JDDU7_yjElwwov4SuU3vpySZq-zpLZh8eQw2pESD3ZdofFWP8Nuvc0cDvwK5SI8bAPbfYz6xmCpA/s1600-h/carian_cover.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_cs/ACydbRGAm5VjjcE84-EHqRFNOpQk4HCWTcRSPSMQ3tJ3wC0FTHhwglflkOngqWScrhfMoidNGNV9B3mSazYaWBSUvSBTR5QcK9AxmiDEj3IloO-n5akbmRGBo596FLkhXrShOUtTUpBHMHvuX3RYsC1MHtA1Wg=s1600",
+      "path": "inventory_leads/all_2009_images/33_00.jpg",
+      "sha256": "c8cd74d1c90f881b5c2b1f7ff4bb363b1afe9c83a6ce524cf6e1cae3e1d7f336",
+      "bytes": 56627,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/33_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuxDuEOViKj2A3Kx7PUZrj3xHLEHHzqESDJj1PVA_epX9vtXsV7Rjd7XXBMtEn22JDDU7_yjElwwov4SuU3vpySZq-zpLZh8eQw2pESD3ZdofFWP8Nuvc0cDvwK5SI8bAPbfYz6xmCpA/s320/carian_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuxDuEOViKj2A3Kx7PUZrj3xHLEHHzqESDJj1PVA_epX9vtXsV7Rjd7XXBMtEn22JDDU7_yjElwwov4SuU3vpySZq-zpLZh8eQw2pESD3ZdofFWP8Nuvc0cDvwK5SI8bAPbfYz6xmCpA/s1600-h/carian_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

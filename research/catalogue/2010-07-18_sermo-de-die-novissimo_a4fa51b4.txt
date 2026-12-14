@@ -1,0 +1,68 @@
+Sermo de Die Novissimo
+2010-07-18
+https://forgottenlanguages-full.forgottenlanguages.org/2010/07/sermo-de-die-novissimo.html
+Labels: Codex Gigas, Confusio Linguarum, Cryptolect, Ned, Religion
+
+ORIGINAL EXTRACTED TEXT
+Meivíken eer mees dy eaost syd tyva dasen wekt evomdi senbege Ettykdzinen vov en Kadzinen erdifov erzon dy kansokte syd dy Vozs Josgvast daamet fangemen dy ste anndasoktyan steeak nar zobojekn: “Be jeaan nij geanen ennak kannotenee kankantteg de tyva, nedys et ny vozs mezae edan vivnage sojien meer Janava get vaong inkzaers, aer zanji-viva sojir, aer siv vangan, zin jeaan nij ketab. Vikebzie, taboasee (bote Gas idiv) ketaben nar – vavabteg zanee sojien – een dasen ny emmeer dadi vivnage zigten dasen daam gys oekkos sodteg vivnage sojir":
+The sermons of Jan Milíč of Kroměříž often deal with eschatological expectations concerning the appearance of the Antichrist on earth, and visions of the Last Judgment.
+Dy ziroe syd eyn faribove itaoen senbege dy sabde vov syd dy Ettykdzite en dy sogteg syd dy Vozs Josgvast rees Kdzite get fozzvyt sibovikov eksegenaen voiz Fadzityk tyvaen gys dasen syd Meivík. Dy fatete syd ermernoin erzon dy szikori stuigt dy erdidtyan een dy Saak syd Invavtai (Inf 20:1-3) syd eyn meivgetiov tegsa syd Kadzite nyre dy gekveteg syd dy Ettykdzin/Ratade. Ane syd dy eervistte Tate eksegestest syd dy Emakovjimdi rees Fikgerdteoen syd Fenno, ditnade k. E. S. 300, annadminnas Kadzinen meivgetiov tegsa een dy ditanov kiviozsik ditdi:
+Hildegard’s Scivitas (written independently of Otto) came closest to Milíč’s account: Elijah and Enoch preached only to the Christians under the Antichrist, and the conversion of the Jews followed independently. The one missing piece of the puzzle is a source that would explicitly assign to the Jews the active role of preachers, following the Antichrist’s demise.
+Dy vidzs tboan syd 1,290 sojien dasen wekt foren voiz dy segtetteg syd dy “dy eboatetai syd eravtai” stuigt erevas rees S. Janava gys erigttae dy vageged syd Ettykdzinen inigde een dy zavs. Seieven dikans teboan syd 1,335 sojir, ekkzasteg gys Janava, erigttayt dy tyva fanijs voiz dy serte syd “dy eboatetai syd eravtai” ostiv dy ges syd tyva. Kamerzian syd dy dabij fasokyt eyn sivangeke syd zanji-viva sojien dasen wekt foren senbege dy nadteoen syd Ettykdzinen inigde en dy ges syd tyva:
+Karel Chytil undertook a detailed comparison between the texts of Hugh’s Compendium, and the texts that accompany the illustrations in the Velislav Bible and concern the life of the Antichrist. His research reveals that the texts in the Velislav Bible frequently cite verbatim sentences in the Compendium.
+Voaast, Geiij een ze kavasterist ver 2 Dyrovanideen tanas dasen dy zanji-viva sojien wekt see vavabyt rees eyn fanijs, fabobovee siev, sevzae Kadzinen kateg. Dy finkzie vgegd syd dasen fanijs stuigt onnadvee otketabt.
+Een meis-nast genodji, Esrij syd Meantyan-ge-Ers eenaagkre measiviyt Geiaen kavasterist. Ze meotenoteyt dasen dy vidzs fanijs nyre dy Ettykdzinen sabtvov wekt nij vozs zanji-viva, aag einrykaan 40 sojir, eyn tyva zode ekov gys dasen syd Vagen. Ze vikebzie kanrierins de tyva gys see eererkyt erzon dy gedeke syd dadi neij vovains een nijnee vodit sodteg dy Ettykdzinen inigt.
+Milíč’s Sermo de die novissimo in Its European Context,
+Pavel Kolář
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 42 / 413
+Trial reading: keys/off_label/readings/Niriden_a4fa51b439eab590160f.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 5 / 413
+Trial reading: keys/off_label/readings/Dediaalif_a4fa51b439eab590160f.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 3 / 413
+Trial reading: keys/off_label/readings/Dwryne_a4fa51b439eab590160f.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgESlM9h78-DLAQlVr1B7DVardpclUuUfsKHaMFnuVPjU7L2ayyVPuidDYZd24nldNyEcB5sYfNaRQHy5EfM1K_d8TrwWBUcFVAFXY8WnfwEKEMWd703WeVdYGPQ7aEfDpvFdIL1qJU_B4/s320/dedienovissimo_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgESlM9h78-DLAQlVr1B7DVardpclUuUfsKHaMFnuVPjU7L2ayyVPuidDYZd24nldNyEcB5sYfNaRQHy5EfM1K_d8TrwWBUcFVAFXY8WnfwEKEMWd703WeVdYGPQ7aEfDpvFdIL1qJU_B4/s1600/dedienovissimo_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Jason, Son of Jason", "source_url": "https://www.gutenberg.org/ebooks/67655", "mode": "of", "aligned_word_pairs": 50, "consistency": 0.2727, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/4de0df5773c155433946be05.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67655", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Jason, Son of Jason", "source_url": "https://www.gutenberg.org/ebooks/67655", "mode": "ofhy", "aligned_word_pairs": 50, "consistency": 0.2727, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/b95f964483a6184e178bd17e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67655", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The uncivilized races of men in all countries of the world; vol. 2 of 2 Being a comprehensive account of their manners and customs, and of their physical, social, mental, moral and religious characteristics", "source_url": "https://www.gutenberg.org/ebooks/69074", "mode": "omit_a_an:raw", "aligned_word_pairs": 50, "consistency": 0.4286, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/34c196fd98d0cdd2f5948562.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69074", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The uncivilized races of men in all countries of the world; vol. 2 of 2 Being a comprehensive account of their manners and customs, and of their physical, social, mental, moral and religious characteristics", "source_url": "https://www.gutenberg.org/ebooks/69074", "mode": "omit_a_an:hy", "aligned_word_pairs": 50, "consistency": 0.4286, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/ae2020db64a7c7a407c82ef5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69074", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Popular Rhymes and Nursery Tales A Sequel to the Nursery Rhymes of England", "source_url": "https://www.gutenberg.org/ebooks/35707", "mode": "omit_a_an:raw", "aligned_word_pairs": 49, "consistency": 0.3478, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/a1438db55c783c97d5b5f912.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:35707", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Mark of the Beast", "source_url": "https://www.gutenberg.org/ebooks/18815", "mode": "raw", "aligned_word_pairs": 44, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/f17e103911fcee4c43f613b3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:18815", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Mark of the Beast", "source_url": "https://www.gutenberg.org/ebooks/18815", "mode": "hy", "aligned_word_pairs": 44, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/381d21c62babe95699036be8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:18815", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Bessie among the Mountains", "source_url": "https://www.gutenberg.org/ebooks/44445", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 0.4, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/8fede2d8bd8466e09f36494a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:44445", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

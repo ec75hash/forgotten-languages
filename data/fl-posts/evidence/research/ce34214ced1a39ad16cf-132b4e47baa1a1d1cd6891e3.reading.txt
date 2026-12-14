@@ -1,0 +1,87 @@
+Hemuiş ke dubasa
+https://forgottenlanguages-full.forgottenlanguages.org/2022/07/hemuis-ke-dubasa.html
+STATUS: multi_anchor_source_match
+SOURCE: krishnamurti_first_last
+
+
+Machine source attribution and provisional word mappings; original/source differences require review. This is not a fully reviewed translation.
+
+PARAGRAPH 3 — unresolved_alignment
+ORIGINAL: Āsaymid meydaen eamaynaen keal nusane ālal hunaid mwyf da digiş nāsid hualem hadēm, taealiş da meydata dy raluke da digiş. Meydaur āsaymid doeż ānaynair ānanaf, ānaynair ky cykiş, āleykne deaşsa āleykne āsaymid āseydata āsa fuifke āsaynasa fuifke kenene lasur, āleykne uaylaynaiş hadēm vusuem fuifke laveid.
+SOURCE CANDIDATE: am still important it is i who am forgiving somebody as long as there is the attitude+of forgiving it
+LITERAL GLOSS (unknowns in brackets): have not does not [nusane] what [hunaid] to we man who [hualem] it [taealis] we [meydata] and [raluke] we man this have [doez] [anaynair] [ananaf] [anaynair] want [cykis] as long as have [aseydata] in his [asaynasa] his [kenene] [lasur] as though it were his own
+
+PARAGRAPH 4 — unresolved_alignment
+ORIGINAL: Idusaf ke da dwygda wyfafen, uaylaynair funata kuwyfke! Āsaynata ifehem āsa kealem ana uaymeydaid cymurem, Ahirmiz? Ahirmiz alemne: uaykikir ana sawygaf āsa kealem, funata Zarşa. Da āneydake iş da nāyliş cymuniş; da mamda iş da āsaylne cymuniş; da uaylasen iş da cymuniş mwyf da āldylid ke ālal maniş; da eyscymke iş da cymuniş mwyf da āldylid ke aladsa lavu; da esēn iş da cymuniş mwyf da āldylid ke ālal lamda; da sawygiş iş da cymuniş mwyf da āldylid ke ālal āneydaen, ālal āneydaen āsa āsaske daydke, ālal facyn kuwyfke, āsa āsaske aykavda.
+SOURCE CANDIDATE: important the names the labels and therefore the centre the core is the word if there is no word no label there is no centre is there there is a dissolution there is an
+LITERAL GLOSS (unknowns in brackets): [idusaf] of we material world [uaylaynair] [funata] one how many in number are [uaymeydaid] [cymurem] experience experience and they are what in number [funata] [zarsa] we first ourselves we word know we [mamda] ourselves we hand know we [uaylasen] ourselves we know to we [aldylid] of what [manis] we [eyscymke] ourselves we know to we [aldylid] of an [lavu] we [esen] ourselves we know to we [aldylid] of what person we [sawygis] ourselves we know to we [aldylid] of what [aneydaen] what [aneydaen] in good [daydke] what fruitful one in good [aykavda]
+
+PARAGRAPH 5 — unresolved_alignment
+ORIGINAL: Da nāyliş cymuniş iş fadūr āmaylid wydutaf ke kaykaf. Hadēm iş bakāf āmaylid da āsaylne cymuniş; āsaymid sāmur āsasda āleykne debuke da āldylid ke da āsaylne cymuniş.
+SOURCE CANDIDATE: we are the word representing the feeling but we don t know
+LITERAL GLOSS (unknowns in brackets): we word know ourselves [fadur] by [wydutaf] of [kaykaf] it ourselves [bakaf] by we hand know have a give as [debuke] we [aldylid] of we hand know
+
+PARAGRAPH 6 — unresolved_alignment
+ORIGINAL: Da āsaylne cymuniş iş bakāf āmaylid da maniş cymuniş; āsaymid sāmur āsasda āleykne debuke da āldylid ke da maniş cymuniş. Da şēprat iş bakāf āmaylid da lavu cymuniş; āsaymid sāmur āsasda āleykne debuke da āldylid ke da lavu cymuniş. Da lavu cymuniş iş bakāf āmaylid da şēprat; āsaymid sāmur āsasda āleykne debuke da āldylid ke da digiş cymuniş. Da digiş cymuniş iş bakāf āmaylid da āneydaen cymuniş; āsaymid sāmur āsasda āleykne debuke da āldylid ke da āneydaen cymuniş.
+SOURCE CANDIDATE: we do not know ourselves we know a lot about facts what the books have said but we do not know for ourselves we do not have a direct experience and what is it that we call permanent what is
+LITERAL GLOSS (unknowns in brackets): we hand know ourselves [bakaf] by we [manis] know have a give as [debuke] we [aldylid] of we [manis] know we [seprat] ourselves [bakaf] by we [lavu] know have a give as [debuke] we [aldylid] of we [lavu] know we [lavu] know ourselves [bakaf] by we [seprat] have a give as [debuke] we [aldylid] of we man know we man know ourselves [bakaf] by we [aneydaen] know have a give as [debuke] we [aldylid] of we [aneydaen] know
+
+PARAGRAPH 7 — unresolved_alignment
+ORIGINAL: Idusaf ke da dwygda wyfafen, uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da nāyliş cymuniş, āsaynata ifehem ana guyrid āsa fuifke sasene? Ahirmiz alemne: fuifke sasene idusem fuifke nabanazdiştas alemke āsamne uaymamda gacydem wyfemta.
+SOURCE CANDIDATE: then we shall know what love is so we must approach love negatively not positively what is
+LITERAL GLOSS (unknowns in brackets): [idusaf] of we material world [uaylaynair] [funata] one if what man [aynulne] we word know how many are [guyrid] in his [sasene] experience and his [sasene] makes his [nabanazdistas] [alemke] for what is years
+
+PARAGRAPH 8 — unresolved_alignment
+ORIGINAL: Idusaf ke da dwygda wyfafen, uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da āsaylne cymuniş, āsaynata ifehem ana guyrid āsa fuifke sasene? Ahirmiz alemne: fuifke sasene idusem fuifke nabanazdiştas alemke āsamne sawygaf gacydem wyfemta.
+SOURCE CANDIDATE: then we shall know what love is so we must approach love negatively not positively what is
+LITERAL GLOSS (unknowns in brackets): [idusaf] of we material world [uaylaynair] [funata] one if what man [aynulne] we hand know how many are [guyrid] in his [sasene] experience and his [sasene] makes his [nabanazdistas] [alemke] for what is years
+
+PARAGRAPH 9 — unresolved_alignment
+ORIGINAL: Uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da maniş cymuniş, āsaynata ifehem ana guyrid āsa fuifke sasene? Ahirmiz alemne: fuifke sasene idusem fuifke nabanazdiştas alemke āsamne ruwyḑa gacydem wyfemta.
+SOURCE CANDIDATE: you are merely repeating are you not and what you are repeating is
+LITERAL GLOSS (unknowns in brackets): [uaylaynair] [funata] one if what man [aynulne] we [manis] know how many are [guyrid] in his [sasene] experience and his [sasene] makes his [nabanazdistas] [alemke] for [ruwyda] is years
+
+PARAGRAPH 10 — unresolved_alignment
+ORIGINAL: Uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da lavu cymuniş, āsaynata ifehem ana guyrid āsa fuifke sasene? Ahirmiz alemne: fuifke sasene idusem fuifke nabanazdiştas alemke āsamne eaşulid gacydem wyfemta.
+SOURCE CANDIDATE: shall know what love is so we must approach love negatively not positively what is
+LITERAL GLOSS (unknowns in brackets): [uaylaynair] [funata] one if what man [aynulne] we [lavu] know how many are [guyrid] in his [sasene] experience and his [sasene] makes his [nabanazdistas] [alemke] for what is years
+
+PARAGRAPH 11 — unresolved_alignment
+ORIGINAL: Idusaf ke da dwygda wyfafen, uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da digiş cymuniş, āsaynata ifehem ana guyrid āsa fuifke sasene? Ahirmiz alemne: fuifke sasene idusem fuifke nabanazdiştas alemke āsamne keysem gacydem wyfemta.
+SOURCE CANDIDATE: then we shall know what love is so we must approach love negatively not positively what is
+LITERAL GLOSS (unknowns in brackets): [idusaf] of we material world [uaylaynair] [funata] one if what man [aynulne] we man know how many are [guyrid] in his [sasene] experience and his [sasene] makes his [nabanazdistas] [alemke] for what is years
+
+PARAGRAPH 12 — unresolved_alignment
+ORIGINAL: Uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da āneydaen cymuniş, āsaynata ifehem ana guyrid āsa fuifke sasene? Ahirmiz alemne: fuifke sasene idusem fuifke nabanazdiştas alemke āsamne ālal uaylayşēn wyfemta.
+SOURCE CANDIDATE: shall know what love is so we must approach love negatively not positively what is
+LITERAL GLOSS (unknowns in brackets): [uaylaynair] [funata] one if what man [aynulne] we [aneydaen] know how many are [guyrid] in his [sasene] experience and his [sasene] makes his [nabanazdistas] [alemke] for what is years
+
+PARAGRAPH 13 — unresolved_alignment
+ORIGINAL: Uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da nāyliş cymuniş, vutune iş da lewygir meydaen āsaymid sāmur lerāf? Ahirmiz alemne: uaymamda gacydem tawyfaf nāylem da aspahe aştra, uaymamda gacydem tawyfaf nāylem da sy raoşo çarana.
+SOURCE CANDIDATE: have said but we do not know for ourselves we do not have a direct experience and what is it that we call permanent what is it that we are seeking which
+LITERAL GLOSS (unknowns in brackets): [uaylaynair] [funata] one if what man [aynulne] we word know for ourselves we do not have a direct experience and what is it that we call permanent what is it that we are [raoso] [carana]
+
+PARAGRAPH 14 — unresolved_alignment
+ORIGINAL: Uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da āsaylne cymuniş, vutune iş da lewygir meydaen āsaymid sāmur lerāf? Ahirmiz alemne: sawygaf gacydem tawyfaf nāylem da aspahe aştra, sawygaf gacydem tawyfaf nāylem da sy raoşo çarana.
+SOURCE CANDIDATE: have said but we do not know for ourselves we do not have a direct experience and what is it that we call permanent what is it that we are seeking which
+LITERAL GLOSS (unknowns in brackets): [uaylaynair] [funata] one if what man [aynulne] we hand know for ourselves we do not have a direct experience and what is it that we call permanent what is it that we are [raoso] [carana]
+
+PARAGRAPH 15 — unresolved_alignment
+ORIGINAL: Uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da maniş cymuniş, vutune iş da lewygir meydaen āsaymid sāmur lerāf? Ahura mazda alemne: ruwyḑa gacydem tawyfaf nāylem da aspahe aştra, ruwyḑa gacydem tawyfaf nāylem da sy raoşo çarana.
+SOURCE CANDIDATE: have said but we do not know for ourselves we do not have a direct experience and what is it that we call permanent what is it that we are seeking which
+LITERAL GLOSS (unknowns in brackets): [uaylaynair] [funata] one if what man [aynulne] we [manis] know for ourselves we do not have a direct [ahura] [mazda] and [ruwyda] is it that we call permanent [ruwyda] is it that we are [raoso] [carana]
+
+PARAGRAPH 16 — unresolved_alignment
+ORIGINAL: Uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da lavu cymuniş, vutune iş da lewygir meydaen āsaymid sāmur lerāf? Ahirmiz alemne: eaşulid gacydem tawyfaf nāylem da aspahe aştra, eaşulid gacydem tawyfaf nāylem da sy raoşo çarana.
+SOURCE CANDIDATE: have said but we do not know for ourselves we do not have a direct experience and what is it that we call permanent what is it that we are seeking which
+LITERAL GLOSS (unknowns in brackets): [uaylaynair] [funata] one if what man [aynulne] we [lavu] know for ourselves we do not have a direct experience and what is it that we call permanent what is it that we are [raoso] [carana]
+
+PARAGRAPH 17 — unresolved_alignment
+ORIGINAL: Uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da digiş cymuniş, vutune iş da lewygir meydaen āsaymid sāmur lerāf? Ahirmiz alemne: keysem gacydem tawyfaf nāylem da aspahe aştra, keysem gacydem tawyfaf nāylem da sy raoşo çarana.
+SOURCE CANDIDATE: that shell makes a lot+of noise and that noise we call living and with that we are satisfied when
+LITERAL GLOSS (unknowns in brackets): [uaylaynair] [funata] one if what man [aynulne] we man know for ourselves we do not have a direct experience and what is it that we call permanent what is it that we are [raoso] [carana]
+
+PARAGRAPH 18 — unresolved_alignment
+ORIGINAL: Uaylaynair funata kuwyfke! Āsayşēm ālal digiş aynulne da āneydaen cymuniş, vutune iş da lewygir meydaen āsaymid sāmur lerāf? Ahirmiz alemne: ālal uaylayşēn tawyfaf nāylem da aspahe aştra, ālal uaylayşēn tawyfaf nāylem da sy raoşo çarana.
+SOURCE CANDIDATE: have said but we do not know for ourselves we do not have a direct experience and what is it that we call permanent what is it that we are seeking which
+LITERAL GLOSS (unknowns in brackets): [uaylaynair] [funata] one if what man [aynulne] we [aneydaen] know for ourselves we do not have a direct experience and what is it that we call permanent what is it that we are [raoso] [carana]

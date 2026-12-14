@@ -1,0 +1,79 @@
+Li Fuleunše Alalcu
+2011-04-11
+https://forgottenlanguages-full.forgottenlanguages.org/2011/04/li-fuleunse-alalcu.html
+Labels: Isparomi, Romani
+
+ORIGINAL EXTRACTED TEXT
+Li Fuleunše Alalcu 
+re el tacat ftuunla di meadesuei i, 
+ei loei păprit, 
+tepmeaner tea pă. 
+2 
+Eirila te teěupri, ei aloži anpile co ucuari. Eirila te teě 
+unpri, ei alozre arre co ucuei anpilo. Mi izarisud si deunste i, tat 
+titil, cuiru iel arre dediu daj e anpile comefĭn iecpri. 
+Eirid fąpaezĭuprit, ei alozre ari, aloži anpilo, alozre idire co 
+aloco uanei sozaz. 
+3 
+Curĭsi deunri, ce ancpuña co ąilonei di ąpfitinai areicsud 
+tanritatast. Fedeapecsi pfidifąin notiži metcte, pajsi di si cuncori. 
+re ricuncapecsi ia zucre la semežičde tei, tfire azde isfizre nosi 
+tazfianpa a si iladenee. Ce iladenea pearde perittefąijsi in ceaiai 
+perittedĭcpěel uetpulatde orcre in te lodei. Izre fia curu re are 
+cecuncapecsi di si iladene. 
+Cuecpuéd ricuncapecsi si tiča di ružsucilmesei. Eiste si tiča in nje 
+uid tepul einnu li deispde co noei lepnu i ce cuntri. Eiste si tiča ro cea in 
+are tea arša la zafu mi izre piči, ijalru el ružsu ančincu i, pejre 
+és, ijalru a ružsu orrišo perirerdedeužsu isfizi. 
+Curĭsi deunri, ce ancpuña la sulru i isfizi. 
+4 
+Ce verroe mi peruonżie. Prefuad trerit.si ziparicsi in icuñi. Prefuad 
+ijai sujast. 
+Taese, nata faš are ąrionei la fetrid di curerit, ceceafiru si perucaste 
+faš are si verroe. Taese, nata faš are měpeĭpeal uipe tasticpste di 
+ijast, ceceafiru si úspeon faš are si fu.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 21 / 215
+Trial reading: keys/off_label/readings/Dwryne_af58f7f945a68fd99421.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 18 / 215
+Trial reading: keys/off_label/readings/Niriden_af58f7f945a68fd99421.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 14 / 215
+Trial reading: keys/off_label/readings/Dediaalif_af58f7f945a68fd99421.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRLSR68BHY7yMO_uNLReDBYKbBoJ0Fji8JI7M6hqdytCvpBbyJbiMTNQHie0VRJj5toS8LFWSHlHrxH6nxjmHiXHmrDpoCT3kGNW-RRz7k90MINJtH5CO_nfp3cUt48E-JEx5td9rlodI/?imgmax=800", "alt": "Li Fuleunse Alalcu Cover", "title": "Li Fuleunse Alalcu Cover", "width": "232", "height": "408", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipFzv3qh_KvwnK3dn1b7SC4tZ0GLhI296yH5RPBIQpf7VzFP_0Q9gsTAc-FqUhOO3Ybdq1BB0GBymSf2yjxXyh9iUkBQWeXUYifgZTFtX3u9-bLKbo2EtP3WMPW6oGVjNi9HEvMuc1gw/s1600-h/Li%20Fuleunse%20Alalcu%20Cover%5B5%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The seven books of Paulus Ægineta, volume 2 (of 3)", "source_url": "https://www.gutenberg.org/ebooks/70532", "mode": "omit_a_an:raw", "aligned_word_pairs": 58, "consistency": 0.3636, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/3d5f0698726b913105e3ebc8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70532", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

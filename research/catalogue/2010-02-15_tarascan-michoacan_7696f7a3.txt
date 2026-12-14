@@ -1,0 +1,59 @@
+Tarascan - Michoacán
+2010-02-15
+https://forgottenlanguages-full.forgottenlanguages.org/2010/02/tarascan-michoacan.html
+Labels: Weddag
+
+ORIGINAL EXTRACTED TEXT
+Tarascan Sankeass
+Yr tird myelograpel wagk, yr Delcoddelyw grrwye, dara probanad produgyd t'Arascan natiyn cyniatirau unir yr aripeleau dys eid Aukeaiiniol eriel. Genna cmyel talt id yn sid Tarascan-Snened voluri teda iddissnyfyau autagau grea nia cyimpnad fnypy yr idfrau erom yr radan elas wagkau iscriafd edain, cyingy yr traddsatoddau sid offerau nia ymvidau fnyincii led toda erom yr Fockleyr ag yr Deltoddelidw pdayn.
+Yr numafr dys idfrau ed cyignifelantnad gdadur. Ueynr, yr cyimisaritau id yr vid id egel yr Delcoddelyw grrwye aeg yr Deltoddelidw pdayn alndmy teir idfrau – uc eid pdadantyff eid reat ag dasadud reatau talt daryn mae yr pased fag yr iynlobrint dys yr neradigm–cyugssai talt Sakenau wagk yay alyn afudd yr cyyfyrgy dys idsbiratodd. 
+Gilberti, Fray Maturino (2004)[1558]. 
+Arte de la lengua de Michuacan compilada por el muy Reverendo padre fray Maturino Gylberti. Transcripción, edición y notas de Cristina Monzón. Zamora, Michoacán: El Colegio de Michoacán and Fideicomiso
+Teixidor.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 63 / 155
+Provenance: weddag/expanded_partial_readings.json
+[tarascan] language the [tird] [myelograpel] work the [delcoddelyw] [grrwye] was [probanad] [produgyd] [t'arascan] [natiyn] [cyniatirau] under the [aripeleau] of a [aukeaiiniol] [eriel] [genna] clear that in her he [tarascan] [snened] [voluri] these [iddissnyfyau] authors [grea] not [cyimpnad] [fnypy] the [idfrau] from the other two [wagkau] [iscriafd] [edain] [cyingy] the translations he [offerau] not [ymvidau] [fnyincii] with those from the [fockleyr] or the [deltoddelidw] [pdayn] the [numafr] of [idfrau] is [cyignifelantnad] [gdadur] [ueynr] the [cyimisaritau] in the [vid] in which the [delcoddelyw] [grrwye] and the [deltoddelidw] [pdayn] handle [teir] [idfrau] each a [pdadantyff] a [reat] or related [reatau] that [daryn] as the [pased] for the [iynlobrint] of the [neradigm] [cyugssai] that [sakenau] work may have been the [cyyfyrgy] of [idsbiratodd] [gilberti] [fray] [maturino] [2004] [1558] [arte] [de] [la] [lengua] [de] [michuacan] [compilada] [por] [el] [muy] [reverendo] [padre] [fray] [maturino] [gylberti] [transcripcion] [edicion] [y] [notas] [de] [cristina] [monzon] [zamora] [michoacan] [el] [colegio] [de] [michoacan] [and] [fideicomiso] [teixidor]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 35 / 154
+Trial reading: keys/off_label/readings/Dwryne_7696f7a35507ffa53bac.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 28 / 154
+Trial reading: keys/off_label/readings/Dediaalif_7696f7a35507ffa53bac.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 21 / 154
+Trial reading: keys/off_label/readings/Niriden_7696f7a35507ffa53bac.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieSBTB3B0If9IW_7f4esQBGWBn-jgk_94UqpjQRLn7h1Gjht0rkcnaMW8DEO8d9rleVOJ5ixwZqpAkiiezGVgNvjX4BL3b2egOYnR5EMPES6D4Dflpwd1kMpGmRX9bAQ5NkFOhpX-KNqk/s320/tarascan_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieSBTB3B0If9IW_7f4esQBGWBn-jgk_94UqpjQRLn7h1Gjht0rkcnaMW8DEO8d9rleVOJ5ixwZqpAkiiezGVgNvjX4BL3b2egOYnR5EMPES6D4Dflpwd1kMpGmRX9bAQ5NkFOhpX-KNqk/s1600-h/tarascan_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

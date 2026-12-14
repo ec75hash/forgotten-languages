@@ -1,0 +1,137 @@
+Nunāsa a'e lēfo - 南饂鯊 亜夷 冨汚
+https://forgottenlanguages-full.forgottenlanguages.org/2021/02/nunasa-ae-lefo.html
+LANGUAGE LABEL: Polynesian
+STATUS: partial dictionary gloss; no source identified for unsupported passages.
+Known-token coverage: 670/1760 (38.1%)
+
+PARAGRAPH 3
+Pā'sōpa tā ma'nikē pofāma suakema nāewva meo o le pāwewo wāahila nutai e, topesa o le tāneu ae suloka o le pāwewo. Tānopo pā'sōpa doeth mevā ko'peatō, mevā poawete, moa nālusa moa pā'sōpa nuemga lua patō pofei patō poakiī selāre, moa tānuī e wisāū patō puawega.
+[pa'sopa] relationship [ma'nike] [pofama] [suakema] [naewva] [meo] an experience [pawewo] [waahila] [nutai] [e] [topesa] an experience [taneu] [ae] [suloka] an experience [pawewo] [tanopo] [pa'sopa] [doeth] [meva] [ko'peato] [meva] [poawete] a [nalusa] a [pa'sopa] [nuemga] [lua] [pato] [pofei] [pato] [poakii] [selare] a [tanui] [e] [wisau] [pato] [puawega]
+
+PARAGRAPH 4
+O pālai a'e o le panāfa wāmite, tānuē peila popasa. Pomo pakema lua pokila e a nōnia tāsona ka'tēni, o Pao Lao? Pao Lao e a heaha: tāmāu e a nōnia teaheī lua pokila, o peila Sala. O le moi'tikō novāva o le wālowo ka'tēko; o le sāmuka novāva o le pā'mēgei ka'tēko; o le tāniwo novāva o le ka'tēko meo o le e a fōma a'e taemū; o le na'kikā novāva o le ka'tēko meo o le e a fōma a'e e a feihea puawepo; o le moi'tālo novāva o le ka'tēko meo o le e a fōma a'e puwiī; o le teahila novāva o le ka'tēko meo o le e a fōma a'e moi'sino, moi'sino lua nofi numela, na'neafi popasa, lua nofi fā'lemi.
+an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [pomo] [pakema] [lua] [pokila] [e] [a] [nonia] [tasona] [ka'teni] an [pao] [lao] [pao] [lao] [e] [a] [heaha] [tamau] [e] [a] [nonia] [teahei] [lua] [pokila] an [peila] [sala] an experience [moi'tiko] [novava] an experience [walowo] [ka'teko] an experience [samuka] [novava] an experience [pa'megei] [ka'teko] an experience [taniwo] [novava] an experience [ka'teko] [meo] an experience [e] [a] [foma] [a'e] [taemu] an experience [na'kika] [novava] an experience [ka'teko] [meo] an experience [e] [a] [foma] [a'e] [e] [a] [feihea] [puawepo] an experience [moi'talo] [novava] an experience [ka'teko] [meo] an experience [e] [a] [foma] [a'e] [puwii] an experience [teahila] [novava] an experience [ka'teko] [meo] an experience [e] [a] [foma] [a'e] [moi'sino] [moi'sino] [lua] [nofi] [numela] [na'neafi] [popasa] [lua] [nofi] [fa'lemi]
+
+PARAGRAPH 5
+O le wālowo ka'tēko novāva na'niasā vā-foa wālute a'e piluu. E novāva hanā vā-foa o le pā'mēgei ka'tēko; pā'sōpa tāpeu nefo moa ko'nōnia o le e a fōma a'e o le pā'mēgei ka'tēko.
+an experience [walowo] [ka'teko] [novava] [na'niasa] [va] [foa] [walute] [a'e] [piluu] [e] [novava] [hana] [va] [foa] an experience [pa'megei] [ka'teko] [pa'sopa] [tapeu] [nefo] a [ko'nonia] an experience [e] [a] [foma] [a'e] an experience [pa'megei] [ka'teko]
+
+PARAGRAPH 6
+O le pā'mēgei ka'tēko novāva hanā vā-foa o le taemū ka'tēko; pā'sōpa tāpeu nefo moa ko'nōnia o le e a fōma a'e o le taemū ka'tēko. O le tua-tua novāva hanā vā-foa o le puawepo ka'tēko; pā'sōpa tāpeu nefo moa ko'nōnia o le e a fōma a'e o le puawepo ka'tēko. O le puawepo ka'tēko novāva hanā vā-foa o le tua-tua; pā'sōpa tāpeu nefo moa ko'nōnia o le e a fōma a'e o le pāwewo ka'tēko. O le pāwewo ka'tēko novāva hanā vā-foa o le moi'sino ka'tēko; pā'sōpa tāpeu nefo moa ko'nōnia o le e a fōma a'e o le moi'sino ka'tēko.
+an experience [pa'megei] [ka'teko] [novava] [hana] [va] [foa] an experience [taemu] [ka'teko] [pa'sopa] [tapeu] [nefo] a [ko'nonia] an experience [e] [a] [foma] [a'e] an experience [taemu] [ka'teko] an experience [tua] [tua] [novava] [hana] [va] [foa] an experience [puawepo] [ka'teko] [pa'sopa] [tapeu] [nefo] a [ko'nonia] an experience [e] [a] [foma] [a'e] an experience [puawepo] [ka'teko] an experience [puawepo] [ka'teko] [novava] [hana] [va] [foa] an experience [tua] [tua] [pa'sopa] [tapeu] [nefo] a [ko'nonia] an experience [e] [a] [foma] [a'e] an experience [pawewo] [ka'teko] an experience [pawewo] [ka'teko] [novava] [hana] [va] [foa] an experience [moi'sino] [ka'teko] [pa'sopa] [tapeu] [nefo] a [ko'nonia] an experience [e] [a] [foma] [a'e] an experience [moi'sino] [ka'teko]
+
+PARAGRAPH 7
+O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le wālowo ka'tēko, pomo pakema e a nōnia notapo lua patō tavai? Pao Lao e a heaha: patō tavai pālala patō na-sa e a heaga leo tāpesa sēfa wāsisa.
+an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [walowo] [ka'teko] [pomo] [pakema] [e] [a] [nonia] [notapo] [lua] [pato] [tavai] [pao] [lao] [e] [a] [heaha] [pato] [tavai] [palala] [pato] [na] [sa] [e] [a] [heaga] [leo] [tapesa] is [wasisa]
+
+PARAGRAPH 8
+O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le pā'mēgei ka'tēko, pomo pakema e a nōnia notapo lua patō tavai? Pao Lao e a heaha: patō tavai pālala patō na-sa e a heaga leo teaheī sēfa wāsisa.
+an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [pa'megei] [ka'teko] [pomo] [pakema] [e] [a] [nonia] [notapo] [lua] [pato] [tavai] [pao] [lao] [e] [a] [heaha] [pato] [tavai] [palala] [pato] [na] [sa] [e] [a] [heaga] [leo] [teahei] is [wasisa]
+
+PARAGRAPH 9
+O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le taemū ka'tēko, pomo pakema e a nōnia notapo lua patō tavai? Pao Lao e a heaha: patō tavai pālala patō na-sa e a heaga leo tākaha sēfa wāsisa.
+an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [taemu] [ka'teko] [pomo] [pakema] [e] [a] [nonia] [notapo] [lua] [pato] [tavai] [pao] [lao] [e] [a] [heaha] [pato] [tavai] [palala] [pato] [na] [sa] [e] [a] [heaga] [leo] [takaha] is [wasisa]
+
+PARAGRAPH 10
+O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le puawepo ka'tēko, pomo pakema e a nōnia notapo lua patō tavai? Pao Lao e a heaha: patō tavai pālala patō na-sa e a heaga leo mea himō sēfa wāsisa.
+an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [puawepo] [ka'teko] [pomo] [pakema] [e] [a] [nonia] [notapo] [lua] [pato] [tavai] [pao] [lao] [e] [a] [heaha] [pato] [tavai] [palala] [pato] [na] [sa] [e] [a] [heaga] [leo] god that is [wasisa]
+
+PARAGRAPH 11
+O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le pāwewo ka'tēko, pomo pakema e a nōnia notapo lua patō tavai ? Pao Lao e a heaha : patō tavai pālala patō na-sa e a heaga leo poeha sēfa wāsisa.
+an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [pawewo] [ka'teko] [pomo] [pakema] [e] [a] [nonia] [notapo] [lua] [pato] [tavai] [pao] [lao] [e] [a] [heaha] [pato] [tavai] [palala] [pato] [na] [sa] [e] [a] [heaga] [leo] [poeha] is [wasisa]
+
+PARAGRAPH 12
+O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le moi'sino ka'tēko, pomo pakema e a nōnia notapo lua patō tavai? Pao Lao e a heaha: patō tavai pālala patō na-sa e a heaga leo tānāō wāsisa.
+an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [moi'sino] [ka'teko] [pomo] [pakema] [e] [a] [nonia] [notapo] [lua] [pato] [tavai] [pao] [lao] [e] [a] [heaha] [pato] [tavai] [palala] [pato] [na] [sa] [e] [a] [heaga] [leo] [tanao] [wasisa]
+
+PARAGRAPH 13
+O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le wālowo ka'tēko, witāe novāva o le pusaō tā pā'sōpa tāpeu punuī? Pao Lao e a heaha: tāpesa sēfa tuahapo nao o le moa pahe moa ta ra, tāpesa sēfa tuahapo nao o le sa re a Aiana.
+an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [walowo] [ka'teko] [witae] [novava] an experience [pusao] relationship [pa'sopa] [tapeu] [punui] [pao] [lao] [e] [a] [heaha] [tapesa] is to say an experience a contact a relationship with [tapesa] is to say an experience [sa] [re] [a] [aiana]
+
+PARAGRAPH 14
+O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le pā'mēgei ka'tēko, witāe novāva o le pusaō tā pā'sōpa tāpeu punuī ? Pao Lao e a heaha : teaheī sēfa tuahapo nao o le moa pahe moa ta ra, teaheī sēfa tuahapo nao o le sa re a Aiana.
+an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [pa'megei] [ka'teko] [witae] [novava] an experience [pusao] relationship [pa'sopa] [tapeu] [punui] [pao] [lao] [e] [a] [heaha] [teahei] is to say an experience a contact a relationship with [teahei] is to say an experience [sa] [re] [a] [aiana]
+
+PARAGRAPH 15
+O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le taemū ka'tēko, witāe novāva o le pusaō tā pā'sōpa tāpeu punuī? Pao Lao e a heaha: tākaha sēfa tuahapo nao o le moa pahe moa ta ra, tākaha sēfa tuahapo nao o le sa re a Aiana.
+an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [taemu] [ka'teko] [witae] [novava] an experience [pusao] relationship [pa'sopa] [tapeu] [punui] [pao] [lao] [e] [a] [heaha] [takaha] is to say an experience a contact a relationship with [takaha] is to say an experience [sa] [re] [a] [aiana]
+
+PARAGRAPH 16
+O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le puawepo ka'tēko, witāe novāva o le pusaō tā pā'sōpa tāpeu punuī? Pao Lao e a heaha: mea himō sēfa tuahapo nao o le moa pahe moa ta ra, mea himō sēfa tuahapo nao o le sa re a Aiana.
+an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [puawepo] [ka'teko] [witae] [novava] an experience [pusao] relationship [pa'sopa] [tapeu] [punui] [pao] [lao] [e] [a] [heaha] god that is to say an experience a contact a relationship with god that is to say an experience [sa] [re] [a] [aiana]
+
+PARAGRAPH 17
+O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le pāwewo ka'tēko, witāe novāva o le pusaō tā pā'sōpa tāpeu punuī? Pao Lao e a heaha: poeha sēfa tuahapo nao o le moa pahe moa ta ra, poeha sēfa tuahapo nao o le sa re a Aiana.
+an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [pawewo] [ka'teko] [witae] [novava] an experience [pusao] relationship [pa'sopa] [tapeu] [punui] [pao] [lao] [e] [a] [heaha] [poeha] is to say an experience a contact a relationship with [poeha] is to say an experience [sa] [re] [a] [aiana]
+
+PARAGRAPH 18
+O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le moi'sino ka'tēko, witāe novāva o le pusaō tā pā'sōpa tāpeu punuī? Pao Lao e a heaha: tānāō tuahapo nao o le moa pahe moa ta ra, tānāō tuahapo nao o le sa re a Aiana.
+an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [moi'sino] [ka'teko] [witae] [novava] an experience [pusao] relationship [pa'sopa] [tapeu] [punui] [pao] [lao] [e] [a] [heaha] [tanao] to say an experience a contact a relationship with [tanao] to say an experience [sa] [re] [a] [aiana]
+
+PARAGRAPH 20
+賠亜賠 鴕亜 麼貳下 馬汚冨麼 傴亰麼 南夷和亜 嘛夷汚 汚 怜 夷和 和亜梨亜 南雨黛 夷, 兎俛鯊 汚 怜 他袮雨 亜夷 籔汚鰕 汚 怜 夷和。 他南汚馬汚 賠亜賠 駑夷他 嘛夷 鼓馬咏他, 嘛夷 馬汚亜和夷他夷, 茂亜 南雨鯊 茂亜 賠亜賠 南雨夷嘛鵞 傴 賠他 馬汚冨頴 賠他 馬汚亜龜 伶夷, 茂亜 他南雨 夷 和鰄 賠他 馬傴和夷鵞。
+even can't [麼貳下] [馬汚冨麼] [傴亰麼] [南夷和亜] [嘛夷汚] head and [夷和] [和亜梨亜] [南雨黛] it's [兎俛鯊] head and [他袮雨] [亜夷] [籔汚鰕] head and [夷和] [他南汚馬汚] even [駑夷他] [嘛夷] [鼓馬咏他] [嘛夷] [馬汚亜和夷他夷] you [南雨鯊] you even [南雨夷嘛鵞] [傴] [賠他] [馬汚冨頴] [賠他] [馬汚亜龜] [伶夷] you [他南雨] it's [和鰄] [賠他] [馬傴和夷鵞]
+
+PARAGRAPH 21
+汚 賠亜徠 亜夷 汚 怜 馬案冨亜 和味他夷, 他南雨 俛梨亜 馬汚賠鯊。 馬汚茂 賠亰麼 傴 馬汚下梨亜 夷 亜 南貳亜 他鱒亜 鰕他貳, 汚 麼坐? 麼坐 夷 亜 魴菠: 他嘛雨 夷 亜 南貳亜 他咏髱 傴 馬汚下梨亜, 汚 俛梨亜 座騾他雨且他騾。 汚 怜 茂鰄他鰄下 南汚亜 汚 怜 和汚和汚 鰕他鼓; 汚 怜 霧鰕 南汚亜 汚 怜 賠亜嘛黥 鰕他鼓; 汚 怜 他貳和汚 南汚亜 汚 怜 鰕他鼓 嘛夷汚 汚 怜 夷 亜 冨麼 亜夷 鴕夷嘛; 汚 怜 奈龜下 南汚亜 汚 怜 鰕他鼓 嘛夷汚 汚 怜 夷 亜 冨麼 亜夷 夷 亜 冨頴魴 馬傴和夷馬汚; 汚 怜 茂鰄他汚 南汚亜 汚 怜 鰕他鼓 嘛夷汚 汚 怜 夷 亜 冨麼 亜夷 馬雨和鰄; 汚 怜 他咏梨亜 南汚亜 汚 怜 鰕他鼓 嘛夷汚 汚 怜 夷 亜 冨麼 亜夷 茂鰄霪汚, 茂鰄霪汚 傴 南汚冨鰄 南雨嘛伶亜, 奈袮俯鰄 馬汚賠鯊, 傴 南汚冨鰄 冨亜亜怜味。
+head [賠亜徠] [亜夷] head and [馬案冨亜] [和味他夷] [他南雨] [俛梨亜] [馬汚賠鯊] [馬汚茂] [賠亰麼] [傴] [馬汚下梨亜] it's like [南貳亜] [他鱒亜] [鰕他貳] head it it it's like trying [他嘛雨] it's like [南貳亜] to [傴] [馬汚下梨亜] head [俛梨亜] [座騾他雨且他騾] head and [茂鰄他鰄下] [南汚亜] head and [和汚和汚] [鰕他鼓] head and [霧鰕] [南汚亜] head and [賠亜嘛黥] [鰕他鼓] head and [他貳和汚] [南汚亜] head and [鰕他鼓] [嘛夷汚] head and it's like [冨麼] [亜夷] [鴕夷嘛] head and [奈龜下] [南汚亜] head and [鰕他鼓] [嘛夷汚] head and it's like [冨麼] [亜夷] it's like [冨頴魴] [馬傴和夷馬汚] head and [茂鰄他汚] [南汚亜] head and [鰕他鼓] [嘛夷汚] head and it's like [冨麼] [亜夷] [馬雨和鰄] head and [他咏梨亜] [南汚亜] head and [鰕他鼓] [嘛夷汚] head and it's like [冨麼] [亜夷] [茂鰄霪汚] [茂鰄霪汚] [傴] [南汚冨鰄] [南雨嘛伶亜] [奈袮俯鰄] [馬汚賠鯊] [傴] [南汚冨鰄] [冨亜亜怜味]
+
+PARAGRAPH 22
+汚 怜 和汚和汚 鰕他鼓 南汚亜 奈貳亜 亜亜-冨汚亜 和雨他夷 亜夷 馬梨雨雨。 夷 南汚亜 飯 亜亜-冨汚亜 汚 怜 賠亜嘛黥 鰕他鼓; 賠亜賠 鴕亜俛雨 袮冨汚 茂亜 鼓南貳亜 汚 怜 夷 亜 冨麼 亜夷 汚 怜 賠亜嘛黥 鰕他鼓。
+head and [和汚和汚] [鰕他鼓] [南汚亜] [奈貳亜] [亜亜] [冨汚亜] [和雨他夷] [亜夷] [馬梨雨雨] it's [南汚亜] [飯] [亜亜] [冨汚亜] head and [賠亜嘛黥] [鰕他鼓] even [鴕亜俛雨] [袮冨汚] you [鼓南貳亜] head and it's like [冨麼] [亜夷] head and [賠亜嘛黥] [鰕他鼓]
+
+PARAGRAPH 23
+汚 怜 賠亜嘛黥 鰕他鼓 南汚亜 飯 亜亜-冨汚亜 汚 怜 鴕夷嘛 鰕他鼓; 賠亜賠 鴕亜俛雨 袮冨汚 茂亜 鼓南貳亜 汚 怜 夷 亜 冨麼 亜夷 汚 怜 鴕夷嘛 鰕他鼓。 汚 怜 叉夷馬穩他騾他 南汚亜 飯 亜亜-冨汚亜 汚 怜 馬傴和夷馬汚 鰕他鼓; 賠亜賠 鴕亜俛雨 袮冨汚 茂亜 鼓南貳亜 汚 怜 夷 亜 冨麼 亜夷 汚 怜 馬傴和夷馬汚 鰕他鼓。 汚 怜 馬傴和夷馬汚 鰕他鼓 南汚亜 飯 亜亜-冨汚亜 汚 怜 饅穩他騾他; 賠亜賠 鴕亜俛雨 袮冨汚 茂亜 鼓南貳亜 汚 怜 夷 亜 冨麼 亜夷 汚 怜 夷和 鰕他鼓。 汚 怜 夷和 鰕他鼓 南汚亜 飯 亜亜-冨汚亜 汚 怜 茂鰄霪汚 鰕他鼓; 賠亜賠 鴕亜俛雨 袮冨汚 茂亜 鼓南貳亜 汚 怜 夷 亜 冨麼 亜夷 汚 怜 茂鰄霪汚 鰕他鼓。
+head and [賠亜嘛黥] [鰕他鼓] [南汚亜] [飯] [亜亜] [冨汚亜] head and [鴕夷嘛] [鰕他鼓] even [鴕亜俛雨] [袮冨汚] you [鼓南貳亜] head and it's like [冨麼] [亜夷] head and [鴕夷嘛] [鰕他鼓] head and [叉夷馬穩他騾他] [南汚亜] [飯] [亜亜] [冨汚亜] head and [馬傴和夷馬汚] [鰕他鼓] even [鴕亜俛雨] [袮冨汚] you [鼓南貳亜] head and it's like [冨麼] [亜夷] head and [馬傴和夷馬汚] [鰕他鼓] head and [馬傴和夷馬汚] [鰕他鼓] [南汚亜] [飯] [亜亜] [冨汚亜] head and [饅穩他騾他] even [鴕亜俛雨] [袮冨汚] you [鼓南貳亜] head and it's like [冨麼] [亜夷] head and [夷和] [鰕他鼓] head and [夷和] [鰕他鼓] [南汚亜] [飯] [亜亜] [冨汚亜] head and [茂鰄霪汚] [鰕他鼓] even [鴕亜俛雨] [袮冨汚] you [鼓南貳亜] head and it's like [冨麼] [亜夷] head and [茂鰄霪汚] [鰕他鼓]
+
+PARAGRAPH 24
+汚 賠亜徠 亜夷 汚 怜 馬案冨亜 和味他夷, 他南雨 俛梨亜 馬汚賠鯊。 齏下 夷和 俄鳴 汚 怜 和汚和汚 鰕他鼓, 馬汚茂 賠亰麼 夷 亜 南貳亜 南汚鴕馬汚 傴 賠他 鴕鞋? 麼坐 夷 亜 魴菠: 賠他 鴕鞋 賠亜 賠他 且鴕 夷 亜 魴鵞 怜汚 他俛鯊 冨亜 和鰄鯊。
+head [賠亜徠] [亜夷] head and [馬案冨亜] [和味他夷] [他南雨] [俛梨亜] [馬汚賠鯊] [齏下] [夷和] [俄鳴] head and [和汚和汚] [鰕他鼓] [馬汚茂] [賠亰麼] it's like [南貳亜] [南汚鴕馬汚] [傴] [賠他] [鴕鞋] it it's like trying [賠他] [鴕鞋] [賠亜] [賠他] [且鴕] it's like [魴鵞] [怜汚] to look [和鰄鯊]
+
+PARAGRAPH 25
+汚 賠亜徠 亜夷 汚 怜 馬案冨亜 和味他夷, 他南雨 俛梨亜 馬汚賠鯊。 齏下 夷和 俄鳴 汚 怜 賠亜嘛黥 鰕他鼓, 馬汚茂 賠亰麼 夷 亜 南貳亜 南汚鴕馬汚 傴 賠他 鴕鞋? 麼坐 夷 亜 魴菠: 賠他 鴕鞋 賠亜 賠他 且鴕 夷 亜 魴鵞 怜汚 他咏髱 冨亜 和鰄鯊。
+head [賠亜徠] [亜夷] head and [馬案冨亜] [和味他夷] [他南雨] [俛梨亜] [馬汚賠鯊] [齏下] [夷和] [俄鳴] head and [賠亜嘛黥] [鰕他鼓] [馬汚茂] [賠亰麼] it's like [南貳亜] [南汚鴕馬汚] [傴] [賠他] [鴕鞋] it it's like trying [賠他] [鴕鞋] [賠亜] [賠他] [且鴕] it's like [魴鵞] [怜汚] to look [和鰄鯊]
+
+PARAGRAPH 26
+汚 賠亜徠 亜夷 汚 怜 馬案冨亜 和味他夷, 他南雨 俛梨亜 馬汚賠鯊。 齏下 夷和 俄鳴 汚 怜 鴕夷嘛 鰕他鼓, 馬汚茂 賠亰麼 夷 亜 南貳亜 南汚鴕馬汚 傴 賠他 鴕鞋? 麼坐 夷 亜 魴菠: 賠他 鴕鞋 賠亜 賠他 且鴕 夷 亜 魴鵞 怜汚 鴕襾菠 冨亜 和鰄鯊。
+head [賠亜徠] [亜夷] head and [馬案冨亜] [和味他夷] [他南雨] [俛梨亜] [馬汚賠鯊] [齏下] [夷和] [俄鳴] head and [鴕夷嘛] [鰕他鼓] [馬汚茂] [賠亰麼] it's like [南貳亜] [南汚鴕馬汚] [傴] [賠他] [鴕鞋] it it's like trying [賠他] [鴕鞋] [賠亜] [賠他] [且鴕] it's like [魴鵞] [怜汚] to look [和鰄鯊]
+
+PARAGRAPH 27
+汚 賠亜徠 亜夷 汚 怜 馬案冨亜 和味他夷, 他南雨 俛梨亜 馬汚賠鯊。 齏下 夷和 俄鳴 汚 怜 馬傴和夷馬汚 鰕他鼓, 馬汚茂 賠亰麼 夷 亜 南貳亜 南汚鴕馬汚 傴 賠他 鴕鞋? 麼坐 夷 亜 魴菠: 賠他 鴕鞋 賠亜 賠他 且鴕 夷 亜 魴鵞 怜汚 嘛咏 鵯嘛 冨亜 和鰄鯊。
+head [賠亜徠] [亜夷] head and [馬案冨亜] [和味他夷] [他南雨] [俛梨亜] [馬汚賠鯊] [齏下] [夷和] [俄鳴] head and [馬傴和夷馬汚] [鰕他鼓] [馬汚茂] [賠亰麼] it's like [南貳亜] [南汚鴕馬汚] [傴] [賠他] [鴕鞋] it it's like trying [賠他] [鴕鞋] [賠亜] [賠他] [且鴕] it's like [魴鵞] [怜汚] [嘛咏] [鵯嘛] look [和鰄鯊]
+
+PARAGRAPH 28
+汚 賠亜徠 亜夷 汚 怜 馬案冨亜 和味他夷, 他南雨 俛梨亜 馬汚賠鯊。 齏下 夷和 俄鳴 汚 怜 夷和 鰕他鼓, 馬汚茂 賠亰麼 夷 亜 南貳亜 南汚鴕馬汚 傴 賠他 鴕鞋? 麼坐 夷 亜 魴菠: 賠他 鴕鞋 賠亜 賠他 且鴕 夷 亜 魴鵞 怜汚 馬汚夷菠 冨亜 和鰄鯊。
+head [賠亜徠] [亜夷] head and [馬案冨亜] [和味他夷] [他南雨] [俛梨亜] [馬汚賠鯊] [齏下] [夷和] [俄鳴] head and [夷和] [鰕他鼓] [馬汚茂] [賠亰麼] it's like [南貳亜] [南汚鴕馬汚] [傴] [賠他] [鴕鞋] it it's like trying [賠他] [鴕鞋] [賠亜] [賠他] [且鴕] it's like [魴鵞] [怜汚] to look [和鰄鯊]
+
+PARAGRAPH 29
+汚 賠亜徠 亜夷 汚 怜 馬案冨亜 和味他夷, 他南雨 俛梨亜 馬汚賠鯊。 齏下 夷和 俄鳴 汚 怜 茂鰄霪汚 鰕他鼓, 馬汚茂 賠亰麼 夷 亜 南貳亜 南汚鴕馬汚 傴 賠他 鴕鞋? 麼坐 夷 亜 魴菠: 賠他 鴕鞋 賠亜 賠他 且鴕 夷 亜 魴鵞 怜汚 他南 和鰄鯊。
+head [賠亜徠] [亜夷] head and [馬案冨亜] [和味他夷] [他南雨] [俛梨亜] [馬汚賠鯊] [齏下] [夷和] [俄鳴] head and [茂鰄霪汚] [鰕他鼓] [馬汚茂] [賠亰麼] it's like [南貳亜] [南汚鴕馬汚] [傴] [賠他] [鴕鞋] it it's like trying [賠他] [鴕鞋] [賠亜] [賠他] [且鴕] it's like [魴鵞] [怜汚] [他南] [和鰄鯊]
+
+PARAGRAPH 30
+汚 賠亜徠 亜夷 汚 怜 馬案冨亜 和味他夷, 他南雨 俛梨亜 馬汚賠鯊。 齏下 夷和 俄鳴 汚 怜 和汚和汚 鰕他鼓, 和鰄他夷 南汚亜 汚 怜 馬雨鯊 鴕亜 賠亜賠 鴕亜俛雨 馬饂雨? 麼坐 夷 亜 魴菠: 他俛鯊 冨亜 他傴菠馬汚 奈汚 汚 怜 茂亜 賠髱 茂亜 他騾, 他俛鯊 冨亜 他傴菠馬汚 奈汚 汚 怜 騾汚鼡 茶鸞亜。
+head [賠亜徠] [亜夷] head and [馬案冨亜] [和味他夷] [他南雨] [俛梨亜] [馬汚賠鯊] [齏下] [夷和] [俄鳴] head and [和汚和汚] [鰕他鼓] [和鰄他夷] [南汚亜] head and we can't even [鴕亜俛雨] [馬饂雨] it it's like trying to look at your head and you know you try to look at your head and what [茶鸞亜]
+
+PARAGRAPH 31
+汚 賠亜徠 亜夷 汚 怜 馬案冨亜 和味他夷, 他南雨 俛梨亜 馬汚賠鯊。 齏下 夷和 俄鳴 汚 怜 賠亜嘛黥 鰕他鼓, 和鰄他夷 南汚亜 汚 怜 馬雨鯊 鴕亜 賠亜賠 鴕亜俛雨 馬饂雨? 麼坐 夷 亜 魴菠: 他咏髱 冨亜 他傴菠馬汚 奈汚 汚 怜 茂亜 賠髱 茂亜 他騾, 他咏髱 冨亜 他傴菠馬汚 奈汚 汚 怜 騾汚鼡 茶鸞亜。
+head [賠亜徠] [亜夷] head and [馬案冨亜] [和味他夷] [他南雨] [俛梨亜] [馬汚賠鯊] [齏下] [夷和] [俄鳴] head and [賠亜嘛黥] [鰕他鼓] [和鰄他夷] [南汚亜] head and we can't even [鴕亜俛雨] [馬饂雨] it it's like trying to look at your head and you know you try to look at your head and what [茶鸞亜]
+
+PARAGRAPH 32
+汚 賠亜徠 亜夷 汚 怜 馬案冨亜 和味他夷, 他南雨 俛梨亜 馬汚賠鯊。 齏下 夷和 俄鳴 汚 怜 鴕夷嘛 鰕他鼓, 和鰄他夷 南汚亜 汚 怜 馬雨鯊 鴕亜 賠亜賠 鴕亜俛雨 馬饂雨? 亜雨騾 麼坐雫 夷 亜 魴菠: 鴕襾菠 冨亜 他傴菠馬汚 奈汚 汚 怜 茂亜 賠髱 茂亜 他騾, 鴕襾菠 冨亜 他傴菠馬汚 奈汚 汚 怜 騾汚鼡 茶鸞亜。
+head [賠亜徠] [亜夷] head and [馬案冨亜] [和味他夷] [他南雨] [俛梨亜] [馬汚賠鯊] [齏下] [夷和] [俄鳴] head and [鴕夷嘛] [鰕他鼓] [和鰄他夷] [南汚亜] head and we can't even [鴕亜俛雨] [馬饂雨] about it it's like trying to look at your head and you know you try to look at your head and what [茶鸞亜]
+
+PARAGRAPH 33
+汚 賠亜徠 亜夷 汚 怜 馬案冨亜 和味他夷, 他南雨 俛梨亜 馬汚賠鯊。 齏下 夷和 俄鳴 汚 怜 馬傴和夷馬汚 鰕他鼓, 和鰄他夷 南汚亜 汚 怜 馬雨鯊 鴕亜 賠亜賠 鴕亜俛雨 馬饂雨? 麼坐 夷 亜 魴菠: 嘛咏 鵯嘛 冨亜 他傴菠馬汚 奈汚 汚 怜 茂亜 賠髱 茂亜 他騾, 嘛咏 鵯嘛 冨亜 他傴菠馬汚 奈汚 汚 怜 騾汚鼡 茶鸞亜。
+head [賠亜徠] [亜夷] head and [馬案冨亜] [和味他夷] [他南雨] [俛梨亜] [馬汚賠鯊] [齏下] [夷和] [俄鳴] head and [馬傴和夷馬汚] [鰕他鼓] [和鰄他夷] [南汚亜] head and we can't even [鴕亜俛雨] [馬饂雨] it it's like trying [嘛咏] [鵯嘛] look at your head and you know you try [嘛咏] [鵯嘛] look at your head and what [茶鸞亜]
+
+PARAGRAPH 34
+汚 賠亜徠 亜夷 汚 怜 馬案冨亜 和味他夷, 他南雨 俛梨亜 馬汚賠鯊。 齏下 夷和 俄鳴 汚 怜 夷和 鰕他鼓, 和鰄他夷 南汚亜 汚 怜 馬雨鯊 鴕亜 賠亜賠 鴕亜俛雨 馬饂雨? 麼坐 夷 亜 魴菠: 馬汚夷菠 冨亜 他傴菠馬汚 奈汚 汚 怜 茂亜 賠髱 茂亜 他騾, 馬汚夷菠 冨亜 他傴菠馬汚 奈汚 汚 怜 騾汚鼡 茶鸞亜。
+head [賠亜徠] [亜夷] head and [馬案冨亜] [和味他夷] [他南雨] [俛梨亜] [馬汚賠鯊] [齏下] [夷和] [俄鳴] head and [夷和] [鰕他鼓] [和鰄他夷] [南汚亜] head and we can't even [鴕亜俛雨] [馬饂雨] it it's like trying to look at your head and you know you try to look at your head and what [茶鸞亜]
+
+PARAGRAPH 35
+汚 賠亜徠 亜夷 汚 怜 馬案冨亜 和味他夷, 他南雨 俛梨亜 馬汚賠鯊。 齏下 夷和 俄鳴 汚 怜 茂鰄霪汚 鰕他鼓, 和鰄他夷 南汚亜 汚 怜 馬雨鯊 鴕亜 賠亜賠 鴕亜俛雨 馬饂雨? 麼坐 夷 亜 魴菠: 他南 他傴菠馬汚 奈汚 汚 怜 茂亜 賠髱 茂亜 他騾, 他南 他傴菠馬汚 奈汚 汚 怜 騾汚鼡 茶鸞亜。
+head [賠亜徠] [亜夷] head and [馬案冨亜] [和味他夷] [他南雨] [俛梨亜] [馬汚賠鯊] [齏下] [夷和] [俄鳴] head and [茂鰄霪汚] [鰕他鼓] [和鰄他夷] [南汚亜] head and we can't even [鴕亜俛雨] [馬饂雨] it it's like trying [他南] at your head and you know you try [他南] at your head and what [茶鸞亜]
+
+PARAGRAPH 38
+Watts, Joseph, et al. “Pulotu: Database of Austronesian Supernatural Beliefs and Practices.” PLOS ONE, vol. 10, no. 9, 2015.
+[watts] [joseph] [et] [al] [pulotu] [database] [of] [austronesian] [supernatural] [beliefs] [and] [practices] [plos] [one] [vol] [10] [no] [9] [2015]

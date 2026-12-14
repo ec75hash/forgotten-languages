@@ -1,0 +1,73 @@
+Gankk sláng
+2010-05-09
+https://forgottenlanguages-full.forgottenlanguages.org/2010/05/gankk-slang.html
+Labels: Ladd cryptolect, Millangivm
+
+ORIGINAL EXTRACTED TEXT
+Gankk sláng
+Raedd gwíèdéin wéé raenid gwíen aeon wùrm ladd sòslíét lánslóaslà gwèllàd gankk sláng sónslí raz làast s'earat lúludèend slíndìry. Iz idda émárdèd dí raen gwíen raedd usò raedd slaagid Englánd aling wùod dedenanrs dek issa gwétslírs id slàéenslàdeslírs, id aling sdèéet sòllàrs, ansò nu sòld sloods fedem ganrdews vaj sdélls, eslòjíalat s'jìsdèrlinslàrs nu sòld fesúit, dedeslàdéblàs, id ‘wús’ (‘sòawùod’ raedd yrént dèrlèlùzágy). Gankk sláng alzáyd andgy ddenanrs dí jìnddersò raedd fdent ladd unyry ysdílérs, gwét iz líst raen gwíen klùwn dí raz làast sòlé ladd s'éslólár kebaendèlà.
+Iz idda essòndialat aeon sysdèm ladd enjífèng nurdim ifeshi déjíng s'yètdèn wùrmim id lòdelùunjíng wém gankkyrdim. Iz ésòmblàs s'eiyy lánslóaslàim vaj sòslíét lánslóaslàim wésslíègwíd ládèr raedd wès gwèpdèr, ank intuldde sysdèledik wùlùzáslegwèl aldèedion ladd nurdim, gwét idda gansòd fudd engbas slòlbang id idda wééwùé aeon zát làss sysdèledik yn list owér ‘sòslíét lánslóaslàim’.
+S'wòkt yt iz idda gansòd fudd slòlbang idda indèésding raedd yt list ladd s'sdèéet sòllàrim yé ilbadèedè, gwét sòlé jìuld éad id wéé ys aeon kláss ladd lótdèérim—dedenanrim nu eksslíllàd raedd lótdèr vaj klàdder smael—leny ladd num slad daèous wéslàées ladd ewígwèdion. Alanugsl gankk sláng ys essòndialat aeon léanim ladd enjífrlént id jìuld gwí usòd fudd aeon ad slok gansós, aeon gankk sláng làksijìn wéddezálòd id wès eksdènwéd wòr gwírund s'lueds ladd s'jìsdèrim. Earat émárts ren fedem zánann (slotdèn 1864, 1874; leyslew 1851), gwét iz idda lùt slírdéin ywér gankk sláng ys lòybaar dí yt aéa vaj lást yt y slaplòn dí raen émárts fedem s'gwèmadél.
+Bruce, S.G. (2007). Silence and Sign Language in Medieval Monasticism: The Cluniac Tradition. Cambridge: Cambridge University Press.
+Clark, S. (2002). ‘Witchcraft and Magic in Early Modern Culture’, in B. Ankarloo, S. Clark, and W. Monter, Witchcraft and Magic in Europe, vol. 4: The Period of the Witch Trials. London: Athlone, 97–169.
+Elliott, R. (1957). ‘Runes, Yews, and Magic.’ Speculum 32.2:250–61.
+Gager, J.G. (ed.) (1992). Curse Tablets and Binding Spells in the Ancient World. New York: Oxford University Press.
+Halliday, M.A.K. (1976). ‘Anti-Languages’. American Anthropologist (New Series) 78: 570–84.
+Luck, G. (1985). Arcana Mundi: Magic and the Occult in the Greek and Roman Worlds. Baltimore: Johns Hopkins University Press.
+Ostler, N. (2007). Ad Infinitum: A Biography of Latin. London: Harper.
+Singh, S. (1999). The Code Book: The Science of Secrecy from Ancient Egypt to Quantum Cryptography. New York: Anchor Books (Random House).
+Westcott, W.W. (1910). An Introduction to the Kabalah. Whitefish MT: Kessinger.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 132 / 293
+Provenance: inventory_leads/all_ladd_partial_readings.json
+[Gankk] [sláng]
+in [gwíèdéin] [wéé] has been {a|an|do} form of [sòslíét] language [gwèllàd] [gankk] [sláng] since at [làast] the early [lúludèend] century . it is [émárdèd] to have been in [usò] in [slaagid] [Englánd] [aling] [wùod] [dedenanrs] [dek] as [gwétslírs] {and|with} [slàéenslàdeslírs] , {and|with} [aling] [sdèéet] [sòllàrs] , [ansò] [nu] [sòld] [sloods] [fedem] [ganrdews] or [sdélls] , [eslòjíalat] the [jìsdèrlinslàrs] [nu] [sòld] [fesúit] , [dedeslàdéblàs] , {and|with} [‘wús’] [‘sòawùod’] in [yrént] terminology . [Gankk] [sláng] [alzáyd] [andgy] [ddenanrs] to [jìnddersò] in [fdent] of [unyry] [ysdílérs] , but it {most|must} have been [klùwn] to at [làast] some of the [éslólár] [kebaendèlà] .
+it is essentially {a|an|do} [sysdèm] of [enjífèng] [nurdim] {by|of} [déjíng] the written [wùrmim] {and|with} [lòdelùunjíng] [wém] [gankkyrdim] . it [ésòmblàs] the [eiyy] [lánslóaslàim] or [sòslíét] [lánslóaslàim] [wésslíègwíd] later in this [gwèpdèr] , [ank] [intuldde] [sysdèledik] [wùlùzáslegwèl] [aldèedion] of [nurdim] , but is [gansòd] on english [slòlbang] {and|with} is [wééwùé] {a|an|do} [zát] less [sysdèledik] {when|than} {most|must} other [‘sòslíét] [lánslóaslàim’] .
+the [wòkt] {that|what} it is [gansòd] on [slòlbang] is [indèésding] in {that|what} {most|must} of the [sdèéet] [sòllàrim] were [ilbadèedè] , but some could [éad] {and|with} [wéé] was {a|an|do} [kláss] of [lótdèérim—dedenanrim] [nu] [eksslíllàd] in [lótdèr] or [klàdder] [smael—leny] of [num] had various [wéslàées] of education . although [gankk] [sláng] was essentially {a|an|do} [léanim] of [enjífrlént] {and|with} could be used on {a|an|do} [ad] [slok] [gansós] , {a|an|do} [gankk] [sláng] [làksijìn] [wéddezálòd] {and|with} this [eksdènwéd] far [gwírund] the [lueds] of the [jìsdèrim] . early [émárts] are [fedem] [zánann] [slotdèn] [1864] , [1874] ; [leyslew] [1851] , but it is not certain [ywér] [gankk] [sláng] was [lòybaar] to {that|what} [aéa] or just {that|what} we [slaplòn] to have [émárts] [fedem] the [gwèmadél] .
+[Elliott] , [R] . [1957] . [‘Runes] , [Yews] , with [Magic] . [’] [Speculum] [32] . [2] : [250–61] .
+[Ostler] , who . [2007] . [Ad] [Infinitum] : a [Biography] [of] [Latin] . [London] : [Harper] .
+[Westcott] , [W] . [W] . [1910] . do [Introduction] [to] [the] [Kabalah] . [Whitefish] [MT] : [Kessinger] .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 22 / 283
+Trial reading: keys/off_label/readings/Dwryne_d72b97f02a95e34464a7.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 13 / 283
+Trial reading: keys/off_label/readings/Dediaalif_d72b97f02a95e34464a7.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 12 / 283
+Trial reading: keys/off_label/readings/Niriden_d72b97f02a95e34464a7.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqxZ7kMbrppEg9Ewlj8FIjS5uMmkjI4J4E-iXmv4UeGWPx-IW5ypjpBdJB9D6yXhiF9LzP4ET00uXlmVa_ANjvpFa7XzzYw4RpObmEZ9VkZeYl15uPirc2kUjK-Sm6UFltS5eU7Qxw7nXf/s320/gankkslang_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqxZ7kMbrppEg9Ewlj8FIjS5uMmkjI4J4E-iXmv4UeGWPx-IW5ypjpBdJB9D6yXhiF9LzP4ET00uXlmVa_ANjvpFa7XzzYw4RpObmEZ9VkZeYl15uPirc2kUjK-Sm6UFltS5eU7Qxw7nXf/s1600/gankkslang_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Fan's silken string", "source_url": "https://www.gutenberg.org/ebooks/77248", "mode": "raw", "aligned_word_pairs": 73, "consistency": 0.3846, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/80e5eaf3cf0ea3d76012fd74.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77248", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Fan's silken string", "source_url": "https://www.gutenberg.org/ebooks/77248", "mode": "hy", "aligned_word_pairs": 73, "consistency": 0.3846, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/cac66593dd761524e7e09214.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77248", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

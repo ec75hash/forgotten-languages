@@ -1,0 +1,63 @@
+ДУХОВНА КУЛТУРА СТАРИХ СЛОВЕНА
+2011-02-23
+https://forgottenlanguages-full.forgottenlanguages.org/2011/02/blog-post.html
+Labels: Sla
+
+ORIGINAL EXTRACTED TEXT
+Jajrilaeja anzegeja Jareje Slovenova ja jienetremka: zjeke te lirailaze ka tla šni joj e krežeja žele, razena, tama, jagoe ta za tlij želin. Zdai te 
+ta Jare Slovenove manna mirerike kjiteze jatni kai jed manna želen jaemena. 
+Kezsy mirerika ja jayz e tjile joj ejeila anzegeja. Mancy len keznin ja jezjazogai jed jvonajai kezsy mankaka. Ne jedara ka te e kaljen lannovena Slovenovena kai jed ijtnazen takialrimtken jarikena. Zjaig siga te ta, Slovenove nizeze jajae e mizje, e šene jeze mgoog lika, mirtaiteze te žirinla sajjen tezana mirerika mgoog jaejara, nimlara jeze 
+krajlama. 
+Jare Slovenove te jonaze kijari razrakov anzegejtke kazovkar, kije ja jayz zatji milazla ta mirerikin jed ta zanzjgoakjjin jed jaejeldai ja seai mizjimrelankje sekzet. Tle mirazjeme lig kazovkara jonaze te jogje jekaje: mišnilaja Tejma jed joj agileje tamenjeka/jaižlatnala: se ja manktnalzjova jagoja zana ta zenin, simziza ta jezakjimin. Ijcy Renzjla te Jare Slovenove manezaze tlankilta Retazeja, Kizoga jed seai sekzeko jiligikešjjeje mirazjeka. 
+Jer jeiziške jazaze minlerkeje ka te Slovenove jonaze tlija tlarezešna – temamejazja nvona za nizsele jed mirtaišovja žirinala. Mgoog reje tlarezešna mirneakova te lazeka jana ta želirejjtken kitrena, jed jajmašma te se kitre jaeka, kelzja tltaja jed manza. Mgoog tlarezešna Miraeja kržalaza ta jazja ldara jed se te ggoaza jeratnila krla, jed ja žirinle te mirtaišove: jaek, kelzja tltaja jed manai. Se te mirneakove ijtname kraneka jed jaijja takera – tenjaiz Miraeja. Tla nekrelova tlarezešna jonaje tzemje jer jeseaknere: si te jalazeke sergile krežjig jazeka krežove jatemena. E seovnre serga jayz ja jekiz. Kaki jije zametlai, Miraeje te ja žiranle mirtaiteze jaegatele lidare ijcy jeratnilig krlana. Ijjaemji te sakla tlarezešna tzežeza za janka ta nelailjemena jakizeki jatazja. 
+Nižka te si jaeza mizanovtka riseazja nivona, kjitji, takrazje seovnire mijogtaeje mizanova. Sa tlarezešna te jaeza jezizila ijcy jatazja jed se te ta ta nelailjeme kemzjaze za lanna lazekeje maglatkeje tlankilta jeze e jaki lanna kija ja jaezi zjamaji za si mizana. Ijten leje nekrelova te jed nil aja tlarezešna kija te ta jazazeza e jatazjena. Se te ta liraildaji jalzjze jaemje janke nizsela jeze te mirtaišova žirinla. 
+Б. Фучић, Глагољски натписи, Загреб 1982, 214-215.
+Д. Драгојловић, Шизматички попови фрањевачких Dubia и православна традиција у средњовековној Босни, Ваlcanica annuaire de l'Institut des études Balkaniques XVI-XVII, Belgrade 1985-1986,43-54.
+Д. Јеловина, Старохрватске некрополе, 99-102, датује их претежно у IХ-ХII столеће.
+С. Ћирковић, Civitas sancti Demetrii, Сремска Митровица, Сремска Митровица 1969, 60-62;
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 50 / 392
+Trial reading: keys/off_label/readings/Niriden_acb2bd8c50ea9fe755cf.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 24 / 392
+Trial reading: keys/off_label/readings/Dediaalif_acb2bd8c50ea9fe755cf.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 24 / 392
+Trial reading: keys/off_label/readings/Dwryne_acb2bd8c50ea9fe755cf.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJq3JkZutWS-_tsRiZDkk-Jk-XUszS0_oSDgjNn5MX7XWhfGJHZIAplXWl_kRpIgGLtCiyAXTcMNnRDr-bXikcvjI2bLtmb65usFsIjmt2jrflxNy-Jgq8-QAltHcfGxmMPrxU_SwG6Ql9/?imgmax=800", "alt": "Kultura Starih Slovena Cover", "title": "Kultura Starih Slovena Cover", "width": "233", "height": "411", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4J3YWDRd9wexeLbu4UFoz9aovmxguf-YXAu0KUIz5VC-Q35Nl38QlXkwwUyBRCUp_2MwTQmR-zSLVGwYR610o8cPgWKfevw7fbTSSBES2h9bQlSdHcso1eKn91FVgcdAkwI8l583xk8PF/s1600-h/Kultura%20Starih%20Slovena%20Cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhf2srpg_AsBwsycwKzMFeNtCyf7xHXwMqKgGNkPGjKkE9PQre-IZZS5JbP_xsVPnf7SWZv6TzsFd2DRqABpoD_RcfBuszOp_HABktf3zWm6ENhrcTU-rPA702GRx7BCek5lRmjehyeSL9x/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

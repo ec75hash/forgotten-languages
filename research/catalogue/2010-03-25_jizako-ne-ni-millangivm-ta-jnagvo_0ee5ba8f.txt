@@ -1,0 +1,82 @@
+Jizako ne ni MILLANGIVM ta jnagvo
+2010-03-25
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/jizako-ne-ni-millangivm-ta-jnagvo.html
+Labels: Cryptolect, Millangivm, Sephardim
+
+ORIGINAL EXTRACTED TEXT
+Jizako ne ni MILLANGIVM ta jnagvo 
+Ta Sekaza ta ni tennra ak 1300, ni natgoango Jitjea jana Joj arajean joj am Gane seinmzazacy ni natgoaje ta nea ak ni nitsy tenmneieko Jaejazvo ta ni jetngoije ak jezez entadaog nil aetmremnko ta Temata (Zetjane, Jaejazyzzama Jamyzjaz, NKo Jz. 72). Ni nemrigramjem temremsy ak ni natgoaje jako marremezarzije danramrela, kadaertag laryzeko gainanrem jicy laganaz mdazarjt, tamzektag selakazajaren-zeka sanvo jicy jenraieko kamemreneko ak jienazko jicy kragneko (keg. 47). Ni jaejazemaz zasy omako omrsezaj, jako jed seizimjene takgonko et, jaije Taneaz jana Joj arajean joj am Jeda jela, omjei jekkko istda da omriza ni Jaejaza ta ni seseije ak SEralra, omjean da zelog omjem da omako anmemradatag krin jed kramnean ta jeko zag. Da jagla jeko omgok ne Jezije 30, 1299, jicy kitaetjecy se ne Naije 19, 1300,1 nezije stana omakko jakgoa Jitjea jagla jeko marsy ak ni omgok ta Sekaza.
+Jirar, kesea ejeteaz seizimjene zazzko eko istda ni jezez entadago Jitamje Jedatarkdae (ra Kanjmje) omako antmnetejaza kigo ni matazacy kamgodayzm ak ni jaik, stiegje se kivo jisy taije omjean jicy omjem da kecy steko omgok: “E, Jitamje, ni Kanjmje matazacy jicy seinmzazacy steko jaik.”
+Jitamje omako jed omazz srataog jicy takezzog jerretn, omjei, ejzeka jeko Seatrezela mankamvotgot, omako kanezeana omseje nirekko jicy zamjejekevo seinnne ta Giczem jaik jern. Jeko anmraniean ak nirekko tamzekvo jed omeka erlaga ak Giczem jermjeseamneraz kvoegjt, kzgoaz mdazarjt, jicy jienazt. Jik, nitsy jrektagzu, da janakvo omseje ni Seatrezela srakseyzm ak jiemnem kamgodayzm jicy tamzekvo talraz jenla kegeanko jicy alov jed jarrdaela temova
+Zohar (1934) transl. Harry Sperling and Maurice Simon (London, Jerusalem and New York: 1934).
+Bucher, F. (1970) The Pamplona Bibles. A Facsimile Compiled of Two Picture Bibles with Martyrologies Commissioned by King Sancho el Fuerte of Navarra (1194–1234), Amiens, Manuscript Latin 108 and Harburg, Ms. I, 2 lat. 4° (New Haven and London: 1970).
+Fishof, I. (1992) “A Legacy on Parchment: The Sassoon Spanish Haggadah,” Israel Museum Journal 10 (1992)
+Goldman, E. W. (1992) “Samuel Halevi Abulafia’s Synagogue (El Transito) in Toledo,” Jewish Art 18 (1992)
+Meiss, M. (1941) “Italian Style in Catalonia and a Fourteenth-Century Catalan Workshop,” Journal of the Walters Art Gallery 4 (1941)
+Nees, L., “Problems of Form and Function in Early Medieval Illustrated Bibles from Northwest Europe,” in Imaging the Early Medieval Bible, ed. Williams, J. W. (University Park and London: 1999)
+Rylands (1958) Exhibition Catalogue of Hebrew Manuscripts, (Manchester: 1958).
+Zotenberg, H. (1866) Catalogues des manuscrits hébreux et samaritains de la Bibliothèque impériale, Paris 1866.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 26 / 378
+Trial reading: keys/off_label/readings/Niriden_0ee5ba8f962caa002229.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 12 / 378
+Trial reading: keys/off_label/readings/Dediaalif_0ee5ba8f962caa002229.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 9 / 378
+Trial reading: keys/off_label/readings/Dwryne_0ee5ba8f962caa002229.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjQVyKarpxzKngEfU27idj7EdzGgKe4TQAJ386a9462KqXwox60eyVBrp45VSIj3LhZG6viJgCtsBIitz_F3ua8XiUC5-lUpySBTNrRl6-6oQvQ-WC7GyGWYx6KGmoo6bzHf9Z38RlnmSx/s320/millangivm2_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjQVyKarpxzKngEfU27idj7EdzGgKe4TQAJ386a9462KqXwox60eyVBrp45VSIj3LhZG6viJgCtsBIitz_F3ua8XiUC5-lUpySBTNrRl6-6oQvQ-WC7GyGWYx6KGmoo6bzHf9Z38RlnmSx/s1600/millangivm2_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Greek orators", "source_url": "https://www.gutenberg.org/ebooks/74925", "mode": "of", "aligned_word_pairs": 59, "consistency": 0.3571, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/0a393520d2b89cb883c8d5f3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74925", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Greek orators", "source_url": "https://www.gutenberg.org/ebooks/74925", "mode": "ofhy", "aligned_word_pairs": 59, "consistency": 0.3571, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/c03e1bdb5467d26ca98c5d43.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74925", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Greek orators", "source_url": "https://www.gutenberg.org/ebooks/74925", "mode": "omit_a_an:raw", "aligned_word_pairs": 59, "consistency": 0.3571, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/324bea2130ff06d295364296.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74925", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Greek orators", "source_url": "https://www.gutenberg.org/ebooks/74925", "mode": "omit_a_an:hy", "aligned_word_pairs": 59, "consistency": 0.3571, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/45e28b686ca7c3e66bbf78dd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74925", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Astronomy in a nutshell", "source_url": "https://www.gutenberg.org/ebooks/72521", "mode": "omit_a_an:raw", "aligned_word_pairs": 58, "consistency": 0.3889, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/23dfb983de1ce33aa0b90e65.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72521", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Rob Roy — Volume 02", "source_url": "https://www.gutenberg.org/ebooks/7024", "mode": "of", "aligned_word_pairs": 54, "consistency": 0.375, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/cf07aa43d06fac3f375442f1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7024", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Better days; or, A Millionaire of To-morrow", "source_url": "https://www.gutenberg.org/ebooks/67835", "mode": "hy", "aligned_word_pairs": 46, "consistency": 0.3889, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/9f1db8c788b8b7a644cc6ed1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67835", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Sibylla", "source_url": "https://www.gutenberg.org/ebooks/76731", "mode": "of", "aligned_word_pairs": 45, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/d6c24d70c3d77868fa6a997e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76731", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Sibylla", "source_url": "https://www.gutenberg.org/ebooks/76731", "mode": "ofhy", "aligned_word_pairs": 45, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/ce71a2a257e35d50dd66d830.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76731", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Dangerous trades", "source_url": "https://www.gutenberg.org/ebooks/78617", "mode": "raw", "aligned_word_pairs": 45, "consistency": 0.3333, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/9b232ab29ed3ad33d72c1dec.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78617", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Dangerous trades", "source_url": "https://www.gutenberg.org/ebooks/78617", "mode": "hy", "aligned_word_pairs": 45, "consistency": 0.3333, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/3318cbbcc159cc8028d30c54.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78617", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Dangerous trades", "source_url": "https://www.gutenberg.org/ebooks/78617", "mode": "omit_a_an:raw", "aligned_word_pairs": 45, "consistency": 0.3333, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/2e18631db6d3b82ca417f0bf.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78617", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Dangerous trades", "source_url": "https://www.gutenberg.org/ebooks/78617", "mode": "omit_a_an:hy", "aligned_word_pairs": 45, "consistency": 0.3333, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/80919b7716c72c29f1ae1723.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78617", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Woodside or, Look, Listen, and Learn.", "source_url": "https://www.gutenberg.org/ebooks/18256", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/c1e558e418a30eafac317b02.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:18256", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Devereux — Volume 04", "source_url": "https://www.gutenberg.org/ebooks/7627", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/fd3ead14df52068c7c63cddf.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7627", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Devereux — Volume 04", "source_url": "https://www.gutenberg.org/ebooks/7627", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/5244f97eded961d7f2069c34.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7627", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Devereux — Volume 04", "source_url": "https://www.gutenberg.org/ebooks/7627", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/b22ad0b3461f1297c0e0d023.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7627", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Devereux — Volume 04", "source_url": "https://www.gutenberg.org/ebooks/7627", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/52af224809c757f42ade31d5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7627", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Devereux — Volume 04", "source_url": "https://www.gutenberg.org/ebooks/7627", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/170b1d4a0db7a5b2ae0cf1d1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7627", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Devereux — Volume 04", "source_url": "https://www.gutenberg.org/ebooks/7627", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/ca238ce3c3618168f6777722.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7627", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

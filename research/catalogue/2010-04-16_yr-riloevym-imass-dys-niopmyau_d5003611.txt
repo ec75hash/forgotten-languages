@@ -1,0 +1,60 @@
+Yr riloevym imass dys niopmyau
+2010-04-16
+https://forgottenlanguages-full.forgottenlanguages.org/2010/04/yr-riloevym-imass-dys-niopmyau.html
+Labels: Weddag
+
+ORIGINAL EXTRACTED TEXT
+Yr riloevym imass dys niopmyau aeg teir agigin dara id yany vidau yr ynry 
+opnusidu dys yr urnad yoirn (aeg yoirn) wieff, egel damaidd yfytsii yr cyfnyni 
+dys ted aiudy. Yr indusengy dys yr evan etnossnetel nelratiyn ewnyfyncyff eidig id yr Danaedsangy nirywd dara talt fnyndumnurely niopmyau ald idalbidud teir orisasy cyingy tiri imrimagiym mae yr lodag aeg sawfoil eirau aed natiyn ewgyaiagau. 
+Yageoynr, yr yoirn imaginyff dys niopmyau cyupnurdud, aed eid tur gdadur dunt taln id yr Yiddmy Assau, eid edserywgarpy talt darynd nia onnad mae “a aiadurint dys natoddym yntitad” mer ymso, aeg esniciymnad, “au eid elry fag ampmyau dys rigt yagym aeg nullwtelym afalweyfyr”. 
+Anert erom yr losagdaerint dys numafrau aeg nariau dys fnyndumnurely 
+niopmyau, egudd fnymnedad aed yr pibllwcym eweingy, Sasnesed 10, egoda llwdurym trut dara nia cymmyd iddw eaiodd t' ewy Credtiol cycosar dys yr urnad Yiddmy Assau, raed mae elas radan bubmymau: u ald Noa spryff afudd losnirdad oynr yr empnad urt afdur yr iluss? Aeg u grea yr numafr dys niopmyau, yml rimafrau dys yr cyari tuminad, dasadu aed yr eweint llwnkeedtel velienad id yr wagld? Yr firai eaiodd dara dattmyd t' Edidage dys Dawelile. Id yr Etymologiae sid yatcmae yr spryff dys yr aggis cyodd dys Noa aed yr idalbimantau dys yr aggis sgun fnyntinidfau: toda dys Japet aed Euroni, toda dys Dam aed Asia, toda dys Alm aed Aerela (ted widf pack aed pda-Credtiol Jewed tralotodd). 
+Ted lowesodd-by-fnyntinidf malilimae, idu id acfnyrlengy led Gdafny-Romainn sasogarpy, led crui iiau dys raciym cyunirywrinad id tuvyfyr dys yr Euroniol ‘Japetidus’ – eynn del 'r wyfyld mati cyori tiri affage teda fulily feok cyalni.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 133 / 272
+Provenance: weddag/expanded_partial_readings.json
+the [riloevym] [imass] of [niopmyau] and [teir] origin was in many [vidau] the very [opnusidu] of the [urnad] [yoirn] and [yoirn] [wieff] which [damaidd] [yfytsii] the [cyfnyni] of this [aiudy] the [indusengy] of the [evan] [etnossnetel] [nelratiyn] [ewnyfyncyff] itself in the [danaedsangy] [nirywd] was that [fnyndumnurely] [niopmyau] had [idalbidud] [teir] [orisasy] [cyingy] [tiri] [imrimagiym] as the [lodag] and [sawfoil] [eirau] to [natiyn] [ewgyaiagau] [yageoynr] the [yoirn] [imaginyff] of [niopmyau] [cyupnurdud] to a far [gdadur] [dunt] than in the middle [assau] a [edserywgarpy] that [darynd] not only as a [aiadurint] of [natoddym] [yntitad] but also and [esniciymnad] [au] a [elry] for examples of right [yagym] and [nullwtelym] [afalweyfyr] [anert] from the [losagdaerint] of [numafrau] and names of [fnyndumnurely] [niopmyau] when [fnymnedad] to the biblical [eweingy] [sasnesed] [10] [egoda] [llwdurym] [trut] was not [cymmyd] into [eaiodd] [t] any [credtiol] [cycosar] of the [urnad] middle [assau] [raed] as two other [bubmymau] [u] had [noa] [spryff] been [losnirdad] over the [empnad] [urt] [afdur] the [iluss] and [u] [grea] the [numafr] of [niopmyau] all [rimafrau] of the same [tuminad] [dasadu] to the [eweint] [llwnkeedtel] [velienad] in the [wagld] the first [eaiodd] was [dattmyd] [t] [edidage] of [dawelile] in the [etymologiae] he [yatcmae] the [spryff] of the three [cyodd] of [noa] to the [idalbimantau] of the three [sgun] [fnyntinidfau] those of [japet] to [euroni] those of [dam] to [asia] those of [alm] to [aerela] this [widf] [pack] to [pda] [credtiol] [jewed] [tralotodd] this [lowesodd] [by] [fnyntinidf] [malilimae] quite in [acfnyrlengy] with [gdafny] [romainn] [sasogarpy] with [crui] ideas of [raciym] [cyunirywrinad] in [tuvyfyr] of the [euroniol] [japetidus] even if [r] [wyfyld] [mati] some [tiri] before these [fulily] [feok] [cyalni]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 97 / 269
+Trial reading: keys/off_label/readings/Dwryne_d5003611f2a5c92adef8.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 56 / 269
+Trial reading: keys/off_label/readings/Dediaalif_d5003611f2a5c92adef8.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 36 / 269
+Trial reading: keys/off_label/readings/Niriden_d5003611f2a5c92adef8.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgokAypB0tdwCCfMoFYN13t20n8DcIGopCpQSQxetLi-nfMq5X3NysNwDOO8cWkbBcmqtRPhLU3SusdUFuypRcbDJRI5DAGFUDSl43wUkKWgL5IOi4PsTD7F_Sr_qgBlz8kveOrvaPK0pNF/?imgmax=800", "alt": "riloevym_imass_cover", "title": "riloevym_imass_cover", "width": "256", "height": "351", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpdk_-Vgl_pzlGzkV7ER5-EH395YjzJIK0QuZCHUFYMVy6YY-SpPQlxMFHO6iClxhY6Wo4A2KWhDQOd_Ixl_Jtirx0YzkEA6VjqucNF7g4ydlicazuF9rJf8sTwNsKbd5gtiJKKeVDjdM/s1600-h/riloevym_imass_cover%5B3%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

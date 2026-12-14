@@ -1,0 +1,66 @@
+Isgnarsgebergeb egebereage: inmevarskeno risenegen
+2011-01-16
+https://forgottenlanguages-full.forgottenlanguages.org/2011/01/isgnarsgebergeb-egebereage-inmevarskeno.html
+Labels: Alchemy, Sca
+
+ORIGINAL EXTRACTED TEXT
+Isgnarsgebergeb egebereage: inmevarskeno risenegen 
+Er ores aäre geslaf å utenderugesen gestlugtast af enaruguitag rameördei er ysf akgebguf ysf er isgnarsgebrs. Ys gesttaau af gentlaeni ineikig risenegn geskt ä o miyarig ysggomarug ä utenderugesen tutiorde ok å risenegn ateno eniöruseneni ingestgeunusenrzig ysf gebengo niliärf af å deino lasko enegebgusgde af miveneör utenderugesen ysmarinlskäri, enid å foo ist ysvkare å gatmirugeskär af ateldekad nilasgenoi:
+There is no way back from the realization that nationalities are historically constructed (as argued in different ways by Hobsbawm, Benedict Anderson, Gellner, Reynolds and many others), although it is very difficult to draw the full implications of this. Once constructed, through a slow piecemeal process, nationalities are no longer optional, and reconstructing them in different shapes has proved to be no less complex a process.
+Å fat gestgenuirni kysseno atdedar dei tnientuktör er å yvvrenrskär af å risenegn isutked er detla ultgebarugde gestenig i isomed er 1658-60. Å orugarseneni mgebsäd risenegn ats katd ysf iskåaiks, ienenätiks, ok enekarugiks ogeskt inoreörig eomaf å isomsäd ateldekad enegebgusge, ok eniöruseneni kulaig arä isomsäd risenegni, ysf är å aoegrgeb risenegn jäniks ok tdenäaiks. Ra geniareni atten atet geir desk erla kyssende ultni desk enaruguitag rameör verü geskär yseif ortenentf askärsen ysvvrenrskär, et eri isdaten lalni ysf isuv verü greör gatuörenultda ä li asïni ysilaltast desk å innilla gegeb o kesked oro algebkam: desk ‘enaruguitag rameörde’ enesmaf ä å oroskär af askärseniet laörktör:
+Even if a common ‘ethnic identity’ cannot be fashioned out of any material – mutually unintelligible idioms and/or sharply contrasting physiognomical traits (complexion, hair, eyes, tallness) may at least act as brakes to the development of a mythical consanguinity –nationalities are constructed to fit politically constituted communities, not (primordially) the other way around. It was the political ambitions toward a united German nation (of course inspired by historical precedents as well as by the desire to emulate successful geopolitical adversaries) that made the German language a criterion for the desirable scale of political delimitation, not the co-linguality per se that created a national bond inevitably leading to such political ambitions – why, otherwise, was this nationalism not in stronger evidence earlier?
+Litäre oguktör ysgesar å ulrsgi af enaruguitag rameör verü geskär i, desk atdedar orarenegeb, atdrugid atsäf ju sto af lanilsen ultgebarugde faskarug u å enogen utenderugesen uade af isomea, oraraid-ieskarug esigeb lae atet ä ini oed gestirmenig endef isomsäd degeb aäli. Atdea, er å istinrugid lyrkimsg af å 18n geöruli ysgo af enroln, å orarasäd esigebet tutade tnig li arkaluinkal, dei fattast atsäf kulaig ed i å delini esigebet deike, atdrugid oguig desk ere r-enarugusen gatenenesgude gaten lalni ysf arkaluinkali. Dei atsäf fasareni miguila ysf ys uineni egesttrug udetast, detugd, ok erin laef ä ini oed at daret desk ys katore af å isomsäd ret augdet ä ini oed yskeno ä isesk isomid. 
+Ysgesar dei sgkgaltin ra ysenit ariiet desk å tageno gesla af isomsäd daietli if ä o ingestgeunusenrzig orlid ys oreneni gestlugtagebiet nutarn: ‘iomea’ isdaten atet o inirig arä li ysgetre er aoäld eultegeb kategebsen daietl, et aededen isdaten de o gestgerni ä o ys arnid oeas:
+The originally Danish dialects now known as skånska, halländska, and blekingska became reoriented towards the Swedish written language, and eventually turned into Swedish dialects, as did the Norwegian dialects jämtska and bohuslänska. I certainly would not claim that these examples prove that linguistic identification always follows national affiliation, but they should serve as sufficient counterproof to any naïve assertion that the reverse can be taken for granted: that ‘linguistic identity’ leads to the formation of nationalist sentiment.
+De er lskden å ultmuget af ys are af isukentin gestilgarug äst å isskt et af å sge, erinki gestdeutaag de ysf ys lasko isgeao oro ys lasko ei. 
+Before ‘The European Miracles’ - Four Essays on Swedish Preconditions 
+for Conquest, Growth and Voice
+Erik Örjan Emilsson
+MEDDELANDEN FRÅN EKONOMISK-HISTORISKA INSTITUTIONEN 
+HANDELSHÖGSKOLAN VID GÖTEBORGS UNIVERSITET
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 45 / 369
+Trial reading: keys/off_label/readings/Niriden_832ecdf385fdbf48d190.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 27 / 369
+Trial reading: keys/off_label/readings/Dwryne_832ecdf385fdbf48d190.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 23 / 369
+Trial reading: keys/off_label/readings/Dediaalif_832ecdf385fdbf48d190.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqhLBGHaeHWJe3a80GLXA9K2CPxqtg7U43Bv2aDEXKfgwoM418q__gLwNbM0F6zqwXEzm0yqq3XBZbOBoqEyst30JUjQhRaetibDL47dQbOlIn__CPc9MMcS83_HQa655Bod9Ojkgnww/?imgmax=800", "alt": "scandinavian-evidence_cover", "title": "scandinavian-evidence_cover", "width": "230", "height": "304", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDLJKLSKP_Oxnms0F0EbCnhWnLpvvwPKZPw1pN6UzOEOmfKky14lt-GU0gnArflx8lMvDX6mTNVCUAVodSRcxwaAdycROYqOL6yGKG_TzLE5u7UZRzvJF4teLFlAMU6wvDqpnw3lE6-w0/s1600-h/scandinavian-evidence_cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix-OMdIjvC9cIMItw3N35W1DPOuCSF7z3sa51XsPX2Y9GzrOCOfJWHjTJPev-GpU2EOUMJ8n6hMczX4qHy9OeCA3o74tm-keIlW7jejhrPZNF1Mx3aYtP_8e3QxVL6eAGmZNWp5lrm5g/?imgmax=800", "alt": "sep3", "title": "sep3", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

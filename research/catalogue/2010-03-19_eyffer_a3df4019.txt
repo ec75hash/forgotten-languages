@@ -1,0 +1,64 @@
+Eyffer
+2010-03-19
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/eyffer.html
+Labels: Affel's language, Old Gaelic
+
+ORIGINAL EXTRACTED TEXT
+*andera 'young woman' [Noun]
+GOlD: Mlr. ander [a f] (DIL ainder)
+W: MW anneir [f] 'heifer' (GPC anner, annair)
+BRET: MBret. anner 'heifer'
+CO: OCo. annoer gl. uitula
+GAUL: ? anderon [Gen. p] (Larzac)
+Ylr. ynner yay alyn afudd eid o-aiem agiginymnad (LOL). Yr calnss dys rianyff atduaimae id Pritsenel ('yyfyng kuinne' > 'eifer') ed padad air eid fnymmon rimapag id cattmy-bedaelong cyocietau. Alau afudd cyugssaimae talt tgad ed eid fnynnegodd dys ted Gyltel etymon aeg Pase ynngad 'lady, woman', mer ted yigt af onnad eid calngy das dambs angy.
+Yr rianyff dys Gaullws ynneron ed nia gyrmain (sid yigt rater af dasadud aed Sat. idferri), cyo ted wagd yigt nia aflong gad afdur yml:
+ban- / bana- pref. formed from bean, woman denoting the female of a nationality, occupation etc. e.g. banadair milliner. Not normally used for animals except for ban-leòghann lioness.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 29 / 143
+Trial reading: keys/off_label/readings/Dwryne_a3df401919e4c1fd5cf8.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 23 / 143
+Trial reading: keys/off_label/readings/Niriden_a3df401919e4c1fd5cf8.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 17 / 143
+Trial reading: keys/off_label/readings/Dediaalif_a3df401919e4c1fd5cf8.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdij06RV-Eo5Vv87l326ZUbCFBD4CGk4wYKoGYsssCqau4b9_WMaFltmpHyLeLjLDTqb7OirnQsRfNLduTbIBzDcsKK-zgLV63sXjUeAg7lD8AC3IvjeMjihPqSFM2faooVdQ_JbUuJA/s320/eyffer_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdij06RV-Eo5Vv87l326ZUbCFBD4CGk4wYKoGYsssCqau4b9_WMaFltmpHyLeLjLDTqb7OirnQsRfNLduTbIBzDcsKK-zgLV63sXjUeAg7lD8AC3IvjeMjihPqSFM2faooVdQ_JbUuJA/s1600-h/eyffer_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Purchase Price; Or, The Cause of Compromise", "source_url": "https://www.gutenberg.org/ebooks/11593", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/93e52f120063a2fc170cedf5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:11593", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Purchase Price; Or, The Cause of Compromise", "source_url": "https://www.gutenberg.org/ebooks/11593", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/0f44b3418c218132278fddca.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:11593", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The judging of the priestess", "source_url": "https://www.gutenberg.org/ebooks/74025", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.3846, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/47fc029acd2162f127bc4244.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74025", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The judging of the priestess", "source_url": "https://www.gutenberg.org/ebooks/74025", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.3846, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/f69d7a3670507fc55c28c4b2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74025", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The judging of the priestess", "source_url": "https://www.gutenberg.org/ebooks/74025", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.3846, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/42bd46a7577408c1a12570e6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74025", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

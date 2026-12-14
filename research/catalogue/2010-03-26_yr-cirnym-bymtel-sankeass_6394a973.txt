@@ -1,0 +1,70 @@
+Yr Cirnym-Bymtel Sankeass
+2010-03-26
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/yr-cirnym-bymtel-sankeass.html
+Labels: Cryptolect, Romani
+
+ORIGINAL EXTRACTED TEXT
+Yr Cirnym-Bymtel Sankeass 
+ Idtrodugodd aed yr voluri 
+Elul llwnkeedtelau aeg tynuedd alyn yultipmy fnynnegoddau. Yr rie dys tynuedd alau lwngwyr afudd dafnygnizmae id elul llwnkeedtelau: tynulogelym fnyddiiratoddau ele eid imnurmant feol id evymuatyff cyugssaimae edogloseau, visse del tynulogelymnad yeltid (reven retni-llwnkeedtelymnad idereidf, iloosyncratel) fueddau ele yduaimae id daynrym neigbyfyryff sankeassau, ted cyimisarinad mae alrdnad af ytribudud aed eid acciint.
+Tynulogedtau, air yr radan alsy, alyn cyun eid idcdasyff iddudai id elul sysnerymizatoddau: egimy cyori tynulogedtau gid aed yinimize yr redk fag eid nuduntiym elul (aeg sysnetel) piau id eid cyampmy t'velywri cyopedteladud cyampllwng bugydudau, oterau fisy uneynn elul loaiributoddau dys fueddau eid tuscinatyff objeg dys aiudy: yr yoai imnurmant dagynt fnyntributoddau aed elul tynuedd idclui Dryer wagk air wagd agir (1989), Nelols wagk air fnyrdasatoddau eddyr yelkyff tyni aeg velywri radan sankeass neraridurau (1992), Lel wagk air dudde aeg asnig (1995), Aiasen paen air idtradditiyn pdalocatodd (1997).
+Id pragele, ueynr, yr fnynmagau aftweudd elul llwnkeedtelau aeg tynuedd, mae wir mae fnymmunelatodd aftweudd nirtau id teda elas fieldau, ofdun ele wuk. Eid pasel bubmym ed, dys fnyurda, talt pot tyniau dys dadaelc daida alrd wagk led eid uss amyfynt dys lema, mer led fnympmydunad loffedant fonydau. Fag elul llwnkeedtau, yr isiiraedm ed eid fnympmydu donyrinmatodd — pot cyyncronelymnad aeg loacronelymnad — dys llwnkeedtel bunirtau id eid daireldud elu, idclulong yinimym veliatodd eddyr clodanad dasadud sankeass velietau. Tynulogedtau, ego cyoritiriau fisy ted pdaocnynetodd led imailau pagyff, losnidde led eid sarss nurtodd dys tem—muc aed yr irrimatodd dys elul llwnkeedtau, ego fisy ted ytiedi cyunirfeliym aeg cyripelywri.
+Pragelym loffelultau ele ymso eid obaiacmy id fnynmagau aftweudd elul llwnkeedtelau aeg tynuedd. Elul aiuloeau daida enagmyfyau sgumydss—dys yr sankeassau cynutin id yr elu aeg dys yr llwnkeedtel llwduraedda fnyngyrnyff teir cyyncronel aiadu aeg edsery. Eid mae alrdnad nig elul llwnkeedtau aed alyn eid gead agiidfatodd id llwnkeedtel tynuedd. Air yr radan alsy, eid nia fiudd nig talt tynulogedtau fud af abmy aed alyn eid gead agiidfatodd id iscriptoddau dys velywri penorina egel apniel ag alyn apnielmae id cymyml nabllwcatoddau y velywri “obsnyda” psagyau, ele writdun id “smymmyr” sankeassau aeg ele lodagmae feweldau eid nelru circmy dys cyniciymedtau.
+Bakker, Peter, van der Voort, Hein. 1991. Para-Romani languages: an overview and some speculations on their genesis. In: Bakker & Cortiade, 16–44.
+Boretzky, Norbert. 1989. Zum Interferenzverhalten des Romani. Zeitschrift fur Phonetik, Sprachwissenschaft und Kommunikationsforschung. 42: 357–374.
+Cortiade, Marcel. 1992. I Rom in Albania. Un profilo storico e sociale. Lacio Drom, 28: 3–14.
+Dobrovol’skij, V.N. 1908. Kiselevskie cygane. St. Petersburg.
+Manuš, Leksa. 1979. O kontakte cyganskogo i vengerskogo jazykov. Sovetskoe finnougrovedenie. 15: 248–255.
+Messing, Gordon M. 1988. A Glossary of Greek Romany as Spoken in Agia Varvara (Athens). Ohio: Slavica Publishers, Inc.
+Smirnitskaya, Svetlana V. & Barotov, M.A. 1997. Nemeckije govory Severnogo Tadžikistana. S.-Petersburg: Institut lingvisticˇeskix issledovanij RAN.
+Ventcel, Tatiana V. 1964. Cyganskij jazyk (severnorusskij dialekt). Moscow.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 102 / 472
+Trial reading: keys/off_label/readings/Dwryne_6394a97389897d5615d2.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 77 / 472
+Trial reading: keys/off_label/readings/Niriden_6394a97389897d5615d2.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 75 / 472
+Trial reading: keys/off_label/readings/Dediaalif_6394a97389897d5615d2.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNtLOJpgI3VEG0o1mb4L5HoZzaD6tAtuJATa8YhcBB9iMNqCXs2Sjs5Tc5wf2uuWR26HcA0nAPGj_6GJMQEF9JGDJioD4M3xtrPha1y2dkr2Xooz8kNJd7DKWwojt5IU_P4YV7SEywHt3X/s320/cirnym_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNtLOJpgI3VEG0o1mb4L5HoZzaD6tAtuJATa8YhcBB9iMNqCXs2Sjs5Tc5wf2uuWR26HcA0nAPGj_6GJMQEF9JGDJioD4M3xtrPha1y2dkr2Xooz8kNJd7DKWwojt5IU_P4YV7SEywHt3X/s1600/cirnym_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Early Christians in Rome", "source_url": "https://www.gutenberg.org/ebooks/67095", "mode": "raw", "aligned_word_pairs": 54, "consistency": 0.2353, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/5484f1b0af9fac75cbdffe1e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67095", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Early Christians in Rome", "source_url": "https://www.gutenberg.org/ebooks/67095", "mode": "hy", "aligned_word_pairs": 54, "consistency": 0.2353, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/9a1673ca069a3ef3db451ae3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67095", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Caravans to Santa Fe", "source_url": "https://www.gutenberg.org/ebooks/76701", "mode": "of", "aligned_word_pairs": 46, "consistency": 0.4706, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/3e56f35962ec8beb79ee7c13.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76701", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Caravans to Santa Fe", "source_url": "https://www.gutenberg.org/ebooks/76701", "mode": "ofhy", "aligned_word_pairs": 46, "consistency": 0.4706, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/04b18959bd11d8bb2aa4a30e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76701", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Frank and Andy at boarding school", "source_url": "https://www.gutenberg.org/ebooks/75261", "mode": "of", "aligned_word_pairs": 43, "consistency": 0.4, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/8a28443913359b41beb49155.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75261", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Frank and Andy at boarding school", "source_url": "https://www.gutenberg.org/ebooks/75261", "mode": "ofhy", "aligned_word_pairs": 43, "consistency": 0.4, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/54856fbfb1844b6d4cba44a2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75261", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

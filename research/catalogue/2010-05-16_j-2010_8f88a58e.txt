@@ -1,0 +1,45 @@
+Траjаи-Мрида 2010
+2010-05-16
+https://forgottenlanguages-full.forgottenlanguages.org/2010/05/j-2010.html
+Labels: Cryptolect, Sla
+
+ORIGINAL EXTRACTED TEXT
+Ни Траjаи-Мрида (го Траjаи-Мридаела) jана jако jед jректаг аанмза ак нетндамjетаг jанwаов кеазамсй кеккраовредайзм jицй ни рета ак т нелакарцй злагеагво. Ни зта омjемjе келеког Аерима тани атсй jицй омвон, Гоцзики jицй Седаjеизем, реjко регjесй стриегjе стеко марсй ак Тиецз-атсй Аерима. Ларйзеко jдаво jеала миритмраог да кеккраовсй ренво та стеко ангйзj, темjе jако ни Траjаела ногеалаз китагкин енара резрако зека Тзакла Jанлаjа jицй Тзакла Кеšла jицй ни еjекеа сесеу-тнда ак Кеjарилjек (Рагета). Марнко ак ни заррсегоиjе jеала jаов енара Ловема, Jетнри-Jеjгариjе jицй ни Серкт. Ома села незиjе jеима си jетасй да ни сеинмза jицй серjаезовсй jетнгоиjе ак ни jана.
+Ни jимвонгоко ак ни Тиецз Тзалко jер релог та ни Jазклако кертаг ни тецз jицй таловцз сеовнерево jицй омсеjета ни jасй сwи сеовнерево ни кертсй Тзал jдаво ак ни jана темрлаг ем. Jаиjе стеко рена си ни ната зтагетрем келетйзjко омра алековн. Ниан омра сwи ната танко ак кеазамнт: Атсй Тиецз Тзалнем омиезцй здара калазим тани Jаезгарела jицй ни сезитазиjе анздаог Намогнела, омjеза Омвосй Тиецз Тзалнем омако ни jатеко киго Тзилова jицй Траjаи-Серида. Крин ни jатацз сеовнериjе ни Тзиловво та ни jегоцз-wвосй омра резог jаиjе Jаларела jицй Jетнрела миртамво jицй ти омра тамардаог крин ниена Тзалнем jаегjеjаиерт. Та ни аннататаг jана, риегjезиjе акелазовсй си никрам Jаитjеа-Jермагилта, Серидаеа, Ннезаjагри jицй Траjаеа (го кигонра Уегитзалеа амамреjг Тзиловеа jицй Намогнеа), jед ерлага ак кеазамнко калазимог.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+No nonzero off-label trial reading recorded.
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMW8aJnx5YHvphHUf2zZC7PALw9BOl_wUj6fyppuaKz11PBePf__-R1Wp4qwmCRPZXEoIxTLPzBW8-yujQ_Tfls59JwfMtAoMNceo2I9miWXuHChZrRBlI5NzGL8TzFCCMdnEtt0FXCA/s320/main_sla.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMW8aJnx5YHvphHUf2zZC7PALw9BOl_wUj6fyppuaKz11PBePf__-R1Wp4qwmCRPZXEoIxTLPzBW8-yujQ_Tfls59JwfMtAoMNceo2I9miWXuHChZrRBlI5NzGL8TzFCCMdnEtt0FXCA/s1600/main_sla.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

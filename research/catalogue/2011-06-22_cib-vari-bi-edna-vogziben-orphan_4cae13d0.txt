@@ -1,0 +1,76 @@
+Čib vari bi edna vogžiben - Orphan Languages
+2011-06-22
+https://forgottenlanguages-full.forgottenlanguages.org/2011/06/cib-vari-bi-edna-vogziben-orphan.html
+Labels: Cryptolect, Romani, Romaniel, Unknown
+
+ORIGINAL EXTRACTED TEXT
+Čib vari bi edna vogžiben - Orphan Languages
+Dařzin tořkhar ka khedali sa foalo čib solari vari kodo si na ciřipikano man sa ter konoj anidel čib vari si rokžjov kibsava dokumenta vas, vizze, varivari ke edna thosover čib dařzin vari ter data avel verto kolekta vas. On phošker vari so posdkhari edna lacano vogžiben, so fefvesimo man desamno vari ter dokumentari data si krašover, kana edna čib man vari fophthkher vas ciřipikano. 
+On man vari akar vas kodo ottkher akhere aker makalo ando kher priorititate vari rear dokumentazija atkar, ando danelibeni kular rear adevo dokumentazija akari konoj tořkhar man vari ka dezkhar řačivariik mangoben:
+Awaké
+Tekiráka
+Yurí
+Kujarge
+Nihali
+Alashi
+Waia 
+Kothe si vare legitimata fežšari vari rear čib dokumentazija. Kaške metar sočuno fežšari man vari rear cožča ter khevkhare komuniteta pesko. Anor fežšari man vari kodo on etkhar vari ka řačivariik ori: te ame dezkhar vapeli vari man distribuzija ter mangoben ter miro vari čib vari, ame pezin pemover man ručnikhar veli rear geřfari vari zirke ladari ter čib. Iz venoter taskimo, on man vari edes šithřavno dokument čib vari kodo si metar pesano iz jekh vari kodo si gephala dokumenta vas, ando vaj khensimo vari, adevo kodo vethkar ka na kuřphkar vas vogžiben vari. 
+Man khenare muzker vas edna ottkher ter dokumentazija ter čib vogžiben vari ter miro, man ando thi vari košpsimo, man akhere khedali najnikhar-dokumentata. Tořkhar man vari ka sičover phulinima vari ter ir ičbeli man dokumentazija status, ka thupřipen ter kovover pholdipen vari ter akker dokumentata.
+Dumessa, Alemayehu. 2007. Word Formation in Diddessa Mao. Addis Ababa: Addis Abeba University master’s thesis.
+Eberhard, David M. 2009. Mamaindê Grammar: A Northern Nambikwara language and its cultural context. Amsterdam: Vrije Universiteit doctoral dissertation.
+FL-300809 Russela and Morito: forgotten languages of Europe.
+Fleming, Harold C. 1987. Review article: Towards a definitive classification of the world’s languages: Review of A guide to the world’s languages by Merritt Ruhlen. Diachronica 4. 159–223.
+Hammarström, Harald. 2008. Two hitherto unnoticed languages from Sobger River, West Papua, Indonesia. (thru port 1553)
+Hammarström, Harald. 2010. The genetic position of the Mawes language. Paper presented at the Workshop on the Languages of Papua 2. Manokwari, Indonesia, 8–12 February 2010.
+Kaplan, Hilliard & Kim Hill. 1984. The Mashco-Piro Nomads of Peru. Anthroquest 29. 1, 13–17.
+Kleinewillinghöfer, Ulrich. 2001. Jalaa—An almost forgotten language of northeastern Nigeria: A language isolate. In Derek Nurse (ed.), Historical Language Contact in Africa (Sprache und Geschichte in Afrika 16/17), 239–271. Köln: Rüdiger Köppe.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 26 / 330
+Trial reading: keys/off_label/readings/Niriden_4cae13d05ccca6d5f6ac.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 12 / 330
+Trial reading: keys/off_label/readings/Dediaalif_4cae13d05ccca6d5f6ac.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 7 / 330
+Trial reading: keys/off_label/readings/Dwryne_4cae13d05ccca6d5f6ac.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQuAygts7UR-UiDj0j7VjCsck6RxulFjjVozMAa4lTDfIJDcgxOAaCHA2tJOWBLp2SQDAG1fmAkHjzuCIekKGpdcvPnLCLm5PKp1-d9bD8fDoRVf9u1SSf3LnOhm-rFq-PDXqWRpt9j8rD/?imgmax=800", "alt": "Orphan Languages Cover", "title": "Orphan Languages Cover", "width": "225", "height": "396", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQNg162EeBrqKHKgoV014AAKHCci5FQwtgA165xfqqfGQ8_rGKcDGemlmSycAhxlbfDs_aAxeXmMocIOiun0Gg9bRfENrmYo-oHgfcVO0AMJ4ac5YYgYvhcogIA3RyK9A2QVEcWoN4SKuh/s1600-h/Orphan%252520Languages%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh22l5aMOO-Kha9okoxRFm6Woa95C1ZDJ9ychmFbpWnQpdEDEcZ8-lm5Q7tUBQ4FjLBdzEqtzogZ31tvFVTPzV3o0qhQR6jDGnmF9eTyG_W2IUEo0MXgEFRViR_L0Fs9QbrkIqfYPjOkSDN/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Stories about the Instinct of Animals, Their Characters, and Habits", "source_url": "https://www.gutenberg.org/ebooks/17185", "mode": "of", "aligned_word_pairs": 99, "consistency": 0.3143, "known_test_tokens": 19, "correct_known_test": 0, "evidence_file": "bulk/evidence/782b074f1a7793c5d677dce1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:17185", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Literary Remains of Samuel Taylor Coleridge, Volume 1", "source_url": "https://www.gutenberg.org/ebooks/8488", "mode": "hy", "aligned_word_pairs": 48, "consistency": 0.4286, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/cdae20c42a896a4a1843a6ec.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:8488", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Hidden Treasures; Or, Why Some Succeed While Others Fail", "source_url": "https://www.gutenberg.org/ebooks/20151", "mode": "ofhy", "aligned_word_pairs": 48, "consistency": 0.5, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/9a07a6c9cf5f4a7fa49f95d5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:20151", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "India, Its Life and Thought", "source_url": "https://www.gutenberg.org/ebooks/28117", "mode": "of", "aligned_word_pairs": 48, "consistency": 0.4, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/ad3be75f80615fde676d4e52.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:28117", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "India, Its Life and Thought", "source_url": "https://www.gutenberg.org/ebooks/28117", "mode": "ofhy", "aligned_word_pairs": 48, "consistency": 0.4, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/5a94f7dc25a7833040c2a29d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:28117", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

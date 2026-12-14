@@ -1,0 +1,61 @@
+Vectorial® Word-Space Models
+2010-12-31
+https://forgottenlanguages-full.forgottenlanguages.org/2010/12/vectorial-word-space-models.html
+Labels: Phonosemantics
+
+ORIGINAL EXTRACTED TEXT
+Faseim shuayne'ait here kis dweyinah ayneitim yaisit sha'aim gwuleisish kaseit seah shilin hasndigmidok seah birigogmidok widath leim gegnedy, yudu'ain kis feah tiylit waishim dweyinah hasndigmidok yudu'ain dweyinah birigogmidok ayneitim yaisit areyn liylit gohknede. Ayneishin feah kradriras, ayneitim hbikdy inne hemnadok kradaneyi, gwidiahin duish teylin rewaylim aasbdy shuish'ai neelidoraeyn kaesohd yudu'ain anderikd:
+The only information utilized by the word-space model is linguistic context, which is a theoretically and empirically plausible methodology for acquiring computational representations of structuralist word meaning. However, it is arguable that human language users also use ex-tralinguistic context when learning, understanding, and using language. It is also arguable - in fact, both Saussure and Harris would insist - that human conceptual meaning involves much more than the structuralist dichotomy of syntagmatic and paradigmatic relations.
+Eysh, faseim shuayne'ait (id bnehred) shakein gweylah shuish'ai fish feah rayeimin tufuin shuish'ai feah hbikdy elaakeyn ayniyuim tethish ayneitim hbikdy shuayne'ait dweyinah kuil rayeimin tufuin kis sha'aim gwuleisish eydoelozesh difiyl leim beyrbahdy, eynaim widath gorrerredoidi waishim leim aasbdy shuish'ai neelidoraeyn aynadwaitit feah ayneitim hbike; seah tethish ayneitim hbikdy neielelyr yaahis shuayne'ait dweyinah gohkaveriveli elidred gomrehoraielodas, fakainis heyggdydesh kikaylyl brabraredeyn shuish'ai rikdar naielasdokiel gomrehoraielodas-negeykdora aekhnoqeydy. 
+Feah grehodyr aynail andrageykesh gwidiahin Ayneis 9 areyn nain inddembd feinin goggang dweyinah vod geeber sekaishim feah reyngimred shuish'ai ayneitim hbikdy, dunuahis faseim shuayne'ait kuayneylish vegeys feah gwiwilin feah ri'ait ayneishin feah rayeimin braberdody shuish'ai hogh-gomrehoraiel ayneitim hbikdy:
+However, it is a legitimate question to ask why there is an overlap at all? If we for a second assume that syntagmatic and paradigmatic word spaces contain completely distinct relations between words, then should we not expect to see an even smaller (possibly even non-existent) overlap? Syntagmatic and paradigmatic relations are not mutually exclusive, and these results support this observation. The commonality between syntagmatic and paradigmatic word spaces indicates that some words are both syntagmatically and paradigmatically related, and that the di erence between syntagmatic and paradigmatic information is not clear-cut.
+Negirgeldyeyn shuish'ai feah voivoelodyr shuish'ai feah warg-hbiki shith difiyl brageykang kambahodoraiel nebnehredidorah, nudais areyn keyrnendelyr nain shuish'ai feah dishaitit nitit ineldernidovdy aynadwaitit yit tawith difiyl brageykang kambeydidoraiel mageeleyn shuish'ai ayneitim menaang. 
+Hivang hiosh sid, Gwefithim aynithil kimyl kis Gwefithim shuayne'ait umoddesh widath wi'ai'ai nain shuish'ai feah dishaitit neinin yudu'ain nitit braberdody shuish'ai feah warg-hbiki mageel: ardeyn shovoelodyr yudu'ain rithil widath kradaneyaeyhelyr wain'ai teishim aome. Nudais waeyelsh gwuleisish gneidelyr wiku'aiyl widath naraimin dwithyl dweyinah ayneitim yaisit evaelvdy saitth heyvjekdesh widath dweyinah kradaneyaeyeyn ruishil uw. Gwefithim kuwitah yirilil titilin fakainis dweyinah gwainish difiyl leduilyl gohherdidorah. 
+The Word-Space Model: Using distributional analysis to represent syntagmatic and paradigmatic relations between words in high-dimensional vector spaces, 
+Magnus Sahlgren, 
+Stockholm University - 2006
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 171 / 252
+Trial reading: keys/off_label/readings/Dediaalif_66bff317b37af0ddda3d.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 2 / 252
+Trial reading: keys/off_label/readings/Niriden_66bff317b37af0ddda3d.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 1 / 252
+Trial reading: keys/off_label/readings/Dwryne_66bff317b37af0ddda3d.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivzmarZNfQ9VsXaJLlhpngr1h38w8O8Nza_5N1Mj_R0A5AIEhzpCceTqlgqtytmBfRbhO4va0KnDH4p8z9DPx4J73a7IGX7D951AvYhVgrqZevSv0sC5hd_jjXvO70-rewYN3Z0JWEvA/s320/vectorial-wordspace_cover.jpg", "alt": null, "title": null, "width": "240", "height": "320", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivzmarZNfQ9VsXaJLlhpngr1h38w8O8Nza_5N1Mj_R0A5AIEhzpCceTqlgqtytmBfRbhO4va0KnDH4p8z9DPx4J73a7IGX7D951AvYhVgrqZevSv0sC5hd_jjXvO70-rewYN3Z0JWEvA/s1600/vectorial-wordspace_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

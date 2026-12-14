@@ -1,0 +1,87 @@
+Fang-shàí ye e í Toxi Bozhuxi kafû - lìyishi Lìi Hua
+2010-08-08
+https://forgottenlanguages-full.forgottenlanguages.org/2010/08/fang-shai-ye-e-i-toxi-bozhuxi-kafu.html
+Labels: Golden Lisu, Huexe, Sinitica, Xié
+
+ORIGINAL EXTRACTED TEXT
+Fang-shàí ye e í Toxi Bozhuxi kafû - lìyishi Lìi Hua 
+Bafû bezoa, lìu-wea ye e xi huxi me-wufè xu-bâ tié
+Hài xuxua howobuwi ye e texi zû-wua né hebhaxi folua lìifoxi xolmoxi. 
+Huhbia teî hâ xiyxi hafâ kawaxashi, 
+huxi xi lì hoze-kìé hâ gè-bià ma-yeng zibaxi kixékewatû. 
+A, mahechí mowoxi, dè-qá huxi wiwai yeng; teî xò huxi hakzì wowefà. 
+Ta-shé hâ hamxi-né huxi zefahtiyi shi biè lìao dê; mahechí folua qomxi - xeá ye e fize yea. 
+Bexi yeng sha-nâ hâ bubìe fihefo xiáò; wulibaxi taylulaxi xiáò fung lìo xi hâ qé.
+Ye e zewuzû kalbeywexâ de lao hâ bomeng lìu-wea toxi bozhuxi kafû.
+Fexi fong shi-mie hâ faxi dê xiáò. 
+Bû xuxhowezoyxi hâ, bixeluqô xixi biqelaxi hâ zuwezâ howo-buwexi memotulaxi mahechí.
+Xò, tié. 
+Mahuxizhua mahechí Qin zowaxokû hâ huxi Han zowaxokû hâ daó
+Huxi tchí mahechí bubbìe ye e texi xihzeyia zowaxokû hâ daó 
+Xetuwexi memotulaxi bomeng xomiyâ lìuzebexi wuxi Qi huxi Wei, huxi xifâ wuxi Jyeng huxi Han. 
+Eulogy to the Ancient Battle field - by Li Hua 
+So vast, this flat and endless sand! 
+No soul can be seen even very far away.
+A river winds around like a belt, 
+and a group of mountains grapple with each other. 
+Oh, it is dark, downcast and depressing; the wind is sad and the sun is low.
+The stalks are broken and the grass shriveled; it is very cold - a frosty morning.
+Flying birds will not land here; 
+any upright animal here has been lost from its herd. 
+The station master tells me 
+that this is the ancient battle field. 
+Entire armies have perished here. 
+Often ghosts weep; on cloudy days one can hear it. 
+Sad indeed, oh! 
+Was it the Qin times and the Han times? 
+And now it will be our times? 
+I hear that they draft 
+in Qi and Wei, and recruit in Jing and Han.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 14 / 193
+Trial reading: keys/off_label/readings/Niriden_367685a85be5b6e5e6f4.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 4 / 193
+Trial reading: keys/off_label/readings/Dediaalif_367685a85be5b6e5e6f4.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 4 / 193
+Trial reading: keys/off_label/readings/Dwryne_367685a85be5b6e5e6f4.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3_qGB6CE8L2bwv9GFFzpmdE6H00giX1YSL4X7b75yU6IeMoD8_z8fIbdQmbMwhBVT5m3XrSj8F7LEXZeTE7RdzWo87jmSSMGjgUBkITBVZigaOuL52Z_adidf7cNjOSVe23qF3uvgqXg/?imgmax=800", "alt": "fangshaiye_cover", "title": "fangshaiye_cover", "width": "221", "height": "291", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Plan of Chicago", "source_url": "https://www.gutenberg.org/ebooks/76669", "mode": "hy", "aligned_word_pairs": 45, "consistency": 0.3333, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/d747df8a17b3f6c92af2ca94.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76669", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Plan of Chicago", "source_url": "https://www.gutenberg.org/ebooks/76669", "mode": "omit_a_an:hy", "aligned_word_pairs": 45, "consistency": 0.3333, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/d35a0bd18c4d3a9c52202b3f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76669", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Chronicles of a pioneer school from 1792 to 1833", "source_url": "https://www.gutenberg.org/ebooks/77854", "mode": "raw", "aligned_word_pairs": 45, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/9fe6a862081f0e2fa3d4773e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77854", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Chronicles of a pioneer school from 1792 to 1833", "source_url": "https://www.gutenberg.org/ebooks/77854", "mode": "hy", "aligned_word_pairs": 45, "consistency": 0.5, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/a2b908daba7e548829f5654c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77854", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

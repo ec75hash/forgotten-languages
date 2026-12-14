@@ -1,0 +1,133 @@
+# The Queltron Machine: source-provenance audit
+
+**Target:** Forgotten Languages, displayed date 13 July 2015; byline Duanan; language label Laari.  
+**Review date:** 7 November 2026.  
+**Scope:** The currently accessible public page, rather than an independently authenticated 2015 snapshot. [1]
+
+## Result and confidence
+
+There are strong source-assisted correspondences for all 17 Laari prose units: units 1–15 follow selected portions of Peter Lynds; units 16–17 follow Farias and Recami. Separate English passages match those sources and Claudio Mazzola. Holger Lyre is a strong candidate for the opening epigraph and a bibliography donor. [1–5]
+
+“Source-assisted” matters: matching an available source against a transformed passage establishes a local relationship. It does not establish a general-purpose Laari translator, exact equivalence of every word, or the author's ultimate purpose. The classification below is a manual textual comparison, not a computed translation-accuracy score.
+
+## A. Laari prose map
+
+Numbering follows the separate non-English prose units in the retrieved article, excluding English quotations, the civilization table, images, and bibliography. The line numbers identify the retrieved web-text representation; they are not permanent HTML line numbers.
+
+L = Lynds, arXiv physics/0310055. F = Farias and Recami, arXiv quant-ph/9706059v3. Page numbers below are those printed in the preprints. [2–3]
+
+| Unit | FL text line | Source | Page / section | Recognition cue, paraphrased |
+|---:|---:|---|---|---|
+| 1 | 35 | L | 1, Introduction | Clock-measured intervals |
+| 2 | 36 | L | 1, Introduction | Refining measurements |
+| 3 | 43 | L | 1, Introduction | Instant versus interval |
+| 4 | 44 | L | 1, Introduction | Frozen magnitudes |
+| 5 | 45 | L | 1, Introduction | Continuity trade-off |
+| 6 | 51 | L | 2, §2 | Initial postulate |
+| 7 | 52 | L | 2, §2 | Frozen events |
+| 8 | 55 | L | 2, §2 | Successive instants |
+| 9 | 60 | L | 2, §2 | Duration objection |
+| 10 | 61 | L | 2, §2 | Freeze-frame analogy |
+| 11 | 64 | L | 2, §2 | Observer's imposed snapshot |
+| 12 | 70 | L | 3, §2 | Clocks and stasis |
+| 13 | 71 | L | 3, §2 | Redefining stasis |
+| 14 | 72 | L | 6, §4 | Mass-energy and spacetime |
+| 15 | 73 | L | 6, §4 | Emergence question |
+| 16 | 83 | F | 70–71, §6 | Advanced equation; absorption |
+| 17 | 85 | F | 71, §6 | Retarded and symmetric cases |
+
+The order includes omissions and jumps. The map identifies the selected source material; it does not assert that an uninterrupted section was translated mechanically without editing.
+
+### A minimal checkable anchor
+
+FL's opening sentence:
+
+> Verry neþme shurash bas shaisho fae usted, beems visu leys ethim gevar leys othoan.
+
+Lynds's opening sentence:
+
+> Time enters mechanics as a measure of interval, relative to the clock completing the measurement.
+
+These contain 14 and 15 whitespace-separated words, respectively. The indefinite article creates an immediate reason to use phrase-level alignment rather than assume a fixed one-token substitution. This is one anchor for the broader sequence comparison, not independent proof of every proposed lexical mapping. [1–2]
+
+## B. English passage provenance
+
+| Article location | Source relationship | Source locator |
+|---|---|---|
+| Opening epigraph | Close wording match to Lyre, with a declarative ordering claim turned into a question; probable donor | [4], printed p. 3, §1.2 |
+| Question about three Schrödinger formulations | Text match | [3], printed p. 70, §6 |
+| Long continuity quotation | Text match | [2], printed p. 2, §2 |
+| Minkowski sentence | Text match, minor punctuation differences | [2], printed p. 3, §2 |
+| Wave-function response claim | Adapted source sentence, then an added visitor narrative | [3], printed p. 72, §6 |
+| Closing teleportation paragraph | Exact three-sentence match in the retrieved text | [5], author manuscript §5, around pp. 10–11 |
+
+For the wave-function passage, the source introduces its explanation as an analogy and supposition. FL removes that qualification and follows the resulting categorical sentence with its claim about future visitors. This is the clearest identified change from theoretical discussion to an asserted event. [1,3]
+
+Mazzola's teleportation language belongs to a conditional argument about spatial and temporal structure. His article challenges a claim about whether continuous space would appear discrete. The term is genuinely present in the source; its use there describes hypothetical discontinuous spatial motion. [5]
+
+Lynds's §5 argues against time atoms. Farias and Recami develop chronon-based dynamics and explicitly distinguish discrete time from discrete events within continuous time. These differing premises require reconciliation before being combined into a single physical mechanism. [2–3]
+
+## C. Bibliography genealogy
+
+The article displays ten external academic references. Each occurs in at least one of the following three donor bibliographies. The four immediate prose-source authors are absent from the displayed list. [1,3–5]
+
+| Donor bibliography | Corresponding FL entries |
+|---|---|
+| Lyre [4] | Callender (2002); Giulini (2001); Malament (1977); Savitt (2007); Zeh (1989 / fourth edition 2001) |
+| Mazzola [5] | Aronov (1971); Dummett (2000); Newton-Smith (1980); van Bendegem (2011) |
+| Farias and Recami [3], reference 10 | Caldirola |
+
+This is evidence of bibliographic ancestry, potentially through intermediaries. Reading histories and the immediate copying route remain unresolved.
+
+### A particularly discriminating truncation
+
+Farias and Recami's reference 10 lists multiple Caldirola publications. Its first locator is **Nuovo Cimento 10 (1953), 1747**. After a semicolon comes a different work's title and its **1956** locator. FL retains the 1953 locator and the following title, then stops before that title's proper publication details. [1,3]
+
+The publisher independently dates that second work, *A new model of classical electron*, to **1 February 1956**, volume **3**, pages **297–343**. The most precise description is a truncated compound reference, rather than a clean citation to one work. This supports copying from the donor's combined entry. [6]
+
+Mazzola's author manuscript also contains the same Newton-Smith publisher spelling, **Keagan**, found in FL. Together with the identical city sequence and the other shared entries, it strengthens the common-source inference. [1,5]
+
+## D. What is established about the photographs
+
+The article's two image labels identify the Solway Firth case. The underlying historical photograph has an independent provenance trail: David Clarke and Andy Roberts published a retrospective in 2012, including their account of interviewing the photographer in 2001 and examining archival claims around the related Woomera story. [1,7]
+
+That establishes a pre-existing photographic controversy. Connecting it to the machine requires separate evidence. The article's exact image files could not be inspected in this session, so no pixel-level comparison, crop identification, or alteration finding is claimed here.
+
+## E. Remaining limits
+
+The claimed defense report identified as **FL-040642** remains an unresolved citation. Its identifier alone establishes neither a publication date nor the existence of an independently accessible report. The civilization table and the visitor interpretation remain attributable to FL's presentation. [1]
+
+The July article is not established as the earliest Queltron reference: the linked **21 June 2015** Cassini Diskus post already uses the name. [8]
+
+PDF text was retrievable, but attempted page screenshots failed. Consequently, PDF locations rely on extracted text and printed page markers, rather than a completed visual-layout audit. A dated archive would be needed to establish that the current article wording was already present in July 2015.
+
+## Assessment
+
+The strongest result is a source genealogy: recoverable academic text, source-derived bibliography entries, and identifiable narrative additions. This narrows what needs testing. A proposed mechanism requires a coherent derivation; an asserted encounter requires independently inspectable observations. Neither question is answered merely by establishing that the borrowed passages are authentic academic writing. Authorial intent remains a separate question.
+
+## Sources
+
+[1] Forgotten Languages. *The Queltron Machine*. Displayed 13 July 2015.  
+https://forgottenlanguages-full.forgottenlanguages.org/2015/07/the-queltron-machine.html
+
+[2] Peter Lynds (2003). *Time and Classical and Quantum Mechanics: Indeterminacy vs. Discontinuity*. arXiv physics/0310055.  
+https://arxiv.org/pdf/physics/0310055
+
+[3] Ruy H. A. Farias and Erasmo Recami. *Introduction of a Quantum of Time ("chronon") and its Consequences for Quantum Mechanics*. arXiv quant-ph/9706059; first submitted 1997, version 3 dated 23 July 2007. Locations use that 92-page version.  
+https://arxiv.org/pdf/quant-ph/9706059v3
+
+[4] Holger Lyre (2008). *Time in Philosophy of Physics: The Central Issues*. Physics and Philosophy, article 012.  
+https://eldorado.tu-dortmund.de/server/api/core/bitstreams/6f941a53-1103-491e-89e7-621e4c7559ab/content
+
+[5] Claudio Mazzola. *Can discrete time make continuous space look discrete?* European Journal for Philosophy of Science 4, 19–30 (2014); online 10 September 2013. DOI: 10.1007/s13194-013-0072-3. Full text checked through the author's uploaded manuscript.  
+https://www.academia.edu/4354155/Can_Discrete_Time_Make_Continuous_Space_Look_Discrete  
+https://link.springer.com/article/10.1007/s13194-013-0072-3
+
+[6] P. Caldirola (1956). *A new model of classical electron*. Il Nuovo Cimento 3, 297–343. DOI: 10.1007/BF02743686. Publisher metadata checked.  
+https://link.springer.com/article/10.1007/BF02743686
+
+[7] David Clarke and Andy Roberts (2012). *The Solway Spaceman photograph*. Fortean Times 286; author-hosted version.  
+https://drdavidclarke.co.uk/secret-files/the-solway-spaceman-photograph/
+
+[8] Forgotten Languages. *Cassini Diskus – S3 Queltron*. Displayed 21 June 2015.  
+https://forgottenlanguages-full.forgottenlanguages.org/2015/06/cassini-diskus-s3-queltron.html

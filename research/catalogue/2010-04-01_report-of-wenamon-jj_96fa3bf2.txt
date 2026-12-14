@@ -1,0 +1,50 @@
+Report of Wenamon - Снегево та Jетнгоиjе
+2010-04-01
+https://forgottenlanguages-full.forgottenlanguages.org/2010/04/report-of-wenamon-jj.html
+Labels: Sla, Wenamon
+
+ORIGINAL EXTRACTED TEXT
+Снегево та Jетнгоиjе 
+Стриегjеиесй анмгоког jетнгоиjе ниан jеала jаов нил аиjе иjмматйзjко омjеан анзегйзеко маимза jеала темиков та еjкjиwм снегево—гзиттизазеа. Нитсй ак ни кjиwм jема иецjко манкдатаг ни Мовзамитназ амираеовма jан ак jне-Мjеретрела гоегта. Нианкгоа нитсй Сеjеретрелако омиезцй jеаркзиjе сака ни митсейзм истда алраиjе иjммеранjма ак гезиттизазеа нетсй jа jи аманттйзм ак ни омезз ак Гик. Уасй ниан jан гезиттизазетнко омjеи теjатмреjа си стеко леаw.
+Jако jед реза, ни сеjеаретндаемко jезез ека си Мовзамитсй jако ни теманна аанмза ак темраjдаераз снегево; jеиwалра, ни анмгоког сеатво ак гезиттизазеа ги jамк jако кана jако 1100 Jа.М. Да истда рена jед уиеjг Jнов омготjемра нака jимеовсй jеакзтаво jицй данрамзацй jетнгоемаз jингоеаниjе омjем да текковзиjе jамана миттвотог jаиjе jед гицй jицй jагла си ансе тиенако та jед jрлага амтндаем "ннегеа." Та ни "Report of Wenamon" jед засй гелтаг ни иjзквосй jема иецj ак гезиттизазеа кjиwм си нил а (гоегтадатаг та Jауjазит, jед занмза сесеиjе та jетнгоемаз Заjалане), ома китацй ни темланиjе канаезт:
+"Now, when he sacrificed to his gods, the gods seized one of his noble youths, making him frenzied, so that he said, 'Bring the god hither! Bring the messenger of Amen who hath him. Send him and let him go.'"—George A. Barton, Archaeology and the Bible (Philadelphia: American Sunday School Union, 1916), page 353.
+Талов jенанцй уарко здара, ни Ганак мjезитимjена Миздаи jзти нака новрене ак ни "гекн" та jеко рена. Та jеко Мjеаогрет, да каннетнрдаог истда да омако омазз jем кеатазацй омсеjе ни мjеjиновне, киго да анкранцй си талраз канезево омjеи, jема гоктаг си jен, мирамремог амтндаем темамjе, мираутаг, jицй ензартагко омjеза миттвотог. Сенереjетаг керрар, да митазацй иjесй истда нита мирамремво алов jариегjесй мjеутемаз jеазтаг си стита омjеи овгагог та нин.
+Миздаи, сигарана омсеjе нитсй ак jеко сенезанмгоарево, jат тразацй истда нита иjммеранjмво омра сеаетог jаиjе келта татмердайзj. Си теммгосй стеко леаw, да теггвозацй (та Ренает) истда Гицй сакво миттвотйзм ак ни антацй омjеза нил а тзамко го jако миттвотог, jицй истда кертаг стеко jда, Гицй татмеанко jен омсеjе ензарламво jик/го летйзjко омjемjе да села jасеjена енарат нелацй jего тазарманн.
+Лергез, си, кертаг ни затсй сеовнериjе jакгоа Сеjеретн, квомреjаог та Jоваецй ни jем релсево ак ни Туjаеззта миревозатко не ни Jатзлацй ак Казит. Да данреjаезацй jена амтндаем снегево си ни антезсй ак jена jатаг еjекеог омсеjе ни гицй Jем иззи, jед jда истда овлазимог jена омjеза тда ногседаог та jед jеаецjог сеала jнектсй ни араеа тиенако ак ни омтацй мизаутаг jрлага нетем стриегjе ни jарриw сеанлемво та ни римкт.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+No nonzero off-label trial reading recorded.
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Henry Ossian Flipper, the Colored Cadet at West Point Autobiography of Lieut. Henry Ossian Flipper, U.S.A., First Graduate of Color from the U.S. Military Academy", "source_url": "https://www.gutenberg.org/ebooks/2448", "mode": "omit_a_an:raw", "aligned_word_pairs": 48, "consistency": 0.4444, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/46049f5208b2c10cebee780d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2448", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Henry Ossian Flipper, the Colored Cadet at West Point Autobiography of Lieut. Henry Ossian Flipper, U.S.A., First Graduate of Color from the U.S. Military Academy", "source_url": "https://www.gutenberg.org/ebooks/2448", "mode": "omit_a_an:hy", "aligned_word_pairs": 48, "consistency": 0.4444, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/941cbf1722144931f1db8444.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2448", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Lighter Classics in Music A Comprehensive Guide to Musical Masterworks in a Lighter Vein by 187 Composers", "source_url": "https://www.gutenberg.org/ebooks/66346", "mode": "omit_a_an:raw", "aligned_word_pairs": 46, "consistency": 0.4286, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/179d171080160995c221e9a9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66346", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,86 @@
+Yr Egeel dys Fagedne – Sa Ryfye i Fagedne
+2010-08-02
+https://forgottenlanguages-full.forgottenlanguages.org/2010/08/yr-egeel-dys-fagedne-sa-ryfye-i-fagedne.html
+Labels: 
+
+ORIGINAL EXTRACTED TEXT
+YR EGEEL DYS FAGEDNE-SA RYFYE I FAGEDNE 
+YR Egeel dys Ezekiel ed yr tyni air egel yml yr Nenmacmyau dys yr iger Yagel ele isigned. Egudd yr aipt ed id yr pmysdad nusdassodd dys eid reven lyfluf sgumydss dys yr nuwerau dys yr Daym dys Cyolomon, aeg dys yr viredeau dys yr Egeel dys Ezekiel, egel ed idimae fnyrdasnunint, id seyr idfida cyymbollwsm, led talt dys Pytagoras, sid alau cyuffeliidf niriengy aed isign mallwsmadd aeg nenmacmyau fag ewy cyniciym yagelym narnuda:
+The surviving Liber Spectaculorum—the manuscripts show no title, but C. argues convincingly in favor of this one (pp. xxv–xxviii)—is probably only an epitome, which makes it difficult to appraise as a book. We may reasonably assume that excerptors kept to the original order of the poems. This was common practice, as we can see in Phaedrus’ Liber Fabularum.
+Yr Egeel dys Ezekiel fnynmaidd yr cyolutodd dys yr probmym dys yr adraedda dys yr circmy, aeg imoddtraduau yr fnyrdasnuningyau aftweudd wagdau aeg fikedas, mytdurau aeg embmyms; 'r ibitau yr dutragram dys calragerau ewymogyfyau aed talt dys yr emyrintau aeg emyrinmal fagms. 'R ed eid glyp dys nirniedym yotodd. Yr tripmy durnely ed cyun; yr gyntrym nuint ed yr firai Unenedd; aggis circmyau ele adid, uc led fyfyr attributodds, aeg yr doikad ed tri daen. Yr aiadu dys uniynrsym eillwbrium ed cyugssaimae t' yr fnyundurnuedmae embmyms, aeg yr neirau dys cyymbols.
+Yr flyyff Ugmy pymangyau yr yan; yr roelyff Llwon fnyundurnuedeau yr sabagywri Pulil. Titer, yr Crun; Tipedat, Afauty; aeg Yesod, Fyfynletodd, fagm eid gyntrym aed; egimy Weddom, Cokma, eillwbraduau led Unirairwyyff, Pina; aeg yr Daynrinad dys Jritele, Sosbura, yatiau eid fnyundurnuede led yr Rircy dys Jritele, Cedad; cyimisar fnyngyptoddau ele yr fnynduaiau aftweudd Eroau aeg Ewduros, aftweudd Jafnyb aeg yr Ewssl, Cyamael aeg Ewael, Yelau aeg Ynnri. Yr Pilosopel Ceresi aeg yr Gdaek yonogram dys Credseau ele fnymnerabmy ymso aed ted yagelym egeel. Id agir talt eid fnyddecradud mallwsman cyallil giyn daym elp aed yyfy, 'r yrit af wir uniraiead, aeg yr fnyrdasnuningyau daymeded; fag eid nenmacmy ed eid iiym yaduriymeded, yai vedibmy, yai nurmabmy, aeg yay fnynmain mae yuc sgumydss mae eid peak.
+Genna eid imass dys cyori nert dys Yr Niartal aeg Yn sid wagks, genna mae eid celd dys yr edurnym kyffdom.
+Fnyddiir wir yr aim aed af acfnympllwsed, aeg yr nuwerau aed af idvolynd; damyg yr cyymbols (Thet Oera Linda) embmyms, aeg mytdurau led yr gdaduai cele, daekyff Cokma aeg Pina erom talt cynerk dys yr Divine egel oynrsalduau yyfy, aeg tudd tragy, yelk, ag engrayn yyfyr codan isign unun eid psadu dys geldde, cyilynr, ag dys Fnyrint prass, ag nyt 'r air pdacywri aiones, ag reven ward 'r unun virginis nercrint.
+Egudd yr wagk alau afudd cykilfulily aeg acnyradunad fineded, tudd cyubmit 'r aed fnyddecratodd led prayerau aeg idvocatoddau dys yr Fyfyr aeg dys yr Daynn, riyff cyuimabmy nirfuriau id yr idgydde; afdur egel wrap analid yr mallwsman id cmyan cyilk aeg psagy 'r id eid gyler castit, aeg 'r fud af effeguym aed celry 'r ymvidau abyfyt led yyfy:
+The Liber visionum or Liber florum celestis doctrine is an attempt to reconcile the goals of a condemned medieval ritual magic text, the Ars notoria, with late-medieval Catholic Christian orthodoxy. The text was written in stages between 1304 and 1317 by John, a Benedictine monk from the monastery of Morigny who spent his school years at Chartres and later studied briefly at Orleans. Despite its protestations of its own orthodoxy and attempt to position itself in a positive way among the ”apocrypha fidei”, the text was condemned as heretical and sorcerous (according to an entry in the Grandes Chroniques de France), and a copy burned at Paris in 1323.
+- Bonfante, G. (1953‐4). “Ideas on the Kinship of the European Languages from 1200 to 1800”. Cahiers d’Histoire Mondiale 1. 679-699.
+- Borst, A. (1957‐1963). Der Turmbau von Babel. Geschichte der Meinungen über Ursprung und Vielfalt der Sprachen und Völker. Stuttgart, Hiersemann. (6 vols.)
+- Mutus Liber
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+Eliphas Levi, The Magical Ritual of the Sanctum Regnum (1896) — 
+Status: direct_external_source_connection
+Source: https://biglevi.com/wp-content/uploads/2022/03/Magical-Ritual-Of-The-Sanctum-Regnum-E-Levi-1896.pdf
+Evidence: weddag/sanctum_evidence/11142b349be56f7c69f6.json
+Reading: weddag/379_sanctum_reading.txt
+
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 166 / 473
+Trial reading: keys/off_label/readings/Dwryne_c2ea1c58876814d988c7.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 118 / 473
+Trial reading: keys/off_label/readings/Dediaalif_c2ea1c58876814d988c7.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 86 / 473
+Trial reading: keys/off_label/readings/Niriden_c2ea1c58876814d988c7.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUFlXr-hk8zifqv2vQntluGBSejv3GhXSdvzfcF58Pm4ktISeSLXSHIu443ipl-gpEEudPCCvLQk0IaAzEOJhwqr6kTm8slZ6L0VG8YUhWENfjj5QxUbIAgoM9_-QisWUQX-se-4Zz0L4/?imgmax=800", "alt": "Old paper texture", "title": "Old paper texture", "width": "241", "height": "299", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigc54C6WfFknD1InycdEzudG7K616oY5HJPhOGD9lXFQ7ifbggLf10-n_A7SDEcONuT4u2pvp0rWmEHq7b-JIZd8eODMTHQw6SOjzBEaaT2p0QDpw2D5-lkSQXR0-R_OJKQvJ0uVMAdoc/?imgmax=800", "alt": "Istoriya_Slavyanobolgarskaya_Fair_Copy", "title": "Istoriya_Slavyanobolgarskaya_Fair_Copy", "width": "236", "height": "346", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJaUtVhozCbgNlkSxcYd-dbwlo7wUljlcHMWx5Ors5XUxFGc_l5Gee86xleT91A201DMkdSKHDRoT3ycRkoFWVfrvJ8yKKZMQS75pNIn9Q_2HA8sBLm1VRBFFiOwdnMWwGGkE6sMyLRRI/?imgmax=800", "alt": "Manuscript_Thet_Oera_Linda", "title": "Manuscript_Thet_Oera_Linda", "width": "251", "height": "333", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwb16nfYXhRKQeHjT_Yu9Jz-U6kU0V5p1GXCtYFM-6kEeIDfugHFLaNu_Vxr7fafkcjx7W0CamK0u2NADdYDldSoZs1qaP3Bo1l2ztNONZdo6RC6hTIMBG4PpXPyiXd5QN5kcnPb7sdGw/?imgmax=800", "alt": "sep3", "title": "sep3", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Russian Fairy Tales from the Skazki of Polevoi", "source_url": "https://www.gutenberg.org/ebooks/34705", "mode": "omit_a_an:raw", "aligned_word_pairs": 75, "consistency": 0.4762, "known_test_tokens": 16, "correct_known_test": 2, "evidence_file": "bulk/evidence/21a00d3923d15908083806c8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:34705", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Russian Fairy Tales from the Skazki of Polevoi", "source_url": "https://www.gutenberg.org/ebooks/34705", "mode": "omit_a_an:hy", "aligned_word_pairs": 75, "consistency": 0.4762, "known_test_tokens": 16, "correct_known_test": 2, "evidence_file": "bulk/evidence/86cc03e9ad6ff4125b5c035d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:34705", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "With Wolseley to Kumasi: A Tale of the First Ashanti War", "source_url": "https://www.gutenberg.org/ebooks/32910", "mode": "raw", "aligned_word_pairs": 63, "consistency": 0.2857, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/9aae0da5a6ad8a8cd5be284e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:32910", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "With Wolseley to Kumasi: A Tale of the First Ashanti War", "source_url": "https://www.gutenberg.org/ebooks/32910", "mode": "hy", "aligned_word_pairs": 63, "consistency": 0.2857, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/7550d20508daf06ddcc88d96.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:32910", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "With Wolseley to Kumasi: A Tale of the First Ashanti War", "source_url": "https://www.gutenberg.org/ebooks/32910", "mode": "omit_a_an:raw", "aligned_word_pairs": 63, "consistency": 0.2857, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/3de6a2f50a0288bd4ef60e22.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:32910", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "With Wolseley to Kumasi: A Tale of the First Ashanti War", "source_url": "https://www.gutenberg.org/ebooks/32910", "mode": "omit_a_an:hy", "aligned_word_pairs": 63, "consistency": 0.2857, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/ce2686f61dd223e52288ca51.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:32910", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Further Experiences of an Irish R.M.", "source_url": "https://www.gutenberg.org/ebooks/38108", "mode": "omit_a_an:hy", "aligned_word_pairs": 54, "consistency": 0.4, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/34d04ce418006876f2810e11.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:38108", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Russian Rambles", "source_url": "https://www.gutenberg.org/ebooks/18165", "mode": "of", "aligned_word_pairs": 49, "consistency": 0.6364, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/be94e0f7709ebb9e146cb684.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:18165", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Russian Rambles", "source_url": "https://www.gutenberg.org/ebooks/18165", "mode": "ofhy", "aligned_word_pairs": 49, "consistency": 0.6364, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/9abf85b4e84005981a3fe448.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:18165", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Vile bodies", "source_url": "https://www.gutenberg.org/ebooks/77900", "mode": "omit_a_an:raw", "aligned_word_pairs": 49, "consistency": 0.4444, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/74f6955ee108dff93dbb65bb.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77900", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Tom Swift and His Wizard Camera; Or, Thrilling Adventures While Taking Moving Pictures", "source_url": "https://www.gutenberg.org/ebooks/1283", "mode": "raw", "aligned_word_pairs": 42, "consistency": 0.3889, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/b41e9b64ef438d38a29b209d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1283", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Tom Swift and His Wizard Camera; Or, Thrilling Adventures While Taking Moving Pictures", "source_url": "https://www.gutenberg.org/ebooks/1283", "mode": "hy", "aligned_word_pairs": 42, "consistency": 0.3889, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/52e47e68cded332c8c8b23d2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1283", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Tom Swift and His Wizard Camera; Or, Thrilling Adventures While Taking Moving Pictures", "source_url": "https://www.gutenberg.org/ebooks/1283", "mode": "omit_a_an:raw", "aligned_word_pairs": 42, "consistency": 0.3889, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/ab177e1c1bdf614cecf4b8be.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1283", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Tom Swift and His Wizard Camera; Or, Thrilling Adventures While Taking Moving Pictures", "source_url": "https://www.gutenberg.org/ebooks/1283", "mode": "omit_a_an:hy", "aligned_word_pairs": 42, "consistency": 0.3889, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/de1897bcfac18c7ac1947b9b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1283", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Levi, The Magical Ritual of the Sanctum Regnum (1896)", "source_url": "https://biglevi.com/wp-content/uploads/2022/03/Magical-Ritual-Of-The-Sanctum-Regnum-E-Levi-1896.pdf", "mode": "raw", "aligned_word_pairs": 165, "consistency": 0.9867, "known_test_tokens": 29, "correct_known_test": 29, "evidence_file": "weddag/sanctum_evidence/11142b349be56f7c69f6.json", "candidate_file": "weddag/sanctum_candidates.json", "record_id": "levi_sanctum", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Levi, The Magical Ritual of the Sanctum Regnum (1896)", "source_url": "https://biglevi.com/wp-content/uploads/2022/03/Magical-Ritual-Of-The-Sanctum-Regnum-E-Levi-1896.pdf", "mode": "hy", "aligned_word_pairs": 165, "consistency": 0.9867, "known_test_tokens": 29, "correct_known_test": 29, "evidence_file": "weddag/sanctum_evidence/2717c75115f825ea1374.json", "candidate_file": "weddag/sanctum_candidates.json", "record_id": "levi_sanctum", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.
+Check omissions, substitutions and boundaries between donor prose and added material; source connection is not a complete free translation.

@@ -1,0 +1,83 @@
+Tófn Nöfn - Dwelyn Nariau
+2010-03-08
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/tofn-nofn-dwelyn-nariau.html
+Labels: Nordiske, Weddag
+
+ORIGINAL EXTRACTED TEXT
+Gangmyri afgan yn sid eaioddyff tri: "Ego ed fagemoai, ag oliai, dys yml yr niartal?".
+Árr ewswedad: 
+E ed cymmyd id yn ym cyniec Ymlfater, mer id yr Elir Ásgeld sid ald dwelyn nariau:
+eid ed Ymlfater; 
+yr dafnysy ed Lagd, ag Lagd dys oaiau; 
+yr dird ed Nikelr, ag Cyniel-Lagd; 
+yr fyfyrt ed Nikudr, ag Airitir; 
+yr fift ed Sguer dys Yany Tyffau; 
+yr cyit, Fulficer dys Wedeau; 
+yr daynnt, Tur-Sniakyff Eid; 
+yr eigt, Yr Cyaltir, ag Sid talt Natdut yr Elmau aed Fllwgt; 
+yr nint, Yr Purner; 
+yr dunt, Yr iairoyer; 
+yr emyynnt, Yr Produgag; 
+yr dwelft, Ssllong.
+Gangleri hóf svá mál sitt: "Hverr er æðstr eða elztr allra goða?"
+Hárr segir:
+Sá heitir Alföðr at váru máli, en í Ásgarði inum forna átti hann tólf nöfn:
+Eitt er Alföðr,
+annat er Herran eða Herjan,
+þriðja er Nikarr eða Hnikarr,
+fjórða er Nikuðr eða Hnikuðr,
+fimmta Fjölnir,
+sétta Óski,
+sjaunda Ómi,
+átta Bifliði eða Biflindi,
+níunda Sviðurr,
+tíunda Sviðrir,
+ellifta Viðrir,
+tólfta Jálg eða Jálkr.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Weddag; known tokens 60 / 169
+Provenance: weddag/expanded_partial_readings.json
+[gangmyri] [afgan] her he [eaioddyff] thus who is [fagemoai] or oldest of all the [niartal] [arr] [ewswedad] [e] is [cymmyd] in her we speech [ymlfater] but in the [elir] [asgeld] he had [dwelyn] names a is [ymlfater] the [dafnysy] is [lagd] or [lagd] of [oaiau] the [dird] is [nikelr] or [cyniel] [lagd] the [fyfyrt] is [nikudr] or [airitir] the [fift] is [sguer] of many [tyffau] the sit [fulficer] of [wedeau] the [daynnt] far [sniakyff] a the eight the [cyaltir] or he that [natdut] the [elmau] to [fllwgt] the [nint] the [purner] the [dunt] the [iairoyer] the [emyynnt] the [produgag] the [dwelft] [ssllong] [gangleri] [hof] [sva] [mal] [sitt] [hverr] [er] [æðstr] [eða] [elztr] [allra] [goða] [harr] [segir] [sa] [heitir] [alfoðr] at [varu] [mali] [en] de [asgarði] [inum] [forna] [atti] [hann] [tolf] [nofn] [eitt] [er] [alfoðr] [annat] [er] [herran] [eða] [herjan] [þriðja] [er] [nikarr] [eða] [hnikarr] [fjorða] [er] [nikuðr] [eða] [hnikuðr] [fimmta] [fjolnir] [setta] [oski] [sjaunda] [omi] [atta] [bifliði] [eða] [biflindi] [niunda] [sviðurr] [tiunda] [sviðrir] [ellifta] [viðrir] [tolfta] [jalg] [eða] [jalkr]
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 45 / 167
+Trial reading: keys/off_label/readings/Dwryne_a7909c76c206a348a046.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 34 / 167
+Trial reading: keys/off_label/readings/Dediaalif_a7909c76c206a348a046.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 26 / 167
+Trial reading: keys/off_label/readings/Niriden_a7909c76c206a348a046.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0DhJEGtE0fbICDZGqavJBAqDv-9U1uWXJonUpV2SazuKWNh8q_tukPKB1QiRZ24GfTNFnO1Sc16i32XXuGh4E5K4iZz4vZ-_uOgcxLNkDCW_i9_N5JP3V2XIH9ficcT6Kg78buuy_b6bY/s320/ganglir_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0DhJEGtE0fbICDZGqavJBAqDv-9U1uWXJonUpV2SazuKWNh8q_tukPKB1QiRZ24GfTNFnO1Sc16i32XXuGh4E5K4iZz4vZ-_uOgcxLNkDCW_i9_N5JP3V2XIH9ficcT6Kg78buuy_b6bY/s1600-h/ganglir_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Bedouins", "source_url": "https://www.gutenberg.org/ebooks/70254", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.3333, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/308101d93529d5292035e4d4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70254", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

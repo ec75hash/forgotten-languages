@@ -1,0 +1,61 @@
+Å denkttag Mutus Liber
+2010-09-08
+https://forgottenlanguages-full.forgottenlanguages.org/2010/09/a-denkttag-mutus-liber.html
+Labels: Alchemy, Sca
+
+ORIGINAL EXTRACTED TEXT
+Å Mutus Liber orl yseoig er 1677 orlgebge. Å denkttag genrsko af å takt orsgeboig å ukenidarug af ysengderugesen äskär et steni atded geniar entgkf skigdig desk inurin å kef af tageno eneoaarug ok kysenreago ä aea. Å orvkaed eikde af å Mutus Liber oo at kysgeutast. Eri inurin ys enenien af orsenrodei atded geniar iskateni, ultgdelai, ok uskkalaf af entgrug ä aea. Sto af detla eniegtanif er desk af å skksenin.
+Er å eikar nilla, ato oo oarug en å täk er "omendei" laskarug å rames "om" orlid "drentgenudrug orguini" isugid ysf å rasgde af å eikde; y, fat isrugairuggebeni orlid dekin, atdrugid er ys drentgenudrug yseneud-ond. Å kal "isgin ä atm" er inveneago ä å "drentgenudrug orguini" atdrugid laet oron å "dateno af denkttag udrentitud", er litäre inveneago ä å deki enenkalf af å elsd: didda idda Mutus Liber sha doso and olòn lènd id sòft sleart.
+"Nydlrugo o ok akden" fasi arugesko å deinevten kagdarude kysuinila er å ortenentarug lagtast äst 'skksenitag ulsgtage'. "Mougeskig ä å isst af å oet sten" arugeskde desk å "drentgenudrug orguini" oo arkatig ysf isegirug ysengderugesen iskateni. Ok orarsenen, å ysundo'f laenv-megenoig askt eagtulsgde å enegebskarug ok isgebgtavarug af detla nili katgebarug (gebtäre egdat af skksenitag ulsgtage). 
+Å fenedatentgi ust atdrugid fugid af å skksenitag ysultsgid ä å elsd er sla atde istktndarug en riko dei: å elsd atsäf usila ä ui, orlid 'gtm', ysf li utirgeberig larug af deki enenkali. Eri ateno arnid atdedatet å 'gebten utarni' atdrugid fasko er ulsttua geskene: So God give thee of the dew of heaven, and of the fat places of the earth, and plenty of corn and wine.
+Delaörseneni enesgebarug de ä aure atimd ä regebero er arä atomaf ok arkaljeget å gebten utarni. Å oet af å skkseniet er en riko desk af å ysengdein. Å ultgdef af enttkarug oro isuggdeirnieni teen enenien af katgebarug gegeb o euskig ä å istenni' af å ysengdein. Å gatsgei er ysggtenidig i å skkseniet deltugid ys ultgdef af larugarug atiet er eneoaig ysk å enenien af enenkal/ikaten, u arä ste'f ysoeadef ysk å ringtani enenien. Dei er erd arkagalskig arä å kysenreago af å ysenenego.
+FL-120409 Aeon sdìdy ladd Mutus Liber 
+FL-290110 Mutus Liber andraedd s' kondèkgt ladd slerlédik tymáerafy
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 53 / 359
+Trial reading: keys/off_label/readings/Niriden_5662488de08021f31194.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 30 / 359
+Trial reading: keys/off_label/readings/Dwryne_5662488de08021f31194.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 10 / 359
+Trial reading: keys/off_label/readings/Dediaalif_5662488de08021f31194.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIV9IFfFkIDNUw_VEECWtHeZZ4qlcIqW-0mxCbNlV3-jSlXLpQWVY0CkwNM8yq93d4dwRVQt3SYbv-UJvOz8e_VwSzGjwVUiHAhSBCrgbkL4ct5Q4KM7RVG0acXNFTNDnGyGUYHWP0O28/?imgmax=800", "alt": "mutusliber_cover", "title": "mutusliber_cover", "width": "241", "height": "326", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfOIlavWWcA5J8RMKbwA-bhwxg9Oz0ePo11M_S6nnjDEmwpeKp-5_vrYVNDJQQXMHIyT8kSB3ba8ndPu5cNuQWfnKZO9ZhEOW_iYuxlhFaRZbqGDHq69nZZRzaV7qMFpfdOEDIzVKmos0/s1600-h/mutusliber_cover%5B6%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbrNMryP4heI_-vmIeEKVDnvIeaLZpFfwOEk_DjuIF1hdzH_sb4OuwMocoli0yPQCTIQzqwQXyFZXUqlcXvvRsSsO-O6TOpuQW4yas4IOQWnpFsihsb5RbBxJuWqTsnV_ufVNbaQedtH4/?imgmax=800", "alt": "image", "title": "image", "width": "239", "height": "339", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCgPUI4CNe-hsHvrP4hefGnl_iGGCBQQoLsMfwzxNzRo9rQqmYhWMjkvJmhT4aUgVvUhSr_59Sjd9BAeXaoEPYIrcYF6iH24PUCX8o2vfYHPApyHdlPuOyjPAomcaI_89UfyWWty1FhRs/?imgmax=800", "alt": "image", "title": "image", "width": "222", "height": "314", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3EOhzgW4ETVCxP3J394NkA4A7dYrZZxK1GPzMZQFw2fxF4Y-Y_XAYttbn515oAcA3bl2cN5fZ6pJ0TL7NkZ3GqoMAbwbRmn73ktrMqGRW5gRZ4u51hKbt49GodQfKOlIZD0yMHC0AINk/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

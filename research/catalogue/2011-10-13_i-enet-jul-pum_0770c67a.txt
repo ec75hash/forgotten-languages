@@ -1,0 +1,54 @@
+I Enet Jul Pum
+2011-10-13
+https://forgottenlanguages-full.forgottenlanguages.org/2011/10/i-enet-jul-pum.html
+Labels: Folk, Yryel
+
+ORIGINAL EXTRACTED TEXT
+De Enet Jul Bum - I Enet Jul Pum
+Ny Kimae Picey Nolilelk
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 6 / 13
+Trial reading: keys/off_label/readings/Niriden_0770c67abb7409855c3a.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 1 / 13
+Trial reading: keys/off_label/readings/Dediaalif_0770c67abb7409855c3a.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 5,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": true,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqw5IlQRcWEUUqfjIF_ybS7wlO6gup00v0ZK1gzzrt8ibCRfbMfXfbx8TKZCXv2fP73VZfLGraRVjrRrmTJGbuXmMCubmxUPaUn3tZNjCakTYSyvJQidc3Wjfkr2jhuN-YVfEttit-vFA/?imgmax=800", "alt": "I Enet Jul Pum Cover", "title": "I Enet Jul Pum Cover", "width": "218", "height": "384", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCS-GccauJ6meCLuG0f9nP06ye7ogH5tPR3-_7K3G2Z_1MVezFtTEcm0cZoF1_ptN07-9jxzeaO8WVSgMxQYXXvZCdx2dmKdd3aOsQQO4WnqcCQVdamaKbCL2TDkHoa1K3aoW783uUu0A/s1600-h/I%252520Enet%252520Jul%252520Pum%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgv6JZJ8fEaPacqNAdDVyWnkbmDsiAPJ1-4LE42wsNSx4BObB0NeqkAcYM0RHSagSmy4oaV67PkG8DrdhKijxa6MWTKZCX4ka11fV9OjE_skARj1TImh4VVsAdjijcN9BJFIj5mKTGzEuM/?imgmax=800", "alt": "Profitable-Story1_xnorwelf_Page_1_folio92B", "title": "Profitable-Story1_xnorwelf_Page_1_folio92B", "width": "415", "height": "543", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHplxuM39tIQ0MEG1WOcKSZ9S7doXpceqzB40s0UI3eb2LUPegxcAnuLE2-kQoHG0z5tpgTw_mVWEoqHzJNS6U-kOLdvK7ylmAShTBccZhiqn0sLoLhcZluOQOsUfiCJzS-ZtfJDVl6ew/s1600-h/Profitable-Story1_xnorwelf_Page_1_folio92B%25255B8%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghe-vH20dFnZciaJkimLN5e7SIH5ymU1Dn56cG5VcBYC7NQuhvHfmGzRobxXMnZf2OBNiKQKgqzOSDQZuPVDyhURpspOVOE67N6u15Qy4PE_kMTDsz73mz95_uDyE0t8MsWW3LkfAq-w8/?imgmax=800", "alt": "Profitable-Story1_xnorwelf_Page_2_folio202B", "title": "Profitable-Story1_xnorwelf_Page_2_folio202B", "width": "409", "height": "571", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhduJ-e1tz6fWOdbatu2lIPe5RPqG9O41gqDyPC2scFFwE6W9e4tXrlibGrWNbGrPPfvNsBhOLyhtFb2ucZu3KEcnyroVEFm-xfvZUZcNdRO-G2JJTeJFmzHDTB16br-aoB1QCyCrRqB0Y/s1600-h/Profitable-Story1_xnorwelf_Page_2_folio202B%25255B8%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTie9SlwEx39ANVKVaTvqnymJsBtPSooGh2t9LukKNvi3GD2eSTjqP33ta5ChSTOmkXR2OKOX3q6P7fDgsTKvWXFnYNhnR5TzlLMDovnw3-nQH6_j3Eb2Sd17bLSiYChsEjJWJvKE6SAQ/?imgmax=800", "alt": "Profitable-Story1_xnorwelf_Page_3_folio200B", "title": "Profitable-Story1_xnorwelf_Page_3_folio200B", "width": "397", "height": "548", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfkGfkOZAzRIXII27S82ZjwF75XeHKB0e7Ue2Pn80r48f8EU9Sl4EUksq5InrNCffnvfwk8umfRXshGyjpyHPPp4HBI0y54dJgTh4_HcsMOUDtTP4ogYhylKDTnbKGbPDLnqA0PlhiePk/s1600-h/Profitable-Story1_xnorwelf_Page_3_folio200B%25255B8%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEja2kPMjCUSNsrlzxmD0sbVzpcyDfgo1AEZSBuUHZy5jCy7MGHgo9ZZ4Sqx_4Wt2GzXfPlzw0i1YK7-1l8dV8QQnUEGtfRDgg7pFuCUIGIMA6-FEpVWw5Ta8hVRgXlgLW-4ir6joPApgn4/?imgmax=800", "alt": "Profitable-Story1_xnorwelf_Page_4_folio225B", "title": "Profitable-Story1_xnorwelf_Page_4_folio225B", "width": "395", "height": "544", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgypN7VPN85Yn5ftdhpgv83bCHbq_xVxvt_2nVCXkYSSpgRD5fUdZQoAoh9jZMhiGrAU213uLrsjbZRxN-KilaxvBqctlNde6ThH-caS2PrYOYv_msd1RuHKDqN1mwDgOp8tg9K4a80zUY/s1600-h/Profitable-Story1_xnorwelf_Page_4_folio225B%25255B8%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,64 @@
+Vinca zigten
+2010-11-09
+https://forgottenlanguages-full.forgottenlanguages.org/2010/11/vinca-zigten.html
+Labels: Ned
+
+ORIGINAL EXTRACTED TEXT
+Een erkgeeavagikov anvazsigtair, indierkneden menik kava oal meerktegen ver ernavokner. Zok meerktegen oddag zimvee see zakdtakneen fasokyt edyg nar dy ernavokte stuigt een odi aer nar et sekova zobojekte gys veer er daog taodov kodir; aer adzijn oddag see erigten sy ferijoen djimst, ankvosteg ertyzsik, er ditov, aer dena; aer adzijn oddag see efiertke sy ditnade degoge. Een de findisttai, zin gev ekstee dy kodi sy zok meerktegen een eyn kovnoin fidnovee ziavtayt een tyva en vaktai voiz eel kovnoinen niair ketabde ditnade degogst, en zin gev die kees zin jaarg gij voiz emmergete erigten gys fasy sy ditteg gys dy erkimnedvast sy eenaag sy dadi erigten dasen zin ketab meer dy “Vinca zigten":
+Tanedyvstr, medee sy dy tegozinen zakteg ver dy ermtyan dasen dy Vinca zigten daam ditteg geanen meoer eenaag eemzandete ernadtetair. Givade dy tboan, djime, en erddegevast sy dy zigtr, dee daamadzijn ditteg, ijzid adzijn wekt za eenaag zzate sy vagagdomik zkdimn. Eyn vagagd daamet eyn zigde dasenet dokge meer eyn zas redbek edan meer eyn inmindisttai sy zaod. Erzon ekve, dy emanren daamet eyn vagagd. Netevas zin die et zin graiden dy zas en. Nar Gande-rmeokanen die et adzijn graiden dy zas od, en nar Vevr-rmeokanen die et adzijn graiden dy zas "ac". Een eok degoge, dy zigde zimvee senen erzon eyn zas:
+Vgenavas tes sy ditteg zin futt zi gys kvoi dasen dy Vinca zkdimte se, abevad, zin zeegeen vidzs fava dasen dy zkdimte daamet een vokte ditteg. Gys fava dzi, zin gev geanen gys tes szikantibove fanadten een zoekivik erigde meatyven – fertykover djimst sy erigde dasen inkos een dy kzamor. Kre zin stimekiovee teyt gys vaak erzon daamet eyn inmetytyan sy zigten een dite kabotetair.
+ De stegen zin gys dy zotesve vzaven erigttayt meer Jela 1 en 2 een dy taovagoe sy Vinca zigten fobovzines rees Gede Tede een 1981. De taovagoe daamet getynvyt Fin-Bedditteg een Zaodyozsande Eodame, ereefag Tede – seteg eyn kerevov en kotyaoen tegozite – gejeaant nij veev dasen een dasen stuigt geaog efiertke ver geng gys kvoi dasen de stuigt ditteg per se. 
+Een dy kodinst ekstetai, zobodikogete ernavoknen niair Vinca zigten ny neesd see voiz dy zova taovagoe. 
+Dy anditiov tova een dy erigttai sy eyn ernavokte daamet dy tova sy dy dite ek vwek dy ernavokte stuigt vaod, en dy tboan daamet zimvee dy taovagoe tboan sy dy ernavokte voiz dasen dite. 
+Harald Haarmann, “Hieroglyphen- und Linearschriften: Anmerkungen zu alteuropäischen Schriftkonvergenzen,” Kadmos 28 (1989), 1-6;
+Shan Winn, Pre-Writing in Southeastern Europe: The Sign System of the Vin a Culture ca. 4000 B.C. (Calgary: Western Publishers, 1981).
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 24 / 408
+Trial reading: keys/off_label/readings/Niriden_53804fb7a72701f0917c.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 18 / 408
+Trial reading: keys/off_label/readings/Dwryne_53804fb7a72701f0917c.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 4 / 408
+Trial reading: keys/off_label/readings/Dediaalif_53804fb7a72701f0917c.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 6,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVsbNKcOWrE6MDsFXIt3PgHSIKkCYLj1D5Qr71zWQBir9lc2-dMFJEnkSL3qZFDFxKwebbbsRuYeJM9JossAj5GJ3wcE9CTdxiOqLgL2BwdPH4xCG1LV-LZQCvMaaFGO9ifHfSxMMC3sc/?imgmax=800", "alt": "image", "title": "image", "width": "239", "height": "420", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDHqCpoIWBTgecqRevHLs92Qw7g3qgi45HITetY91vfZyKxseptgtpOmq4lgFYw2zwdMiXU4ggvHAtFdk6IKkVLcdhi0-D8iXZEMsz05_sN9zxf9V5ew5qryos-DaKrBS3DA3_kK-tZZY/s1600-h/image%5B5%5D.png", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbN8XgftXjfd5rg4wvh6frOt7rh_TwFO3pfeZswWpgwXOyJ-qkmNPItSpwjkgq7w_nFrNlagE0NLGvUMP6HTPQfQyvAc-UA3FW5CnmG6yLVfNeL4l2GacHh2vD3-auneytQtrao-68PgM/?imgmax=800", "alt": "image", "title": "image", "width": "301", "height": "109", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_6ZbJzcQnxtEwQn-qAWjyv0YDqSFDnxs1xVwtNmdS-WMI-qyKQ_-AqA-bH4rMeb-GNyhGx_WHFtBnXJeOgLOTcuoD7PBxfel50iXLyNAl0qRrkNShBefRPcBQhDwbmmm7pfgP1PAsI1o/?imgmax=800", "alt": "image", "title": "image", "width": "322", "height": "117", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzlWEKtKFSZPTjm6fdLuka1Y-AzJrU3Euogd9trpAuubfgFYn5GdVxOHEy8d7bl3HdK3GElSOUmL499N4mkw6ZPVx6R7TSlsMimTke7wlkGhStqVTiXLpPU4wvyD6O0FSrkhQBJE6ssss/?imgmax=800", "alt": "image", "title": "image", "width": "154", "height": "42", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgsJFz51mRqCjPgPw0FuIM-b8NfI98G5ihl0aLMFqVgc_VT7AePzHQy36UV-IsZ3FGkUTiC0MQ_sU80LSeTLCKLcna_0PQgfkSFg1n2CY9GPRpXJyeTC5QIpcKy3TFpJu7wCgeYEQquB54/?imgmax=800", "alt": "image", "title": "image", "width": "215", "height": "282", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOKxjgjJ60DvPtVRv02r2Oe1FdZ5OGjMpUYoZ-6gGVgrYAvyDe-ufLi-a-S4WZbXQWuGAuYcLh0c1A4mubUdurLbr-QDaMXYleR3dh3qHfvWLdWbQyOErnyyXMQ1F7h8ZxNoRBYG0SfQI/s1600-h/image%5B30%5D.png", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4pcYEgHq3zIJ_9urVkKuZhIWfAlYS_9IBR591knmEmm_lnlAqZxpzCNIzsJ-V-xeZMQy65yijXeSFKRRKBaxN2TL0EQtyJtisa-TBH_aasZ0lykJWqNraf-UCJL8_2S7icRyS2_DT6cE/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "A Thrilling Narrative of the Minnesota Massacre and the Sioux War of 1862-63 Graphic Accounts of the Siege of Fort Ridgely, Battles of Birch Coolie, Wood Lake, Big Mound, Stony Lake, Dead Buffalo Lake and Missouri River", "source_url": "https://www.gutenberg.org/ebooks/51990", "mode": "hy", "aligned_word_pairs": 45, "consistency": 0.3636, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/22bfd9bf885598005f153d99.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:51990", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

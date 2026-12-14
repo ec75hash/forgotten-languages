@@ -1,0 +1,76 @@
+Crínóc
+2010-03-05
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/crinoc.html
+Labels: Crínóc, Psalter, Religion
+
+ORIGINAL EXTRACTED TEXT
+Sle adderessos dis shenn Pháldèr issa 'Kreiflùk', 'Crínóc, dear little, old thing'. Idda iz klàar dat sha slim Slod ys lòresont raedd s'Pháldèr, slejeng dsuugsl iz smaèdìal adjeke id lelúwusding slis wèjelu anll. S'élàdant sokdions ladd s'máem sún:
+Crinoc, sady dys riasudad rilody. 
+Nia yyfyng, mer led yoiai yaiin yisy, 
+fesster ongy id Niyml nagtern sasy 
+ym cymypt, ym elas, mae yan aeg kuinkisy. 
+Suid cari aeg cymypt led suy fag talt firai tiri, 
+cykicmae wede amazon ewniisatyff furau 
+aeg eidsuy eres-fagyd poy, nia afnt mae nu, 
+eid sasantmy sad dys daynn riloloyfyau yurau... 
+Savo slulen zawu ys soen issa éflàkdèd ifeshi s'Pháldèr; iz ys aeon lèrsur ladd s'sloul. Iz ys aeon slóiwé sha eddery sloul soejíng slod. Kassleowisús werodè azáng deso zalus raedd s' interowíkdion lòrewòked dí slis komléndéry fudd s'Pháldèr, id sokdions ladd dis interowíkdion ren ekskerpdèd indí s'interowíkdion dí s'komlénts fudd s'phálms raedd s'Sliwírlù-Ládin olu-tuzàlé komléndéry komlinat klùwn issa s' 'éwuénke Wìblà'.
+S'nurk ys kommalàd slolé dilé wíwùé s'adar 800 id lòrowibat fudd s'Kondilunt, ked lùt ifeshi aeon Ièslen raz làast unwér verong Iès infzàenke id eslòkialat raedd s'sokdion fudd s'Phálms. Raedd dis interowíkdion s'Pháldèr idda adderessod issa wùlzáws: 'O teruat gzatdèèng weok, ewèant slòek, élédy ladd s' nuunwéd sleart, sloluykomb laedis s' indèèor len, s'liundèd makdìé ladd dings smaèdìal, lánslóaslà ladd jerdìe. Iz wews wiwn s'lòroud id eisos sud s'záwat.'
+G. Murphy (ed.), Duanaire Finn, no. 57, in Duanaire Finn: The Book of the Lays of Fionn, part 2 (Irish Texts Society, 38; London: Irish Texts Society, 1933),
+C. Plummer (ed.), Irish Litanies (London: Henry Bradshaw Society, 1925).
+A. Zingerle (ed.), Hilary, Tractatus super Psalmos (CSEL, 22; Vienna, 1891)
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 33 / 246
+Trial reading: keys/off_label/readings/Dwryne_73f796df57c62d9e3d59.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 27 / 246
+Trial reading: keys/off_label/readings/Niriden_73f796df57c62d9e3d59.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 22 / 246
+Trial reading: keys/off_label/readings/Dediaalif_73f796df57c62d9e3d59.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzQ1lPhVzSghB7a6UUbJdjuqHyFnBmVZR_TEETlp0bwEHbW832Vn-WmBxdh146IfRcAujEf3-hwzWwN1tJm_v615EUaKJuTvAvT3grs0A7dbpH1BaN3ZC8rF6Ub0ZvO0WNvELRikEBl0Y/s320/crinoc_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzQ1lPhVzSghB7a6UUbJdjuqHyFnBmVZR_TEETlp0bwEHbW832Vn-WmBxdh146IfRcAujEf3-hwzWwN1tJm_v615EUaKJuTvAvT3grs0A7dbpH1BaN3ZC8rF6Ub0ZvO0WNvELRikEBl0Y/s1600-h/crinoc_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Navy eternal", "source_url": "https://www.gutenberg.org/ebooks/71548", "mode": "ofhy", "aligned_word_pairs": 58, "consistency": 0.3333, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/b36ffe6e3450acf5bf174b8e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:71548", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Elder Brother The Works of Francis Beaumont and John Fletcher (Volume 2 of 10)", "source_url": "https://www.gutenberg.org/ebooks/12098", "mode": "of", "aligned_word_pairs": 44, "consistency": 0.5, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/5bf370a4b4b0c8e4d4907f45.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:12098", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Back to Methuselah: A Metabiological Pentateuch", "source_url": "https://www.gutenberg.org/ebooks/13084", "mode": "of", "aligned_word_pairs": 44, "consistency": 0.4615, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/8605d3fa3c1d39ed9ccd2298.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:13084", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Back to Methuselah: A Metabiological Pentateuch", "source_url": "https://www.gutenberg.org/ebooks/13084", "mode": "ofhy", "aligned_word_pairs": 44, "consistency": 0.4615, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/e2d1fd4e3e6697c556261296.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:13084", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Chips from a German Workshop, Volume 4 Essays Chiefly on the Science of Language", "source_url": "https://www.gutenberg.org/ebooks/30192", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/ba283d248a7977932bf95f99.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30192", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Chips from a German Workshop, Volume 4 Essays Chiefly on the Science of Language", "source_url": "https://www.gutenberg.org/ebooks/30192", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.3333, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/b86dc4de0e5cacf2a680b949.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30192", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "\"Old Harmless\"", "source_url": "https://www.gutenberg.org/ebooks/73247", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/79d265402315bc234ff04c81.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73247", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "\"Old Harmless\"", "source_url": "https://www.gutenberg.org/ebooks/73247", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/6f13a7fa49b5f31138125055.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73247", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Zumalacárregui", "source_url": "https://www.gutenberg.org/ebooks/74881", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.375, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/901b55106980badff0f39dd3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74881", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Zumalacárregui", "source_url": "https://www.gutenberg.org/ebooks/74881", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.375, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/48742d056a7cc5a9d8d498df.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74881", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mother's golden guineas", "source_url": "https://www.gutenberg.org/ebooks/76620", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/5b9881a51a75c8f44bbce2d5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76620", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Mother's golden guineas", "source_url": "https://www.gutenberg.org/ebooks/76620", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/c92124a76996c57c274ecac0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76620", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,191 @@
+{
+ "FL's planted names": [
+  {
+   "name": "SV06n",
+   "z": 0.57,
+   "rank": 3
+  },
+  {
+   "name": "Queltron",
+   "z": -1.21,
+   "rank": 14
+  },
+  {
+   "name": "SV09n",
+   "z": 1.04,
+   "rank": 1
+  },
+  {
+   "name": "LyAv",
+   "z": 0.55,
+   "rank": 6
+  },
+  {
+   "name": "NodeSpaces",
+   "z": -0.62,
+   "rank": 11
+  },
+  {
+   "name": "SV17q",
+   "z": 0.44,
+   "rank": 2
+  },
+  {
+   "name": "Giselians",
+   "z": 2.15,
+   "rank": 1
+  },
+  {
+   "name": "XViS",
+   "z": 0.05,
+   "rank": 7
+  }
+ ],
+ "rare real names (corpus count 60-2,700)": [
+  {
+   "name": "Xlispstat",
+   "z": 7.44,
+   "rank": 1
+  },
+  {
+   "name": "Baavians",
+   "z": 3.23,
+   "rank": 1
+  },
+  {
+   "name": "Scicoslab",
+   "z": 3.82,
+   "rank": 1
+  },
+  {
+   "name": "KazCosmos",
+   "z": 6.21,
+   "rank": 1
+  },
+  {
+   "name": "Aghartans",
+   "z": 4.51,
+   "rank": 2
+  },
+  {
+   "name": "NARSS",
+   "z": 2.22,
+   "rank": 2
+  },
+  {
+   "name": "JMulTi",
+   "z": 4.12,
+   "rank": 1
+  },
+  {
+   "name": "SUFOI",
+   "z": 7.73,
+   "rank": 1
+  },
+  {
+   "name": "GISTDA",
+   "z": 5.39,
+   "rank": 1
+  },
+  {
+   "name": "SSAU",
+   "z": 3.52,
+   "rank": 1
+  },
+  {
+   "name": "Apunians",
+   "z": 2.96,
+   "rank": 1
+  },
+  {
+   "name": "Koldasians",
+   "z": 5.4,
+   "rank": 1
+  },
+  {
+   "name": "Zenetae",
+   "z": 3.63,
+   "rank": 1
+  },
+  {
+   "name": "OxMetrics",
+   "z": 2.54,
+   "rank": 1
+  },
+  {
+   "name": "Clarionites",
+   "z": 2.58,
+   "rank": 1
+  },
+  {
+   "name": "NASRDA",
+   "z": 3.18,
+   "rank": 1
+  },
+  {
+   "name": "CESID",
+   "z": 3.86,
+   "rank": 1
+  },
+  {
+   "name": "SISDE",
+   "z": 3.54,
+   "rank": 1
+  }
+ ],
+ "common real names": [
+  {
+   "name": "MITRE",
+   "z": 3.27,
+   "rank": 1
+  },
+  {
+   "name": "Mossad",
+   "z": 5.71,
+   "rank": 1
+  },
+  {
+   "name": "Roscosmos",
+   "z": 9.01,
+   "rank": 1
+  },
+  {
+   "name": "Palantir",
+   "z": 5.04,
+   "rank": 1
+  },
+  {
+   "name": "Caltech",
+   "z": 5.48,
+   "rank": 1
+  },
+  {
+   "name": "Illuminati",
+   "z": 3.5,
+   "rank": 1
+  },
+  {
+   "name": "Arcturians",
+   "z": 5.11,
+   "rank": 1
+  },
+  {
+   "name": "Scilab",
+   "z": 5.18,
+   "rank": 1
+  }
+ ],
+ "alien_like_for_like": {
+  "Giselians": 1.7,
+  "Baavians": 6.2,
+  "Aghartans": 11.6,
+  "Apunians": 5.1,
+  "Koldasians": 15.4,
+  "Clarionites": 3.5,
+  "Arcturians": 14.2,
+  "Meselians": -3.4,
+  "Dorulians": 4.1,
+  "Vantelians": 1.8,
+  "Kiromians": -2.5
+ }
+}

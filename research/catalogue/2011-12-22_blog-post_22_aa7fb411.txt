@@ -1,0 +1,76 @@
+للیرل نیسی تگویمیل لی تل ایته تگویمیل اهددی نیگیسیل
+2011-12-22
+https://forgottenlanguages-full.forgottenlanguages.org/2011/12/blog-post_22.html
+Labels: Ahaddi, Anti-language, Semitica
+
+ORIGINAL EXTRACTED TEXT
+للیرل نیسی تگویمیل لی تل ایته تگویمیل اهددی نیگیسیل
+نیسیهل گویفیفیل گدید بمسعتس ریگ شل سدته ار فسبید تنسل متیلن لی هیریم نیسیگل زن ارل مینینگر گویفیفیل سچعچردت نیسی تگویمیل ال شل 19 بفسد گویفیفیل متیلن لی تتل برد چیهبل الینید ایته ریگ شل فسبید گبیلین شتهی زترید تیرسیل, گونیرتس ددسل وه گرد گنینیم. فللن سیلرید کنبیل گونبتس النید ننینل سیسته سیدهده فیرلم لی تل تگویمیل نیسیهل, نشریل چدشیل گویفیفیل رنید, می دسیسید تگویمیل گدید, تگویمیل سمدیل شگوچل گویفیفیل تدیفیل, متیلن دیددل فیلشیدس. تگویمیل تنسل بمسعتس وه بمن سدته دیردل گویفیفیل شه نشد زی نیل السد فیرلم تگویمیل لیل: ریگ شل ربرین نری چسینل اهددی گفیهل کتیدیم بمسعتس تیسرعتس سیلرید ریگ شل ربرین. ریگ شل سدته نیسی چدبد زی سچیتس بمسعتس سیسته سیلرید ریگ شل سدته, فللن تیستید شه تل لتین, الینم, الرم, اله شم, یلمم نیسی رمید, کنیدتس شدیدیم لنیل, کنیدتس لمل لنیل, فللن تیستید شه تل ندهی سیلسل فریهین سیسته, ندهی دفه شیل فریهین مشنن زببیل... کفیریل, الزم دتگعتس تیستید شه تل الریدس. نربین نیسی گلیسیتس ایته السد زی سچیتس, متیلن گندیل دیددل للینیل شه سیشید, تیستید شه تل شه لسل فیرلم (اد نند) الیدیل نربین سیسلیل تگویمیل گدید متیلن دیددل و رشید.
+چیهبل ایته تگویمیل للیرل متیلن کتیل چششتس بدتل شه شی تگویمیل لشفل نتشید زتفعتس تگویمیل اهددی دیددل دیدیرل فیرلم تگویمیل نلبل ایته تگویمیل گورتیتس نیسی زی فچل ار لزم زنیسیل فیرلم شه تل زتبیل , تگویمیل شیففم ایته تگویمیل نیسیهل بیتبل, نشریل شه بیفل شمی الزم سریهم, الیسل زنبل ایته شه بیفل, می دسیسید نربین نیسی الیدیل دستس, گویفیفیل اد الزم دیننل ایته گوفگتس. چششتس بدیگیدس تگویمیل الزم زنیسیل رگویشیل کیزین ننینل فیرلم شه تل لمگون گویفیفیل.
+گویفیفیل رفلل بمسعتس لشنل تممیل رفلل گتیل بمسعتس الند تنیشل, گوفین ردسیدس شه شی تگویمیل اهددی نیگیسیل.
+Al-Rawi, R. F. B. 1990. Studien zum Arabischen Dialekt von Abū Daby. Heidelberg: J. Groos. 
+Behnstedt, P. and Woidich, M. 2005. Arabische Dialektgeographie. Eine Einführung. Leiden, Boston: Brill.
+Chikovani, G. 2003: ‘Central Asian Arabic Dialects: The main lexical pecularities’. I. Ferrando, J.J. Sánchez Sandoval (eds), AIDA 5th Conference Proceedings. 1-12. Cádiz.
+Holes, C. 2001. Dialect, Culture, and Society in Eastern Arabia. I. Glossary. Leiden, Boston: Brill.
+Ingham, B. 1982. North east Arabian dialects. London: Kegan Paul International.
+Ingham, B. 1986. ‘Notes on the dialect of the Āl Murra of eastern and southern Arabia’. Bulletin of the School of Oriental and African Studies XLIX, Part 2. 271-291.
+Palva, H. 1980. ‘Characteristics of the Arabic Dialect of the Bani Saxar Tribe’. Orientalia Suecana XXIX. 112-139.
+Prochazka, Th. 1988. Saudi Arabian Dialects. London and New York: Kegan Paul International.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 1 / 357
+Trial reading: keys/off_label/readings/Dediaalif_aa7fb4118cbe61f7bf50.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 1 / 357
+Trial reading: keys/off_label/readings/Niriden_aa7fb4118cbe61f7bf50.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgaxUdP23Hm95x-BzDAZVNy0waZdezuLwcW6R5ozkqQsxB0Or3kEkFi1eKLEVcaoezWiDNRcHSVai_Z8TepcmCCkG0fSUM6P0zputfOIh5OKUKmJwUPQSOeBZUJfpsEApzth2oo7fpeTs/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Medieval English Nunneries c. 1275 to 1535", "source_url": "https://www.gutenberg.org/ebooks/39537", "mode": "raw", "aligned_word_pairs": 55, "consistency": 0.3529, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/7267eedc22f121ab3d090988.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:39537", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Medieval English Nunneries c. 1275 to 1535", "source_url": "https://www.gutenberg.org/ebooks/39537", "mode": "hy", "aligned_word_pairs": 55, "consistency": 0.3529, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/b3a38546100918e4c01c7cfa.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:39537", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A church dictionary", "source_url": "https://www.gutenberg.org/ebooks/74523", "mode": "omit_a_an:raw", "aligned_word_pairs": 46, "consistency": 0.6, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/fa39443d7e68c7dbea0e109a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74523", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Memoirs of Napoleon Bonaparte — Complete", "source_url": "https://www.gutenberg.org/ebooks/3567", "mode": "of", "aligned_word_pairs": 45, "consistency": 0.3889, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/6695f296d77f7ce54a94c319.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3567", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Complete Project Gutenberg Collection of Memoirs of Napoleon", "source_url": "https://www.gutenberg.org/ebooks/3740", "mode": "of", "aligned_word_pairs": 45, "consistency": 0.3889, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/7b1e533ee1a8e0100b484d5b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3740", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Ornithological biography, Vol. 3 (of 5)", "source_url": "https://www.gutenberg.org/ebooks/69403", "mode": "raw", "aligned_word_pairs": 45, "consistency": 0.4667, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/09f1feb92fe0fcdfea06bf43.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69403", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Ornithological biography, Vol. 3 (of 5)", "source_url": "https://www.gutenberg.org/ebooks/69403", "mode": "hy", "aligned_word_pairs": 45, "consistency": 0.4667, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/87e1b5f6fba58476c62e104a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69403", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Ornithological biography, Vol. 3 (of 5)", "source_url": "https://www.gutenberg.org/ebooks/69403", "mode": "omit_a_an:raw", "aligned_word_pairs": 45, "consistency": 0.4667, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/cf8c2572573d720a975baee9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69403", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Ornithological biography, Vol. 3 (of 5)", "source_url": "https://www.gutenberg.org/ebooks/69403", "mode": "omit_a_an:hy", "aligned_word_pairs": 45, "consistency": 0.4667, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/e214277cb6fc43829045cfb4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69403", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Blue Jackets", "source_url": "https://www.gutenberg.org/ebooks/79475", "mode": "raw", "aligned_word_pairs": 45, "consistency": 0.3125, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/a89e1fc382aab2b67b2579e1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79475", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Blue Jackets", "source_url": "https://www.gutenberg.org/ebooks/79475", "mode": "omit_a_an:raw", "aligned_word_pairs": 45, "consistency": 0.3125, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/dcb5c657d60d14e8fffba306.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:79475", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Quicksilver: The Boy With No Skid to His Wheel", "source_url": "https://www.gutenberg.org/ebooks/21363", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/837546a40f2cd655d3f8bf4d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:21363", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Harper's Young People, August 29, 1882 An Illustrated Weekly", "source_url": "https://www.gutenberg.org/ebooks/59557", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/0e83f748281b265da169de04.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:59557", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The works of Thomas Middleton, Volume 4 (of 5)", "source_url": "https://www.gutenberg.org/ebooks/75606", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/142803ddb59a3766ae958d15.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75606", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The works of Thomas Middleton, Volume 4 (of 5)", "source_url": "https://www.gutenberg.org/ebooks/75606", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/8b462da58f8c442764d83bd2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75606", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The works of Thomas Middleton, Volume 4 (of 5)", "source_url": "https://www.gutenberg.org/ebooks/75606", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/69e91bc0681cefed3f73cf3f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75606", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The works of Thomas Middleton, Volume 4 (of 5)", "source_url": "https://www.gutenberg.org/ebooks/75606", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/3fb638d5ac71da16dc036752.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75606", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

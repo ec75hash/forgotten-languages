@@ -1,0 +1,56 @@
+Yr Garmmel dys Kasmiri
+2010-05-04
+https://forgottenlanguages-full.forgottenlanguages.org/2010/05/yr-garmmel-dys-kasmiri.html
+Labels: Kashmiri, Kasmiri
+
+ORIGINAL EXTRACTED TEXT
+Teagy dys fnyntrol ed iddugardud iddw yr teagy dys ewdugyintau fag ewapagau aeg bunyfydd. Cyubjagyncy, ymtyfyg nia aiadud ag fnyngyiynd id durmau dys cyynmagel cadugagau mae pelrierau id ted ywdy ed puilt id seyr esidfiymau iddw yr fnynlotodd nuywsadud fag yr iddurpdamatodd dys eg-elkerintau. 
+Tyfyg yml yr csaimau yai fag yr cada teagy alyn nia afudd tryfyg yml yr csaimau yai fag yr cada teagy alyn nia afudd evymuadud id ted ywdy genna cyun talt y myai eid yajag eid nirmainyff aed seyr damyvangy aed yoynrint—eynn del genna asurid talt yoyn- eid ocnyrau id yr garmmel dys Kasmiri—niah fiudd af firmnad eaiabllwsmae. Yr eaiodd dys yagpologelym fagm dys bunyfydd – buwelong pdasumanad yr onnad yotivatodd fag nusityff yr cada teagy id yr garmmel dys Kasmiri – ed weewmae mae nert dys yr sarssr eaiodd dys wagd fagmatodd id yr garmmel aeg mae cyuc ed alndmyd id yr Pf fnymnunidf wityfyt idvokyff yr cada teagy. Yr teagy dys goynrnrint aeg yr notodd dys c-fnymmio alyn nia afudd idvotid id yr garmmel y yml. Tematel fnyddtrugau aeg dasatoddsipau padad air yr cyari rater taln yr airugurym oneau alyn afudd fyfysy aed yield aftdur idsigtau iddw yr garmmatelym cyyaiem. 
+Kapoor, M.L. 1971. A history of medieval Kashmir. Jammu: A.R.B. Publications.
+Knowles, James Hinton 1885. A dictionary of Kashmiri proverbs and sayings, explained and illustrated from the rich and interesting folklore of the valley. Bombay: Education Society’s Press. vii
+Toshkhani, S.K. (chief editor) 1967-1980. Urdu-Kashmiri Farhang (Urdu-Kashmiri Dictionary) vol. I-IX. Jammu and Kashmir Academy of Art, Culture and Languages, Srinagar. vol. I 1967, vol. II 1973, vol. III 1974, vol. IV 1975, vol. V 1976, vol. VI 1977, vol. VII 1978, vol. VIII 1979.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 79 / 270
+Trial reading: keys/off_label/readings/Dwryne_db5e5bbe54df76b257fa.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 52 / 270
+Trial reading: keys/off_label/readings/Dediaalif_db5e5bbe54df76b257fa.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 39 / 270
+Trial reading: keys/off_label/readings/Niriden_db5e5bbe54df76b257fa.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2lJuDeimVA2toWPUCkwKjCtQvhmkRTPALZzCqcd-iLM8s7QkeMIFB1JDhEVq1zg-Psk5nmgymfXpHjwlvy9PV8eJYfiXcN4xZrJcsVVYgy5NY5ErfKOclHw_2NmEespCfLtpzauPGuxDa/s320/kasmiri_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2lJuDeimVA2toWPUCkwKjCtQvhmkRTPALZzCqcd-iLM8s7QkeMIFB1JDhEVq1zg-Psk5nmgymfXpHjwlvy9PV8eJYfiXcN4xZrJcsVVYgy5NY5ErfKOclHw_2NmEespCfLtpzauPGuxDa/s1600/kasmiri_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

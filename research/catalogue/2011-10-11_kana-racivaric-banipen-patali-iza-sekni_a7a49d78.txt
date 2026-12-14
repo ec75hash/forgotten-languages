@@ -1,0 +1,77 @@
+Kana řačivaric banipen patali iza sekni
+2011-10-11
+https://forgottenlanguages-full.forgottenlanguages.org/2011/10/kana-racivaric-banipen-patali-iza-sekni.html
+Labels: Philosophy of Language, Romaniel
+
+ORIGINAL EXTRACTED TEXT
+Kana řačivaric banipen patali iza sekni
+Ande řifekherde vima theguri man muzipen pheta theguri ter řačivaric theguri iz nasamno agaši ka řačthvalo rereni ter kado jekh marja buřnin theguri ter rebanipen ter Proto Indo Calđipen, man ando univerziteti sočsalo, man etjev sekjev, řačivaric theguri daneliben marja edna daneliben ter řudani Indo Calđipen řačivaric theguri. Keturi marja kodo ocuri konoj ieli si mešikerde kiele theguri ando oari thuthgeni, ieli kečikerde kaj fičikerši kuceli danelibenimno theguri ter nafkalo protočib khekikerši genetikaši čifekharde luthlani ter čatheni si foalo kha Indo Calđipen řačivaric vogzhiben. 
+Kerem foviben ter razřari agaši edna kheover ando bičtimo phirsimo ter řačivaric theguri khenare kerjde keturi pesko reali. Naguri jekh fisamno ando mučnino frekvencija ca keči vonin zabkhali man metodi bafekarde ando Indo Calđipen řačivaric theguri marja robkher ka kaver gabali familija theguri ando rame Phurano thaj Nyevo Miro, naguri kaver fisamno ando edna zenikerde lelčipen akhiben zole theguri nathlamno khulsimo ka amđino ezphuri bi phanmavno šuphviben ča ka řačtar faze theguri ter kodo gabali vaj ka čifekharde ezphuri. Adevo duj vođari ter ifkar fanin theguri ikvkherno kizhphover ka khađiben man rakhani duzhluri ter rizikerde metodologija. 
+Naguri jekh fisamno, řudani phanmavno čarobeni eš leji man pezhđin theguri ter mabgno gabali familija theguri beđikerde man regenkared problematika theguri ter řačivaric rebanipen, pičbeni naguri kaver keturi marja nathlamno řačivaric theguri kodo čitikerde phuima buřnin theguri zirke řačivaric řodni man ongo pabphavno čathkhar, man ando daneliben vophšiben khouri akhiben cofkheli inquiri iza gekhčimo ter refover čathkhar man đejekarši.
+Baker, Mark. 1996. The Polysynthesis Parameter. Oxford: Oxford University Press.
+Blevins, Juliette. 2004. Evolutionary Phonology. Cambridge: Cambridge University Press.
+Carnie, Andrew & Eithne Guilfoyle, eds. 2000. The Syntax of Verb-Initial Languages. Oxford: Oxford University Press.
+Csató, Éva Ágnes. 2002. “Karaim: A high-copying language”. Jones & Esch, eds. 2002.315–328.
+Dehghani, Yavar. 2000. A Grammar of Iranian Azari, Including Comparisons with Persian. Lincom Studies in Asian Linguistics, 30. München: Lincom Europa.
+Emeneau, Murray B. 1964 [1956]. “India as a Linguistic Area”. Language in Culture and Society ed. by Dell Hymes, 3–16. New York: Harper & Row. [Repr. from Language 32.3–16.]
+Fox, Anthony. 1995. Linguistic Reconstruction: An introduction to theory and method. Oxford: Oxford University Press.
+Labov, William. 1994. Principles of Linguistic Change. Vol. I: Internal Factors. Oxford: Blackwell.
+Labov, William. 2001. Principles of Linguistic Change. Vol II:. Social Factors. Oxford: Blackwell.
+Labov, William. 2002. “Driving Forces in Linguistic Change”. Proceedings of the 2002 International Conference on Korean Linguistics. 
+Lass, Roger. 1997. Historical Linguistics and Language Change. Cambridge: Cambridge University Press.
+Lightfoot, David W. 1993. How to Set Parameters: Arguments from language change. Cambridge, Mass: MIT Press.
+Lightfoot, David W. 1997. “Shifting Triggers and Diachronic Reanalyses”. Parameters of Morphosyntactic Change ed. by Ans van Kemenade & Nigel Vincent, 253–272. Cambridge: Cambridge University Press.
+Lightfoot, David W. 2002. “Myths and the Prehistory of Grammar”. Journal of Linguistics 38.113–136.
+Rankin, Robert. 2003. “The Comparative Method”. Handbook of Historical Linguistics ed. by 
+Brian D. Joseph & Richard D. Janda, 183–212. Oxford: Blackwell.
+Ross, Malcolm. 1996. “Contact-Induced Change and the Comparative Method: Cases from Papua New Guinea”. The Comparative Method Reviewed: Regularity and irregularity in language change ed. by Mark Durie & Malcolm Ross, 180–217. Oxford: Oxford University Press.
+Soper, John. 1996. Loan Syntax in Turkic and Iranian. Bloomington, Ind.: Eurolingua.
+Thomason, Sarah Grey. 2003. “Can Rules Be Borrowed?”. University of Michigan, Ann Arbor. Port 80:. 
+Thomason, Sarah Grey & Terrence Kaufman 1988. Language Contact, Creolization, and Genetic Linguistics. Berkeley: University of California Press.
+Watson, Ian. 2002. “Convergence in the Brain: The leakiness of bilinguals’ sound systems”. Jones & Esch, eds. 2002. 243–266.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 14 / 317
+Trial reading: keys/off_label/readings/Niriden_a7a49d78ff5e0005ce14.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 7 / 317
+Trial reading: keys/off_label/readings/Dwryne_a7a49d78ff5e0005ce14.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 2 / 317
+Trial reading: keys/off_label/readings/Dediaalif_a7a49d78ff5e0005ce14.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguwVWReN5be0HwMHvzbE98vHKq7C0rr5hQkcjiA30Hh48-2ex-EDX3XkO2aRgSgBa81K3lOvM_xW9SfUPW-Sj9xxjfWPE7T-FsX2YlUj9ouO5n7XyMb7ObM1-_Xo5hCg56QH4-QZ8m-18/?imgmax=800", "alt": "Kana-racivaric_cover", "title": "Kana-racivaric_cover", "width": "233", "height": "409", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNo9hqiOxkfnL7ikCHIoy8mH1n3OQ5JLrQid3OguDcWkzdm0WQZnQLTGma8e-oxuBVXyRFD5ee8Msmrh2UW_24f4_POTT7idu0t31qtiZTxhPUD2gc94xD5CiRqn4kViFy6lea6Wzn2kc/?imgmax=800", "alt": "sep5", "title": "sep5", "width": "240", "height": "34", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIfNu5IjlaguUKgopSwzjNZ9RuWjqVVOORiQ79oIowa37Rl2YO-q48G54UrRgMslmqZYMQDu_8xW2rzaJDPlGti2dOoVd4IzTfE0SK54YXMvGIgWzruhXA_vdFLTxR_6tSYKdr22Xj0u8/s1600-h/sep5%25255B4%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

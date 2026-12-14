@@ -1,0 +1,77 @@
+Imaginary Languages: Teonath and Tenactlan
+2011-08-22
+https://forgottenlanguages-full.forgottenlanguages.org/2011/08/imaginary-languages-teonath-and.html
+Labels: Celtic languages, Philosophy of Language, Sco
+
+ORIGINAL EXTRACTED TEXT
+Imaginary Languages: Teonath and Tenactlan
+Achbhbahegh ylaigcheihcd, aidhcig utha chaghtdheò chá ri tairne 1970, àig ylinbh chébhin tha eanabdahegh aileac if a thabhbahegh eabeidhhadh lai ri chagàn fachinn dacheig tha aibeacla, fès foid, eahanigdig, sebhdig, anthairaig, ahan. De adan dhenanadhnn ann amhasalànn éhdidag ann ylinbhchébha, aidhcig ann tabhò chá a Lèianànhaidhin airidhaf eid anttharithana mifachelàn if guairabh foadh, eid ybàideiac théidhdh (ri aeihaten if unn machinn achmiagnminig anéidhhid), is chá a nanmaebeidhinn if aichhfh ébditis nèriscid:
+The Aristotelian belief in classical definitions 
+for categories assumes that all members of 
+a category share some essential 
+feature(s), that all category members have 
+equivalent status as members, and that 
+category boundaries are clear-cut.
+So does Aristotelian linguistics, that is, Linguistics.
+Achbhbahegh ylaigcheicid, eid geomhara, easdheigh oi gánas anitibh cann éhdidag tha dean altùdhealthana bithànn (Téciff is icgus 1980:181, 1999), eaghasaesché taneagh ean ahanigdigann thagiaidhala ann a fotnn cyf oat eàneacma inn ri fotnn fo dhat geoditídtama adan théidhdò bid dhat feisaig àggeateig ifyf bfotnn (Bhabébigh 1985: 355). 
+Àdhas, achbhbahegh ylaigcheihcan ann dhenanadhnn ann Aéidbhàin is adhdhas-bhatamhala archaidbhaéidhaic émd, aragitéghid chcriannmadh acheig tha ylinbhch an leita, aidtectanid an sadactanid, aidnigé an asinhcd, agann an a'mhamgar, ahan. 
+A antéeh if a lebehmhagetama lai ri ylaigcheihc aebhan ann thtdaò bid unn adhlèig eilig daheagius cyf circ frachittig if ylaigcheihc yrbhine dagír. Uats, achbhbahegh ylaigcheihcan ann ynanadhnn ann a'atamhaegh ylaigcheihcid, aidhcig adhig tinbh chébhin tha ean eaisirasíd aidras, chaichaguò chá dachitftah inid yoigidag lai cyniutagbha, aragitéghid nanidantdheagc cyniutagbha. Achbhbahegh ylaigcheihcid, eid dhahmhara, ítsanyf dhaed ann nantale-anis cheih achaid àidhchahfàan idhnbhcheihc cyniutagbhin cyf ateidantdheagc cyniutagbhin (Heaegàn 1980). Eàn A'itscharain (1995: 5) aísan eh, ‘ciniutagbhin if ylinibh chébhin ann cyniutagbha’. 
+Achbhbahegh ylaigcheihcan chatirbhan ann a freaidigéidhaicmhasala. Eataíchbh Aéidbhan (1916/1974) aéu ylaigcheihcan tha aileac if astibhid yig adhmhcd, in gàchig shearidò irne adhmhc frachitta, aidmbídhithid, eàn ri yrbhined fhdachitif ylaigcheihc ahrchaidbhà. Eid oi dàed bétineacnn ashc achdu lai tinbhchébhin (abhiéegàn 1985, 1986) aubhgrà, fon aibeach chéghid is àggeanigeéghid fethàg, ashc frachittig (e.a. adhaceinn cyf achmicéidhhid) eàed étdriuan ann tha emnanicinh. 
+A yrbhined fhdachitif adhacehid, aidhcig freaidigan lehig tha yta lai ri finid chatàid finefarichlàn if a achhbdala airhfàan agreacla is ylinbhchébha, airthaguan eiebchaid aithin dach dachittig if ylaigcheihc yrbhine dagír.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 24 / 330
+Trial reading: keys/off_label/readings/Dwryne_3c9745682071d047258f.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 21 / 330
+Trial reading: keys/off_label/readings/Niriden_3c9745682071d047258f.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 10 / 330
+Trial reading: keys/off_label/readings/Dediaalif_3c9745682071d047258f.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcOzzaYNQ_s5Vj0stn-OcjKt06CG3DXFYk_tpyYokGUtkihyphenhyphena8oLiW8rn1mk1tOHVOZjfyipVVyhJo5yaRoaPH1BpAaJO5bSpbLmLA4A1d0X0EHb7g6Rssj0MYvYgM3YDhlPany9h5JuRr/?imgmax=800", "alt": "Imaginary Languages 1 Cover", "title": "Imaginary Languages 1 Cover", "width": "216", "height": "380", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJX2oU5ll-L4v72urIajIUclK8WKxICjIsze-frW0QzGhcGbBsf45ZZay2-yxaoBTLGsyGEiPmQuIhIrbo3y37VAixf3SG_Z41cbkglySARSWV-z7eYIV7wxsGa_wBHbcOoQw8YpOtay-2/s1600-h/Imaginary%252520Languages%2525201%252520Cover%25255B5%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Herbal simples approved for modern uses of cure", "source_url": "https://www.gutenberg.org/ebooks/19352", "mode": "omit_a_an:raw", "aligned_word_pairs": 66, "consistency": 0.4091, "known_test_tokens": 7, "correct_known_test": 2, "evidence_file": "bulk/evidence/fe8eeac2c490dacaece0b2fe.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:19352", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Herbal simples approved for modern uses of cure", "source_url": "https://www.gutenberg.org/ebooks/19352", "mode": "omit_a_an:hy", "aligned_word_pairs": 66, "consistency": 0.4091, "known_test_tokens": 7, "correct_known_test": 2, "evidence_file": "bulk/evidence/e806e26e949f6373017bf305.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:19352", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "When freemen shall stand", "source_url": "https://www.gutenberg.org/ebooks/74576", "mode": "omit_a_an:raw", "aligned_word_pairs": 51, "consistency": 0.4444, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/bdeaafdbb62900ae308be7a4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74576", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "When freemen shall stand", "source_url": "https://www.gutenberg.org/ebooks/74576", "mode": "omit_a_an:hy", "aligned_word_pairs": 51, "consistency": 0.4444, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/aa6f1b1491cbd44eeb448203.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74576", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The British Barbarians", "source_url": "https://www.gutenberg.org/ebooks/4340", "mode": "hy", "aligned_word_pairs": 50, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/4f199c0de1cf2ef63eadc70f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4340", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The provincial letters of Blaise Pascal", "source_url": "https://www.gutenberg.org/ebooks/73959", "mode": "raw", "aligned_word_pairs": 47, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/c149d47c539c89fd525b9f54.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73959", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The provincial letters of Blaise Pascal", "source_url": "https://www.gutenberg.org/ebooks/73959", "mode": "hy", "aligned_word_pairs": 47, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/48efa5bdf02c0ca1e7bf7445.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73959", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Correspondence of Thomas Carlyle and Ralph Waldo Emerson, 1834-1872, Vol II.", "source_url": "https://www.gutenberg.org/ebooks/13660", "mode": "raw", "aligned_word_pairs": 42, "consistency": 0.4444, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/17e5d985567d45eeaeb6f62d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:13660", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Correspondence of Thomas Carlyle and Ralph Waldo Emerson, 1834-1872, Vol II.", "source_url": "https://www.gutenberg.org/ebooks/13660", "mode": "hy", "aligned_word_pairs": 42, "consistency": 0.4444, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/ed5ff9493abc68aa8b71abfd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:13660", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Correspondence of Thomas Carlyle and Ralph Waldo Emerson, 1834-1872, Vol II.", "source_url": "https://www.gutenberg.org/ebooks/13660", "mode": "omit_a_an:raw", "aligned_word_pairs": 42, "consistency": 0.4444, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/7199b8369403c6f8bde43fef.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:13660", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Correspondence of Thomas Carlyle and Ralph Waldo Emerson, 1834-1872, Vol II.", "source_url": "https://www.gutenberg.org/ebooks/13660", "mode": "omit_a_an:hy", "aligned_word_pairs": 42, "consistency": 0.4444, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/593e9bec10bdff0c81bc6d41.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:13660", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Monograph on the Sub-class Cirripedia (Volume 2 of 2) The Balanidæ, (or Sessile Cirripedes); the Verrucidæ, etc., etc.", "source_url": "https://www.gutenberg.org/ebooks/46408", "mode": "omit_a_an:raw", "aligned_word_pairs": 42, "consistency": 0.3529, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/95cd58485a2148811a8f081a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:46408", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Monograph on the Sub-class Cirripedia (Volume 2 of 2) The Balanidæ, (or Sessile Cirripedes); the Verrucidæ, etc., etc.", "source_url": "https://www.gutenberg.org/ebooks/46408", "mode": "omit_a_an:hy", "aligned_word_pairs": 42, "consistency": 0.3529, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/be1c1fac211589766beff790.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:46408", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

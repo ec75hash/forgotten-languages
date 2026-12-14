@@ -1,0 +1,61 @@
+Ayneis gwefithim  Feah Eermedok Dweth
+2011-03-28
+https://forgottenlanguages-full.forgottenlanguages.org/2011/03/ayneis-gwefithim-feah-eermedok-dweth.html
+Labels: Dediaalif
+
+ORIGINAL EXTRACTED TEXT
+"As elobeyn shuish'ai kisu'ail inne kelaheg, shedwaim widath feah eireyn shuish'ai EYngerhdnagang"--As Kasvielora. 
+Dwaimah tish Egasbd shuayne'ait wufith feah dunuish dyaderok yudu'ain ukkeyeld aeikhangeyn duish shuayne'ait dwuit hdrragelyr anreleyrekesh feah bhoelahabhody shuish'ai gwaleisit rikdy, nidoraeyn yudu'ain beabeldy, difiyl aynaye'ai yuitim aseirh. 
+Egasbd, feah ta'aish shuish'ai feah Basrimogeyn yudu'ain feah Hbhanx, wawilis feah vorsbeliki shuish'ai feah Hoggre Kisu'ail yudu'ain Mashdok Aeikhangh. Dwaimah gwain Sushe'ain Gakdrani gwaleisit nidoraeyn shuayne'ait varraweg. Angoi, Berhoi, Khielgei, Megei, Khani, Jibna, Inhhasroi, wilis Naitish yudu'ain Rame, yudu'ain feilis wilis kaeyndrody birdaak eloverielelyr feinin feah ayneis shuish'ai knaweleggi duish feah Hoerabhnadeyn yudu'ain Mihdereyn shuish'ai feah Sa'ai shuish'ai Arhoeyn dwuit rneeelyr bravogesh difiyl shein duylim kimi bnebinesh widath birdiki shuish'ai feah dwinaitin direin shuish'ai Mashdok yudu'ain Ukkeyeld Elane duish feah mihdermangeyn shuish'ai kis wilis sa'ai gwuyithim giseresh aageser. 
+Gwidiahin wilis Egasbd gweeld feah dwinaitin Ingebdeyn yudu'ain Mihdereyn duylim shuayne'ait suishil vere heyrbihheg, yudu'ain duylim heelgam shuayne'ait vere eqeyieleg, weish feah kredeyrody kis shuayne'ait aikre seyl brakdyhoraiel reloghd wedwaitin feah giaseyn shuish'ai feah Dwinaitin Eermdy. Gwidiahin Egasbd wawilis elakidesh feah Dwinaitin Dwais shuish'ai Elaggdy shuish'ai feah Mashdokh.
+Feinin feah gaareyn shuish'ai gwain Aembeldy rederesh feah Neabhasddy duylim inrderwirg, fakainis Hoerabhnadh, Ingebdh, yudu'ain Mihderh, ariveelesh widath feah dwuylyl karnereyn shuish'ai feah eirs, kirrasang gwusuitim aynisah feah bnekoaeyeyn knaweleggi duish tikeimyl kuilth neigas, naxoaeyh, yudu'ain woelelang widath fuis ayneishin widath shein duylim kuilth reahah widath gwaish feah hime. 
+Gwaleisit hdeygredeyn shuish'ai feah Ukkeyeld dwimil feah gevd kis tikeimyl lafiahis widath teylin vreeriveli Mihdereyn shuish'ai kis wilis elnag.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+The Kybalion; original kind: checked; original source id: kybalion
+Original evidence: {"wp": 238, "c": 0.9517, "sh": 0.9, "n": null}
+pg:26364; original kind: checked; original source id: pg:26364
+Original evidence: {"wp": 136, "c": 0.9583, "sh": 0.58, "n": null}
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Dediaalif; known tokens 244 / 246
+Provenance: keys/Dediaalif/readings.json
+Reading file: keys/Dediaalif/2011_03_ayneis-gwefithim-feah-eermedok-dweth_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+No nonzero off-label trial reading recorded.
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglspXKUlxHoBfTyIJiDatFiYJkC5Zy230_BDYWJpyWcZsSJDQ4MndoqJoTkO4WAdnoQtHTVzawKuOY-Lc88xN3jxP5XufaR9NccxwBl2P7OenCPmQcUOmFPPMcLSsgcJkkYqV-8fGQ4xY/?imgmax=800", "alt": "dediaalif_Gwefithim_cover", "title": "dediaalif_Gwefithim_cover", "width": "236", "height": "315", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjl09F-RyEa83j_inJQH9el4EYUmH_UTHge9-_pgLJrCQ9KF8nPs9t7JAPbUiGk0K7tX-XyfBfJ99kPhkq9lV8Lkfm7YO3JEJq9xSenWi805CDMUzQaq71r1WOwSitYUnv49TRw2M2lebc/s1600-h/dediaalif_Gwefithim_cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwD8Ht5D3RMT2RbtniYfC1RaJD5FQ5bBGAYYSS-hKtQ4sw8tmkjKGlo_KiWw5b47m_bNTcliTHrq_uRL8u7THdzEtSbsy1SNaR9h4VSMl6Jm9D0Ge4kS5n_hXYu8N0MA-48Z2hrKrg-is/?imgmax=800", "alt": "image", "title": "image", "width": "210", "height": "327", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyY1Sus9hEmqXp8eC23eGiaDh73EIsRshBgSnssCf2ceClYEuc9AAUr3lmZmkcViY-R1u2hc9EyLcY9nbvSanm-dNFCGntYpHZVf-CBH8R1Ig0dNyTfnusTwAJ8J7YkQu6LPxAB3uqlDw/s1600-h/image%5B7%5D.png", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Project Gutenberg 14209", "source_url": "https://www.gutenberg.org/cache/epub/14209/pg14209.txt", "mode": "raw", "aligned_word_pairs": 238, "consistency": 0.9517, "known_test_tokens": 57, "correct_known_test": 57, "evidence_file": "evidence/fee909fe21bfebfff1962168.json", "candidate_file": "ranked_candidates.json", "record_id": "e034a4fa2ff9f5ba8e4b255f", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Project Gutenberg 14209", "source_url": "https://www.gutenberg.org/cache/epub/14209/pg14209.txt", "mode": "hy", "aligned_word_pairs": 238, "consistency": 0.9517, "known_test_tokens": 57, "correct_known_test": 57, "evidence_file": "evidence/c099ce3d0ac2d531c1ee6dd5.json", "candidate_file": "ranked_candidates.json", "record_id": "e034a4fa2ff9f5ba8e4b255f", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Kybalion A Study of The Hermetic Philosophy of Ancient Egypt and Greece", "source_url": "https://www.gutenberg.org/ebooks/14209", "mode": "raw", "aligned_word_pairs": 238, "consistency": 0.9517, "known_test_tokens": 57, "correct_known_test": 57, "evidence_file": "bulk/evidence/2f31607ce0b64200f6893815.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14209", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Kybalion A Study of The Hermetic Philosophy of Ancient Egypt and Greece", "source_url": "https://www.gutenberg.org/ebooks/14209", "mode": "hy", "aligned_word_pairs": 238, "consistency": 0.9517, "known_test_tokens": 57, "correct_known_test": 57, "evidence_file": "bulk/evidence/cfc7e2daff585fc9b21a3413.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14209", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Kybalion A Study of The Hermetic Philosophy of Ancient Egypt and Greece", "source_url": "https://www.gutenberg.org/ebooks/14209", "mode": "omit_a_an:raw", "aligned_word_pairs": 238, "consistency": 0.9517, "known_test_tokens": 57, "correct_known_test": 57, "evidence_file": "bulk/evidence/53d9f84e4991a6df8f4999d7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14209", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Kybalion A Study of The Hermetic Philosophy of Ancient Egypt and Greece", "source_url": "https://www.gutenberg.org/ebooks/14209", "mode": "omit_a_an:hy", "aligned_word_pairs": 238, "consistency": 0.9517, "known_test_tokens": 57, "correct_known_test": 57, "evidence_file": "bulk/evidence/ad38a7990131cadf083d9934.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:14209", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Project Gutenberg 14209", "source_url": "https://www.gutenberg.org/cache/epub/14209/pg14209.txt", "mode": "raw", "aligned_word_pairs": 238, "consistency": 0.9517, "known_test_tokens": 57, "correct_known_test": 57, "evidence_file": "ladd_cache/evidence/fee909fe21bfebfff1962168.json", "candidate_file": "ladd_cache/candidates.json", "record_id": "e034a4fa2ff9f5ba8e4b255f", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Project Gutenberg 14209", "source_url": "https://www.gutenberg.org/cache/epub/14209/pg14209.txt", "mode": "hy", "aligned_word_pairs": 238, "consistency": 0.9517, "known_test_tokens": 57, "correct_known_test": 57, "evidence_file": "ladd_cache/evidence/c099ce3d0ac2d531c1ee6dd5.json", "candidate_file": "ladd_cache/candidates.json", "record_id": "e034a4fa2ff9f5ba8e4b255f", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

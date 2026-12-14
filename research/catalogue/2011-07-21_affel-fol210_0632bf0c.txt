@@ -1,0 +1,75 @@
+Affel fol.210
+2011-07-21
+https://forgottenlanguages-full.forgottenlanguages.org/2011/07/affel-fol210.html
+Labels: Dediaalif
+
+ORIGINAL EXTRACTED TEXT
+
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Dediaalif; known tokens 0 / 0
+Provenance: keys/Dediaalif/readings.json
+Reading file: keys/Dediaalif/2011_07_affel-fol210_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+No nonzero off-label trial reading recorded.
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "post_url": "https://forgottenlanguages-full.forgottenlanguages.org/2011/07/affel-fol210.html",
+      "date": "2011-07-21",
+      "title": "Affel fol.210",
+      "asset": {
+        "tag": "img",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpf6j1LoaNkNkVRGHqB5k-AeXs3aC8Ybx0TxTxkKeGP56B-0iMd2Pajy2W1tdpSyVLmzNdVHbcZEAtlEwoD1rD4baDTjL0rweCQg9sXeHV-Q1DpOeXhlN4OwqPpgKzRNG6gLAgn_0ewoU/?imgmax=800",
+        "alt": "Affel's Notebook Folio 210 Text",
+        "title": "Affel's Notebook Folio 210 Text",
+        "width": "404",
+        "height": "571",
+        "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkjPhKjzJA7lmRm1wQMVgCvxW0bHnDCQ31eJ_19aCf_SJvfKOTT0vdx62rxt-XcBz71JbGlFnCB2ruTiokGn6-UiisgoslTZSE70_YKHawOUzfVVSlXjhvInfA6M297YvfEwnYjc7QUFM/s1600-h/Affel%252527s%252520Notebook%252520Folio%252520210%252520Text%25255B4%25255D.jpg",
+        "srcset": null
+      },
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkjPhKjzJA7lmRm1wQMVgCvxW0bHnDCQ31eJ_19aCf_SJvfKOTT0vdx62rxt-XcBz71JbGlFnCB2ruTiokGn6-UiisgoslTZSE70_YKHawOUzfVVSlXjhvInfA6M297YvfEwnYjc7QUFM/s1600/Affel%252527s%252520Notebook%252520Folio%252520210%252520Text%25255B4%25255D.jpg",
+      "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkjPhKjzJA7lmRm1wQMVgCvxW0bHnDCQ31eJ_19aCf_SJvfKOTT0vdx62rxt-XcBz71JbGlFnCB2ruTiokGn6-UiisgoslTZSE70_YKHawOUzfVVSlXjhvInfA6M297YvfEwnYjc7QUFM/s1600/Affel%252527s%252520Notebook%252520Folio%252520210%252520Text%25255B4%25255D.jpg",
+      "http_status": 200,
+      "image_file": "image_gaps/2011-07-21_0680_00.jpg",
+      "sha256": "3b51106f3433988d2f29d202e59ae61ed3ce9e617bf5caf3ea53efe0bbf74cc2",
+      "bytes": 74409,
+      "mime": "image/jpeg",
+      "ocr_file": "image_gaps/2011-07-21_0680_00.txt",
+      "ocr_status": 0,
+      "ocr_text": "",
+      "ocr_stderr": "",
+      "status": "downloaded; OCR attempted",
+      "ocr_manifest": "image_gaps/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": true,
+  "image_assets_without_text_fingerprints": true,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpf6j1LoaNkNkVRGHqB5k-AeXs3aC8Ybx0TxTxkKeGP56B-0iMd2Pajy2W1tdpSyVLmzNdVHbcZEAtlEwoD1rD4baDTjL0rweCQg9sXeHV-Q1DpOeXhlN4OwqPpgKzRNG6gLAgn_0ewoU/?imgmax=800", "alt": "Affel's Notebook Folio 210 Text", "title": "Affel's Notebook Folio 210 Text", "width": "404", "height": "571", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkjPhKjzJA7lmRm1wQMVgCvxW0bHnDCQ31eJ_19aCf_SJvfKOTT0vdx62rxt-XcBz71JbGlFnCB2ruTiokGn6-UiisgoslTZSE70_YKHawOUzfVVSlXjhvInfA6M297YvfEwnYjc7QUFM/s1600-h/Affel%252527s%252520Notebook%252520Folio%252520210%252520Text%25255B4%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Image transcription remains unresolved; no ordinary body text was extracted from the archived HTML.
+No nonzero partial-key reading is currently recorded for the extracted text.

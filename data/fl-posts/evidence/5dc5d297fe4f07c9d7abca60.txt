@@ -1,0 +1,262 @@
+FORGOTTEN LANGUAGES: FIRST ARCHIVE-WIDE DECODE BATCH
+9 November 2026
+
+The most revealing result is a pair of attribution changes in Synthetic Lethals:
+Cyc becomes LyAv, and DARPA becomes SV17q. These occur inside long passages
+copied from a real academic chapter. The surrounding sentences retain their
+original order and subject matter, including the description of Big Mechanism.
+
+This batch identifies the English sources behind 94 hidden prose paragraphs in
+seven posts, comprising 6,840 encoded word tokens. Five posts have sources
+identified for all their hidden prose paragraphs. Two are partly recovered.
+This is source-guided recovery, not a claim that every encoded word has an
+independently established dictionary entry.
+
+REVIEWED CONTENT
+
+1. Uamaynane: Disembodied Cognition (September 2021)
+   13 of 13 hidden prose paragraphs; 1,306 encoded word tokens.
+
+   The source is chapter VIII, Temptation, of A Wanderer in the Spirit Lands
+   by Franchezzo / A. Farnese (1896). All 13 paragraphs follow the chapter in
+   order, from its opening to its final paragraph.
+
+   The narrator is a dead man who encounters someone he hated in life. He
+   considers revenge; dark spirits offer help. His beloved calls him away,
+   pleads with him, and persuades him to abandon the plan. Her love and his
+   promise subsequently protect him from the spirits.
+
+   This explains the ordinary narrative beneath the cognition title. The
+   bibliography lists cognition and disembodiment literature; Farnese is not
+   named there.
+
+   FL: https://forgottenlanguages-full.forgottenlanguages.org/2021/09/uamaynane-disembodied-cognition.html
+   Source: https://sacred-texts.com/book/a-wanderer-in-the-spirit-lands/chapter-viii-temptation
+
+2. COVID-19 and Human Organ Trafficking (January 2022)
+   10 of 10 hidden prose paragraphs; 642 encoded word tokens.
+
+   The source is the opening of lesson ten in R. Swinburne Clymer's
+   Christisis: Higher Soul Culture (1911), printed pages 157–159. The
+   paragraphs run consecutively through the lesson.
+
+   Their subject is spiritual development: cultivating the soul, the
+   relationship between body and mind, suffering as instruction, and
+   resurrection into spiritual life. The passage presents the world as a
+   school for souls. It contains no COVID organ-trafficking report.
+
+   The organ-trafficking claims occur in separate, visible English passages
+   inserted between the encoded paragraphs. Clymer is not named in the
+   bibliography. Recovering this source does not verify those English claims.
+
+   FL: https://forgottenlanguages-full.forgottenlanguages.org/2022/01/covid-19-and-human-organ-trafficking.html
+   Source: https://iapsop.com/ssoc/1911__clymer___christisis.pdf
+
+3. Civilizations-on-a-Chip: Global Situational Mediocrity (December 2021)
+   18 of 18 hidden prose paragraphs; 1,214 encoded word tokens.
+
+   The source is Victoria S. Harrison's The pragmatics of defining religion
+   in a multi-cultural world (2006). FL selects passages, with omissions,
+   while preserving their order.
+
+   The text considers competing definitions of religion, distinguishes
+   religious explanations from naturalistic explanations, and discusses
+   whether a concept needs clear boundaries to be useful. These are ordinary
+   philosophy-of-religion arguments. The city surveillance system is introduced
+   in the intervening English passages.
+
+   FL's bibliography names Eric Schwitzgebel's work, not Harrison's paper.
+
+   FL: https://forgottenlanguages-full.forgottenlanguages.org/2021/12/civilizations-on-chip-global.html
+   Source: https://eprints.gla.ac.uk/3852/1/harrisonfulltext.pdf
+   DOI: https://doi.org/10.1007/s11153-006-6961-z
+
+4. Biomolecular Messaging (May 2019)
+   13 of 13 hidden prose paragraphs; 745 encoded word tokens.
+
+   The source is Samuel Arbesman's Nautilus article, If You Were a Secret
+   Message, Where in the Human Genome Would You Hide? (1 April 2015).
+   The encoded text follows the latter portion of that article, with edits
+   and cuts, rather than reproducing the entire article.
+
+   The author asks what could preserve an alien message inside DNA. Ordinary
+   mutations and deletion make persistence difficult; biologically important,
+   highly conserved sequences might be better carriers. He describes an
+   exploratory visual search that found nothing obvious and discusses both
+   possible further work and the human tendency to perceive patterns.
+
+   At the point where Arbesman describes the researchers who studied a bacterial
+   virus, FL writes:
+
+       Da nuik kealir SV06n nāsid huwyden ...
+
+   The known words give: The [nuik] of SV06n who looked ... . The extra noun
+   likely means team or group, but that individual word is not independently
+   established here. What is directly visible is the insertion of SV06n into
+   a passage about real researchers. This is an attribution alteration, not
+   simply a different alphabet.
+
+   The article also removes some autobiographical context and changes a first-
+   person statement into a statement about they. Arbesman and Nautilus are
+   absent from FL's bibliography for this post.
+
+   FL: https://forgottenlanguages-full.forgottenlanguages.org/2019/05/biomolecular-messaging-pelagibacter.html
+   Source: https://nautil.us/if-you-were-a-secret-message-where-in-the-human-genome-would-you-hide-235367
+
+5. Synthetic Lethals (January 2023)
+   21 of 21 hidden prose paragraphs; 1,566 encoded word tokens.
+
+   Two chapters of the same edited volume supply the hidden prose:
+
+   - Jordi Vallverdú, The Emotional Nature of Post-Cognitive Singularities
+     (2017), chapter 11: the first 16 paragraphs.
+   - Juan M. Durán, Computer simulations as a technological singularity in the
+     empirical sciences (2017), chapter 9: four further substantial paragraphs
+     and the final nine-word question.
+
+   Vallverdú discusses possible future intelligences as physical, living
+   systems: their bodies, needs, cognition, and emotions. Durán discusses when
+   computer simulations can be reliable producers of scientific knowledge.
+   FL selects and rearranges Vallverdú's passages, then uses a consecutive
+   portion of Durán's introduction.
+
+   The consequential substitutions occur in Vallverdú's discussion of AI:
+
+       Original project:      Cyc
+       Name in FL's text:     LyAv
+
+       Original institution:  USA's DARPA
+       Name in FL's text:     SV17q
+
+   The adjacent paragraph repeats the description of DARPA's Big Mechanism
+   program but attributes it to SV17q. The identifying names are present in
+   the original archived HTML; they are not guesses produced by the aligner.
+   Neither donor chapter is listed in FL's bibliography.
+
+   The English quotations insert the extraterrestrial object DP-2147 and
+   operational claims about contact. The hidden paragraphs' recoverable
+   sources are the academic discussions described above.
+
+   The short closing question corresponds to Durán's immediately following
+   sentence. It was initially excluded by the scanner's minimum paragraph
+   length. The reviewed artifact records a manual correction of its automatic
+   word alignment. This contextual recovery is explicitly distinguished from
+   an independent nine-word dictionary translation.
+
+   FL: https://forgottenlanguages-full.forgottenlanguages.org/2023/01/synthetic-lethals-on-meta-bodies-meta.html
+   Vallverdú: https://doi.org/10.1007/978-3-662-54033-6_11
+   Durán: https://doi.org/10.1007/978-3-662-54033-6_9
+
+6. Towards a neo-biological civilization? (August 2022)
+   First 10 of 16 hidden prose paragraphs; 823 encoded word tokens recovered.
+
+   These paragraphs follow Shoshana Zuboff's The Road to Digital Serfdom?
+   The Visible Hand of Surveillance Capitalism (ProMarket, 22 February 2019),
+   an excerpt from The Age of Surveillance Capitalism. The subject is the
+   asymmetry of knowledge and power between surveillance companies and the
+   people they observe. Zuboff's book is cited in FL's bibliography.
+
+   The remaining six hidden prose paragraphs have not been matched against
+   this short excerpt. This post is partly recovered, not fully translated.
+
+   FL: https://forgottenlanguages-full.forgottenlanguages.org/2022/08/towards-neo-biological-civilization.html
+   Source: https://www.promarket.org/2019/02/22/road-to-digital-serfdom-surveillance-capitalism-visible-hand/
+
+7. Natural Non-Biological Cognitive Systems (December 2020)
+   First 9 of 17 hidden prose paragraphs; 544 encoded word tokens recovered.
+
+   These paragraphs follow the conclusion of Predrag Slijepcevic's Natural
+   Intelligence and Anthropic Reasoning (2020). The argument expands cognition
+   beyond humans and discusses bacterial information processing, natural
+   intelligence, and anthropocentric assumptions in SETI. FL replaces planet
+   Earth with Sol-3 in one passage. The source is in FL's bibliography.
+
+   Eight later hidden prose paragraphs remain unmatched. They include
+   endosymbiosis-related terminology. Several related papers were tested
+   without a convincing alignment; those failed tests are not translations.
+
+   FL: https://forgottenlanguages-full.forgottenlanguages.org/2020/12/natural-non-biological-cognitive.html
+   Source: https://arxiv.org/abs/2001.01109
+   Published version: https://doi.org/10.1007/s12304-020-09388-7
+
+WHY THE WHOLE ARCHIVE HELPED
+
+The entry point was repeated-word structure. A sentence such as a b c a d b
+has the same structure after every word is replaced with a new word. The scan
+examined 75,430 sufficiently long, repetitive sentence candidates in the corpus
+and found English/encoded parallels between different posts. Their matching
+word positions supplied small decoding keys.
+
+One such parallel connected the COVID post to a readable English quotation in
+another FL post. Another connected Disembodied Cognition to an English Farnese
+quotation. These were then checked against the external books, yielding long,
+consistent passages rather than isolated sentence-shape matches.
+
+The method also found encoded/encoded parallels. Those are useful bridges for
+transferring a key from one language to another. The complete archive therefore
+acts as a collection of partial bilingual texts.
+
+CHECKS AND LIMITS
+
+- The seven selected posts were extracted again from the raw HTML archive.
+  Their fetch metadata, HTML hashes, and preserved records are under
+  raw_archive_evidence/ and raw_archive_evidence_manifest.json.
+
+- The reviewed source assignments cover whole runs of paragraphs, not just
+  similar topics or common vocabulary. Uamaynane and COVID are especially
+  clear: their paragraphs progress consecutively through their respective
+  books. Other posts contain cuts, rearrangements, and attribution changes.
+
+- A cross-paragraph consistency check learns each word's meaning only from
+  other paragraphs and compares that prediction to its aligned English word.
+  Agreement is approximately 98% on testable positions. This checks the
+  consistency of the proposed codebooks after source alignment; it is not a
+  blind test on an unseen source. Full counts are in reviewed_validation.json.
+
+- The source-guided glosses preserve unresolved words in brackets and keep
+  identifiers such as SV17q and LyAv literal. Ordinary lexical mismatches can
+  also reflect OCR problems, inflection, paraphrase, and edits. Every word
+  should not be described as copied exactly.
+
+- Clymer's scan has OCR ordering and spelling errors. Repairs to the analysis
+  text are logged in sources/ocr_repairs.json. The unmodified downloaded PDF
+  and original extracted text remain available.
+
+- An automated expansion produced source-alignment candidates for 61 posts,
+  totaling roughly 52,000 encoded words in high-scoring paragraphs. This count
+  includes some of the reviewed posts and the previously solved Thought Signals
+  post. Those candidates are retained under batch/ and labeled automated_candidate;
+  they are not 61 independently reviewed complete translations.
+
+- Chantilly's hidden text, DP-2147 as a Schelling Point, and the later Cassini
+  pictures remain outside the reviewed recoveries in this report.
+
+WHAT THIS CHANGES
+
+The recovered posts show several ways FL is assembled. Some hidden passages
+re-encode a source that the post cites. Others use an uncited source. Some
+put an unrelated narrative beneath a technical title. In at least two of the
+newly reviewed posts, the encoded passages assign real research to FL names.
+
+This provides a concrete account of the transmitted prose at these sites:
+published philosophy, spiritualist narrative, and science writing, sometimes
+edited to place FL's organisations inside it. The edits and the original
+English insertions are now separable from the borrowed text.
+
+RESEARCH FILES
+
+FINDINGS.txt                  This account of the reviewed results.
+READINGS.txt                  Paragraph-by-paragraph FL and source-guided glosses.
+reviewed_cases.json           Selected passages, source positions, alignments,
+                              and the explicitly curated closing question.
+reviewed_validation.json      Cross-paragraph lexical consistency counts.
+source_provenance.json        Source URLs, analysis files, and hashes.
+raw_archive_evidence/         Original archived records for the seven posts.
+batch/summary.json            Automated expansion, separate from reviewed results.
+cross_language_pattern_pairs.json
+                              Candidate English/encoded and encoded/encoded bridges.
+known_source_pattern_hits.json
+                              Exact repeated-word-pattern matches to source texts.
+
+All generated files are under output/fl_archive_decode_20261109/. The raw
+archive and the earlier Claude research directories were left intact.

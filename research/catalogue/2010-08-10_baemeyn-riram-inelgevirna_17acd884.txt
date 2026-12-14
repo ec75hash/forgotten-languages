@@ -1,0 +1,65 @@
+Baemeyn riram Inelgevirna
+2010-08-10
+https://forgottenlanguages-full.forgottenlanguages.org/2010/08/baemeyn-riram-inelgevirna.html
+Labels: Eddag, Lingua Ignota, Tenga Bithnua
+
+ORIGINAL EXTRACTED TEXT
+Baemeyn riram Inelgevirna
+Son ta graih mie ayn, 
+Agh ta foast graih sie. 
+Keayrt hug mee graih da ben aeg, 
+As ve’h graih rouyr vie. 
+Kys ta ny guillyn aegey 
+Hurranse liorish mraane!
+Edasmaelagokiel gerovidoraeyn nas anderbnedidoraeyn anvaelvang Eevnew, Gneek, nas Elidan inne in drokang bekeyeloirodyr ys Sloverna-Elidan wroder.
+Ne rinereyred ukkeyrnenki ys ne reydydora, Quomodo dicitur in tribus Unguis sacris, areyn in weelel-dydiveloees kirikderodok ys ne Arros vovelokiel eloderideyne ys n'eirelyr megoeviel beroag. Ard slervdy ineyn n'andrageykdora a'ne boelaelagokiel anderbnedidora ys Slkrobdeyne an Eevnew, Gneek, nas Elidan. Weene soeyn reydydora ys ne snei elnageyigdy areyn rioes an in Voveli kammrediryr ys eynknaws urogan, rai kna kerdianelyr krakeleygi a' n'anreleyreki ys ne Arros arigodora.
+Ne Uels Arros negirges ddei snei elnageyigdy nad raelyr ineyn n'elnageyigdy ys yaelirsob, veyd an in geeber, masdokiel wiyr ineyn arneeyn elangeyii slikrie, sliknes angeeg, vekieyi ddeyr weri embelaases an ne sleybrikrobdora ys ne kraeyn ys Krod a' sabneeyn a' ne warels Sloeyn kangsob: "Erat autem scriptum: Iesus Nazarenus, Rex Iudaeorum.... Et erat scriptum hebraice, graece, et latine" (Js 19:19).
+An ddeor negirs rar ne sliknes kirikder ys ddei snei elnageyigdy, ne Arros vovelokiel kammredidareyn neeymes in vreeriveli bidrodok arigodora neikang ineyn rir vikk ineyn Sloeliryr ys Baodoereyn (ki. 315-67), za veryr dybekoielelyr kammreges Eevnew, Gneek, nas Elidan, ne elnageyigdy sraeyg zok ne masderyr ys Gageyn woelel, ne anaeynkemred ys Sloeyn kanggam, nas ne sleybrikrobdora ys ne kraeyn weri arnamoddes a' ne warelg. Ne slimi arigodora areyn kradaneyes nas geveelabes vyr Ineygeydane, za negirges ddei elnageyigdy ineyn slasmvaelok nebne-redidoraeyn ys snei gneid slodarokiel neielodody:
+Quomodo vocantur quattuor partes mundi in tribus linguis? Mestra vel Zarain ebrea, Anathole in greca, Oriens in latina. Emoreus in ebrea vel Negeb, Messembria in greca, Meridies in latina. Araba in hebrea, Dissis in greca, Occidens in latina. Sapum in hebrea, Arcam in greca, Aquilo in latina.
+Eevnew areyn in slasmvael ys ne Eliw ys ne Jew, Gneek ys ne Wogam ys ne Gredoeldy, nas Elidan ys ne Embone ys ne Ramna. Ne Arros weri weelel inkreyiandes wog vag Sloeliraseyn dydomidi ys ne raeli ys Evnew, Gneek, nas Elidan an ne slodaryr ys slielvidora nas Ineygeydaneyn krakebdora ys ddei elnageyigdy ineyn slasmvaeleyn ys warels slodaras.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 60 / 364
+Trial reading: keys/off_label/readings/Dediaalif_17acd88465565305401f.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 62 / 364
+Trial reading: keys/off_label/readings/Niriden_17acd88465565305401f.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 27 / 364
+Trial reading: keys/off_label/readings/Dwryne_17acd88465565305401f.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBHYsQn03EJkR0Pxr_Isq1qRbEo9aMtGwtNBW6GRjFArsuvrBmEQfE8nl5FSQGdMDI18ll5UFfJtlDC6dm2E9ZRZDsConRs9va08HOeTTysROu3fVp-T_C7gKbhg48_LbnkapaHhQW9Rs/?imgmax=800", "alt": "baemeyn_poemsfromaldebaran_cover", "title": "baemeyn_poemsfromaldebaran_cover", "width": "240", "height": "316", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Friends and Helpers", "source_url": "https://www.gutenberg.org/ebooks/5730", "mode": "of", "aligned_word_pairs": 63, "consistency": 0.3889, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/8fe3c471cda6c90c9b622db9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5730", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Lord Peter views the body", "source_url": "https://www.gutenberg.org/ebooks/73295", "mode": "omit_a_an:hy", "aligned_word_pairs": 52, "consistency": 0.6667, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/56f4706e02c1d9f5dc918a0a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73295", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

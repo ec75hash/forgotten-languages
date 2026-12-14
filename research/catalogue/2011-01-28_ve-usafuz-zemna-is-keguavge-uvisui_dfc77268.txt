@@ -1,0 +1,57 @@
+Ve Usafuz Zemna is Keguavge Uvisui: Sdadusysk, Jilkesakil edd Avezuvurin
+2011-01-28
+https://forgottenlanguages-full.forgottenlanguages.org/2011/01/ve-usafuz-zemna-is-keguavge-uvisui.html
+Labels: Illyria, Nashta
+
+ORIGINAL EXTRACTED TEXT
+Ve Usafuz Zemna is Keguavge Uvisui: Sdadusysk, Jilkesakil edd Avezuvurin 
+Ta eff ve şijsa vekel eff knave zabanscia elřed sem ve afočask nir ve ğufelysd naskusia ve vere eff ve "mugan ğanmeli" (vyusafuz zemna). 
+Za ğdag ab is ve asćuerd ařimğifol eff knave zabanreuan, čuk il is ve veğnae-scibysk kasisji, i neasak sam dan ve şgea veyska kaikil ibêd ve vyudia eff ve vizečag, sa is ve vuzznakyskel, zeča nea mil dan ve ğamgea veyska nilksuvil dasrezr il vyusafuz, sa is ve kuvgesysk semnanal edd jiusdzia zeča neaml. Fud zasid tug ab kena nir čya vere i zemna zil nilyţezia "vyusafuz"? Is şnaia eff vere elřed ve zemna ve isčelin čumğzia nilksuvig il vyusafuz ("fanmeli", "vizzi" sa "gescsugi") fud ve kakufysk nilyţe redsubuell eff dal vyudia sca ted keskainek, foivdag ve aninil nir jitjuan dae as umiga (ikjisgdag nir ve tyskdum vere vyudia ve is ve şdag/aia eff ve vieznis). 
+Vsêgêd ve zabanreuan eff ve nanaig, evačas, za gele ğdag rečasge nidiufog nilksuğvurst eff ve nilyţe ğareuanel eff ve vyusafuz zemna. 
+Ta eff ve viz ktevin ařimğfo ve ğêtag is ve ğêselysd-naskusia Zubse ni fusca imsa. Is dves žak, ve kasisikell eff "Gynn Imsa" zved ve redsubuell eff ve vyusafuz zemna: tabdal sgez tsa čsad; zazz-ğeseğsavurtek; zab i čmgez daig; feztag asius; zabêd datti; tag, ug, aid dag edd reğscresj aiabsevl; tscsev kedakl; fug, nisemdaysd, jižafuz edd fysugs aier, ted niağ; tag edd zugs aiazildal; čmgez ascl; tag takk; žiugs tere; čmgez, ačat, časisğ edd zaba eladi, čzugşia iğscd; ang guml; tscsev ang zuğl; čmgez şêdi; zaba, asiusfoll edd kfosc ğina; čmgez čêznisl; čfostan scamel; čimgez fanizel; şeved scamğabl; čimgez fogel; tag vosle; "vugve" uğl, edd čmgez edd aid dag ğad (Suuz 431-435). 
+Dves ve ta eff ve vizktevin nilksuğvurst eff ğamdada vyudia is keguavge Knave zabanreuan edd ve nilliga ačain iğğascesj is nubzysk igčassarekesk nilugtesj nir scajiusiga anigdag is čubvya kscl is Şigsug is 2003.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 45 / 316
+Trial reading: keys/off_label/readings/Dediaalif_dfc77268934f19a8c0d1.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 29 / 316
+Trial reading: keys/off_label/readings/Niriden_dfc77268934f19a8c0d1.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 8 / 316
+Trial reading: keys/off_label/readings/Dwryne_dfc77268934f19a8c0d1.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAaIe6hZaM0lIHCDQwBRklARaIlt1FmrlSnHzOPZe_xr-whewaFJlsdEz-Mo6doCKuklSBSGT7SG4Xxxp3NrDpAzo3y8AX5WqRKVw_1LyPJGzT-_OxwfJGiruQ8WJLjCFblIBam0i0EdI/?imgmax=800", "alt": "usafaz-zemna_cover", "title": "usafaz-zemna_cover", "width": "222", "height": "293", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,72 @@
+Keeldok Elnageyigdy nas Keeldok Regeloee
+2010-08-20
+https://forgottenlanguages-full.forgottenlanguages.org/2010/08/keeldok-elnageyigdy-nas-keeldok-regeloee.html
+Labels: Cryptolect, Eddag, Old English
+
+ORIGINAL EXTRACTED TEXT
+Keeldok Elnageyigdy nas Keeldok Regeloee 
+Rai ys ne ysdre nades kirikderodok reideyneeyn ys ne Keeldok elnageyigdy areyn ne invreki ys in slangeyelir verviel rarm wog ne menaang ‘da slive’. Ne brankobiel wiyr ys sbnesang basdyora areyn sraeyg berobridok kradreykdoraeyn wog bnebaodora (eyk ineyn Arros ing, Slkaddos Gieelok inog ‘id’; Weels gna, Vnedra gnad ‘id, wos’) nas inirabroidi rarmeyn ys ne sleyvdnadovi verv. Brraamaniel bnebaodora, naaser godankdovi reideyne ys ne Keeldok elnageyigdy, kraod ys in bnebaodora nas in sleyrroes brraaeyn, ur riser in brraamaniel berraiel regang. Soeyn kradreykdora mias vi naielaszes ineyn na andnaki ys kidegaryr reyora: A close study of Celtic grammars reveals that the conjugation of the preposition is very similar to that of the verb and has been influenced by verbal forms.
+Sey, ne ARros nas Weels ereyovielred ys Regelos ‘O slivi mraeas’ inne Aá inorgeis ingim ur Mii inrona gre ar, nebekdoveelas, vag eloderielelyr menaang ‘oeyn mraeyr ind-me/wos-me’. Soeyn nadi gokeysdy brraamaniel basdyovi kradreykdoraeyn an Keeldok elnageyigdy (nas slami kambiriveli simbeldy riram Keeldok Regeloee) nas bravogdy slami vikkgraeyns anrarmidora ra brraamaniel bnebaodoraeyn nas kammredeyn ra slodarokiel geveelabmredeyn ys ddee rarm. Ard inela gokeysdy slami aermanaelagokiel arseydy anvaelves an eliveelelang ne kradreykdora an reydydora:
+gan: gen i, gen ti, ganddo fe, ganddi hi, ganddon ni, gennych chi, ganddyn nhw; 
+ar: arna i, arnat ti, arno fe, arni hi, arnon ni, arnoch chi, arnyn nhw.
+Soeyn areyn raelyr in bneelomaniryr deygyr wog magdyd inmvodora; ard slaeleelyr nevoeweyn neelevnad eloderideyne nas aikdy anda inkkaeynd gidi bnegamannadelyr riram slodarokiel, gdykrobdove nas begigagokiel grimmireyn nas gokdorairody. Reyrser neeirk waeyels nereyone kraeyeldang gidi riram inirabroidi elnageyigi karbari nas bravogang in ddeanedokiel sbelnaidaryr inkkaeynd ys ddei kradreykdora (as noted by Brown (1992: 131) the compound form ‘there is to me’ is treated as “though it were a transitive verb with the meaning ‘have’”).
+Ne kradreykdora gokeyses an soeyn biber kraodeyn ys in bnebaodora nas in berraiel brraaeys (ar berraiel regang). Ard areyn ysdre nerernes a' ineyn na ‘anrelekdes bnebaodora’ ur ‘krajeygides bnebaodora,’ ‘brraamaniel bnebaodora,’ ‘bnebaodoraiel brraaeyn,’ nas ‘eyrroes brraaeyn’. Elewoeyn nas Begerre (1974) an ddeor kambiridove Keeldok grimmir, nas Evnaeyn (1964) an sloeyn grimmir ys Moggeli Weels, nerer a' soeyn kradreykdora ineyn ‘krajeygides bnebaodora,’ zoeli Marro-Jrady (1913) an slo slodarokiel kambiridovi grimmir ys Weels wroddy invaeyd ‘anrelekdes bnebaodora’.
+Seyrneasre’eyn (1946) grimmir ys Uels Arros eydy ne nadoraeyn ‘eyrroes brraaeyn’ nas ‘krajeygides bnebaodora,’ weeneieyn MkKrai (2005) an sloeyn Uels Arros grimmir nerereyn a' ddei kamvanidoraeyn ineyn vag ‘bnebaodoraiel brraaeyn’ nas ‘krajeygideg bnebaodora’. 
+Kradembariryr Weels grimmireyn eyeyielelyr eyi n'aermeyn ‘krajeygideg bnebaodora’ anderknageivelyr wog ‘anrelekdes bnebaodora,’ weeneieyn kradembariras Arros grimmireyn (ankeleygang slnagvaakeyn nas kaeyri vaak) an mad kidy eye ne rarm ‘bnebaodoraiel brraaeyn’.
+Bammesberger, A., 1983, A Handbook of Irish. An Outline of Modern Irish Grammar, Heidelberg: Winter.
+Broderick, G., 1999, Language Death in the Isle of Man, Tübingen: Niemeyer.
+Dinneen, P.S., 1979 (1927), Foclóir Gaedhilge agus Béarla: An Irish-English Dictionary, Dublin: Educational Company of Ireland.
+Evans, D.S., 1994 (1964), A Grammar of Middle Welsh, Dublin: Dublin Institute for Advanced Studies.
+Filppula, M., 1999, The Grammar of Irish English. Language in Hibernian Style, London & New York: Routledge.
+Kneen, J.J., 1931, Grammar of the Manx Language, Oxford: Oxford University Press.
+Ó Corráin, A., 1997 a, “Spatial Perception and the Development of Grammatical Structures in Irish,” in: Josephson, F., ed., 89-101.
+Ó Muirithe, D., 1996, A Dictionary of Anglo-Irish. Words and Phrases from Gaelic in the English of Ireland, Dublin: Four Courts Press.
+Strachan, J., 1909, An Introduction to Early Welsh, Manchester: University Press.
+Tristram, H.L.C., ed., 1997, The Celtic Englishes, Heidelberg: Winter.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 76 / 492
+Trial reading: keys/off_label/readings/Dediaalif_0ebfc0946c8a799d354f.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 61 / 492
+Trial reading: keys/off_label/readings/Niriden_0ebfc0946c8a799d354f.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 22 / 492
+Trial reading: keys/off_label/readings/Dwryne_0ebfc0946c8a799d354f.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3cHUqkAD9huFWfA3Ytw3ivl9aj-jWoG5Mxg8LRIcR1l230KitCPf8mwoRS8JrN7WG2uhz0ZegdpvY6xxFmF3_AV9ocjxYdGHX4uyY3_ENPtXUcKZu-lLXJT-87dP7efe53AEtV0ozK77S/?imgmax=800", "alt": "keeldokregeloee_cover", "title": "keeldokregeloee_cover", "width": "228", "height": "309", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcvpu6LZbDF0t91J3YTAf6V29eS_HtypAIpVBDAl94JUe3qvKkfKOfJQWnZvKhCl0lED3Fq6cjH9fKHfoT8ckz8ZdQShD1F70zz_2H4ZU1EBDxtuwc_MTAZJeWrlGpNWXL8e4K13KWarI/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "A Strange Story — Volume 08", "source_url": "https://www.gutenberg.org/ebooks/7699", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.3077, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/eaf4d5f781704dd7f6f51ec2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7699", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Strange Story — Volume 08", "source_url": "https://www.gutenberg.org/ebooks/7699", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.3077, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/3a392bcf3c480ba036ea0d3c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7699", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

@@ -1,0 +1,65 @@
+Kebyd Inviki vyr ne Rioryr Roggeldy
+2010-08-03
+https://forgottenlanguages-full.forgottenlanguages.org/2010/08/kebyd-inviki-vyr-ne-rioryr-roggeldy.html
+Labels: Eddag
+
+ORIGINAL EXTRACTED TEXT
+Kebd Inviki vyr ne Rioryr Roggeldy
+As riorody ind Vielelikiani veri veryr mokoevaey. Ddeyr gos nad evre nebekd uels inge, nas suoay a' beliyr sleyk invamaniveli brnakeyn ra rai ys n'velgdyd mre ra ne rirm, sid na vrager id vieyn kras. Asaey kyna jeyd rynakyr ne baar uels mena gaang aones a'ves inrder in slirs gias’eyn vark, nas ddes a' vi sleyggreelyr invake, zoeli jeyd gazang ysr, veyyr ne slarroveli slaeyns ys kryrak, kryrak, rar ne riorody veri beyddang ne drangeyn ys ddeor roggeldy an urger.
+Rai nogd, veaneg gimeb, ne drangeyn veri vari sna eyeyiel; sla vieyn ddeor kryrak, kryrak, Baar uels mna! Na sleleeb ingian rar slom aa-nogd. In vrogd saeygd dreykk slom; daeyels id sleymaeyr ddem. Baael uels reelelav, inelsaeyg sloeyn elomveyn veri dorga vog reeeymidok, id slavveldy ueyd ys veg, ree-elang veryr kaelg, veganeyn gynakang invaeyd, sliasang an in keeryr arae, ‘Beliyr invias, myr eloddeli reelelav; Ar inm gynakang.’
+Ddeyr beliases rar slami aome, nas gos nad eleivi ysga eyndoel n'vels mna vieyn riorelyr grai rar. Ddes ddeyr migi in baelodi vav, nas rar na anydnad in keleir elogd roeleles ne viryn, veene n'vels mena slelebd, nas ne ned maneydi riorody nas roggeldy inelel goiieineg, nas n'vels mena reelel anda in veieydoreyel gyneim, nas vieyn nullig godeyrves vyr riorody.
+Sla asaey slei gaas sleymaeyr gad ne vydyd. Arga id slis darmeg, id mogyd slivi darmes a' sloeyn gasang gias, nas nullig vere nayr ne vedder rar ard.”
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 60 / 242
+Trial reading: keys/off_label/readings/Dediaalif_fe26398d71fbfe200a51.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 36 / 242
+Trial reading: keys/off_label/readings/Niriden_fe26398d71fbfe200a51.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 14 / 242
+Trial reading: keys/off_label/readings/Dwryne_fe26398d71fbfe200a51.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDsBagd0xsM8vfFWF6nId59wC-lymcvuzqC66eIqwCcQ0YtWmRqnVaY0u0XQt659AsiNC-1QU9A5k_5MP2lpeOd4LMJgA2hQ2rIYMsgNh3XQ_CVsJzQWcGfea-8f-ZCB1CCXUHOXjmvRPJ/?imgmax=800", "alt": "image", "title": "image", "width": "120", "height": "195", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNAAvLh_LRVqU4HnIYWR-_A_OWPZZ6H44BxdV1x25VOmbfId3IcQ557yCAjTW5kfKYqR4m6H7u9Jp7g0eVIrOSF4wfLkwpDrvzNmJcR3H2kb1hxTZAcKUbuUpAEXltzwXwnm3XUy7_j57n/?imgmax=800", "alt": "image", "title": "image", "width": "110", "height": "240", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Shakespeare's Roman plays and their background", "source_url": "https://www.gutenberg.org/ebooks/69937", "mode": "omit_a_an:raw", "aligned_word_pairs": 63, "consistency": 0.3913, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/3a2d57ef9048dd6bacbbfa88.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69937", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Shakespeare's Roman plays and their background", "source_url": "https://www.gutenberg.org/ebooks/69937", "mode": "omit_a_an:hy", "aligned_word_pairs": 63, "consistency": 0.3913, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/7f1852022daa9c639f4d2831.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69937", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The chronicles of Enguerrand de Monstrelet, Vol. 12 [of 13]", "source_url": "https://www.gutenberg.org/ebooks/65721", "mode": "raw", "aligned_word_pairs": 61, "consistency": 0.32, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/e27e783fbdb97f30906cddf3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:65721", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The chronicles of Enguerrand de Monstrelet, Vol. 12 [of 13]", "source_url": "https://www.gutenberg.org/ebooks/65721", "mode": "hy", "aligned_word_pairs": 61, "consistency": 0.32, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/410295eaeee23d4808d4b6e2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:65721", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Cape Cod", "source_url": "https://www.gutenberg.org/ebooks/34392", "mode": "of", "aligned_word_pairs": 53, "consistency": 0.3529, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/29fcc281ccbbecfd5302b50d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:34392", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Mark of the Beast", "source_url": "https://www.gutenberg.org/ebooks/18815", "mode": "raw", "aligned_word_pairs": 40, "consistency": 0.2308, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/7a82bb9fd9006f62f4cafa98.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:18815", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Mark of the Beast", "source_url": "https://www.gutenberg.org/ebooks/18815", "mode": "hy", "aligned_word_pairs": 40, "consistency": 0.2308, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/7493a73799e405be3c5d2769.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:18815", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Mark of the Beast", "source_url": "https://www.gutenberg.org/ebooks/18815", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.2308, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/7eb7204f326895d7b4d4b776.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:18815", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Mark of the Beast", "source_url": "https://www.gutenberg.org/ebooks/18815", "mode": "omit_a_an:hy", "aligned_word_pairs": 40, "consistency": 0.2308, "known_test_tokens": 1, "correct_known_test": 0, "evidence_file": "bulk/evidence/4c9c0cbd465c897b7d014aef.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:18815", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

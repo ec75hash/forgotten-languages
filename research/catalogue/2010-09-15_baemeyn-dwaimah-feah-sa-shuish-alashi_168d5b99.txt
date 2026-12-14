@@ -1,0 +1,124 @@
+Baemeyn dwaimah feah sa'ai shuish'ai Alashi
+2010-09-15
+https://forgottenlanguages-full.forgottenlanguages.org/2010/09/baemeyn-dwaimah-feah-sa-shuish-alashi.html
+Labels: Alashi, Drizza, Elyam, Semitic cryptolect, Unknown
+
+ORIGINAL EXTRACTED TEXT
+Fiylis 
+Rian..... 
+Rian, Fiylis gra’d yaahis kithim 
+Rian, Fiylis Gwefithim shisa'ai fatiylis shithyl 
+Fatiylis fe'aiin wuishah 
+roregeyn aynaish fiish tikeimyl shuayne'aiit elahd 
+Fatiylis fe'aiin wuishah 
+roregeyn ayna'ai difiyl feah nain gweilish tikeimyl migi 
+Rian, Fiylis gra’d nuaynuish'ai rielelang 
+Dwuit tikeimyl sha'aiim naisis sheaynuin nain yaahis aiil 
+Rian, Fiylis Gwefithim shisa'ai fatiylis liis feah nain duylim aynutiyl duahin an-wuishah roregeyn shuish'ai tuylim 
+Rian, Fiylis nuaynuish'ai wuishah roregeyn dwaimah rielelang 
+Rian, Rian.O abang ard’elel aynutiyl wuishah roregeyn 
+duahin an-aynuniisit yunuilah yu'aiit deilim ardeyn widath liwiyl 
+Rian, Fiylis yath ayniisah daaynainim dwuit tikeimyl dareitil gwuleisish inmizesh difiyl tuit areyn shakein duahin
+Fiylis Aeireyn 
+Rian, aeirh, rian, aeirh, 
+Meelgang gwidiahin aarnendoiel reirh: 
+Khoelel shuish'ai kelaeyg; higgreesh ease– 
+Gwidiahin aynarait'ai wias, dweyiinah elidred kras.
+Rian, aeirh, rian, aeirh, 
+Mirroesh gwiayna'aiyl hkebdok jeerh: 
+‘Seas’elel suishil elihd.’ Mesankeyn liylit areye, difiyl 
+Aynarait'ai wias, niruahil veleye. 
+Rian, aeirh, rian, aeirh, 
+Aynuahah dunuth gwusuitim elikyr kineh, 
+Seyl anderkaeyrhi dareitil ner wuishish 
+Dwaimah fiylis yudu'aiin aeireyn yudu'aiin aeireyn yudu'aiin rian.
+Aram Elahd 
+elahd gwidiahin shutuahim 
+elahd gwidiahin dunuth 
+elahd gwidiahin wideit 
+elahd wuil dunuth 
+elahd elahd elahd 
+aram kiruitim elahd...
+elahd gwidiahin gwusuitim feah dunuth arm gwusuitim 
+elahd gwidiahin yiriilil yikait 
+elahd gwidiahin feah keylyl shuish'ai elori 
+elahd gwidiahin feah keylyl faseim inne 
+elahd gwidiahin feah keylyl shuish'ai kraakeyn 
+elahd elahd elahd 
+daitit areyn evervagyr elahd...
+gwidiahin yiriilil yikait aram elahd
+Feah Dwuyaahish 
+Feah hei, feah hei: 
+kielelang daaynainim widath fatiylis yudu'aiin sakuilis 
+Wivdy suylil gwidiahin widath kineheyn feah nuah 
+Siseisish widath lithish daaynainim dwe'aiim 
+Feah hei, feah hei: 
+kielmndyeyn gwidiahin ardeyn wu'ai 
+Dunuahis gwidiahin nain rawel waab 
+Feah ayniwaitin duylish aeyrnesh luisah 
+Feah hei, feah hei: 
+uneezdy dwadaitish fakainis yeisin 
+Hieldyr shideit meedeyn setein elobeyn 
+Elrager, dareitil faseim dias? 
+Feah hei, feah hei: 
+wisuinim nuah vreeigh setein reed 
+Vneezi kaaelang setein kuin nageyn 
+Nain nayith'ai feinin aynain easdy yudu'aiin Gwefithim Aynuluishis 
+Feah hei, feah hei: 
+setein inelelyr yudu'aiin weahin 
+Feah heihkibi griwang ayneri'aiil gwidiahin 
+Gwidiahin aroeymbh, rewaylim hweeseirdeyn ritaylth 
+Kneidang Mandneeleyn gwidiahin feah nag.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 219 / 327
+Trial reading: keys/off_label/readings/Dediaalif_168d5b992ad62084d2dd.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 3 / 327
+Trial reading: keys/off_label/readings/Niriden_168d5b992ad62084d2dd.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 1 / 327
+Trial reading: keys/off_label/readings/Dwryne_168d5b992ad62084d2dd.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 4,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMylTwaAWMwG1eMe3S7TxyvgGjJTeeJZBn03_d_UWRfMNPv_SGwBQYpzmQOoCM1ro64jJkys63oN0ukYRVtXikTE-XOAhYGbIGsTmPdm9qL24Lt9vt9AtBxTc5bqQKVM95009nYwUNFCc/?imgmax=800", "alt": "poemsfromalashi_cover", "title": "poemsfromalashi_cover", "width": "225", "height": "297", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0vgLbxN5Pazo97NIkLZsYbb7y02AhrAyvYfdvOK_pZboMEjMvi1QFhbWNq6gaFjwKnhlPzh8tb6iIOIqIQ2rjneQryjd-pBwO7dVpPK48yvEdbwKUSlA5a8LY6ubkJGl4UOx9hHPmK5k/?imgmax=800", "alt": "slaagid_shield1", "title": "slaagid_shield1", "width": "94", "height": "90", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpWYL7fqZ_jcbdtcL3ib2lOA-8VBDmSq3frKVRDv1AksydRQA4F_4w6657XLYSy5UHy2B3QxPWe-RdwN2eOLv-mdCFqc3CAMKKayMFEd7wYiHlRc6oht4fuoObBNgHQtxY3qDEstfrKHo/?imgmax=800", "alt": "slaagid_shield1", "title": "slaagid_shield1", "width": "94", "height": "90", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-CQmPL8jhxdszlvBQzSAWeuCoN76Rpm9U16tOHTXEWCGK354q3DTOtgoyPjYdojg7JQmy27lEpsEcxngxT8kwSCvnGmKcqBlDcCFMrWBglR7_cCxZMqENDVuvOXvE6eyHPSppibS3pJI/?imgmax=800", "alt": "slaagid_shield1", "title": "slaagid_shield1", "width": "94", "height": "90", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The World's Best Poetry, Volume 10: Poetical Quotations", "source_url": "https://www.gutenberg.org/ebooks/12925", "mode": "omit_a_an:raw", "aligned_word_pairs": 47, "consistency": 0.4286, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/c1f2024406a03cde53a4a164.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:12925", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The rejected wife", "source_url": "https://www.gutenberg.org/ebooks/78470", "mode": "of", "aligned_word_pairs": 47, "consistency": 0.6667, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/bb1e98c63f181eb8c78fc4ca.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78470", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The rejected wife", "source_url": "https://www.gutenberg.org/ebooks/78470", "mode": "ofhy", "aligned_word_pairs": 47, "consistency": 0.6667, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/b19e5fc7c503396459017019.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78470", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Sixteen months at the gold diggings", "source_url": "https://www.gutenberg.org/ebooks/68972", "mode": "omit_a_an:raw", "aligned_word_pairs": 44, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/f640307caef6284a51cb9529.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68972", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Sixteen months at the gold diggings", "source_url": "https://www.gutenberg.org/ebooks/68972", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/3959f64759b1a6e693a6fce8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68972", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The book review digest, volume 04, 1908", "source_url": "https://www.gutenberg.org/ebooks/78547", "mode": "omit_a_an:hy", "aligned_word_pairs": 44, "consistency": 0.375, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/a57605843c0f0897ad26b5e3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:78547", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

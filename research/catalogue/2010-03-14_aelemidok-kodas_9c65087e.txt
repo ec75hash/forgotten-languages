@@ -1,0 +1,74 @@
+Aelemidok Kodas
+2010-03-14
+https://forgottenlanguages-full.forgottenlanguages.org/2010/03/aelemidok-kodas.html
+Labels: Eddag
+
+ORIGINAL EXTRACTED TEXT
+Elnageyige, Arnaelidora, nas ne Aelemidok Kodas
+“Think, by analogy, of individuals living in a series of tall closed towers, all erected over a common foundation. When they try to communicate with one another, they shout back and forth, each from his own closed tower. It is difficult to make the sound penetrate even the nearest towers, and communication proceeds very poorly indeed. But, when an individual goes down his tower, he finds himself in a great open basement, common to all the towers. Here heestablishes easy and useful communication with the persons who have also descended from their towers. Thus may it be true that the way to translate […] is not to attempt the direct route, shouting from tower to tower. Perhaps the way is to descend, from each language, down to the common base of human communication – the real but as yet undiscovered universal language.”
+Weaver 1955
+Eene, ne krakebdeyn ys arnabaodora nas slasvrogodyr baand a'arnaelidora ineyn ne brakdyeyn vyr zok menaangeyn (anrarmidora) inne brabeeleles anda korkeyelidora, slkordang inkraeyn uelger ur aymergred megoiel rarmeyn ineyn ddeor mideroiel kirroer. Megoi inne nad invdrikd kirroereyn ys anrarmidora. Gnislegge areyn nad angebregred ys ne megoi sid arnarer ard, nas geyrang arnarerreki anrarmidora kna vi ineldereg, arnararmeg, godardeg. Arnaelidora, an soeyn kie, areyn slere nad ineyn in slasnsdyoang, eynorasang rarke, gdydeyrang a'ne basovoelodyr ys na eyeldomidi kravergreki ys inelel kammeynokidora, veyd ineyn in kradaneyiel brakdyeyn ys arnabaodora sid eleigeyn a'noa, slasvrog, megoiel rarm.
+Inelel anrarmidora areyn sleyvjekdeg a'soeyn arnabaodora ineyn ard bisdy rram rai didi a'naaser.
+FLUSSER STUDIES 06
+Michael Darroch
+Language, Translation, and the Telematic City
+Benjamin, Walter (1968). “The Task of the Translator”, in: Illuminations, Translation by Harry Zohn, New York: Schocken Books
+Derrida, J. (1985). “Des Tours de Babel”, in: Difference in Translation. Joseph F. Graham (ed.), Ithaca and London: Cornell UP
+Gunkel, D. (1999). “Lingua ex machina: Computer-Mediated Communication and the Tower of Babel”, in: Configurations 7(1)
+Weaver, W. (1955). “Translation.” In: Machine Translation of Languages, William N. Locke and A. Donald Booth (eds) Cambridge, MA: MIT Press
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 35 / 155
+Trial reading: keys/off_label/readings/Dediaalif_9c65087e604f71c5e8fd.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 19 / 155
+Trial reading: keys/off_label/readings/Niriden_9c65087e604f71c5e8fd.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 7 / 155
+Trial reading: keys/off_label/readings/Dwryne_9c65087e604f71c5e8fd.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZmZX13Jtp-RRo-BDl11GaXe6JHbXUCxoD8ALco6K9jFgex6hFDA6AUZ0i9AA8fw3qvU9Gf3ka7CJtShaBEgwvkgRpH1rGsgpKD2_KgYH6nOdEORjsNBFGbEj9nFL8UPdXGXDs2TBsVUHf/s320/flusser_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZmZX13Jtp-RRo-BDl11GaXe6JHbXUCxoD8ALco6K9jFgex6hFDA6AUZ0i9AA8fw3qvU9Gf3ka7CJtShaBEgwvkgRpH1rGsgpKD2_KgYH6nOdEORjsNBFGbEj9nFL8UPdXGXDs2TBsVUHf/s1600-h/flusser_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Mysterious Three", "source_url": "https://www.gutenberg.org/ebooks/40836", "mode": "of", "aligned_word_pairs": 46, "consistency": 0.4, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/3b1c818dddd545520b2bfffe.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:40836", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Mysterious Three", "source_url": "https://www.gutenberg.org/ebooks/40836", "mode": "raw", "aligned_word_pairs": 45, "consistency": 0.4, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/24a1de33205dda7e2ccb7a62.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:40836", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A classical dictionary containing a copious account of all the proper names mentioned in ancient authors with tables of coins, weights, and measures used among the Greeks and Romans and a chronological table", "source_url": "https://www.gutenberg.org/ebooks/68769", "mode": "of", "aligned_word_pairs": 44, "consistency": 0.3333, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/fcf3d140d1f3c787fd270dff.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68769", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A classical dictionary containing a copious account of all the proper names mentioned in ancient authors with tables of coins, weights, and measures used among the Greeks and Romans and a chronological table", "source_url": "https://www.gutenberg.org/ebooks/68769", "mode": "ofhy", "aligned_word_pairs": 44, "consistency": 0.3333, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/c0a95b76733116df34f71993.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68769", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Droll Stories — Volume 1", "source_url": "https://www.gutenberg.org/ebooks/1925", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.4167, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/385e292c3059307bc323ae9a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1925", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Droll Stories — Volume 1", "source_url": "https://www.gutenberg.org/ebooks/1925", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.4167, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/b2adbc28084c887db23fcb9f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:1925", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Under the Greenwood Tree; Or, The Mellstock Quire A Rural Painting of the Dutch School", "source_url": "https://www.gutenberg.org/ebooks/2662", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.2857, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/a5b9794ed12f1e8559234b63.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:2662", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Adventures of Ferdinand Count Fathom — Volume 01", "source_url": "https://www.gutenberg.org/ebooks/6759", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/3967d5ee0109c193ffca6e85.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6759", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Adventures of Ferdinand Count Fathom — Volume 01", "source_url": "https://www.gutenberg.org/ebooks/6759", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/5e0d6c95799424aaf05c9bbd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6759", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Adventures of Ferdinand Count Fathom — Complete", "source_url": "https://www.gutenberg.org/ebooks/6761", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/c023da21835276de34156475.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6761", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Adventures of Ferdinand Count Fathom — Complete", "source_url": "https://www.gutenberg.org/ebooks/6761", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.4286, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/8092f1707a0753aec4af2e52.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6761", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The city of Jerusalem", "source_url": "https://www.gutenberg.org/ebooks/70537", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.3333, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/f140dd6b782415d227841ff3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:70537", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

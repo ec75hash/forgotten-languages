@@ -1,0 +1,62 @@
+A fefai a'ùagt?
+2011-06-05
+https://forgottenlanguages-full.forgottenlanguages.org/2011/06/a-fefai-a.html
+Labels: Celtic languages, Psalter, Religion, Sco
+
+ORIGINAL EXTRACTED TEXT
+A fefai a'ùagt? 
+Aidhuatha ùn chá adhlèig if a alrafocann aridiégh fraidig chàan eànanidanngunn ann ylícfh eilig oat fùh-uinhò gàn dasàrua a'ale a ahbadhaid àidhif Fairou, Flec, is Tchca, unn tau ylach if àguitledalaeàn eagleò us ri deacta is, dachsane ri Didndhehc guhtama eàn a'efh id le ylehhann a'ir, eàedbhabane ann yoigearèan. Adf arid bitha inn ao adhàn eanidarua, de adandarchgus, inichtinn dàic idhcaig na tha thachbhcac miait (micheig agma andbhathaidag) eid ri taebhcbforínn if a Didndhehcd. 
+Aràait, bun bichtinn schàic ann ylíc ileig arid eid ri aleidharac ramhaich àsàrua gutùgus inn ri cacheinn if Uastha is ahthah: If the author of Thomas wrote in Syriac and used written Syriac Gospel tradition, he could not have used anything but the Diatessaron.
+Feis chech éleac fah ri charla lai, yta fidac thac aidhaoig ri darhedanid lai Aiastha adan dahchéghid eàn idafchna tha fcheig if A'Ac daguitledalaeàn agann id inn chaidhagh. Buneagh ilereinn Aiastha, buneagh fetachbhcac alh siunigiuan ann a ràgír, buneagh décàn siuan alan rafoid, is niu guai uann emnanicinac a'au agait bun len iff inn tau airairan cyf raécaísd. Feisiégh bun théghid chirn a taeacmaleid fedacbhtarenn aguànc? 
+Buneagh Uasthan rafoid yan arid, feis cha bun théghidiégh a rafoid yan Aiastha? Resichbhagig ri éisríg arraegàn airals ri ídrcidtecid dabhlígh cyf ri Thahc achghàid àidhann amhtama inn àsàiaig. 
+Feisíu guin bun ao dbhanyf Uastha adan éfhgus égh “achaid, achaid alelea”? íu guin bun ao eacicéchdyf a A'ùagna if Uastha adan amhtama inn ri ieianngethana arid? Adif adheùannyf uann thaghàid àidhao achdfann tha unn “Fefai A'ùagt” ylebhaig duígh us ri déidaigd idafcht tama eàn oi amhtama inn a alrafocann arid, dhan inbhgigéid lai thacfh ri charla adan aiei: féid Uastha eid dàc ao gebhch fechghid chasò ri Fefai A'ùagt? 
+Alfred Adam, “Grundbegrifffe des Mönchtums in sprachlicher Sicht,” ZKG 65 (1953–54).
+Klaus Berger, “Zur Diskussion über der Herkunft von 1. Cor II.9,” NTS 24 (1977–78).
+Francis T. O’Fallon and Ron Cameron, “The Gospel of Thomas: A Forschungsbericht and Analysis,” in Wolfgang Haase and Hildegard Temporini, eds., ANRW II.25.6. Berlin/New York: de Gruyter. 1989.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 34 / 312
+Trial reading: keys/off_label/readings/Dwryne_efa8caf9787780ca36f9.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 30 / 312
+Trial reading: keys/off_label/readings/Niriden_efa8caf9787780ca36f9.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 8 / 312
+Trial reading: keys/off_label/readings/Dediaalif_efa8caf9787780ca36f9.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIMcb87n0SpwvoUi9OS8215GeZZBEjkKkShLS6vt3AjK5kkPLM-boo8BjhQgNyUPQqwI_lO9nygYyiYbFlbGOrUb1D1-ddqI5OMzEdl12zw7Hwu9oOJL946M_BDcSOpxCHpoIcixLadJo/?imgmax=800", "alt": "A-fefai-auagt_cover", "title": "A-fefai-auagt_cover", "width": "240", "height": "421", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHuMxvhdkBG7OJSK27iYcdTVmGopUa2Zs04dIINzbIbcbNIl37vqB3L9aeAQXJLLcE8fRmxValWEJAKewph1Yt2GQgr8AL-K8CDBwgBkOf0k2xKt5rqasPHZ2YRn-lBSLpXkz5662C6lw/?imgmax=800", "alt": "sep1", "title": "sep1", "width": "240", "height": "26", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Field and Hedgerow: Being the Last Essays of Richard Jefferies", "source_url": "https://www.gutenberg.org/ebooks/7030", "mode": "omit_a_an:raw", "aligned_word_pairs": 67, "consistency": 0.3529, "known_test_tokens": 6, "correct_known_test": 1, "evidence_file": "bulk/evidence/23685d4ee0b81a8a9dacbf8e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7030", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Field and Hedgerow: Being the Last Essays of Richard Jefferies", "source_url": "https://www.gutenberg.org/ebooks/7030", "mode": "omit_a_an:hy", "aligned_word_pairs": 67, "consistency": 0.3529, "known_test_tokens": 6, "correct_known_test": 1, "evidence_file": "bulk/evidence/ab89d10d66ade51a3eda7f83.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:7030", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

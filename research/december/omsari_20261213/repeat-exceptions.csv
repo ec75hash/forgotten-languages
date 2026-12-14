@@ -1,0 +1,17 @@
+﻿Example,First row,Last row,Earlier positions,Earlier text,Earlier proposal,Later positions,Later text,Later proposal,Comment
+A1,54,55,2.54 3.1,vaš? Veķar,for Encoding,13.54 13.55,vaš? Veķar,for Encoding,The first version begins a new paragraph here. The second runs straight on.
+A2,84,84,3.30,Zetin,Same,13.84,Zetins,Same,An extra s appears at the end.
+A3,138,138,3.84,d'ipike:,fulfilled,13.138,d'ipike.,fulfilled,The colon introduces the ethics quotation in ¶ 4. The second version has a period here.
+A4,139,139,5.1,Boturi,Key,14.1,Boturis,Key,The same extra letter appears on a different word.
+A5,143,143,5.5,bids'ci,form,14.5,bid'cim,form,Look just before the apostrophe. The final m changes too.
+A6,191,191,5.53,Zetin,Same,14.53,Zetins,Same,This is the second example of the Zetin change in the same passage.
+A7,208,211,5.70 5.71,Fodovi pharsim,Transformations do,14.70 14.71 14.72 14.73,Fodovi Claude 5.5 pharsim,Transformations Claude 5.5 do,FL inserts the name and number here. The words on either side stay the same.
+A8,218,219,5.78 5.79,paled'e. Ke,request That,14.80 16.1,paled'e: Ke,request That,Here the colon is in the second version. The system card quotation in ¶ 15 comes between these two words.
+A9,283,283,5.143,Makalo,Useful,16.65,Makalos,Useful,A third spelling gains a final s.
+B1,28,28,6.36,paleds',request,21.42,keturi,it,The repeated question uses another word for its subject.
+B2,34,36,6.42 6.43 6.44,efari kia efari,step by step,21.48,bipen,direct,Three positions become one. The same word on both sides of kia suggests a phrase like “step by step.” The single alternative is still uncertain.
+B3,41,41,6.49,abali,factors,21.53,řonjr,factors,The older sources give better support for “factors” in the second version. The first could also mean “criteria.”
+C1,15,16,8.15,Žuarut,Assistant,23.15 23.16,Jeķ čuarut,An assistant,The second version adds Jeķ. The next word begins with č where the earlier version begins with Ž. We line up the two similar spellings. The choice of English article is an inference.
+D1,1,1,12.1,Žodengro,Broader,37.84,Řefpha,Broad,A different word opens this version. The two English adjectives are estimates.
+D2,26,28,12.26 12.27 12.28,na jeķ biobsin,not a universal,37.109 37.110,na biobsin,not universal,A single word drops out between two unchanged words.
+D3,29,30,12.29 12.30,kad'iben gokar.,permission slip,37.111,kad'iben.,permission,The second version ends one word earlier. The period moves to the preceding word.

@@ -1,0 +1,71 @@
+Ny cailjey censsy dy Drizza
+2011-12-21
+https://forgottenlanguages-full.forgottenlanguages.org/2011/12/ny-cailjey-censsy-dy-drizza.html
+Labels: Drizeel, Drizza, Yryel
+
+ORIGINAL EXTRACTED TEXT
+Ny cailjey censsy dy Drizza 
+Ny purssugt dy roie-ennagys gwti cal caiit ny Cysavys nyr ayd nyn priagt cum reatys. Cycosarys aym tunnmae ny lwe flwctirys dy fynywday opyff le icumiin ny cyalg yae assagey ennag roed ned idin fynynseurys yae cyalnys. 
+Ny Cysavys lerayd cal lomelcan nyr ayd apnielyff er ny twoaie pagirys dy ny Pyzantiin Yidi. Nyr ayd ny dyda cyfyrgys dy ny abbyrt nyn enmys ed afgnag idvelianad lwntid mys cyud dy ny Avelys, eid yealeg Edrkel cmyinn je cyiel Rianag Asia. Nyr ayd ny goaic fesiagt dy ny cyeyea us ny Avelys afoyn yag er eid mys y cyeur troailt, pada; golil cyalgey treaid ny Caucasri yae ny Nuntel aiepniys yae rostyn, lwaged ny yid-sit us, ny nyr neoda polilag dy ny Lenuaf. 
+Twda ny t'niesey nain tiud yurys ny Avelys dapdadandud eid eld-calpman nulwtelkag yae cyidearag nyr er nyr ayd ny Lenubiol eld yae ynnedad fynyrmym le cyoiag Nefe nyr ayd 562 yae 566.
+Ny Cysavys elriynd ec ny erontierys dy ny eld-ynenit dailil ec eid am mywd ny nulwtelkag gyndur dy tuaiagt rwri cynygit je ny eur le ny cyiel ayrn dy ny Rilodurranun. Yn Raue, ny cyenn eld- dy ny impiragt, asnag puirreag lwaged eiyrtysag waynys dy pelbelag idvasodau, rwri le ligssy voed e daeminidyf tiim le Fynydmantinopmy, eid ayd fynysoysagt red Juan Alink Noym er ny cayys ceeday dy Timy. 
+Ny cedlon sysogarpelym tiim dy ny Naigdurag Yn Raue, yae Fynydmantinopmy v'dy rinnelk enmysit, dapdadandud ny yn ceu iel dayrt dy ny yidi. Ny eld-vymmy v'nyrit er nwe lwaged Fynydmantiin ny Eld- (r. 306–337) er ny nyr dy Pyzantium, eid lwe Gdagag fynyloin er ny Pospagri. Alr ny airaitau, ag na eid rieimy erseayl, pda Yn Aedey Yng yae, ceu oym ee, ny cyfyrgys dy naigdurag ewriy nyrdantys myrmyd, le eid dailil crait lwaged pelbelag idvasodau, elrit eid calgduragt dy cyee yae eid giymlon dy aftduyir tyffys le few.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 45 / 317
+Trial reading: keys/off_label/readings/Dwryne_f717116d1b6e149944ab.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 34 / 317
+Trial reading: keys/off_label/readings/Niriden_f717116d1b6e149944ab.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 29 / 317
+Trial reading: keys/off_label/readings/Dediaalif_f717116d1b6e149944ab.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixVQTtzWsO-S1U47JEIkYvI4lIOdDvwx90YpSYQJmxV46pyRpBF6fO4MZkBYJRlZToy8VsgON32iYIEE4478QwwFn6LpzN1bmNEhIJ3s6TE96qAhCKVZ3d2M8wjJHKWExsl_Y0gn1N6Q4/?imgmax=800", "alt": "Ny Cailjey Censsy dy Drizza Cover", "title": "Ny Cailjey Censsy dy Drizza Cover", "width": "221", "height": "291", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Pauper of Park Lane", "source_url": "https://www.gutenberg.org/ebooks/40835", "mode": "of", "aligned_word_pairs": 53, "consistency": 0.4444, "known_test_tokens": 7, "correct_known_test": 1, "evidence_file": "bulk/evidence/2b041e33c5656359f9692d5f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:40835", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Pauper of Park Lane", "source_url": "https://www.gutenberg.org/ebooks/40835", "mode": "ofhy", "aligned_word_pairs": 53, "consistency": 0.4444, "known_test_tokens": 7, "correct_known_test": 1, "evidence_file": "bulk/evidence/0de7c657241e073014a1f66c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:40835", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Complete Project Gutenberg John Galsworthy Works", "source_url": "https://www.gutenberg.org/ebooks/3254", "mode": "omit_a_an:raw", "aligned_word_pairs": 46, "consistency": 0.4444, "known_test_tokens": 4, "correct_known_test": 1, "evidence_file": "bulk/evidence/005c68b0d23282e34d747dde.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3254", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Complete Project Gutenberg John Galsworthy Works", "source_url": "https://www.gutenberg.org/ebooks/3254", "mode": "omit_a_an:hy", "aligned_word_pairs": 46, "consistency": 0.4444, "known_test_tokens": 4, "correct_known_test": 1, "evidence_file": "bulk/evidence/d5fefdb6e4870ae8c6d3530b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:3254", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Her own way", "source_url": "https://www.gutenberg.org/ebooks/74007", "mode": "omit_a_an:raw", "aligned_word_pairs": 50, "consistency": 0.4167, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/a1510a3950e8e21755274176.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74007", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Her own way", "source_url": "https://www.gutenberg.org/ebooks/74007", "mode": "omit_a_an:hy", "aligned_word_pairs": 50, "consistency": 0.4167, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/ba51dd6f9fc2cf74de921118.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74007", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Pauper of Park Lane", "source_url": "https://www.gutenberg.org/ebooks/40835", "mode": "raw", "aligned_word_pairs": 48, "consistency": 0.4706, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/aac3c1a35a6f65129185cdbf.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:40835", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Pauper of Park Lane", "source_url": "https://www.gutenberg.org/ebooks/40835", "mode": "hy", "aligned_word_pairs": 48, "consistency": 0.4706, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/00e36221de8fed23e11d32a3.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:40835", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The History of the Manners and Customs of Ancient Greece, Volume 2 (of 3)", "source_url": "https://www.gutenberg.org/ebooks/67637", "mode": "raw", "aligned_word_pairs": 48, "consistency": 0.4, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/1f185df55bf4d0ce889ed6b2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67637", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The History of the Manners and Customs of Ancient Greece, Volume 2 (of 3)", "source_url": "https://www.gutenberg.org/ebooks/67637", "mode": "of", "aligned_word_pairs": 48, "consistency": 0.4, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/0379e895b599b274ee0491f1.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67637", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The History of the Manners and Customs of Ancient Greece, Volume 2 (of 3)", "source_url": "https://www.gutenberg.org/ebooks/67637", "mode": "hy", "aligned_word_pairs": 48, "consistency": 0.4, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/f90809c4f91baf3d3889af01.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67637", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The History of the Manners and Customs of Ancient Greece, Volume 2 (of 3)", "source_url": "https://www.gutenberg.org/ebooks/67637", "mode": "ofhy", "aligned_word_pairs": 48, "consistency": 0.4, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/233f46f13ca2f7c4420ec722.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67637", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The History of the Manners and Customs of Ancient Greece, Volume 2 (of 3)", "source_url": "https://www.gutenberg.org/ebooks/67637", "mode": "omit_a_an:raw", "aligned_word_pairs": 48, "consistency": 0.4, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/41c2cc01074aab7c12addaa7.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67637", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The History of the Manners and Customs of Ancient Greece, Volume 2 (of 3)", "source_url": "https://www.gutenberg.org/ebooks/67637", "mode": "omit_a_an:hy", "aligned_word_pairs": 48, "consistency": 0.4, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/887fc8c588603bf0786d56d6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67637", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Footing it in Franconia", "source_url": "https://www.gutenberg.org/ebooks/69355", "mode": "omit_a_an:raw", "aligned_word_pairs": 48, "consistency": 0.3846, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/0c22c0a0547426aee7897017.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69355", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

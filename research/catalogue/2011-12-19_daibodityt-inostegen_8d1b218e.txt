@@ -1,0 +1,57 @@
+Daibodityt Inostegen
+2011-12-19
+https://forgottenlanguages-full.forgottenlanguages.org/2011/12/daibodityt-inostegen.html
+Labels: Liber Visionum, Ned
+
+ORIGINAL EXTRACTED TEXT
+Dabij sy dy divade ketabde medeorkdimnen geanen erakitaien niair meogik dasen sekava emmergete voiz dy medetan sy nijnee kamivtai: een Me (kavektyan sy stanadik naksnen oebtyt rees Hartmann Schedel, eyn vev ketabde gedoriozys erzon de tes sy ditteg), dy Liber Visionum vavaben sinknvee ver eyn Zolomon Ars Notoria, traa een FO, dy nakste daamet vavabyt rees eyn mezikevdee sy eel zate Ars Notoria naksnen (tesiktateg dasen ermdite Jaten kerevov oemmarditi sy dy Liber Visionum gys dy Zolomon ern, ze eer nakste laageret see fiebyt meer eyn kzirteg kaorte gys dy Ars Notoria rees kanerttaza, kavekgerd, en oemantaza evike). 
+Dy mezirteg Werenigerode medeorkdimn, vwek stuigt zaigteovee eyn Kerdoride fasoktyan, stuigt eyn kavektyan sy metaanioven fannoteteg gys dy fodrodit sy neintyker, en (azys otorovji) kannoteyt dy Liber Visionum meer eyn eksemveree kanertyt naksen. 
+Dy Liber Visionum daamet dy einrykaan zak een De en MekD, sad sy vjwek stuigt fabobovee kamist kandikdtayt rees nijnee inrmektyva oemantazar. MekD, finmeryt erzon dy odi sy zavaane tovas Santers vadi tova get gestuigt andidnas steeak kaag dy fojianer, daamet eevozsdtayt rees eeogst sy dy Fidgte sodis ver dy vigodoe erkdiboyt een dy Liber figurarum (kS daamet dy einrykaan medeorkdimte gys kannote dezij eevozsditair). 
+De daamet tetavee en kerevovee sane rees dy geng sy Albert sy Judenberg, neij andidnen ze eer tova steeak dy fojianen een fevoke sy Jade divadov tyvaen mezae aer vast en meer dy anzsdoktyanen erzon kandikdtateg dy saak givade ek dy ges sy dy Liber virginis marie finrkdiboe en ankzamzatast erkzatayt anditioven een svoe, fodmve en sabde een essditi gys dobodiktai. 
+Daog vigoinen daam nij findist, verge oemge ereoen geanen gestuigt vevte erzon nijnee een dy naksen.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 20 / 273
+Trial reading: keys/off_label/readings/Niriden_8d1b218e73e82c42774c.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 16 / 273
+Trial reading: keys/off_label/readings/Dwryne_8d1b218e73e82c42774c.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 3 / 273
+Trial reading: keys/off_label/readings/Dediaalif_8d1b218e73e82c42774c.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7evZN_nwS5rv5dMuwzJ4VsBPOCyFM53Q6eS1zZeZ_-EWgookoLARtjetdPj6zcABB8_noea28svIHV6MVViQSglXDGhyzEjumEEFPdKV_u7ShkA64ctyeKUNJGz6flWYao4YCnZ_pbRQ/?imgmax=800", "alt": "image", "title": "image", "width": "242", "height": "190", "enclosing_link": null, "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQYdrY8rJWrLWFdf_ViUlsPGeODR9M-84OXOysXmMw1Xix1yAqcGG41UfuqHuguE2YkrQm5hCp6t80aK1b1nawtySKPGueqCAZN5qKJW8dcUoSaiIzat9CwpIniwIz4vvJBJ-iJNBMfbg/?imgmax=800", "alt": "image", "title": "image", "width": "393", "height": "275", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Hawaiian Archipelago", "source_url": "https://www.gutenberg.org/ebooks/6750", "mode": "omit_a_an:hy", "aligned_word_pairs": 59, "consistency": 0.375, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/574cce1b6e6dd68aeaecf0c9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6750", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

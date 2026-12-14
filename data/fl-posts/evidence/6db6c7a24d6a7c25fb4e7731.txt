@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+"""Word-level alignment of feah-language text against a known English source.
+
+Each FL word is first turned into its best English guess (codebook or backwards respelling); the guesses are
+matched against the English text with difflib; between two matched runs, if the same number of words sits on
+both sides, the words are paired one to one. That yields (FL word, English word) pairs for words not yet in the
+dictionary, and a per-post measure of how much of the post is that source.
+
+usage: feah_align_words.py ENGLISH_FREQ.json DICT.json INPUT.json SOURCE.txt OUT_pairs.json OUT_report.json [cassini]
+"""
+import json, sys, os, re, difflib
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from collections import Counter, defaultdict
+from feah_lib import Decoder, Translator, norm
+
+freq = json.load(open(sys.argv[1])); dd = json.load(open(sys.argv[2]))
+cb = {f: v['en'] for f, v in dd['codebook'].items()}
+src = norm(open(sys.argv[4], encoding='utf-8', errors='replace').read())
+W = re.compile(r"[A-Za-zÀ-ɏ][A-Za-zÀ-ɏ']*")
+# tale headings: lines in capitals
+heads = []; pos = 0; etoks = []; tale_at = []
+cur = 'FRONT MATTER'
+for line in src.split('\n'):
+    st = line.strip()
+    if st and st == st.upper() and len(st) > 3 and any(c.isalpha() for c in st) and len(st) < 70 and not st.startswith('***'):
+        cur = st
+    for w in W.findall(line):
+        etoks.append(w.lower()); tale_at.append(cur)
+D = Decoder(freq, extra_vocab=[e for e in cb.values() if e.isalpha()] + list(set(etoks)))
+D.rule_rate = dd.get('rule_rate', {})
+T = Translator(D, cb)
+cass = len(sys.argv) > 7
+FW = re.compile(r"\S+")
+pairs = Counter(); report = []
+for p in json.load(open(sys.argv[3])):
+    txt = p['text']
+    fl = []
+    for raw in FW.findall(norm(txt)):
+        w = raw.strip('.,;:!?"()').rstrip('*?') if cass else raw.strip('.,;:!?"()[]')
+        w = w.strip('.,;:!?"()')
+        if not w:
+            continue
+        fl.append(w)
+    guess = []
+    for w in fl:
+        if '<' in w:
+            guess.append('░'); continue
+        parts = [x for x in w.split('-') if x]
+        e, k = T.word(parts[0]) if len(parts) == 1 else (w, 'u')
+        guess.append(e.lower() if k != 'u' else '▒' + w.lower())
+    sm = difflib.SequenceMatcher(None, etoks, guess, autojunk=False)
+    blocks = [b for b in sm.get_matching_blocks() if b.size >= 2]
+    # keep the blocks that sit on a consistent diagonal region (drop stray matches far from neighbours)
+    matched = sum(b.size for b in blocks)
+    paired = 0; tales = Counter(); newp = 0
+    for b in blocks:
+        for k in range(b.size):
+            tales[tale_at[b.a + k]] += 1
+    for b1, b2 in zip(blocks, blocks[1:]):
+        ga = b2.a - (b1.a + b1.size); gb = b2.b - (b1.b + b1.size)
+        if 0 < ga == gb <= 6:
+            for k in range(ga):
+                f = fl[b1.b + b1.size + k]; e = etoks[b1.a + b1.size + k]
+                pairs[(f.lower(), e)] += 1; paired += 1
+                tales[tale_at[b1.a + b1.size + k]] += 1
+    for b in blocks:
+        for k in range(b.size):
+            pairs[(fl[b.b + k].lower(), etoks[b.a + k])] += 1
+    n = len(fl)
+    report.append({'url': p['url'], 'words': n, 'matched': matched, 'paired_in_gaps': paired,
+                   'share': round((matched + paired) / max(1, n), 3),
+                   'tales': [(t, c) for t, c in tales.most_common(6) if c >= 15]})
+    print(f"{p['url'].split('.org/')[1][:52]:52} words {n:5d} | matched {matched:5d} + gap-paired {paired:4d} = {100*(matched+paired)/max(1,n):5.1f}% | "
+          + '; '.join(f'{t} ({c})' for t, c in tales.most_common(5) if c >= 15))
+json.dump([[f, e, c] for (f, e), c in pairs.most_common()], open(sys.argv[5], 'w'), ensure_ascii=False)
+json.dump(report, open(sys.argv[6], 'w'), ensure_ascii=False, indent=1)
+print('pairs', sum(pairs.values()), 'distinct', len(pairs))

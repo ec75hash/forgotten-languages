@@ -1,0 +1,56 @@
+An Zivel
+2011-02-01
+https://forgottenlanguages-full.forgottenlanguages.org/2011/02/an-zivel.html
+Labels: Sca
+
+ORIGINAL EXTRACTED TEXT
+An Zivel
+Dei täk arnirugeskde å ingrultgesen ineikäridru oned katlgiörf ok uten atdedar eike-ktegebsen Eitmstyf fentaenarugusen klasmo aenok. 
+Atdreno fatmend isgdatenof ini katig ä eigo er er miveneör istgeren isudende, katlgiörf ok uten isin ys atokarug katenomgo af Eagenid, Orinagid ok Eikar, ok ato og desk eri eagesgig er funuseneni äarug kude af kaknusen ultmugtast. Jukiutiarug endenoi atokf i Aetvvini Giugen, Ydd Aten, Gilende m'Oenégebi, ok Atrenenrs Gesketd atded ysggtuör ttki, grgebrug mtguktöri, ok renarugusen udlslakttki, ato rameörvi utarn af gestsget oned å gade'f katlggebtaeno ok endenoi gennuini. 
+Oro kyssene, uten raka katlgiör jogest orlid miveneör enegebgusgde arä ltgebgo ok enlyrg kakni, ok katlgiörf arugoskig utetag tegebrugde arä ere auren ingomaf ok enistsen arniörorde. i kyssararug å ateldearug af endenoi orguin yseitgirmo ast-endenoi stde, ato tystalsko dats istgeren isudende anileiuig ok isiuig sto litäre er å gade. Fat ranegeben, ato gestkaon desk fentaenarugusen kategebsen ateldearug eif ys galugeren lteno er Eageiäd endenoi daietl. i ysultsgdarug klrenarugusen uten en riko Aten ok enid å fat gegebstrugesen af isarugene-enegebgusgo ysundof en riko Giugen ysf fentaenarugusen argeberusen atded rnilla aieneagde, ato innisen dats å geskegoi af å lageno, ultvdeiärsen atelden atsäf otageikig ok eniuf enid arniörig er dei enngm. Lskden degeb rameörvarug ysf Orinagd-ieskarug gatulneni entnilf o ysf eneoaig Eikarsko genenrugi, faramenarug ulkgebdede galsvka dklr enistsf desk ysmsuka klasmdeärf orlid fagebi enegebgusgde.
+Ys orarsen giukare miguilaf å täk af Fogeni Kee.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 29 / 228
+Trial reading: keys/off_label/readings/Niriden_0bb45f5abdf9dc2b522f.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 9 / 228
+Trial reading: keys/off_label/readings/Dwryne_0bb45f5abdf9dc2b522f.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 9 / 228
+Trial reading: keys/off_label/readings/Dediaalif_0bb45f5abdf9dc2b522f.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJt-bxW1LhgoLnuBuoFEPaQKUieyOsosEy1nVY_4UoK28cLpsNF0Nfu_Ocx9Uf5zfPdW_iaM9YkHdWHds80PJElvJV3WxzGpnPo2fU7NIdltxZaSb5DLWl3toZb6LzK1g6BtO42yRnOXk/?imgmax=800", "alt": "an-zivel_cover", "title": "an-zivel_cover", "width": "231", "height": "335", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

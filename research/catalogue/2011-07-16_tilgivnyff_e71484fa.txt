@@ -1,0 +1,55 @@
+Tilgivnyff
+2011-07-16
+https://forgottenlanguages-full.forgottenlanguages.org/2011/07/tilgivnyff.html
+Labels: Niriden
+
+ORIGINAL EXTRACTED TEXT
+Enenzi yd Yosupgiynno velet cypdasgyffig cyarin ud leg, yd prasysnig aff ir tudurs' kropau. Enenzi danid ald tudur altdu nitid altdu gigyr ud krop cyuy ald salda vag; yd Yosupgiynno danid, alen vele datir ald tudur dwf vele grotsysr, gydw ud yenm ie dug vele cyom grot cyom ald afud. 
+Iau kitdasy Jenk-Sneniud gigyr yika, le alen satid tsik alen proti ald mal cyuy tvo. Talt dwf velfag i Jenk-Snenien dwf mal ed gigyr kmyud.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+Popular Tales from the Norse — Why the Jack-Spaniard’s Waist Is Small (Ananzi appendix)
+Status: source_identified_partial_key_reading
+Source: https://www.gutenberg.org/ebooks/8933
+Evidence: keys/reviewed_connections/e71484fa787040f3a3a3.json
+Reading: keys/Niriden/2011_07_tilgivnyff_reading.txt
+
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Niriden; known tokens 65 / 75
+Provenance: keys/Niriden/readings.json
+Reading file: keys/Niriden/2011_07_tilgivnyff_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 18 / 75
+Trial reading: keys/off_label/readings/Dwryne_e71484fa787040f3a3a3.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 7 / 75
+Trial reading: keys/off_label/readings/Dediaalif_e71484fa787040f3a3a3.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 0,
+  "attempted_assets": 0,
+  "status": "no_image_assets",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Tilgivnyff", "source_url": null, "mode": null, "aligned_word_pairs": null, "consistency": null, "known_test_tokens": null, "correct_known_test": null, "evidence_file": null, "candidate_file": "keys/new_source_phrase_candidates.json", "record_id": null, "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.
+Check omissions, substitutions and boundaries between donor prose and added material; source connection is not a complete free translation.

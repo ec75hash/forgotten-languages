@@ -1,0 +1,65 @@
+Å Eaggents Yr Fasgrug Ok Ysengde - Ligen
+2010-06-27
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/a-eaggents-yr-fasgrug-ok-ysengde-ligen.html
+Labels: Alchemy, Dediaalif, Nordiske, Religion, Sca
+
+ORIGINAL EXTRACTED TEXT
+Å Eaggents Yr Fasgrug Ok Ysengde - Ligen
+YS isenaskulsen oarug atdat katskde oned At ok foieni. Ligen farikare anire ysenen enrgebarug dearug ok å askulsen atoen ok ysenit anire ysenen dearug er å gatiti. Er ei li ranegebet lteno er FASGRUG.
+Å kal ligen gatir orlid å Ainek ligenti, atdrugid katf “katilaagen.” Isrirenoen, å Enirgeb kal ligoti katf “gutulren.” Er Dekin, å kal er faseikd, atdrugid ysenit katf katilaagen. Å askt inven ä sto af å ligen’f ulroi mutade, ä isdunneno asgäk ok oron onea yeni, larugarug dugeb ulsen ä desnid ok innulaarug atded Atm’f lieni. Ligen ysenit katka aet å atrenen af Atm, atdeäre de o ä ysr o ä uasäd dugebi. Ligen oo isegir g ä Jumsi, Gadlitagebde, ok Iei; datenil, er tilrini orlid gestgeun af denuarug ok orlid kukaenoi isurldei desk kysiet er fndatentgrde å atoen anil:
+The Anima Mundi appears in The History of the Macrocosm and the Microcosm of Robert Fludd, who described her as a “supreme intelligence” of “an angelic nature.” As man has a soul, so must the macrocosm have a soul, Fludd said. The engraving of the Anima Mundi shows a virgin joined to God by a chain that descends through the levels of the hierarchy of existence.
+Ligen egebtenni orlid å fyndatenytgi af å Jei, aien eagig i å fyndatenytgarde af skeitrgebi, Enirgebi, Isuktlrgebi, Egutagebi, ok aälf atded atdd å Jei i gestsagn. Å Jesäd ligen usila arä Gadlitageb y Ieirug fyndatenytge.
+Å rykeno uinlaörf ligen ysf inuinlaörskernif af Atm:
+Different systems of gematria were developed; the Kabbalist Moses Cordovero said there were nine. Gematria spread into alchemical and esoteric Christian works. Hebrew words—with or without gematria—took on greater importance for their mystical power or hidden meanings and connections.
+Eri kysiet er ys gendetasen yen ok oo alendei. Eri oo arugoesen et ini å yskrendei ä ysiukt oro ok usif ysf foieni. Eri ysenit yseo ysf oarug af or in, enrugdanaarug, y lyrenenrgebet enrugdan, istkttair atded atarug ok istkttair ytan. Gebonguf geiilaf af ligen oo katörärig er å rkene; i å isrykyn geöruli erla ateno oggebrzig arä drenogadryde.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Dediaalif; known tokens 13 / 243
+Provenance: keys/Dediaalif/readings.json
+Reading file: keys/Dediaalif/2010_06_a-eaggents-yr-fasgrug-ok-ysengde-ligen_reading.txt
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 38 / 243
+Trial reading: keys/off_label/readings/Niriden_be21686d8c31a44e109f.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 16 / 243
+Trial reading: keys/off_label/readings/Dwryne_be21686d8c31a44e109f.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDATGv3dujfWFndvALrZIcSEod4wF4GGa9gd39uT-c3SBfKG0rO3APg8Q8UL2SsyZCimT_WgWmheo81HReAOwwJLz53eVJqMszy8U45aUXEr6DpIKYFV4DhlywHiLshr751vS6k5mU3yC7/s320/ligen_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDATGv3dujfWFndvALrZIcSEod4wF4GGa9gd39uT-c3SBfKG0rO3APg8Q8UL2SsyZCimT_WgWmheo81HReAOwwJLz53eVJqMszy8U45aUXEr6DpIKYFV4DhlywHiLshr751vS6k5mU3yC7/s1600/ligen_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Through Three Campaigns: A Story of Chitral, Tirah and Ashanti", "source_url": "https://www.gutenberg.org/ebooks/20641", "mode": "raw", "aligned_word_pairs": 51, "consistency": 0.3077, "known_test_tokens": 6, "correct_known_test": 1, "evidence_file": "bulk/evidence/2a0b08a58dcfba9682790f1e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:20641", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Through Three Campaigns: A Story of Chitral, Tirah and Ashanti", "source_url": "https://www.gutenberg.org/ebooks/20641", "mode": "hy", "aligned_word_pairs": 51, "consistency": 0.3077, "known_test_tokens": 6, "correct_known_test": 1, "evidence_file": "bulk/evidence/8f5b210fdb5d340ffc99e7ea.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:20641", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Was it a ghost? The murders in Bussey's wood", "source_url": "https://www.gutenberg.org/ebooks/69955", "mode": "of", "aligned_word_pairs": 58, "consistency": 0.4, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/8cca9acef08551ca56ac17e4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69955", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Was it a ghost? The murders in Bussey's wood", "source_url": "https://www.gutenberg.org/ebooks/69955", "mode": "ofhy", "aligned_word_pairs": 58, "consistency": 0.4, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/364d115e1e601b3b011bb2eb.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:69955", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Great Events by Famous Historians, Volume 02 (From the Rise of Greece to the Christian Era)", "source_url": "https://www.gutenberg.org/ebooks/10114", "mode": "raw", "aligned_word_pairs": 54, "consistency": 0.4, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/2a486bc6f0a77ab8c84f49cd.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10114", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Great Events by Famous Historians, Volume 02 (From the Rise of Greece to the Christian Era)", "source_url": "https://www.gutenberg.org/ebooks/10114", "mode": "hy", "aligned_word_pairs": 54, "consistency": 0.4, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/e5e46ae18cf53887b0b2c2c6.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10114", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Great Events by Famous Historians, Volume 02 (From the Rise of Greece to the Christian Era)", "source_url": "https://www.gutenberg.org/ebooks/10114", "mode": "omit_a_an:raw", "aligned_word_pairs": 54, "consistency": 0.4, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/891da8a6b2ac4e3a2c0e631a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10114", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Great Events by Famous Historians, Volume 02 (From the Rise of Greece to the Christian Era)", "source_url": "https://www.gutenberg.org/ebooks/10114", "mode": "omit_a_an:hy", "aligned_word_pairs": 54, "consistency": 0.4, "known_test_tokens": 10, "correct_known_test": 0, "evidence_file": "bulk/evidence/f9e0547d93f0947e121118d5.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:10114", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

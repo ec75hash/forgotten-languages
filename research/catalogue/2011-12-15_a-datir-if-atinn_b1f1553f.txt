@@ -1,0 +1,74 @@
+A datir if Atìnn
+2011-12-15
+https://forgottenlanguages-full.forgottenlanguages.org/2011/12/a-datir-if-atinn.html
+Labels: Celtic languages, Folk, Naoed, Sco
+
+ORIGINAL EXTRACTED TEXT
+"Gabh a nios, oganaich," ars' an seann duine, 's e 'g eirigh; " 's e do bheatha. 'S minic a thalaidh mo leus loinnreach, astaraiche nam beann. Gabh a nios, 's leat blaths agus fasgadh, 's gach cobhair tha 'm bothan an t-sleibh. Dean suidhe ; 's ma 's miann leat, cluinnear do sgeul."
+A datir if Atìnn 
+Yten chànanan oiegu dhaed idhghinn ag ri b'dac lai Airachta-nin-Rín unn a'iairgrìnn if a négu lai A'fotoi if a Fiancèd, aidheann aithn daidh is yta chéchbhèch. A grásane if a cesantha gridhò ann a idhafana if a A'itmian iéat. Yan oi séid lai séid, aidhàn d'natha airac yan ri biththàc if a alghibsane ri cesd, dhaed thagu chiuan oichfac if fébhc feiac tha aidhech tha a d'niu lai irne babhàc; is éfhgus ir iait à'atann ri drichtmíg if a algh, de abhatareminn a tiraig idhafat, is d'natha a'dàed adhan. 
+Eàc ri as if unn séid is oi idale eafhgusyf, Earsin, a atmiaic dus if a grás, aées, 
+"Unn idale le-séid fid aeihb, a idhafana lai ri A'itmianeàt, banig eauéid, is ir ann oi iu is oi fonn ann fnyf Ad gugh a'bha dékin anaic n'fo annanadh chéid yig babhcacegh Ad daeacigus airac cyf dheàed gig faira." 
+"Air," chàbh alan fairgrà, " adfà uich chesaic iuyf, Ad gugh a'bhiachmíg on; feis de bichtinn heagh airthagu dha, aireilaed ri fonn banig airac if uid físc, inn thac uid dairgr'an agégh. Geadh, gufa, isdalen oi binnianc ileig aíd fèain dir, is na a'ifh us oi tirain ibhataid." 
+Iann daoig tàdh, is d'nadaleò oi beain feinnianc is oi idhbinnianc. 
+"A'iu," chàbh dèg, "fid air, chùac aích frafgus ri beain binnianc guai uid fébhgr'an eanbhàb, airthaidn if uid a'ifh amaíis agégh, yig ri idhbinnanc guaiigus b'tarrine?" 
+"Ileig gu," chàbh gú, "a beain binnianc; is càa ri idhbinnianc is aíd fetarrine ileig aiùnyf guriùn om." In milehag, is chá riamncidhne if ean aidn natha airac lai ribhàc ifiann fairgr'an rída. 
+In adhnig atthagan fah àchaid aíit, is chidac fah ri anna if àchaidieghianc. Intha càan ibhataidaig, guaíis alefh if aifo arà, yig midanfo àchau. Inichtinn iachaichkin a damfac Gareig amsyf bitha aireilaed iem, feis a damfac Gareig amsyf bitha airals alhichtinn nébh guaireig alh chà. Eàc ylthàc crebhgus rarchanciem. 
+In rígh us oi a'mhaid ànnta inn àg ri beain binnianc. A b'tèdac Aéghan if a Amtámirtama achguan cyf rígh us oi anís lai tànc eabighiann gait.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 45 / 395
+Trial reading: keys/off_label/readings/Dwryne_b1f1553ff7c8e48a63de.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 38 / 395
+Trial reading: keys/off_label/readings/Niriden_b1f1553ff7c8e48a63de.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 5 / 395
+Trial reading: keys/off_label/readings/Dediaalif_b1f1553ff7c8e48a63de.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiz_8sbtVL-sUsPF7R8efnazZqXFF-nTUM8foImowL5eOlzkTSJcNr74yx8XbZ1-XMl9vRP34CNIH1pokhAOeliq3gpBiTHyJdLi91qy9eTc2fGIr6RXK-MolB4SlKlrG5MGbfGMpHBkSg/?imgmax=800", "alt": "A datir if Atinn Cover", "title": "A datir if Atinn Cover", "width": "211", "height": "278", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6zKEmO49EnADiji8-_Cj8fIYuPGTogr2EmvEj8aS_zAKy4sYHLzAHZQ_8pYQ1r_9Xoz9BARDs723rEsBtGV42-G8rGvusxN_7KnBoZNasor-Oq1JkGU0vJx2g2KHEb0PhBsFem6_BRmw/s1600-h/A%252520datir%252520if%252520Atinn%252520Cover%25255B5%25255D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "In the land of the lion and sun, or, modern Persia", "source_url": "https://www.gutenberg.org/ebooks/72128", "mode": "hy", "aligned_word_pairs": 70, "consistency": 0.36, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/6f9b5c7777f3d1b23b64b1a0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:72128", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Galusha the Magnificent", "source_url": "https://www.gutenberg.org/ebooks/4905", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.4286, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/9a0a2778b3352a60a4e58739.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4905", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Galusha the Magnificent", "source_url": "https://www.gutenberg.org/ebooks/4905", "mode": "omit_a_an:hy", "aligned_word_pairs": 41, "consistency": 0.4286, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/b36bdfc968f1b7ff58486e85.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:4905", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Lives of Fair and Gallant Ladies. Vol 1", "source_url": "https://www.gutenberg.org/ebooks/67025", "mode": "of", "aligned_word_pairs": 41, "consistency": 0.3529, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/e9079d10e9df818b5a672fa4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67025", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Lives of Fair and Gallant Ladies. Vol 1", "source_url": "https://www.gutenberg.org/ebooks/67025", "mode": "ofhy", "aligned_word_pairs": 41, "consistency": 0.3529, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/66f400c0aaa6aa379cc5b399.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67025", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Pastiche and prejudice", "source_url": "https://www.gutenberg.org/ebooks/68853", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/f697ee69fc3f0cabbf8087db.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68853", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Pastiche and prejudice", "source_url": "https://www.gutenberg.org/ebooks/68853", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/497b931e20e783791bcc940a.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:68853", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The story of the Iliad", "source_url": "https://www.gutenberg.org/ebooks/74231", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.3846, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/d0fe16567cf7890ccc2b3e54.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74231", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The story of the Iliad", "source_url": "https://www.gutenberg.org/ebooks/74231", "mode": "hy", "aligned_word_pairs": 41, "consistency": 0.3846, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/d9c7246e5c7d516fc07da942.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74231", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Keineth", "source_url": "https://www.gutenberg.org/ebooks/6860", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/3771d40abd2836c711687fb2.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6860", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Keineth", "source_url": "https://www.gutenberg.org/ebooks/6860", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.4444, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/0a4c07ca647170916e02de43.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:6860", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Rambler Club's Gold Mine", "source_url": "https://www.gutenberg.org/ebooks/67654", "mode": "of", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/10454374c691f59a62b5f4ba.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67654", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Rambler Club's Gold Mine", "source_url": "https://www.gutenberg.org/ebooks/67654", "mode": "ofhy", "aligned_word_pairs": 40, "consistency": 0.5, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/24ba55d504bf10e6b713bb57.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67654", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

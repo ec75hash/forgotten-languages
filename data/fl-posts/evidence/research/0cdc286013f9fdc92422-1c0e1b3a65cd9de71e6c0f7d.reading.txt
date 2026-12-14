@@ -1,0 +1,113 @@
+Lá Logwí Wél Lù Sùgwír 6
+https://forgottenlanguages-full.forgottenlanguages.org/2020/08/la-logwi-wel-lu-sugwir-6.html
+STATUS: multi_anchor_source_match
+SOURCE: La nube del no-saber, Spanish edition at MSC Peru
+https://www.mscperu.org/espirit/obras_espir/La%20nube%20del%20no%20saber/la-nube-del-no-saber-anonimo.pdf
+
+Machine source attribution and provisional word mappings; original/source differences require review. This is not a fully reviewed translation.
+
+PARAGRAPH 2 — source_aligned_candidate
+ORIGINAL: Day só yl lònsùlèendí wé aeon sùndí lórdiylár o wé alslólì 
+éabayd màeléndè esmaèdìal slíéa aeon obstáyzá a esdé akdiszeyd, yándí 
+más yl lònsùlèendí wél slomgwíé lirdél o wé yssliluier odède indèrés 
+ledèèal o línylù. Lù wèslo id esdís lònsùlèendís, wébagwíeans o 
+inwébagwíeans, sòan lezás en só lèslis. Wèos lé bagwíé wé id lé 
+endienys lel.
+SOURCE CANDIDATE: y si el pensamiento de un santo particular o de alguna realidad puramente espiritual crea un obstaculo a esta actividad cuanto mas el pensamiento del hombre mortal o de cualquier otro interes material o mundano no digo que estos pensamientos deliberados o indeliberados sean malos en si mismos dios me libre de que me entiendas mal
+LITERAL GLOSS (unknowns in brackets): y si el pensamiento de un santo particular o de alguna realidad puramente espiritual crea un obstaculo a esta actividad cuanto mas el pensamiento del hombre mortal o de cualquier otro interes material o mundano [lu] [weslo] que estos pensamientos [webagwieans] o [inwebagwieans] [soan] [lezas] en si [leslis] dios mi [bagwie] de que mi entiendas mal
+
+PARAGRAPH 3 — source_aligned_candidate
+ORIGINAL: Lù, zá id sle yszeèan wészír es id sòn aeon obstáyzá más 
+ysze ulì awey. Màes só gwésgwès wé edderyd a wèos sòzá, longwè enszìndèerás 
+wésgwènsò lú szìndèndí en alslo infèor a wèos. 10 wé lá lelue id dielu 
+yl slomgwíé wé szìlùslír yánan des lònsùlèendís sòn lògwèlèlùsòs; wé lá 
+wèfénszía endèé lògwèans lirdélàs day eddelúalàs Odèe szìsù sòn zás 
+lònsùlèendís sògwíé zás slomgwíés lirdélàs day sògwíé lás szìsùs ledèèalàs o 
+línylìs. Es másóblà id alóézgwèn en dì léndè són dì szìnsòndilèendí 
+lònsùlèendís éláditus a esdés szìsùs. Lù slay lògwèan en elzá, màes lù es 
+ylló dìssli yssli id dían esdí deslíwé szìli édeldéan wél lògwèan oèfrelìl. 
+Aunue yszeysdè bammao wél lògwèan oèslelìl en yl ganudisli, sóslóes 
+gwèrsláan szìn des szìnsògadnszías.
+SOURCE CANDIDATE: no lo que he querido decir es que son un obstaculo mas que una ayuda pues si buscas de verdad a dios solo nunca encontraras descanso ni contento en algo inferior a dios 10 de la manera que tiene el hombre de conocer cuando sus pensamientos son pecaminosos de la diferencia entre pecados mortales y veniales otra cosa son los pensamientos sobre los hombres mortales y sobre las cosas materiales o mundanas es posible que aparezcan en tu mente sin tu consentimiento pensamientos relativos a estas cosas no hay pecado en ello pues no es culpa tuya ya que todo esto sucede como resultado del pecado original aunque quedaste limpio del pecado original en el bautismo sigues cargado con sus consecuencias
+LITERAL GLOSS (unknowns in brackets): [lu] lo que he [yszeean] decir es que son un obstaculo mas que una ayuda [maes] si [gwesgwes] de [edderyd] a dios solo nunca encontraras [wesgwenso] [lu] [szindendi] en algo inferior a dios 10 de la manera que tiene el hombre de conocer cuando sus pensamientos son pecaminosos de la diferencia entre pecados mortales y veniales otra cosa son los pensamientos sobre los hombres mortales y sobre las cosas materiales o mundanas es posible que [aloezgwen] en [di] mente son [di] consentimiento pensamientos [eladitus] a estas cosas [lu] hay pecado en ello [maes] [lu] es culpa [dissli] ya que todo esto [desliwe] como [edeldean] del pecado [oefrelil] aunque [yszeysde] [bammao] del pecado original en el [ganudisli] [sosloes] cargado con sus consecuencias
+
+PARAGRAPH 4 — source_aligned_candidate
+ORIGINAL: Már zá lèsli, estás obbasláan a égwèbar 
+esdís lònsùlèendís inléwèadéléndè, màes dì lìdìelàba es dégwìl. Só lù zá 
+slaslís, dè màewés edder aresdèean a aler u owèar sògún lás éakszíolus id 
+desszídèn. Só es aeon lònsùlèendí aslàeyblà o dè égadry algún eiyslír 
+lósùan, máwérías sòrlòénwérdè szìnsóndienan al sloslí wél lèsli; day só sò 
+dèedé wé aeon lònsùlèendí wésùslàeyblà o dè dèee a lá lélièa algún 
+égadran anzádesò, máwérías slíwér a aeon sòndilèendí wé énszìr. aeon 
+szìnsòndilèendí dél màewé llàslár a szìndderdirsò en lògwèan slàedde en yl gwèsò 
+wé ulì lòrsòlì id szedde alàslòy wé wèos day id sla sleszì ulì elàkszíón 
+slanyléndél en szìndèe wél gwìen.
+SOURCE CANDIDATE: por lo mismo estas obligado a rechazar estos pensamientos inmediatamente pues tu naturaleza es debil si no lo haces te puedes ver arrastrado a amar u odiar segun las reacciones que susciten si es un pensamiento agradable o te recuerda algun placer pasado podrias sorprenderte consintiendo al goce del mismo y si se trata de un pensamiento desagradable o te trae a la memoria algun recuerdo doloroso podrias ceder a un sentimiento de rencor un consentimiento tal puede llegar a convertirse en pecado grave en el caso de una persona que vive alejada de dios y que ha hecho una eleccion fundamental en contra del bien
+LITERAL GLOSS (unknowns in brackets): por lo mismo estas [obbaslaan] a rechazar estos pensamientos [inleweadelende] [maes] [di] naturaleza es [degwil] si [lu] lo [slaslis] te puedes ver [aresdeean] a amar u [owear] segun las [eaksziolus] que [dessziden] si es un pensamiento [aslaeybla] o te recuerda algun [eiyslir] pasado podrias [sorloenwerde] [szinsondienan] al [slosli] del mismo y si si [deede] de un pensamiento [wesuslaeybla] o te [deee] a la [leliea] algun recuerdo [anzadeso] podrias [sliwer] a un [sondileendi] de rencor un consentimiento tal puede llegar a convertirse en pecado grave en el caso de una persona que vive alejada de dios y que ha hecho una eleccion fundamental en contra del bien
+
+PARAGRAPH 5 — source_aligned_candidate
+ORIGINAL: Lòde en yl gwèsò dìru szìli wé yssliluier 
+odèe lòrsòlì id sónslíeléndè sla élonszíaan a lás adéwíes línylìs, 
+sózá sòèa aeon lògwèan làdde. Al slagwír elàslean dì lian wé szey akdìal, 
+sliszísdè ulì oszíón ewègwèl már wèos, day esdí yszey en mae, aunue dènslás 
+algún wòlzá lósùslide. Lù slay aeon szìnsòndilèendí eiwélù day már esdí, lóe 
+di, sòèa aeon lògwèan más làdde. A lòsùr wé dían esdí, só lòrlèdès id dìs 
+lònsùlèendís, wòldís wé szìndèdel, llàslóen al màndí en id szìnsszíendè day 
+tuzàndéèaléndè tú dè insdélás en elzás, szìn eiwélù szìnsòndilèendí, 
+gwèerías en aeon lògwèan slàedde.
+SOURCE CANDIDATE: pero en el caso tuyo como de cualquier otra persona que sinceramente ha renunciado a las ataduras mundanas solo seria un pecado leve al haber elegido tu modo de vida actual hiciste una opcion radical por dios y esto queda en pie aunque tengas algun fallo pasajero no hay un consentimiento pleno y por esto para ti seria un pecado mas leve a pesar de todo esto si permites que tus pensamientos faltos de control lleguen al punto en que consciente y voluntariamente tu te instalas en ellos con pleno consentimiento caerias en un pecado grave
+LITERAL GLOSS (unknowns in brackets): pero en el caso [diru] como de cualquier otra persona que [sonslielende] ha [elonsziaan] a las [adewies] mundanas solo seria un pecado [ladde] al haber [elaslean] [di] [lian] de vida [akdial] [sliszisde] una [oszion] [ewegwel] por dios y esto queda en [mae] aunque [denslas] algun [wolza] [losuslide] [lu] hay un consentimiento [eiwelu] y por esto para [di] seria un pecado mas [ladde] a pesar de todo esto si [lorledes] que tus pensamientos [woldis] de [szindedel] [llasloen] al punto en que consciente y voluntariamente tu te [insdelas] en ellos con [eiwelu] consentimiento [gweerias] en un pecado grave
+
+PARAGRAPH 6 — source_aligned_candidate
+ORIGINAL: Màes es sóemlòé lògwèan slàedde, só szìn eiwélì 
+szìnszíenszía day asòndilèendí dè lendielus lònsùnan en alslólì lòrsòlì o szìsù 
+ysze inszídén dì szìezón a ulù wé zás sóedè lògwèans gwèmadélàs. Só là ys 
+szeaeldés a alslólì inlásdiszía lósùy o lòésòndè, lòdendí dè dírdìerán 
+wésòos wé eddenslánba e ie; day lá ie es lògwèan. Só enslànwées wéslòészío 
+lòdeslanan már odèe lòrsòlì day ulì eslòszíe wé owèo llàlù wé énszìr day wé 
+láiszíos lòéledìdes, slas deymgwìan a lá enszewèa. Só slíwés a lá szìliwèyd 
+y a lá wésslálì wé slaslír yl gwìen, esdí sò llále lòéba. Só yl lònsùlèendí 
+ysze dè szeelu (o desszídés) está gwèrsláan wé enslàéilèendí day dè slafrí 
+lòédelèr wé dì slolùr, indèbaslànszía, zás anlus észígwìans wé lá slàeszía, wé 
+dì esdéan sòszíal, dìs délàndís o dì gwíllàba, day só tuzàndéèaléndè dè 
+ésloszíslòs en elzá, estás gwègadnan en yl lògwèan wél orslólzá. Só sò dèedé 
+wé aeon lònsùlèendí éfèan a szìsùs ledèèalàs, es wészír, gwìelusdér, 
+másòsóolus u odèdes gwìelus dèrélìlàs id lá slàndè sò awòlì en szìnsòslóir 
+y lláler derus, day só dè lendielus en esdè lònsùlèendí desszídénan yl 
+wésòo, esdí es szìwèszía.
+SOURCE CANDIDATE: pues es siempre pecado grave si con plena conciencia y asentimiento te mantienes pensando en alguna persona o cosa que incitan tu corazon a uno de los siete pecados capitales si le das vueltas a alguna injusticia pasada o presente pronto te torturaran deseos de venganza e ira y la ira es pecado si engendras desprecio profundo por otra persona y una especie de odio lleno de rencor y de juicios prematuros has sucumbido a la envidia si cedes a la comodidad y a la desgana de hacer el bien esto se llama pereza si el pensamiento que te viene o suscitas esta cargado de engreimiento y te hace presumir de tu honor inteligencia los dones recibidos de la gracia de tu estado social tus talentos o tu belleza y si voluntariamente te regocijas en ello estas cayendo en el pecado del orgullo si se trata de un pensamiento referido a cosas materiales es decir bienestar posesiones u otros bienes terrenales que la gente se afana en conseguir y llamar suyos y si te mantienes en este pensamiento suscitando el deseo esto es codicia
+LITERAL GLOSS (unknowns in brackets): [maes] es siempre pecado grave si con [eiweli] conciencia y [asondileendi] te [lendielus] pensando en alguna persona o cosa que [insziden] [di] corazon a uno de los [soede] pecados [gwemadelas] si la [ys] [szeaeldes] a alguna [inlasdiszia] pasada o presente pronto te [dirdieran] deseos de [eddenslanba] e [ie] y la [ie] es pecado si [enslanwees] [wesloeszio] [lodeslanan] por otra persona y una especie de odio lleno de rencor y de juicios prematuros has sucumbido a la envidia si cedes a la [sziliweyd] y a la [wesslali] de [slaslir] el bien esto si [llale] [loeba] si el pensamiento que te viene o suscitas esta cargado de engreimiento y te hace presumir de [di] honor inteligencia los dones recibidos de la gracia de [di] estado social tus talentos o [di] belleza y si voluntariamente te regocijas en ello estas cayendo en el pecado del orgullo si si [deede] de un pensamiento [efean] a cosas materiales es decir [gwielusder] [masosoolus] u otros [gwielus] [derelilas] que la [slande] si [awoli] en [szinsosloir] y [llaler] [derus] y si te [lendielus] en esta pensamiento [desszidenan] el deseo esto es [sziweszia]
+
+PARAGRAPH 7 — source_aligned_candidate
+ORIGINAL: Só deymgwís al wésòo wésòrwélìan wé szìlèys day 
+gwígwìys éwúlìys o en yssliluier odède wé zás sloslís wél frósdí, yl lògwèan 
+sò llále slólá. day wúlìlléndè, yl wésòo ilíszídí wél sloslí gwèrlìl o wé lás 
+gwèèszías day zás slaláslos wé odèdes, esdí sò llále zàláèa. Só dìs erendès 
+lònsùlèendís etugwèn yssliluier eiyslír, lósùan o lòésòndè, day só dè 
+wédielus en él, wészánanlà id eslí eíslís en dì szìezón day id abaléndè 
+dì wésòo gwèrlìl, szìrés yl lòbaslàde wé edderdè eddenszían már yl wélàidè wé lá 
+lósóón. Endínslís lònsùrás id estás en másòsóón wé dían zá id màwèees 
+wésòar day id esdè eiyslír màewé sùdiswòslírdè a lá lòrfkszíón.
+SOURCE CANDIDATE: si sucumbes al deseo desordenado de comidas y bebidas refinadas o en cualquier otro de los goces del gusto el pecado se llama gula y finalmente el deseo ilicito del goce carnal o de las caricias y los halagos de otros esto se llama lujuria si tus errantes pensamientos evocan cualquier placer pasado o presente y si te detienes en el dejandole que eche raices en tu corazon y que alimente tu deseo carnal corres el peligro de verte vencido por el deleite de la pasion entonces pensaras que estas en posesion de todo lo que pudieras desear y que este placer puede satisfacerte a la perfeccion
+LITERAL GLOSS (unknowns in brackets): si [deymgwis] al deseo [wesorwelian] de [szileys] y [gwigwiys] [ewuliys] o en cualquier otro de los goces del [frosdi] el pecado si [llale] [slola] y [wulillende] el deseo [iliszidi] del [slosli] [gwerlil] o de las [gweeszias] y los [slalaslos] de otros esto si [llale] [zalaea] si tus [erendes] pensamientos [etugwen] cualquier [eiyslir] pasado o presente y si te [wedielus] en el [weszananla] que [esli] [eislis] en [di] corazon y que [abalende] [di] deseo [gwerlil] [szires] el [lobaslade] de [edderde] [eddenszian] por el [welaide] de la pasion entonces [lonsuras] que estas en [masosoon] de todo lo que [maweees] desear y que esta [eiyslir] puede [sudiswoslirde] a la [lorfkszion]
+
+PARAGRAPH 8 — source_aligned_candidate
+ORIGINAL: Id yl slomgwíé sla wé dazáer szìn lòészísóón des lònsùlèendís e inkbalìszíolus day 
+eszedér ulì akdidìd wé wésaran szìn éslòkdí al lògwèan eddelúal lù wèslo 
+esdí márue lé lòéoylò yl id tú o yssliluier odèe lòrsòlì wé oeszíón sò 
+slallà éalléndè ganslì yl lòsò wé lá ylló wé lògwèans szìli esdís. Lè 
+indènszíón es málur wé ébaedde lá immárdénszía id dielu lóe di yl 
+lòrgwèdérdè wé dìs lònsùlèendís day wésòos dén lòdendí szìli derslàn, yssli id 
+slas wé alòénwér a égwèbar yl más mílúli wé elzás id màwèee szìnwíszírdè 
+al lògwèan. Dè lòéddenslo id ulì lòrsòlì id lù szeslelá day szìndèdelá des 
+lònsùlèendís, aun ysslinan lù sòan lògwèlèlùsòs en des lòèlédes 
+liszelèendís, dèrlèlìrá már lù yr immárdénszía a zás lògwèans làddes.
+SOURCE CANDIDATE: que el hombre ha de valorar con precision sus pensamientos e inclinaciones y evitar una actitud de descuido con respecto al pecado venial no digo esto porque me preocupe el que tu o cualquier otra persona de oracion se halle realmente bajo el peso de la culpa de pecados como estos mi intencion es poner de relieve la importancia que tiene para ti el percatarte de tus pensamientos y deseos tan pronto como surgen ya que has de aprender a rechazar el mas minimo de ellos que pudiera conducirte al pecado te prevengo que una persona que no vigila y controla sus pensamientos aun cuando no sean pecaminosos en sus primeros movimientos terminara por no dar importancia a los pecados leves
+LITERAL GLOSS (unknowns in brackets): que el hombre ha de [dazaer] con [loeszisoon] sus pensamientos e [inkbalisziolus] y evitar una [akdidid] de [wesaran] con respecto al pecado [eddelual] [lu] [weslo] esto porque mi [loeoylo] el que tu o cualquier otra persona de oracion si [slalla] realmente [gansli] el peso de la culpa de pecados como estos mi intencion es poner de relieve la importancia que tiene para [di] el percatarte de tus pensamientos y deseos tan pronto como surgen ya que has de aprender a rechazar el mas [miluli] de ellos que [maweee] [szinwiszirde] al pecado te [loeddenslo] que una persona que [lu] [szeslela] y [szindedela] sus pensamientos aun cuando [lu] [soan] pecaminosos en sus [loeledes] movimientos [derlelira] por [lu] [yr] importancia a los pecados [laddes]
+
+PARAGRAPH 9 — source_aligned_candidate
+ORIGINAL: Es immásóblà eszedér díys lás wòldés day gwèíys en esdé szey, lòde lá wòldé 
+wé arsslin en dírlù a lòuennos lògwèans wébagwíeans es alslo indílàeblà 
+lóe wen gwésgwè edderywéeléndè lá lòrfkszíón.
+SOURCE CANDIDATE: es imposible evitar todas las faltas y caidas en esta vida pero la falta de cuidado en torno a pequenos pecados deliberados es algo intolerable para quien busca verdaderamente la perfeccion
+LITERAL GLOSS (unknowns in brackets): es imposible evitar todas las [woldes] y [gweiys] en esta vida pero la falta de [arsslin] en [dirlu] a [louennos] pecados [webagwieans] es algo [indilaebla] para quien [gwesgwe] [edderyweelende] la [lorfkszion]

@@ -1,0 +1,82 @@
+Nunāsa a'e lēfo - 南饂鯊 亜夷 冨汚
+https://forgottenlanguages-full.forgottenlanguages.org/2021/02/nunasa-ae-lefo.html
+STATUS: multi_anchor_source_match
+SOURCE: watts_transcripts
+
+
+Machine source attribution and provisional word mappings; original/source differences require review. This is not a fully reviewed translation.
+
+PARAGRAPH 4 — unresolved_alignment
+ORIGINAL: O pālai a'e o le panāfa wāmite, tānuē peila popasa. Pomo pakema lua pokila e a nōnia tāsona ka'tēni, o Pao Lao? Pao Lao e a heaha: tāmāu e a nōnia teaheī lua pokila, o peila Sala. O le moi'tikō novāva o le wālowo ka'tēko; o le sāmuka novāva o le pā'mēgei ka'tēko; o le tāniwo novāva o le ka'tēko meo o le e a fōma a'e taemū; o le na'kikā novāva o le ka'tēko meo o le e a fōma a'e e a feihea puawepo; o le moi'tālo novāva o le ka'tēko meo o le e a fōma a'e puwiī; o le teahila novāva o le ka'tēko meo o le e a fōma a'e moi'sino, moi'sino lua nofi numela, na'neafi popasa, lua nofi fā'lemi.
+SOURCE CANDIDATE: best form+of government you can hardly believe that the universe is a monarchy but to reject the paternalistic image+of god as an idol is not necessarily to be an atheist although i have advocated something called atheism in the name+of god that is to say an experience a contact a relationship with god that is to say with the ground+of your being that does not have to be embodied or expressed in any specific image now theologians on
+LITERAL GLOSS (unknowns in brackets): an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [pomo] [pakema] [lua] [pokila] in the [nonia] [tasona] [ka'teni] an called atheism called atheism in the name+of [tamau] in the [nonia] [teahei] [lua] [pokila] an [peila] [sala] an experience [moi'tiko] [novava] an experience [walowo] [ka'teko] an experience [samuka] [novava] an experience [pa'megei] [ka'teko] an experience [taniwo] [novava] an experience [ka'teko] [meo] an experience in the [foma] [a'e] [taemu] an experience [na'kika] [novava] an experience [ka'teko] [meo] an experience in the [foma] [a'e] in the [feihea] [puawepo] an experience [moi'talo] [novava] an experience [ka'teko] [meo] an experience in the [foma] [a'e] [puwii] an experience [teahila] [novava] an experience [ka'teko] [meo] an experience in the [foma] [a'e] [moi'sino] [moi'sino] [lua] [nofi] [numela] [na'neafi] [popasa] [lua] [nofi] [fa'lemi]
+
+PARAGRAPH 5 — unresolved_alignment
+ORIGINAL: O le wālowo ka'tēko novāva na'niasā vā-foa wālute a'e piluu. E novāva hanā vā-foa o le pā'mēgei ka'tēko; pā'sōpa tāpeu nefo moa ko'nōnia o le e a fōma a'e o le pā'mēgei ka'tēko.
+SOURCE CANDIDATE: an atheist although i have advocated something called atheism in the name+of god that is to say an experience a contact a relationship with
+LITERAL GLOSS (unknowns in brackets): an experience [walowo] [ka'teko] [novava] [na'niasa] [va] [foa] [walute] [a'e] [piluu] in [novava] [hana] [va] [foa] an experience [pa'megei] [ka'teko] [pa'sopa] advocated [nefo] a [ko'nonia] an experience in the [foma] [a'e] an experience [pa'megei] [ka'teko]
+
+PARAGRAPH 6 — unresolved_alignment
+ORIGINAL: O le pā'mēgei ka'tēko novāva hanā vā-foa o le taemū ka'tēko; pā'sōpa tāpeu nefo moa ko'nōnia o le e a fōma a'e o le taemū ka'tēko. O le tua-tua novāva hanā vā-foa o le puawepo ka'tēko; pā'sōpa tāpeu nefo moa ko'nōnia o le e a fōma a'e o le puawepo ka'tēko. O le puawepo ka'tēko novāva hanā vā-foa o le tua-tua; pā'sōpa tāpeu nefo moa ko'nōnia o le e a fōma a'e o le pāwewo ka'tēko. O le pāwewo ka'tēko novāva hanā vā-foa o le moi'sino ka'tēko; pā'sōpa tāpeu nefo moa ko'nōnia o le e a fōma a'e o le moi'sino ka'tēko.
+SOURCE CANDIDATE: if you as a loyal citizen+of this country think that a republic is the best form+of government you can hardly believe that the universe is a monarchy but to reject the paternalistic image+of god as an idol is not necessarily to be an atheist although i have advocated something called atheism in the name+of god that is to say an experience a contact a relationship with god that is to say with the ground+of your being that
+LITERAL GLOSS (unknowns in brackets): an experience [pa'megei] [ka'teko] [novava] [hana] [va] [foa] an experience [taemu] [ka'teko] [pa'sopa] advocated [nefo] a [ko'nonia] an experience in the [foma] [a'e] an experience [taemu] [ka'teko] an experience [tua] [tua] [novava] [hana] [va] [foa] an experience [puawepo] [ka'teko] [pa'sopa] advocated [nefo] a [ko'nonia] an experience in the [foma] [a'e] an experience [puawepo] [ka'teko] an experience [puawepo] [ka'teko] [novava] [hana] [va] [foa] an experience [tua] [tua] [pa'sopa] advocated [nefo] a [ko'nonia] an experience in the [foma] [a'e] an experience [pawewo] [ka'teko] an experience [pawewo] [ka'teko] [novava] [hana] [va] [foa] an experience [moi'sino] [ka'teko] [pa'sopa] advocated [nefo] a [ko'nonia] an experience in the [foma] [a'e] an experience [moi'sino] [ka'teko]
+
+PARAGRAPH 7 — unresolved_alignment
+ORIGINAL: O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le wālowo ka'tēko, pomo pakema e a nōnia notapo lua patō tavai? Pao Lao e a heaha: patō tavai pālala patō na-sa e a heaga leo tāpesa sēfa wāsisa.
+SOURCE CANDIDATE: tradition for an intelligent god is dead theology for what i would call atheism in the name+of god or agnosticism in the name+of god the word agnostic has a curious history it's based
+LITERAL GLOSS (unknowns in brackets): an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [walowo] [ka'teko] [pomo] [pakema] in the [nonia] [notapo] [lua] [pato] [tavai] called atheism in the name+of [pato] [tavai] [palala] [pato] [na] [sa] in the [heaga] [leo] [tapesa] is [wasisa]
+
+PARAGRAPH 8 — unresolved_alignment
+ORIGINAL: O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le pā'mēgei ka'tēko, pomo pakema e a nōnia notapo lua patō tavai? Pao Lao e a heaha: patō tavai pālala patō na-sa e a heaga leo teaheī sēfa wāsisa.
+SOURCE CANDIDATE: tradition for an intelligent god is dead theology for what i would call atheism in the name+of god or agnosticism in the name+of god the word agnostic has a curious history it's based
+LITERAL GLOSS (unknowns in brackets): an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [pa'megei] [ka'teko] [pomo] [pakema] in the [nonia] [notapo] [lua] [pato] [tavai] called atheism in the name+of [pato] [tavai] [palala] [pato] [na] [sa] in the [heaga] [leo] [teahei] is [wasisa]
+
+PARAGRAPH 9 — unresolved_alignment
+ORIGINAL: O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le taemū ka'tēko, pomo pakema e a nōnia notapo lua patō tavai? Pao Lao e a heaha: patō tavai pālala patō na-sa e a heaga leo tākaha sēfa wāsisa.
+SOURCE CANDIDATE: tradition for an intelligent god is dead theology for what i would call atheism in the name+of god or agnosticism in the name+of god the word agnostic has a curious history it's based
+LITERAL GLOSS (unknowns in brackets): an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [taemu] [ka'teko] [pomo] [pakema] in the [nonia] [notapo] [lua] [pato] [tavai] called atheism in the name+of [pato] [tavai] [palala] [pato] [na] [sa] in the [heaga] [leo] [takaha] is [wasisa]
+
+PARAGRAPH 10 — unresolved_alignment
+ORIGINAL: O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le puawepo ka'tēko, pomo pakema e a nōnia notapo lua patō tavai? Pao Lao e a heaha: patō tavai pālala patō na-sa e a heaga leo mea himō sēfa wāsisa.
+SOURCE CANDIDATE: god as an idol is not necessarily to be an atheist although i have advocated something called atheism in the name+of god that is to say an experience a contact a relationship with god that is to
+LITERAL GLOSS (unknowns in brackets): an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [puawepo] [ka'teko] [pomo] [pakema] in the [nonia] [notapo] [lua] [pato] [tavai] called atheism in the name+of [pato] [tavai] [palala] [pato] [na] [sa] in the [heaga] [leo] god that is [wasisa]
+
+PARAGRAPH 11 — unresolved_alignment
+ORIGINAL: O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le pāwewo ka'tēko, pomo pakema e a nōnia notapo lua patō tavai ? Pao Lao e a heaha : patō tavai pālala patō na-sa e a heaga leo poeha sēfa wāsisa.
+SOURCE CANDIDATE: tradition for an intelligent god is dead theology for what i would call atheism in the name+of god or agnosticism in the name+of god the word agnostic has a curious history it's based
+LITERAL GLOSS (unknowns in brackets): an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [pawewo] [ka'teko] [pomo] [pakema] in the [nonia] [notapo] [lua] [pato] [tavai] called atheism in the name+of [pato] [tavai] [palala] [pato] [na] [sa] in the [heaga] [leo] [poeha] is [wasisa]
+
+PARAGRAPH 12 — unresolved_alignment
+ORIGINAL: O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le moi'sino ka'tēko, pomo pakema e a nōnia notapo lua patō tavai? Pao Lao e a heaha: patō tavai pālala patō na-sa e a heaga leo tānāō wāsisa.
+SOURCE CANDIDATE: tradition for an intelligent god is dead theology for what i would call atheism in the name+of god or agnosticism in the name+of god the word agnostic has a curious history it's based
+LITERAL GLOSS (unknowns in brackets): an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [moi'sino] [ka'teko] [pomo] [pakema] in the [nonia] [notapo] [lua] [pato] [tavai] called atheism in the name+of [pato] [tavai] [palala] [pato] [na] [sa] in the [heaga] [leo] [tanao] [wasisa]
+
+PARAGRAPH 13 — unresolved_alignment
+ORIGINAL: O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le wālowo ka'tēko, witāe novāva o le pusaō tā pā'sōpa tāpeu punuī? Pao Lao e a heaha: tāpesa sēfa tuahapo nao o le moa pahe moa ta ra, tāpesa sēfa tuahapo nao o le sa re a Aiana.
+SOURCE CANDIDATE: a monarchy but to reject the paternalistic image+of god as an idol is not necessarily to be an atheist although i have advocated something called atheism in the name+of god that is to say an experience a contact a relationship with god that is to say with the ground+of
+LITERAL GLOSS (unknowns in brackets): an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [walowo] [ka'teko] [witae] [novava] an experience [pusao] relationship [pa'sopa] advocated something called atheism in the name+of [tapesa] is to say an experience a contact a relationship with [tapesa] is to say an experience [sa] [re] the [aiana]
+
+PARAGRAPH 14 — unresolved_alignment
+ORIGINAL: O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le pā'mēgei ka'tēko, witāe novāva o le pusaō tā pā'sōpa tāpeu punuī ? Pao Lao e a heaha : teaheī sēfa tuahapo nao o le moa pahe moa ta ra, teaheī sēfa tuahapo nao o le sa re a Aiana.
+SOURCE CANDIDATE: a monarchy but to reject the paternalistic image+of god as an idol is not necessarily to be an atheist although i have advocated something called atheism in the name+of god that is to say an experience a contact a relationship with god that is to say with the ground+of
+LITERAL GLOSS (unknowns in brackets): an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [pa'megei] [ka'teko] [witae] [novava] an experience [pusao] relationship [pa'sopa] advocated something called atheism in the name+of [teahei] is to say an experience a contact a relationship with [teahei] is to say an experience [sa] [re] the [aiana]
+
+PARAGRAPH 15 — unresolved_alignment
+ORIGINAL: O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le taemū ka'tēko, witāe novāva o le pusaō tā pā'sōpa tāpeu punuī? Pao Lao e a heaha: tākaha sēfa tuahapo nao o le moa pahe moa ta ra, tākaha sēfa tuahapo nao o le sa re a Aiana.
+SOURCE CANDIDATE: a monarchy but to reject the paternalistic image+of god as an idol is not necessarily to be an atheist although i have advocated something called atheism in the name+of god that is to say an experience a contact a relationship with god that is to say with the ground+of
+LITERAL GLOSS (unknowns in brackets): an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [taemu] [ka'teko] [witae] [novava] an experience [pusao] relationship [pa'sopa] advocated something called atheism in the name+of [takaha] is to say an experience a contact a relationship with [takaha] is to say an experience [sa] [re] the [aiana]
+
+PARAGRAPH 16 — unresolved_alignment
+ORIGINAL: O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le puawepo ka'tēko, witāe novāva o le pusaō tā pā'sōpa tāpeu punuī? Pao Lao e a heaha: mea himō sēfa tuahapo nao o le moa pahe moa ta ra, mea himō sēfa tuahapo nao o le sa re a Aiana.
+SOURCE CANDIDATE: a monarchy but to reject the paternalistic image+of god as an idol is not necessarily to be an atheist although i have advocated something called atheism in the name+of god that is to say an experience a contact a relationship with god that is to say with the ground+of
+LITERAL GLOSS (unknowns in brackets): an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [puawepo] [ka'teko] [witae] [novava] an experience [pusao] relationship [pa'sopa] advocated something called atheism in the name+of god that is to say an experience a contact a relationship with god that is to say an experience [sa] [re] the [aiana]
+
+PARAGRAPH 17 — unresolved_alignment
+ORIGINAL: O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le pāwewo ka'tēko, witāe novāva o le pusaō tā pā'sōpa tāpeu punuī? Pao Lao e a heaha: poeha sēfa tuahapo nao o le moa pahe moa ta ra, poeha sēfa tuahapo nao o le sa re a Aiana.
+SOURCE CANDIDATE: a monarchy but to reject the paternalistic image+of god as an idol is not necessarily to be an atheist although i have advocated something called atheism in the name+of god that is to say an experience a contact a relationship with god that is to say with the ground+of
+LITERAL GLOSS (unknowns in brackets): an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [pawewo] [ka'teko] [witae] [novava] an experience [pusao] relationship [pa'sopa] advocated something called atheism in the name+of [poeha] is to say an experience a contact a relationship with [poeha] is to say an experience [sa] [re] the [aiana]
+
+PARAGRAPH 18 — unresolved_alignment
+ORIGINAL: O pālai a'e o le panāfa wāmite, tānuē peila popasa. Seikā pāwewo gēmei o le moi'sino ka'tēko, witāe novāva o le pusaō tā pā'sōpa tāpeu punuī? Pao Lao e a heaha: tānāō tuahapo nao o le moa pahe moa ta ra, tānāō tuahapo nao o le sa re a Aiana.
+SOURCE CANDIDATE: a monarchy but to reject the paternalistic image+of god as an idol is not necessarily to be an atheist although i have advocated something called atheism in the name+of god that is to say an experience a contact a relationship with god that is to say with the ground+of
+LITERAL GLOSS (unknowns in brackets): an [palai] [a'e] an experience [panafa] [wamite] [tanue] [peila] [popasa] [seika] [pawewo] [gemei] an experience [moi'sino] [ka'teko] [witae] [novava] an experience [pusao] relationship [pa'sopa] advocated something called atheism in the name+of [tanao] to say an experience a contact a relationship with [tanao] to say an experience [sa] [re] the [aiana]

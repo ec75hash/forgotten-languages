@@ -1,0 +1,64 @@
+Ignorantia Sacerdotum
+2010-04-10
+https://forgottenlanguages-full.forgottenlanguages.org/2010/04/ignorantia-sacerdotum.html
+Labels: Engbas, Old English, Religion
+
+ORIGINAL EXTRACTED TEXT
+Dis sdìdy eksalèlus slow Engzas láylòoplà id klàrgy ladd záyr enks yé déugslt s' wisók lòrinkiplàs ladd Kèsdian wikterilu issa ardikuládèd raedd s' Amástlàs Kéed id Ardiklàs laedis Wòid. Kapdèr olu afreressos s' deozáslekal ke slisdíèkal wikkgsuund. Odder s' kourso ladd s' tylfd kendìry, skool-wisod deozásleans kalé dí eidake aeon inkéasóng emfasós fudd wòid issa aeon koglúdidde sdédè wilà raz s' slálé dilé liel deozásleans slougslt dí leji slóé dat savo Kèsdians slad aeon wisók lórdikilódion raedd s' zawu ladd s' Kurk. Deso terends làd dí aeon efwùrt ifeshi s' Kurk issa aeon insdidìdion dí leji slóé dat savo Kèsdians slad raz làast aeon wisók unwérsdénwèng ladd s' Kèsdian ézasleon.
+Kapdèr diadd eksalèlus slow s' emaskolódè karèed magsl aeon deridde dí enslóé dis wisók làddel laedis unwérsdénwèng dsuugsl s' ddeloes ladd kounkils, sylùds, id wéalury ke arkwéakonridd léedings. Raedd savo dée ladd deso ddeloes, s' ékiélénts laedis lejíng slóé s' láity klùw s' Kéed id Ardiklàs ladd Wòid yé lóssod fudd dí lósukial klàrgidd, ke dsuugsl deso klàrgy dí s' láitidd:
+Scholars have long recognized the importance of the Fourth Lateran Council to the cultural and religious history of Western Europe. From the fourth century, the Apostles‘ Creed has been seen as foundational to Christian life. In fourth-century Gaul, the Council of Arles required that baptized heretics be tested on the Creed, and the 506 council of Agde required it to be taught to catechumens.
+Kapdèr dée konkerns olu lórdikulár aslòkt laedis lòresonding s' wisóks ladd wikterilu dí s' láitidd, jez., lòreaking. Aeon eksalèlìdion laedis aeon slámplà ladd dée nurks ladd ézasleous insterukdion sha klàrgy id dée sots laedis liwél sorlins sows slow lósukial klàrgy, Ferankiskans, ke Wilèlúkans lòreaked s' wisóks laedis Kèsdian wikterilu. S' wèsteriwédion ladd s' leloskèpts ladd deso nurks sows aeon beroad wèsteriwédion aling lósukial klàrgy, Auslósdilúan kalùns, id Ferankiskan id Wilèlúkan feriars.
+Teaching the Creed and articles of faith in England: Lateran IV to Ignorantia Sacerdotum
+Andrew B. Reeves,
+University of Toronto - 2009
+Frankis, John. ―The Social Context of Vernacular Writing in Thirteenth-Century England: The Evidence of the Manuscripts. Thirteenth-Century England 1 (1985): 175-84
+Harper, John. The Forms and Orders of the Western Liturgy from the Tenth to the Eighteenth Century: A Historical Introduction and Guide for Students and Musicians. Oxford: Clarendon Press, 1991.
+Moorman, John. A History of the Franciscan Order from its Origins to the Year 1517. Oxford: Clarendon Press, 1968.
+Orme, Nicholas. Medieval Schools From Roman Britain to Renaissance England. New Haven: Yale University Press, 2006.
+Rouse, Richard H. and Mary A. Preachers, Florilegia and Sermons: Studies on the Manipulus florum of Thomas of Ireland. Toronto: Pontifical Institute for Mediaeval Studies, 1979.
+Schemmann, Ulrike. Confessional Literature and Lay Education: The Manuel de Pechez as a Book of Good Conduct and Guide to Personal Religion. Düsseldorf : Droste, 2000.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 19 / 289
+Trial reading: keys/off_label/readings/Dwryne_8f74c7de13f7d4911ee9.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 10 / 289
+Trial reading: keys/off_label/readings/Niriden_8f74c7de13f7d4911ee9.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 9 / 289
+Trial reading: keys/off_label/readings/Dediaalif_8f74c7de13f7d4911ee9.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQ2yq-ZE7cyLCSCHczVVVV1-8YcY-30MnEp57SWZQ_xC3KNR7Ri_v8EUxXnHE5ZqgGJWU_3hs-WmXvu1l6QLH4PfNQ8vcBsp4-RhwTq4S-BodvFVdL6ocuLNYojPD96wcDlFZKruT9g_8j/s320/ignorantia_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQ2yq-ZE7cyLCSCHczVVVV1-8YcY-30MnEp57SWZQ_xC3KNR7Ri_v8EUxXnHE5ZqgGJWU_3hs-WmXvu1l6QLH4PfNQ8vcBsp4-RhwTq4S-BodvFVdL6ocuLNYojPD96wcDlFZKruT9g_8j/s1600/ignorantia_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

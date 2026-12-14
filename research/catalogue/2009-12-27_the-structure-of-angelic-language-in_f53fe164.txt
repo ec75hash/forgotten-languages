@@ -1,0 +1,77 @@
+The Structure of the Angelic Language in Tenga Bithnua
+2009-12-27
+https://forgottenlanguages-full.forgottenlanguages.org/2009/12/the-structure-of-angelic-language-in.html
+Labels: Angelic language, Lingua Ignota, Tenga Bithnua
+
+ORIGINAL EXTRACTED TEXT
+S'lánslóaslà raedd Tenga Bithnua gwíars lù banslóisdik éládionsóp dí raedd iz dèenfrádions, gwét iz gwèn gwí eksalèlud ananut emwòsóbáng raedd iz wébajíous ynslàrs. Sleé ren s'élàdant lóeslàefs ladd s'Recensionis Prima sem s'anslàbak lánslóaslà ladd wúbap wùlzáyd ifeshi s'indèrlòédédion raedd iès (id okgwèsóolìlat raedd ládin):
+Hæli habia felebe fæ niteia temnibisse salis sal.
+cluinidsi a scel-sa, a maccu doine, domroidedsa o Dhia do far n-acallaimh.
+“Hear ye this story, O sons of men! I have been sent by God to hold a speech with you.”
+Læ uide fodea tabo abelia albe fab
+in principio fecit Deus caelum et terram
+“In the beginning God created the heaven and the earth.”
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dwryne; known tokens 5 / 78
+Trial reading: keys/off_label/readings/Dwryne_f53fe1640bf6c13bb628.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 3 / 78
+Trial reading: keys/off_label/readings/Niriden_f53fe1640bf6c13bb628.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 2 / 78
+Trial reading: keys/off_label/readings/Dediaalif_f53fe1640bf6c13bb628.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 56,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/the-structure-of-angelic-language-in.html",
+      "title": "The Structure of the Angelic Language in Tenga Bithnua",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYFwusEDu-XU206FcsCqB0_YNNS9poNIzVwkbN4XVIqDkqjZoAaGFTgaul8j9tgwgTva73LVuSRCN_fQ1s4XOlUOkLGjwV9x8qQNC6-Cl6okVtZTmYw_xG7BHfXl9JcRL8Ipul_FNKbtU/s320/tenga_bithnua_cover.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYFwusEDu-XU206FcsCqB0_YNNS9poNIzVwkbN4XVIqDkqjZoAaGFTgaul8j9tgwgTva73LVuSRCN_fQ1s4XOlUOkLGjwV9x8qQNC6-Cl6okVtZTmYw_xG7BHfXl9JcRL8Ipul_FNKbtU/s1600-h/tenga_bithnua_cover.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYFwusEDu-XU206FcsCqB0_YNNS9poNIzVwkbN4XVIqDkqjZoAaGFTgaul8j9tgwgTva73LVuSRCN_fQ1s4XOlUOkLGjwV9x8qQNC6-Cl6okVtZTmYw_xG7BHfXl9JcRL8Ipul_FNKbtU/s1600-h/tenga_bithnua_cover.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_img/APIUysjRSrk11xvy3v-TrmrVstZ0WiYsdtaDnB4oPb4AbcXPRG3uDpwgJDyeD2BenyaCGb17wWEKH0VOHkK5=s1600",
+      "path": "inventory_leads/all_2009_images/56_00.jpg",
+      "sha256": "9f9ee5357f4af990227666ba9775b7b77bdde54c5abe3dd27660ab2ba0c1d48f",
+      "bytes": 38089,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/56_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 1,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": true,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYFwusEDu-XU206FcsCqB0_YNNS9poNIzVwkbN4XVIqDkqjZoAaGFTgaul8j9tgwgTva73LVuSRCN_fQ1s4XOlUOkLGjwV9x8qQNC6-Cl6okVtZTmYw_xG7BHfXl9JcRL8Ipul_FNKbtU/s320/tenga_bithnua_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYFwusEDu-XU206FcsCqB0_YNNS9poNIzVwkbN4XVIqDkqjZoAaGFTgaul8j9tgwgTva73LVuSRCN_fQ1s4XOlUOkLGjwV9x8qQNC6-Cl6okVtZTmYw_xG7BHfXl9JcRL8Ipul_FNKbtU/s1600-h/tenga_bithnua_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+No nonzero partial-key reading is currently recorded for the extracted text.

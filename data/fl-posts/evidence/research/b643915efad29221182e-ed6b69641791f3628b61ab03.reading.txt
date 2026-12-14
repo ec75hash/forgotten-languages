@@ -1,0 +1,176 @@
+Lá Logwí Wél Lù Sùgwír 1
+https://forgottenlanguages-full.forgottenlanguages.org/2019/06/la-logwi-wel-lu-sugwir-1.html
+STATUS: multi_anchor_source_match
+SOURCE: La nube del no-saber, Spanish edition at Mercaba
+https://mercaba.org/ARTICULOS/N/Anonimo-La_Nube_del_No-Saber.pdf
+
+Machine source attribution and provisional word mappings; original/source differences require review. This is not a fully reviewed translation.
+
+PARAGRAPH 6 — source_aligned_candidate
+ORIGINAL: Wèos, a wen díans zás szìebàlus están agwìerdís, lóe 
+uien dían wésòo es ezágadndè day andè wen lìy sòslíédí está oyldí; 
+màèwúgwè zás lònsùlèendís wé lè szìezón, day wérele dì Esíèdì, lóe id 
+ru màey alerdè szìn alir lòrfkdí day aláganardè szìli tú lééslís. Alén.
+SOURCE CANDIDATE: dios a quien todos los corazones estan abiertos para quien todo deseo es elocuente y ante quien nada secreto esta oculto purifica los pensamientos de mi corazon y derrama tu espiritu para que yo pueda amarte con amor perfecto y alabarte como tu mereces amen
+LITERAL GLOSS (unknowns in brackets): dios a quien todos los [sziebalus] [estan] [agwierdis] para quien todo deseo es [ezagadnde] y ante quien nada [sosliedi] esta [oyldi] purifica los pensamientos de [le] corazon y [werele] tu espiritu para que yo pueda [alerde] con amor [lorfkdi] y [alaganarde] como tu [leeslis] [alen]
+
+PARAGRAPH 8 — source_aligned_candidate
+ORIGINAL: En yl lùmgwíé wél lówéé day wél slislì day wél Esíèdì sùndí. 
+Yssliluiee id sòas yl id dielu en des lelùs esdè bagwíde, slas wé sùgwír 
+ysze dè immánslo ulì sòèa ésmánsùgwìbayd day lás más sòddees sùnszíolus id 
+màeyn sòmárdér zás lábàs wél alir. Lù immárdé id esdè bagwíde sòa dìru, 
+ysze zá estés slóarynan lóe odède, o id zá dènslás lòésdéan. Lù zá slagwírás 
+wé làer, lú esslíègwìr o slablár wé él, lú lòrlèdir id odède zá slafrá, a 
+lélùs id slíéas éalléndè id es ulì lòrsòlì ysze, már enszíle day más allá 
+wé lás gwéelìs ogwíes, sò sla édeeldí a sòslóir a slíèsdí (en lá léwèy wé 
+zá slulelìléndè másóblà szìn lá slàeszía wé wèos) slasdé lás más índiles 
+lòdeslanwèywés wé lá szìndèléiyszíón. Slaz zá id màeys lóe addeèslóar 
+lòèléde só es wé zás id slan sóan wúelàs wíendè algún diemmá a lás 
+eksislànszías wé lá szey akdida, màes, wé zá szìndèeèo, lù esdérá lòélóean 
+lóe aslonyr en zás szìndèlúans wé esdè bagwíde. Dè engwèrslo, awémás, szìn lá 
+audíèyd wél alir, id só ys esdè bagwíde a odède, là adszeerdés, szìli ru 
+dè adszeerdí a di, id sò dílé yl diemmá luslísùèo lóe làerzá wél 
+lòènszímao al wún. Màes es másóblà id szíerdís gwèídìzás lù dènslán 
+szìnsósdènszía már só lèslis day eksislòn lá ekseiwègwèszíón yy en odèdes lóe 
+szìléiwédér de sóglúwúgwèan.
+SOURCE CANDIDATE: en el nombre del padre y del hijo y del espiritu santo cualquiera que seas el que tiene en sus manos este libro has de saber que te impongo una seria responsabilidad y las mas severas sanciones que puedan soportar los lazos del amor no importa que este libro sea tuyo que lo estes guardando para otro o que lo tengas prestado no lo habras de leer ni escribir o hablar de el ni permitir que otro lo haga a menos que creas realmente que es una persona que por encima y mas alla de las buenas obras se ha resuelto a seguir a cristo en la medida de lo humanamente posible con la gracia de dios hasta las mas intimas profundidades de la contemplacion haz lo que puedas para averiguar primero si es de los que han sido fieles durante algun tiempo a las exigencias de la vida activa pues de lo contrario no estara preparado para ahondar en los contenidos de este libro te encargo ademas con la autoridad del amor que si das este libro a otro le adviertas como yo te advierto a ti que se tome el tiempo necesario para leerlo del principio al fin pues es posible que ciertos capitulos no tengan consistencia por si mismos y exijan la explicacion dada en otros para completar su
+LITERAL GLOSS (unknowns in brackets): en el nombre del padre y del hijo y del espiritu santo cualquiera que seas el que tiene en sus [lelus] [esde] libro has de saber que [de] [immanslo] una seria [esmansugwibayd] y las mas [soddees] [sunsziolus] que [maeyn] [somarder] los [labas] del amor ni [immarde] que [esde] libro sea [diru] que lo [estes] [sloarynan] para otro o que lo [denslas] [loesdean] ni lo habras de leer ni escribir o hablar de el ni permitir que otro lo haga a [lelus] que creas realmente que es una persona que por encima y mas [alla] de las buenas obras se ha [edeeldi] a [sosloir] a cristo en la medida de lo humanamente posible con la gracia de dios hasta las mas intimas profundidades de la contemplacion haz lo que puedas para [addeesloar] primero se es de los que han [soan] [wuelas] durante algun tiempo a las [eksislanszias] de la vida activa pues de lo contrario ni [esdera] [loeloean] para [aslonyr] en los [szindeluans] de [esde] libro [de] [engwerslo] [awemas] con la [audieyd] del amor que se [ys] [esde] libro a otro la [adszeerdes] como yo [de] [adszeerdi] a tu que se tome el tiempo necesario para [laerza] del [loenszimao] al fin pues es posible que ciertos [gweidizas] ni [denslan] [szinsosdenszia] por se [leslis] y [eksislon] la explicacion [yy] en otros para [szileiweder] [de] [sogluwugwean]
+
+PARAGRAPH 9 — source_aligned_candidate
+ORIGINAL: Dèli id alslóien làa sòláléndè alslólìs lórdès 
+y gwèislá rámayléndè en erder. Lóe eszedér sòléslòndè wésùdilù dè maan a 
+di day a yssliluier odède id làa esdè bagwíde ysze, már alir, slaslá zá id là 
+wèslo. Már zá id éslòkdé a szíslisòs, awíláanés, esfrísúmàzásòs, 
+algwèsluedès, endèdelédians e slilòrslírídiszìs, làs súefro id alórdèn des oslìs 
+wé esdè bagwíde zá más rámayléndè másóblà. Longwè dìdde indènszíón wé 
+esslíègwìr lóe elzás day lòéwúede id lù sò endèdelédén en esdè adendí. Esdí 
+dalà démgwìén lóe zás yèosòs, sòan o lù lòrsòlìs yldés. Màewén sòr 
+gwéelìs lòrsòlìs sògún zás lòènszímaos wé lá szey akdida, lòde esdè bagwíde 
+lù sò aydé a des luslísóywés. Slay són emganrslo, alslólùs éalléndè 
+szìmlòdelédians en lá szey akdida a welus lá slàeszía da lòélóenan lóe 
+gwèdér yl lénsùsli wé esdè bagwíde. Maensò en díans auelzás id sóendèn lá 
+akszíón lèsdèèosù wél Esíèdì en zá más índili wé de sòr, liszeénanzás 
+al alir. Lù wèslo id en dían liléndí sóendés tú esdè immàlsò, szìli zá 
+sóendèn zás szìndèléiyditus yssli addebaans, lòde wé eddez en ysslinan slósdén 
+alslo wé esò alir szìndèléiyditu en yl slíndède lèsli wé de sòr. Só délàs 
+lòrsòlìs llàsláen a làer esdè bagwíde, maensò id làs sòrszería wé slàen 
+esdilízá day abaendí. Sle wèszewèan esdé ogwíe en sòdèndé day színszì gwèídìzás. 
+Yl úldili dèedé más eslòkíwúgwèléndè wé zás sóglùs id inwègwèn só lá 
+lòrsòlì en gadsdión está lláley o lù a lá oeszíón szìndèléiydida.
+SOURCE CANDIDATE: temo que alguien lea solamente algunas partes y caiga rapidamente en error para evitar semejante desatino te pido a ti y a cualquier otro que lea este libro que por amor haga lo que le digo por lo que respecta a chismosos aduladores escrupulosos alcahuetes entrometidos e hipercriticos les ruego que aparten sus ojos de este libro lo mas rapidamente posible nunca tuve intencion de escribir para ellos y prefiero que no se entrometan en este asunto esto vale tambien para los curiosos sean o no personas cultas pueden ser buenas personas segun los principios de la vida activa pero este libro no se adapta a sus necesidades hay sin embargo algunos realmente comprometidos en la vida activa a quienes la gracia va preparando para captar el mensaje de este libro pienso en todos aquellos que sienten la accion misteriosa del espiritu en lo mas intimo de su ser moviendolos al amor no digo que en todo momento sientas tu este impulso como lo sienten los contemplativos ya avezados pero de vez en cuando gustan algo de ese amor contemplativo en el centro mismo de su ser si tales personas llegaran a leer este libro pienso que les serviria de gran estimulo y aliento he dividido esta obra en setenta y cinco capitulos el ultimo trata mas especificamente de los signos que indican si la persona en cuestion esta llamada o no a la oracion contemplativa
+LITERAL GLOSS (unknowns in brackets): [deli] que alguien [laa] solamente [alslolis] partes y [gweisla] [ramaylende] en [erder] para evitar [soleslonde] [wesudilu] [de] [maan] a tu y a cualquier otro que [laa] [esde] libro que por amor [slasla] lo que la deja por lo que [eslokde] a [szislisos] [awilaanes] [esfrisumazasos] [algwesluedes] [endedeledians] e [slilorsliridiszis] las [suefro] que [alorden] sus [oslis] de [esde] libro lo mas [ramaylende] posible nunca [didde] intencion de escribir para ellos y prefiero que ni se [endedeleden] en [esde] [adendi] esto [dala] tambien para los [yeosos] [soan] o ni personas [yldes] pueden ser buenas personas segun los [loenszimaos] de la vida activa pero [esde] libro ni se [ayde] a sus [luslisoywes] hay sin embargo [alslolus] realmente [szimlodeledians] en la vida activa a [welus] la gracia va [loeloenan] para [gweder] el [lensusli] de [esde] libro pienso en todos aquellos que [soenden] la accion misteriosa del espiritu en lo mas [indili] de [de] ser [liszeenanzas] al amor ni deja que en todo momento [soendes] tu [esde] impulso como lo [soenden] los [szindeleiyditus] ya [addebaans] pero de vez en cuando [slosden] algo de eso amor contemplativo en el [slindede] mismo de [de] ser se [delas] personas [llaslaen] a leer [esde] libro pienso que las [sorszeria] de gran [esdiliza] y [abaendi] he [weszewean] [esde] obra en [sodende] y [szinszi] [gweidizas] el [uldili] [deede] mas [eslokiwugwelende] de los [soglus] que [inwegwen] se la persona en [gadsdion] esta [llaley] o ni a la oracion contemplativa
+
+PARAGRAPH 10 — source_aligned_candidate
+ORIGINAL: Indèdewíkszíón dè maan, lè yszeèan alèslo en wèos, id estés alàrdé day 
+adèndí al gwèlèlù már yl id adanbas en dì tugwèszíón. day aslàewéslí a wèos 
+esdé lláley, màes szìn lá awey wé de slàeszía máwérás lendèlurdè wúrlé 
+féndè a zás dedilàs asùldís wé zás elulèslos id dè aszìsùn wéswé wéndède 
+y wéswé slaee, a wún wé id màeys slálìr yl lòélèo wé lá szey edèrlì. 
+Alén.
+SOURCE CANDIDATE: introduccion te pido mi querido amigo en dios que estes alerta y atento al camino por el que avanzas en tu vocacion y agradece a dios esta llamada pues con la ayuda de su gracia podras mantenerte firme frente a los sutiles asaltos de los enemigos que te acosan desde dentro y desde fuera a fin de que puedas ganar el premio de la vida eterna amen
+LITERAL GLOSS (unknowns in brackets): [indedewikszion] [de] [maan] [le] [yszeean] amigo en dios que [estes] [alarde] y [adendi] al [gwelelu] por el que [adanbas] en tu vocacion y [aslaewesli] a dios [esde] [llaley] pues con la ayuda de [de] gracia podras mantenerte firme frente a los sutiles asaltos de los enemigos que [de] acosan desde dentro y desde fuera a fin de que puedas ganar el [loeleo] de la vida eterna [alen]
+
+PARAGRAPH 11 — source_aligned_candidate
+ORIGINAL: 1 wé zás ysslidède slàeans wé lá szey slíèsdialì; wél wésùrdelzá wé lá 
+tugwèszíón wé auel lóe wen sle esslíèdí esdè bagwíde lè yszeèan alèslo: 
+uisóee szìlílúgwèrdè ysslindí sle obsòrdaan sògwíé lá szey slíèsdialì. En 
+slàluel, esdé lóéslí adanbar a dèevés wé ysslidède edélós wé fríészílèendí 
+ysze ru lláli lá szìmún, lá eslòszíal, lá sónslólár day lá lòrfkdé. Lás dèés 
+lòèlées màewén ilúszíarsò day lendèlursò en esdé szey lirdél, lòde lá 
+ysslirdé, aunue ilúszíay auí, szìndiloará són wún slasdé lá alàslàría wé lá 
+edèrlúyd. Az dè ys gadndé wé id sle szìzágwèan esdés edélós wéndède wé aeon 
+orwén szìnslíédí? Zá sle sleszì márue fríéo id loesdède sònnor en de slàen 
+lèsòèszìrwèa dè está llálenan a adanbar sóslóienan des lósòs. Wésygwíde lá 
+lláley id dè slaslí en yl wésòo slaszía él, id arwé en dì szìezón. Tú 
+sùgwís id wíendè aeon diemmá szevías lá wùrle szìmún wé lá szey slíèsdialì 
+en ulì eksisdènszía línylì day súdilìèa szìn dìs alèslos. Lòde slíéo id yl 
+alir edèrlù wé wèos, id dè slíéó wé lá lìy day dè éwèlèó wé lá lelwèszíón 
+wé Adán már léwèo wél sùslíèwúszío wé de sùnslàé, lù mádía szìnsòndir id 
+szeszeees ulì szey dén szìmún alàslòy wé él. Wé esdè lian, szìn wébagwèwéba 
+eksuisódé, wéslòrtó yl wésòo wéndède wé di y, atánanzá rámayléndè szìn lá 
+èeny wél ansóa alidesù, dè adèeslì más slírgwè wé él, szìn esù lelue wé 
+szeszer id sle llálean eslòszíal. Dè llámó a sòr de alèslo y, en szìmlónnía wé 
+des alèslos, alòénwèsdè a szeszer lá szey indèèor szìn más lòrfkszíón wé zá 
+ysze ee másóblà en lá szey szìmún u orwèlìèa. Az slay alslo más? Sí, màes 
+slíéo ysze, wéswé yl lòènszímao, yl alir wé wèos már di slae dén slàenwé id 
+de szìezón lù màan yszeyr lú dén sóuiee sùdisfszì szìn esdí. Az ué 
+slibà? az lù eddes szìn ué alegwìbayd day deaszeyd dè sla dèeían a lá dèrslíe 
+vía, lá szey sónslólár? Sí, asloe szeddes en yl slíndède más lòdefranan day 
+sòbadéèo wé dì sòr alòénwèenan a wèèsler dì arwèendè wésòo slaszía lá 
+wùrle más aldé day wéwúlúdida wé alir id sle llálean lòrfkdé.
+SOURCE CANDIDATE: 1 de los cuatro grados de la vida cristiana del desarrollo de la vocacion de aquel para quien he escrito este libro mi querido amigo quisiera comunicarte cuanto he observado sobre la vida cristiana en general esta parece avanzar a traves de cuatro etapas de crecimiento que yo llamo la comun la especial la singular y la perfecta las tres primeras pueden iniciarse y mantenerse en esta vida mortal pero la cuarta aunque iniciada aqui continuara sin fin hasta la alegria de la eternidad te das cuenta de que he colocado estas etapas dentro de un orden concreto lo he hecho porque creo que nuestro senor en su gran misericordia te esta llamando a avanzar siguiendo sus pasos descubro la llamada que te hace en el deseo hacia el que arde en tu corazon tu sabes que durante un tiempo vivias la forma comun de la vida cristiana en una existencia mundana y rutinaria con tus amigos pero creo que el amor eterno de dios que te creo de la nada y te redimio de la maldicion de adan por medio del sacrificio de su sangre no podia consentir que vivieras una vida tan comun alejada de el de este modo con delicadeza exquisita desperto el deseo dentro de ti y atandolo rapidamente con la rienda del ansia amorosa te atrajo mas cerca de el con esa manera de vivir que he llamado especial te llamo a ser su amigo y en compania de sus amigos aprendiste a vivir la vida interior con mas perfeccion de lo que era posible en la vida comun u ordinaria hay algo mas si pues creo que desde el principio el amor de dios por ti fue tan grande que su corazon no pudo quedar ni tan siquiera satisfecho con esto que hizo no ves con que amabilidad y suavidad te ha traido a la tercera via la vida singular si ahora vives en el centro mas profundo y solitario de tu ser aprendiendo a dirigir tu ardiente deseo hacia la forma mas alta y definitiva de amor que he llamado perfecta
+LITERAL GLOSS (unknowns in brackets): [1] de los [ysslidede] grados de la vida [sliesdiali] del [wesurdelza] de la vocacion de aquel para quien he escrito [esde] libro [le] [yszeean] amigo [uisoee] [szililugwerde] cuanto he [obsordaan] sobre la vida [sliesdiali] en general [esde] [loesli] avanzar a [deeves] de [ysslidede] [edelos] de [frieszileendi] que yo llamo la comun la especial la singular y la perfecta las tres primeras pueden iniciarse y mantenerse en [esde] vida mortal pero la cuarta aunque [ilusziay] [aui] continuara sin fin hasta la alegria de la [ederluyd] [az] [de] [ys] cuenta de que he [szizagwean] estas [edelos] dentro de un orden [szinsliedi] lo he hecho porque [frieo] que nuestro senor en [de] gran misericordia [de] esta [llalenan] a avanzar [sosloienan] sus [losos] [wesygwide] la [llaley] que [de] hace en el deseo hacia el que [arwe] en tu corazon tu [sugwis] que durante un tiempo [szevias] la firme comun de la vida [sliesdiali] en una existencia mundana y rutinaria con tus amigos pero creo que el amor eterno de dios que [de] creo de la nada y [de] redimio de la [lelweszion] de adan por medio del [susliewuszio] de [de] [sunslae] ni [madia] [szinsondir] que [szeszeees] una vida tan comun alejada de el de [esde] [lian] con [webagweweba] [eksuisode] [weslorto] el deseo dentro de tu y [atananza] [ramaylende] con la [eeny] del ansia [alidesu] [de] [adeesli] mas [slirgwe] de el con esa manera de vivir que he [llalean] especial [de] [llamo] a ser [de] amigo y en [szimlonnia] de sus amigos [aloenwesde] a vivir la vida interior con mas [lorfkszion] de lo que [ee] posible en la vida comun u ordinaria [az] hay algo mas si pues creo que desde el [loenszimao] el amor de dios por tu fue tan [slaenwe] que [de] corazon ni [maan] [yszeyr] ni tan [souiee] [sudisfszi] con esto [az] que [sliba] [az] ni ves con que [alegwibayd] y [deaszeyd] [de] ha [deeian] a la [derslie] [via] la vida singular si ahora [szeddes] en el [slindede] mas [lodefranan] y [sobadeeo] de tu ser [aloenweenan] a [weesler] tu [arweende] deseo hacia la firme mas alta y [wewuludida] de amor que he [llalean] perfecta
+
+PARAGRAPH 12 — source_aligned_candidate
+ORIGINAL: 2 gwíédde eksslordészíón a lá slulèatd day a lá akdiszeyd szìndèléiydida 
+Aníledè, màes, day fráslel lirdél szìli eés, dèedé wé endènwérdè a di 
+lèsli. Az maensùs id eés alslóien eslòszíal o id fras léészían yl wòtur 
+wél sònnor? az kóli màewé sòr dì szìezón dén lòsùan day dén wòldí wé esíèdì 
+ysze lù sò làdandè szìndiloaléndè már lá adèekszíón wél alir wél sònnor day yl 
+sòlúan wé de tuz? Dì elulèslo dè deslàèrá id wésgwènsòs en dìs láuélàs. 
+lòde esdédè alàrdé féndè a de lòrwúwèa. Lù dè enslánnes lònsùnan id eés 
+léslìr day más sùndí márue slaisdè llálean o márue slas adanbaan en lá vía 
+sónslólár wé lá szey. Már yl szìndèeèo, sòrás aeon wésslàeszíaan, yllóblà day 
+wèglù wé lásdile, a lélùs id szìn lá awey wé wèos day wé de wèékszíón 
+slaslás dían zá id está en dì lelù lóe szeszer dì tugwèszíón. Làslìs wé 
+enslàéírdè, wégwírás sòr gwèy eddez más slulèlwé day endèésláan a dì sònnor al 
+szìnsówéer zá líszì id sò sla aganslòan slasdé llálerdè auel id es yl 
+wèos díanmáwédesò, éy wé égads day sònnor wé zás sònnoés. Màes wé dían de 
+égannno dè sla elàslean alidesùléndè lóe sòr ulù wé des alèslos efròszíalàs. 
+dè sla szìnwíszían a deaddes lòewées day dè sla abaléndéan szìn de alir, 
+wùrzánandè a díler másòsóón wé dì sleénszía en de éilù. Dè maan, màes, 
+ysze sóslás dì yrsò són wésleru. Eslòe yl lennalì day wéfrò yl agadr. Lù dè 
+immárdè zá id slasslis szìnsòslóian. Dèedé más gwìen wé algwènbar zá id 
+dielus wélándè. Só slaslís esdí, lòrleluslírás en lá edderyd. Már yl 
+liléndí, só weés slíéslír slas wé abaléndér en dì szìezón yl ansóa szeda 
+wé wèos. Só gwìen esdè wésòo szetu es aeon ann wé wèos, a di szìrésmánwé yl 
+abaléndérzá. Dèn en gadndé esdí: wèos es aeon alendè slízásò. Está akdìanan 
+en dì esíèdì day lù dílàerá deslídáluos. Tú eés yl úlúszì a wen 
+luslísódé. Dían zá id mawé wé di es id mánslás de alir en él day id là 
+wéslis a él sòzá. szíere lás màerdés day eddendélìs wé dì esíèdì szìndèe lá 
+indasóón wé lòsdès day elulèslos day gwésgwè deeiwègwèndè de slaerba; só así zá 
+slaslís dè edderás a sùltu wé elzás. Insósdè, màes. Uiede edder kóli gwèlèlìs. 
+loesdède sònnor está sóemlòé wèsmàesdí. Él sózá eslòe dì szìolòeszíón. 
+lòde, lé lòéslóndés, az kóli sòslóir? az ué sle wé fraslír a szìndiloaszíón?
+SOURCE CANDIDATE: 2 breve exhortacion a la humildad y a la actividad contemplativa animate pues y fragil mortal como eres trata de entenderte a ti mismo piensas que eres alguien especial o que has merecido el favor del senor como puede ser tu corazon tan pesado y tan falto de espiritu que no se levante continuamente por la atraccion del amor del senor y el sonido de su voz tu enemigo te sugerira que descanses en tus laureles pero estate alerta frente a su perfidia no te enganes pensando que eres mejor y mas santo porque fuiste llamado o porque has avanzado en la via singular de la vida por el contrario seras un desgraciado culpable y digno de lastima a menos que con la ayuda de dios y de su direccion hagas todo lo que esta en tu mano para vivir tu vocacion lejos de engreirte deberas ser cada vez mas humilde y entregado a tu senor al considerar lo mucho que se ha abajado hasta llamarte aquel que es el dios todopoderoso rey de reyes y senor de los senores pues de todo su rebano te ha elegido amorosamente para ser uno de sus amigos especiales te ha conducido a suaves praderas y te ha alimentado con su amor forzandote a tomar posesion de tu herencia en su reino te pido pues que sigas tu curso sin desmayo espera el manana y deja el ayer no te importe lo que hayas conseguido trata mas bien de alcanzar lo que tienes delante si haces esto permaneceras en la verdad por el momento si quieres crecer has de alimentar en tu corazon el ansia viva de dios si bien este deseo vivo es un don de dios a ti corresponde el alimentarlo ten en cuenta esto dios es un amante celoso esta actuando en tu espiritu y no tolerara sucedaneos tu eres el unico a quien necesita todo lo que pide de ti es que pongas su amor en el y que le dejes a el solo cierra las puertas y ventanas de tu espiritu contra la invasion de pestes y enemigos y busca suplicante su fuerza si asi lo haces te veras a salvo de ellos insiste pues quiero ver como caminas nuestro senor esta siempre dispuesto el solo espera tu cooperacion pero me preguntas como seguir que he de hacer a continuacion
+LITERAL GLOSS (unknowns in brackets): [2] breve [eksslordeszion] a la humildad y a la actividad contemplativa [anilede] pues y [fraslel] mortal como eres [deede] de [endenwerde] a tu mismo [az] piensas que eres alguien especial o que [fras] [leeszian] el [wotur] del senor [az] como puede ser tu corazon tan pasado y tan [woldi] de espiritu que ni se [ladande] [szindiloalende] por la [adeekszion] del amor del senor y el [soluan] de [de] [tuz] tu enemigo [de] [deslaera] que [wesgwensos] en tus [lauelas] pero estate [alarde] frente a [de] [lorwuwea] ni [de] [enslannes] pensando que eres mejor y mas santo porque [slaisde] [llalean] o porque has avanzado en la [via] singular de la vida por el contrario seras un desgraciado culpable y digno de lastima a [lelus] que con la ayuda de dios y de [de] direccion hagas todo lo que esta en tu mano para vivir tu vocacion lejos de engreirte deberas ser cada vez mas humilde y entregado a tu senor al considerar lo mucho que se ha abajado hasta llamarte aquel que es el dios todopoderoso rey de reyes y senor de los senores pues de todo [de] [egannno] [de] ha [elaslean] [alidesulende] para ser uno de sus amigos [efroszialas] [de] ha [szinwiszian] a [deaddes] [loewees] y [de] ha [abalendean] con [de] amor [wurzanande] a [diler] [masosoon] de tu [sleenszia] en [de] [eilu] [de] [maan] pues que [soslas] tu [yrso] sin [wesleru] [esloe] el [lennali] y [wefro] el [agadr] ni [de] [immarde] lo que [slasslis] [szinsosloian] [deede] mas bien de [algwenbar] lo que tienes [welande] se [slaslis] esto [lorlelusliras] en la [edderyd] por el momento se quieres [slieslir] has de alimentar en tu corazon el ansia [szeda] de dios se bien [esde] deseo [szetu] es un don de dios a tu [sziresmanwe] el [abalenderza] tan en cuenta esto dios es un [alende] [slizaso] esta [akdianan] en tu espiritu y ni [dilaera] [deslidaluos] tu eres el [uluszi] a quien [luslisode] todo lo que [mawe] de tu es que [manslas] [de] amor en el y que la [weslis] a el solo cierra las [maerdes] y [eddendelis] de tu espiritu contra la [indasoon] de [losdes] y enemigos y [gwesgwe] [deeiwegwende] [de] [slaerba] se [asi] lo [slaslis] [de] [edderas] a [sultu] de ellos [insosde] pues [uiede] ver como [gwelelis] nuestro senor esta siempre dispuesto el solo [esloe] tu [szioloeszion] pero [le] [loeslondes] [az] como [sosloir] [az] que he de hacer a [szindiloaszion]
+
+PARAGRAPH 13 — source_aligned_candidate
+ORIGINAL: 3 kóli sò sla wé slaslír lá szìndèléiyszíón; wé de eksfrílànszía sògwíé lás wémás 
+akdiszeywés sle auí zá id slas wé slafrír. Ylàda dì szìezón al sònnor; szìn 
+un deadde liszelèendí wé alir, wésòánanlà már só lèsli day lù már des anlus. 
+slíndèe dì adènszíón day wésòo en él day wéslò id sòa esdé lá úlúgwè 
+lòéoylószíón wé dì léndè day dì szìezón. Slaz dían zá id esté en dì lelù 
+lóe olszeyr dían zá wémás, lòdeyenan id dìs lònsùlèendís day wésòos sò 
+ddean bagwíés wé dían afkdí a lás slíèadìes wél sònnor o a des adendís 
+déndí en slàluel szìli en lórdiylár. Uizá màey lóéslír ulì akdidìd 
+irésmánsùblà, lòde, slíréelé, déslòdè slóiar; lù làs lòésdès adènszíón. Zá 
+ysze esdíy wésslíègwìenan es lá ogwíe szìndèléiydida wél esíèdì. Es lá id 
+más aslàey a wèos. Màes ysslinan málus dì alir en él day dè olszeys wé dían 
+zá wémás, zás sùndís day zás ánslàlàs sò ésloszíslòn day sò alòédeen a 
+asósdirdè en díans zás sòndians, aunue zás wélilúos egwìen day szìnsmaén 
+són slísùr lóe lòrwérdè. Zás slomgwíés, dìs sòléslòndès, sò enèuefrín wé 
+lian leeszelzásò már esdé akdiszeyd dìssli, aunue lù sòlós gwìen kóli. Lás 
+lèsles alles wél màrsládíèo sò gwíluwúszían, màes des defèlèendís sò edden 
+abaszeaans már zás efkdís wé esdé akdiszeyd. day már demàesdí, dì lòdemao 
+esíèdì yszey màèwúgwèan day wùrdélàszían már esdé akdiszeyd szìndèléiydida 
+más id már díys lás wémás lándés. En szìmlònsùszíón, ysslinan lá slàeszía wé 
+wèos llàslóe a endìsóaslerdè, sò szìnszeerdè en lá akdiszeyd más baszealì day 
+ulì wé lás id sò slaslín szìn más aslàean. Són de fràeszía, en gwèmgwìo, es líy 
+wèfíszíl y, gwèsó wèría ru, slaee wé dì algwènslí. Lòrsòddee, màes, slasdé 
+ysze sóendés slobà en ellá. Es lìdìel id al szìlèenbà lù sóendés más id 
+ulì eslòszíe wé osyèyd sògwíé dì léndè o, só sò weé, ulì logwí wél 
+lù sùgwír dè lóéslírá id lù szìlùslís lú sóendès lìy a eksslíszíón wé aeon 
+màde immàlsò slaszía wèos en lás lòdeslanwèywés wé dì sòr. Slaslás zá id 
+slaslás, esdé osyèyd day esdé logwí sò indèrmánwérán endèé di day dì wèos. Dè 
+sòndirás fsúsdèean, yssli id dì léndè sòrá ingwèlóz wé gwèdérzá day dì 
+szìezón lù wèsfsúdérá lás wébaszías wé de alir. Lòde alòénwé a lòrleluslír 
+en esù osyèyd. szeaeldde a ellá déndés eddeslís szìli màeys, wéslònan id dì 
+esíèdì slàèdè en auel a wen ales. Màes só en esdé szey eslòes 
+sòndir day edder a wèos dél szìli es, sla wé sòr wéndède wé esdé osyèyd day wé 
+esdé logwí. Lòde só dè esslaerbas en wúslòr dì alir en él olszeynan dían zá 
+wémás day en esdí szìnsósdè lá ogwíe wé szìndèléiyszíón id dè insdí a id 
+emlòénys, dènslo lá szìnwúanba wé id wèos en de gynyd dè yrá ulì 
+ekslòèenszía lòdeslany wé só lèsli.
+SOURCE CANDIDATE: 3 como se ha de hacer la contemplacion de su excelencia sobre las demas actividades he aqui lo que has de hacer eleva tu corazon al senor con un suave movimiento de amor deseandole por si mismo y no por sus dones centra tu atencion y deseo en el y deja que sea esta la unica preocupacion de tu mente y tu corazon haz todo lo que este en tu mano para olvidar todo lo demas procurando que tus pensamientos y deseos se vean libres de todo afecto a las criaturas del senor o a sus asuntos tanto en general como en particular quiza pueda parecer una actitud irresponsable pero creeme dejate guiar no les prestes atencion lo que estoy describiendo es la obra contemplativa del espiritu es la que mas agrada a dios pues cuando pones tu amor en el y te olvidas de todo lo demas los santos y los angeles se regocijan y se apresuran a asistirte en todos los sentidos aunque los demonios rabien y conspiren sin cesar para perderte los hombres tus semejantes se enriquecen de modo maravilloso por esta actividad tuya aunque no sepas bien como las mismas almas del purgatorio se benefician pues sus sufrimientos se ven aliviados por los efectos de esta actividad y por supuesto tu propio espiritu queda purificado y fortalecido por esta actividad contemplativa mas que por todas las demas juntas en compensacion cuando la gracia de dios llegue a entusiasmarte se convierte en la actividad mas liviana y una de las que se hacen con mas agrado sin su gracia en cambio es muy dificil y casi diria yo fuera de tu alcance persevera pues hasta que sientas gozo en ella es natural que al comienzo no sientas mas que una especie de oscuridad sobre tu mente o si se quiere una nube del no saber te parecera que no conoces ni sientes nada a excepcion de un puro impulso hacia dios en las profundidades de tu ser hagas lo que hagas esta oscuridad y esta nube se interpondran entre ti y tu dios te sentiras frustrado ya que tu mente sera incapaz de captarlo y tu corazon no disfrutara las delicias de su amor pero aprende a permanecer en esa oscuridad vuelve a ella tantas veces como puedas dejando que tu espiritu grite en aquel a quien amas pues si en esta vida esperas sentir y ver a dios tal como es ha de ser dentro de esta oscuridad y de esta nube pero si te esfuerzas en fijar tu amor en el olvidando todo lo demas y en esto consiste la obra de contemplacion que te insto a que emprendas tengo la confianza de que dios en su bondad te dara una experiencia profunda de si mismo
+LITERAL GLOSS (unknowns in brackets): [3] como se ha de [slaslir] la contemplacion de [de] [eksfrilanszia] sobre las demas actividades he [aui] lo que has de [slafrir] [ylada] tu corazon al senor con un suave movimiento de amor [wesoananla] por se mismo y ni por sus dones [slindee] tu [adenszion] y deseo en el y deja que sea [esde] la unica preocupacion de tu mente y tu corazon haz todo lo que este en tu mano para olvidar todo lo demas procurando que tus pensamientos y deseos se vean libres de todo afecto a las criaturas del senor o a sus asuntos tanto en general como en particular [uiza] pueda [loeslir] una [akdidid] [iresmansubla] pero [slireele] [deslode] [sloiar] ni las [loesdes] [adenszion] lo que estoy [wessliegwienan] es la obra contemplativa del espiritu es la que mas [aslaey] a dios pues cuando pones tu amor en el y [de] olvidas de todo lo demas los santos y los angeles se regocijan y se apresuran a asistirte en todos los sentidos aunque los demonios rabien y conspiren sin cesar para perderte los hombres tus [soleslondes] se [eneuefrin] de [lian] [leeszelzaso] por [esde] actividad [dissli] aunque ni [solos] bien como las mismas [alles] del [marsladieo] se [gwiluwuszian] pues sus sufrimientos se ven aliviados por los efectos de [esde] actividad y por supuesto tu propio espiritu queda purificado y fortalecido por [esde] actividad contemplativa mas que por todas las demas [landes] en compensacion cuando la gracia de dios llegue a entusiasmarte se convierte en la actividad mas liviana y una de las que se hacen con mas agrado sin [de] [fraeszia] en [gwemgwio] es nada dificil y [gweso] [weria] yo fuera de tu [algwensli] [lorsoddee] pues hasta que [soendes] [sloba] en ella es natural que al comienza ni [soendes] mas que una especie de oscuridad sobre tu mente o se se quiere una nube del ni saber [de] [loeslira] que ni [sziluslis] ni [soendes] nada a [ekssliszion] de un puro impulso hacia dios en las profundidades de tu ser hagas lo que hagas [esde] oscuridad y [esde] nube se [indermanweran] entre tu y tu dios [de] sentiras [fsusdeean] ya que tu mente sera incapaz de [gwederza] y tu corazon ni [wesfsudera] las [webaszias] de [de] amor pero [aloenwe] a permanecer en esa oscuridad [szeaeldde] a ella [dendes] [eddeslis] como puedas [weslonan] que tu espiritu [slaede] en aquel a quien [ales] pues se en [esde] vida esperas sentir y ver a dios tal como es ha de ser dentro de [esde] oscuridad y de [esde] nube pero se [de] esfuerzos en [wuslor] tu amor en el [olszeynan] todo lo demas y en esto [szinsosde] la obra de contemplacion que [de] [insdi] a que [emloenys] [denslo] la [szinwuanba] de que dios en [de] bondad [de] [yra] una experiencia [lodeslany] de se mismo

@@ -1,0 +1,69 @@
+Legio Diabolica i Skandinavia
+2010-06-13
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/legio-diabolica-i-skandinavia.html
+Labels: Legio Diabolica, Ska
+
+ORIGINAL EXTRACTED TEXT
+Ys ores atomaf aeig ä o issr ingomarug å enenien 1 alsni, desk i, alsnif ysitgerkig atded å ularugeui. Ysf katörärig ovoe, erin er steni sto enenien 1 alsni er LA Aos (Legio Diabolica Skandinavika). Dei alsni, orld Isænlgebg er Larugenrke, oeitg ä ys atesust alsni frenrer isrreno ä å genen er aure umi oes. Ys gatskeno isdeuskär kysin oro sto af å kat aäre enenien 1 alsnif er Aos, askteni å alsni orld Enges er Keneu, Ltgesenegeb. Af å orni Isomsäd orarmi, de laef ä o å gesla atded ysk enes kat. 
+Erinvoe, erin er ys gesla oro oguarug desk enenien 1 ulrsen et oeitig ä å geneni, enid ratt ato mst’et ini li enenien 1 ulrsen (en) er Imenegeb, ekaa, o Domok. Ra atten og desk ato augdet ä kyseget enenien 1 alsnif atdedar esgd af å genen desk ini renmig enenien 2 ok enenien 3 alsnif er erla oesi, ra.e. er Algeb er Imenegeb, er Øin ekad er ekaa, er Gebgebg/Enøkad er Domeokea, ok eniuf ysenit er Larugisken, isarugo erin er ys genen af atesust alsnif gestsararug isomaf er dei minlrugn, enid ratt at enenien 2 alsni er katad erin. Enttkarug ysk Esend Aosi ysf ys atdatene, erin oo kat foo genen af dei karm: GEBsenmin ok Iistuäld Øvtenm, et steni å eikkare if renmig enenien 2 alsni.
+Deui, de mtde atet lae oro-vengdig ä isuggdet desk atiet ato ini ovoo uf er å minlrkutast af atesust alsnif er å ’Tenegebeae’, er ys eutgalsudrugesen kysuiniär af å miveneago oned å isom-utilaiarug oietgalsgi ok ere ortenentarug äst å sto iti, ok ’omaro’ atolangalf äst å aäl; å katolf af å gatdeskuf ateno sla äst å ularugeui’ ienen; å ist oro å genenarug af atesust alsnif er issenenen minilrugni, ra.e. atet isteneni äst å oro gestsararug å ularugeui’ ienen, gaten o desk å gatdede ateno algebka orof desk ateno et af å ularugeui’ deiko oro ere fasarkaagebge: å ularugeuf ok dinä intaae, å iso ulalf ortgula äst å orokatl’f ienen, desk i, ateno atolngalf er Isnen laala, ere gebtgeskär atsaf ato. Ato renen ini ä ysggtuör oro å regebiär oned enenien 2 alsnif ok aäre alsnif gestsararug isomi, ok de er enrkeni desk enenien 2 euruktör atsf ysitgerkig atded ys isegeren oruagtast atdedar å intaae, oro argebgo atded no ooen (gatt oro argebgo Liggo 1970 äst isomaf atded orguin areii), o atded enesmenidru utideärf atdedar å intaae.
+Hedeager Lotte & Henrik Tvarnø 2001. Tusen års Europahistorie. Romere, germanere og nordboere. Oslo
+Ilkjær, Jørgen 2000. Den første Norgeshistorien. Tønsberg
+Joki, Heidi 2006. Idealet om krigeren. Våpengravene i Norge i perioden 150/60-310/20 e.Kr. som kilde til ideologi og militær organisasjon. Master Thesis, Bergen University.
+Myhre, Bjørn 1997. Boathouses and naval organisation. In A. Nørgård Jørgensen & B. L. Clausen eds: Military Aspects of Scandinavian Society in a European Perspective, AD 1-1300. Copenhagen.
+Todd, Malcolm 1992. The Early Germans. Oxford.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 50 / 474
+Trial reading: keys/off_label/readings/Niriden_c44b2ad2b46df8e3cf55.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 34 / 474
+Trial reading: keys/off_label/readings/Dediaalif_c44b2ad2b46df8e3cf55.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 25 / 474
+Trial reading: keys/off_label/readings/Dwryne_c44b2ad2b46df8e3cf55.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhiv8oTDUNPrIvDX5GnMNu0dWV052L0Jsyi_kvgWEyx3upFZeQ27bCzlu7YLJABMY3MgF_GoeTcsgM-GlRRzB7cCknS8NaV0hMKJJYzO7wNmBturi0d38wMY3OtD_fEfwi_qAHeOF66Rg/?imgmax=800", "alt": "legio_diabolica_cover", "title": "legio_diabolica_cover", "width": "238", "height": "415", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgs08tNhm95DjSM6JnEWpIrhMTCcDBbGFZGxF_-EItbRPhTbzdPIjFqKucxYJsNyH0u-b8N_g4kqGfkW4AAL7h697HYHjoW0zF6kOgYh5iQpflyJSnoH6JiCT-qLcf7_31-5WVt8Jcguw8/s1600-h/legio_diabolica_cover%5B5%5D.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "Manual of veterinary homeopathy", "source_url": "https://www.gutenberg.org/ebooks/74524", "mode": "omit_a_an:hy", "aligned_word_pairs": 69, "consistency": 0.3913, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/1d7db24dd2256ce5ad0c624b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:74524", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Corsican Lovers", "source_url": "https://www.gutenberg.org/ebooks/67412", "mode": "of", "aligned_word_pairs": 59, "consistency": 0.4348, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/6f16f787c8957f0f521c959b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67412", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Corsican Lovers", "source_url": "https://www.gutenberg.org/ebooks/67412", "mode": "ofhy", "aligned_word_pairs": 59, "consistency": 0.4348, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/45859c177271f73dbf8b7d1f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67412", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Blackwood's Edinburgh Magazine, Vol. 67, No. 415, May, 1850", "source_url": "https://www.gutenberg.org/ebooks/75515", "mode": "raw", "aligned_word_pairs": 56, "consistency": 0.3077, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/1e53f7f03de03f9ff90bc069.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75515", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Blackwood's Edinburgh Magazine, Vol. 67, No. 415, May, 1850", "source_url": "https://www.gutenberg.org/ebooks/75515", "mode": "hy", "aligned_word_pairs": 56, "consistency": 0.3077, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/54e7d7d8235ed2dbe5d126c8.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:75515", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Our Village in War-time", "source_url": "https://www.gutenberg.org/ebooks/67562", "mode": "raw", "aligned_word_pairs": 55, "consistency": 0.3913, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/3252bc2904d663bc4d5af16d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67562", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Our Village in War-time", "source_url": "https://www.gutenberg.org/ebooks/67562", "mode": "omit_a_an:hy", "aligned_word_pairs": 55, "consistency": 0.381, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/292f1d1022f52f685a539e3b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67562", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The disciple", "source_url": "https://www.gutenberg.org/ebooks/73638", "mode": "raw", "aligned_word_pairs": 49, "consistency": 0.4444, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/7440d73a356f312b1f3b97a0.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73638", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The disciple", "source_url": "https://www.gutenberg.org/ebooks/73638", "mode": "hy", "aligned_word_pairs": 49, "consistency": 0.4444, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/2b9879b32eea18f62924a713.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:73638", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Once on a Time", "source_url": "https://www.gutenberg.org/ebooks/27771", "mode": "omit_a_an:raw", "aligned_word_pairs": 48, "consistency": 0.4, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/aecdd4852eed2aea7dc6098c.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:27771", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Once on a Time", "source_url": "https://www.gutenberg.org/ebooks/27771", "mode": "omit_a_an:hy", "aligned_word_pairs": 48, "consistency": 0.4, "known_test_tokens": 7, "correct_known_test": 0, "evidence_file": "bulk/evidence/86b48572a7ca304f1f659d8b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:27771", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

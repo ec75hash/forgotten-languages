@@ -1,0 +1,111 @@
+Βιδαι τε καυται μει βαφει
+https://forgottenlanguages-full.forgottenlanguages.org/2020/02/blog-post_11.html
+STATUS: multi_anchor_source_match
+SOURCE: La nube del no-saber, Spanish edition at MSC Peru
+https://www.mscperu.org/espirit/obras_espir/La%20nube%20del%20no%20saber/la-nube-del-no-saber-anonimo.pdf
+
+Machine source attribution and provisional word mappings; original/source differences require review. This is not a fully reviewed translation.
+
+PARAGRAPH 3 — source_aligned_candidate
+ORIGINAL: Καιυ υτ βυφυ, υς κεπται υτ ται κοπκεμπεσφευν, ται κερσυμαι αι νιυ βι 
+μυμιεσδαι τι μευ κισμυπκαρι  οεσι κυε κριτιυ νιυ μυμιεσφευτ αρι νιυ 
+οκτιρβι υτ ται οκεσι νιυ ται κοπκεμπεσφευν, βιυ καρπυμνιρε ται 
+τιμυιεφβι: νινμυνα. Υτ βυδαι ται νιμας, κομαι υμ κομερ, κεκε κεv νυσμιρ, 
+ται μυμιεσφευτ υρι ται ισμες. Υβικει τυσι υς τισμυσι νιυ κεμυς κεv φριο; 
+μυαρδαβιυ κοπκεσι υμ υς κκαραι κυς μαρι αι κυς μεφυσι υτ ται βικταις, 
+ται οεσφευτ αι υμ κομψυμισαι βυφεμ. Υτ βυδαρι υσκερι κε ζαις, ισπιβυ, 
+τιμαιυ υμ τεφνιραι νιμ μεδιο. Κεραι υτ υμ μυς ναι μυαρνιρι με υτ 
+ιτιμιδεφ, νιτιαριαι καιυ νυνκαι κκαετισρι υτ υσκει οκεσι νιμ μυς. αρι 
+νιυ ναρβιυ κυεφκε, υτ υφεκβυ, νιυ καιυ υτ υσκει βιδαι βιυ βιρα 
+ιμπζαικλευ κοπκινυι υτ υσκει οκεσι κοτ ται ελεναι ιπκεφσιδεφ ναισπκευ 
+βυδαι υμ λεμλα. Ται δεφερμεδεφ, τυσι κ ακαιρι νιμ καιρπαι κεv νιμ 
+υσπιριτυ κεv οβισρι κεμνυμεσκλερι νεκκαριδεπιρι νιυ ται ναταισλεζαι βιυ 
+νιc αρατ κεμδισπυκαρται κεv παρκεδαι νιυ τυρι λτυρις. Μει ελεναι λεμλα, 
+τιτ υμκαρμο, βιυ κυμτιc αι καιυ βιυ μαπκεφμαρι λεμπισυ κοτ καιτ ανιμαι 
+κεv τι κυιερκαρ, κοτ λεμρια. Ται καιυ κυιεραι νιφε υρι καιυ κοτ υμ 
+νιτιαι κυεφιρι κερμεπεκε υτ υλεσι υτ κυεπδαι ιπκερφιετ οβισρι κε ζαις.
+SOURCE CANDIDATE: que en todo excepto en la contemplacion la persona ha de ser moderada si me preguntas ahora que clase de moderacion has de observar en la obra de la contemplacion te respondere lo siguiente ninguna en todo lo demas como el comer beber y dormir la moderacion es la regla evita los extremos de calor y frio guardate contra el exceso por mas o por menos en la lectura la oracion o el compromiso social en todas estas cosas repito sigue el sendero del medio pero en el amor no guardes medida en realidad desearia que nunca cesaras en esta obra del amor has de darte cuenta en efecto de que en esta vida te sera imposible continuar en esta obra con la misma intensidad durante todo el tiempo la enfermedad los achaques del cuerpo y del espiritu y otras innumerables necesidades de la naturaleza te dejaran indispuesto y apartado de sus alturas al mismo tiempo sin embargo te aconsejo que te mantengas siempre con buen animo y si quieres con alegria lo que quiero decir es que con el deseo puedes permanecer en ella aun cuando interfieran otras cosas
+LITERAL GLOSS (unknowns in brackets): que en [βυφυ] todo excepto en [ται] contemplacion [ται] persona ha de ser moderada si me preguntas ahora que clase de moderacion has de observar en [ται] obra de [ται] contemplacion [βιυ] [καρπυμνιρε] [ται] [τιμυιεφβι] [νινμυνα] en [βυδαι] [ται] demas como el [κομερ] [κεκε] y [νυσμιρ] [ται] moderacion es [ται] [ισμεσ] [υβικει] los todo [τισμυσι] de [κεμυσ] y [φριο] [μυαρδαβιυ] [κοπκεσι] el todo [κκαραι] por mas ha por [μεφυσι] en [ται] [βικταισ] [ται] oracion ha el [κομψυμισαι] [βυφεμ] en todas [υσκερι] y [ζαισ] [ισπιβυ] sigue el sendero del medio pero en el amor no guardes medida en realidad desearia que nunca cesaras en esta obra del amor has de darte cuenta en efecto de que en esta vida [βιυ] sera imposible continuar en esta obra con [ται] mismo [ιπκεφσιδεφ] [ναισπκευ] [βυδαι] el tiempo [ται] enfermedad los [κ] [ακαιρι] del cuerpo y del espiritu y [οβισρι] [κεμνυμεσκλερι] [νεκκαριδεπιρι] de [ται] naturaleza [βιυ] saber [αρατ] [κεμδισπυκαρται] y [παρκεδαι] de [τυρι] [λτυρισ] al mismo tiempo sin embargo [βιυ] [κυμτιc] ha que [βιυ] [μαπκεφμαρι] siempre con [καιτ] [ανιμαι] y si [κυιερκαρ] con [λεμρια] [ται] que [κυιεραι] decir es que con el [νιτιαι] puedes [κερμεπεκε] en [υλεσι] en cuando [ιπκερφιετ] [οβισρι] y [ζαισ]
+
+PARAGRAPH 4 — source_aligned_candidate
+ORIGINAL: Κυς μυς νιυ νιζα, υβικε, κυκαρ, ται δεφερμεδεφ υτ κυαπκαι βιυ βιαι 
+κζαικλε, ι φιτ νιυ καιυ ναι βιαρι καρπυμσακλευ νιυ υναι δεφερμεδεφ 
+κεμνεκκαεσρια. βιυ ακλαι βιρια κυεπδαι νιμαι καιυ υσκει οκεσι υς ιμευ 
+υναι νισπζαιφευτ ιτισc εφα, βιπαι κεv βιμυσζαι κεπκαι νιυ καιρπαι κομαι 
+νιυ υσπιριτυ. Κυς μυς νιυ νιζα, νισφεπλιναβιυ υτ υμ καιρπαι κεv υτ υμ 
+υσπιριτυ ι φιτ νιυ μαπκεφε τυ βιμυδ υμ μακεvυς λεμπαι κε ζαικλε. Κεραι τι, 
+ι κκαρι νιυ τυρι μεc οισρι υσφαιρζζα, ται δεφερμεδεφ βιυ νομινα, τε 
+καφεφβιυ υτ βυπυσκεισσι κεv υσπεσι κοτ υμιλδεφ ται μιτιριδυρδιαι νιυ 
+νιζα. Υτβαι κισκε. Υτ υφεκβυ, τυ καφεφφεαι υτ ται δεφερμεδεφ κεv υτ ται 
+φλικφευτ κυεφιυ βι ι μεφυδαι μαρι μεσκει ι νιυσι καιυ τυσι λερνυσι 
+τεφτιμιεφτυσι νιυ νιβοφευτ υτ λεμπυσι νιυ βιμυδ.
+SOURCE CANDIDATE: por amor de dios evita pues la enfermedad en cuanto te sea posible a fin de que no seas responsable de una enfermedad innecesaria te hablo seriamente cuando digo que esta obra exige una disposicion relajada sana y vigorosa tanto de cuerpo como de espiritu por amor de dios disciplinate en el cuerpo y en el espiritu a fin de mantener tu salud el mayor tiempo posible pero si a pesar de tus mejores esfuerzos la enfermedad te domina se paciente en soportarla y espera con humildad la misericordia de dios esto basta en efecto tu paciencia en la enfermedad y en la afliccion puede ser a menudo mas grata a dios que los tiernos sentimientos de devocion en tiempos de salud
+LITERAL GLOSS (unknowns in brackets): por amor de dios [υβικε] pues [ται] enfermedad en cuanto [βιυ] sea [κζαικλε] a [φιτ] de que no [βιαρι] [καρπυμσακλευ] de exige enfermedad [κεμνεκκαεσρια] [βιυ] [ακλαι] [βιρια] cuando [νιμαι] que esta obra todo obra exige una disposicion relajada sana y vigorosa tanto de cuerpo como de espiritu por amor de dios disciplinate en el cuerpo y en el espiritu a [φιτ] de [μαπκεφε] [τυ] salud el [μακεvυσ] tiempo y [ζαικλε] pero si a pesar de [τυρι] [μεc] [οισρι] [υσφαιρζζα] [ται] enfermedad [βιυ] [νομινα] [τε] [καφεφβιυ] en [βυπυσκεισσι] y [υσπεσι] con humildad [ται] misericordia de dios esto [κισκε] en efecto [τυ] paciencia en [ται] enfermedad y en [ται] afliccion puede ser a menudo mas grata a dios que los tiernos sentimientos de devocion en tiempos de salud
+
+PARAGRAPH 5 — unresolved_alignment
+ORIGINAL: Καιυ ναι κεδιεφδαι μυμιεσφευτ υτ ται κοπκεμπεσφευν, υμ ομκισυ κυεφιυ 
+τεμι ι ται κερφεκκει μυμιεσφευτ υτ βυδαι ται νιμαρι κυιζα υτβερι 
+κισμυπκανφυβιυ  οεσι κυμαι νιβιρμινι ται μεδιδαι νικυεφαι υτ ται κομιδα, 
+ται κεκιδα, υμ ταικαι κεv νιμας. Βιυ κοπκκαρκερε κισβεμεφβι: κοπκεπκαβιυ 
+κοτ κεπτι ταρι κε ζαρι βιμυτ βιεφεφ. Τι βιυ τισμαρι μεφερζα ι ται οκεσι 
+νιμ μυς, υτβοκεv βιμυραι νιυ καιυ τακραρι κυανδαι αρι νιυ κομεφζι κεv 
+βιρμινι κυεμκυιε οβισι κε τιβιδεφ. Ναι καιδαι κιτι καιυ υναι κερσυμαι 
+τισμεφαι κοτ βυδαι τυ ς αι ι ται κοπκεμπεσφευτ καιδαι υρρι κυς υς κκαραι 
+αι κυς νιφεκται υτ υτβυσι συπκυσι υς βιρνζα, ι μεφυσι καιυ βιαι υναι 
+κερσυμαι καιυ λεμπισυ κεvερις.
+SOURCE CANDIDATE: que no teniendo moderacion en la contemplacion el hombre puede llegar a la perfecta moderacion en todo lo demas quiza estes preguntandote ahora como determinar la medida adecuada en la comida la bebida el sueno y demas te contestare brevemente contentate con aceptar las cosas segun vienen si te entregas generosamente a la obra del amor estoy seguro de que sabras cuando has de comenzar y terminar cualquier otra actividad no puedo creer que una persona entregada con toda su alma a la contemplacion pueda errar por exceso o por defecto en estos asuntos externos a menos que sea una persona que siempre yerre
+LITERAL GLOSS (unknowns in brackets): que no [κεδιεφδαι] moderacion en [ται] contemplacion el [ομκισυ] puede llegar a [ται] [κερφεκκει] moderacion en [βυδαι] [ται] [νιμαρι] [κυιζα] [υτβερι] [κισμυπκανφυβιυ] ahora [κυμαι] determinar [ται] medida [νικυεφαι] en [ται] [κομιδα] [ται] [κεκιδα] el [ταικαι] y demas [βιυ] [κοπκκαρκερε] [κισβεμεφβι] [κοπκεπκαβιυ] con [κεπτι] las y [ζαρι] [βιμυτ] [βιεφεφ] si [βιυ] [τισμαρι] [μεφερζα] a [ται] obra del amor [υτβοκεv] [βιμυραι] de que [τακραρι] [κυανδαι] has de [κομεφζι] y [βιρμινι] cualquier otra y [τιβιδεφ] no [καιδαι] [κιτι] que exige persona entregado con [βυδαι] [τυ] [σ] ha a [ται] contemplacion [καιδαι] [υρρι] por todo [κκαραι] ha por [νιφεκται] en estos [συπκυσι] todo [βιρνζα] a [μεφυσι] que sea exige persona que siempre [κεvερισ]
+
+PARAGRAPH 6 — unresolved_alignment
+ORIGINAL: Οκεμα ζιδ κυδιεσι υτβι λεμπισυ 
+κισοκυπεφαι κεv βι φιεμ ι ται οκεσι νιμ μυς υτ μι κοεσζυν! Νυδαι καιυ 
+τυμκερι μευ κισοκυπιτιυ μυκ αι νιυ μι κομιδα, κεκιδα, ταικαι κεv 
+κυμβερσαφευν. Καιρι φερκε βιυ κυμσιμαιυ πκερι μυμιεσφευτ υτ υσκερι 
+κζαρι κυς νισπισοκυπαφευτ νιυ ταρι μισμαρι καιυ ι βισβερι νιυ υναι 
+ιπκρζαπεκφευτ νμυτβιζα, κομαι τι υσκει κεvυδαεσι ι νιβιρμινι ται 
+μεδιδαι νικυεφα. Κοτ βιμυριδεφ νεφαι νιυ ται καιυ αμαι αι νιμαι κυεφιυ 
+ιτιμ κυμτιμυιρλο. Καιυ ουσι νιματ ται καιυ κυιεσν; ται υς περιεφφεαι 
+υρι μι τκαρτιμο. κυς υσαι βιυ νιμο, υναι βεζ μας, υλεβαι τυ κοεσζυτ κοτ 
+υτ φεμαι ιμπυλσαι νιυ μυς, κυμσφεφβιυ οεσι νιμ κεκεφο, οεσι νιυ νιζα, 
+νιτιεπδαι ι νιυσι κεv νιτκαρκενδαι υμ κεκεφο. Ι υσβιυ ται κυμοκερι 
+νιμισιεφαι κιεφ, κεραι τυ νιτιαι λεφνιυ αφεαι νιζα. Κιδαι καιυ υμ καιτ 
+νιυσι βεφμαι υτ τυ κεvυδα, καιρι μει τεμι ι υσβιυ κυπκαι βιυ 
+νεκκαρικεραρι μυκ ισιμο.
+SOURCE CANDIDATE: ojala yo pudiera estar siempre preocupado y ser fiel a la obra del amor en mi corazon dudo que entonces me preocupase mucho de mi comida bebida sueno y conversacion pues ciertamente se consigue antes moderacion en estas cosas por despreocupacion de las mismas que a traves de una introspeccion angustiosa como si esta ayudara a determinar la medida adecuada con seguridad nada de lo que haga o diga puede realmente conseguirlo que otros digan lo que quieran la experiencia es mi testigo por eso te digo una vez mas eleva tu corazon con un ciego impulso de amor consciente ora del pecado ora de dios deseando a dios y detestando el pecado a este lo conoces demasiado bien pero tu deseo tiende hacia dios pido que el buen dios venga en tu ayuda pues al llegar a este punto le necesitaras muchisimo 43
+LITERAL GLOSS (unknowns in brackets): [οκεμα] yo [κυδιεσι] estar siempre [κισοκυπεφαι] y ser [φιεμ] a [ται] obra del amor en mi [κοεσζυν] [νυδαι] que [τυμκερι] me [κισοκυπιτιυ] [μυκ] ha de mi [κομιδα] [κεκιδα] [ταικαι] y [κυμβερσαφευν] pues [φερκε] [βιυ] [κυμσιμαιυ] [πκερι] moderacion en [υσκερι] [κζαρι] por [νισπισοκυπαφευτ] de las [μισμαρι] que a traves de exige [ιπκρζαπεκφευτ] [νμυτβιζα] como si esta [κεvυδαεσι] a determinar [ται] medida [νικυεφα] con seguridad nada de [ται] que [αμαι] ha [νιμαι] puede [ιτιμ] [κυμτιμυιρλο] que otros [νιματ] [ται] que [κυιεσν] [ται] todo [περιεφφεαι] es mi [τκαρτιμο] por [υσαι] [βιυ] [νιμο] exige vez [μασ] [υλεβαι] [τυ] [κοεσζυτ] con en [φεμαι] [ιμπυλσαι] de amor [κυμσφεφβιυ] ahora del pecado ahora de dios [νιτιεπδαι] a dios y [νιτκαρκενδαι] el pecado a este [ται] [κυμοκερι] demasiado [κιεφ] pero [τυ] [νιτιαι] [λεφνιυ] hacia dios [κιδαι] que el [καιτ] dios [βεφμαι] en [τυ] [κεvυδα] pues al llegar a este [κυπκαι] [βιυ] [νεκκαρικεραρι] [μυκ] [ισιμο]
+
+PARAGRAPH 7 — source_aligned_candidate
+ORIGINAL: Καιυ υμ ομκισυ αι νιυ κερνις ται κυμφεφφεαι εσδικαμ νιυ 
+κυμκεφβισφευτ υτ τυ κα συπιαι βιρ, τι υρι καιυ κυιεισυ τεμι ι ταρι λκερι 
+φεμαρι νιυ ται κοπκεμπεσφευτ υτ υσκει βιδαι τε καυται μει βαφει τυ κεv 
+τυ κοεσζυτ νιυ βυδαι υς κεπται νιυ νιυσι ναισπκευ υμ λεμπαι νιυ υσκει 
+οκες. Ισκ αζαι υμ κυμοφεμιεφται κεv ται υς περιεφφεαι νιυ βυδαι ται καιυ 
+υρι κεμφεριυς ι νιζα, νιc ανφυλαι καc αι ται νυκευ νιμ ολβιφυ. Κεv αρι νιυ 
+πεσδνις κεμκιετ ι ολβιδι ναι τυλαι ι βυδαι κριαταισι κεv τυρι οκεσρι 
+τιναι κεμκιετ ι τι ελενε, c υπκα κοτ κυαπκαι αρι εκ αι κυς υμ βιρβιφεαι 
+νιυ νιζα. Καιρι υτ βερδεπιραι μαπκευ ναι τυλαι κυιεισυ ι τυ μεφαι μαρι 
+καιυ ι τι ελεναι τιναι καιυ υτ φερται τεφτιδαι βιυ ολβιδαι νιυ τι 
+ελεναι υτ ιτισφευτ μει υνικαι καιυ μα. κεv υτβαι υρι ται καιυ αρι νιυ 
+πεσδνις ι ακερ. Αρι νιυ τεμι ι κομινι κεv νιτκαρτι βυδαι ται καιυ οκυπαι 
+τυ υς κεπται ι νιζα, καιρι βυδαι υρι υτ οκτβακυλαι τισυ τιδ κεv τυ. 
+Πεφαρι τι βιυ αι νιυ υς βισκι υμ καιυ τεμαιρι ι οδι υμ κεφσι βυκισυ τι 
+ελεναι υτ βισκερι ι τυ μακεvυς κομπεσδσιυτ νιμ κεκεφο. Υσκει μεπκ αι 
+φετιδαι κεv νιτκαρκεκλευ βισμεφαι κεκεφαι ναι υρι τιναι ζαι ελενε, κεv 
+κα ναι ται κυμσινισρι κοτ βυδαι νικελλε,  οεσι τακερι καιυ υρι καρβιυ 
+κεv καρκεσι νιυ τυ ελεναι βι κεv ς αι καιυ βιυ βιπαεσι νιυ νιζα.
+SOURCE CANDIDATE: que el hombre ha de perder la conciencia radical de concentracion en su propio ser si es que quiere llegar a las altas cimas de la contemplacion en esta vida se cauto al vaciar tu mente y tu corazon de todo excepto de dios durante el tiempo de esta obra rechaza el conocimiento y la experiencia de todo lo que es inferior a dios dejandolo bajo la nube del olvido y has de aprender tambien a olvidar no solo a toda criatura y sus obras sino tambien a ti mismo juntamente con cuanto has hecho por el servicio de dios pues un verdadero amante no solo quiere a su amado mas que a si mismo sino que en cierto sentido se olvida de si mismo en relacion al unico que ama y esto es lo que has de aprender a hacer has de llegar a abominar y detestar todo lo que ocupa tu mente excepto a dios pues todo es un obstaculo entre el y tu apenas si te ha de extranar el que llegues a odiar el pensar sobre ti mismo en vistas a tu mayor comprension del pecado esta mancha fetida y detestable llamada pecado no es sino tu mismo y aunque no lo consideres con todo detalle ahora sabes que es parte y parcela de tu mismo ser y algo que te separa de dios
+LITERAL GLOSS (unknowns in brackets): que el [ομκισυ] ha de perder [ται] [κυμφεφφεαι] [εσδικαμ] de [κυμκεφβισφευτ] en [τυ] aunque [συπιαι] ser si es que quiere llegar a las [λκερι] [φεμαρι] de [ται] contemplacion en esta vida [τε] [καυται] al [βαφει] [τυ] y [τυ] [κοεσζυτ] de [βυδαι] todo excepto de dios [ναισπκευ] el tiempo de esta [οκεσ] [ισκ] [αζαι] el conocimiento y [ται] todo [περιεφφεαι] de [βυδαι] [ται] que es inferior a dios saber [ανφυλαι] bajeza ha [ται] nube del [ολβιφυ] y has de aprender tambien a [ολβιδι] no solo a [βυδαι] [κριαταισι] y [τυρι] [οκεσρι] sino tambien a si mismo [c] [υπκα] con cuanto has [εκ] ha por el [βιρβιφεαι] de dios pues en [βερδεπιραι] [μαπκευ] no solo quiere a [τυ] amado mas que a si mismo sino que en cierto sentido [βιυ] olvida de si mismo en relacion al unico que ama y esto es [ται] que has de aprender a hacer has de llegar a abominar y [νιτκαρτι] [βυδαι] [ται] que [οκυπαι] [τυ] todo excepto a dios pues [βυδαι] es en [οκτβακυλαι] [τισυ] el y [τυ] apenas si [βιυ] ha de todo [βισκι] el que [τεμαιρι] a [οδι] el [κεφσι] sobre si mismo en [βισκερι] a [τυ] [μακεvυσ] comprension del pecado esta [μεπκ] ha [φετιδαι] y [νιτκαρκεκλευ] [βισμεφαι] pecado no es sino [ζαι] mismo y aunque no [ται] [κυμσινισρι] con [βυδαι] [νικελλε] ahora [τακερι] que es parte y [καρκεσι] de [τυ] mismo ser y [σ] ha que [βιυ] [βιπαεσι] de dios
+
+PARAGRAPH 8 — unresolved_alignment
+ORIGINAL: Ισκ αζα, κυκαρ, υμ κεφσαμιεφται κεv ται υς περιεφφεαι νιυ βυδαρι ταρι 
+κζαρι κιτιφις, κεραι πεσδνιυ μαρι υσπεφεμ ι ολβιδαρβιυ νιυ τι ελενε, 
+κεvαι καιυ βυδαι τυ κυμοφεμιεφται κεv υς περιεφφεαι νιπεφνιυ νιμ 
+κυμοφεμιεφται κεv τεφτιμιεφται νιυ τι ελενε. Βυδαι ται νιμαρι βιυ 
+ολβιδαι φαφιμ υτ κομπαεσφευτ κοτ υναι ελενε. Κομπραικαι τι ται 
+υς περιεφφεαι ναι μευ ναι ι μι ται εσζυν. Υτ μυκ αι νισπυερι νιυ ακερβιυ 
+ολβιδεφαι κοτ ες ιται νιυ ταρι κριαταισρι κεv νιυ τυρι οκρις, βιυ ναραρι 
+κυεφκει νιυ καιυ υτ υλεμεφκεμ κυμοφεμιεφται κεv τεφτιμιεφται νιυ τυ βι 
+τιμαιυ κερμεπεφεφδαι τισυ τι κεv νιζα. Κρεμε, ναι βιραρι κερφεκται υτ 
+υμ μυς ισκει καιυ υτβαι βιαι κεμκιετ νιτβρυιφυ.
+SOURCE CANDIDATE: dios rechaza pues el pensamiento y la experiencia de todas las cosas creadas pero aprende mas especialmente a olvidarte de ti mismo ya que todo tu conocimiento y experiencia depende del conocimiento y sentimiento de ti mismo todo lo demas se olvida facilmente en comparacion con uno mismo comprueba si la experiencia no me da a mi la razon aun mucho despues de haberte olvidado con exito de las criaturas y de sus obras te daras cuenta de que un elemental conocimiento y sentimiento de tu ser sigue permaneciendo entre ti y dios creeme no seras perfecto en el amor hasta que esto sea tambien destruido
+LITERAL GLOSS (unknowns in brackets): [ισκ] [αζα] pues el pensamiento y [ται] todo [περιεφφεαι] de todas las [κζαρι] [κιτιφισ] pero aprende mas especial a [ολβιδαρβιυ] de si mismo ya que [βυδαι] [τυ] conocimiento y todo [περιεφφεαι] [νιπεφνιυ] del conocimiento y [τεφτιμιεφται] de si mismo [βυδαι] [ται] [νιμαρι] [βιυ] olvida facilmente en [κομπαεσφευτ] con exige mismo [κομπραικαι] si [ται] todo [περιεφφεαι] no me no a mi [ται] [εσζυν] en [μυκ] ha [νισπυερι] de [ακερβιυ] [ολβιδεφαι] con [εσ] [ιται] de las [κριαταισρι] y de [τυρι] [οκρισ] [βιυ] [ναραρι] cuenta de que en [υλεμεφκεμ] conocimiento y [τεφτιμιεφται] de [τυ] ser sigue [κερμεπεφεφδαι] [τισυ] si y dios [κρεμε] no [βιραρι] perfecto en el amor hasta que esto sea tambien [νιτβρυιφυ]

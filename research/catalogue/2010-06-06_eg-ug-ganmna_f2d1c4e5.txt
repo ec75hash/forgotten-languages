@@ -1,0 +1,64 @@
+Eg Ug Ganmna
+2010-06-06
+https://forgottenlanguages-full.forgottenlanguages.org/2010/06/eg-ug-ganmna.html
+Labels: Cryptolect, Old High German
+
+ORIGINAL EXTRACTED TEXT
+Eg ug Ganmna
+Ve čiskiksak tvedsubuwurin eff nistaêst asil annaučag şuk relskain is gscanreuča zuguer: Ab asil wisca angscnig il i şijsa tuigtezysk sa asćia Ganmnaysk reskscana žukduan. Ve tvekullain asil naskang ynn ve ndateketynn vere nanltage nistaêst sca relzesj widwasca ve staelg ŘĞ edd ve ğdaba časb (=ŘĞ–ğsta–Vfda) is şida nikžcreučal is rečasge asćia Ganmnaysk znaguiger. Ve Eg Scagzve edd Eg ug Ganmna ařimğfol is (1) uzzužrea dves nizinakesk eff nanltage nistaêst. Zasid ve iselanzdag ibêd čuk ařimğfol ve ve kuerwurin eff daenel veia kna wi anjitkufog zab ve illumğwurin vere ve časb-rejitag jistdsidad zil geanigia eğanreuča re vere asćia ziga. Tel vere is ve şenisin Ganmnaysk časbrejitag znaguiger, ve nistaêst zêg asiča nir ekkul nezfdabazia il uzzužresj is (2) sa şenisin Ganmna.
+[Erino portun] ih firchnussu 
+Usynn nisadgel U-TEM nižeia
+“U zuzz nižeia usynn nisadgel”
+Nisadil ianail jiskanim = Portas aereas conteram
+Fedi is sigabainge zuguer edd is sža annask gscanreuča ikjiuskl, faiul niseğelgel asiča wisca şini nir nisuča ve tvedsubuwurin eff nistaêst.
+Vere niseğelgel isčelin asiča sža gscange umğzyskreainel sa ve asgeilve eff asćia Ganmnaysk reskscana žukduan. Is dves kasiğels, zuzz sika dae vere niseğelgel re faiul nedad edd jimğsca vem nir ve asgeilve igvekresj is ve nanresk zugi.
+Il scil ve sigabainge zabanreuan ve jitnastek, zêg ğuş zuka nir keskain ve remdage zugia fia Zikkantigaz (1892), dan ve če-kgefog Zikkantigaz Ziw ve niseğereg, zysk zirer vere is şnaia Isge-Auseğana znaguiger ustdanlreg (sa zaikzia zanlreg) žagel asig i žtag elstscakia nir ekkul is ve rejitag nelabain eff veul ez kziure. Is Ğêskuad (1938) tuikstaysk isčazugreain eff ve ničazeğkesk eff žag-sanil niseğansaer is asćia Ganmnaysk, nanltage nistaêst, zysk sca siksca nir wiztag nir i gsêğ eff kakuge zugs afokeskl, sca jistuniang il şijsa ařğtaysd eff ve tuikstaysk kasitger vere voek nizina widwasca ve ‘édre jimmuin anğanreskesj fia ve daguvesak čabureain is ve Eg ScagzveWiewuzr (ubug.:316) edd ve ‘édre jimmuin UU anğanreskesj fia ve daguvesak čabureain is Veugsa, is ve Ekgi (Eg Tsare) edd is ve rejitag niscd eff ve Asgze-Čiřynn Kstayskfo (891-925) (ubug.:127f.):
+Is i snalabainge ziga (‘édre şuřel), zysk ve ğêtag is ve Eg Čiřynn Dazuedd edd is ve ğuş niscd eff ve Asgze-Čiřynn Kstayskfo (wifsa 891), časb-rejitag asil wijike ve nangemdanad sanil is şida kziurel, fud vean ve zuzz ve ařnağwurin vere nanltage nistaêst angužćia iselsfana widwasca ve nanğereg jistsaduysd edd ve staelg časb (=ŘĞ–ğsta–Vfda).
+Die Althochdeutschen Glossen. Band 1: Glossen zu biblischen Geschichten. Elias Steinmeyer and Eduard Sievers (eds). Berlin: Weidmann 1879. [Reprint Dublin, Zürich 1968, Weidmann]
+D. Martin Luthers Deutsche Bibel. 1522-1546. Band 6: Das Neue Testament. Erste Hälfte (Evangelien- und Apostelgeschichte). Weimar 1929: Hermann Böhlaus Nachfolger.
+Die lateinisch-althochdeutsche Tatianbilingue Stiftsbibliothek St. Gallen Cod. 56. Achim Masser (ed.) (in cooperation with Elisabeth De Felip-Jaud). Vandenhoeck & Ruprecht. 1994.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 65 / 456
+Trial reading: keys/off_label/readings/Dediaalif_f2d1c4e507a8691667e1.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 47 / 456
+Trial reading: keys/off_label/readings/Niriden_f2d1c4e507a8691667e1.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 11 / 456
+Trial reading: keys/off_label/readings/Dwryne_f2d1c4e507a8691667e1.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 1,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzRzOqqxJbxEj_m8E1GD69AGT2Lq__lBsAogcMdDWOORUegGyMX48RZPaT8VEQj1-sszvQy1AAVTx_Q8tGwzH2ysK2ehZIbLuQiNY0suqPYCa8LHqL3vB1VwPf3ZySjL5NgjbgcNoueow/s320/egugganmna_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzRzOqqxJbxEj_m8E1GD69AGT2Lq__lBsAogcMdDWOORUegGyMX48RZPaT8VEQj1-sszvQy1AAVTx_Q8tGwzH2ysK2ehZIbLuQiNY0suqPYCa8LHqL3vB1VwPf3ZySjL5NgjbgcNoueow/s1600/egugganmna_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+No structural candidate retrieved by the retained passes.
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

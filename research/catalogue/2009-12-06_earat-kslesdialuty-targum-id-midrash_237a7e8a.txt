@@ -1,0 +1,101 @@
+Earat kslèsdialúty, targum id midrash
+2009-12-06
+https://forgottenlanguages-full.forgottenlanguages.org/2009/12/earat-kslesdialuty-targum-id-midrash.html
+Labels: Ladd cryptolect, Religion
+
+ORIGINAL EXTRACTED TEXT
+Gruks dí éad agwet earat kslèsdialúty, targum id midrash:
+ Normal 0 21 Sha anrulu n usòs sòndènslí 2, lù aliunt ladd wéèlbang id ekserjísóng sid édelt raedd aeon kslanslà raedd slòeksl lótdèrns dí sòndènslí 1, anksl outjìlés assòsslént id edden gwèdeal obsòrdadion éddeal (Sòe Nlfem, Adslàr, & Kslèsdian, 1999).
+Dí infzàenslí slòeksl, insdèsúkdion siud raen dí wùys fudd slòeksl. Slàemler insdèsúkdion anes nizza iz. 
+Slàemler id záslegwèl wènjíng. Aeon sólèlár sódìadion idda sem éslárd dí s'sòjìnd asdempdion. Sòlé lòoplà gwíbaedde yt slírdéin záslegwèl léndél olòedions ren inlìdè. Sha ksamplà, ked sòléolu dèlls nizze yt aeon fèend fll indí aeon máol ladd ydèr, y sòem dí unwérsdénd indìididdeat yt s'fèend sid gwí yt.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+Ladd; known tokens 57 / 114
+Provenance: inventory_leads/all_ladd_partial_readings.json
+books to [éad] about early [kslèsdialúty] , [targum] {and|with} [midrash] :
+[Normal] [0] [21] for [anrulu] who [usòs] [sòndènslí] [2] , [lù] [aliunt] of [wéèlbang] {and|with} [ekserjísóng] will result in {a|an|do} change in [slòeksl] [lótdèrns] to [sòndènslí] [1] , which [outjìlés] [assòsslént] {and|with} [edden] [gwèdeal] [obsòrdadion] [éddeal] see [Nlfem] , [Adslàr] , [&] [Kslèsdian] , [1999] .
+to [infzàenslí] [slòeksl] , instruction [siud] have to focus on [slòeksl] . grammar instruction [anes] [nizza] it .
+grammar {and|with} [záslegwèl] [wènjíng] . {a|an|do} [sólèlár] [sódìadion] is with [éslárd] to the [sòjìnd] [asdempdion] . some [lòoplà] [gwíbaedde] {that|what} certain [záslegwèl] mental [olòedions] are [inlìdè] . for [ksamplà] , if [sòléolu] [dèlls] us {that|what} {a|an|do} [fèend] [fll] into {a|an|do} [máol] of [ydèr] , we seem to understand [indìididdeat] {that|what} the [fèend] will be {that|what} .
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Dediaalif; known tokens 10 / 112
+Trial reading: keys/off_label/readings/Dediaalif_237a7e8a004c54c98541.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 8 / 112
+Trial reading: keys/off_label/readings/Dwryne_237a7e8a004c54c98541.txt
+Provenance: keys/off_label/readings.json
+Niriden; known tokens 7 / 112
+Trial reading: keys/off_label/readings/Niriden_237a7e8a004c54c98541.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [
+    {
+      "index_2009": 27,
+      "image_index": 0,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/earat-kslesdialuty-targum-id-midrash.html",
+      "title": "Earat kslèsdialúty, targum id midrash",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEwQEd1bdTHypjSKiUyD3dcXyLj37O538l-zkOAaZaZuIlR1meKAQzXz1Za1uw6sEX8_wMBn54vC5TyW5xEihHsqmLJkkHWD4EB2efw3xGAgaM64_OmLqQQDkPaKA09tzT3VnbI0RUOg/s320/early_christianity.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEwQEd1bdTHypjSKiUyD3dcXyLj37O538l-zkOAaZaZuIlR1meKAQzXz1Za1uw6sEX8_wMBn54vC5TyW5xEihHsqmLJkkHWD4EB2efw3xGAgaM64_OmLqQQDkPaKA09tzT3VnbI0RUOg/s1600-h/early_christianity.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEwQEd1bdTHypjSKiUyD3dcXyLj37O538l-zkOAaZaZuIlR1meKAQzXz1Za1uw6sEX8_wMBn54vC5TyW5xEihHsqmLJkkHWD4EB2efw3xGAgaM64_OmLqQQDkPaKA09tzT3VnbI0RUOg/s1600-h/early_christianity.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_img/APIUyshJypJJXAQnR6H--Q48bk-WDfLbwT6xSxVFAWLN0ZF0dyHiCp_2vEve4VmOAuSbTOadSUpUFyatUOw=s1600",
+      "path": "inventory_leads/all_2009_images/27_00.jpg",
+      "sha256": "e8cd584db42b1d0c532f75435ff0a2295e784515d1329f5f5ba1755192f74f5a",
+      "bytes": 11700,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/27_00.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    },
+    {
+      "index_2009": 27,
+      "image_index": 1,
+      "post": "https://forgottenlanguages-full.forgottenlanguages.org/2009/12/earat-kslesdialuty-targum-id-midrash.html",
+      "title": "Earat kslèsdialúty, targum id midrash",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGcSgeMlErFJPwKcHJgfl_7tc-xkZj7znIHPKBgFA35RwAfg_T0RWtUB8CRjvS036MoRmI-oQrRLfWIKMpDEyq6BtxIU1N4hHXZtiCq_OWmZ8BGpyhe_PaGb1ixXRSEw85hSuN8kWzlng/s320/sages_cover.jpg",
+      "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGcSgeMlErFJPwKcHJgfl_7tc-xkZj7znIHPKBgFA35RwAfg_T0RWtUB8CRjvS036MoRmI-oQrRLfWIKMpDEyq6BtxIU1N4hHXZtiCq_OWmZ8BGpyhe_PaGb1ixXRSEw85hSuN8kWzlng/s1600-h/sages_cover.jpg",
+      "alt": "",
+      "requested_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGcSgeMlErFJPwKcHJgfl_7tc-xkZj7znIHPKBgFA35RwAfg_T0RWtUB8CRjvS036MoRmI-oQrRLfWIKMpDEyq6BtxIU1N4hHXZtiCq_OWmZ8BGpyhe_PaGb1ixXRSEw85hSuN8kWzlng/s1600-h/sages_cover.jpg",
+      "status": "downloaded",
+      "resolved_url": "https://lh3.googleusercontent.com/blogger_img/APIUysgh6SjG2doqUaMQOd2gscofjJRynFyEr9e8yz-RWD2BlIlbPximRXNyMxzOMJDa79N28dDhL9xphPPR=s1600",
+      "path": "inventory_leads/all_2009_images/27_01.jpg",
+      "sha256": "8c292b19ec43a25a8c10a94b50c6d8027323f2c23253cc2c71a8cc6c8a970d21",
+      "bytes": 12538,
+      "content_type": "image/jpeg",
+      "ocr_returncode": 0,
+      "ocr_file": "inventory_leads/all_2009_images/27_01.txt",
+      "ocr_manifest": "inventory_leads/all_2009_images/manifest.json"
+    }
+  ],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 2,
+  "status": "attempted_English_OCR_not_automatically_verified",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEwQEd1bdTHypjSKiUyD3dcXyLj37O538l-zkOAaZaZuIlR1meKAQzXz1Za1uw6sEX8_wMBn54vC5TyW5xEihHsqmLJkkHWD4EB2efw3xGAgaM64_OmLqQQDkPaKA09tzT3VnbI0RUOg/s320/early_christianity.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEwQEd1bdTHypjSKiUyD3dcXyLj37O538l-zkOAaZaZuIlR1meKAQzXz1Za1uw6sEX8_wMBn54vC5TyW5xEihHsqmLJkkHWD4EB2efw3xGAgaM64_OmLqQQDkPaKA09tzT3VnbI0RUOg/s1600-h/early_christianity.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGcSgeMlErFJPwKcHJgfl_7tc-xkZj7znIHPKBgFA35RwAfg_T0RWtUB8CRjvS036MoRmI-oQrRLfWIKMpDEyq6BtxIU1N4hHXZtiCq_OWmZ8BGpyhe_PaGb1ixXRSEw85hSuN8kWzlng/s320/sages_cover.jpg", "alt": "", "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGcSgeMlErFJPwKcHJgfl_7tc-xkZj7znIHPKBgFA35RwAfg_T0RWtUB8CRjvS036MoRmI-oQrRLfWIKMpDEyq6BtxIU1N4hHXZtiCq_OWmZ8BGpyhe_PaGb1ixXRSEw85hSuN8kWzlng/s1600-h/sages_cover.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "La Ronge Journal, 1823", "source_url": "https://www.gutenberg.org/ebooks/42479", "mode": "ofhy", "aligned_word_pairs": 52, "consistency": 0.4375, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/747f778adeeda23abc106bf4.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:42479", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "La Ronge Journal, 1823", "source_url": "https://www.gutenberg.org/ebooks/42479", "mode": "omit_a_an:hy", "aligned_word_pairs": 52, "consistency": 0.4375, "known_test_tokens": 5, "correct_known_test": 0, "evidence_file": "bulk/evidence/7282d9470cc379b1b015d780.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:42479", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Violet Osborne, Volume 3 (of 3)", "source_url": "https://www.gutenberg.org/ebooks/77992", "mode": "of", "aligned_word_pairs": 50, "consistency": 0.5, "known_test_tokens": 6, "correct_known_test": 0, "evidence_file": "bulk/evidence/88c3c9f1b6b0a0f99ed577b9.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77992", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Resolve bracketed words and ambiguous alternatives in the linked partial readings.

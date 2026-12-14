@@ -1,0 +1,986 @@
+Cryptosemantics - Kriptosemantika
+2011-09-05
+https://forgottenlanguages-full.forgottenlanguages.org/2011/09/cryptosemantics-kriptosemantika.html
+Labels: Eddag, Philosophy of Language, Phonosemantics
+
+ORIGINAL EXTRACTED TEXT
+Cryptosemantics - Kriptosemantika
+"a sentence does not have to be something which somebody might reasonably say, and not everything that we might reasonably say is a sentence"
+Ne elirgdyd beyneelyr grimmidokiel eynod an in elnageyigi areyn in sleredreke. Ys kaeyre, d'dene inne elirger elangeyodok eynodeyn sna sleredrekdy: angovogeyiel birigribeyn (an wrodang), angovogeyiel aeyrneyn (an kraveridora) nas angovogeyiel gokaeyrdy. 
+Veyd ddei elirger eynodeyn inne na mane sna veryr weikelyr elankes vyr beyneelyr grimmidokiel mena. Ne elirgdyd elangeyodok eynod zok areyn eyls aageser vyr rogos grimmidokiel reyeldy areyn ne sleredreke. 
+Wi nees a'keliroryr soeyn aerm in eloddele, slanki ard areyn rynereyredelyr moeyngerdaag. Rar mad elangeyod, an mad korkeymdanakdy, in sleredreki areyn na invedrikde elangeyodok uvjekde: bekorokielelas, ard areyn in elangeyodok uvjekde beyd aageser redoneelyr an inkkargnaki wog ne reyeldy rar kradreykdang sleredrekdy an in elnageyige, reyeldy zok slivi a' vi argredoroes (an in elangeyodok gdykrobdora) vyr bidored nas biandikang anvdydogidora. 
+Mane birdokeyelirelas, in slredreki gady nad slivi a' vi slamesang zok slamevagyr mogd neiraivelyr slias, nas nad everassang sid wi mogd neiraivelyr sliyr areyn in sleredreke. Kraoger soeyn sknage: 
+Moke: Weene’eyn Sleyoe? 
+Ineloke: An n'elovriras. 
+Eene Moki eyddernaki nebneredeyn in slredreke, veyd Ineloki nebrai gady nad: evre saeyg ard areyn in berrekdelyr narmiel nas eynnemirkiveli sang a'slias, "An n'elovriras" areyn nad in slredreki ys Regelos, vekieyi ard areyn nad kradreykdes inkkargang a'ne reyeldy rar mikang Regelos slredrekdy. Andeig, ard areyn raelyr in ririgmred ys in slredreke: wi ga nad inelwiaseyn beik an kambeledi slredrekdy, nas wi veryr ysdre eyi ririgmredeyn eloki soeyn rae. 
+Naw kraoger Noam Chomsky rimaeyeyn simbeli slredreke: 
+"Kaelaeyreldyeyn gnere argeieyn sleleeb reyroaeyelas". 
+Chomsky baand areyn sid, evre saeyg soeyn sang mikdy na slrei ind inelel, ard areyn kradreykdes an inkkargnaki wog inelel ne reyeldy rar mikang slredrekdy an Regelos, nas eenki ard areyn in grimmidokiel (weelel-rarmeg) sleredreki ys Regelos. 
+In reyrser baand areyn sid in slredreki areyn nad jeyd in drang ys warg; riser, ard areyn in drang ys wargeyn wog in grimmidokiel (asnedikdok) dreykdeyne insognes a' ard. Kraereyredelas, na inmvogeyaeyeyn drang ys wargeyn eloki "voodang neelidovdy" kna vi in neyonaki ur "wi sliw eer geykk" nebneredeyn awa (ar mane) reyodi gorrerred slredrekdy, eik wog ardeyn uws dreykdeyne. Wi ysdre aiki ingvnadigi ys soeyn basovoelodyr ys insognang gorrerred dreykdeyneeyn a'argredokiel ur slomoelir drangeyn ys wargeyn rar sleymaraeyeyn errekde. 
+Sey, semantika areyn jeyd rai slogi ys ne kaan, n'wser veang kriptosemantika.
+Abad, Francisco. "Dos notas:
+Historia de la semántica. Cervantes y el estilo." Epos 12 (1996): 421-34.
+Allan, Keith. Linguistic Meaning. 2 vols. London:
+Routledge and Kegan Paul, 1986.
+_____. Natural Language Semantics. Oxford: Blackwell, 2001.
+Allwood, Jens, Lars-Gunar Andersson,
+and Östen Dahl. Logic in
+Linguistics. Cambridge: Cambridge UP, 1977.
+Allwood, Jens and Peter Gärdenfors,
+eds. Cognitive Semantics: Meaning
+and Cognition. (Pragmatics and Beyond New Series, 55). Amsterdam:
+Benjamins, 1999.
+Alonso, Pilar. Semantics: A discourse perspective. Oviedo: Septem
+Ediciones, 2005.
+Alonso-Cortés, Ángel.
+"Semántica." In Alonso-Cortés, Lingüística. (Lingüística). Madrid: Cátedra, 2002. 399-434.
+Arbeiten
+zur Wortsemantik. Mit einer Bibliographie zur Koordination. (Linguistische
+Arbeiten und Berichte [LAB] Berlin (West) 14). Berlin: Freie Universität
+Berlin, Fachbereich Germanistik, 1980. 
+Authier, Marc, and Lisa Reed. Structure and Interpretation in Natural
+Language. (Lincom Studies in Theoretical Linguistics 14). Munich:
+Lincom Europa. (Syntax and semantics, generative grammar).
+Bäuerle, Rainer, Urs Egli and Arnim
+von Stechow, eds. Semantics from
+Different Points of View. Berlin: Springer, 1979. 
+Becker, A. L. "The Linguistics
+of Particularity: Interpreting Superordination in a Javanese Text."
+In Proceedings of the 10th Annual
+Meeting of the Berkeley Linguistics Society. Berkeley: Linguistics
+Department, U of of California, Berkeley, 1984.
+Benedetti, Giulio. "A Semantics
+'outside language': Operational Semantics. A New Semantic Theory, Based on
+the Nature and Structure of Thought." 2008. In Mind, Consciousness and Language. Website.
+Bennett, Paul. Semantics: An Introduction to Non-Lexical Aspects of Meaning.
+(LINCOM Coursebooks in Linguistics 12). Munich: Lincom Europa. 
+Benzon, William L. "Cognitive
+Networks and Literary Semantics." MLN
+91 (1976): 952-982. (Shakespeare's Sonnet 129).
+Biasci, Claudia, and
+Johannes Fritsche, eds. Texttheorie-Textrepresentation: Theoretische Grundlagen der kanonischen sinnsemantischen Representation von Texten. Hamburg: Buske, 1978. 
+Bierwisch, Manfred.
+"Semantics." In New
+Horizons in Linguistics. Ed. J. Lyons. Harmondsworth: Penguin, 1970.
+_____. "Semantic Structure and
+Illocutionary Force." In Speech
+Act Theory and Pragmatics. Ed. J. R. Searle, F. Kierfer and M.
+Bierwisch. Dordrecht: Reidel, 1980. 1-35.
+Blakemore, Diane. Semantic Constraints on Relevance.
+Oxford: Blackwell, 1987.
+Blanche-Benveniste, Claire. "Le
+trait Humain et la métonymie dans la syntaxe." In Représentations du sens linguistique.
+Ed. D. Lagorgette and P. Larrivée. Munich: Lincom Europa.
+Bookheimer, S. "Functional MRI
+of Language: New Approaches to Understanding the Cortical Organization of
+Semantic Processing." Annual
+Review of Neuroscience 25 (2002).
+Bouma, Gosse, Ernhard Hinrichs and
+Richard Oehrle, eds. Constraints and
+Resources in Natural Language Syntax and Semantics. (Studies in
+Constraint-Based Lexicalism). Stanford (CA): Stanford UP, 2000.
+Brame, M. Conjectures and Refutations in Syntax and Semantics. New York:
+Elsevier, 1976.
+Bras, M., and L. Vieu, eds. Semantic and Pragmatic Issues in
+Discourse and Dialogue: Experimenting with Current Theories. (Current
+Research in the Semantics/Pragmatics Interface, 9). Amsterdam and New
+York: Elsevier, 2001.
+Bréal, M. J. A. Semantics: Studies in the Science of Meaning. New York: Holt,
+Rinehart and Winston, 1900.
+_____. Ensayo de Semántica. 
+Burton, Richard. Semantic Grammar: An Engineering
+Technique for Constructing Natural Language Understanding Systems. (Technical
+report 3453). Cambridge: BBN, 1976. 
+Cadiot, Pierre and Yves-Marie
+Visetti. "Instabilité et théorie des formes en sémantique." In Représentations du sens linguistique.
+Ed. D. Lagorgette and P. Larrivée. Munich: Lincom Europa.
+Carnap, Rudolf. "Empiricism,
+Semantics, and Ontology." Revue
+Internationale de Philosophie 4 (1950): 20-40.
+_____. "Significación y
+sinonimia en las lenguas naturales." In Lógica y lingüística. Ed. E. Coumet, O. Ducrot and J.
+Gattégno. Buenos Aires: Nueva Visión, 1978. 111-25.
+Casado Velarde, Manuel.
+"Semántica y pragmática en el léxico metalingüístico del español
+actual." In Meaning and the
+Components of Grammar / El significado y los componentes de la gramática.
+Ed. Javier Gutiérrez-Rexach. Munich: Lincom Europa.
+Chierchia, Gennaro. "Partitives,
+Reference to Kinds and Semantic Variation." In Proceedings of Semantics and Linguistic Theory (SALT) 4. Ithaca, NY: CLC
+Publications, Cornell U, 1997. 73-98. In Semantics: Critical Concepts in Linguistics. Ed. Javier
+Gutiérrez-Rexach. Volume III: Noun
+Phrase Classes. London: Routledge, 2003.
+_____. Dynamics of Meaning. Chicago: U of Chicago P, 1995. 
+_____. "Dynamic Binding."
+In Dynamics of Meaning. Chicago:
+U of Chicago P, 1995. 62-84. In Semantics:
+Critical Concepts in Linguistics. Ed. Javier Gutiérrez-Rexach. Volume VI: Discourse and Dynamics. London:
+Routledge, 2003. 
+Chomsky, Noam. Studies on Semantics in Generative Grammar. The Hague: Mouton,
+1972.
+Clark, H. H. Semantics and Comprehension. The Hague: Mouton, 1976.
+Clark,
+H. H. and R. J. Gerrig.
+"Understanding Old Words with New Meanings." Journal of Verbal Learning and Verbal
+Behaviour 22 (1983): 591-608.
+Cohen, Ariel. Think Generic! The Meaning and Use of Generic Sentences.
+(Dissertations in Linguistics). Stanford (CA): Stanford UP, 2000.
+Cole, Peter, ed. Pragmatics. (Syntax and Semantics
+9). New York: Academic Press,
+1978. 
+Coseriu, Eugenio. Principios de semántica estructural.
+Madrid: Gredos, 1977.
+_____. "Semántica estructural y
+semántica 'cognitiva'." In Profesor
+Francisco Marsá / Jornadas de Filología. Barcelona: Universitat de
+Barcelona, 1990. 1-43.
+Coumet, E., O. Ducrot and J.
+Gattégno, eds. Lógica y lingüística.
+Buenos Aires: Nueva Visión, 1978.
+Crespo García, Begoña. El cambio semántico en lengua inglesa
+(ss. XII-XVII) Una aproximación
+socio-histórica. Septem Ediciones Universitas, 2004 .
+Cresswell, M. J. Logic and Languages. London:
+Methuen, 1973.
+Cruse, Alan. Meaning in Language: An Introduction to Semantics and Pragmatics.
+(Oxford Textbooks in Linguistics). Oxford: Oxford UP, 2000.
+Cruse, D. A. Lexical Semantics. Cambridge: Cambridge UP, 1986.
+Davidson, D., and G. Harman, eds. Semantics of Natural Language.
+Dordrecht: Reidel; Cambridge:
+Cambridge UP, 1972. 
+Di Sciullo, Anna-Maria Asymmetry in Grammar. Vol. 1: Syntax
+and Semantics. Vol. 2: Morphology, Phonology, Acquisition. (Linguistik
+Aktuell/Linguistics Today, 57, 58). Amsterdam: John Benjamins, 2002.
+Dijk, Teun A. van. Some Aspects of Text Grammars: A Study
+in Theoretical Linguistics and Poetics. The Hague: Mouton, 1972.
+_____. Text and Context.
+Explorations in the Semantics and Pragmatics of Discourse. London:
+Longman, 1977. 
+_____. Texto y contexto: Semántica y pragmática del discurso. Madrid:
+Cátedra, 1980.
+_____. Macrostructures: An Interdisciplinary Study of Global Structures
+in Discourse, Interaction and Cognition. Hillsdale (NJ): Erlbaum,
+1980.
+Dik, Simon C. "Linguistically
+Motivated Knowledge Representation." Working Papers in Functional Grammar 9. Amsterdam: U of
+Amsterdam, 1986.
+Does, Jaap van der, and Jan van
+Eijck. Quantifiers, Logic, and
+Language. Stanford (CA): CSLI Publications, 1996. 
+Downing, Angela, and Philip Locke.
+"Expressing Patterns of Experience: Processes, Participants,
+Circumstances." In Downing and Locke, A University Course in English Grammar. Hemel Hempstead: Prentice
+Hall International UK, 1992. 108-62.
+Dowty, David R. Word Meaning and Montague Grammar: The Semantics of Verbs and
+Times in Generative Semantics and in Montague's PTQ. Dordrecht:
+Reidel, 1979.
+_____. "The Effects of
+Aspectual Class on the Temporal Structure of Discourse: Semantics of
+Pragmatics?" Linguistics and
+Philosophy 9 (1986): 37-62. In Semantics:
+Critical Concepts in Linguistics. Ed. Javier Gutiérrez-Rexach. Volume IV: The Semantics of Predicates
+and Inflection. London: Routledge, 2003.
+Dowty, D. R., R. E. Wall, and S.
+Peters. Introduction to Montague
+Semantics. Dordrecht: Reidel, 1981.
+Ducrot, Oswald. Dire et ne pas dire: Principes de
+sémantique linguistique. Paris: Hermann, 1972.
+_____. Decir o no decir. Barcelona: Anagrama, 1982.
+Egli, Urs. Ansätze zur Integration der Semantik in die Grammatik. Kronberg 1974. 
+Ehrich, Veronika, and Heinz Vater,
+eds. Temporalsemantik. Tübingen:
+Niemeyer, 1988. 
+Eikmeyer, H. J., and H.
+Rieser, eds. Words, Worlds and
+Contexts. Berlin: De Gruyter, 1981.
+Eisenberg, Peter. "Zum
+Zusammenhang von Satz- und Wortsemantik." In Löwen und Sprachtiger. Akten des VIII. Linguistischen
+Kolloquiums Löwen, 19.-22.9.1973. Ed.
+R. Kern. Louvin: Peeters, 1976. 153-166. 
+Enç, Mürvet. "Puntos de
+contacto entre la sintaxis y la semántica." In Panorama de la lingüística moderna de la Universidad de Cambridge,
+1: Teoría lingüística: Fundamentos. Ed. F. J. Newmeyer. Madrid: Visor,
+1990. 283-300.
+Faber, Pamela, and Jesús Sánchez.
+"Semántica de prototipos: El campo semántico de los verbos que
+expresan la manera de hablar frente a los verbos de sonido en inglés y
+español." Revista Española de
+Lingüística Aplicada 6 (1990): 19-30.
+Felices Lago, Angel Miguel. "La
+aplicación de la semántica estructural al análisis de hechos de habla:
+estudio de un caso de la lengua inglesa." In Actas del XII Congreso Nacional de la Asociación Española de
+Estudios Anglo-Norteamericanos. Alicante: AEDEAN, 1991. 267-72.
+_____. El componente axiológico en el lenguaje: Su configuración en los
+adjetivos que expresan emociones y conducta en la lengua inglesa.
+Servicio de Publicaciones de la Universidad de Granada, 1991. 
+_____. "The Treatment of the
+Axiological Component in Structural Semantics." Actas del XV Congreso de AEDEAN. Logroño: Colegio
+Universitario de La Rioja, 1993. 379-85.
+_____. "Recensión de las
+contribuciones más valiosas para la axiomática en la corriente
+Generativo-Transformacional." Alfinge
+9 (1997): 147-58.
+Feu Guijarro, María
+José. "A Functional Lexematic Analysis of the Dimension 'moverse
+rápidamente / moving quickly'." Atlantis
+19.1 (June 1997 [issued February 1999]): 135-48.
+Fillmore, Charles J. "An
+Alternative to Checklist Theories of Meaning." Proceedings of the 1st Annual Meeting of the Berkeley Linguistics
+Society. 123-31.
+_____. "Frame Semantics."
+In Linguistics in the Morning Calm.
+Linguistic Society of Korea. Seoul: Hanshin, 1982.
+_____. "Frames and the
+Semantics of Understanding." Quaderni
+di Semantica 6.2 (1985): 222-54.
+Fillmore, Charles J., and D. Terence
+Langedoen, eds. Studies in Linguistic
+Semantics. New York: Holt,
+1971. 
+Firth, J. R. "The Semantics of
+Linguistic Science." Lingua 1 (1948). Rpt. in Firth, Papers
+in Linguistics 1934-1951.
+London: Oxford UP, 1957.
+Fodor, Janet Dean. Semantics: Theories of Meaning in
+Generative Grammar. Cambridge (MA): Harvard UP, 1980. 
+Franckel, Jean-Jacques. "Rôle
+des unités morpho-lexicales dans la construction du sens des
+énoncés." In Représentations du
+sens linguistique. Ed. D. Lagorgette and P. Larrivée. Munich: Lincom
+Europa.
+Frege, G. Estudios sobre
+semántica. Barcelona: Ariel, 1962.
+_____. "Estudios sobre
+Semántica." In Frege, Escritos
+filosóficos. Ed. Jesús Mosterín. Barcelona: Grijalbo
+Mondadori-Crítica, 1996. 145-262.
+_____. "Sobre sentido y
+referencia." In Frege, Escritos
+filosóficos. Ed. Jesús Mosterín. Barcelona: Grijalbo
+Mondadori-Crítica, 1996. 172-97.
+_____. "Consideraciones sobre
+sentido y referencia." In Frege, Escritos
+filosóficos. Ed. Jesús Mosterín. Barcelona: Grijalbo
+Mondadori-Crítica, 1996. 198-206.
+_____. "Sobre concepto y objeto."
+In Frege, Escritos filosóficos.
+Ed. Jesús Mosterín. Barcelona: Grijalbo Mondadori-Crítica, 1996. 207-22.
+Fuchs, Catherine. "Ordre des
+constituants, marqueurs polysémiques et dynamique du sens." In Représentations du sens linguistique.
+Ed. D. Lagorgette and P. Larrivée. Munich: Lincom Europa.
+Funke, Otto. "Von den
+semasiologischen Einheiten und ihren Untergruppen." Englische Studien 62
+(1927): 35-63.
+Gabbay, Dov, and Ruth Kempson.
+"Natural-Language Content: A Proof-Theoretic Perspective. A
+Preliminary Report." In Proceedings
+of the Eighth Amsterdam Colloquium. Ed. Paul Dekker and Martin
+Stokhof. Amsterdam: ILLC, U of Amsterdam, 1991. 173-95. In Semantics: Critical Concepts in
+Linguistics. Ed. Javier Gutiérrez-Rexach. Volume VI: Discourse and Dynamics. London: Routledge, 2003. 
+Gavron, J. M. "Situations and
+Prepositions." Linguistics and
+Philosophy 9 (1986): 327-82.
+Gavron, J. M. "Types Contents
+and Semantic Objects." Linguistics
+and Philosophy 9 (1986): 427-76.
+Geckeler, Horst. Strukturelle Semantik und Wortfeldtheorie. München: Fink, 1971. 
+_____. Semántica estructural y teoría del campo léxico. Madrid:
+Gredos, 1976. 
+Geeraerts, Dirk. "Functional
+Explanations in Diachronic Semantics." Belgian Journal of Linguistics 1 (1986): 67-93.
+_____. "Family
+Resemblances, Radial Networks, and Multidimensional Models of
+Meaning." In AEDEAN XXX:
+Proceedings of the 30th International AEDEAN Conference. [Huelva,
+2006]. Ed. María Losada Friend et al. Huelva: U de Huelva, 2007.
+Gellner, Ernest. Words and Things. Harmondsworth:
+Penguin Books, 1968.
+Goddard, Cliff, and Anna Wierzbicka,
+eds. Meaning and Universal Grammar:
+Theory and Empirical Findings. 2 vols. (Studies in Language companion
+series, 60, 61). Amsterdam: John Benjamins, 2002.
+Gómez Lara, Manuel J., and Juan A.
+Prieto Pablos. "Semantic Analysis." In Gómez Lara and Prieto
+Pablos, The Ways of the Word.
+Huelva: Servicio de Publicaciones de la Universidad de Huelva, 1994.
+189-22.
+González Cruz, M. I., and F.
+Vizcaíno Ortega. Introducing
+Semantics & Pragmatics: A Reader & Workbook. Las Palmas de
+Gran Canaria: Universidad de Las Palmas de Gran Canaria, Servicio de
+Publicaciones, 2003. 
+González Escribano, José Luis.
+"Semantocentric Minimalist Grammar." Atlantis 27.2 (Dec. 2005): 57-74.
+Gregory, Howard. Semantics. (Language Workbooks).
+London: Routledge, 1999.
+Greimas, A. J. Sémantique structurale: Recherche de méthode. Paris: Larousse,
+1966. 1976.
+_____. Sémantique structurale. Paris: PUF,
+1986.
+_____. Structural Semantics: An Attempt at a Method. Trans. Daniele
+McDowell, Ronald Schleifer, and Alan Velie. Introd. Roland Schleifer.
+Lincoln: U of Nebraska P, 1983.
+_____. Semántica estructural: Investigación metodológica. Trans.
+Alfredo de la Fuente. Madrid: Gredos, 1970.
+_____. "La Structure
+sémantique." Symposium on
+Cognitive Studies and Artificial Intelligence. 1969. Rpt. in Greimas, Du sens. Paris: Seuil, 1970.
+_____. "Sémantique, sémiotique
+et sémiologie." In Signs,
+Language and Culture. Ed. A. J. Greimas et al. The Hague: Mouton,
+1970. Rpt. in Greimas, Du sens.
+Paris: Seuil, 1970. 
+Grize, Jean-Blaise. "Logique et
+discours." In Grammars and
+Descriptions. Ed. Teun A. van Dijk and Janos S. Petöfi. Berlin: De
+Gruyter, 1977. 105-31.
+Groenendijk, Jeroen, and Martin
+Stokhof. "On the Semantics of Questions and the Pragmatics of Answers."
+In Varieties of Formal Semantics.
+Ed. Fred Landman and Frank Veltman. Dordrecht: Foris, 1984. 143-70. In Semantics: Critical Concepts in
+Linguistics. Ed. Javier Gutiérrez-Rexach. Volume V: Operators and Sentence Types. London: Routledge,
+2003.
+Groenendijk, Jeroen, and M. Stokhof,
+eds, Proceedings of the Second Amsterdam Colloquium on Montague
+Grammar and Related Topics,
+January 1978. (Amsterdam Papers in Formal Grammar 2). Amsterdam:
+University of Amsterdam, Centrale
+Interfaculteit, 1978. 
+_____, eds. Proceedings of the Fifth Amsterdam Colloquium. Amsterdam:
+Mathematisch Centrum, forthcoming 1989.
+Groenendijk, J., T. Janssen, and M.
+Stokhof, eds. Formal Methods in the
+Study of Language. Part I. (Mathematical Centre Tracts, 135).
+Amsterdam: Mathematisch Centrum, 1981.
+_____, eds. Truth, Interpretation and Information. Dordrecht: Foris, 1984.
+Guenthner, F., and S. J. Schmidt,
+eds. Formal Semantics and Pragmatics
+for Natural Languages. Dordrecht: Reidel, 1979.
+Guiraud, Pierre. La Sémantique. Paris: PUF, 1955.
+Gutiérrez, S. Lingüística y semántica. Oviedo: U
+de Oviedo, 1981.
+_____. Introducción a la semántica funcional.
+Madrid: Síntesis, 1989.
+Heim, Irene, and Angelika Kratzer. Semantics in Generative Grammar.
+(Blackwell Textbooks in Linguistics). Oxford: Blackwell, 1997.
+Heim, L. The Semantics of Definite and Indefinite Noun Phrases. Ph.D. diss. U of Massachusetts, Amherst.
+U of Massachusetts Graduate Linguistics Association, 1982.
+Helmbrecht, Johannes. Universalität und Vagheit Semantischer
+Funktionen: Untersuchungen zum funktionalen Zusammenhang
+morphosyntaktischer und kognitiver Kategorien der Sprache. (Edition
+Linguistik 26). Munich: Lincom Europa.
+Hengeveld, Kees. "Meaningless
+Words." Alfinge 9 (1997):
+171-86.
+Heny, Frank W., and Helmut Schnelle,
+eds. Syntax and Semantics, vol. 10:
+Selections from the Third Groningen Round Table. New York: Academic Press. 
+Heringer, H. J. Practical Semantics. The Hague: Mouton, 1978.
+Higginbotham, J. "On Semantics." Linguistic Inquiry 16 (1985): 547-593.
+Hilferty, Joseph. "Sobre la
+semántica cognitiva." In Semántica
+y lenguajes especializados. Ed. C. Inchaurralde et al. Zaragoza:
+Departamento de Filología Inglesa y Alemana de la Universidad de Zaragoza,
+1992. 47-60.
+Hily-Mane, Geneviève.
+"Réseaux et rhythmes." In Hily-Mane, Le style de Ernest Hemingway. Paris: PUF, 1983. 199-221.
+Hopper, Paul J., ed. Tense-Aspect: Between Semantics and
+Pragmatics. Amsterdam: Benjamins, 1982. 
+Howard, Harry. "Sparseness and
+Entropy in Semantic Change: Precedents from Early Vision." Cognitive Linguistics: From Words to
+Discourse. Monograph issue of IJES:
+International Journal of English Studies 7.1 (2007): 17-33. (Semantic
+change, metaphor, metonymy, synecdoche, sparseness, entropy, visual
+cortex, computational neuroscience). 
+Huddleston, Rodney.
+"Componential analysis: the sememe and the concept of
+distinctiveness". Revue
+Canadienne de Lingüistique. 19.1 (1974): 1-17.
+Humboldt, Wilhelm von. Sobre la diversidad de la estructura
+del lenguaje humano y su influencia sobre el desarrollo espiritual de la
+humanidad. 1836. Introd. Emilio Lledó. Trans. and notes by Ana Agud.
+(Biblioteca Universal; Filosofía). Barcelona: Círculo de Lectores, 1995. 
+Hurford, James R., and Brendan
+Heasley. Semantics: A Coursebook.
+Cambridge: Cambridge UP, 1983.
+_____. Curso de Semántica. (Visor, Lingüística y Conocimiento, 1).
+Madrid: Visor.
+Inchaurralde Besga, Carlos.
+"Some Problems in Lexical Semantics from a Cognitive
+Perspective." In Drunk with
+Words: Perspectives on the English Lexicon. Ed. María Pilar Navarro and
+Javier Martín. Zaragoza: Universidad de Zaragoza, 1993. 89-104.
+Inchaurralde Besga, Carlos, et. al.,
+eds. Semántica y lenguajes
+especializados. Zaragoza: Departamento de Filología Inglesa y Alemana
+de la Universidad de Zaragoza, 1992.
+Jackendoff, Ray. Semantic Interpretation in Generative
+Grammar. Cambridge (MA): MIT Press, 1972.
+_____. "Morphological and
+Semantic Regularities in the Lexicon." Language 51 (1975): 639-71.
+_____. "Regularidades
+morfológicas y semánticas en el lexicón." In La teoría estándar extendida. By N. Chomsky et al. Madrid:
+Cátedra, 1979. 73-116.
+_____. Semantics and Cognition. Cambridge (MA): MIT Press, 1983.
+Jaszczolt, K. Discourse, Beliefs and Intentions: Semantic Defaults and
+Propositional Attitude Ascription. (Current Research in the
+Semantics/Pragmatics Interface, 2). Amsterdam and New York: Elsevier,
+1999. (Reported speech, etc.).
+Jiménez, Catalina.
+"Redes de significado en el texto (o la utilización del MLF para una
+semántica aplicada a la traducción." Atlantis 19.1 (June 1997 [issued February 1999]): 173-88.
+Kadmon, Nirit. Formal Pragmatics: Semantics, Pragmatics, Presupposition, and
+Focus. Oxford: Blackwell, 2001.
+Kamp, Hans. "A Theory of Truth
+and Semantic Representation." In Formal
+Methods in the Study of Language: Proceedings of the Third Amsterdam
+Colloquium. Part I. Ed. J. Groenendijk et al. Amsterdam: Mathematisch
+Centrum, 1981. 1-41. In Semantics:
+Critical Concepts in Linguistics. Ed. Javier Gutiérrez-Rexach. Volume VI: Discourse and Dynamics. London:
+Routledge, 2003. 
+Kamp, Hans, and Uwe Reyle. From Discourse to Logic: Introduction
+to Modeltheoretic Semantics of Natural Language, Formal Logic and
+Discourse Representation Theory. Dordrecht, Boston and London: Kluwer,
+1993.
+Kastovsky, Dieter, ed. Eugenio Coseriu: Probleme der
+strukturellen Semantik. (Tübingen Beiträge zur Linguistik 40).
+Tübingen: Narr, 1973, 1976.
+_____, ed. Probleme der lexicalischen Semantik. (Beiträge zum Wuppertaler
+Kolloquium der lexikalische Semantik vom 2-4 Dezember 1977; Wuppertaler
+Schriftenreihen Linguistik 2). Bonn: Bouvier, 1981.
+Kates, C. A. Pragmatics and Semantics. Ithaca: Cornell UP, 1980.
+Katz, Jerrold J. "Analyticity
+and Contradiction in Natural Language." In The Structure of Language: Readings in the Philosophy of Language.
+Englewood Cliffs (NJ): Prentice-Hall, 1964. 519-43.
+_____. Propositional
+Structure and Illocutionary Force. Brighton: Harvester, 1977. 
+_____. Sense, Reference and Philosophy. Oxford UP, forthcoming 2002.
+(Posthumous).
+Katz, J. J., and J. A. Fodor.
+"The Structure of a Semantic Theory." Language 39 (1963): 170-210.
+Kearns, Kateherine. Semantics. (Palgrave Modern
+Linguistics). Houndmills: Palgrave, 2000.
+Keenan, Edward L., ed. Formal Semantics of Natural Language.
+Cambridge: Cambridge UP, 1975.
+Keenan, E., and L. Faltz. Boolean Semantics for Natural Language.
+Dordrecht: Foris, 1985.
+Kempson, R. M. Presupposition and the Delimitation of Semantics. Cambridge:
+Cambridge UP, 1975.
+_____. Semantic Theory. Cambridge: Cambridge UP, 1977.
+Kiefer, F., ed. Studies in Syntax and Semantics. Dordrecht: Reidel.
+Kimball, J. P., ed. Syntax and Semantics vol. 2. New
+York: Seminar Press, 1973. 
+Kiparsky, P., and C. Kiparsky.
+"Fact." In Semantics.
+Ed. D. Steinberg y L. Jakobovits. Cambridge: Cambridge UP, 1971.
+Kleiber, Georges. "Y a-t-il des
+micro-sens?" In Représentations
+du sens linguistique. Ed. D. Lagorgette and P. Larrivée. Munich:
+Lincom Europa.
+Kubícek, Tomás.
+"Der semantische Aufbau von Erzählwerken in der Konzeption des Prager
+Strukturalismus." In Slavische
+Erzähltheorie: Russische und tschesische Ansätze. Ed. Wolf Schmid.
+Berlin and New York: De Gruyter, 2009. 273-311. (Mukarovsky, Vodicka,
+narratology, narrative structure).
+Kuno, Susumu, ed. Harvard Studies in Syntax and
+Semantics. Cambridge (MA): Harvard UP, 1957.
+Labov, W., and B. Weinreich. On Semantics. Philadelphia: U of
+Pennsylvania P, 1980.
+Ladusaw, William A. "Logical
+Form and Conditions of Grammaticality". Linguistics and Philosophy 6 (1983): 373-392.
+_____. "Teoría semántica."
+In Panorama de la lingüística
+moderna de la Universidad de Cambridge, 1: Teoría lingüística:
+Fundamentos. Ed. F. J. Newmeyer. Madrid: Visor, 1990. 119-46.
+Lagorgette, Dominique, and Pierre
+Larrivée, eds. Représentations du
+sens linguistique. (Lincom Studies in Theoretical Linguistics 22).
+Munich: Lincom Europa.
+Lakoff, George. "On Generative
+Semantics." In Semantics.
+Ed. D. D. Steinberg and L. A. Jakobovits. Cambridge: Cambridge UP, 1971.
+239-96.
+Lamarche, Jacques. "Sémantique
+linguistique en contexte." In Représentations
+du sens linguistique. Ed. D. Lagorgette and P. Larrivée. Munich:
+Lincom Europa.
+Land, Stephen. From Signs to Propositions: The Concept of Form in Eighteenth
+Century Semantic Theory. Longman, 1974. 
+Landgrebe, Ludwig. Nennfunktion
+und Wortbedeutung: Eine Studie über Martys Sprachphilosophie. Halle:
+Akademischer Verlag, 1934.
+Landman, Fred, and Frank Veltman,
+eds. Varieties of Formal Semantics.
+Dordrecht: Foris, 1984. 
+Lappin, Shalom. The Handbook of Contemporary Semantic Theory. (Blackwell
+Handbooks in Linguistics). Oxford: Blackwell, 1997.
+Le Guern, Michel. Sémantique de la métaphore et de la
+métonymie. Paris: Larousse, 1973.
+_____. La metáfora y la metonimia. (Crítica y Estudios Literarios).
+Madrid: Cátedra, 1976.
+Lebas, Franck. "Les référents
+évolutifs: à la croisée du conceptuel et du linguistique." In Représentations du sens linguistique.
+Ed. D. Lagorgette and P. Larrivée. Munich: Lincom Europa.
+Leech, Geoffrey N. Semantics. Harmondsworth: Penguin,
+1974. 2nd ed. 1981.
+_____. Explorations in Semantics and Pragmatics. Amsterdam: John Benjamins,
+1980.
+Leont'eva, N. On the Semantic Incompleteness of Texts: Essays on Lexical
+Semantics. (Soviet Papers in Formal Linguistics). Stockholm, 1974.
+Lepore, Ernest. Meaning and Argument: An Introduction to Logic through Language.
+Oxford: Blackwell, 2000
+Levin, Samuel R. The Semantics of Metaphor.
+Baltimore: Johns Hopkins UP, 1977.
+Lieb, Hans-Heinrich.
+"Deskriptive oder rekonstruktive semantische Analyse? Kommentar zu
+Schnelle." In Wissenschaftstheorie
+der Linguistik. Ed. Dieter Wunderlich. (Athenäum Taschenbücher
+Sprachwissenschaft). Kronberg: Athenäum, 1976. 244-247. 
+_____. "Principles of
+Semantics." Trier: L.A.U.T. (Linguistic Agency University of Trier),
+1976. [Paper read at the Third Groningen Round Table on Mathematical
+Linguistics: Semantics for Natural Languages, Groningen 28.6.-1.7.1976] 
+_____. "Principles of
+Semantics." In Syntax and
+Semantics, vol. 10: Selections from the Third Groningen Round Table.
+Ed. Frank W. Heny and Helmut Schnelle. New York: Academic Press, 353-378. 
+_____. "Surface Syntax as a
+Basis for Semantics." In The
+Third LACUS Forum. Ed. Robert J. Di Pietro and Eduard L. Blansitt, Jr.
+Columbia (SC): Hornbeam Press, 1977. 405-412.
+_____. "Integrative
+Semantik." In Oberflächensyntax
+und Semantik. Symposium anläßlich der Ersten Jahrestagung der Deutschen
+Gesellschaft für Sprachwissenschaft (Tübingen, 28.2.-2.3.1979). Ed.
+Hans-Heinrich Lieb. Tübingen: Niemeyer, 1980. 86-105.
+_____. "Probleme der
+Wortbedeutung: Argumente für einen psychologischen
+Bedeutungsbegriff." In Arbeiten
+zur Wortsemantik. Mit einer Bibliographie zur Koordination.
+(Linguistische Arbeiten und Berichte [LAB] Berlin (West) 14). Berlin:
+Freie Universität Berlin, Fachbereich Germanistik, 1980. 1-67. 
+_____. "Probleme der
+Wortbedeutung: Argumente für einen psychologischen
+Bedeutungsbegriff."In Current
+Papers in Linguistics VII. Ed. Yong-Kun Ko. Seoul: Tower Press, 1980.
+183-250.
+_____. "Wortbedeutung:
+Argumente für eine psychologische Konzeption." Lingua 52 (1980). 1-32. [Shorter version].
+_____. "Conceptual meaning in
+natural languages." Semiotica
+57 (1985): 1-12. 
+_____. "Integrational
+Semantics: An Integrative View of Linguistic Meaning." In Current Advances in Semantic Theory. Ed.
+Maxim Stamenov. (Current Issues in Linguistic Theory 73). Amsterdam and
+Philadelphia: Benjamins, 1992. 239-268.
+_____, ed. Oberflächensyntax und Semantik. Symposium anläßlich der Ersten
+Jahrestagung der Deutschen Gesellschaft für Sprachwissenschaft (Tübingen,
+28.2.-2.3.1979). (Linguistische Arbeiten 93). Tübingen: Niemeyer,
+1980. 
+Liedtke, Frank. "Meaning
+and Expression: Marty and Grice on Intentional Semantics." In Mind,
+Meaning and Metaphysics. The Philosophy and Theory of Language of Anton
+Marty. Ed. Kevin Mulligan. Dordrecht / Boston / London: Kluwer, 1990.
+29-49.
+Linhares-Dias, Rui. How to
+Show Things with Words: A Study on Logic, Language and Literature.
+Berlin and New York: Mouton de Gruyter, 2006.
+López Eire, Antonio.
+"Semántica, estilística, y la Stoa." Estudios Clásicos 15.64 (1971): 297-317.
+Lutzeier, Peter Rolf. Wort und Feld: Wortsemantische
+Fragestellungen unter besonderer
+Berücksichtigung des Wortfeldbegriffes. (Linguistische Arbeiten, 103).
+Tübingen: Niemeyer, 1981.
+Lyons, John. Semantics. 2 vols. Cambridge: Cambridge UP, 1977.
+_____. Semántica. Barcelona: Teide, 1980.
+_____. Language, Meaning and Context. Bungay, Suffolk: Fontana
+Paperbacks, 1981. 
+Mairal Usón, Ricardo.
+"Reconsidering the Syntax-Semantics Interface in Role and Reference
+Grammar." 2003. In Actas del
+XXVII Congreso Internacional de AEDEAN / Proceedings of the 27th
+International AEDEAN Conference. Ed. Antonio R[odríguez] Celada,
+Daniel Pastor García, and Pedro Javier Pardo García. CD-ROM. Salamanca:
+Departamento de Filología Inglesa (Universidad de Salamanca) / Asociación
+Española de Estudios Anglo-Norteamericanos, 2004.
+Mairal Usón, Ricardo and Carlos
+Periñán Pascual. "Teoría lingüística y representación del
+conocimiento: una discusión preliminar." In Tendencias en Lingüística General y Aplicada. Ed. Dolores
+García Padrón and Maria del Carmen Fumero Pérez. Berlin: Peter Lang, 2010.
+155-168.
+Martín Mingorance, Leocadio.
+"Classematics in a Functional-Lexematic Grammar of English." In Actas del X Congreso Nacional AEDEAN.
+Zaragoza: AEDEAN, 1988. 377-82.
+_____. "La semántica
+proposicional de H. E. Brekle. Un desarrollo original de la escuela
+semántica de Tubinga." Actas de
+las II Jornadas de Lengua y Literatura Inglesa y Norteamericana. Ed.
+Pedro Santana. Logroño: Colegio Universitario de La Rioja, 1993. 119-48.
+_____. "Classematics in a
+Functional-Lexematic Grammar of English." Actas del X Congreso de la Asociación Española de Estudios
+Anglo-Norteamericanos. Zaragoza: Publicaciones de la Universidad,
+1987. 377-382.
+_____. "Semes, Semantic
+Classemes, and Dimensions: The Lexicological and Lexicographic
+Perspectives." Paper read at the XIVth International Congress of
+Linguists. Berlin, 10-15 August 1987. 
+Martín Morillas, J.
+M. and J. C. Pérez Rul. Semántica
+cognitiva intercultural. Granada: Método Ediciones, 1999.
+Martín Vide, Carlos. "La
+lingüística, desde la semántica: Propuesta de un programa global y de una
+bibliografía fundamental."¨Revista
+Canaria de Estudios Ingleses 25 (nov. 1992): 145-62.
+Martínez del Castillo, Jesús
+Gerardo. "El Método Funcional Lexemático: una propuesta de análisis
+del significado." Actas del VII
+Congreso Nacional de Lingúística Aplicada AESLA Ed. Francisco Garrudo
+Carabias and Joaquín Comesaña Rincón. Sevilla: Mirte, 1990. 343-50. 
+_____. An Open Dimension of Meaning: A
+Semantic Study of Adjectives and Their Combination. Almería: U de
+Almería, 1997.
+_____. La intelección, el significado, los
+adjetivos. Almería: U de Almería, 1999.
+Meix Izquierdo, Francisco. La dialéctica del significado
+lingüístico. (Acta Salmanticensia; Estudios Filológicos, 131). 2nd ed.
+Salamanca: Ediciones Universidad de Salamanca, 1994.
+McCawley, J. D. "The Role of
+Semantics in a Grammar." In Universals
+in Language. Ed. E. Bach and R. T. Harms. New York: Holt, 1968.
+Miller, Philip. Strong Generative Capacity: The Semantics of Linguistic Formalism.
+(Center for the Study of Language and Information Publication Lecture
+Notes, 103). Stanford (CA): Stanford UP, 2000.
+Minsky, M. L., ed. Semantic Information Processing. Cambridge
+(MA): M.I.T. Press, 1968. 
+Mohanan, Tara, and Lionel Wee , eds.
+Grammatical Semantics: Evidence for
+Structure in Meaning. Stanford (CA): Stanford UP, 2000.
+Montague, Richard. Formal
+Philosophy: Selected Papers of Richard Montague. Ed. Richmond H.
+Thomason. New Haven: Yale UP, 1974.
+Musolino, Julien. Universal Grammar and the Acquisition
+of Semantic Knowledge. (Outstanding Dissertations in Linguistics).
+London: Routledge, 2002.
+Nef, Fredéric.
+"Case Grammar vs. Actantial
+Grammar: Some Remarks on Semantic Roles." Text vs Sentence. Ed. J. S. Petöfi. Hamburg: Buske, 1979.
+634-653.
+_____, ed. Structures élémentaires de la signification. Bruxelles:
+Complexe, 1976.
+Németh, E., and K. Bibok, eds. Pragmatics and the Flexibility of Word
+Meaning. (Current Research in the Semantics/Pragmatics Interface, 8).
+Amsterdam and New York: Elsevier, 2001.
+Nemo, François. (U d'Orléans).
+"Symboles ou index? La sémantique entre dénomination et
+signification." In Représentations
+du sens linguistique. Ed. D. Lagorgette and P. Larrivée. Munich:
+Lincom Europa.
+Nirenburg, S., and V. Raskin. Ontological Semantics. New Mexico:
+CRL, 2002.
+O'Grady, William.
+"Semantics: The Analysis of Meaning." In Contemporary Linguistics: An Introduction. Ed. William
+O'Grady, Michael Dobrovolsky and Francis Katamba. Harlow: Addison Wesley
+Longman, 1997. 1999. 268-312.
+Ogden, C. K., and I. A. Richards. The Meaning of Meaning: A Study of the
+Influence of Language Upon Thought and of the Science of Symbolism.
+London: Routledge and Kegan Paul, 1923. 1956.
+_____. The Meaning of Meaning. New York: Harcourt, Brace and Co.,
+1952.
+Oh, C. K., and D. A. Dinneen, eds. Syntax and Semantics 11:
+Presupposition. New York: Academic Press, 1979. 
+Palacas, A., and Z. Bar-Lev.
+"Semantic Command over Pragmatic Priority." Lingua 51 (1980): 137-51.
+Palmer, F. R. Semantics: A New Outline. London:
+Cambridge UP, 1976.
+Papafragou, A. Modality: issues in the Semantics-Pragmatics Interface.
+(Current Research in the Semantics/Pragmatics Interface, 6). Amsterdam and
+New York: Elsevier, 2000.
+Peeters, B., ed. The Lexicon-Encyclopedia Interface.
+(Current Research in the Semantics/Pragmatics Interface, 5). Amsterdam and
+New York: Elsevier, 2000.
+Peña Cervel, Sandra.
+"Further Incursions into Basic and Subsidiary Image-Schemas." In
+Proceedings of the 22nd
+International Conference of AEDEAN (Asociación Española de Estudios
+Anglonorteamericanos). Lleida, 17-19 December 1998. Ed. Pere Gallardo
+and Enric Llurda. Lleida: Edicions de la Universitat de Lleida, 2000.
+147-51.
+Penas Ibáñez, Mª Azucena. "El
+componente léxico-semántico en la transmisión oral de información
+lingüística." Lenguaje y Textos
+21 (2003): 129-168. 
+_____. "Semántica del discurso:
+la variable género. Una investigación sobre el sexismo semántico." LinRed 6 (2006): 1-37.
+_____. Cambio semántico y competencia gramatical. (Lingüística
+Iberoamericana, 33). Madrid: Iberoamericana; Frankfurt a/M: Vervuert,
+2009.
+Pérez Cabello de Alba, Mª
+Beatriz. "What Is the Scope of Semantics and Syntax for the Building
+of a Lexical Interface?" In Proceedings
+of the 29th AEDEAN Conference: Universidad de Jaén 15 al 20 diciembre
+2005. CD-ROM. Ed. Alejandro Alcaraz Sintes et al. Jaén: AEDEAN /
+Servicio de Publicaciones U de Jaén, 2006. 319-26.
+Pérez Hernández, Lorena.
+"Metaphor-Based Cluster Models and Conceptual Interaction: The Case
+of 'Time'." Atlantis 23.2
+(Dec. 2001): 65-81.
+Periñán Pascual, Carlos and Francisco
+Arcas Túnez. "Deep Semantics in an NLP Knowledge Base." 12th Conference of the Spanish
+Association for Artificial Intelligence. Universidad de Salamanca,
+2007. 279-288.
+Peters, S. "How Semantics Keeps
+Syntax Psychologically Computable." Paper read at the Cognitive
+Studies Seminar, U of Sussex, 1979.
+Pinker, Steven, and Beth Levin, eds.
+Lexical and Conceptual Semantics.
+Portero Muñoz, Carmen.
+"Syntactically Relevant Semantic Features." Alfinge 9 (1997): 333-54.
+Porto Requejo, María Dolores.
+"The Role of Context in Word Meaning Construction: A Case
+Study." In Cognitive
+Linguistics: From Words to Discourse. Ed. Javier Valenzuela et al.
+Monograph issue of IJES:
+International Journal of English Studies 7.1 (2007): 169-79. (Context,
+Meaning construction, lexical meaning, pragmatics, cognitive semantics).
+Pottier, Bernard. Semántica general. Madrid, 1993.
+_____, ed. Semántica y lógica. Madrid: Gredos, 1983.
+Proceedings
+of Semantics and Linguistic Theory (SALT) 1. Ithaca (NY): CLC
+Publications, Cornell U, 1991. 
+Proceedings
+of Semantics and Linguistic Theory (SALT) 3. Ithaca (NY): CLC
+Publications, Cornell U, 1993. 
+Proceedings
+of Semantics and Linguistic Theory (SALT) 4. Ithaca, NY: CLC
+Publications, Cornell U, 1994.
+Proceedings
+of Semantics and Linguistic Theory (SALT) 5. Ithaca (NY): CLC
+Publications, Cornell U, 1995. 
+Pustejovsky, James, ed. Semantics and the Lexicon.
+Amsterdam: Kluwer, 1993.
+Pustet, Regina. Diskursprominenz und Rollensemantik: Eine funktionale Typologie
+von Partizipationssystemen. (Edition Linguistik 14). Munich: Lincom
+Europa.
+Quine, W. v. O. Word and Object. New York: Wiley, 1959.
+_____. Word and Object. Cambridge (MA): MIT Press, 1960.
+_____. Palabra y objeto. Barcelona: Labor, 1968.
+Rama Martínez, Esperanza.
+"Delimiting Semantics and Pragmatics: A Functional Structural
+Criterion." Atlantis 18
+(June-Dec.1996 [issued 1998]): 359-67.
+Rameh, C., ed. Semantics: Theory and Application. Washington, DC: Georgetown
+UP, 1976. 
+Randall, B. When Is a Pig a Hog? Prentice Hall, 1991.
+Raskin, Victor. Semantic Mechanisms of Humor. Dordrecht: Reidel, 1985.
+_____. "On Possible
+Applications of Script-Based Semantics." In The Real World Linguist. Ed. P. C. Bjarkman and V. Raskin.
+Ablex, 1986. 
+Reichenbach, Hans. Elements of Symbolic Logic. New
+York: Macmillan, 1947.
+Rips, L. J., E. J. Shoben, and E. E.
+Smith. "Semantic Distance and the Verification of the Semantic
+Relations." Journal of Verbal
+Learning and Verbal Behaviour 12 (1973): 1-20. 
+Ruiz de Mendoza Ibáñez, Francisco
+José. "Descripciones definidas y negociación del significado: un
+punto de vista conversacional." Cuadernos
+de Investigación Filológica 18 (1992): 85-97.
+_____. "On the Role of Core and
+Peripheral Meaning in a Procedural Theory of Discourse." Actas del XV Congreso de AEDEAN.
+Logroño: Colegio Universitario de La Rioja, 1993. 363-71.
+_____. "Predicate Types and
+Semantic Functions in Linguistic Theory: The Role of Roles." XVI Congreso de la Asociación Española
+de Estudios Anglo-Norteamericanos. Valladolid: Secretariado de
+Publicaciones de la Universidad de Valladolid, 1994. 307-18.
+_____. "Conceptual Schemas and
+Relational Domains." Proceedings
+of the XIXth International Conference of AEDEAN. Ed. Javier Pérez
+Guerra et al. Vigo: Departamento de Filoloxía Inglesa e Alemana da
+Universidade de Vigo, 1996. 505-10.
+_____. "Semantic Networks in
+Conceptual Structure." Epos 12
+(1996): 339-56.
+Ruiz de Mendoza Ibáñez, Francisco José, and Ricardo Mairal Usón.
+"Levels of Semantic Representation: Where Lexicon and Grammar
+Meet." Interlingüística 17
+(2007). PDF in Lexicom
+Saeed, John. Semantics. Oxford: Blackwell, 1996.
+_____. Semantics. 2nd ed. (Introducing Linguistics). Oxford:
+Blackwell, 2002.
+Sánchez de Zavala, V., ed. Semántica y sintaxis en la Lingüística
+Transformatoria. Madrid: Alianza, 1974.
+Sánchez, María Jesús.
+"Importancia de la composición de los campos semánticos en su
+aprendizaje." Miscelánea 27
+(2003 [issued Nov. 2004]): 229-48.
+Sánchez Perez, Aquilino.
+"Estructuración semántica y redes léxicas de 'hand' y 'mano'."
+In Estudios de Filología Inglesa en
+honor de Antonio Garnica. Ed. Francisco Garrudo and Joaquín Comesaña.
+Sevilla: Universidad de Sevilla, 2005. 391-430.
+Santolaria García, Miguel, Carmen Santolaria Gracia,
+Manuel Giral Zanuy, Ana Santolaria Gracia, Marco Calvo Lafarga, José Ángel
+García Landa. "Zirano Cúpula, una aplicación de las variables
+conceptuales de la semántica conceptual multilenguaje." Procesamiento del Lenguaje Natural 43 (2009): 347-349
+ Schaar, Claes. "On Free and
+Latent Semantic Energy." In Literary
+Pragmatics. Ed. Roger Sell. London: Routledge, 1991. 164-78.
+Sechehaye, Charles. Essai sur la structure logique de la
+phrase. 1950.
+Sgall, Peter, E. Hajicova and E.
+Benesova. Topic, Focus, and
+Generative Semantics. Krönberg: Skriptor, 1973.
+Shibatani, Masayoshi, and Sandra
+Thompson, eds. Essays in Semantics
+and Pragmatics. In Honor of
+Charles J. Fillmore. Amsterdam: John Benjamins, 1995. 
+Smith, E. E., E. J. Shoben, and L.
+J. Rips. "Structure and
+Process in Semantic Memory: A Featural Model for Semantic Decisions."
+Psychological Review 81 (1974):
+214-41.
+Simpson, Paul. "Words and
+Meanings: An Introduction to Lexical Semantics." In Simpson, Language through Literature: An
+Introduction. (Interface). London: Routledge, 1997. 61-98.
+Spitzer, Leo.
+"Milieu and Ambiance: An Essay in Historical Semantics." Philosophy and Phenomenological
+Research 3 (1942): 1-42, 169-218. 
+_____. "Milieu
+and Ambiance: An Essay in Historical Semantics." In Spitzer, Essays in Historical Semantics. New
+York: S. F. Vanni, 1947. 179-316.
+_____. Essays in Historical Semantics. New
+York: S. F. Vanni, 1947. 
+Sprengel, Konrad, et al.,
+eds. Semantik und Pragmatik.
+Tübingen: Niemeyer, 1977. 
+Stamenov, Maxim, ed. Current Advances in Semantic Theory. (Current
+Issues in Linguistic Theory 73). Amsterdam and Philadelphia: Benjamins,
+1992.
+Steinberg, D. D., and L. A.
+Jakobovits, eds. Semantics: An
+Interdisciplinary Reader in Philosophy, Linguistics and Psychology.
+Cambridge: Cambridge UP, 1971. 
+Stokhof, Martin, and Leen
+Torenvliet, eds. Proceedings of the
+Seventh Amsterdam Colloquium. Amsterdam: ILLC, U of Amsterdam, 1989.
+Stokhof, Martin, and Paul Dekker,
+eds. Proceedings of the Eighth
+Amsterdam Colloquium. Amsterdam: ILLC, U of Amsterdam, 1991. 
+_____, eds. Proceedings of the Tenth Amsterdam Colloquium. Amsterdam:
+ILLC, U of Amsterdam, 1995. 
+Stubbs, Michael.Words and Phrases: Corpus Studies of Lexical Semantics.
+Oxford: Blackwell, 2001.
+Sweetser, Eve Eliot. Semantic Structure and Semantic Change.
+Ph. D. diss. U of California. Cambridge UP, 1984.
+_____. "The Definition of a Lie:
+An Examination of the Folk Models Underlying a Semantic Prototype."
+In Cultural Models of Langugage and
+Thinking. Ed. Dorothy Holland and Naomi Quinn. Cambridge: Cambridge
+UP, 1987. 43-60.
+_____. From Etymology to Pragmatic: Metaphorical and Cultural Aspects of
+Semantic Structure. Cambridge: Cambridge UP, 1990.
+Tenny, Carol and James Pustejovsky. Events as Grammatical Objects: The
+Converging Perspectives of Lexical Semantics, Logical Semantics and
+Syntax. (Center for the Study of Language and Information Publication
+Lecture Notes, 100). Stanford (CA): Stanford UP, 2000.
+Trabant, Jürgen, ed. Logos semantikos. Studia linguistica in
+honorem Eugenio Coseriu 1921-1981. Vol. I: Geschichte der
+Sprachphilosophie und der Sprachwissenschaft. Berlin: de Gruyter; Madrid:
+Gredos, 1981. 
+Trives, R. Aspectos de semántica lingüístico-textual. Madrid:
+Istmo-Alcalá, 1979.
+Tsohatzidis, S. L., ed. Meanings and Prototypes. Routledge,
+1990.
+Tuffield,
+Mischa M., Nigel R. Shadbolt, and David E. Millard. "Narrative as a Form
+of Knowledge Transfer: Narrative Theory and Semantics." Online PDF.
+Turner, K., ed. The Semantics/Pragmatics Interface from Different Points of View.
+(Current Research in the Semantics/Pragmatics Interface, 1). Amsterdam and
+New York: Elsevier, 1999.
+Ullmann, Stephen. The Principles of Semantics.
+Glasgow: Blackwell, 1951.
+_____. The Principles of Semantics. (Glasgow University Publications,
+84). 2nd ed. Blackwell, 1957.
+_____. Semantics: An Introduction to the Science of Meaning. Oxford:
+Blackwell, 1962.
+_____. Semántica: Iniciación a la ciencia del significado. Trans.
+Juan Martín Ruiz-Werner. Madrid: Aguilar, 1975.
+Van Valin, R. The Syntax-Semantics-Pragmatics Interface: An Introduction to Role
+and Reference Grammar. Cambridge: Cambridge UP, 2003.
+Voorst, J. van. Event Structure. Amsterdam: John Benjamins, 1988.
+Wang Bin. "Blending Networks in
+Translation." Hermeneus 7
+(2005): 221-39.
+Weinrich, Harald. On Semantics. U of Pennsylvania P,
+1980.
+Wettstein, Howard. Has Semantics Rested on a Mistake? And
+Other Essays.
+Wierzbicka, Anna. The Semantics of Grammar.
+Amsterdam: John Benjamins, 1988.
+_____. Cross-cultural Pragmatics. The Semantics of Human Interaction. Berlin,
+New York: Mouton de Gruyter, 1991.
+_____. Understanding Cultures through their Key-Words. 
+Wildgen, Wolfgang. Process, Image and Meaning: A Realistic
+Model of the Meanings of Sentences and Narrative Texts. (Pragmatics
+and Beyond New Series, 31). Amsterdam: Benjamins, 1994.
+Wilks, Yorick. "Preference
+Semantics." In Formal Semantics
+of Natural Language. Ed. Edward L. Keenan. Cambridge: Cambridge UP,
+1975.
+Yule, George. The Study of Language. Cambridge: Cambridge UP, 1996.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 293 / 4185
+Trial reading: keys/off_label/readings/Niriden_9523db6fc1b91b0c4977.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 235 / 4185
+Trial reading: keys/off_label/readings/Dediaalif_9523db6fc1b91b0c4977.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 263 / 4185
+Trial reading: keys/off_label/readings/Dwryne_9523db6fc1b91b0c4977.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 2,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2mANlDnXRkEX9Qw60NEvTCdui3bmS4vLiWMwvD9rVkV0VApau4OGFYTogjA6t9dbDxPlcrRMbTfE9YkmUMdKyJkKSyrGckNW2GZPBl617Q61iWvI2nLNmb_DBSsUrJFkytFRIB1qhnE8/?imgmax=800", "alt": "Cryptosemantics Cover", "title": "Cryptosemantics Cover", "width": "218", "height": "384", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRN-wgeEhK9MlAL60meN7iUwae3faejo-Hemy8pBm_DNrSl4DdZy2NCwPIJ_-B99quFaRi2hTnXqgubCjlzkv253b7VKENXaC_h3hzsFHGug4n4TCUyTu-rgzL78wI5Tk_wzjrGFoPNBw/s1600-h/Cryptosemantics%252520Cover%25255B5%25255D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5mH7dE-M65lk_OQR7EzCmruC2d0xzkYBz1FFasvcP9XiTpNzN8JWhDD6uVqHi_UPsu72DjMt4j5c4WGDFU5OxKMcPsjuj7-3MMTJI46jMuwlJ9m9_XQiP3qqSInoHSk2ajYHjHCnKaIM/s1600/sep5.jpg", "alt": null, "title": null, "width": null, "height": null, "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5mH7dE-M65lk_OQR7EzCmruC2d0xzkYBz1FFasvcP9XiTpNzN8JWhDD6uVqHi_UPsu72DjMt4j5c4WGDFU5OxKMcPsjuj7-3MMTJI46jMuwlJ9m9_XQiP3qqSInoHSk2ajYHjHCnKaIM/s1600/sep5.jpg", "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The Prince of the Captivity: The Epilogue to a Romance", "source_url": "https://www.gutenberg.org/ebooks/66558", "mode": "ofhy", "aligned_word_pairs": 64, "consistency": 0.3529, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/0720c010b37bf600397f9f89.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:66558", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Modern Slavery", "source_url": "https://www.gutenberg.org/ebooks/67530", "mode": "raw", "aligned_word_pairs": 62, "consistency": 0.4348, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/75874e5a9632b3d50024f735.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67530", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "A Modern Slavery", "source_url": "https://www.gutenberg.org/ebooks/67530", "mode": "hy", "aligned_word_pairs": 62, "consistency": 0.4348, "known_test_tokens": 9, "correct_known_test": 0, "evidence_file": "bulk/evidence/1f3dbb6d105368a01b01652f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:67530", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Fortunate Mistress (Parts 1 and 2) or a History of the Life of Mademoiselle de Beleau Known by the Name of the Lady Roxana", "source_url": "https://www.gutenberg.org/ebooks/30344", "mode": "raw", "aligned_word_pairs": 60, "consistency": 0.4091, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/259a27ba45a6a882527d5bec.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30344", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Fortunate Mistress (Parts 1 and 2) or a History of the Life of Mademoiselle de Beleau Known by the Name of the Lady Roxana", "source_url": "https://www.gutenberg.org/ebooks/30344", "mode": "hy", "aligned_word_pairs": 60, "consistency": 0.4091, "known_test_tokens": 11, "correct_known_test": 0, "evidence_file": "bulk/evidence/6d5677ca84ae4374925f9a3f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:30344", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Youth Challenges", "source_url": "https://www.gutenberg.org/ebooks/5797", "mode": "of", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/6af82e15acbc5ffb8d627a2f.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5797", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Youth Challenges", "source_url": "https://www.gutenberg.org/ebooks/5797", "mode": "ofhy", "aligned_word_pairs": 42, "consistency": 0.5, "known_test_tokens": 2, "correct_known_test": 0, "evidence_file": "bulk/evidence/aaf81336fe7e30fe9523fa2e.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:5797", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Through Siberia", "source_url": "https://www.gutenberg.org/ebooks/77742", "mode": "raw", "aligned_word_pairs": 41, "consistency": 0.4545, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/bff0bdb2cf9c012ddd0fb86d.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77742", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "Through Siberia", "source_url": "https://www.gutenberg.org/ebooks/77742", "mode": "omit_a_an:raw", "aligned_word_pairs": 41, "consistency": 0.4545, "known_test_tokens": 3, "correct_known_test": 0, "evidence_file": "bulk/evidence/f163615194e9561b999846df.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:77742", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The Standard Electrical Dictionary A Popular Dictionary of Words and Terms Used in the Practice of Electrical Engineering", "source_url": "https://www.gutenberg.org/ebooks/26535", "mode": "omit_a_an:raw", "aligned_word_pairs": 40, "consistency": 0.4, "known_test_tokens": 8, "correct_known_test": 0, "evidence_file": "bulk/evidence/c07e6d5da031bfa8a6566f22.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:26535", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

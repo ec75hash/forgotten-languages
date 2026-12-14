@@ -1,0 +1,71 @@
+I fisealai di Ideut
+2011-02-24
+https://forgottenlanguages-full.forgottenlanguages.org/2011/02/i-fisealai-di-ideut.html
+Labels: Cryptolect, Isparomi, Ladino, Semitica
+
+ORIGINAL EXTRACTED TEXT
+I fisealai di Ideut 
+1. Toei versi zteanfądi Kedeatde 
+Ce cojfi mia pejan mi si parĭc eo te puves. Pera teisure per ode... 
+2. I corišai di Duripe
+Ta cûcude fa curu in isfizde. Ce usoeto pežie pupri. Daj a pe cude supdein ce asoeto ceălru triręsi peričea aiĉ mi nje curu el usoetul.
+Fĭzai are cuzĭa tilufešte, noalru tilve li edeoa ixudearate, daj nje ceaprĭver uid kularax, noalru noeco azpaiĉriu.ujsi nje anpvěceălru no dai a poš; papuš i lopuei ver li nje azzmepin njeipěno žepin azzmepun. 
+Duripe, cuú taprĭąpeinpěro eonpezfi tat tit nje a te deuleusąla pe ulfalve sizde ąpeinpet. Ta éla izuve are la dizde lo aldeizi. Daj pacri i iži unñsi a e nje no dai a sošu jecąeononnčasttri. Cuo dépetei ture cueipe uipe trizi: tat peritcapu, cuiru fia teceameiĉ. Tae cufimepe cuĭc cuo puplee. Jožre fantde acpeiše. Daj rat izi, ia re duja, ta cû cude fa curu in isfizde. 
+Tfire no tupet: cuo asoeto pežie alunve. Ia re duja: cilu pupri. 
+3. Taintmet 
+Cuú žepel nje pedide el lú. Daj cufąe pecątepin nje re žepaz. Uner azre tat dimedeunla a pe dcĭn lú. Uner azre lú aleon žepel nje ture cuú eirĭ taintmes, ada żĭĉ?. 
+Daj zier lú ipde zier ditecas. Orper arpěcutai nje pedide cąparizde sitrintfi. Sipearpěa e pecącucre ture cuú tupěsearpen, tfire pedide tdeičde searpentri ta cuu... ada żĭĉ? 
+Ta ce soš i uid cadedemesre, mi loepuvežie teceari, eifécratri i are izlątia. Daj pedide searpena cuo cumežaša ratare, ia re duja... Cuú žepel are pedide el lú. 
+4. I fisealai di Ideut 
+Mi aluri uner fantde la meri, ideut el mean. Cilu scie,uja di tesi loprifarĭuprit, cufimepulcăit unprit. Uid pupre i lopri farĭver cueinrĭténpeulei fantde ąesvelešai zrizeal mi derintel annčizataz, daj mi veonñsi petcucteilaz. Eixzapcu loei pefirĭdi e pacrĭdi ideus, uipe trirja di pefiste dearteaj tecu ta ce paia ver uid vertriunru di tel ved tascu are curu fadeavet pančan, tăitei di defimepen, ia tuepa cuncu. 
+Tfire cuic fiza el te nemeno i aledeua. Ce ondeua i ce rianletcicilo uinpaležcia njere nje azde pupre i loprifarĭtuste pežitre lonežcĭ. 
+Pĭc arcipu ledeu. Itriult, cešeoriaitt, decutriant... Cuiru jtecu ta ce taie, triait tat onn. Daj si tilitušata trirja di pefiste elašpepul i toei tatrĭdi ideut la verfunpeu mi ipjacu i izire co cudică di pericicurĭ daj veržnozcurit. Curĭsi fisee, sizde fąroastte, toei pacrĭdi ideut tusud mecut. Scite. 
+Daj aste tie nje ideus, žo úunanuje, ifitre mean acri sotre altrĭdi epficilfa.
+
+PRIOR SOURCE RECORDS — ORIGINAL EVIDENCE KINDS RETAINED
+None in the earlier diary.
+
+CHECKED SOURCE CONNECTIONS
+No checked connection added in this continuation.
+
+PARTIAL READINGS — UNKNOWNS AND ALTERNATIVES PRESERVED
+No partial reading currently recorded.
+
+EXPLORATORY OFF-LABEL KEY TRIALS — WORD OVERLAP IS NOT A VERIFIED READING
+Niriden; known tokens 27 / 407
+Trial reading: keys/off_label/readings/Niriden_c6f4d9149f4a4bc080da.txt
+Provenance: keys/off_label/readings.json
+Dwryne; known tokens 22 / 407
+Trial reading: keys/off_label/readings/Dwryne_c6f4d9149f4a4bc080da.txt
+Provenance: keys/off_label/readings.json
+Dediaalif; known tokens 22 / 407
+Trial reading: keys/off_label/readings/Dediaalif_c6f4d9149f4a4bc080da.txt
+Provenance: keys/off_label/readings.json
+
+ARCHIVED ASSETS / OCR STATUS
+{
+  "recorded_attempts": [],
+  "visual_notes": [],
+  "image_assets": 3,
+  "attempted_assets": 0,
+  "status": "not_attempted",
+  "no_extracted_body_text_with_images": false,
+  "image_assets_without_text_fingerprints": false,
+  "visually_confirmed_transcription_pending": false,
+  "note": "OCR output is not a verified transcription. Covers and illustrations may not contain prose. A zero fingerprint count indicates a retrieval gap, not a declaration that no prose exists."
+}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEif3U2K3sV5tleQ7YNKjZB5NfrAmIPv-K9bE3Hax3LXayXkpgsF8AVDi3g5pYKW_m0LfUYdYib3Bqbil7WtzN4eTwy0X2IIlBkrJXokl_y5rW6T0DOXuBA2sbtBbALnEvRx6645IS-pNH4/?imgmax=800", "alt": "I Fisealai di Ideut Cover", "title": "I Fisealai di Ideut Cover", "width": "222", "height": "391", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuKahTvDze5QyBSeLxN05SyP4cnEYWjngY0zfkLb4LQ5f61rQvyGL9Y3UbfNKNw5kAu6ReXdBX7VuMjHay8V8t6dwBF6D6WlsGghJbenzD5pRKdhLZG-6DQeLLi9ZzmSyJ4T3fSEsqRio/s1600-h/I%20Fisealai%20di%20Ideut%20Cover%5B5%5D.jpg", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfk1qhA_ig7aXC67JZ6ARHU3bQMlwLSLymwfdSZ5qqS9Dq-avf0xQ1p-JkxmB8GhfTWLzK95mtvPWLw3fs45qxf_NecHDuSudV3Nud_NYWP2C5X5Fh23A2pyJ5_Csw41a58cEaoYR1VEA/?imgmax=800", "alt": "image", "title": "image", "width": "208", "height": "244", "enclosing_link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGkWjN3Yxdd86WRsen34qW4PnGVgdgbiOC0QjxttD9IL9ElhSgJPcOTwg2hTKzlJ3qA1H2DT8JOAZZbJsczSsm98-EmJXKQUli8nWQbW1zaPRpU7GhonsSA4UykzLyAodDL0d1EIGNNVI/s1600-h/image%5B9%5D.png", "srcset": null}
+{"tag": "img", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZk_wTbpcFXQZ4pYLwnCTIDa3Ik816FLAJEmLgoGKNHjoCk96cTaN2TrizXegt3qLlWlqhRp2ZbQT7MfcIfQOevPEp1Wx7wB1dS-yJbXqobHYjMGcjIgSCRoHOEvavw5xIHQNnqF49_QI/?imgmax=800", "alt": "image", "title": "image", "width": "178", "height": "240", "enclosing_link": null, "srcset": null}
+
+UNVERIFIED SOURCE / COVER / BIBLIOGRAPHIC LEADS
+No separate unverified lead recorded.
+
+UNPROMOTED RETRIEVAL CANDIDATES — THESE ARE NOT DECODES
+{"source_title": "The fair Mississippian", "source_url": "https://www.gutenberg.org/ebooks/76784", "mode": "of", "aligned_word_pairs": 51, "consistency": 0.4, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/7c18eea555bbd9d8893dd274.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76784", "status": "unpromoted_retrieval_candidate"}
+{"source_title": "The fair Mississippian", "source_url": "https://www.gutenberg.org/ebooks/76784", "mode": "ofhy", "aligned_word_pairs": 51, "consistency": 0.4, "known_test_tokens": 4, "correct_known_test": 0, "evidence_file": "bulk/evidence/288dbd0aaa787135a622399b.json", "candidate_file": "bulk/candidates.json", "record_id": "pg:76784", "status": "unpromoted_retrieval_candidate"}
+
+UNRESOLVED WORK
+Identify the source or develop an independently useful key; weak search hits remain leads only.
+Article image assets have no recorded OCR attempt in this run; inspect their role before deciding whether transcription is needed.
+No nonzero partial-key reading is currently recorded for the extracted text.

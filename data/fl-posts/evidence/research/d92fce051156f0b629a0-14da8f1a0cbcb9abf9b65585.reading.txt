@@ -1,0 +1,145 @@
+41-44 ليبرو ده لا کنتمپلذيؤن
+https://forgottenlanguages-full.forgottenlanguages.org/2019/07/41-44.html
+STATUS: multi_anchor_source_match
+SOURCE: La nube del no-saber, Spanish edition at MSC Peru
+https://www.mscperu.org/espirit/obras_espir/La%20nube%20del%20no%20saber/la-nube-del-no-saber-anonimo.pdf
+
+Machine source attribution and provisional word mappings; original/source differences require review. This is not a fully reviewed translation.
+
+PARAGRAPH 2 — source_aligned_candidate
+ORIGINAL: 41 که ان تدو، اکسذپتو ان لا کنتمپلذيؤن، لا پرسنا ها ده صر 
+مدردا صی مي پرگونتس اهرا کء کلسه ده مدرذيؤن اش ده ابسربر 
+ان لا ابرا ده لا کنتمپلذيؤن، ته رسپندرء لو صيگوينته: نينگونا. ان 
+تدو لو دمأس، کمو ال کمر، ببر ی درمير، لا مدرذيؤن اس لا رگلا. 
+ابيتا لس اکسترمس ده کلر ی فريو؛ گوأردته کنترا ال اکسذسو پر مأس و 
+پر منس ان لا لکتورا، لا ارذيؤن و ال کمپرميسو صذيل. ان تدس 
+استس کشس، رپيتو، صيگوه ال صندرو دل مديو. پرو ان ال عمور نو 
+گوردس مديدا. ان رعليدد، دسعريا که نونکا ذسرس ان استا ابرا دل 
+عمور. اش ده درته قنتا، ان افکتو، ده که ان استا بيدا ته صرأ 
+ايمپسيبله کنتينور ان استا ابرا کن لا ميسما اينتنسيدد دورنته تدو ال 
+تيمپو. لا انفرمدد، لس اچکس دل قرپو ی دل اسپيريتو ی اترس 
+اينّومربلس نذسيددس ده لا نتورلزا ته دخرأن اينديسپوستو ی 
+اپرتدو ده صهوس التورس. ال ميسمو تيمپو، صين امبرگو، ته اکنسخو که 
+ته منتنگس صيمپره کن بون أنيمو ی صی کيرس، کن الگريا. لو که 
+کيرو دذير اس که کن ال دسو پودس پرمنذر ان اجا اون قندو 
+اينترفيرن اترس کشس. پر عمور ده ديس، ابيتا، پوس، لا انفرمدد ان 
+قنتو ته صع پسيبله، ا فين ده که نو صعس رسپنسبله ده ونا 
+انفرمدد اينّذسريا. ته هبلو صريمنته قندو ديگو که استا ابرا 
+اکسيگه ونا ديسپسيذيؤن رلخدا، صنا ی بيگرسا تنتو ده قرپو کمو ده 
+اسپيريتو. پر عمور ده ديس، ديسذيپلينته ان ال قرپو ی ان ال اسپيريتو ا 
+فين ده منتنر تو صلود ال مير تيمپو پسيبله. پرو صی، ا پسر ده 
+توس مخرس اسفورزس، لا انفرمدد ته دمينا، صء پذينته ان 
+سپرترلا ی اسپرا کن هوميلدد لا ميسريکرديا ده ديس. استو بستا. ان 
+افکتو، تو پذينذيا ان لا انفرمدد ی ان لا افليکذيؤن پوده صر ا 
+منودو مأس گرتا ا ديس که لس تيرنس صنتيمينتس ده دبذيؤن ان 
+تيمپس ده صلود.
+SOURCE CANDIDATE: 41 que en todo excepto en la contemplacion la persona ha de ser moderada si me preguntas ahora que clase de moderacion has de observar en la obra de la contemplacion te respondere lo siguiente ninguna en todo lo demas como el comer beber y dormir la moderacion es la regla evita los extremos de calor y frio guardate contra el exceso por mas o por menos en la lectura la oracion o el compromiso social en todas estas cosas repito sigue el sendero del medio pero en el amor no guardes medida en realidad desearia que nunca cesaras en esta obra del amor has de darte cuenta en efecto de que en esta vida te sera imposible continuar en esta obra con la misma intensidad durante todo el tiempo la enfermedad los achaques del cuerpo y del espiritu y otras innumerables necesidades de la naturaleza te dejaran indispuesto y apartado de sus alturas al mismo tiempo sin embargo te aconsejo que te mantengas siempre con buen animo y si quieres con alegria lo que quiero decir es que con el deseo puedes permanecer en ella aun cuando interfieran otras cosas por amor de dios evita pues la enfermedad en cuanto te sea posible a fin de que no seas responsable de una enfermedad innecesaria te hablo seriamente cuando digo que esta obra exige una disposicion relajada sana y vigorosa tanto de cuerpo como de espiritu por amor de dios disciplinate en el cuerpo y en el espiritu a fin de mantener tu salud el mayor tiempo posible pero si a pesar de tus mejores esfuerzos la enfermedad te domina se paciente en soportarla y espera con humildad la misericordia de dios esto basta en efecto tu paciencia en la enfermedad y en la afliccion puede ser a menudo mas grata a dios que los tiernos sentimientos de devocion en tiempos de salud
+LITERAL GLOSS (unknowns in brackets): [41] que en todo excepto en la contemplacion la persona ha de ser moderada si me preguntas ahora que clase de moderacion has de observar en la obra de la contemplacion te [رسپندرء] lo [صيگوينته] ninguna en todo lo demas como [ال] [کمر] [ببر] y [درمير] la moderacion es la [رگلا] [ابيتا] [لس] [اکسترمس] de calor y frio guardate contra [ال] exceso por mas o por menos en la lectura la oracion o [ال] compromiso social en todas estos cosas [رپيتو] sigue [ال] sendero del medio pero en [ال] amor no guardes medida en realidad desearia que nunca cesaras en esta obra del amor has de darte cuenta en efecto de que en esta vida te sera imposible continuar en esta obra con la misma intensidad durante todo [ال] tiempo la enfermedad [لس] [اچکس] del cuerpo y del espiritu y [اترس] [اين] [ومربلس] necesidades de la naturaleza te [دخران] [اينديسپوستو] y [اپرتدو] de sus alturas [ال] mismo tiempo sin embargo te aconsejo que te mantengas siempre con buen animo y si quieres con alegria lo que quiero decir es que con [ال] deseo puedes permanecer en [اجا] un cuando [اينترفيرن] [اترس] cosas por amor de dios [ابيتا] pues la enfermedad en cuanto te sea posible a fin de que no seas [رسپنسبله] de una enfermedad [اين] [ذسريا] te hablo [صريمنته] cuando digo que esta obra exige una disposicion relajada sana y vigorosa tanto de cuerpo como de espiritu por amor de dios disciplinate en [ال] cuerpo y en [ال] espiritu a fin de mantener tu salud [ال] mayor tiempo posible pero si a pesar de tus mejores [اسفورزس] la enfermedad te [دمينا] se [پذينته] en [سپرترلا] y espera con humildad la misericordia de dios esto [بستا] en efecto tu paciencia en la enfermedad y en la afliccion puede ser a menudo mas grata a dios que [لس] tiernos sentimientos de devocion en tiempos de salud
+
+PARAGRAPH 3 — source_aligned_candidate
+ORIGINAL: 42 که نو تنيندو مدرذيؤن ان لا کنتمپلذيؤن، ال همبره پوده 
+جگر ا لا پرفکتا مدرذيؤن ان تدو لو دمأس کيزأ استئس 
+پرگونتأندته اهرا کؤمو دترمينر لا مديدا ادقدا ان لا کميدا، لا 
+ببيدا، ال صونيو ی دمأس. ته کنتسترء بربمنته: کنتئنتته کن 
+اذپتر لس کشس صگون بينن. صی ته انترگس گنرسمنته ا لا ابرا 
+دل عمور، استی صگورو ده که صبرأس قأندو اش ده کمنزر ی ترمينر 
+قلکير اترا اکتيبيدد. نو پودو کرير که ونا پرسنا انترگدا کن 
+تدا صو الما ا لا کنتمپلذيؤن پودا اغر پر اکسذسو و پر دفکتو ان 
+استس اسونتس اکسترنس، ا منس که صع ونا پرسنا که صيمپره يغه. 
+اخلأ يو پوديرا استر صيمپره پرقپدو ی صر فيل ا لا ابرا دل عمور 
+ان می کرزؤن! دودو که انتنذس مي پرقپسه موچو ده می کميدا، 
+ببيدا، صونيو ی کنبرسذيؤن. پوس ذيرتمنته صه کنسيگوه انتس 
+مدرذيؤن ان استس کشس پر دسپرقپذيؤن ده لس ميسمس که ا تربئس 
+ده ونا اينترسپکذيؤن انگوستيسا، کمو صی استا آيودرا ا دترمينر لا 
+مديدا ادقدا. کن صگوريدد ندا ده لو که هگا و ديگا پوده 
+رعلمنته کنسگويرلو. که اترس ديگن لو که کيرن؛ لا اکسپرينذيا اس 
+می تستيگو. پر اسو ته ديگو، ونا بز مأس، البا تو کرزؤن کن اون ذيگو 
+ايمپولسو ده عمور، کنسذينته ارا دل پکدو، ارا ده ديس، دسعندو ا ديس 
+ی دتستندو ال پکدو. ا استه لو کنذس دمسيدو بين، پرو تو دسو 
+تينده هذيا ديس. پيدو که ال بون ديس بنگا ان تو آيودا، پوس ال 
+جگر ا استه پونتو له نذسيترأس موچيسيمو.
+SOURCE CANDIDATE: 42 que no teniendo moderacion en la contemplacion el hombre puede llegar a la perfecta moderacion en todo lo demas quiza estes preguntandote ahora como determinar la medida adecuada en la comida la bebida el sueno y demas te contestare brevemente contentate con aceptar las cosas segun vienen si te entregas generosamente a la obra del amor estoy seguro de que sabras cuando has de comenzar y terminar cualquier otra actividad no puedo creer que una persona entregada con toda su alma a la contemplacion pueda errar por exceso o por defecto en estos asuntos externos a menos que sea una persona que siempre yerre ojala yo pudiera estar siempre preocupado y ser fiel a la obra del amor en mi corazon dudo que entonces me preocupase mucho de mi comida bebida sueno y conversacion pues ciertamente se consigue antes moderacion en estas cosas por despreocupacion de las mismas que a traves de una introspeccion angustiosa como si esta ayudara a determinar la medida adecuada con seguridad nada de lo que haga o diga puede realmente conseguirlo que otros digan lo que quieran la experiencia es mi testigo por eso te digo una vez mas eleva tu corazon con un ciego impulso de amor consciente ora del pecado ora de dios deseando a dios y detestando el pecado a este lo conoces demasiado bien pero tu deseo tiende hacia dios pido que el buen dios venga en tu ayuda pues al llegar a este punto le necesitaras muchisimo
+LITERAL GLOSS (unknowns in brackets): 42 que no teniendo moderacion en la contemplacion [ال] hombre puede llegar a la perfecta moderacion en todo lo demas quiza estes preguntandote ahora como determinar la medida adecuada en la comida la bebida [ال] sueno y demas te [کنتسترء] [بربمنته] [کنتينتته] con [اذپتر] [لس] cosas segun [بينن] si te [انترگس] [گنرسمنته] a la obra del amor estoy [صگورو] de que [صبراس] [قاندو] has de [کمنزر] y [ترمينر] cualquier otra actividad no puedo creer que una persona entregada con toda su alma a la contemplacion pueda errar por exceso o por defecto en estos asuntos externos a menos que sea una persona que siempre yerre [اخلا] yo pudiera estar siempre preocupado y ser [فيل] a la obra del amor en mi corazon [دودو] que entonces me [پرقپسه] mucho de mi comida bebida sueno y conversacion pues ciertamente se [کنسيگوه] antes moderacion en estos cosas por [دسپرقپذيون] de [لس] [ميسمس] que a traves de una introspeccion [انگوستيسا] como si esta ayudara a determinar la medida adecuada con seguridad nada de lo que haga o diga puede realmente [کنسگويرلو] que [اترس] [ديگن] lo que quieren la experiencia es mi [تستيگو] por eso te digo una [بز] mas eleva tu corazon con un ciego impulso de amor consciente ora del pecado ora de dios deseando a dios y detestando [ال] pecado a este lo [کنذس] demasiado bien pero tu deseo [تينده] hacia dios pido que [ال] buen dios [بنگا] en tu ayuda pues [ال] llegar a este punto le [نذسيتراس] [موچيسيمو]
+
+PARAGRAPH 4 — source_aligned_candidate
+ORIGINAL: 43 که ال همبره ها ده پردر لا کنذينذيا رديکل ده کنذنترذيؤن ان 
+سو پرپيو صر، صی اس که کيره جگر ا لس التس ذيمس ده لا 
+کنتمپلذيؤن ان استا بيدا صء کوتو ال بذير تو منته ی تو کرزؤن ده 
+تدو اکسذپتو ده ديس دورنته ال تيمپو ده استا ابرا. رچزا ال 
+کنذيمينتو ی لا اکسپرينذيا ده تدو لو که اس اينفرير ا ديس، 
+دخأندلو بخو لا نوبه دل البيدو. ی اش ده اپرندر تمبيئن ا البيدر 
+نو صؤلو ا تدا کريتورا ی صهوس ابرس صينو تمبيئن ا تی ميسمو، خونتمنته 
+کن قنتو اش هچو پر ال صربيذيو ده ديس. پوس اون برددرو امنته 
+نو صؤلو کيره ا صو آمدو مأس که ا صی ميسمو صينو که ان ذيرتو صنتيدو 
+سه البيدا ده صی ميسمو ان رلذيؤن ال ونيکو که اما. ی استو اس لو که اش 
+ده اپرندر ا هذر. اش ده جگر ا ابمينر ی دتستر تدو لو که 
+اقپا تو منته اکسذپتو ا ديس، پوس تدو اس اون ابستأقلو انتره ئل ی تو. 
+اپنس صی ته ها ده اکسترنير ال که جگوس ا ادير ال پنسر صبره تی 
+ميسمو ان بيستس ا تو مير کمپرنسيؤن دل پکدو. استا منچا فئتيدا ی 
+دتستبله جمدا پکدو نو اس صينو تو ميسمو، ی اونکه نو لو کنسيدرس 
+کن تدو دتجه، اهرا صبس که اس پرته ی پرذلا ده تو ميسمو صر ی 
+الگو که ته صپرا ده ديس. رچزا، پوس، ال پنسمينتو ی لا 
+اکسپرينذيا ده تدس لس کشس کرعدس، پرو اپرنده مأس اسپذيلمنته ا 
+البيدرته ده تی ميسمو، يا که تدو تو کنذيمينتو ی اکسپرينذيا دپنده 
+دل کنذيمينتو ی صنتيمينتو ده تی ميسمو. تدو لو دمأس صه البيدا 
+فأذيلمنته ان کمپرذيؤن کن ونو ميسمو. کمپروبا صی لا اکسپرينذيا نو 
+مي دا ا می لا رزؤن. اون موچو دسپوئس ده هبرته البيددو کن ئکسيتو ده 
+لس کريتورس ی ده صهوس ابرس، ته درأس قنتا ده که اون المنتل 
+کنذيمينتو ی صنتيمينتو ده تو صر صيگوه پرمنذيندو انتره تی ی 
+ديس. کرئمه، نو صرأس پرفکتو ان ال عمور هستا که استو صع تمبيئن 
+دسترويدو.
+SOURCE CANDIDATE: 43 que el hombre ha de perder la conciencia radical de concentracion en su propio ser si es que quiere llegar a las altas cimas de la contemplacion en esta vida se cauto al vaciar tu mente y tu corazon de todo excepto de dios durante el tiempo de esta obra rechaza el conocimiento y la experiencia de todo lo que es inferior a dios dejandolo bajo la nube del olvido y has de aprender tambien a olvidar no solo a toda criatura y sus obras sino tambien a ti mismo juntamente con cuanto has hecho por el servicio de dios pues un verdadero amante no solo quiere a su amado mas que a si mismo sino que en cierto sentido se olvida de si mismo en relacion al unico que ama y esto es lo que has de aprender a hacer has de llegar a abominar y detestar todo lo que ocupa tu mente excepto a dios pues todo es un obstaculo entre el y tu apenas si te ha de extranar el que llegues a odiar el pensar sobre ti mismo en vistas a tu mayor comprension del pecado esta mancha fetida y detestable llamada pecado no es sino tu mismo y aunque no lo consideres con todo detalle ahora sabes que es parte y parcela de tu mismo ser y algo que te separa de dios rechaza pues el pensamiento y la experiencia de todas las cosas creadas pero aprende mas especialmente a olvidarte de ti mismo ya que todo tu conocimiento y experiencia depende del conocimiento y sentimiento de ti mismo todo lo demas se olvida facilmente en comparacion con uno mismo comprueba si la experiencia no me da a mi la razon aun mucho despues de haberte olvidado con exito de las criaturas y de sus obras te daras cuenta de que un elemental conocimiento y sentimiento de tu ser sigue permaneciendo entre ti y dios creeme no seras perfecto en el amor hasta que esto sea tambien destruido
+LITERAL GLOSS (unknowns in brackets): [43] que [ال] hombre ha de perder la [کنذينذيا] [رديکل] de [کنذنترذيون] en su propio ser si es que quiere llegar a [لس] [التس] [ذيمس] de la contemplacion en esta vida se cauto [ال] [بذير] tu mente y tu corazon de todo excepto de dios durante [ال] tiempo de esta obra rechaza [ال] conocimiento y la experiencia de todo lo que es inferior a dios [دخاندلو] [بخو] la nube del olvido y has de aprender tambien a olvidar no solo a toda criatura y sus obras sino tambien a ti mismo juntamente con cuanto has hecho por [ال] servicio de dios pues un verdadero amante no solo quiere a su amado mas que a si mismo sino que en cierto sentido se olvida de si mismo en relacion [ال] unico que ama y esto es lo que has de aprender a hacer has de llegar a abominar y detestar todo lo que [اقپا] tu mente excepto a dios pues todo es un obstaculo entre el y tu apenas si te ha de [اکسترنير] [ال] que llegues a [ادير] [ال] pensar sobre ti mismo en [بيستس] a tu mayor comprension del pecado esta mancha fetida y detestable llamada pecado no es sino tu mismo y aunque no lo consideres con todo detalle ahora sabes que es parte y parcela de tu mismo ser y algo que te separa de dios rechaza pues [ال] pensamiento y la experiencia de todas [لس] cosas creadas pero aprende mas especialmente a olvidarte de ti mismo ya que todo tu conocimiento y experiencia depende del conocimiento y sentimiento de ti mismo todo lo demas se olvida facilmente en comparacion con uno mismo [کمپروبا] si la experiencia no me da a mi la razon un mucho [دسپويس] de [هبرته] [البيددو] con [يکسيتو] de [لس] [کريتورس] y de sus obras te [دراس] cuenta de que un elemental conocimiento y sentimiento de tu ser sigue [پرمنذيندو] entre ti y dios creeme no [صراس] perfecto en [ال] amor hasta que esto sea tambien [دسترويدو]
+
+PARAGRAPH 5 — source_aligned_candidate
+ORIGINAL: 44 کؤمو صه ها ده ديسپنر لا پرسنا ا فين ده دستروير لا کنذينذيا 
+المنتل ده کنذنترذيؤن ان صو پرپيو صر مي پرگونتس اهرا کؤمو 
+پدرأس دستروير استه المنتل کنذيمينتو ی صنتيمينتو ده تو پرپيو 
+سر. کيزأ تو جگس ا کمپرندر پر فين که، صی دسترويس استو، 
+قلکير اترو ابستأقلو کدريا دسترويدو. صی اش جگدو ا انتندر 
+استو، يا اس موچو. پرو پرا رسپندرته هه ده اکسپليکر که صين ونا 
+گرذيا اسپذيل ده ديس، ليبرمنته اترگدا، ی صين لا پرفکتا 
+کغسپندنذيا ا استا گرذيا پر تو پرته، نو پودس نونکا اسپرر لا 
+دستروکذيؤن ده اسه المنتل کنذيمينتو ی صنتيمينتو ده تو صر. لا 
+پرفکتا کغسپندنذيا ا استا گرذيا کنشيسته ان اون فورته ی پرفوندو 
+دلر و تريستزا اينترير. پرو اس ده صوما ايمپرتنذيا مدلر استه 
+دلر. اش ده صر کوتو پرا نو فرزر نونکا ده فرما ايغبرنته تو 
+قرپو و تو اسپيريتو. صيئنتته رلخدو ی ترنکيلو پرو صومرگيدو ان ال 
+دلر. ال دلر دل که هبلو اس گنوينو ی پرفکتو، ی بنديتو ال همبره 
+که لو اکسپريمنته. تدو همبره تينه موچس متيبس ده تريستزا، پرو 
+سؤلو انتينده لا رزؤن ونيبرسل ی پرفوندا ده لا تريستزا ال که 
+اکسپريمنتا که اس (اکسيسته). تدو اترو متيبو پليدذ انته استه. صؤلو 
+سينته اوتئنتيکا تريستزا ی دلر کين صه دا قنتا نو صؤلو ده لو که 
+اس صينو ده که اس. کين نو ها صنتيدو استو دبريا جرر، پوس نونکا 
+ها اکسپريمنتدو لا برددرا تريستزا. استا تريستزا پوريفيکا ال همبره 
+دل پکدو ی دل کستيگو دل پکدو. اون مأس، پرپرا صو کرزؤن ا 
+رذيبير اکجا الگريا پر مديو ده لا قال ترسذندرأ فينلمنته ال 
+صابر ی ال صنتير ده صو صر. قندو استا تريستزا اس اوتئنتيکا، استأ 
+هنچيدا دل انهلو ربرنته ده لا صلبذيؤن ده ديس، پوس ده اترا 
+منرا نينگون همبره پدريا اگونترلا. صی ال همبره نو استوبيرا اون 
+تنتو النتدو پر ال کنسولو ده لا ارذيؤن کنتمپلتيبا، کدريا 
+کمپلتمنته اپلستدو پر ال کنذيمينتو ی صنتيمينتو ده صو صر. 
+پوس قأنتس بذس کيره جگر ا اون کنذيمينتو ی صنتيمينتو 
+برددرس ده ديس ان پورزا ده صو اسپيريتو (هستا ال پونتو که اس 
+پسيبله ان استا بيدا) ی صينته لوگو که نو پوده -پوس صه دا قنتا 
+کنستنتمنته ده که صو کنذر ی صو صنتير استأن کمو اقپدس ی 
+جنس ده ونا فئتيدا ی پستيلنته منچا ده صی ميسمو، که صيمپره ها ده 
+اديرسه، دسپرذيرسه ی دسچرسه، صی صه کيره صر پرفکتو ديسذيپولو 
+ده ديس ی انسنيدو پر ئل صلو ان ال مونته ده لا پرفکذيؤن-، کسی صه 
+دشسپرا پر لا تريستزا که صينته، جرندو، گيميندو، رترذيئندسه، 
+ايمپرکندو ی رپرچأندسه ا صی ميسمو. صينته، ان ونا پلبرا، ال پسو 
+ده صی ميسمو ده ونا منرا تن ترأگيکا که يا نو صه قيدا ده صی ميسمو کن 
+تل ده پدر آمار ا ديس. ی صين امبرگو، ان تدو استو نو دسع دخر ده 
+اکسيستير، پوس استو اس لقرا دل ديبلو ی بلسفميا کنترا ديس. ده 
+هچو، صه الگرا ده اکسيستير ی دسده لو هندو ده صو کرزؤن ربسنته ده 
+اگردذيمينتو دا گرذيس ا ديس پر ال دن ی ال بين ده صو اکسيستنذيا. 
+ال ميسمو تيمپو، صين امبرگو، دسع اينذسنتمنته برسه ليبره دل 
+کنذيمينتو ی صنتيمينتو ده صو صر. انتس و دسپوئس تدس هن ده درسه 
+قنتا ان الگونا مديدا تنتو ده استا تريستزا کمو ده استه انهلو ده 
+ليبرتد. ديس، ان صو صبيدوريا، انسنيرأ ا صهوس اميگس اسپيريتولس، 
+سگون لا فورزا فيسيکا ی مرل ده کدا ونو، ا صپرتر استا بردد، ده 
+اقردو کن الپرگرسو ی لا اپرتورا ا صو گرذيا ده کدا ونو. ل لس 
+اينسترويرأ پکو ا پکو هستا که صعن کمپلتمنته ونو ان لا پلنيتود ده 
+سو عمور؛ اسا پلنيتود پسيبله ان لا تيغا کن صو گرذيا.
+SOURCE CANDIDATE: 44 como se ha de disponer la persona a fin de destruir la conciencia elemental de concentracion en su propio ser me preguntas ahora como podras destruir este elemental conocimiento y sentimiento de tu propio ser quiza tu llegas a comprender por fin que si destruyes esto cualquier otro obstaculo quedaria destruido si has llegado a entender esto ya es mucho pero para responderte he de explicar que sin una gracia especial de dios libremente otorgada y sin la perfecta correspondencia a esta gracia por tu parte no puedes nunca esperar la destruccion de ese elemental conocimiento y sentimiento de tu ser la perfecta correspondencia a esta gracia consiste en un fuerte y profundo dolor o tristeza interior pero es de suma importancia modelar este dolor has de ser cauto para no forzar nunca de forma irreverente tu cuerpo o tu espiritu sientete relajado y tranquilo pero sumergido en el dolor el dolor del que hablo es genuino y perfecto y bendito el hombre que lo experimente todo hombre tiene muchos motivos de tristeza pero solo entiende la razon universal y profunda de la tristeza el que experimenta que es existe todo otro motivo palidece ante este solo siente autentica tristeza y dolor quien se da cuenta no solo de lo que es sino de que es quien no ha sentido esto deberia llorar pues nunca ha experimentado la verdadera tristeza esta tristeza purifica al hombre del pecado y del castigo del pecado aun mas prepara su corazon a recibir aquella alegria por medio de la cual trascendera finalmente el saber y el sentir de su ser cuando esta tristeza es autentica esta henchida del anhelo reverente de la salvacion de dios pues de otra manera ningun hombre podria aguantarla si el hombre no estuviera un tanto alentado por el consuelo de la oracion contemplativa quedaria completamente aplastado por el conocimiento y sentimiento de su ser pues cuantas veces quiere llegar a un conocimiento y sentimiento verdaderos de dios en pureza de su espiritu hasta el punto que es posible en esta vida y siente luego que no puede pues se da cuenta constantemente de que su conocer y su sentir estan como ocupados y llenos de una fetida y pestilente mancha de si mismo que siempre ha de odiarse despreciarse y desecharse si se quiere ser perfecto discipulo de dios y ensenado por el solo en el monte de la perfeccion casi se desespera por la tristeza que siente llorando gimiendo retorciendose imprecando y reprochandose a si mismo siente en una palabra el peso de si mismo de una manera tan tragica que ya no se cuida de si mismo con tal de poder amar a dios y sin embargo en todo esto no desea dejar de existir pues esto es locura del diablo y blasfemia contra dios de hecho se alegra de existir y desde lo hondo de su corazon rebosante de agradecimiento da gracias a dios por el don y el bien de su existencia al mismo tiempo sin embargo desea incesantemente verse libre del conocimiento y sentimiento de su ser antes o despues todos han de darse cuenta en alguna medida tanto de esta tristeza como de este anhelo de libertad dios en su sabiduria ensenara a sus amigos espirituales segun la fuerza fisica y moral de cada uno a soportar esta verdad de acuerdo con el progreso y la apertura a su gracia de cada uno el los instruira poco a poco hasta que sean completamente uno en la plenitud de su amor esa plenitud posible en la tierra con su gracia
+LITERAL GLOSS (unknowns in brackets): [44] como se ha de [ديسپنر] la persona a fin de [دستروير] la [کنذينذيا] elemental de [کنذنترذيون] en su propio ser me preguntas ahora como podras [دستروير] este elemental conocimiento y sentimiento de tu propio ser quiza tu llegas a comprender por fin que si [دسترويس] esto cualquier otro obstaculo [کدريا] [دسترويدو] si has llegado a entender esto ya es mucho pero para responderte he de explicar que sin una gracia especial de dios libremente otorgada y sin la perfecta correspondencia a esta gracia por tu parte no puedes nunca esperar la destruccion de ese elemental conocimiento y sentimiento de tu ser la perfecta correspondencia a esta gracia consiste en un [فورته] y profundo dolor o tristeza interior pero es de [صوما] importancia modelar este dolor has de ser cauto para no [فرزر] nunca de forma [ايغبرنته] tu cuerpo o tu espiritu sientete relajado y tranquilo pero sumergido en [ال] dolor [ال] dolor del que hablo es genuino y perfecto y bendito [ال] hombre que lo experimente todo hombre tiene muchos motivos de tristeza pero solo entiende la razon universal y profunda de la tristeza [ال] que experimenta que es existe todo otro motivo [پليدذ] ante este solo siente autentica tristeza y dolor quien se da cuenta no solo de lo que es sino de que es quien no ha sentido esto deberia llorar pues nunca ha experimentado la verdadera tristeza esta tristeza purifica [ال] hombre del pecado y del castigo del pecado un mas [پرپرا] su corazon a recibir aquella alegria por medio de la cual [ترسذندرا] finalmente [ال] saber y [ال] sentir de su ser cuando esta tristeza es autentica esta [هنچيدا] del anhelo reverente de la salvacion de dios pues de otra manera ningun hombre podria [اگونترلا] si [ال] hombre no [استوبيرا] un tanto [النتدو] por [ال] consuelo de la oracion contemplativa [کدريا] completamente [اپلستدو] por [ال] conocimiento y sentimiento de su ser pues cuantas veces quiere llegar a un conocimiento y sentimiento verdaderos de dios en pureza de su espiritu hasta [ال] punto que es posible en esta vida y siente luego que no puede pues se da cuenta constantemente de que su conocer y su sentir estan como ocupados y llenos de una fetida y pestilente mancha de si mismo que siempre ha de odiarse despreciarse y desecharse si se quiere ser perfecto discipulo de dios y ensenado por el solo en [ال] [مونته] de la perfeccion casi se [دشسپرا] por la tristeza que siente llorando gimiendo retorciendose imprecando y reprochandose a si mismo siente en una palabra [ال] peso de si mismo de una manera tan tragica que ya no se cuida de si mismo con tal de poder amar a dios y sin embargo en todo esto no desea dejar de existir pues esto es locura del diablo y [بلسفميا] contra dios de hecho se alegra de existir y desde lo hondo de su corazon rebosante de agradecimiento da gracias a dios por [ال] don y [ال] bien de su existencia [ال] mismo tiempo sin embargo desea [اينذسنتمنته] [برسه] libre del conocimiento y sentimiento de su ser antes o [دسپويس] todas han de [درسه] cuenta en alguna medida tanto de esta tristeza como de este anhelo de libertad dios en su sabiduria ensenara a sus amigos espirituales [سگون] la fuerza fisica y [مرل] de cada uno a soportar esta verdad de [اقردو] con [الپرگرسو] y la apertura a su gracia de cada uno el [لس] instruira poco a poco hasta que sean completamente uno en la plenitud de su amor esa plenitud posible en la tierra con su gracia
