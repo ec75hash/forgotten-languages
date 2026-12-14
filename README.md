@@ -80,4 +80,4 @@ The original archive includes more material than this portable edition. Full web
 
 Local file locations have been replaced with relative paths or historical identifiers. The early ledger and related text records omit temporary download parameters and legacy local image paths. Export digests refer to the packaged evidence. Original capture hashes and the historical pack manifest in `assets.json.gz` describe the originating library. The reader loads loose files directly.
 
-Source texts retain their original attribution and copyright notices. The archive is private and grants no new permissions for third-party material.
+Source texts retain their original attribution and copyright notices. Public access to this archive grants no new permissions for third-party material.
